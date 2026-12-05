@@ -1,0 +1,1989 @@
+{
+  "topic": "work",
+  "words": [
+    {
+      "id": "en.work.work",
+      "level": "A1",
+      "en": "work",
+      "ipa": "/wɜrk/",
+      "pos": "sostantivo",
+      "it": "lavoro",
+      "examples": [
+        {
+          "en": "I'm at work.",
+          "it": "Sono al lavoro."
+        }
+      ],
+      "notes": "Non numerabile: «un lavoro» è a job."
+    },
+    {
+      "id": "en.work.job",
+      "level": "A1",
+      "en": "job",
+      "ipa": "/dʒɑb/",
+      "pos": "sostantivo",
+      "it": "impiego, lavoro",
+      "examples": [
+        {
+          "en": "She has a new job.",
+          "it": "Ha un nuovo lavoro."
+        }
+      ]
+    },
+    {
+      "id": "en.work.office",
+      "level": "A1",
+      "en": "office",
+      "ipa": "/ˈɔfəs/",
+      "pos": "sostantivo",
+      "it": "ufficio",
+      "examples": [
+        {
+          "en": "My office is small.",
+          "it": "Il mio ufficio è piccolo."
+        }
+      ]
+    },
+    {
+      "id": "en.work.boss",
+      "level": "A1",
+      "en": "boss",
+      "ipa": "/bɔs/",
+      "pos": "sostantivo",
+      "it": "capo",
+      "examples": [
+        {
+          "en": "My boss is very nice.",
+          "it": "Il mio capo è molto gentile."
+        }
+      ]
+    },
+    {
+      "id": "en.work.meeting",
+      "level": "A1",
+      "en": "meeting",
+      "ipa": "/ˈmitɪŋ/",
+      "pos": "sostantivo",
+      "it": "riunione",
+      "examples": [
+        {
+          "en": "The meeting starts at ten.",
+          "it": "La riunione inizia alle dieci."
+        }
+      ]
+    },
+    {
+      "id": "en.work.email",
+      "level": "A1",
+      "en": "email",
+      "ipa": "/ˈiˌmeɪl/",
+      "pos": "sostantivo",
+      "it": "email",
+      "examples": [
+        {
+          "en": "Send me an email.",
+          "it": "Mandami un'email."
+        }
+      ]
+    },
+    {
+      "id": "en.work.teacher",
+      "level": "A1",
+      "en": "teacher",
+      "ipa": "/ˈtitʃər/",
+      "pos": "sostantivo",
+      "it": "insegnante",
+      "examples": [
+        {
+          "en": "He's a math teacher.",
+          "it": "È un insegnante di matematica."
+        }
+      ]
+    },
+    {
+      "id": "en.work.doctor",
+      "level": "A1",
+      "en": "doctor",
+      "ipa": "/ˈdɑktər/",
+      "pos": "sostantivo",
+      "it": "medico",
+      "examples": [
+        {
+          "en": "I need to see a doctor.",
+          "it": "Devo farmi vedere da un medico."
+        }
+      ]
+    },
+    {
+      "id": "en.work.nurse",
+      "level": "A1",
+      "en": "nurse",
+      "ipa": "/nɜrs/",
+      "pos": "sostantivo",
+      "it": "infermiere",
+      "examples": [
+        {
+          "en": "The nurse was very kind.",
+          "it": "L'infermiera è stata molto gentile."
+        }
+      ]
+    },
+    {
+      "id": "en.work.driver",
+      "level": "A1",
+      "en": "driver",
+      "ipa": "/ˈdraɪvər/",
+      "pos": "sostantivo",
+      "it": "autista",
+      "examples": [
+        {
+          "en": "He's a bus driver.",
+          "it": "Fa l'autista di autobus."
+        }
+      ]
+    },
+    {
+      "id": "en.work.waitress",
+      "level": "A1",
+      "en": "waitress",
+      "ipa": "/ˈweɪtrəs/",
+      "pos": "sostantivo",
+      "it": "cameriera",
+      "examples": [
+        {
+          "en": "The waitress took our order.",
+          "it": "La cameriera ha preso l'ordine."
+        }
+      ]
+    },
+    {
+      "id": "en.work.company",
+      "level": "A1",
+      "en": "company",
+      "ipa": "/ˈkʌmpəni/",
+      "pos": "sostantivo",
+      "it": "azienda",
+      "examples": [
+        {
+          "en": "I work for a small company.",
+          "it": "Lavoro per una piccola azienda."
+        }
+      ]
+    },
+    {
+      "id": "en.work.pen",
+      "level": "A1",
+      "en": "pen",
+      "ipa": "/pɛn/",
+      "pos": "sostantivo",
+      "it": "penna",
+      "examples": [
+        {
+          "en": "Can I borrow your pen?",
+          "it": "Mi presti la penna?"
+        }
+      ]
+    },
+    {
+      "id": "en.work.paper",
+      "level": "A1",
+      "en": "paper",
+      "ipa": "/ˈpeɪpər/",
+      "pos": "sostantivo",
+      "it": "carta; giornale",
+      "examples": [
+        {
+          "en": "I need some paper.",
+          "it": "Mi serve della carta."
+        }
+      ]
+    },
+    {
+      "id": "en.work.start",
+      "level": "A1",
+      "en": "start",
+      "ipa": "/stɑrt/",
+      "pos": "verbo",
+      "it": "iniziare",
+      "examples": [
+        {
+          "en": "I start work at nine.",
+          "it": "Inizio a lavorare alle nove."
+        }
+      ]
+    },
+    {
+      "id": "en.work.finish",
+      "level": "A1",
+      "en": "finish",
+      "ipa": "/ˈfɪnɪʃ/",
+      "pos": "verbo",
+      "it": "finire",
+      "examples": [
+        {
+          "en": "We finish at six.",
+          "it": "Finiamo alle sei."
+        }
+      ]
+    },
+    {
+      "id": "en.work.call",
+      "level": "A1",
+      "en": "call",
+      "ipa": "/kɔl/",
+      "pos": "verbo",
+      "it": "chiamare, telefonare",
+      "examples": [
+        {
+          "en": "I'll call you later.",
+          "it": "Ti chiamo dopo."
+        }
+      ]
+    },
+    {
+      "id": "en.work.write",
+      "level": "A1",
+      "en": "write",
+      "ipa": "/raɪt/",
+      "pos": "verbo",
+      "it": "scrivere",
+      "examples": [
+        {
+          "en": "Write your name here.",
+          "it": "Scrivi qui il tuo nome."
+        }
+      ]
+    },
+    {
+      "id": "en.work.read",
+      "level": "A1",
+      "en": "read",
+      "ipa": "/rid/",
+      "pos": "verbo",
+      "it": "leggere",
+      "examples": [
+        {
+          "en": "I read the report.",
+          "it": "Ho letto il rapporto."
+        }
+      ],
+      "notes": "Passato: read, pronunciato /rɛd/."
+    },
+    {
+      "id": "en.work.print",
+      "level": "A1",
+      "en": "print",
+      "ipa": "/prɪnt/",
+      "pos": "verbo",
+      "it": "stampare",
+      "examples": [
+        {
+          "en": "Please print this page.",
+          "it": "Stampa questa pagina, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.work.employee",
+      "level": "A2",
+      "en": "employee",
+      "ipa": "/ɛmˈplɔɪi/",
+      "pos": "sostantivo",
+      "it": "dipendente",
+      "examples": [
+        {
+          "en": "The company has fifty employees.",
+          "it": "L'azienda ha cinquanta dipendenti."
+        }
+      ]
+    },
+    {
+      "id": "en.work.employer",
+      "level": "A2",
+      "en": "employer",
+      "ipa": "/ɛmˈplɔɪər/",
+      "pos": "sostantivo",
+      "it": "datore di lavoro",
+      "examples": [
+        {
+          "en": "My employer pays for training.",
+          "it": "Il mio datore di lavoro paga la formazione."
+        }
+      ]
+    },
+    {
+      "id": "en.work.colleague",
+      "level": "A2",
+      "en": "colleague",
+      "ipa": "/ˈkɑlig/",
+      "pos": "sostantivo",
+      "it": "collega",
+      "examples": [
+        {
+          "en": "I get along with my colleagues.",
+          "it": "Vado d'accordo con i colleghi."
+        }
+      ],
+      "notes": "Si dice anche coworker."
+    },
+    {
+      "id": "en.work.manager",
+      "level": "A2",
+      "en": "manager",
+      "ipa": "/ˈmænədʒər/",
+      "pos": "sostantivo",
+      "it": "responsabile",
+      "examples": [
+        {
+          "en": "Talk to your manager.",
+          "it": "Parla con il tuo responsabile."
+        }
+      ]
+    },
+    {
+      "id": "en.work.secretary",
+      "level": "A2",
+      "en": "secretary",
+      "ipa": "/ˈsɛkrəˌtɛri/",
+      "pos": "sostantivo",
+      "it": "segretario",
+      "examples": [
+        {
+          "en": "The secretary booked the room.",
+          "it": "La segretaria ha prenotato la sala."
+        }
+      ]
+    },
+    {
+      "id": "en.work.engineer",
+      "level": "A2",
+      "en": "engineer",
+      "ipa": "/ˌɛndʒəˈnɪr/",
+      "pos": "sostantivo",
+      "it": "ingegnere",
+      "examples": [
+        {
+          "en": "My brother is an engineer.",
+          "it": "Mio fratello è ingegnere."
+        }
+      ]
+    },
+    {
+      "id": "en.work.lawyer",
+      "level": "A2",
+      "en": "lawyer",
+      "ipa": "/ˈlɔjər/",
+      "pos": "sostantivo",
+      "it": "avvocato",
+      "examples": [
+        {
+          "en": "You should speak to a lawyer.",
+          "it": "Dovresti parlare con un avvocato."
+        }
+      ]
+    },
+    {
+      "id": "en.work.accountant",
+      "level": "A2",
+      "en": "accountant",
+      "ipa": "/əˈkaʊntənt/",
+      "pos": "sostantivo",
+      "it": "commercialista",
+      "examples": [
+        {
+          "en": "Our accountant handles taxes.",
+          "it": "Il nostro commercialista cura le tasse."
+        }
+      ]
+    },
+    {
+      "id": "en.work.architect",
+      "level": "A2",
+      "en": "architect",
+      "ipa": "/ˈɑrkəˌtɛkt/",
+      "pos": "sostantivo",
+      "it": "architetto",
+      "examples": [
+        {
+          "en": "An architect designed it.",
+          "it": "L'ha progettato un architetto."
+        }
+      ],
+      "notes": "La ch si legge k."
+    },
+    {
+      "id": "en.work.salesperson",
+      "level": "A2",
+      "en": "salesperson",
+      "ipa": "/ˈseɪlzˌpɜrsən/",
+      "pos": "sostantivo",
+      "it": "venditore, commesso",
+      "examples": [
+        {
+          "en": "The salesperson was helpful.",
+          "it": "Il commesso è stato d'aiuto."
+        }
+      ]
+    },
+    {
+      "id": "en.work.staff",
+      "level": "A2",
+      "en": "staff",
+      "ipa": "/stæf/",
+      "pos": "sostantivo",
+      "it": "personale",
+      "examples": [
+        {
+          "en": "The staff is very friendly.",
+          "it": "Il personale è molto cordiale."
+        }
+      ]
+    },
+    {
+      "id": "en.work.department",
+      "level": "A2",
+      "en": "department",
+      "ipa": "/dɪˈpɑrtmənt/",
+      "pos": "sostantivo",
+      "it": "reparto",
+      "examples": [
+        {
+          "en": "She works in the sales department.",
+          "it": "Lavora nel reparto vendite."
+        }
+      ]
+    },
+    {
+      "id": "en.work.salary",
+      "level": "A2",
+      "en": "salary",
+      "ipa": "/ˈsæləri/",
+      "pos": "sostantivo",
+      "it": "stipendio",
+      "examples": [
+        {
+          "en": "The salary is good.",
+          "it": "Lo stipendio è buono."
+        }
+      ]
+    },
+    {
+      "id": "en.work.wage",
+      "level": "A2",
+      "en": "wage",
+      "ipa": "/weɪdʒ/",
+      "pos": "sostantivo",
+      "it": "paga (oraria o settimanale)",
+      "examples": [
+        {
+          "en": "The minimum wage went up.",
+          "it": "Il salario minimo è aumentato."
+        }
+      ]
+    },
+    {
+      "id": "en.work.break",
+      "level": "A2",
+      "en": "break",
+      "ipa": "/breɪk/",
+      "pos": "sostantivo",
+      "it": "pausa",
+      "examples": [
+        {
+          "en": "Let's take a break.",
+          "it": "Facciamo una pausa."
+        }
+      ]
+    },
+    {
+      "id": "en.work.shift",
+      "level": "A2",
+      "en": "shift",
+      "ipa": "/ʃɪft/",
+      "pos": "sostantivo",
+      "it": "turno",
+      "examples": [
+        {
+          "en": "I work the night shift.",
+          "it": "Faccio il turno di notte."
+        }
+      ]
+    },
+    {
+      "id": "en.work.part-time",
+      "level": "A2",
+      "en": "part-time",
+      "ipa": "/ˌpɑrt ˈtaɪm/",
+      "pos": "aggettivo",
+      "it": "part-time",
+      "examples": [
+        {
+          "en": "She has a part-time job.",
+          "it": "Ha un lavoro part-time."
+        }
+      ]
+    },
+    {
+      "id": "en.work.full-time",
+      "level": "A2",
+      "en": "full-time",
+      "ipa": "/ˌfʊl ˈtaɪm/",
+      "pos": "aggettivo",
+      "it": "a tempo pieno",
+      "examples": [
+        {
+          "en": "He works full-time.",
+          "it": "Lavora a tempo pieno."
+        }
+      ]
+    },
+    {
+      "id": "en.work.keyboard",
+      "level": "A2",
+      "en": "keyboard",
+      "ipa": "/ˈkiˌbɔrd/",
+      "pos": "sostantivo",
+      "it": "tastiera",
+      "examples": [
+        {
+          "en": "The keyboard is broken.",
+          "it": "La tastiera è rotta."
+        }
+      ]
+    },
+    {
+      "id": "en.work.screen",
+      "level": "A2",
+      "en": "screen",
+      "ipa": "/skrin/",
+      "pos": "sostantivo",
+      "it": "schermo",
+      "examples": [
+        {
+          "en": "Look at the screen.",
+          "it": "Guarda lo schermo."
+        }
+      ]
+    },
+    {
+      "id": "en.work.printer",
+      "level": "A2",
+      "en": "printer",
+      "ipa": "/ˈprɪntər/",
+      "pos": "sostantivo",
+      "it": "stampante",
+      "examples": [
+        {
+          "en": "The printer is out of paper.",
+          "it": "La stampante è senza carta."
+        }
+      ]
+    },
+    {
+      "id": "en.work.file",
+      "level": "A2",
+      "en": "file",
+      "ipa": "/faɪl/",
+      "pos": "sostantivo",
+      "it": "file; fascicolo",
+      "examples": [
+        {
+          "en": "Save the file.",
+          "it": "Salva il file."
+        }
+      ]
+    },
+    {
+      "id": "en.work.folder",
+      "level": "A2",
+      "en": "folder",
+      "ipa": "/ˈfoʊldər/",
+      "pos": "sostantivo",
+      "it": "cartella",
+      "examples": [
+        {
+          "en": "Put it in the blue folder.",
+          "it": "Mettilo nella cartella blu."
+        }
+      ]
+    },
+    {
+      "id": "en.work.document",
+      "level": "A2",
+      "en": "document",
+      "ipa": "/ˈdɑkjəmənt/",
+      "pos": "sostantivo",
+      "it": "documento",
+      "examples": [
+        {
+          "en": "Please sign this document.",
+          "it": "Firmi questo documento, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.work.report",
+      "level": "A2",
+      "en": "report",
+      "ipa": "/rɪˈpɔrt/",
+      "pos": "sostantivo",
+      "it": "rapporto, relazione",
+      "examples": [
+        {
+          "en": "The report is due on Friday.",
+          "it": "La relazione va consegnata venerdì."
+        }
+      ]
+    },
+    {
+      "id": "en.work.schedule",
+      "level": "A2",
+      "en": "schedule",
+      "ipa": "/ˈskɛdʒul/",
+      "pos": "sostantivo",
+      "it": "programma, calendario",
+      "examples": [
+        {
+          "en": "What's your schedule today?",
+          "it": "Qual è il tuo programma oggi?"
+        }
+      ]
+    },
+    {
+      "id": "en.work.appointment",
+      "level": "A2",
+      "en": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pos": "sostantivo",
+      "it": "appuntamento",
+      "examples": [
+        {
+          "en": "I have an appointment at three.",
+          "it": "Ho un appuntamento alle tre."
+        }
+      ]
+    },
+    {
+      "id": "en.work.message",
+      "level": "A2",
+      "en": "message",
+      "ipa": "/ˈmɛsɪdʒ/",
+      "pos": "sostantivo",
+      "it": "messaggio",
+      "examples": [
+        {
+          "en": "Can I take a message?",
+          "it": "Vuole lasciare un messaggio?"
+        }
+      ]
+    },
+    {
+      "id": "en.work.send",
+      "level": "A2",
+      "en": "send",
+      "ipa": "/sɛnd/",
+      "pos": "verbo",
+      "it": "inviare",
+      "examples": [
+        {
+          "en": "Send the file today.",
+          "it": "Invia il file oggi."
+        }
+      ]
+    },
+    {
+      "id": "en.work.receive",
+      "level": "A2",
+      "en": "receive",
+      "ipa": "/rəˈsiv/",
+      "pos": "verbo",
+      "it": "ricevere",
+      "examples": [
+        {
+          "en": "Did you receive my email?",
+          "it": "Hai ricevuto la mia email?"
+        }
+      ]
+    },
+    {
+      "id": "en.work.attach",
+      "level": "A2",
+      "en": "attach",
+      "ipa": "/əˈtætʃ/",
+      "pos": "verbo",
+      "it": "allegare",
+      "examples": [
+        {
+          "en": "I'll attach the invoice.",
+          "it": "Allego la fattura."
+        }
+      ]
+    },
+    {
+      "id": "en.work.sign",
+      "level": "A2",
+      "en": "sign",
+      "ipa": "/saɪn/",
+      "pos": "verbo",
+      "it": "firmare",
+      "examples": [
+        {
+          "en": "Sign here, please.",
+          "it": "Firmi qui, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.work.copy",
+      "level": "A2",
+      "en": "copy",
+      "ipa": "/ˈkɑpi/",
+      "pos": "verbo",
+      "it": "copiare, fotocopiare",
+      "examples": [
+        {
+          "en": "Could you copy these pages?",
+          "it": "Può fotocopiare queste pagine?"
+        }
+      ]
+    },
+    {
+      "id": "en.work.earn",
+      "level": "A2",
+      "en": "earn",
+      "ipa": "/ɜrn/",
+      "pos": "verbo",
+      "it": "guadagnare",
+      "examples": [
+        {
+          "en": "How much do you earn?",
+          "it": "Quanto guadagni?"
+        }
+      ]
+    },
+    {
+      "id": "en.work.hire",
+      "level": "A2",
+      "en": "hire",
+      "ipa": "/ˈhaɪər/",
+      "pos": "verbo",
+      "it": "assumere",
+      "examples": [
+        {
+          "en": "They hired two new people.",
+          "it": "Hanno assunto due persone."
+        }
+      ]
+    },
+    {
+      "id": "en.work.retire",
+      "level": "A2",
+      "en": "retire",
+      "ipa": "/rɪˈtaɪər/",
+      "pos": "verbo",
+      "it": "andare in pensione",
+      "examples": [
+        {
+          "en": "He retires next year.",
+          "it": "Va in pensione l'anno prossimo."
+        }
+      ]
+    },
+    {
+      "id": "en.work.apply-for",
+      "level": "A2",
+      "en": "apply for",
+      "ipa": "/əˈplaɪ fɔr/",
+      "pos": "verbo",
+      "it": "candidarsi a",
+      "examples": [
+        {
+          "en": "I applied for the position.",
+          "it": "Mi sono candidato per il posto."
+        }
+      ]
+    },
+    {
+      "id": "en.work.busy",
+      "level": "A2",
+      "en": "busy",
+      "ipa": "/ˈbɪzi/",
+      "pos": "aggettivo",
+      "it": "impegnato",
+      "examples": [
+        {
+          "en": "I'm busy this week.",
+          "it": "Questa settimana sono impegnato."
+        }
+      ]
+    },
+    {
+      "id": "en.work.career",
+      "level": "B1",
+      "en": "career",
+      "ipa": "/kəˈrɪr/",
+      "pos": "sostantivo",
+      "it": "carriera",
+      "examples": [
+        {
+          "en": "She has a successful career.",
+          "it": "Ha una carriera di successo."
+        }
+      ]
+    },
+    {
+      "id": "en.work.profession",
+      "level": "B1",
+      "en": "profession",
+      "ipa": "/prəˈfɛʃən/",
+      "pos": "sostantivo",
+      "it": "professione",
+      "examples": [
+        {
+          "en": "What's your profession?",
+          "it": "Qual è la tua professione?"
+        }
+      ]
+    },
+    {
+      "id": "en.work.position",
+      "level": "B1",
+      "en": "position",
+      "ipa": "/pəˈzɪʃən/",
+      "pos": "sostantivo",
+      "it": "posizione, incarico",
+      "examples": [
+        {
+          "en": "He holds a senior position.",
+          "it": "Occupa un ruolo di responsabilità."
+        }
+      ]
+    },
+    {
+      "id": "en.work.application",
+      "level": "B1",
+      "en": "application",
+      "ipa": "/ˌæpləˈkeɪʃən/",
+      "pos": "sostantivo",
+      "it": "candidatura, domanda",
+      "examples": [
+        {
+          "en": "Send your application by June.",
+          "it": "Invii la domanda entro giugno."
+        }
+      ]
+    },
+    {
+      "id": "en.work.r-sum",
+      "level": "B1",
+      "en": "résumé",
+      "ipa": "/ˈrɛzəˌmeɪ/",
+      "pos": "sostantivo",
+      "it": "curriculum",
+      "examples": [
+        {
+          "en": "Attach your résumé.",
+          "it": "Allega il curriculum."
+        }
+      ],
+      "notes": "In britannico: CV."
+    },
+    {
+      "id": "en.work.cover-letter",
+      "level": "B1",
+      "en": "cover letter",
+      "ipa": "/ˈkʌvər ˌlɛtər/",
+      "pos": "sostantivo",
+      "it": "lettera di presentazione",
+      "examples": [
+        {
+          "en": "Write a short cover letter.",
+          "it": "Scrivi una breve lettera di presentazione."
+        }
+      ]
+    },
+    {
+      "id": "en.work.interview",
+      "level": "B1",
+      "en": "interview",
+      "ipa": "/ˈɪntərˌvju/",
+      "pos": "sostantivo",
+      "it": "colloquio",
+      "examples": [
+        {
+          "en": "I have a job interview tomorrow.",
+          "it": "Domani ho un colloquio."
+        }
+      ]
+    },
+    {
+      "id": "en.work.candidate",
+      "level": "B1",
+      "en": "candidate",
+      "ipa": "/ˈkændəˌdeɪt/",
+      "pos": "sostantivo",
+      "it": "candidato",
+      "examples": [
+        {
+          "en": "We interviewed five candidates.",
+          "it": "Abbiamo fatto il colloquio a cinque candidati."
+        }
+      ]
+    },
+    {
+      "id": "en.work.experience",
+      "level": "B1",
+      "en": "experience",
+      "ipa": "/ɪkˈspɪriəns/",
+      "pos": "sostantivo",
+      "it": "esperienza",
+      "examples": [
+        {
+          "en": "Do you have any experience?",
+          "it": "Hai esperienza?"
+        }
+      ]
+    },
+    {
+      "id": "en.work.skill",
+      "level": "B1",
+      "en": "skill",
+      "ipa": "/skɪl/",
+      "pos": "sostantivo",
+      "it": "abilità, competenza",
+      "examples": [
+        {
+          "en": "Communication is a key skill.",
+          "it": "Comunicare è una competenza chiave."
+        }
+      ]
+    },
+    {
+      "id": "en.work.training",
+      "level": "B1",
+      "en": "training",
+      "ipa": "/ˈtreɪnɪŋ/",
+      "pos": "sostantivo",
+      "it": "formazione",
+      "examples": [
+        {
+          "en": "New staff get training.",
+          "it": "I nuovi assunti ricevono formazione."
+        }
+      ]
+    },
+    {
+      "id": "en.work.internship",
+      "level": "B1",
+      "en": "internship",
+      "ipa": "/ˈɪntɜrnˌʃɪp/",
+      "pos": "sostantivo",
+      "it": "tirocinio",
+      "examples": [
+        {
+          "en": "She's doing an internship.",
+          "it": "Sta facendo un tirocinio."
+        }
+      ]
+    },
+    {
+      "id": "en.work.intern",
+      "level": "B1",
+      "en": "intern",
+      "ipa": "/ˈɪntɜrn/",
+      "pos": "sostantivo",
+      "it": "tirocinante",
+      "examples": [
+        {
+          "en": "The intern helps with research.",
+          "it": "Il tirocinante aiuta con le ricerche."
+        }
+      ]
+    },
+    {
+      "id": "en.work.contract",
+      "level": "B1",
+      "en": "contract",
+      "ipa": "/ˈkɑnˌtrækt/",
+      "pos": "sostantivo",
+      "it": "contratto",
+      "examples": [
+        {
+          "en": "I signed a two-year contract.",
+          "it": "Ho firmato un contratto di due anni."
+        }
+      ]
+    },
+    {
+      "id": "en.work.promotion",
+      "level": "B1",
+      "en": "promotion",
+      "ipa": "/prəˈmoʊʃən/",
+      "pos": "sostantivo",
+      "it": "promozione",
+      "examples": [
+        {
+          "en": "He got a promotion.",
+          "it": "Ha avuto una promozione."
+        }
+      ]
+    },
+    {
+      "id": "en.work.raise",
+      "level": "B1",
+      "en": "raise",
+      "ipa": "/reɪz/",
+      "pos": "sostantivo",
+      "it": "aumento di stipendio",
+      "examples": [
+        {
+          "en": "I asked for a raise.",
+          "it": "Ho chiesto un aumento."
+        }
+      ],
+      "notes": "In britannico: rise."
+    },
+    {
+      "id": "en.work.bonus",
+      "level": "B1",
+      "en": "bonus",
+      "ipa": "/ˈboʊnəs/",
+      "pos": "sostantivo",
+      "it": "premio, gratifica",
+      "examples": [
+        {
+          "en": "We got a year-end bonus.",
+          "it": "Abbiamo avuto un premio di fine anno."
+        }
+      ]
+    },
+    {
+      "id": "en.work.benefits",
+      "level": "B1",
+      "en": "benefits",
+      "ipa": "/ˈbɛnəfɪts/",
+      "pos": "sostantivo",
+      "it": "benefit, vantaggi",
+      "examples": [
+        {
+          "en": "The job offers good benefits.",
+          "it": "Il lavoro offre buoni benefit."
+        }
+      ]
+    },
+    {
+      "id": "en.work.overtime",
+      "level": "B1",
+      "en": "overtime",
+      "ipa": "/ˈoʊvərˌtaɪm/",
+      "pos": "sostantivo",
+      "it": "straordinario",
+      "examples": [
+        {
+          "en": "I worked overtime last week.",
+          "it": "La settimana scorsa ho fatto straordinari."
+        }
+      ]
+    },
+    {
+      "id": "en.work.day-off",
+      "level": "B1",
+      "en": "day off",
+      "ipa": "/ˌdeɪ ˈɔf/",
+      "pos": "sostantivo",
+      "it": "giorno libero",
+      "examples": [
+        {
+          "en": "Friday is my day off.",
+          "it": "Il venerdì è il mio giorno libero."
+        }
+      ]
+    },
+    {
+      "id": "en.work.sick-leave",
+      "level": "B1",
+      "en": "sick leave",
+      "ipa": "/ˈsɪk liv/",
+      "pos": "sostantivo",
+      "it": "malattia (permesso)",
+      "examples": [
+        {
+          "en": "She's on sick leave.",
+          "it": "È in malattia."
+        }
+      ]
+    },
+    {
+      "id": "en.work.maternity-leave",
+      "level": "B1",
+      "en": "maternity leave",
+      "ipa": "/məˈtɜrnəti liv/",
+      "pos": "sostantivo",
+      "it": "congedo di maternità",
+      "examples": [
+        {
+          "en": "My boss is on maternity leave.",
+          "it": "Il mio capo è in maternità."
+        }
+      ]
+    },
+    {
+      "id": "en.work.deadline",
+      "level": "B1",
+      "en": "deadline",
+      "ipa": "/ˈdɛdˌlaɪn/",
+      "pos": "sostantivo",
+      "it": "scadenza",
+      "examples": [
+        {
+          "en": "The deadline is Monday.",
+          "it": "La scadenza è lunedì."
+        }
+      ]
+    },
+    {
+      "id": "en.work.task",
+      "level": "B1",
+      "en": "task",
+      "ipa": "/tæsk/",
+      "pos": "sostantivo",
+      "it": "compito",
+      "examples": [
+        {
+          "en": "This task takes an hour.",
+          "it": "Questo compito richiede un'ora."
+        }
+      ]
+    },
+    {
+      "id": "en.work.project",
+      "level": "B1",
+      "en": "project",
+      "ipa": "/ˈprɑˌdʒɛkt/",
+      "pos": "sostantivo",
+      "it": "progetto",
+      "examples": [
+        {
+          "en": "We're working on a new project.",
+          "it": "Lavoriamo a un nuovo progetto."
+        }
+      ]
+    },
+    {
+      "id": "en.work.client",
+      "level": "B1",
+      "en": "client",
+      "ipa": "/ˈklaɪənt/",
+      "pos": "sostantivo",
+      "it": "cliente (di un professionista)",
+      "examples": [
+        {
+          "en": "I'm meeting a client.",
+          "it": "Incontro un cliente."
+        }
+      ]
+    },
+    {
+      "id": "en.work.supplier",
+      "level": "B1",
+      "en": "supplier",
+      "ipa": "/səˈplaɪər/",
+      "pos": "sostantivo",
+      "it": "fornitore",
+      "examples": [
+        {
+          "en": "Our supplier is late.",
+          "it": "Il nostro fornitore è in ritardo."
+        }
+      ]
+    },
+    {
+      "id": "en.work.invoice",
+      "level": "B1",
+      "en": "invoice",
+      "ipa": "/ˈɪnˌvɔɪs/",
+      "pos": "sostantivo",
+      "it": "fattura",
+      "examples": [
+        {
+          "en": "Send the invoice by email.",
+          "it": "Invia la fattura per email."
+        }
+      ]
+    },
+    {
+      "id": "en.work.budget",
+      "level": "B1",
+      "en": "budget",
+      "ipa": "/ˈbʌdʒət/",
+      "pos": "sostantivo",
+      "it": "budget, bilancio",
+      "examples": [
+        {
+          "en": "We're over budget.",
+          "it": "Abbiamo sforato il budget."
+        }
+      ]
+    },
+    {
+      "id": "en.work.profit",
+      "level": "B1",
+      "en": "profit",
+      "ipa": "/ˈprɑfət/",
+      "pos": "sostantivo",
+      "it": "profitto",
+      "examples": [
+        {
+          "en": "Profits rose this year.",
+          "it": "Quest'anno i profitti sono saliti."
+        }
+      ]
+    },
+    {
+      "id": "en.work.loss",
+      "level": "B1",
+      "en": "loss",
+      "ipa": "/lɔs/",
+      "pos": "sostantivo",
+      "it": "perdita",
+      "examples": [
+        {
+          "en": "The firm reported a loss.",
+          "it": "L'azienda ha chiuso in perdita."
+        }
+      ]
+    },
+    {
+      "id": "en.work.headquarters",
+      "level": "B1",
+      "en": "headquarters",
+      "ipa": "/ˈhɛdˌkwɔrtərz/",
+      "pos": "sostantivo",
+      "it": "sede centrale",
+      "examples": [
+        {
+          "en": "Our headquarters are in Milan.",
+          "it": "La sede centrale è a Milano."
+        }
+      ]
+    },
+    {
+      "id": "en.work.branch",
+      "level": "B1",
+      "en": "branch",
+      "ipa": "/bræntʃ/",
+      "pos": "sostantivo",
+      "it": "filiale",
+      "examples": [
+        {
+          "en": "She runs the Boston branch.",
+          "it": "Dirige la filiale di Boston."
+        }
+      ]
+    },
+    {
+      "id": "en.work.agenda",
+      "level": "B1",
+      "en": "agenda",
+      "ipa": "/əˈdʒɛndə/",
+      "pos": "sostantivo",
+      "it": "ordine del giorno",
+      "examples": [
+        {
+          "en": "What's on the agenda?",
+          "it": "Cosa c'è all'ordine del giorno?"
+        }
+      ],
+      "notes": "L'agenda di carta è planner."
+    },
+    {
+      "id": "en.work.minutes",
+      "level": "B1",
+      "en": "minutes",
+      "ipa": "/ˈmɪnəts/",
+      "pos": "sostantivo",
+      "it": "verbale",
+      "examples": [
+        {
+          "en": "Who's taking the minutes?",
+          "it": "Chi scrive il verbale?"
+        }
+      ]
+    },
+    {
+      "id": "en.work.presentation",
+      "level": "B1",
+      "en": "presentation",
+      "ipa": "/ˌprɛzənˈteɪʃən/",
+      "pos": "sostantivo",
+      "it": "presentazione",
+      "examples": [
+        {
+          "en": "I'm giving a presentation.",
+          "it": "Faccio una presentazione."
+        }
+      ]
+    },
+    {
+      "id": "en.work.conference",
+      "level": "B1",
+      "en": "conference",
+      "ipa": "/ˈkɑnfərəns/",
+      "pos": "sostantivo",
+      "it": "convegno",
+      "examples": [
+        {
+          "en": "He's at a conference.",
+          "it": "È a un convegno."
+        }
+      ]
+    },
+    {
+      "id": "en.work.workplace",
+      "level": "B1",
+      "en": "workplace",
+      "ipa": "/ˈwɜrkˌpleɪs/",
+      "pos": "sostantivo",
+      "it": "posto di lavoro",
+      "examples": [
+        {
+          "en": "Safety in the workplace matters.",
+          "it": "La sicurezza sul lavoro conta."
+        }
+      ]
+    },
+    {
+      "id": "en.work.remote-work",
+      "level": "B1",
+      "en": "remote work",
+      "ipa": "/rɪˌmoʊt ˈwɜrk/",
+      "pos": "sostantivo",
+      "it": "lavoro da remoto",
+      "examples": [
+        {
+          "en": "Remote work saves time.",
+          "it": "Lavorare da remoto fa risparmiare tempo."
+        }
+      ]
+    },
+    {
+      "id": "en.work.unemployed",
+      "level": "B1",
+      "en": "unemployed",
+      "ipa": "/ˌʌnɛmˈplɔɪd/",
+      "pos": "aggettivo",
+      "it": "disoccupato",
+      "examples": [
+        {
+          "en": "He's been unemployed since May.",
+          "it": "È disoccupato da maggio."
+        }
+      ]
+    },
+    {
+      "id": "en.work.self-employed",
+      "level": "B1",
+      "en": "self-employed",
+      "ipa": "/ˌsɛlf ɛmˈplɔɪd/",
+      "pos": "aggettivo",
+      "it": "autonomo, che lavora in proprio",
+      "examples": [
+        {
+          "en": "I'm self-employed.",
+          "it": "Sono un lavoratore autonomo."
+        }
+      ]
+    },
+    {
+      "id": "en.work.quit",
+      "level": "B1",
+      "en": "quit",
+      "ipa": "/kwɪt/",
+      "pos": "verbo",
+      "it": "dimettersi",
+      "examples": [
+        {
+          "en": "She quit her job.",
+          "it": "Ha lasciato il lavoro."
+        }
+      ]
+    },
+    {
+      "id": "en.work.fire",
+      "level": "B1",
+      "en": "fire",
+      "ipa": "/ˈfaɪər/",
+      "pos": "verbo",
+      "it": "licenziare",
+      "examples": [
+        {
+          "en": "He was fired last week.",
+          "it": "È stato licenziato la settimana scorsa."
+        }
+      ]
+    },
+    {
+      "id": "en.work.lay-off",
+      "level": "B1",
+      "en": "lay off",
+      "ipa": "/ˌleɪ ˈɔf/",
+      "pos": "verbo",
+      "it": "licenziare per esubero",
+      "examples": [
+        {
+          "en": "The firm laid off twenty people.",
+          "it": "L'azienda ha licenziato venti persone."
+        }
+      ]
+    },
+    {
+      "id": "en.work.resign",
+      "level": "B1",
+      "en": "resign",
+      "ipa": "/rɪˈzaɪn/",
+      "pos": "verbo",
+      "it": "dare le dimissioni",
+      "examples": [
+        {
+          "en": "The director resigned.",
+          "it": "Il direttore si è dimesso."
+        }
+      ],
+      "notes": "La g è muta."
+    },
+    {
+      "id": "en.work.manage",
+      "level": "B1",
+      "en": "manage",
+      "ipa": "/ˈmænədʒ/",
+      "pos": "verbo",
+      "it": "gestire, dirigere",
+      "examples": [
+        {
+          "en": "She manages a team of eight.",
+          "it": "Gestisce un gruppo di otto persone."
+        }
+      ]
+    },
+    {
+      "id": "en.work.negotiate",
+      "level": "B1",
+      "en": "negotiate",
+      "ipa": "/nɪˈgoʊʃiˌeɪt/",
+      "pos": "verbo",
+      "it": "negoziare",
+      "examples": [
+        {
+          "en": "We negotiated a better price.",
+          "it": "Abbiamo negoziato un prezzo migliore."
+        }
+      ]
+    },
+    {
+      "id": "en.work.deal-with",
+      "level": "B1",
+      "en": "deal with",
+      "ipa": "/ˈdil wɪθ/",
+      "pos": "verbo",
+      "it": "occuparsi di",
+      "examples": [
+        {
+          "en": "I'll deal with it.",
+          "it": "Me ne occupo io."
+        }
+      ]
+    },
+    {
+      "id": "en.work.fill-in-for",
+      "level": "B1",
+      "en": "fill in for",
+      "ipa": "/ˌfɪl ˈɪn fər/",
+      "pos": "verbo",
+      "it": "sostituire",
+      "examples": [
+        {
+          "en": "Can you fill in for me?",
+          "it": "Puoi sostituirmi?"
+        }
+      ]
+    },
+    {
+      "id": "en.work.call-back",
+      "level": "B1",
+      "en": "call back",
+      "ipa": "/ˌkɔl ˈbæk/",
+      "pos": "verbo",
+      "it": "richiamare",
+      "examples": [
+        {
+          "en": "I'll call you back.",
+          "it": "Ti richiamo."
+        }
+      ]
+    },
+    {
+      "id": "en.work.set-up-a-meeting",
+      "level": "B1",
+      "en": "set up a meeting",
+      "ipa": "/ˌsɛt ʌp ə ˈmitɪŋ/",
+      "pos": "espressione",
+      "it": "organizzare una riunione",
+      "examples": [
+        {
+          "en": "Let's set up a meeting.",
+          "it": "Organizziamo una riunione."
+        }
+      ]
+    },
+    {
+      "id": "en.work.entrepreneur",
+      "level": "B2",
+      "en": "entrepreneur",
+      "ipa": "/ˌɑntrəprəˈnʊr/",
+      "pos": "sostantivo",
+      "it": "imprenditore",
+      "examples": [
+        {
+          "en": "He's a young entrepreneur.",
+          "it": "È un giovane imprenditore."
+        }
+      ]
+    },
+    {
+      "id": "en.work.executive",
+      "level": "B2",
+      "en": "executive",
+      "ipa": "/ɪgˈzɛkjətɪv/",
+      "pos": "sostantivo",
+      "it": "dirigente",
+      "examples": [
+        {
+          "en": "She's a senior executive.",
+          "it": "È un alto dirigente."
+        }
+      ]
+    },
+    {
+      "id": "en.work.chief-executive",
+      "level": "B2",
+      "en": "chief executive",
+      "ipa": "/ˌtʃif ɪgˈzɛkjətɪv/",
+      "pos": "sostantivo",
+      "it": "amministratore delegato",
+      "examples": [
+        {
+          "en": "The chief executive spoke.",
+          "it": "L'amministratore delegato ha parlato."
+        }
+      ]
+    },
+    {
+      "id": "en.work.stakeholder",
+      "level": "B2",
+      "en": "stakeholder",
+      "ipa": "/ˈsteɪkˌhoʊldər/",
+      "pos": "sostantivo",
+      "it": "parte interessata",
+      "examples": [
+        {
+          "en": "We consulted all stakeholders.",
+          "it": "Abbiamo consultato tutte le parti interessate."
+        }
+      ]
+    },
+    {
+      "id": "en.work.shareholder",
+      "level": "B2",
+      "en": "shareholder",
+      "ipa": "/ˈʃɛrˌhoʊldər/",
+      "pos": "sostantivo",
+      "it": "azionista",
+      "examples": [
+        {
+          "en": "Shareholders approved the plan.",
+          "it": "Gli azionisti hanno approvato il piano."
+        }
+      ]
+    },
+    {
+      "id": "en.work.revenue",
+      "level": "B2",
+      "en": "revenue",
+      "ipa": "/ˈrɛvəˌnu/",
+      "pos": "sostantivo",
+      "it": "ricavi",
+      "examples": [
+        {
+          "en": "Revenue grew by ten percent.",
+          "it": "I ricavi sono cresciuti del dieci per cento."
+        }
+      ]
+    },
+    {
+      "id": "en.work.turnover",
+      "level": "B2",
+      "en": "turnover",
+      "ipa": "/ˈtɜrnˌoʊvər/",
+      "pos": "sostantivo",
+      "it": "ricambio del personale; fatturato",
+      "examples": [
+        {
+          "en": "Staff turnover is high.",
+          "it": "Il ricambio del personale è alto."
+        }
+      ],
+      "notes": "In britannico «fatturato»."
+    },
+    {
+      "id": "en.work.workload",
+      "level": "B2",
+      "en": "workload",
+      "ipa": "/ˈwɜrkˌloʊd/",
+      "pos": "sostantivo",
+      "it": "carico di lavoro",
+      "examples": [
+        {
+          "en": "My workload has doubled.",
+          "it": "Il mio carico di lavoro è raddoppiato."
+        }
+      ]
+    },
+    {
+      "id": "en.work.performance-review",
+      "level": "B2",
+      "en": "performance review",
+      "ipa": "/pərˈfɔrməns rɪˌvju/",
+      "pos": "sostantivo",
+      "it": "valutazione del rendimento",
+      "examples": [
+        {
+          "en": "I have a performance review today.",
+          "it": "Oggi ho la valutazione."
+        }
+      ]
+    },
+    {
+      "id": "en.work.burnout",
+      "level": "B2",
+      "en": "burnout",
+      "ipa": "/ˈbɜrˌnaʊt/",
+      "pos": "sostantivo",
+      "it": "esaurimento da lavoro",
+      "examples": [
+        {
+          "en": "Burnout is common in this field.",
+          "it": "In questo settore l'esaurimento è comune."
+        }
+      ]
+    },
+    {
+      "id": "en.work.networking",
+      "level": "B2",
+      "en": "networking",
+      "ipa": "/ˈnɛtˌwɜrkɪŋ/",
+      "pos": "sostantivo",
+      "it": "creare contatti professionali",
+      "examples": [
+        {
+          "en": "Networking helps your career.",
+          "it": "Coltivare contatti aiuta la carriera."
+        }
+      ]
+    },
+    {
+      "id": "en.work.merger",
+      "level": "B2",
+      "en": "merger",
+      "ipa": "/ˈmɜrdʒər/",
+      "pos": "sostantivo",
+      "it": "fusione",
+      "examples": [
+        {
+          "en": "The merger was announced today.",
+          "it": "La fusione è stata annunciata oggi."
+        }
+      ]
+    },
+    {
+      "id": "en.work.acquisition",
+      "level": "B2",
+      "en": "acquisition",
+      "ipa": "/ˌækwəˈzɪʃən/",
+      "pos": "sostantivo",
+      "it": "acquisizione",
+      "examples": [
+        {
+          "en": "The acquisition cost millions.",
+          "it": "L'acquisizione è costata milioni."
+        }
+      ]
+    },
+    {
+      "id": "en.work.competitor",
+      "level": "B2",
+      "en": "competitor",
+      "ipa": "/kəmˈpɛtətər/",
+      "pos": "sostantivo",
+      "it": "concorrente",
+      "examples": [
+        {
+          "en": "Our competitors are cheaper.",
+          "it": "I concorrenti costano meno."
+        }
+      ]
+    },
+    {
+      "id": "en.work.strategy",
+      "level": "B2",
+      "en": "strategy",
+      "ipa": "/ˈstrætədʒi/",
+      "pos": "sostantivo",
+      "it": "strategia",
+      "examples": [
+        {
+          "en": "We need a new strategy.",
+          "it": "Serve una nuova strategia."
+        }
+      ]
+    },
+    {
+      "id": "en.work.goal",
+      "level": "B2",
+      "en": "goal",
+      "ipa": "/goʊl/",
+      "pos": "sostantivo",
+      "it": "obiettivo",
+      "examples": [
+        {
+          "en": "We set clear goals.",
+          "it": "Abbiamo fissato obiettivi chiari."
+        }
+      ]
+    },
+    {
+      "id": "en.work.policy",
+      "level": "B2",
+      "en": "policy",
+      "ipa": "/ˈpɑləsi/",
+      "pos": "sostantivo",
+      "it": "politica, regolamento",
+      "examples": [
+        {
+          "en": "What's the company policy?",
+          "it": "Qual è la politica aziendale?"
+        }
+      ]
+    },
+    {
+      "id": "en.work.compliance",
+      "level": "B2",
+      "en": "compliance",
+      "ipa": "/kəmˈplaɪəns/",
+      "pos": "sostantivo",
+      "it": "conformità alle norme",
+      "examples": [
+        {
+          "en": "Compliance is mandatory.",
+          "it": "La conformità è obbligatoria."
+        }
+      ]
+    },
+    {
+      "id": "en.work.redundant",
+      "level": "B2",
+      "en": "redundant",
+      "ipa": "/rɪˈdʌndənt/",
+      "pos": "aggettivo",
+      "it": "superfluo; (brit.) in esubero",
+      "examples": [
+        {
+          "en": "Some of these steps are redundant.",
+          "it": "Alcuni di questi passaggi sono superflui."
+        }
+      ],
+      "notes": "Nel senso di «in esubero» (be made redundant) è britannico; in americano si dice be laid off."
+    },
+    {
+      "id": "en.work.proactive",
+      "level": "B2",
+      "en": "proactive",
+      "ipa": "/proʊˈæktɪv/",
+      "pos": "aggettivo",
+      "it": "propositivo",
+      "examples": [
+        {
+          "en": "Be more proactive.",
+          "it": "Sii più propositivo."
+        }
+      ]
+    },
+    {
+      "id": "en.work.demanding",
+      "level": "B2",
+      "en": "demanding",
+      "ipa": "/dɪˈmændɪŋ/",
+      "pos": "aggettivo",
+      "it": "impegnativo",
+      "examples": [
+        {
+          "en": "It's a demanding job.",
+          "it": "È un lavoro impegnativo."
+        }
+      ]
+    },
+    {
+      "id": "en.work.rewarding",
+      "level": "B2",
+      "en": "rewarding",
+      "ipa": "/rɪˈwɔrdɪŋ/",
+      "pos": "aggettivo",
+      "it": "gratificante",
+      "examples": [
+        {
+          "en": "Teaching is very rewarding.",
+          "it": "Insegnare è molto gratificante."
+        }
+      ]
+    },
+    {
+      "id": "en.work.delegate",
+      "level": "B2",
+      "en": "delegate",
+      "ipa": "/ˈdɛləˌgeɪt/",
+      "pos": "verbo",
+      "it": "delegare",
+      "examples": [
+        {
+          "en": "Learn to delegate.",
+          "it": "Impara a delegare."
+        }
+      ]
+    },
+    {
+      "id": "en.work.outsource",
+      "level": "B2",
+      "en": "outsource",
+      "ipa": "/ˈaʊtˌsɔrs/",
+      "pos": "verbo",
+      "it": "esternalizzare",
+      "examples": [
+        {
+          "en": "They outsourced customer support.",
+          "it": "Hanno esternalizzato l'assistenza clienti."
+        }
+      ]
+    },
+    {
+      "id": "en.work.implement",
+      "level": "B2",
+      "en": "implement",
+      "ipa": "/ˈɪmpləˌmɛnt/",
+      "pos": "verbo",
+      "it": "attuare",
+      "examples": [
+        {
+          "en": "We'll implement the plan.",
+          "it": "Attueremo il piano."
+        }
+      ]
+    },
+    {
+      "id": "en.work.postpone",
+      "level": "B2",
+      "en": "postpone",
+      "ipa": "/poʊstˈpoʊn/",
+      "pos": "verbo",
+      "it": "rimandare",
+      "examples": [
+        {
+          "en": "The meeting was postponed.",
+          "it": "La riunione è stata rimandata."
+        }
+      ]
+    },
+    {
+      "id": "en.work.follow-up",
+      "level": "B2",
+      "en": "follow up",
+      "ipa": "/ˌfɑloʊ ˈʌp/",
+      "pos": "verbo",
+      "it": "dare seguito, ricontattare",
+      "examples": [
+        {
+          "en": "I'll follow up next week.",
+          "it": "Ti ricontatto la settimana prossima."
+        }
+      ]
+    },
+    {
+      "id": "en.work.meet-a-deadline",
+      "level": "B2",
+      "en": "meet a deadline",
+      "ipa": "/ˌmit ə ˈdɛdˌlaɪn/",
+      "pos": "espressione",
+      "it": "rispettare una scadenza",
+      "examples": [
+        {
+          "en": "We must meet the deadline.",
+          "it": "Dobbiamo rispettare la scadenza."
+        }
+      ]
+    },
+    {
+      "id": "en.work.take-on",
+      "level": "B2",
+      "en": "take on",
+      "ipa": "/ˌteɪk ˈɑn/",
+      "pos": "verbo",
+      "it": "assumersi (un incarico)",
+      "examples": [
+        {
+          "en": "I can't take on more work.",
+          "it": "Non posso prendermi altro lavoro."
+        }
+      ]
+    },
+    {
+      "id": "en.work.keep-me-posted",
+      "level": "B2",
+      "en": "keep me posted",
+      "ipa": "/ˌkip mi ˈpoʊstəd/",
+      "pos": "espressione",
+      "it": "tienimi aggiornato",
+      "examples": [
+        {
+          "en": "Keep me posted on this.",
+          "it": "Tienimi aggiornato su questo."
+        }
+      ]
+    },
+    {
+      "id": "en.work.out-of-office",
+      "level": "B2",
+      "en": "out of office",
+      "ipa": "/ˌaʊt əv ˈɔfəs/",
+      "pos": "espressione",
+      "it": "fuori ufficio",
+      "examples": [
+        {
+          "en": "I'm out of the office until Monday.",
+          "it": "Sono fuori ufficio fino a lunedì."
+        }
+      ]
+    },
+    {
+      "id": "en.work.by-the-end-of-the-day",
+      "level": "B2",
+      "en": "by the end of the day",
+      "ipa": "/baɪ ði ˌɛnd əv ðə ˈdeɪ/",
+      "pos": "espressione",
+      "it": "entro fine giornata",
+      "examples": [
+        {
+          "en": "I need it by the end of the day.",
+          "it": "Mi serve entro stasera."
+        }
+      ]
+    }
+  ]
+}

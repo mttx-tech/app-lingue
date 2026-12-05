@@ -1,0 +1,200 @@
+{
+  "id": "en.a1.possessives",
+  "level": "A1",
+  "title": "Possessivi e 's",
+  "rule": "Gli aggettivi possessivi sono *my*, *your*, *his*, *her*, *its*, *our*, *their*. Non vogliono l'articolo e non cambiano tra singolare e plurale: *my book*, *my books* («il mio libro, i miei libri»).\n\n*His* e *her* dipendono da chi possiede, non dalla cosa posseduta: *Marco and his sister* (Marco e sua sorella), *Anna and her brother* (Anna e suo fratello).\n\nPer dire di chi è una cosa si aggiunge *'s* al nome della persona: *Paolo's car* (la macchina di Paolo). Con i plurali in -s basta l'apostrofo: *my parents' house*.",
+  "table": {
+    "headers": [
+      "Pronome",
+      "Possessivo",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "I",
+        "my",
+        "my phone"
+      ],
+      [
+        "you",
+        "your",
+        "your bag"
+      ],
+      [
+        "he",
+        "his",
+        "his car"
+      ],
+      [
+        "she",
+        "her",
+        "her car"
+      ],
+      [
+        "it",
+        "its",
+        "its name"
+      ],
+      [
+        "we",
+        "our",
+        "our house"
+      ],
+      [
+        "they",
+        "their",
+        "their kids"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "This is my sister and her husband.",
+      "it": "Questa è mia sorella con suo marito."
+    },
+    {
+      "en": "Their apartment is very big.",
+      "it": "Il loro appartamento è molto grande."
+    },
+    {
+      "en": "Is this Laura's bag?",
+      "it": "È la borsa di Laura?"
+    },
+    {
+      "en": "What's your name?",
+      "it": "Come ti chiami?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "The my car is red.",
+      "right": "My car is red.",
+      "why": "Con i possessivi non si usa l'articolo."
+    },
+    {
+      "wrong": "Marco loves her wife.",
+      "right": "Marco loves his wife.",
+      "why": "Si sceglie in base a chi possiede: Marco, quindi his."
+    },
+    {
+      "wrong": "The car of my father is new.",
+      "right": "My father's car is new.",
+      "why": "Per le persone si usa 's."
+    },
+    {
+      "wrong": "Their late again.",
+      "right": "They're late again.",
+      "why": "Their è il possessivo; they're è they are. Si pronunciano allo stesso modo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a1.possessives.ex01",
+      "type": "fill",
+      "prompt": "Anna lives with ___ parents.",
+      "answers": [
+        "her"
+      ]
+    },
+    {
+      "id": "en.a1.possessives.ex02",
+      "type": "fill",
+      "prompt": "We love ___ new house.",
+      "answers": [
+        "our"
+      ]
+    },
+    {
+      "id": "en.a1.possessives.ex03",
+      "type": "choice",
+      "prompt": "Luca and ___ brother are students.",
+      "options": [
+        "his",
+        "her",
+        "its"
+      ],
+      "answer": "his"
+    },
+    {
+      "id": "en.a1.possessives.ex04",
+      "type": "choice",
+      "prompt": "Sara calls ___ father every day.",
+      "options": [
+        "her",
+        "his",
+        "their"
+      ],
+      "answer": "her"
+    },
+    {
+      "id": "en.a1.possessives.ex05",
+      "type": "fill",
+      "prompt": "This is ___ (Paolo) car.",
+      "answers": [
+        "Paolo's"
+      ]
+    },
+    {
+      "id": "en.a1.possessives.ex06",
+      "type": "transform",
+      "prompt": "Usa 's: the bag of Giulia.",
+      "answers": [
+        "Giulia's bag"
+      ]
+    },
+    {
+      "id": "en.a1.possessives.ex07",
+      "type": "fix",
+      "prompt": "The my phone is old.",
+      "answers": [
+        "My phone is old."
+      ]
+    },
+    {
+      "id": "en.a1.possessives.ex08",
+      "type": "fix",
+      "prompt": "Is this you book?",
+      "answers": [
+        "Is this your book?"
+      ]
+    },
+    {
+      "id": "en.a1.possessives.ex09",
+      "type": "order",
+      "prompt": "Qual è il tuo numero di telefono?",
+      "answers": [
+        "What is your phone number?"
+      ]
+    },
+    {
+      "id": "en.a1.possessives.ex10",
+      "type": "translate",
+      "prompt": "La loro figlia è medico.",
+      "answers": [
+        "Their daughter is a doctor."
+      ]
+    },
+    {
+      "id": "en.a1.possessives.ex11",
+      "type": "translate",
+      "prompt": "Questa è la macchina di mio padre.",
+      "answers": [
+        "This is my father's car.",
+        "This is my dad's car."
+      ]
+    },
+    {
+      "id": "en.a1.possessives.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico cerca le chiavi e tu le hai in mano. Gli chiedi se sono sue.",
+      "options": [
+        "Are these your keys?",
+        "Are these you keys?",
+        "Are these yours keys?",
+        "Are these the your keys?"
+      ],
+      "answer": "Are these your keys?"
+    }
+  ]
+}

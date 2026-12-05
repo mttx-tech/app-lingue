@@ -1,0 +1,188 @@
+{
+  "id": "en.b1.perfect-vs-past",
+  "level": "B1",
+  "title": "Present perfect o past simple?",
+  "rule": "Il *past simple* si usa quando l'azione è legata a un momento passato finito, detto o sottinteso: *yesterday*, *last year*, *in 2019*, *when I was a child*, *two days ago*. Il *present perfect* si usa quando il momento non conta o il periodo non è finito: *ever*, *never*, *so far*, *this week*, *today*, *recently*.\n\nIn italiano usiamo il passato prossimo in tutti e due i casi, per questo l'errore è frequente. «Ieri ho visto Marco» è *I saw Marco yesterday*, non *I have seen*. «Ho visto quel film tre volte», senza dire quando, è *I've seen that movie three times*.\n\nSpesso una conversazione comincia con il *present perfect* (domanda generale) e continua con il *past simple* (i dettagli): *Have you ever been to Spain? Yes, I went there in 2022.* Nota: nell'americano parlato il *past simple* con *just*, *already* e *yet* è frequente (*Did you eat yet?*), ma nello scritto è meglio il *present perfect*.",
+  "table": {
+    "headers": [
+      "Aspetto",
+      "Present perfect",
+      "Past simple"
+    ],
+    "rows": [
+      [
+        "momento",
+        "non detto o non importante",
+        "detto o chiaro"
+      ],
+      [
+        "periodo",
+        "non finito (today, this year)",
+        "finito (yesterday, last year)"
+      ],
+      [
+        "parole tipiche",
+        "ever, never, just, already, yet, so far",
+        "ago, last..., in 2019, when..."
+      ],
+      [
+        "esempio",
+        "I've lost my phone.",
+        "I lost my phone last night."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I've visited Rome many times.",
+      "it": "Ho visitato Roma molte volte."
+    },
+    {
+      "en": "I visited Rome in 2018.",
+      "it": "Ho visitato Roma nel 2018."
+    },
+    {
+      "en": "Have you seen Anna today?",
+      "it": "Hai visto Anna oggi?"
+    },
+    {
+      "en": "We moved here three years ago.",
+      "it": "Ci siamo trasferiti qui tre anni fa."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I have seen him yesterday.",
+      "right": "I saw him yesterday.",
+      "why": "Con yesterday (momento finito) si usa il past simple."
+    },
+    {
+      "wrong": "I have bought this car in 2020.",
+      "right": "I bought this car in 2020.",
+      "why": "Con una data passata si usa il past simple."
+    },
+    {
+      "wrong": "When have you arrived?",
+      "right": "When did you arrive?",
+      "why": "When chiede un momento preciso: past simple."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b1.perfect-vs-past.ex01",
+      "type": "choice",
+      "prompt": "I ___ Tom last Friday.",
+      "options": [
+        "saw",
+        "have seen",
+        "have saw"
+      ],
+      "answer": "saw"
+    },
+    {
+      "id": "en.b1.perfect-vs-past.ex02",
+      "type": "choice",
+      "prompt": "Quale frase è corretta?",
+      "options": [
+        "Have you ever met a famous person?",
+        "Did you ever met a famous person?",
+        "Have you ever meet a famous person?"
+      ],
+      "answer": "Have you ever met a famous person?"
+    },
+    {
+      "id": "en.b1.perfect-vs-past.ex03",
+      "type": "choice",
+      "prompt": "We ___ to Greece two years ago.",
+      "options": [
+        "went",
+        "have gone",
+        "have been"
+      ],
+      "answer": "went"
+    },
+    {
+      "id": "en.b1.perfect-vs-past.ex04",
+      "type": "fill",
+      "prompt": "I ___ (lose) my keys. I can't find them anywhere.",
+      "answers": [
+        "have lost",
+        "lost"
+      ]
+    },
+    {
+      "id": "en.b1.perfect-vs-past.ex05",
+      "type": "fill",
+      "prompt": "Shakespeare ___ (write) Hamlet.",
+      "answers": [
+        "wrote"
+      ]
+    },
+    {
+      "id": "en.b1.perfect-vs-past.ex06",
+      "type": "fix",
+      "prompt": "I have finished school in 2010.",
+      "answers": [
+        "I finished school in 2010."
+      ]
+    },
+    {
+      "id": "en.b1.perfect-vs-past.ex07",
+      "type": "fix",
+      "prompt": "When have you started your new job?",
+      "answers": [
+        "When did you start your new job?"
+      ]
+    },
+    {
+      "id": "en.b1.perfect-vs-past.ex08",
+      "type": "fix",
+      "prompt": "I have met him two days ago.",
+      "answers": [
+        "I met him two days ago."
+      ]
+    },
+    {
+      "id": "en.b1.perfect-vs-past.ex09",
+      "type": "transform",
+      "prompt": "Aggiungi «last week» e cambia il tempo: I have called her.",
+      "answers": [
+        "I called her last week.",
+        "Last week I called her."
+      ]
+    },
+    {
+      "id": "en.b1.perfect-vs-past.ex10",
+      "type": "translate",
+      "prompt": "Ho letto quel libro due volte.",
+      "answers": [
+        "I've read that book twice.",
+        "I've read that book two times."
+      ]
+    },
+    {
+      "id": "en.b1.perfect-vs-past.ex11",
+      "type": "translate",
+      "prompt": "Ieri sera siamo andati al cinema.",
+      "answers": [
+        "We went to the movies last night.",
+        "Last night we went to the movies.",
+        "We went to the cinema last night.",
+        "Last night we went to the cinema."
+      ]
+    },
+    {
+      "id": "en.b1.perfect-vs-past.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico ti chiede se sei mai stato a Londra. Ci sei stato nel 2019.",
+      "options": [
+        "Yes, I went there in 2019.",
+        "Yes, I have been there in 2019.",
+        "Yes, I have gone there in 2019.",
+        "Yes, I go there in 2019."
+      ],
+      "answer": "Yes, I went there in 2019."
+    }
+  ]
+}

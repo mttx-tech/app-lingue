@@ -1,0 +1,1912 @@
+{
+  "topic": "city",
+  "words": [
+    {
+      "id": "en.city.street",
+      "level": "A1",
+      "en": "street",
+      "ipa": "/strit/",
+      "pos": "sostantivo",
+      "it": "strada, via",
+      "examples": [
+        {
+          "en": "I live on this street.",
+          "it": "Abito in questa via."
+        }
+      ]
+    },
+    {
+      "id": "en.city.town",
+      "level": "A1",
+      "en": "town",
+      "ipa": "/taʊn/",
+      "pos": "sostantivo",
+      "it": "cittadina",
+      "examples": [
+        {
+          "en": "It's a small town.",
+          "it": "È una piccola cittadina."
+        }
+      ]
+    },
+    {
+      "id": "en.city.park",
+      "level": "A1",
+      "en": "park",
+      "ipa": "/pɑrk/",
+      "pos": "sostantivo",
+      "it": "parco",
+      "examples": [
+        {
+          "en": "The children play in the park.",
+          "it": "I bambini giocano al parco."
+        }
+      ]
+    },
+    {
+      "id": "en.city.school",
+      "level": "A1",
+      "en": "school",
+      "ipa": "/skul/",
+      "pos": "sostantivo",
+      "it": "scuola",
+      "examples": [
+        {
+          "en": "The school is next to the church.",
+          "it": "La scuola è accanto alla chiesa."
+        }
+      ]
+    },
+    {
+      "id": "en.city.bank",
+      "level": "A1",
+      "en": "bank",
+      "ipa": "/bæŋk/",
+      "pos": "sostantivo",
+      "it": "banca",
+      "examples": [
+        {
+          "en": "Is there a bank near here?",
+          "it": "C'è una banca qui vicino?"
+        }
+      ]
+    },
+    {
+      "id": "en.city.store",
+      "level": "A1",
+      "en": "store",
+      "ipa": "/stɔr/",
+      "pos": "sostantivo",
+      "it": "negozio",
+      "examples": [
+        {
+          "en": "The store opens at ten.",
+          "it": "Il negozio apre alle dieci."
+        }
+      ],
+      "notes": "In britannico: shop."
+    },
+    {
+      "id": "en.city.supermarket",
+      "level": "A1",
+      "en": "supermarket",
+      "ipa": "/ˈsupərˌmɑrkət/",
+      "pos": "sostantivo",
+      "it": "supermercato",
+      "examples": [
+        {
+          "en": "I'm going to the supermarket.",
+          "it": "Vado al supermercato."
+        }
+      ]
+    },
+    {
+      "id": "en.city.post-office",
+      "level": "A1",
+      "en": "post office",
+      "ipa": "/ˈpoʊst ˌɔfɪs/",
+      "pos": "sostantivo",
+      "it": "ufficio postale",
+      "examples": [
+        {
+          "en": "Where's the post office?",
+          "it": "Dov'è la posta?"
+        }
+      ]
+    },
+    {
+      "id": "en.city.hospital",
+      "level": "A1",
+      "en": "hospital",
+      "ipa": "/ˈhɑˌspɪtəl/",
+      "pos": "sostantivo",
+      "it": "ospedale",
+      "examples": [
+        {
+          "en": "The hospital is downtown.",
+          "it": "L'ospedale è in centro."
+        }
+      ]
+    },
+    {
+      "id": "en.city.pharmacy",
+      "level": "A1",
+      "en": "pharmacy",
+      "ipa": "/ˈfɑrməsi/",
+      "pos": "sostantivo",
+      "it": "farmacia",
+      "examples": [
+        {
+          "en": "I need to go to the pharmacy.",
+          "it": "Devo andare in farmacia."
+        }
+      ],
+      "notes": "In americano anche drugstore."
+    },
+    {
+      "id": "en.city.church",
+      "level": "A1",
+      "en": "church",
+      "ipa": "/tʃɜrtʃ/",
+      "pos": "sostantivo",
+      "it": "chiesa",
+      "examples": [
+        {
+          "en": "The church is very old.",
+          "it": "La chiesa è molto antica."
+        }
+      ]
+    },
+    {
+      "id": "en.city.museum",
+      "level": "A1",
+      "en": "museum",
+      "ipa": "/mjuˈziəm/",
+      "pos": "sostantivo",
+      "it": "museo",
+      "examples": [
+        {
+          "en": "The museum is closed on Mondays.",
+          "it": "Il museo è chiuso il lunedì."
+        }
+      ]
+    },
+    {
+      "id": "en.city.library",
+      "level": "A1",
+      "en": "library",
+      "ipa": "/ˈlaɪˌbrɛri/",
+      "pos": "sostantivo",
+      "it": "biblioteca",
+      "examples": [
+        {
+          "en": "I study at the library.",
+          "it": "Studio in biblioteca."
+        }
+      ],
+      "notes": "La libreria (negozio) è bookstore."
+    },
+    {
+      "id": "en.city.cinema",
+      "level": "A1",
+      "en": "cinema",
+      "ipa": "/ˈsɪnəmə/",
+      "pos": "sostantivo",
+      "it": "cinema",
+      "examples": [
+        {
+          "en": "The cinema is across the street.",
+          "it": "Il cinema è di fronte."
+        }
+      ],
+      "notes": "In americano più comune: movie theater."
+    },
+    {
+      "id": "en.city.caf",
+      "level": "A1",
+      "en": "café",
+      "ipa": "/kæˈfeɪ/",
+      "pos": "sostantivo",
+      "it": "caffè (locale)",
+      "examples": [
+        {
+          "en": "Let's meet at the café.",
+          "it": "Troviamoci al caffè."
+        }
+      ]
+    },
+    {
+      "id": "en.city.bar",
+      "level": "A1",
+      "en": "bar",
+      "ipa": "/bɑr/",
+      "pos": "sostantivo",
+      "it": "bar (serale)",
+      "examples": [
+        {
+          "en": "We went to a bar after work.",
+          "it": "Siamo andati in un bar dopo il lavoro."
+        }
+      ]
+    },
+    {
+      "id": "en.city.market",
+      "level": "A1",
+      "en": "market",
+      "ipa": "/ˈmɑrkət/",
+      "pos": "sostantivo",
+      "it": "mercato",
+      "examples": [
+        {
+          "en": "The market is open on Saturdays.",
+          "it": "Il mercato è aperto il sabato."
+        }
+      ]
+    },
+    {
+      "id": "en.city.square",
+      "level": "A1",
+      "en": "square",
+      "ipa": "/skwɛr/",
+      "pos": "sostantivo",
+      "it": "piazza",
+      "examples": [
+        {
+          "en": "Meet me in the main square.",
+          "it": "Troviamoci nella piazza principale."
+        }
+      ]
+    },
+    {
+      "id": "en.city.bridge",
+      "level": "A1",
+      "en": "bridge",
+      "ipa": "/brɪdʒ/",
+      "pos": "sostantivo",
+      "it": "ponte",
+      "examples": [
+        {
+          "en": "Cross the bridge.",
+          "it": "Attraversa il ponte."
+        }
+      ]
+    },
+    {
+      "id": "en.city.corner",
+      "level": "A1",
+      "en": "corner",
+      "ipa": "/ˈkɔrnər/",
+      "pos": "sostantivo",
+      "it": "angolo",
+      "examples": [
+        {
+          "en": "The bakery is on the corner.",
+          "it": "La panetteria è all'angolo."
+        }
+      ]
+    },
+    {
+      "id": "en.city.left",
+      "level": "A1",
+      "en": "left",
+      "ipa": "/lɛft/",
+      "pos": "espressione",
+      "it": "sinistra",
+      "examples": [
+        {
+          "en": "Turn left here.",
+          "it": "Gira a sinistra qui."
+        }
+      ]
+    },
+    {
+      "id": "en.city.right",
+      "level": "A1",
+      "en": "right",
+      "ipa": "/raɪt/",
+      "pos": "espressione",
+      "it": "destra; giusto",
+      "examples": [
+        {
+          "en": "The bank is on the right.",
+          "it": "La banca è sulla destra."
+        }
+      ]
+    },
+    {
+      "id": "en.city.here",
+      "level": "A1",
+      "en": "here",
+      "ipa": "/hɪr/",
+      "pos": "espressione",
+      "it": "qui",
+      "examples": [
+        {
+          "en": "We're here.",
+          "it": "Siamo qui."
+        }
+      ]
+    },
+    {
+      "id": "en.city.there",
+      "level": "A1",
+      "en": "there",
+      "ipa": "/ðɛr/",
+      "pos": "espressione",
+      "it": "là, lì",
+      "examples": [
+        {
+          "en": "The station is over there.",
+          "it": "La stazione è laggiù."
+        }
+      ]
+    },
+    {
+      "id": "en.city.near",
+      "level": "A1",
+      "en": "near",
+      "ipa": "/nɪr/",
+      "pos": "espressione",
+      "it": "vicino a",
+      "examples": [
+        {
+          "en": "It's near the park.",
+          "it": "È vicino al parco."
+        }
+      ]
+    },
+    {
+      "id": "en.city.next-to",
+      "level": "A1",
+      "en": "next to",
+      "ipa": "/ˈnɛkst tə/",
+      "pos": "espressione",
+      "it": "accanto a",
+      "examples": [
+        {
+          "en": "The café is next to the bank.",
+          "it": "Il caffè è accanto alla banca."
+        }
+      ]
+    },
+    {
+      "id": "en.city.behind",
+      "level": "A1",
+      "en": "behind",
+      "ipa": "/bɪˈhaɪnd/",
+      "pos": "espressione",
+      "it": "dietro",
+      "examples": [
+        {
+          "en": "The parking lot is behind the hotel.",
+          "it": "Il parcheggio è dietro l'albergo."
+        }
+      ]
+    },
+    {
+      "id": "en.city.between",
+      "level": "A1",
+      "en": "between",
+      "ipa": "/bɪˈtwin/",
+      "pos": "espressione",
+      "it": "tra (due cose)",
+      "examples": [
+        {
+          "en": "It's between the bank and the school.",
+          "it": "È tra la banca e la scuola."
+        }
+      ]
+    },
+    {
+      "id": "en.city.opposite",
+      "level": "A1",
+      "en": "opposite",
+      "ipa": "/ˈɑpəzət/",
+      "pos": "espressione",
+      "it": "di fronte a",
+      "examples": [
+        {
+          "en": "The museum is opposite the church.",
+          "it": "Il museo è di fronte alla chiesa."
+        }
+      ],
+      "notes": "In americano è più comune across from."
+    },
+    {
+      "id": "en.city.turn",
+      "level": "A1",
+      "en": "turn",
+      "ipa": "/tɜrn/",
+      "pos": "verbo",
+      "it": "girare",
+      "examples": [
+        {
+          "en": "Turn right at the lights.",
+          "it": "Gira a destra al semaforo."
+        }
+      ]
+    },
+    {
+      "id": "en.city.cross",
+      "level": "A1",
+      "en": "cross",
+      "ipa": "/krɔs/",
+      "pos": "verbo",
+      "it": "attraversare",
+      "examples": [
+        {
+          "en": "Cross the street here.",
+          "it": "Attraversa qui."
+        }
+      ]
+    },
+    {
+      "id": "en.city.find",
+      "level": "A1",
+      "en": "find",
+      "ipa": "/faɪnd/",
+      "pos": "verbo",
+      "it": "trovare",
+      "examples": [
+        {
+          "en": "I can't find the station.",
+          "it": "Non trovo la stazione."
+        }
+      ],
+      "notes": "Irregolare: find, found, found."
+    },
+    {
+      "id": "en.city.help",
+      "level": "A1",
+      "en": "help",
+      "ipa": "/hɛlp/",
+      "pos": "verbo",
+      "it": "aiutare",
+      "examples": [
+        {
+          "en": "Can you help me, please?",
+          "it": "Mi può aiutare, per favore?"
+        }
+      ]
+    },
+    {
+      "id": "en.city.neighborhood",
+      "level": "A2",
+      "en": "neighborhood",
+      "ipa": "/ˈneɪbərˌhʊd/",
+      "pos": "sostantivo",
+      "it": "quartiere",
+      "examples": [
+        {
+          "en": "This is a nice neighborhood.",
+          "it": "È un bel quartiere."
+        }
+      ]
+    },
+    {
+      "id": "en.city.downtown",
+      "level": "A2",
+      "en": "downtown",
+      "ipa": "/ˌdaʊnˈtaʊn/",
+      "pos": "sostantivo",
+      "it": "centro città",
+      "examples": [
+        {
+          "en": "I work downtown.",
+          "it": "Lavoro in centro."
+        }
+      ],
+      "notes": "In britannico: city centre."
+    },
+    {
+      "id": "en.city.block",
+      "level": "A2",
+      "en": "block",
+      "ipa": "/blɑk/",
+      "pos": "sostantivo",
+      "it": "isolato",
+      "examples": [
+        {
+          "en": "Walk two blocks.",
+          "it": "Cammini per due isolati."
+        }
+      ]
+    },
+    {
+      "id": "en.city.avenue",
+      "level": "A2",
+      "en": "avenue",
+      "ipa": "/ˈævəˌnu/",
+      "pos": "sostantivo",
+      "it": "viale",
+      "examples": [
+        {
+          "en": "The hotel is on Fifth Avenue.",
+          "it": "L'albergo è sulla Quinta Strada."
+        }
+      ]
+    },
+    {
+      "id": "en.city.sidewalk",
+      "level": "A2",
+      "en": "sidewalk",
+      "ipa": "/ˈsaɪdˌwɔk/",
+      "pos": "sostantivo",
+      "it": "marciapiede",
+      "examples": [
+        {
+          "en": "Walk on the sidewalk.",
+          "it": "Cammina sul marciapiede."
+        }
+      ],
+      "notes": "In britannico: pavement."
+    },
+    {
+      "id": "en.city.crosswalk",
+      "level": "A2",
+      "en": "crosswalk",
+      "ipa": "/ˈkrɔsˌwɔk/",
+      "pos": "sostantivo",
+      "it": "strisce pedonali",
+      "examples": [
+        {
+          "en": "Use the crosswalk.",
+          "it": "Usa le strisce."
+        }
+      ]
+    },
+    {
+      "id": "en.city.traffic-light",
+      "level": "A2",
+      "en": "traffic light",
+      "ipa": "/ˈtræfɪk laɪt/",
+      "pos": "sostantivo",
+      "it": "semaforo",
+      "examples": [
+        {
+          "en": "Turn left at the traffic light.",
+          "it": "Gira a sinistra al semaforo."
+        }
+      ]
+    },
+    {
+      "id": "en.city.intersection",
+      "level": "A2",
+      "en": "intersection",
+      "ipa": "/ˌɪntərˈsɛkʃən/",
+      "pos": "sostantivo",
+      "it": "incrocio",
+      "examples": [
+        {
+          "en": "There's an accident at the intersection.",
+          "it": "C'è un incidente all'incrocio."
+        }
+      ]
+    },
+    {
+      "id": "en.city.roundabout",
+      "level": "A2",
+      "en": "roundabout",
+      "ipa": "/ˈraʊndəˌbaʊt/",
+      "pos": "sostantivo",
+      "it": "rotonda",
+      "examples": [
+        {
+          "en": "Take the second exit at the roundabout.",
+          "it": "Prendi la seconda uscita della rotonda."
+        }
+      ]
+    },
+    {
+      "id": "en.city.parking-lot",
+      "level": "A2",
+      "en": "parking lot",
+      "ipa": "/ˈpɑrkɪŋ lɑt/",
+      "pos": "sostantivo",
+      "it": "parcheggio",
+      "examples": [
+        {
+          "en": "The parking lot is full.",
+          "it": "Il parcheggio è pieno."
+        }
+      ],
+      "notes": "In britannico: car park."
+    },
+    {
+      "id": "en.city.bus-stop",
+      "level": "A2",
+      "en": "bus stop",
+      "ipa": "/ˈbʌs stɑp/",
+      "pos": "sostantivo",
+      "it": "fermata dell'autobus",
+      "examples": [
+        {
+          "en": "Where's the nearest bus stop?",
+          "it": "Dov'è la fermata più vicina?"
+        }
+      ]
+    },
+    {
+      "id": "en.city.police-station",
+      "level": "A2",
+      "en": "police station",
+      "ipa": "/pəˈlis ˌsteɪʃən/",
+      "pos": "sostantivo",
+      "it": "commissariato",
+      "examples": [
+        {
+          "en": "Report it at the police station.",
+          "it": "Denuncialo al commissariato."
+        }
+      ]
+    },
+    {
+      "id": "en.city.fire-station",
+      "level": "A2",
+      "en": "fire station",
+      "ipa": "/ˈfaɪər ˌsteɪʃən/",
+      "pos": "sostantivo",
+      "it": "caserma dei pompieri",
+      "examples": [
+        {
+          "en": "The fire station is nearby.",
+          "it": "La caserma è vicina."
+        }
+      ]
+    },
+    {
+      "id": "en.city.city-hall",
+      "level": "A2",
+      "en": "city hall",
+      "ipa": "/ˌsɪti ˈhɔl/",
+      "pos": "sostantivo",
+      "it": "municipio",
+      "examples": [
+        {
+          "en": "The wedding is at city hall.",
+          "it": "Il matrimonio è in municipio."
+        }
+      ]
+    },
+    {
+      "id": "en.city.office-building",
+      "level": "A2",
+      "en": "office building",
+      "ipa": "/ˈɔfɪs ˌbɪldɪŋ/",
+      "pos": "sostantivo",
+      "it": "palazzo di uffici",
+      "examples": [
+        {
+          "en": "That tall office building is new.",
+          "it": "Quel palazzo di uffici è nuovo."
+        }
+      ]
+    },
+    {
+      "id": "en.city.factory",
+      "level": "A2",
+      "en": "factory",
+      "ipa": "/ˈfæktəri/",
+      "pos": "sostantivo",
+      "it": "fabbrica",
+      "examples": [
+        {
+          "en": "The factory closed last year.",
+          "it": "La fabbrica ha chiuso l'anno scorso."
+        }
+      ]
+    },
+    {
+      "id": "en.city.bakery",
+      "level": "A2",
+      "en": "bakery",
+      "ipa": "/ˈbeɪkəri/",
+      "pos": "sostantivo",
+      "it": "panetteria",
+      "examples": [
+        {
+          "en": "The bakery smells great.",
+          "it": "La panetteria ha un buon profumo."
+        }
+      ]
+    },
+    {
+      "id": "en.city.butcher-shop",
+      "level": "A2",
+      "en": "butcher shop",
+      "ipa": "/ˈbʊtʃər ʃɑp/",
+      "pos": "sostantivo",
+      "it": "macelleria",
+      "examples": [
+        {
+          "en": "I bought meat at the butcher shop.",
+          "it": "Ho comprato la carne dal macellaio."
+        }
+      ]
+    },
+    {
+      "id": "en.city.bookstore",
+      "level": "A2",
+      "en": "bookstore",
+      "ipa": "/ˈbʊkˌstɔr/",
+      "pos": "sostantivo",
+      "it": "libreria",
+      "examples": [
+        {
+          "en": "This bookstore sells English books.",
+          "it": "Questa libreria vende libri in inglese."
+        }
+      ]
+    },
+    {
+      "id": "en.city.mall",
+      "level": "A2",
+      "en": "mall",
+      "ipa": "/mɔl/",
+      "pos": "sostantivo",
+      "it": "centro commerciale",
+      "examples": [
+        {
+          "en": "We went to the mall.",
+          "it": "Siamo andati al centro commerciale."
+        }
+      ]
+    },
+    {
+      "id": "en.city.gym",
+      "level": "A2",
+      "en": "gym",
+      "ipa": "/dʒɪm/",
+      "pos": "sostantivo",
+      "it": "palestra",
+      "examples": [
+        {
+          "en": "The gym is open late.",
+          "it": "La palestra chiude tardi."
+        }
+      ]
+    },
+    {
+      "id": "en.city.stadium",
+      "level": "A2",
+      "en": "stadium",
+      "ipa": "/ˈsteɪdiəm/",
+      "pos": "sostantivo",
+      "it": "stadio",
+      "examples": [
+        {
+          "en": "The stadium is huge.",
+          "it": "Lo stadio è enorme."
+        }
+      ]
+    },
+    {
+      "id": "en.city.theater",
+      "level": "A2",
+      "en": "theater",
+      "ipa": "/ˈθiətər/",
+      "pos": "sostantivo",
+      "it": "teatro",
+      "examples": [
+        {
+          "en": "We have tickets for the theater.",
+          "it": "Abbiamo i biglietti per il teatro."
+        }
+      ],
+      "notes": "In britannico: theatre."
+    },
+    {
+      "id": "en.city.swimming-pool",
+      "level": "A2",
+      "en": "swimming pool",
+      "ipa": "/ˈswɪmɪŋ pul/",
+      "pos": "sostantivo",
+      "it": "piscina",
+      "examples": [
+        {
+          "en": "There's a public swimming pool.",
+          "it": "C'è una piscina comunale."
+        }
+      ]
+    },
+    {
+      "id": "en.city.zoo",
+      "level": "A2",
+      "en": "zoo",
+      "ipa": "/zu/",
+      "pos": "sostantivo",
+      "it": "zoo",
+      "examples": [
+        {
+          "en": "The kids love the zoo.",
+          "it": "I bambini adorano lo zoo."
+        }
+      ]
+    },
+    {
+      "id": "en.city.playground",
+      "level": "A2",
+      "en": "playground",
+      "ipa": "/ˈpleɪˌgraʊnd/",
+      "pos": "sostantivo",
+      "it": "parco giochi",
+      "examples": [
+        {
+          "en": "The playground is fenced.",
+          "it": "Il parco giochi è recintato."
+        }
+      ]
+    },
+    {
+      "id": "en.city.fountain",
+      "level": "A2",
+      "en": "fountain",
+      "ipa": "/ˈfaʊntən/",
+      "pos": "sostantivo",
+      "it": "fontana",
+      "examples": [
+        {
+          "en": "Meet me by the fountain.",
+          "it": "Aspettami vicino alla fontana."
+        }
+      ]
+    },
+    {
+      "id": "en.city.statue",
+      "level": "A2",
+      "en": "statue",
+      "ipa": "/ˈstætʃu/",
+      "pos": "sostantivo",
+      "it": "statua",
+      "examples": [
+        {
+          "en": "The statue is in the square.",
+          "it": "La statua è in piazza."
+        }
+      ]
+    },
+    {
+      "id": "en.city.castle",
+      "level": "A2",
+      "en": "castle",
+      "ipa": "/ˈkæsəl/",
+      "pos": "sostantivo",
+      "it": "castello",
+      "examples": [
+        {
+          "en": "We visited the old castle.",
+          "it": "Abbiamo visitato il vecchio castello."
+        }
+      ],
+      "notes": "La t è muta."
+    },
+    {
+      "id": "en.city.tower",
+      "level": "A2",
+      "en": "tower",
+      "ipa": "/ˈtaʊər/",
+      "pos": "sostantivo",
+      "it": "torre",
+      "examples": [
+        {
+          "en": "Climb the tower for the view.",
+          "it": "Sali sulla torre per la vista."
+        }
+      ]
+    },
+    {
+      "id": "en.city.river",
+      "level": "A2",
+      "en": "river",
+      "ipa": "/ˈrɪvər/",
+      "pos": "sostantivo",
+      "it": "fiume",
+      "examples": [
+        {
+          "en": "The river runs through the city.",
+          "it": "Il fiume attraversa la città."
+        }
+      ]
+    },
+    {
+      "id": "en.city.harbor",
+      "level": "A2",
+      "en": "harbor",
+      "ipa": "/ˈhɑrbər/",
+      "pos": "sostantivo",
+      "it": "porto",
+      "examples": [
+        {
+          "en": "Boats fill the harbor.",
+          "it": "Il porto è pieno di barche."
+        }
+      ],
+      "notes": "In britannico: harbour."
+    },
+    {
+      "id": "en.city.entrance",
+      "level": "A2",
+      "en": "entrance",
+      "ipa": "/ˈɛntrəns/",
+      "pos": "sostantivo",
+      "it": "entrata",
+      "examples": [
+        {
+          "en": "The entrance is on the left.",
+          "it": "L'entrata è a sinistra."
+        }
+      ]
+    },
+    {
+      "id": "en.city.exit",
+      "level": "A2",
+      "en": "exit",
+      "ipa": "/ˈɛgzət/",
+      "pos": "sostantivo",
+      "it": "uscita",
+      "examples": [
+        {
+          "en": "Where's the exit?",
+          "it": "Dov'è l'uscita?"
+        }
+      ]
+    },
+    {
+      "id": "en.city.sign",
+      "level": "A2",
+      "en": "sign",
+      "ipa": "/saɪn/",
+      "pos": "sostantivo",
+      "it": "cartello, segnale",
+      "examples": [
+        {
+          "en": "Follow the signs.",
+          "it": "Segui i cartelli."
+        }
+      ],
+      "notes": "La g è muta."
+    },
+    {
+      "id": "en.city.straight-ahead",
+      "level": "A2",
+      "en": "straight ahead",
+      "ipa": "/ˌstreɪt əˈhɛd/",
+      "pos": "espressione",
+      "it": "sempre dritto",
+      "examples": [
+        {
+          "en": "Go straight ahead.",
+          "it": "Vada sempre dritto."
+        }
+      ]
+    },
+    {
+      "id": "en.city.across-from",
+      "level": "A2",
+      "en": "across from",
+      "ipa": "/əˈkrɔs frəm/",
+      "pos": "espressione",
+      "it": "di fronte a",
+      "examples": [
+        {
+          "en": "The bank is across from the station.",
+          "it": "La banca è di fronte alla stazione."
+        }
+      ]
+    },
+    {
+      "id": "en.city.in-front-of",
+      "level": "A2",
+      "en": "in front of",
+      "ipa": "/ɪn ˈfrʌnt əv/",
+      "pos": "espressione",
+      "it": "davanti a",
+      "examples": [
+        {
+          "en": "Wait in front of the theater.",
+          "it": "Aspetta davanti al teatro."
+        }
+      ]
+    },
+    {
+      "id": "en.city.at-the-end-of",
+      "level": "A2",
+      "en": "at the end of",
+      "ipa": "/æt ði ˈɛnd əv/",
+      "pos": "espressione",
+      "it": "in fondo a",
+      "examples": [
+        {
+          "en": "It's at the end of the street.",
+          "it": "È in fondo alla via."
+        }
+      ]
+    },
+    {
+      "id": "en.city.around-the-corner",
+      "level": "A2",
+      "en": "around the corner",
+      "ipa": "/əˌraʊnd ðə ˈkɔrnər/",
+      "pos": "espressione",
+      "it": "dietro l'angolo",
+      "examples": [
+        {
+          "en": "The pharmacy is just around the corner.",
+          "it": "La farmacia è proprio dietro l'angolo."
+        }
+      ]
+    },
+    {
+      "id": "en.city.north",
+      "level": "A2",
+      "en": "north",
+      "ipa": "/nɔrθ/",
+      "pos": "sostantivo",
+      "it": "nord",
+      "examples": [
+        {
+          "en": "The airport is north of the city.",
+          "it": "L'aeroporto è a nord della città."
+        }
+      ]
+    },
+    {
+      "id": "en.city.south",
+      "level": "A2",
+      "en": "south",
+      "ipa": "/saʊθ/",
+      "pos": "sostantivo",
+      "it": "sud",
+      "examples": [
+        {
+          "en": "We're heading south.",
+          "it": "Andiamo verso sud."
+        }
+      ]
+    },
+    {
+      "id": "en.city.east",
+      "level": "A2",
+      "en": "east",
+      "ipa": "/ist/",
+      "pos": "sostantivo",
+      "it": "est",
+      "examples": [
+        {
+          "en": "The sun rises in the east.",
+          "it": "Il sole sorge a est."
+        }
+      ]
+    },
+    {
+      "id": "en.city.west",
+      "level": "A2",
+      "en": "west",
+      "ipa": "/wɛst/",
+      "pos": "sostantivo",
+      "it": "ovest",
+      "examples": [
+        {
+          "en": "He lives on the west side of town.",
+          "it": "Abita nella zona ovest della città."
+        }
+      ]
+    },
+    {
+      "id": "en.city.excuse-me",
+      "level": "A2",
+      "en": "excuse me",
+      "ipa": "/ɪkˈskjuz mi/",
+      "pos": "espressione",
+      "it": "mi scusi",
+      "examples": [
+        {
+          "en": "Excuse me, where's the station?",
+          "it": "Mi scusi, dov'è la stazione?"
+        }
+      ]
+    },
+    {
+      "id": "en.city.get-lost",
+      "level": "A2",
+      "en": "get lost",
+      "ipa": "/ˌgɛt ˈlɔst/",
+      "pos": "verbo",
+      "it": "perdersi",
+      "examples": [
+        {
+          "en": "I got lost in the old town.",
+          "it": "Mi sono perso nel centro storico."
+        }
+      ]
+    },
+    {
+      "id": "en.city.go-past",
+      "level": "A2",
+      "en": "go past",
+      "ipa": "/ˌgoʊ ˈpæst/",
+      "pos": "verbo",
+      "it": "superare, passare davanti",
+      "examples": [
+        {
+          "en": "Go past the church.",
+          "it": "Superi la chiesa."
+        }
+      ]
+    },
+    {
+      "id": "en.city.follow",
+      "level": "A2",
+      "en": "follow",
+      "ipa": "/ˈfɑloʊ/",
+      "pos": "verbo",
+      "it": "seguire",
+      "examples": [
+        {
+          "en": "Follow this road.",
+          "it": "Segua questa strada."
+        }
+      ]
+    },
+    {
+      "id": "en.city.ask-for-directions",
+      "level": "A2",
+      "en": "ask for directions",
+      "ipa": "/ˌæsk fər dəˈrɛkʃənz/",
+      "pos": "espressione",
+      "it": "chiedere indicazioni",
+      "examples": [
+        {
+          "en": "Let's ask for directions.",
+          "it": "Chiediamo indicazioni."
+        }
+      ]
+    },
+    {
+      "id": "en.city.take-the-first-left",
+      "level": "A2",
+      "en": "take the first left",
+      "ipa": "/ˌteɪk ðə ˌfɜrst ˈlɛft/",
+      "pos": "espressione",
+      "it": "prendere la prima a sinistra",
+      "examples": [
+        {
+          "en": "Take the first left after the bridge.",
+          "it": "Prenda la prima a sinistra dopo il ponte."
+        }
+      ]
+    },
+    {
+      "id": "en.city.district",
+      "level": "B1",
+      "en": "district",
+      "ipa": "/ˈdɪstrɪkt/",
+      "pos": "sostantivo",
+      "it": "distretto, zona",
+      "examples": [
+        {
+          "en": "The financial district is busy.",
+          "it": "Il quartiere finanziario è affollato."
+        }
+      ]
+    },
+    {
+      "id": "en.city.old-town",
+      "level": "B1",
+      "en": "old town",
+      "ipa": "/ˌoʊld ˈtaʊn/",
+      "pos": "sostantivo",
+      "it": "centro storico",
+      "examples": [
+        {
+          "en": "The old town is pedestrian-only.",
+          "it": "Il centro storico è solo pedonale."
+        }
+      ]
+    },
+    {
+      "id": "en.city.pedestrian",
+      "level": "B1",
+      "en": "pedestrian",
+      "ipa": "/pəˈdɛstriən/",
+      "pos": "sostantivo",
+      "it": "pedone",
+      "examples": [
+        {
+          "en": "Watch out for pedestrians.",
+          "it": "Attento ai pedoni."
+        }
+      ]
+    },
+    {
+      "id": "en.city.cyclist",
+      "level": "B1",
+      "en": "cyclist",
+      "ipa": "/ˈsaɪklɪst/",
+      "pos": "sostantivo",
+      "it": "ciclista",
+      "examples": [
+        {
+          "en": "Cyclists use the bike lane.",
+          "it": "I ciclisti usano la pista ciclabile."
+        }
+      ]
+    },
+    {
+      "id": "en.city.bike-lane",
+      "level": "B1",
+      "en": "bike lane",
+      "ipa": "/ˈbaɪk leɪn/",
+      "pos": "sostantivo",
+      "it": "pista ciclabile",
+      "examples": [
+        {
+          "en": "There's a new bike lane.",
+          "it": "C'è una nuova pista ciclabile."
+        }
+      ]
+    },
+    {
+      "id": "en.city.underpass",
+      "level": "B1",
+      "en": "underpass",
+      "ipa": "/ˈʌndərˌpæs/",
+      "pos": "sostantivo",
+      "it": "sottopassaggio",
+      "examples": [
+        {
+          "en": "Use the underpass to cross.",
+          "it": "Usa il sottopasso per attraversare."
+        }
+      ]
+    },
+    {
+      "id": "en.city.overpass",
+      "level": "B1",
+      "en": "overpass",
+      "ipa": "/ˈoʊvərˌpæs/",
+      "pos": "sostantivo",
+      "it": "cavalcavia",
+      "examples": [
+        {
+          "en": "The overpass is closed.",
+          "it": "Il cavalcavia è chiuso."
+        }
+      ]
+    },
+    {
+      "id": "en.city.dead-end",
+      "level": "B1",
+      "en": "dead end",
+      "ipa": "/ˌdɛd ˈɛnd/",
+      "pos": "sostantivo",
+      "it": "vicolo cieco",
+      "examples": [
+        {
+          "en": "This street is a dead end.",
+          "it": "Questa via è senza uscita."
+        }
+      ]
+    },
+    {
+      "id": "en.city.alley",
+      "level": "B1",
+      "en": "alley",
+      "ipa": "/ˈæli/",
+      "pos": "sostantivo",
+      "it": "vicolo",
+      "examples": [
+        {
+          "en": "The restaurant is in a narrow alley.",
+          "it": "Il ristorante è in un vicolo stretto."
+        }
+      ]
+    },
+    {
+      "id": "en.city.lane",
+      "level": "B1",
+      "en": "lane",
+      "ipa": "/leɪn/",
+      "pos": "sostantivo",
+      "it": "corsia; stradina",
+      "examples": [
+        {
+          "en": "Stay in your lane.",
+          "it": "Resta nella tua corsia."
+        }
+      ]
+    },
+    {
+      "id": "en.city.curb",
+      "level": "B1",
+      "en": "curb",
+      "ipa": "/kɜrb/",
+      "pos": "sostantivo",
+      "it": "bordo del marciapiede",
+      "examples": [
+        {
+          "en": "He sat on the curb.",
+          "it": "Si è seduto sul bordo del marciapiede."
+        }
+      ],
+      "notes": "In britannico: kerb."
+    },
+    {
+      "id": "en.city.streetlight",
+      "level": "B1",
+      "en": "streetlight",
+      "ipa": "/ˈstritˌlaɪt/",
+      "pos": "sostantivo",
+      "it": "lampione",
+      "examples": [
+        {
+          "en": "The streetlight is broken.",
+          "it": "Il lampione è rotto."
+        }
+      ]
+    },
+    {
+      "id": "en.city.bench",
+      "level": "B1",
+      "en": "bench",
+      "ipa": "/bɛntʃ/",
+      "pos": "sostantivo",
+      "it": "panchina",
+      "examples": [
+        {
+          "en": "We sat on a bench.",
+          "it": "Ci siamo seduti su una panchina."
+        }
+      ]
+    },
+    {
+      "id": "en.city.monument",
+      "level": "B1",
+      "en": "monument",
+      "ipa": "/ˈmɑnjəmənt/",
+      "pos": "sostantivo",
+      "it": "monumento",
+      "examples": [
+        {
+          "en": "The monument honors the soldiers.",
+          "it": "Il monumento ricorda i soldati."
+        }
+      ]
+    },
+    {
+      "id": "en.city.cathedral",
+      "level": "B1",
+      "en": "cathedral",
+      "ipa": "/kəˈθidrəl/",
+      "pos": "sostantivo",
+      "it": "cattedrale, duomo",
+      "examples": [
+        {
+          "en": "The cathedral took a century to build.",
+          "it": "Per costruire la cattedrale ci è voluto un secolo."
+        }
+      ]
+    },
+    {
+      "id": "en.city.courthouse",
+      "level": "B1",
+      "en": "courthouse",
+      "ipa": "/ˈkɔrtˌhaʊs/",
+      "pos": "sostantivo",
+      "it": "tribunale",
+      "examples": [
+        {
+          "en": "The courthouse is downtown.",
+          "it": "Il tribunale è in centro."
+        }
+      ]
+    },
+    {
+      "id": "en.city.community-center",
+      "level": "B1",
+      "en": "community center",
+      "ipa": "/kəˈmjunəti ˌsɛntər/",
+      "pos": "sostantivo",
+      "it": "centro civico",
+      "examples": [
+        {
+          "en": "Classes are held at the community center.",
+          "it": "I corsi si tengono al centro civico."
+        }
+      ]
+    },
+    {
+      "id": "en.city.public-transportation",
+      "level": "B1",
+      "en": "public transportation",
+      "ipa": "/ˌpʌblɪk ˌtrænspərˈteɪʃən/",
+      "pos": "sostantivo",
+      "it": "trasporto pubblico",
+      "examples": [
+        {
+          "en": "Public transportation is efficient here.",
+          "it": "Qui i mezzi pubblici funzionano bene."
+        }
+      ],
+      "notes": "In britannico: public transport."
+    },
+    {
+      "id": "en.city.residential-area",
+      "level": "B1",
+      "en": "residential area",
+      "ipa": "/ˌrɛzəˈdɛnʃəl ˌɛriə/",
+      "pos": "sostantivo",
+      "it": "zona residenziale",
+      "examples": [
+        {
+          "en": "It's a quiet residential area.",
+          "it": "È una tranquilla zona residenziale."
+        }
+      ]
+    },
+    {
+      "id": "en.city.outskirts",
+      "level": "B1",
+      "en": "outskirts",
+      "ipa": "/ˈaʊtˌskɜrts/",
+      "pos": "sostantivo",
+      "it": "periferia",
+      "examples": [
+        {
+          "en": "The factory is on the outskirts.",
+          "it": "La fabbrica è in periferia."
+        }
+      ]
+    },
+    {
+      "id": "en.city.population",
+      "level": "B1",
+      "en": "population",
+      "ipa": "/ˌpɑpjəˈleɪʃən/",
+      "pos": "sostantivo",
+      "it": "popolazione",
+      "examples": [
+        {
+          "en": "The city has a population of one million.",
+          "it": "La città ha un milione di abitanti."
+        }
+      ]
+    },
+    {
+      "id": "en.city.resident",
+      "level": "B1",
+      "en": "resident",
+      "ipa": "/ˈrɛzədənt/",
+      "pos": "sostantivo",
+      "it": "residente",
+      "examples": [
+        {
+          "en": "Residents complain about noise.",
+          "it": "I residenti si lamentano del rumore."
+        }
+      ]
+    },
+    {
+      "id": "en.city.crowd",
+      "level": "B1",
+      "en": "crowd",
+      "ipa": "/kraʊd/",
+      "pos": "sostantivo",
+      "it": "folla",
+      "examples": [
+        {
+          "en": "A crowd gathered in the square.",
+          "it": "In piazza si è radunata una folla."
+        }
+      ]
+    },
+    {
+      "id": "en.city.pollution",
+      "level": "B1",
+      "en": "pollution",
+      "ipa": "/pəˈluʃən/",
+      "pos": "sostantivo",
+      "it": "inquinamento",
+      "examples": [
+        {
+          "en": "Pollution is a serious problem.",
+          "it": "L'inquinamento è un problema serio."
+        }
+      ]
+    },
+    {
+      "id": "en.city.litter",
+      "level": "B1",
+      "en": "litter",
+      "ipa": "/ˈlɪtər/",
+      "pos": "sostantivo",
+      "it": "rifiuti sparsi",
+      "examples": [
+        {
+          "en": "Don't leave litter in the park.",
+          "it": "Non lasciare rifiuti nel parco."
+        }
+      ]
+    },
+    {
+      "id": "en.city.lively",
+      "level": "B1",
+      "en": "lively",
+      "ipa": "/ˈlaɪvli/",
+      "pos": "aggettivo",
+      "it": "vivace, animato",
+      "examples": [
+        {
+          "en": "The streets are lively at night.",
+          "it": "Le strade sono animate di notte."
+        }
+      ]
+    },
+    {
+      "id": "en.city.busy",
+      "level": "B1",
+      "en": "busy",
+      "ipa": "/ˈbɪzi/",
+      "pos": "aggettivo",
+      "it": "trafficato",
+      "examples": [
+        {
+          "en": "It's a busy road.",
+          "it": "È una strada trafficata."
+        }
+      ]
+    },
+    {
+      "id": "en.city.peaceful",
+      "level": "B1",
+      "en": "peaceful",
+      "ipa": "/ˈpisfəl/",
+      "pos": "aggettivo",
+      "it": "tranquillo",
+      "examples": [
+        {
+          "en": "It's a peaceful village.",
+          "it": "È un paesino tranquillo."
+        }
+      ]
+    },
+    {
+      "id": "en.city.historic",
+      "level": "B1",
+      "en": "historic",
+      "ipa": "/hɪˈstɔrɪk/",
+      "pos": "aggettivo",
+      "it": "storico (importante)",
+      "examples": [
+        {
+          "en": "It's a historic building.",
+          "it": "È un edificio storico."
+        }
+      ]
+    },
+    {
+      "id": "en.city.modern",
+      "level": "B1",
+      "en": "modern",
+      "ipa": "/ˈmɑdərn/",
+      "pos": "aggettivo",
+      "it": "moderno",
+      "examples": [
+        {
+          "en": "The library is very modern.",
+          "it": "La biblioteca è molto moderna."
+        }
+      ]
+    },
+    {
+      "id": "en.city.within-walking-distance",
+      "level": "B1",
+      "en": "within walking distance",
+      "ipa": "/wɪˌðɪn ˈwɔkɪŋ ˌdɪstəns/",
+      "pos": "espressione",
+      "it": "raggiungibile a piedi",
+      "examples": [
+        {
+          "en": "Everything is within walking distance.",
+          "it": "Tutto è raggiungibile a piedi."
+        }
+      ]
+    },
+    {
+      "id": "en.city.head-toward",
+      "level": "B1",
+      "en": "head toward",
+      "ipa": "/ˌhɛd ˈtɔrd/",
+      "pos": "verbo",
+      "it": "dirigersi verso",
+      "examples": [
+        {
+          "en": "Head toward the river.",
+          "it": "Vada verso il fiume."
+        }
+      ]
+    },
+    {
+      "id": "en.city.make-a-u-turn",
+      "level": "B1",
+      "en": "make a U-turn",
+      "ipa": "/ˌmeɪk ə ˈju tɜrn/",
+      "pos": "espressione",
+      "it": "fare inversione a U",
+      "examples": [
+        {
+          "en": "You can't make a U-turn here.",
+          "it": "Qui non si può fare inversione."
+        }
+      ]
+    },
+    {
+      "id": "en.city.you-cant-miss-it",
+      "level": "B1",
+      "en": "you can't miss it",
+      "ipa": "/ju ˌkænt ˈmɪs ɪt/",
+      "pos": "espressione",
+      "it": "non puoi sbagliare",
+      "examples": [
+        {
+          "en": "It's the red building. You can't miss it.",
+          "it": "È il palazzo rosso. Non puoi sbagliare."
+        }
+      ]
+    },
+    {
+      "id": "en.city.municipality",
+      "level": "B2",
+      "en": "municipality",
+      "ipa": "/mjuˌnɪsəˈpæləti/",
+      "pos": "sostantivo",
+      "it": "comune (ente)",
+      "examples": [
+        {
+          "en": "The municipality plans new housing.",
+          "it": "Il comune prevede nuove case."
+        }
+      ]
+    },
+    {
+      "id": "en.city.urban",
+      "level": "B2",
+      "en": "urban",
+      "ipa": "/ˈɜrbən/",
+      "pos": "aggettivo",
+      "it": "urbano",
+      "examples": [
+        {
+          "en": "Urban life can be stressful.",
+          "it": "La vita urbana può essere stressante."
+        }
+      ]
+    },
+    {
+      "id": "en.city.rural",
+      "level": "B2",
+      "en": "rural",
+      "ipa": "/ˈrʊrəl/",
+      "pos": "aggettivo",
+      "it": "rurale",
+      "examples": [
+        {
+          "en": "She grew up in a rural area.",
+          "it": "È cresciuta in una zona rurale."
+        }
+      ]
+    },
+    {
+      "id": "en.city.metropolitan",
+      "level": "B2",
+      "en": "metropolitan",
+      "ipa": "/ˌmɛtrəˈpɑlətən/",
+      "pos": "aggettivo",
+      "it": "metropolitano",
+      "examples": [
+        {
+          "en": "The metropolitan area is huge.",
+          "it": "L'area metropolitana è enorme."
+        }
+      ]
+    },
+    {
+      "id": "en.city.infrastructure",
+      "level": "B2",
+      "en": "infrastructure",
+      "ipa": "/ˈɪnfrəˌstrʌktʃər/",
+      "pos": "sostantivo",
+      "it": "infrastrutture",
+      "examples": [
+        {
+          "en": "The city must improve its infrastructure.",
+          "it": "La città deve migliorare le infrastrutture."
+        }
+      ]
+    },
+    {
+      "id": "en.city.congestion",
+      "level": "B2",
+      "en": "congestion",
+      "ipa": "/kənˈdʒɛstʃən/",
+      "pos": "sostantivo",
+      "it": "congestione",
+      "examples": [
+        {
+          "en": "Congestion is worst in the morning.",
+          "it": "La congestione è peggiore al mattino."
+        }
+      ]
+    },
+    {
+      "id": "en.city.housing",
+      "level": "B2",
+      "en": "housing",
+      "ipa": "/ˈhaʊzɪŋ/",
+      "pos": "sostantivo",
+      "it": "alloggi, edilizia abitativa",
+      "examples": [
+        {
+          "en": "Affordable housing is scarce.",
+          "it": "Gli alloggi a prezzi accessibili sono scarsi."
+        }
+      ]
+    },
+    {
+      "id": "en.city.skyscraper",
+      "level": "B2",
+      "en": "skyscraper",
+      "ipa": "/ˈskaɪˌskreɪpər/",
+      "pos": "sostantivo",
+      "it": "grattacielo",
+      "examples": [
+        {
+          "en": "The skyscraper dominates the skyline.",
+          "it": "Il grattacielo domina il panorama."
+        }
+      ]
+    },
+    {
+      "id": "en.city.skyline",
+      "level": "B2",
+      "en": "skyline",
+      "ipa": "/ˈskaɪˌlaɪn/",
+      "pos": "sostantivo",
+      "it": "profilo della città",
+      "examples": [
+        {
+          "en": "The skyline is beautiful at night.",
+          "it": "Lo skyline è bellissimo di notte."
+        }
+      ]
+    },
+    {
+      "id": "en.city.premises",
+      "level": "B2",
+      "en": "premises",
+      "ipa": "/ˈprɛməsəz/",
+      "pos": "sostantivo",
+      "it": "locali, sede",
+      "examples": [
+        {
+          "en": "Smoking is not allowed on the premises.",
+          "it": "Vietato fumare nei locali."
+        }
+      ]
+    },
+    {
+      "id": "en.city.venue",
+      "level": "B2",
+      "en": "venue",
+      "ipa": "/ˈvɛnju/",
+      "pos": "sostantivo",
+      "it": "luogo di un evento",
+      "examples": [
+        {
+          "en": "The venue holds 500 people.",
+          "it": "La sala ospita 500 persone."
+        }
+      ]
+    },
+    {
+      "id": "en.city.facilities",
+      "level": "B2",
+      "en": "facilities",
+      "ipa": "/fəˈsɪlətiz/",
+      "pos": "sostantivo",
+      "it": "strutture, servizi",
+      "examples": [
+        {
+          "en": "The town has good sports facilities.",
+          "it": "La città ha buoni impianti sportivi."
+        }
+      ]
+    },
+    {
+      "id": "en.city.amenities",
+      "level": "B2",
+      "en": "amenities",
+      "ipa": "/əˈmɛnətiz/",
+      "pos": "sostantivo",
+      "it": "comodità, servizi",
+      "examples": [
+        {
+          "en": "The area has plenty of amenities.",
+          "it": "La zona offre molti servizi."
+        }
+      ]
+    },
+    {
+      "id": "en.city.gentrification",
+      "level": "B2",
+      "en": "gentrification",
+      "ipa": "/ˌdʒɛntrəfəˈkeɪʃən/",
+      "pos": "sostantivo",
+      "it": "riqualificazione che alza i prezzi",
+      "examples": [
+        {
+          "en": "Gentrification has changed the district.",
+          "it": "La gentrificazione ha cambiato il quartiere."
+        }
+      ]
+    },
+    {
+      "id": "en.city.run-down",
+      "level": "B2",
+      "en": "run-down",
+      "ipa": "/ˌrʌn ˈdaʊn/",
+      "pos": "aggettivo",
+      "it": "degradato",
+      "examples": [
+        {
+          "en": "They renovated a run-down area.",
+          "it": "Hanno riqualificato una zona degradata."
+        }
+      ]
+    },
+    {
+      "id": "en.city.bustling",
+      "level": "B2",
+      "en": "bustling",
+      "ipa": "/ˈbʌsəlɪŋ/",
+      "pos": "aggettivo",
+      "it": "brulicante",
+      "examples": [
+        {
+          "en": "It's a bustling market.",
+          "it": "È un mercato brulicante."
+        }
+      ],
+      "notes": "La t è muta."
+    },
+    {
+      "id": "en.city.vibrant",
+      "level": "B2",
+      "en": "vibrant",
+      "ipa": "/ˈvaɪbrənt/",
+      "pos": "aggettivo",
+      "it": "vivace, pieno di energia",
+      "examples": [
+        {
+          "en": "The city has a vibrant culture.",
+          "it": "La città ha una cultura vivace."
+        }
+      ]
+    },
+    {
+      "id": "en.city.commuter-belt",
+      "level": "B2",
+      "en": "commuter belt",
+      "ipa": "/kəˈmjutər bɛlt/",
+      "pos": "sostantivo",
+      "it": "cintura dei pendolari",
+      "examples": [
+        {
+          "en": "They live in the commuter belt.",
+          "it": "Vivono nella cintura dei pendolari."
+        }
+      ],
+      "notes": "Espressione soprattutto britannica; in americano si dice suburbs o bedroom communities."
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": "en.a1.frequency-adverbs",
+  "level": "A1",
+  "title": "Avverbi di frequenza",
+  "rule": "Gli avverbi di frequenza dicono quanto spesso succede qualcosa: *always* (sempre), *usually* (di solito), *often* (spesso), *sometimes* (a volte), *rarely* (raramente), *never* (mai).\n\nVanno prima del verbo principale (*I often cook*) ma dopo *to be* (*She's always late*). Con *never* il verbo resta affermativo: *I never eat meat*, non *I don't never eat meat*.\n\nPer chiedere quanto spesso si usa *How often...?* Le espressioni più precise vanno di solito a fine frase: *once a week*, *twice a month*, *every day*.",
+  "table": {
+    "headers": [
+      "Avverbio",
+      "Frequenza",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "always",
+        "100%",
+        "I always have breakfast."
+      ],
+      [
+        "usually",
+        "circa 80%",
+        "We usually walk to work."
+      ],
+      [
+        "often",
+        "circa 60%",
+        "He often calls me."
+      ],
+      [
+        "sometimes",
+        "circa 40%",
+        "I sometimes cook."
+      ],
+      [
+        "rarely",
+        "circa 10%",
+        "She rarely drinks coffee."
+      ],
+      [
+        "never",
+        "0%",
+        "They never watch TV."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I usually get up at seven.",
+      "it": "Di solito mi alzo alle sette."
+    },
+    {
+      "en": "He's never late.",
+      "it": "Non è mai in ritardo."
+    },
+    {
+      "en": "How often do you go to the gym?",
+      "it": "Quanto spesso vai in palestra?"
+    },
+    {
+      "en": "We eat out once a week.",
+      "it": "Mangiamo fuori una volta alla settimana."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I go always to work by bike.",
+      "right": "I always go to work by bike.",
+      "why": "L'avverbio va prima del verbo principale."
+    },
+    {
+      "wrong": "She always is tired.",
+      "right": "She's always tired.",
+      "why": "Con to be l'avverbio va dopo il verbo."
+    },
+    {
+      "wrong": "I don't never drink alcohol.",
+      "right": "I never drink alcohol.",
+      "why": "Never è già negativo: niente doppia negazione."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a1.frequency-adverbs.ex01",
+      "type": "order",
+      "prompt": "Vado sempre a letto tardi.",
+      "answers": [
+        "I always go to bed late."
+      ]
+    },
+    {
+      "id": "en.a1.frequency-adverbs.ex02",
+      "type": "order",
+      "prompt": "Lei è spesso stanca.",
+      "answers": [
+        "She is often tired."
+      ]
+    },
+    {
+      "id": "en.a1.frequency-adverbs.ex03",
+      "type": "choice",
+      "prompt": "Quale frase è corretta?",
+      "options": [
+        "We sometimes eat fish.",
+        "We eat sometimes fish.",
+        "We sometimes are eat fish."
+      ],
+      "answer": "We sometimes eat fish."
+    },
+    {
+      "id": "en.a1.frequency-adverbs.ex04",
+      "type": "choice",
+      "prompt": "___ do you see your parents? Every Sunday.",
+      "options": [
+        "How often",
+        "How much",
+        "How many"
+      ],
+      "answer": "How often"
+    },
+    {
+      "id": "en.a1.frequency-adverbs.ex05",
+      "type": "fix",
+      "prompt": "He is late never.",
+      "answers": [
+        "He's never late.",
+        "He is never late."
+      ]
+    },
+    {
+      "id": "en.a1.frequency-adverbs.ex06",
+      "type": "fix",
+      "prompt": "I drink usually tea in the morning.",
+      "answers": [
+        "I usually drink tea in the morning."
+      ]
+    },
+    {
+      "id": "en.a1.frequency-adverbs.ex07",
+      "type": "fix",
+      "prompt": "They don't never call me.",
+      "answers": [
+        "They never call me."
+      ]
+    },
+    {
+      "id": "en.a1.frequency-adverbs.ex08",
+      "type": "transform",
+      "prompt": "Aggiungi «often»: My brother forgets his keys.",
+      "answers": [
+        "My brother often forgets his keys."
+      ]
+    },
+    {
+      "id": "en.a1.frequency-adverbs.ex09",
+      "type": "translate",
+      "prompt": "Non mangio mai carne.",
+      "answers": [
+        "I never eat meat."
+      ]
+    },
+    {
+      "id": "en.a1.frequency-adverbs.ex10",
+      "type": "translate",
+      "prompt": "Di solito lavoro da casa.",
+      "answers": [
+        "I usually work from home.",
+        "I usually work at home.",
+        "Usually I work from home.",
+        "Usually I work at home."
+      ]
+    },
+    {
+      "id": "en.a1.frequency-adverbs.ex11",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega ti chiede quanto spesso vai in palestra. Ci vai due volte alla settimana.",
+      "options": [
+        "Twice a week.",
+        "Two times in week.",
+        "Twice for week.",
+        "Two in a week."
+      ],
+      "answer": "Twice a week."
+    },
+    {
+      "id": "en.a1.frequency-adverbs.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Arrivi in ritardo e ti scusi: di solito sei puntuale.",
+      "options": [
+        "Sorry, I'm usually on time.",
+        "Sorry, I usually on time.",
+        "Sorry, usually I on time.",
+        "Sorry, I'm on time usually never."
+      ],
+      "answer": "Sorry, I'm usually on time."
+    }
+  ]
+}

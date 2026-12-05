@@ -1,0 +1,1426 @@
+{
+  "topic": "shopping",
+  "words": [
+    {
+      "id": "en.shopping.money",
+      "level": "A1",
+      "en": "money",
+      "ipa": "/ˈmʌni/",
+      "pos": "sostantivo",
+      "it": "soldi",
+      "examples": [
+        {
+          "en": "I don't have much money.",
+          "it": "Non ho molti soldi."
+        }
+      ],
+      "notes": "Non numerabile."
+    },
+    {
+      "id": "en.shopping.price",
+      "level": "A1",
+      "en": "price",
+      "ipa": "/praɪs/",
+      "pos": "sostantivo",
+      "it": "prezzo",
+      "examples": [
+        {
+          "en": "What's the price?",
+          "it": "Qual è il prezzo?"
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.dollar",
+      "level": "A1",
+      "en": "dollar",
+      "ipa": "/ˈdɑlər/",
+      "pos": "sostantivo",
+      "it": "dollaro",
+      "examples": [
+        {
+          "en": "It costs five dollars.",
+          "it": "Costa cinque dollari."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.cent",
+      "level": "A1",
+      "en": "cent",
+      "ipa": "/sɛnt/",
+      "pos": "sostantivo",
+      "it": "centesimo",
+      "examples": [
+        {
+          "en": "It's fifty cents.",
+          "it": "Sono cinquanta centesimi."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.euro",
+      "level": "A1",
+      "en": "euro",
+      "ipa": "/ˈjʊroʊ/",
+      "pos": "sostantivo",
+      "it": "euro",
+      "examples": [
+        {
+          "en": "Ten euros, please.",
+          "it": "Dieci euro, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.shirt",
+      "level": "A1",
+      "en": "shirt",
+      "ipa": "/ʃɜrt/",
+      "pos": "sostantivo",
+      "it": "camicia",
+      "examples": [
+        {
+          "en": "He wears a white shirt.",
+          "it": "Porta una camicia bianca."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.t-shirt",
+      "level": "A1",
+      "en": "T-shirt",
+      "ipa": "/ˈtiˌʃɜrt/",
+      "pos": "sostantivo",
+      "it": "maglietta",
+      "examples": [
+        {
+          "en": "I bought a blue T-shirt.",
+          "it": "Ho comprato una maglietta blu."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.dress",
+      "level": "A1",
+      "en": "dress",
+      "ipa": "/drɛs/",
+      "pos": "sostantivo",
+      "it": "vestito da donna",
+      "examples": [
+        {
+          "en": "That dress suits you.",
+          "it": "Quel vestito ti sta bene."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.shoes",
+      "level": "A1",
+      "en": "shoes",
+      "ipa": "/ʃuz/",
+      "pos": "sostantivo",
+      "it": "scarpe",
+      "examples": [
+        {
+          "en": "These shoes are new.",
+          "it": "Queste scarpe sono nuove."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.pants",
+      "level": "A1",
+      "en": "pants",
+      "ipa": "/pænts/",
+      "pos": "sostantivo",
+      "it": "pantaloni",
+      "examples": [
+        {
+          "en": "I need new pants.",
+          "it": "Mi servono pantaloni nuovi."
+        }
+      ],
+      "notes": "In britannico «trousers»; lì pants sono le mutande."
+    },
+    {
+      "id": "en.shopping.skirt",
+      "level": "A1",
+      "en": "skirt",
+      "ipa": "/skɜrt/",
+      "pos": "sostantivo",
+      "it": "gonna",
+      "examples": [
+        {
+          "en": "She's wearing a long skirt.",
+          "it": "Indossa una gonna lunga."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.coat",
+      "level": "A1",
+      "en": "coat",
+      "ipa": "/koʊt/",
+      "pos": "sostantivo",
+      "it": "cappotto",
+      "examples": [
+        {
+          "en": "Take your coat.",
+          "it": "Prendi il cappotto."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.hat",
+      "level": "A1",
+      "en": "hat",
+      "ipa": "/hæt/",
+      "pos": "sostantivo",
+      "it": "cappello",
+      "examples": [
+        {
+          "en": "He has a funny hat.",
+          "it": "Ha un cappello buffo."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.jacket",
+      "level": "A1",
+      "en": "jacket",
+      "ipa": "/ˈdʒækət/",
+      "pos": "sostantivo",
+      "it": "giacca",
+      "examples": [
+        {
+          "en": "This jacket is warm.",
+          "it": "Questa giacca è calda."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.size",
+      "level": "A1",
+      "en": "size",
+      "ipa": "/saɪz/",
+      "pos": "sostantivo",
+      "it": "taglia, misura",
+      "examples": [
+        {
+          "en": "What size do you wear?",
+          "it": "Che taglia porta?"
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.color",
+      "level": "A1",
+      "en": "color",
+      "ipa": "/ˈkʌlər/",
+      "pos": "sostantivo",
+      "it": "colore",
+      "examples": [
+        {
+          "en": "Do you have it in another color?",
+          "it": "Ce l'avete di un altro colore?"
+        }
+      ],
+      "notes": "In britannico: colour."
+    },
+    {
+      "id": "en.shopping.buy",
+      "level": "A1",
+      "en": "buy",
+      "ipa": "/baɪ/",
+      "pos": "verbo",
+      "it": "comprare",
+      "examples": [
+        {
+          "en": "I want to buy a bag.",
+          "it": "Voglio comprare una borsa."
+        }
+      ],
+      "notes": "Irregolare: buy, bought, bought."
+    },
+    {
+      "id": "en.shopping.sell",
+      "level": "A1",
+      "en": "sell",
+      "ipa": "/sɛl/",
+      "pos": "verbo",
+      "it": "vendere",
+      "examples": [
+        {
+          "en": "They sell fruit.",
+          "it": "Vendono frutta."
+        }
+      ],
+      "notes": "Irregolare: sell, sold, sold."
+    },
+    {
+      "id": "en.shopping.cheap",
+      "level": "A1",
+      "en": "cheap",
+      "ipa": "/tʃip/",
+      "pos": "aggettivo",
+      "it": "economico",
+      "examples": [
+        {
+          "en": "This hotel is cheap.",
+          "it": "Questo albergo è economico."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.expensive",
+      "level": "A1",
+      "en": "expensive",
+      "ipa": "/ɪkˈspɛnsɪv/",
+      "pos": "aggettivo",
+      "it": "caro",
+      "examples": [
+        {
+          "en": "The tickets are too expensive.",
+          "it": "I biglietti sono troppo cari."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.free",
+      "level": "A1",
+      "en": "free",
+      "ipa": "/fri/",
+      "pos": "aggettivo",
+      "it": "gratis; libero",
+      "examples": [
+        {
+          "en": "Entry is free.",
+          "it": "L'ingresso è gratuito."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.change",
+      "level": "A2",
+      "en": "change",
+      "ipa": "/tʃeɪndʒ/",
+      "pos": "sostantivo",
+      "it": "resto; spiccioli",
+      "examples": [
+        {
+          "en": "Here's your change.",
+          "it": "Ecco il resto."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.cash",
+      "level": "A2",
+      "en": "cash",
+      "ipa": "/kæʃ/",
+      "pos": "sostantivo",
+      "it": "contanti",
+      "examples": [
+        {
+          "en": "Can I pay in cash?",
+          "it": "Posso pagare in contanti?"
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.credit-card",
+      "level": "A2",
+      "en": "credit card",
+      "ipa": "/ˈkrɛdət kɑrd/",
+      "pos": "sostantivo",
+      "it": "carta di credito",
+      "examples": [
+        {
+          "en": "Do you take credit cards?",
+          "it": "Accettate carte di credito?"
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.debit-card",
+      "level": "A2",
+      "en": "debit card",
+      "ipa": "/ˈdɛbət kɑrd/",
+      "pos": "sostantivo",
+      "it": "bancomat (carta)",
+      "examples": [
+        {
+          "en": "I paid with my debit card.",
+          "it": "Ho pagato col bancomat."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.coin",
+      "level": "A2",
+      "en": "coin",
+      "ipa": "/kɔɪn/",
+      "pos": "sostantivo",
+      "it": "moneta",
+      "examples": [
+        {
+          "en": "I found a coin.",
+          "it": "Ho trovato una moneta."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.bill",
+      "level": "A2",
+      "en": "bill",
+      "ipa": "/bɪl/",
+      "pos": "sostantivo",
+      "it": "banconota; bolletta",
+      "examples": [
+        {
+          "en": "Can you break a twenty-dollar bill?",
+          "it": "Può cambiare una banconota da venti?"
+        }
+      ],
+      "notes": "In britannico «note»."
+    },
+    {
+      "id": "en.shopping.wallet",
+      "level": "A2",
+      "en": "wallet",
+      "ipa": "/ˈwɑlət/",
+      "pos": "sostantivo",
+      "it": "portafoglio",
+      "examples": [
+        {
+          "en": "I lost my wallet.",
+          "it": "Ho perso il portafoglio."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.purse",
+      "level": "A2",
+      "en": "purse",
+      "ipa": "/pɜrs/",
+      "pos": "sostantivo",
+      "it": "borsetta",
+      "examples": [
+        {
+          "en": "Her purse is on the chair.",
+          "it": "La sua borsetta è sulla sedia."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.account",
+      "level": "A2",
+      "en": "account",
+      "ipa": "/əˈkaʊnt/",
+      "pos": "sostantivo",
+      "it": "conto (bancario, online)",
+      "examples": [
+        {
+          "en": "I opened a bank account.",
+          "it": "Ho aperto un conto in banca."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.sale",
+      "level": "A2",
+      "en": "sale",
+      "ipa": "/seɪl/",
+      "pos": "sostantivo",
+      "it": "saldo, svendita",
+      "examples": [
+        {
+          "en": "The shoes are on sale.",
+          "it": "Le scarpe sono in saldo."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.discount",
+      "level": "A2",
+      "en": "discount",
+      "ipa": "/ˈdɪˌskaʊnt/",
+      "pos": "sostantivo",
+      "it": "sconto",
+      "examples": [
+        {
+          "en": "Is there a student discount?",
+          "it": "C'è uno sconto studenti?"
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.cashier",
+      "level": "A2",
+      "en": "cashier",
+      "ipa": "/kæˈʃɪr/",
+      "pos": "sostantivo",
+      "it": "cassiere",
+      "examples": [
+        {
+          "en": "Pay the cashier.",
+          "it": "Paghi alla cassa."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.checkout",
+      "level": "A2",
+      "en": "checkout",
+      "ipa": "/ˈtʃɛˌkaʊt/",
+      "pos": "sostantivo",
+      "it": "cassa (di negozio)",
+      "examples": [
+        {
+          "en": "The line at the checkout is long.",
+          "it": "La fila alla cassa è lunga."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.cart",
+      "level": "A2",
+      "en": "cart",
+      "ipa": "/kɑrt/",
+      "pos": "sostantivo",
+      "it": "carrello",
+      "examples": [
+        {
+          "en": "Put it in the cart.",
+          "it": "Mettilo nel carrello."
+        }
+      ],
+      "notes": "In britannico: trolley."
+    },
+    {
+      "id": "en.shopping.department-store",
+      "level": "A2",
+      "en": "department store",
+      "ipa": "/dɪˈpɑrtmənt stɔr/",
+      "pos": "sostantivo",
+      "it": "grande magazzino",
+      "examples": [
+        {
+          "en": "I bought it at a department store.",
+          "it": "L'ho preso in un grande magazzino."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.clothes",
+      "level": "A2",
+      "en": "clothes",
+      "ipa": "/kloʊðz/",
+      "pos": "sostantivo",
+      "it": "vestiti",
+      "examples": [
+        {
+          "en": "I need some new clothes.",
+          "it": "Mi servono vestiti nuovi."
+        }
+      ],
+      "notes": "La th si sente appena."
+    },
+    {
+      "id": "en.shopping.sweater",
+      "level": "A2",
+      "en": "sweater",
+      "ipa": "/ˈswɛtər/",
+      "pos": "sostantivo",
+      "it": "maglione",
+      "examples": [
+        {
+          "en": "This sweater itches.",
+          "it": "Questo maglione pizzica."
+        }
+      ],
+      "notes": "In britannico anche jumper."
+    },
+    {
+      "id": "en.shopping.socks",
+      "level": "A2",
+      "en": "socks",
+      "ipa": "/sɑks/",
+      "pos": "sostantivo",
+      "it": "calzini",
+      "examples": [
+        {
+          "en": "I can't find my socks.",
+          "it": "Non trovo i calzini."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.boots",
+      "level": "A2",
+      "en": "boots",
+      "ipa": "/buts/",
+      "pos": "sostantivo",
+      "it": "stivali",
+      "examples": [
+        {
+          "en": "Wear boots in the snow.",
+          "it": "Metti gli stivali con la neve."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.scarf",
+      "level": "A2",
+      "en": "scarf",
+      "ipa": "/skɑrf/",
+      "pos": "sostantivo",
+      "it": "sciarpa",
+      "examples": [
+        {
+          "en": "She's wearing a red scarf.",
+          "it": "Porta una sciarpa rossa."
+        }
+      ],
+      "notes": "Plurale: scarves."
+    },
+    {
+      "id": "en.shopping.gloves",
+      "level": "A2",
+      "en": "gloves",
+      "ipa": "/glʌvz/",
+      "pos": "sostantivo",
+      "it": "guanti",
+      "examples": [
+        {
+          "en": "Bring your gloves.",
+          "it": "Porta i guanti."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.belt",
+      "level": "A2",
+      "en": "belt",
+      "ipa": "/bɛlt/",
+      "pos": "sostantivo",
+      "it": "cintura",
+      "examples": [
+        {
+          "en": "This belt is too big.",
+          "it": "Questa cintura è troppo grande."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.jeans",
+      "level": "A2",
+      "en": "jeans",
+      "ipa": "/dʒinz/",
+      "pos": "sostantivo",
+      "it": "jeans",
+      "examples": [
+        {
+          "en": "I live in jeans.",
+          "it": "Vivo in jeans."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.suit",
+      "level": "A2",
+      "en": "suit",
+      "ipa": "/sut/",
+      "pos": "sostantivo",
+      "it": "completo, abito da uomo",
+      "examples": [
+        {
+          "en": "He wore a gray suit.",
+          "it": "Indossava un completo grigio."
+        }
+      ],
+      "notes": "Come verbo significa «donare, stare bene»: Blue suits you."
+    },
+    {
+      "id": "en.shopping.try-on",
+      "level": "A2",
+      "en": "try on",
+      "ipa": "/ˌtraɪ ˈɑn/",
+      "pos": "verbo",
+      "it": "provare (un capo)",
+      "examples": [
+        {
+          "en": "Can I try it on?",
+          "it": "Posso provarlo?"
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.fit",
+      "level": "A2",
+      "en": "fit",
+      "ipa": "/fɪt/",
+      "pos": "verbo",
+      "it": "andare bene di misura",
+      "examples": [
+        {
+          "en": "These jeans don't fit.",
+          "it": "Questi jeans non mi vanno."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.spend",
+      "level": "A2",
+      "en": "spend",
+      "ipa": "/spɛnd/",
+      "pos": "verbo",
+      "it": "spendere",
+      "examples": [
+        {
+          "en": "I spend too much.",
+          "it": "Spendo troppo."
+        }
+      ],
+      "notes": "Irregolare: spend, spent, spent."
+    },
+    {
+      "id": "en.shopping.save",
+      "level": "A2",
+      "en": "save",
+      "ipa": "/seɪv/",
+      "pos": "verbo",
+      "it": "risparmiare",
+      "examples": [
+        {
+          "en": "I'm saving for a car.",
+          "it": "Sto risparmiando per un'auto."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.cost",
+      "level": "A2",
+      "en": "cost",
+      "ipa": "/kɔst/",
+      "pos": "verbo",
+      "it": "costare",
+      "examples": [
+        {
+          "en": "How much does it cost?",
+          "it": "Quanto costa?"
+        }
+      ],
+      "notes": "Irregolare: cost, cost, cost."
+    },
+    {
+      "id": "en.shopping.borrow",
+      "level": "A2",
+      "en": "borrow",
+      "ipa": "/ˈbɑroʊ/",
+      "pos": "verbo",
+      "it": "prendere in prestito",
+      "examples": [
+        {
+          "en": "Can I borrow ten dollars?",
+          "it": "Mi presti dieci dollari?"
+        }
+      ],
+      "notes": "Borrow = prendere, lend = dare."
+    },
+    {
+      "id": "en.shopping.lend",
+      "level": "A2",
+      "en": "lend",
+      "ipa": "/lɛnd/",
+      "pos": "verbo",
+      "it": "prestare",
+      "examples": [
+        {
+          "en": "I'll lend you my bike.",
+          "it": "Ti presto la mia bici."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.owe",
+      "level": "A2",
+      "en": "owe",
+      "ipa": "/oʊ/",
+      "pos": "verbo",
+      "it": "dovere (soldi)",
+      "examples": [
+        {
+          "en": "You owe me five dollars.",
+          "it": "Mi devi cinque dollari."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.refund",
+      "level": "B1",
+      "en": "refund",
+      "ipa": "/ˈriˌfʌnd/",
+      "pos": "sostantivo",
+      "it": "rimborso",
+      "examples": [
+        {
+          "en": "I asked for a refund.",
+          "it": "Ho chiesto un rimborso."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.exchange",
+      "level": "B1",
+      "en": "exchange",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "pos": "sostantivo",
+      "it": "cambio (merce)",
+      "examples": [
+        {
+          "en": "Can I make an exchange?",
+          "it": "Posso cambiarlo?"
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.warranty",
+      "level": "B1",
+      "en": "warranty",
+      "ipa": "/ˈwɔrənti/",
+      "pos": "sostantivo",
+      "it": "garanzia",
+      "examples": [
+        {
+          "en": "It has a two-year warranty.",
+          "it": "Ha due anni di garanzia."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.bargain",
+      "level": "B1",
+      "en": "bargain",
+      "ipa": "/ˈbɑrgən/",
+      "pos": "sostantivo",
+      "it": "affare",
+      "examples": [
+        {
+          "en": "This jacket was a bargain.",
+          "it": "Questa giacca è stata un affare."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.brand",
+      "level": "B1",
+      "en": "brand",
+      "ipa": "/brænd/",
+      "pos": "sostantivo",
+      "it": "marca",
+      "examples": [
+        {
+          "en": "Which brand do you prefer?",
+          "it": "Che marca preferisci?"
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.quality",
+      "level": "B1",
+      "en": "quality",
+      "ipa": "/ˈkwɑləti/",
+      "pos": "sostantivo",
+      "it": "qualità",
+      "examples": [
+        {
+          "en": "The quality is poor.",
+          "it": "La qualità è scarsa."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.loan",
+      "level": "B1",
+      "en": "loan",
+      "ipa": "/loʊn/",
+      "pos": "sostantivo",
+      "it": "prestito",
+      "examples": [
+        {
+          "en": "They took out a loan.",
+          "it": "Hanno preso un prestito."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.savings",
+      "level": "B1",
+      "en": "savings",
+      "ipa": "/ˈseɪvɪŋz/",
+      "pos": "sostantivo",
+      "it": "risparmi",
+      "examples": [
+        {
+          "en": "I used my savings.",
+          "it": "Ho usato i risparmi."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.tax",
+      "level": "B1",
+      "en": "tax",
+      "ipa": "/tæks/",
+      "pos": "sostantivo",
+      "it": "tassa, imposta",
+      "examples": [
+        {
+          "en": "Tax is not included.",
+          "it": "L'imposta non è compresa."
+        }
+      ],
+      "notes": "Negli USA si aggiunge alla cassa."
+    },
+    {
+      "id": "en.shopping.income",
+      "level": "B1",
+      "en": "income",
+      "ipa": "/ˈɪnˌkʌm/",
+      "pos": "sostantivo",
+      "it": "reddito",
+      "examples": [
+        {
+          "en": "His income is low.",
+          "it": "Il suo reddito è basso."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.expense",
+      "level": "B1",
+      "en": "expense",
+      "ipa": "/ɪkˈspɛns/",
+      "pos": "sostantivo",
+      "it": "spesa",
+      "examples": [
+        {
+          "en": "Rent is my biggest expense.",
+          "it": "L'affitto è la spesa maggiore."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.debt",
+      "level": "B1",
+      "en": "debt",
+      "ipa": "/dɛt/",
+      "pos": "sostantivo",
+      "it": "debito",
+      "examples": [
+        {
+          "en": "He is in debt.",
+          "it": "È indebitato."
+        }
+      ],
+      "notes": "La b è muta."
+    },
+    {
+      "id": "en.shopping.fee",
+      "level": "B1",
+      "en": "fee",
+      "ipa": "/fi/",
+      "pos": "sostantivo",
+      "it": "commissione, quota",
+      "examples": [
+        {
+          "en": "There's a small fee.",
+          "it": "C'è una piccola commissione."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.installment",
+      "level": "B1",
+      "en": "installment",
+      "ipa": "/ɪnˈstɔlmənt/",
+      "pos": "sostantivo",
+      "it": "rata",
+      "examples": [
+        {
+          "en": "You can pay in installments.",
+          "it": "Si può pagare a rate."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.interest",
+      "level": "B1",
+      "en": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "sostantivo",
+      "it": "interesse (bancario)",
+      "examples": [
+        {
+          "en": "The loan has high interest.",
+          "it": "Il prestito ha interessi alti."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.atm",
+      "level": "B1",
+      "en": "ATM",
+      "ipa": "/ˌeɪ ti ˈɛm/",
+      "pos": "sostantivo",
+      "it": "bancomat (sportello)",
+      "examples": [
+        {
+          "en": "Is there an ATM nearby?",
+          "it": "C'è un bancomat qui vicino?"
+        }
+      ],
+      "notes": "In britannico anche cash machine."
+    },
+    {
+      "id": "en.shopping.withdraw",
+      "level": "B1",
+      "en": "withdraw",
+      "ipa": "/wɪðˈdrɔ/",
+      "pos": "verbo",
+      "it": "prelevare",
+      "examples": [
+        {
+          "en": "I withdrew some cash.",
+          "it": "Ho prelevato dei contanti."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.deposit",
+      "level": "B1",
+      "en": "deposit",
+      "ipa": "/dɪˈpɑzət/",
+      "pos": "verbo",
+      "it": "versare (soldi)",
+      "examples": [
+        {
+          "en": "She deposited the check.",
+          "it": "Ha versato l'assegno."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.transfer",
+      "level": "B1",
+      "en": "transfer",
+      "ipa": "/trænsˈfɜr/",
+      "pos": "verbo",
+      "it": "trasferire, bonificare",
+      "examples": [
+        {
+          "en": "I'll transfer the money.",
+          "it": "Faccio il bonifico."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.afford",
+      "level": "B1",
+      "en": "afford",
+      "ipa": "/əˈfɔrd/",
+      "pos": "verbo",
+      "it": "potersi permettere",
+      "examples": [
+        {
+          "en": "I can't afford it.",
+          "it": "Non me lo posso permettere."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.return",
+      "level": "B1",
+      "en": "return",
+      "ipa": "/rɪˈtɜrn/",
+      "pos": "verbo",
+      "it": "restituire",
+      "examples": [
+        {
+          "en": "I'd like to return this.",
+          "it": "Vorrei restituire questo."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.shop-around",
+      "level": "B1",
+      "en": "shop around",
+      "ipa": "/ˌʃɑp əˈraʊnd/",
+      "pos": "verbo",
+      "it": "confrontare i prezzi",
+      "examples": [
+        {
+          "en": "Shop around before you buy.",
+          "it": "Confronta prima di comprare."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.pay-back",
+      "level": "B1",
+      "en": "pay back",
+      "ipa": "/ˌpeɪ ˈbæk/",
+      "pos": "verbo",
+      "it": "restituire (soldi)",
+      "examples": [
+        {
+          "en": "I'll pay you back tomorrow.",
+          "it": "Te li ridò domani."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.run-out-of",
+      "level": "B1",
+      "en": "run out of",
+      "ipa": "/ˌrʌn ˈaʊt əv/",
+      "pos": "verbo",
+      "it": "finire (le scorte)",
+      "examples": [
+        {
+          "en": "We ran out of money.",
+          "it": "Abbiamo finito i soldi."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.window-shopping",
+      "level": "B1",
+      "en": "window shopping",
+      "ipa": "/ˈwɪndoʊ ˌʃɑpɪŋ/",
+      "pos": "sostantivo",
+      "it": "guardare le vetrine",
+      "examples": [
+        {
+          "en": "We went window shopping.",
+          "it": "Siamo andati a guardare le vetrine."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.online-shopping",
+      "level": "B1",
+      "en": "online shopping",
+      "ipa": "/ˌɑnˌlaɪn ˈʃɑpɪŋ/",
+      "pos": "sostantivo",
+      "it": "acquisti in rete",
+      "examples": [
+        {
+          "en": "Online shopping is convenient.",
+          "it": "Comprare in rete è comodo."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.out-of-stock",
+      "level": "B1",
+      "en": "out of stock",
+      "ipa": "/ˌaʊt əv ˈstɑk/",
+      "pos": "espressione",
+      "it": "esaurito",
+      "examples": [
+        {
+          "en": "That model is out of stock.",
+          "it": "Quel modello è esaurito."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.in-stock",
+      "level": "B1",
+      "en": "in stock",
+      "ipa": "/ˌɪn ˈstɑk/",
+      "pos": "espressione",
+      "it": "disponibile",
+      "examples": [
+        {
+          "en": "We have it in stock.",
+          "it": "Lo abbiamo disponibile."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.just-looking",
+      "level": "B1",
+      "en": "just looking",
+      "ipa": "/ˌdʒʌst ˈlʊkɪŋ/",
+      "pos": "espressione",
+      "it": "sto solo guardando",
+      "examples": [
+        {
+          "en": "No thanks, I'm just looking.",
+          "it": "No grazie, sto solo guardando."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.second-hand",
+      "level": "B1",
+      "en": "second-hand",
+      "ipa": "/ˌsɛkənd ˈhænd/",
+      "pos": "aggettivo",
+      "it": "di seconda mano",
+      "examples": [
+        {
+          "en": "I bought a second-hand guitar.",
+          "it": "Ho comprato una chitarra di seconda mano."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.retailer",
+      "level": "B2",
+      "en": "retailer",
+      "ipa": "/ˈriˌteɪlər/",
+      "pos": "sostantivo",
+      "it": "rivenditore al dettaglio",
+      "examples": [
+        {
+          "en": "The retailer offers free delivery.",
+          "it": "Il rivenditore offre la consegna gratuita."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.wholesale",
+      "level": "B2",
+      "en": "wholesale",
+      "ipa": "/ˈhoʊlˌseɪl/",
+      "pos": "aggettivo",
+      "it": "all'ingrosso",
+      "examples": [
+        {
+          "en": "They sell at wholesale prices.",
+          "it": "Vendono a prezzi all'ingrosso."
+        }
+      ],
+      "notes": "La w è muta."
+    },
+    {
+      "id": "en.shopping.consumer",
+      "level": "B2",
+      "en": "consumer",
+      "ipa": "/kənˈsumər/",
+      "pos": "sostantivo",
+      "it": "consumatore",
+      "examples": [
+        {
+          "en": "Consumers want lower prices.",
+          "it": "I consumatori vogliono prezzi più bassi."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.purchase",
+      "level": "B2",
+      "en": "purchase",
+      "ipa": "/ˈpɜrtʃəs/",
+      "pos": "sostantivo",
+      "it": "acquisto",
+      "examples": [
+        {
+          "en": "Thank you for your purchase.",
+          "it": "Grazie per l'acquisto."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.merchandise",
+      "level": "B2",
+      "en": "merchandise",
+      "ipa": "/ˈmɜrtʃənˌdaɪz/",
+      "pos": "sostantivo",
+      "it": "merce",
+      "examples": [
+        {
+          "en": "The merchandise is new.",
+          "it": "La merce è nuova."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.investment",
+      "level": "B2",
+      "en": "investment",
+      "ipa": "/ɪnˈvɛstmənt/",
+      "pos": "sostantivo",
+      "it": "investimento",
+      "examples": [
+        {
+          "en": "A house is a big investment.",
+          "it": "La casa è un grande investimento."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.inflation",
+      "level": "B2",
+      "en": "inflation",
+      "ipa": "/ɪnˈfleɪʃən/",
+      "pos": "sostantivo",
+      "it": "inflazione",
+      "examples": [
+        {
+          "en": "Inflation is rising.",
+          "it": "L'inflazione sta salendo."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.overdraft",
+      "level": "B2",
+      "en": "overdraft",
+      "ipa": "/ˈoʊvərˌdræft/",
+      "pos": "sostantivo",
+      "it": "scoperto di conto",
+      "examples": [
+        {
+          "en": "I have an overdraft.",
+          "it": "Ho il conto scoperto."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.budget",
+      "level": "B2",
+      "en": "budget",
+      "ipa": "/ˈbʌdʒət/",
+      "pos": "verbo",
+      "it": "programmare le spese",
+      "examples": [
+        {
+          "en": "We need to budget carefully.",
+          "it": "Dobbiamo programmare bene le spese."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.splurge",
+      "level": "B2",
+      "en": "splurge",
+      "ipa": "/splɜrdʒ/",
+      "pos": "verbo",
+      "it": "concedersi una spesa folle",
+      "examples": [
+        {
+          "en": "I splurged on a new phone.",
+          "it": "Mi sono concesso un telefono nuovo."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.rip-off",
+      "level": "B2",
+      "en": "rip-off",
+      "ipa": "/ˈrɪp ɔf/",
+      "pos": "sostantivo",
+      "it": "fregatura",
+      "examples": [
+        {
+          "en": "That price is a rip-off.",
+          "it": "Quel prezzo è una fregatura."
+        }
+      ],
+      "notes": "Informale."
+    },
+    {
+      "id": "en.shopping.affordable",
+      "level": "B2",
+      "en": "affordable",
+      "ipa": "/əˈfɔrdəbəl/",
+      "pos": "aggettivo",
+      "it": "accessibile",
+      "examples": [
+        {
+          "en": "We need affordable housing.",
+          "it": "Servono case accessibili."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.overpriced",
+      "level": "B2",
+      "en": "overpriced",
+      "ipa": "/ˌoʊvərˈpraɪst/",
+      "pos": "aggettivo",
+      "it": "troppo caro",
+      "examples": [
+        {
+          "en": "The menu is overpriced.",
+          "it": "Il menù è troppo caro."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.broke",
+      "level": "B2",
+      "en": "broke",
+      "ipa": "/broʊk/",
+      "pos": "aggettivo",
+      "it": "al verde",
+      "examples": [
+        {
+          "en": "I'm broke this month.",
+          "it": "Questo mese sono al verde."
+        }
+      ],
+      "notes": "Informale."
+    },
+    {
+      "id": "en.shopping.make-ends-meet",
+      "level": "B2",
+      "en": "make ends meet",
+      "ipa": "/ˌmeɪk ˌɛndz ˈmit/",
+      "pos": "espressione",
+      "it": "arrivare a fine mese",
+      "examples": [
+        {
+          "en": "It's hard to make ends meet.",
+          "it": "È difficile arrivare a fine mese."
+        }
+      ]
+    },
+    {
+      "id": "en.shopping.splash-out",
+      "level": "B2",
+      "en": "splash out",
+      "ipa": "/ˌsplæʃ ˈaʊt/",
+      "pos": "verbo",
+      "it": "spendere senza badare",
+      "examples": [
+        {
+          "en": "We splashed out on dinner.",
+          "it": "Ci siamo concessi una cena cara."
+        }
+      ],
+      "notes": "Più britannico."
+    },
+    {
+      "id": "en.shopping.be-worth-it",
+      "level": "B2",
+      "en": "be worth it",
+      "ipa": "/ˌbi ˈwɜrθ ɪt/",
+      "pos": "espressione",
+      "it": "valerne la pena",
+      "examples": [
+        {
+          "en": "It was expensive, but worth it.",
+          "it": "Era caro, ma ne è valsa la pena."
+        }
+      ]
+    }
+  ]
+}

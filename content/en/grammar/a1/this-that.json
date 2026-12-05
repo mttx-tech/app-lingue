@@ -1,0 +1,175 @@
+{
+  "id": "en.a1.this-that",
+  "level": "A1",
+  "title": "This, that, these, those",
+  "rule": "*This* (plurale *these*) indica qualcosa di vicino a chi parla: «questo, questi». *That* (plurale *those*) indica qualcosa di lontano: «quello, quelli».\n\nSi usano prima di un nome (*this book*, *those shoes*) oppure da soli (*What's that?*). Nelle presentazioni e al telefono si usa *this*: *This is my friend Luca. Hi, this is Anna* («ciao, sono Anna»).\n\nAttenzione alla pronuncia: *this* /ðɪs/ ha la i breve, *these* /ðiz/ la i lunga.",
+  "table": {
+    "headers": [
+      "Numero",
+      "Vicino",
+      "Lontano"
+    ],
+    "rows": [
+      [
+        "singolare",
+        "this",
+        "that"
+      ],
+      [
+        "plurale",
+        "these",
+        "those"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "This is my brother, Paolo.",
+      "it": "Questo è mio fratello, Paolo."
+    },
+    {
+      "en": "Are those your shoes?",
+      "it": "Sono tue quelle scarpe?"
+    },
+    {
+      "en": "I like these photos.",
+      "it": "Mi piacciono queste foto."
+    },
+    {
+      "en": "What's that noise?",
+      "it": "Cos'è quel rumore?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "This shoes are new.",
+      "right": "These shoes are new.",
+      "why": "Con un nome plurale serve these (o those)."
+    },
+    {
+      "wrong": "Those is my car.",
+      "right": "That's my car.",
+      "why": "Car è singolare: that is."
+    },
+    {
+      "wrong": "Hello, is Marco.",
+      "right": "Hello, this is Marco.",
+      "why": "Al telefono ci si presenta con this is."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a1.this-that.ex01",
+      "type": "fill",
+      "prompt": "___ (questi) apples are very good.",
+      "answers": [
+        "These"
+      ]
+    },
+    {
+      "id": "en.a1.this-that.ex02",
+      "type": "fill",
+      "prompt": "Look at ___ (quella) house on the hill!",
+      "answers": [
+        "that"
+      ]
+    },
+    {
+      "id": "en.a1.this-that.ex03",
+      "type": "choice",
+      "prompt": "Who are ___ people over there?",
+      "options": [
+        "those",
+        "these",
+        "that"
+      ],
+      "answer": "those"
+    },
+    {
+      "id": "en.a1.this-that.ex04",
+      "type": "choice",
+      "prompt": "___ is my friend Sara. (la presenti)",
+      "options": [
+        "This",
+        "These",
+        "Those"
+      ],
+      "answer": "This"
+    },
+    {
+      "id": "en.a1.this-that.ex05",
+      "type": "fix",
+      "prompt": "That books are mine.",
+      "answers": [
+        "Those books are mine."
+      ]
+    },
+    {
+      "id": "en.a1.this-that.ex06",
+      "type": "fix",
+      "prompt": "These is my bag.",
+      "answers": [
+        "This is my bag."
+      ]
+    },
+    {
+      "id": "en.a1.this-that.ex07",
+      "type": "transform",
+      "prompt": "Volgi al plurale: This bag is expensive.",
+      "answers": [
+        "These bags are expensive."
+      ]
+    },
+    {
+      "id": "en.a1.this-that.ex08",
+      "type": "order",
+      "prompt": "Quelle sono le mie chiavi.",
+      "answers": [
+        "Those are my keys."
+      ]
+    },
+    {
+      "id": "en.a1.this-that.ex09",
+      "type": "translate",
+      "prompt": "Quanto costa questo?",
+      "answers": [
+        "How much is this?",
+        "How much does this cost?"
+      ]
+    },
+    {
+      "id": "en.a1.this-that.ex10",
+      "type": "translate",
+      "prompt": "Mi piacciono queste scarpe.",
+      "answers": [
+        "I like these shoes."
+      ]
+    },
+    {
+      "id": "en.a1.this-that.ex11",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Telefoni a un'amica e ti presenti: sei Giulia.",
+      "options": [
+        "Hi, this is Giulia.",
+        "Hi, these is Giulia.",
+        "Hi, that are Giulia.",
+        "Hi, is Giulia."
+      ],
+      "answer": "Hi, this is Giulia."
+    },
+    {
+      "id": "en.a1.this-that.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "In un negozio indichi una giacca lontana e chiedi quanto costa.",
+      "options": [
+        "How much is that jacket?",
+        "How much is those jacket?",
+        "How much are that jacket?",
+        "How much is these jacket?"
+      ],
+      "answer": "How much is that jacket?"
+    }
+  ]
+}

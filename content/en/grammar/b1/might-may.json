@@ -1,0 +1,196 @@
+{
+  "id": "en.b1.might-may",
+  "level": "B1",
+  "title": "May, might e could: la possibilità",
+  "rule": "*May*, *might* e *could* + verbo base indicano che qualcosa è possibile ma non sicuro: *It might rain later* («forse più tardi piove»). *She may be at home. That could be a problem.* Nel parlato *might* è il più comune.\n\nNegativa: *might not*, *may not* («forse no»): *I might not come tonight.* Attenzione: *couldn't* non indica una possibilità negativa ma un'impossibilità: *That couldn't be true* («non può essere vero»).\n\nSono uguali per tutte le persone e non vogliono *to*. In alternativa si può usare *maybe* con il verbo normale: *Maybe I'll go* = *I might go*. *Maybe* (una parola) è un avverbio; *may be* (due parole) è un verbo: *She may be tired.* *May* si usa anche per chiedere un permesso in modo formale: *May I come in?*",
+  "table": {
+    "headers": [
+      "Forma",
+      "Significato",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "might / may + base",
+        "forse sì",
+        "I might go to the party."
+      ],
+      [
+        "might not / may not + base",
+        "forse no",
+        "He might not know."
+      ],
+      [
+        "could + base",
+        "è possibile",
+        "It could be expensive."
+      ],
+      [
+        "maybe + verbo",
+        "forse",
+        "Maybe she's sick."
+      ],
+      [
+        "May I...?",
+        "permesso (formale)",
+        "May I use your phone?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "Take a jacket. It might get cold tonight.",
+      "it": "Prendi una giacca. Stasera potrebbe fare freddo."
+    },
+    {
+      "en": "I may be a little late.",
+      "it": "Potrei fare un po' tardi."
+    },
+    {
+      "en": "We might not have enough time.",
+      "it": "Potremmo non avere abbastanza tempo."
+    },
+    {
+      "en": "Don't eat that mushroom. It could be poisonous.",
+      "it": "Non mangiare quel fungo. Potrebbe essere velenoso."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "It might to rain.",
+      "right": "It might rain.",
+      "why": "Dopo might il verbo va senza to."
+    },
+    {
+      "wrong": "He mights be at work.",
+      "right": "He might be at work.",
+      "why": "Might non prende la -s."
+    },
+    {
+      "wrong": "May be she's tired.",
+      "right": "Maybe she's tired.",
+      "why": "Maybe (forse) si scrive in una parola."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b1.might-may.ex01",
+      "type": "fill",
+      "prompt": "Take an umbrella. It ___ rain later.",
+      "answers": [
+        "might",
+        "may",
+        "could"
+      ]
+    },
+    {
+      "id": "en.b1.might-may.ex02",
+      "type": "fill",
+      "prompt": "I'm not sure, but I ___ come to the party. (forse no)",
+      "answers": [
+        "might not",
+        "may not"
+      ]
+    },
+    {
+      "id": "en.b1.might-may.ex03",
+      "type": "choice",
+      "prompt": "Quale frase indica una possibilità?",
+      "options": [
+        "She might be at the gym.",
+        "She must to be at the gym.",
+        "She mights be at the gym."
+      ],
+      "answer": "She might be at the gym."
+    },
+    {
+      "id": "en.b1.might-may.ex04",
+      "type": "choice",
+      "prompt": "___ I ask you a question? (formale)",
+      "options": [
+        "May",
+        "Will",
+        "Must"
+      ],
+      "answer": "May"
+    },
+    {
+      "id": "en.b1.might-may.ex05",
+      "type": "choice",
+      "prompt": "Don't touch that wire. It ___ be dangerous.",
+      "options": [
+        "could",
+        "coulds",
+        "could to"
+      ],
+      "answer": "could"
+    },
+    {
+      "id": "en.b1.might-may.ex06",
+      "type": "transform",
+      "prompt": "Riscrivi con «might»: Maybe we will go to the beach.",
+      "answers": [
+        "We might go to the beach."
+      ]
+    },
+    {
+      "id": "en.b1.might-may.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con «maybe»: She might be sick.",
+      "answers": [
+        "Maybe she's sick.",
+        "Maybe she is sick."
+      ]
+    },
+    {
+      "id": "en.b1.might-may.ex08",
+      "type": "fix",
+      "prompt": "He might to arrive late.",
+      "answers": [
+        "He might arrive late."
+      ]
+    },
+    {
+      "id": "en.b1.might-may.ex09",
+      "type": "fix",
+      "prompt": "May be the store is closed.",
+      "answers": [
+        "Maybe the store is closed.",
+        "The store may be closed.",
+        "The store might be closed."
+      ]
+    },
+    {
+      "id": "en.b1.might-may.ex10",
+      "type": "order",
+      "prompt": "Potrei cambiare lavoro.",
+      "answers": [
+        "I might change jobs."
+      ]
+    },
+    {
+      "id": "en.b1.might-may.ex11",
+      "type": "translate",
+      "prompt": "Forse stasera non esco.",
+      "answers": [
+        "I might not go out tonight.",
+        "I may not go out tonight.",
+        "Maybe I won't go out tonight.",
+        "Maybe I'm not going out tonight."
+      ]
+    },
+    {
+      "id": "en.b1.might-may.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico ti invita a cena sabato. Non sei sicuro di essere libero.",
+      "options": [
+        "I'm not sure. I might be busy.",
+        "I'm not sure. I might busy.",
+        "I'm not sure. I might to be busy.",
+        "I'm not sure. I mights be busy."
+      ],
+      "answer": "I'm not sure. I might be busy."
+    }
+  ]
+}

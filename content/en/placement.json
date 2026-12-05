@@ -1,0 +1,244 @@
+{
+  "questions": [
+    {
+      "id": "en.placement.q01",
+      "level": "A1",
+      "prompt": "She ___ a teacher.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "en.placement.q02",
+      "level": "A1",
+      "prompt": "___ you like chocolate?",
+      "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+      ],
+      "answer": "Do"
+    },
+    {
+      "id": "en.placement.q03",
+      "level": "A1",
+      "prompt": "There ___ two cats in the garden.",
+      "options": [
+        "are",
+        "is",
+        "be",
+        "has"
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "en.placement.q04",
+      "level": "A1",
+      "prompt": "My brother ___ swim very well.",
+      "options": [
+        "can",
+        "cans",
+        "can to",
+        "is can"
+      ],
+      "answer": "can"
+    },
+    {
+      "id": "en.placement.q05",
+      "level": "A2",
+      "prompt": "Yesterday we ___ to the beach.",
+      "options": [
+        "went",
+        "go",
+        "gone",
+        "goed"
+      ],
+      "answer": "went"
+    },
+    {
+      "id": "en.placement.q06",
+      "level": "A2",
+      "prompt": "Look! It ___.",
+      "options": [
+        "is raining",
+        "rains",
+        "rain",
+        "raining"
+      ],
+      "answer": "is raining"
+    },
+    {
+      "id": "en.placement.q07",
+      "level": "A2",
+      "prompt": "My car is ___ than yours.",
+      "options": [
+        "older",
+        "more old",
+        "oldest",
+        "the older"
+      ],
+      "answer": "older"
+    },
+    {
+      "id": "en.placement.q08",
+      "level": "A2",
+      "prompt": "I bought some flour because I ___ make a cake tomorrow.",
+      "options": [
+        "am going to",
+        "go to",
+        "will to",
+        "going"
+      ],
+      "answer": "am going to"
+    },
+    {
+      "id": "en.placement.q09",
+      "level": "B1",
+      "prompt": "I ___ to London three times so far.",
+      "options": [
+        "have been",
+        "went",
+        "am",
+        "have went"
+      ],
+      "answer": "have been"
+    },
+    {
+      "id": "en.placement.q10",
+      "level": "B1",
+      "prompt": "If it rains tomorrow, we ___ at home.",
+      "options": [
+        "will stay",
+        "would stay",
+        "stayed",
+        "had stayed"
+      ],
+      "answer": "will stay"
+    },
+    {
+      "id": "en.placement.q11",
+      "level": "B1",
+      "prompt": "This bridge ___ in 1932.",
+      "options": [
+        "was built",
+        "built",
+        "is built",
+        "has built"
+      ],
+      "answer": "was built"
+    },
+    {
+      "id": "en.placement.q12",
+      "level": "B1",
+      "prompt": "You ___ wear a seatbelt. It’s the law.",
+      "options": [
+        "must",
+        "mustn’t",
+        "don’t have to",
+        "can’t"
+      ],
+      "answer": "must"
+    },
+    {
+      "id": "en.placement.q13",
+      "level": "B2",
+      "prompt": "If I had known about the meeting, I ___ it.",
+      "options": [
+        "would have attended",
+        "would attend",
+        "will attend",
+        "had attended"
+      ],
+      "answer": "would have attended"
+    },
+    {
+      "id": "en.placement.q14",
+      "level": "B2",
+      "prompt": "She said, “I am tired.” She told me that she ___ tired.",
+      "options": [
+        "was",
+        "is being",
+        "will be",
+        "has"
+      ],
+      "answer": "was"
+    },
+    {
+      "id": "en.placement.q15",
+      "level": "B2",
+      "prompt": "I’m looking forward to ___ you.",
+      "options": [
+        "seeing",
+        "see",
+        "have seen",
+        "be seeing"
+      ],
+      "answer": "seeing"
+    },
+    {
+      "id": "en.placement.q16",
+      "level": "B2",
+      "prompt": "The meeting has been ___ until next week. (rimandata)",
+      "options": [
+        "put off",
+        "put out",
+        "put up",
+        "put down"
+      ],
+      "answer": "put off"
+    },
+    {
+      "id": "en.placement.q17",
+      "level": "C1",
+      "prompt": "Not only ___ late, but he also forgot the documents.",
+      "options": [
+        "did he arrive",
+        "he arrived",
+        "he did arrive",
+        "arrived he"
+      ],
+      "answer": "did he arrive"
+    },
+    {
+      "id": "en.placement.q18",
+      "level": "C1",
+      "prompt": "What I really need ___ a long vacation.",
+      "options": [
+        "is",
+        "are",
+        "it is",
+        "being"
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "en.placement.q19",
+      "level": "C1",
+      "prompt": "The committee recommended that he ___ the position.",
+      "options": [
+        "be given",
+        "is given",
+        "was given",
+        "to be given"
+      ],
+      "answer": "be given"
+    },
+    {
+      "id": "en.placement.q20",
+      "level": "C1",
+      "prompt": "Had I known you were coming, I ___ dinner.",
+      "options": [
+        "would have cooked",
+        "will cook",
+        "had cooked",
+        "would cook"
+      ],
+      "answer": "would have cooked"
+    }
+  ]
+}

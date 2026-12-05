@@ -1,0 +1,194 @@
+{
+  "id": "en.c1.unreal-past",
+  "level": "C1",
+  "title": "Would rather, it's time, as if",
+  "rule": "Alcune espressioni usano il *past simple* per parlare del presente o del futuro, perché indicano qualcosa di irreale o desiderato. *Would rather* + soggetto + *past simple* = «preferirei che qualcuno facesse»: *I'd rather you didn't smoke here* («preferirei che non fumassi qui»). Se il soggetto è lo stesso, invece, si usa il verbo base: *I'd rather stay home.*\n\n*It's time* + soggetto + *past simple* = «è ora che qualcuno faccia qualcosa», spesso con una sfumatura di critica: *It's time we left.* *It's high time you found a job.* Senza critica si usa *it's time to* + base: *It's time to go.*\n\n*As if* e *as though* + *past simple* indicano un paragone irreale: *He talks as if he knew everything* («come se sapesse tutto», ma non è così). Se il paragone è probabile si usa il presente: *It looks as if it's going to rain.* Per un'irrealtà passata si usa il *past perfect*: *She looked as if she had seen a ghost.*",
+  "table": {
+    "headers": [
+      "Espressione",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "would rather (stesso soggetto)",
+        "'d rather + base",
+        "I'd rather walk."
+      ],
+      [
+        "would rather (soggetto diverso)",
+        "'d rather + soggetto + past",
+        "I'd rather you came tomorrow."
+      ],
+      [
+        "it's time",
+        "it's (high) time + soggetto + past",
+        "It's time we went home."
+      ],
+      [
+        "as if (irreale)",
+        "as if + past / past perfect",
+        "He acts as if he owned the place."
+      ],
+      [
+        "as if (probabile)",
+        "as if + present",
+        "It looks as if she's tired."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I'd rather you didn't tell anyone.",
+      "it": "Preferirei che non lo dicessi a nessuno."
+    },
+    {
+      "en": "It's high time the government did something.",
+      "it": "È ora che il governo faccia qualcosa."
+    },
+    {
+      "en": "She treats me as if I were a child.",
+      "it": "Mi tratta come se fossi un bambino."
+    },
+    {
+      "en": "Would you rather eat in or go out?",
+      "it": "Preferisci mangiare a casa o uscire?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I'd rather you don't come.",
+      "right": "I'd rather you didn't come.",
+      "why": "Con un soggetto diverso, dopo would rather si usa il past simple."
+    },
+    {
+      "wrong": "It's time we go.",
+      "right": "It's time we went.",
+      "why": "Dopo it's time + soggetto si usa il past simple."
+    },
+    {
+      "wrong": "I'd rather to stay here.",
+      "right": "I'd rather stay here.",
+      "why": "Would rather vuole il verbo base senza to."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c1.unreal-past.ex01",
+      "type": "fill",
+      "prompt": "I'd rather you ___ (not / call) me after ten.",
+      "answers": [
+        "didn't call"
+      ]
+    },
+    {
+      "id": "en.c1.unreal-past.ex02",
+      "type": "fill",
+      "prompt": "It's time we ___ (go) home. It's late.",
+      "answers": [
+        "went"
+      ]
+    },
+    {
+      "id": "en.c1.unreal-past.ex03",
+      "type": "fill",
+      "prompt": "I'd rather ___ (stay) in tonight.",
+      "answers": [
+        "stay"
+      ]
+    },
+    {
+      "id": "en.c1.unreal-past.ex04",
+      "type": "choice",
+      "prompt": "He talks as if he ___ the boss.",
+      "options": [
+        "were",
+        "is being",
+        "be"
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "en.c1.unreal-past.ex05",
+      "type": "choice",
+      "prompt": "It's high time you ___ a job.",
+      "options": [
+        "got",
+        "get",
+        "will get"
+      ],
+      "answer": "got"
+    },
+    {
+      "id": "en.c1.unreal-past.ex06",
+      "type": "choice",
+      "prompt": "Would you rather ___ by train or by plane?",
+      "options": [
+        "travel",
+        "to travel",
+        "traveling"
+      ],
+      "answer": "travel"
+    },
+    {
+      "id": "en.c1.unreal-past.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con «I'd rather you»: Please don't smoke in the car.",
+      "answers": [
+        "I'd rather you didn't smoke in the car.",
+        "I would rather you didn't smoke in the car."
+      ]
+    },
+    {
+      "id": "en.c1.unreal-past.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «It's time we»: We should leave now.",
+      "answers": [
+        "It's time we left.",
+        "It is time we left.",
+        "It's time we left now.",
+        "It is time we left now."
+      ]
+    },
+    {
+      "id": "en.c1.unreal-past.ex09",
+      "type": "fix",
+      "prompt": "I'd rather you don't tell him.",
+      "answers": [
+        "I'd rather you didn't tell him.",
+        "I would rather you didn't tell him."
+      ]
+    },
+    {
+      "id": "en.c1.unreal-past.ex10",
+      "type": "fix",
+      "prompt": "It's high time you go to bed.",
+      "answers": [
+        "It's high time you went to bed.",
+        "It is high time you went to bed."
+      ]
+    },
+    {
+      "id": "en.c1.unreal-past.ex11",
+      "type": "translate",
+      "prompt": "Preferirei che venissi domani.",
+      "answers": [
+        "I'd rather you came tomorrow.",
+        "I would rather you came tomorrow."
+      ]
+    },
+    {
+      "id": "en.c1.unreal-past.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega vuole fare una pausa, ma la scadenza è vicina. Gli dici che preferiresti finire prima il lavoro, insieme.",
+      "options": [
+        "I'd rather we finished the work first.",
+        "I'd rather we will finish the work first.",
+        "I'd rather to finish the work first we.",
+        "I'd rather we to finish the work first."
+      ],
+      "answer": "I'd rather we finished the work first."
+    }
+  ]
+}

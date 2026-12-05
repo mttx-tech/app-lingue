@@ -1,0 +1,199 @@
+{
+  "id": "en.b2.passive-advanced",
+  "level": "B2",
+  "title": "Passivo avanzato",
+  "rule": "Con verbi come *say*, *believe*, *think*, *know*, *report* ed *expect* si usa spesso un passivo impersonale, tipico delle notizie e dei testi formali: *It is said that he is very rich*, oppure con il soggetto personale *He is said to be very rich* («si dice che sia molto ricco»).\n\nCon il soggetto personale, se il fatto è avvenuto prima si usa *to have* + participio: *She is believed to have left the country* («si crede che abbia lasciato il paese»). Per un'azione in corso: *to be* + *-ing* (*He is thought to be hiding*).\n\nI verbi con due complementi (*give*, *send*, *offer*, *show*, *tell*) hanno due passivi possibili; di solito la persona diventa il soggetto: *I was given a present*, più naturale di *A present was given to me*. Altre forme utili: passivo con *-ing* (*I don't like being told what to do*) e con l'infinito (*She expects to be promoted*).",
+  "table": {
+    "headers": [
+      "Struttura",
+      "Esempio",
+      "Italiano"
+    ],
+    "rows": [
+      [
+        "It is said that...",
+        "It is said that the house is haunted.",
+        "Si dice che la casa sia infestata."
+      ],
+      [
+        "soggetto + is said to + base",
+        "The house is said to be haunted.",
+        "(stesso significato)"
+      ],
+      [
+        "soggetto + is believed to have + participio",
+        "He is believed to have escaped.",
+        "Si crede che sia fuggito."
+      ],
+      [
+        "persona come soggetto",
+        "I was offered a job.",
+        "Mi è stato offerto un lavoro."
+      ],
+      [
+        "being + participio",
+        "I hate being interrupted.",
+        "Odio essere interrotto."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "It is believed that the painting is a fake.",
+      "it": "Si crede che il quadro sia un falso."
+    },
+    {
+      "en": "The CEO is expected to resign next week.",
+      "it": "Si prevede che l'amministratore delegato si dimetta la settimana prossima."
+    },
+    {
+      "en": "She was given a second chance.",
+      "it": "Le è stata data una seconda possibilità."
+    },
+    {
+      "en": "Nobody likes being ignored.",
+      "it": "A nessuno piace essere ignorato."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "He is said that he is rich.",
+      "right": "He is said to be rich.",
+      "why": "Con il soggetto personale si usa to + verbo (oppure It is said that he is rich)."
+    },
+    {
+      "wrong": "She is thought to leave yesterday.",
+      "right": "She is thought to have left yesterday.",
+      "why": "Per un fatto passato serve to have + participio."
+    },
+    {
+      "wrong": "I don't like being interrupt.",
+      "right": "I don't like being interrupted.",
+      "why": "Dopo being serve il participio."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b2.passive-advanced.ex01",
+      "type": "fill",
+      "prompt": "It ___ (say) that the castle is haunted.",
+      "answers": [
+        "is said"
+      ]
+    },
+    {
+      "id": "en.b2.passive-advanced.ex02",
+      "type": "fill",
+      "prompt": "He is believed ___ (have) left the country last year.",
+      "answers": [
+        "to have"
+      ]
+    },
+    {
+      "id": "en.b2.passive-advanced.ex03",
+      "type": "fill",
+      "prompt": "I was ___ (offer) a job in Boston.",
+      "answers": [
+        "offered"
+      ]
+    },
+    {
+      "id": "en.b2.passive-advanced.ex04",
+      "type": "choice",
+      "prompt": "The president is expected ___ a speech tomorrow.",
+      "options": [
+        "to give",
+        "giving",
+        "that he gives"
+      ],
+      "answer": "to give"
+    },
+    {
+      "id": "en.b2.passive-advanced.ex05",
+      "type": "choice",
+      "prompt": "The thief is thought ___ the city already.",
+      "options": [
+        "to have left",
+        "to leave",
+        "that left"
+      ],
+      "answer": "to have left"
+    },
+    {
+      "id": "en.b2.passive-advanced.ex06",
+      "type": "choice",
+      "prompt": "I hate ___ what to do.",
+      "options": [
+        "being told",
+        "to tell",
+        "telling"
+      ],
+      "answer": "being told"
+    },
+    {
+      "id": "en.b2.passive-advanced.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con il soggetto personale: It is said that she is a great cook.",
+      "answers": [
+        "She is said to be a great cook.",
+        "She's said to be a great cook."
+      ]
+    },
+    {
+      "id": "en.b2.passive-advanced.ex08",
+      "type": "transform",
+      "prompt": "Volgi al passivo con la persona come soggetto: They sent me an email.",
+      "answers": [
+        "I was sent an email."
+      ]
+    },
+    {
+      "id": "en.b2.passive-advanced.ex09",
+      "type": "fix",
+      "prompt": "It is believed him to be guilty.",
+      "answers": [
+        "He is believed to be guilty.",
+        "He's believed to be guilty.",
+        "It is believed that he is guilty.",
+        "It's believed that he is guilty.",
+        "It is believed that he's guilty.",
+        "It's believed that he's guilty."
+      ]
+    },
+    {
+      "id": "en.b2.passive-advanced.ex10",
+      "type": "fix",
+      "prompt": "She is reported to win the election last year.",
+      "answers": [
+        "She is reported to have won the election last year.",
+        "It is reported that she won the election last year."
+      ]
+    },
+    {
+      "id": "en.b2.passive-advanced.ex11",
+      "type": "translate",
+      "prompt": "Si dice che sia molto ricco.",
+      "answers": [
+        "He is said to be very rich.",
+        "He's said to be very rich.",
+        "It is said that he is very rich.",
+        "It's said that he is very rich.",
+        "It's said that he's very rich.",
+        "It is said that he's very rich."
+      ]
+    },
+    {
+      "id": "en.b2.passive-advanced.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "In un articolo devi scrivere in modo formale che si prevede un aumento dei prezzi.",
+      "options": [
+        "Prices are expected to rise.",
+        "Prices are expected rising.",
+        "It is expected prices to rise.",
+        "Prices expect to be rise."
+      ],
+      "answer": "Prices are expected to rise."
+    }
+  ]
+}

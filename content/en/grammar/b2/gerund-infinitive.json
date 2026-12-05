@@ -1,0 +1,185 @@
+{
+  "id": "en.b2.gerund-infinitive",
+  "level": "B2",
+  "title": "Gerundio o infinito: quando cambia il significato",
+  "rule": "Alcuni verbi possono essere seguiti sia da *-ing* sia da *to* + verbo, ma con significati diversi. *Remember* e *forget*: con *-ing* si riferiscono a un ricordo del passato (*I remember meeting her*, «ricordo di averla conosciuta»), con *to* a qualcosa da fare (*Remember to call her*, «ricordati di chiamarla»).\n\n*Stop* + *-ing* = smettere di fare qualcosa (*I stopped smoking*); *stop* + *to* = fermarsi per fare qualcos'altro (*I stopped to smoke*, «mi sono fermato a fumare»). *Try* + *-ing* = provare come esperimento (*Try restarting the computer*); *try* + *to* = sforzarsi (*I tried to open the door, but it was locked*).\n\n*Regret* + *-ing* = rimpiangere qualcosa che si è fatto (*I regret saying that*); *regret* + *to* = formula per annunciare una brutta notizia (*We regret to inform you...*). *Go on* + *-ing* = continuare la stessa cosa; *go on* + *to* = passare a qualcosa di nuovo.",
+  "table": {
+    "headers": [
+      "Verbo",
+      "Con -ing",
+      "Con to"
+    ],
+    "rows": [
+      [
+        "remember / forget",
+        "ricordo del passato: I remember locking the door.",
+        "cosa da fare: Remember to lock the door."
+      ],
+      [
+        "stop",
+        "smettere: He stopped drinking.",
+        "fermarsi per: He stopped to drink some water."
+      ],
+      [
+        "try",
+        "provare: Try adding some salt.",
+        "sforzarsi: I tried to stay awake."
+      ],
+      [
+        "regret",
+        "rimpiangere: I regret leaving.",
+        "annunciare: We regret to tell you..."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I'll never forget seeing the Grand Canyon for the first time.",
+      "it": "Non dimenticherò mai la prima volta che ho visto il Grand Canyon."
+    },
+    {
+      "en": "Don't forget to buy bread.",
+      "it": "Non dimenticare di comprare il pane."
+    },
+    {
+      "en": "We stopped to look at the view.",
+      "it": "Ci siamo fermati a guardare il panorama."
+    },
+    {
+      "en": "If you can't sleep, try drinking warm milk.",
+      "it": "Se non riesci a dormire, prova a bere latte caldo."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Remember locking the door when you leave.",
+      "right": "Remember to lock the door when you leave.",
+      "why": "Per una cosa da fare: remember to."
+    },
+    {
+      "wrong": "I stopped to smoke three years ago.",
+      "right": "I stopped smoking three years ago.",
+      "why": "«Smettere» si dice stop + -ing."
+    },
+    {
+      "wrong": "I don't remember to meet him.",
+      "right": "I don't remember meeting him.",
+      "why": "Per un ricordo del passato: remember + -ing."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b2.gerund-infinitive.ex01",
+      "type": "fill",
+      "prompt": "Did you remember ___ (send) the email?",
+      "answers": [
+        "to send"
+      ]
+    },
+    {
+      "id": "en.b2.gerund-infinitive.ex02",
+      "type": "fill",
+      "prompt": "I'll never forget ___ (meet) you for the first time.",
+      "answers": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "en.b2.gerund-infinitive.ex03",
+      "type": "fill",
+      "prompt": "He stopped ___ (smoke) when his son was born.",
+      "answers": [
+        "smoking"
+      ]
+    },
+    {
+      "id": "en.b2.gerund-infinitive.ex04",
+      "type": "choice",
+      "prompt": "We stopped at a gas station ___ some coffee.",
+      "options": [
+        "to buy",
+        "buying",
+        "buy"
+      ],
+      "answer": "to buy"
+    },
+    {
+      "id": "en.b2.gerund-infinitive.ex05",
+      "type": "choice",
+      "prompt": "The laptop won't turn on. Try ___ it in.",
+      "options": [
+        "plugging",
+        "to plug",
+        "plug"
+      ],
+      "answer": "plugging"
+    },
+    {
+      "id": "en.b2.gerund-infinitive.ex06",
+      "type": "choice",
+      "prompt": "I regret ___ him the truth. Now he's angry.",
+      "options": [
+        "telling",
+        "to tell",
+        "tell"
+      ],
+      "answer": "telling"
+    },
+    {
+      "id": "en.b2.gerund-infinitive.ex07",
+      "type": "choice",
+      "prompt": "Quale frase significa «mi sono fermato per parlare con lei»?",
+      "options": [
+        "I stopped to talk to her.",
+        "I stopped talking to her."
+      ],
+      "answer": "I stopped to talk to her."
+    },
+    {
+      "id": "en.b2.gerund-infinitive.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «remember»: Don't forget to water the plants.",
+      "answers": [
+        "Remember to water the plants."
+      ]
+    },
+    {
+      "id": "en.b2.gerund-infinitive.ex09",
+      "type": "fix",
+      "prompt": "Don't forget locking the car.",
+      "answers": [
+        "Don't forget to lock the car."
+      ]
+    },
+    {
+      "id": "en.b2.gerund-infinitive.ex10",
+      "type": "fix",
+      "prompt": "She stopped to eat meat years ago.",
+      "answers": [
+        "She stopped eating meat years ago."
+      ]
+    },
+    {
+      "id": "en.b2.gerund-infinitive.ex11",
+      "type": "translate",
+      "prompt": "Ricordati di chiamarmi.",
+      "answers": [
+        "Remember to call me.",
+        "Don't forget to call me."
+      ]
+    },
+    {
+      "id": "en.b2.gerund-infinitive.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "La tua amica non trova le chiavi. Le chiedi se si ricorda di averle messe in borsa.",
+      "options": [
+        "Do you remember putting them in your bag?",
+        "Do you remember to put them in your bag?",
+        "Do you remember put them in your bag?",
+        "Do you remember to putting them in your bag?"
+      ],
+      "answer": "Do you remember putting them in your bag?"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "en.a2.going-to",
+  "level": "A2",
+  "title": "Futuro con going to",
+  "rule": "*Be going to* + verbo base esprime intenzioni e progetti già decisi: *I'm going to study medicine.* *We're going to visit my aunt on Sunday.*\n\nSi usa anche per le previsioni basate su ciò che si vede adesso: *Look at those clouds. It's going to rain.*\n\nPer gli appuntamenti già fissati (con orario, biglietti, accordi) si usa spesso il *present continuous*: *I'm meeting Anna at six.* Nel parlato americano *going to* si pronuncia spesso «*gonna*», ma non si scrive così nei testi formali.",
+  "table": {
+    "headers": [
+      "Forma",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "affermativa",
+        "am/is/are going to + base",
+        "I'm going to call her."
+      ],
+      [
+        "negativa",
+        "am/is/are not going to + base",
+        "She isn't going to come."
+      ],
+      [
+        "domanda",
+        "am/is/are + soggetto + going to + base?",
+        "Are you going to buy it?"
+      ],
+      [
+        "appuntamento fissato",
+        "present continuous",
+        "We're flying to Paris on Friday."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I'm going to learn to drive this year.",
+      "it": "Quest'anno imparerò a guidare."
+    },
+    {
+      "en": "What are you going to do this weekend?",
+      "it": "Cosa farai questo fine settimana?"
+    },
+    {
+      "en": "Be careful! You're going to fall!",
+      "it": "Attento! Stai per cadere!"
+    },
+    {
+      "en": "I'm having dinner with my parents tonight.",
+      "it": "Stasera ceno con i miei genitori."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I going to visit Rome.",
+      "right": "I'm going to visit Rome.",
+      "why": "Serve to be prima di going to."
+    },
+    {
+      "wrong": "She is going to studies.",
+      "right": "She is going to study.",
+      "why": "Dopo going to il verbo è alla forma base."
+    },
+    {
+      "wrong": "Tomorrow I go to the dentist at four.",
+      "right": "Tomorrow I'm going to the dentist at four.",
+      "why": "Per un appuntamento fissato si usa il present continuous."
+    },
+    {
+      "wrong": "Are you go to come?",
+      "right": "Are you going to come?",
+      "why": "La forma completa è going to + verbo base."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a2.going-to.ex01",
+      "type": "fill",
+      "prompt": "We ___ (visit) my grandparents next weekend.",
+      "answers": [
+        "are going to visit",
+        "are visiting"
+      ]
+    },
+    {
+      "id": "en.a2.going-to.ex02",
+      "type": "fill",
+      "prompt": "I ___ (not / buy) a new car this year.",
+      "answers": [
+        "am not going to buy"
+      ]
+    },
+    {
+      "id": "en.a2.going-to.ex03",
+      "type": "choice",
+      "prompt": "Look at the sky! It ___ rain.",
+      "options": [
+        "is going to",
+        "goes to",
+        "is going"
+      ],
+      "answer": "is going to"
+    },
+    {
+      "id": "en.a2.going-to.ex04",
+      "type": "choice",
+      "prompt": "What ___ you going to cook tonight?",
+      "options": [
+        "are",
+        "do",
+        "will"
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "en.a2.going-to.ex05",
+      "type": "transform",
+      "prompt": "Fai la domanda: She is going to move to Berlin.",
+      "answers": [
+        "Is she going to move to Berlin?"
+      ]
+    },
+    {
+      "id": "en.a2.going-to.ex06",
+      "type": "transform",
+      "prompt": "Rendi negativa: They are going to sell the house.",
+      "answers": [
+        "They aren't going to sell the house."
+      ]
+    },
+    {
+      "id": "en.a2.going-to.ex07",
+      "type": "fix",
+      "prompt": "I am going to started a new job.",
+      "answers": [
+        "I'm going to start a new job."
+      ]
+    },
+    {
+      "id": "en.a2.going-to.ex08",
+      "type": "fix",
+      "prompt": "He going to call you later.",
+      "answers": [
+        "He's going to call you later.",
+        "He is going to call you later."
+      ]
+    },
+    {
+      "id": "en.a2.going-to.ex09",
+      "type": "order",
+      "prompt": "Cosa farai domani?",
+      "answers": [
+        "What are you going to do tomorrow?"
+      ]
+    },
+    {
+      "id": "en.a2.going-to.ex10",
+      "type": "translate",
+      "prompt": "Stasera vedo Luca alle otto.",
+      "answers": [
+        "I'm meeting Luca at eight tonight.",
+        "I'm seeing Luca at eight tonight.",
+        "Tonight I'm meeting Luca at eight.",
+        "Tonight I'm seeing Luca at eight.",
+        "I'm meeting Luca tonight at eight.",
+        "I'm seeing Luca tonight at eight.",
+        "I'm going to meet Luca at eight tonight.",
+        "I'm going to see Luca at eight tonight.",
+        "I'm going to meet Luca tonight at eight.",
+        "I'm going to see Luca tonight at eight.",
+        "I'm meeting Luca at 8 tonight.",
+        "I'm seeing Luca at 8 tonight."
+      ]
+    },
+    {
+      "id": "en.a2.going-to.ex11",
+      "type": "translate",
+      "prompt": "Studierò medicina. (hai già deciso)",
+      "answers": [
+        "I'm going to study medicine."
+      ]
+    },
+    {
+      "id": "en.a2.going-to.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega ti chiede i tuoi programmi per le vacanze. Hai già deciso di andare in Spagna.",
+      "options": [
+        "I'm going to go to Spain.",
+        "I go to Spain.",
+        "I'm going go to Spain.",
+        "I going to Spain."
+      ],
+      "answer": "I'm going to go to Spain."
+    }
+  ]
+}

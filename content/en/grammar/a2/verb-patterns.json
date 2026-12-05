@@ -1,0 +1,200 @@
+{
+  "id": "en.a2.verb-patterns",
+  "level": "A2",
+  "title": "Verbo + -ing o verbo + to",
+  "rule": "Quando un verbo è seguito da un altro verbo, il secondo va in *-ing* oppure all'infinito con *to*: dipende dal primo verbo.\n\nVogliono *-ing*: *enjoy*, *finish*, *stop*, *don't mind*, *go* (*go swimming*, *go shopping*). *Like*, *love* e *hate* vanno con *-ing* e, soprattutto in americano, anche con *to*: *I like swimming* / *I like to swim*.\n\nVogliono *to* + base: *want*, *need*, *decide*, *hope*, *plan*, *learn*, *would like*. *I want to travel.* *I'd like to book a table.* Dopo una preposizione si usa sempre *-ing*: *I'm good at drawing.* *Thanks for coming.*",
+  "table": {
+    "headers": [
+      "Verbo",
+      "Forma",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "enjoy, finish, stop, don't mind",
+        "-ing",
+        "I enjoy reading."
+      ],
+      [
+        "like, love, hate",
+        "-ing (o to)",
+        "She loves dancing."
+      ],
+      [
+        "want, need, decide, hope, learn",
+        "to + base",
+        "We want to leave."
+      ],
+      [
+        "would like",
+        "to + base",
+        "I'd like to come."
+      ],
+      [
+        "dopo una preposizione",
+        "-ing",
+        "Thanks for helping."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I really enjoy walking in the mountains.",
+      "it": "Mi piace molto camminare in montagna."
+    },
+    {
+      "en": "We decided to stay at home.",
+      "it": "Abbiamo deciso di restare a casa."
+    },
+    {
+      "en": "Would you like to come with us?",
+      "it": "Vuoi venire con noi?"
+    },
+    {
+      "en": "She's good at speaking in public.",
+      "it": "È brava a parlare in pubblico."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I enjoy to read.",
+      "right": "I enjoy reading.",
+      "why": "Enjoy vuole -ing."
+    },
+    {
+      "wrong": "I want go home.",
+      "right": "I want to go home.",
+      "why": "Want vuole to + verbo base."
+    },
+    {
+      "wrong": "I'd like going to Japan.",
+      "right": "I'd like to go to Japan.",
+      "why": "Would like vuole to + verbo base."
+    },
+    {
+      "wrong": "Thanks for help me.",
+      "right": "Thanks for helping me.",
+      "why": "Dopo una preposizione il verbo va in -ing."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a2.verb-patterns.ex01",
+      "type": "fill",
+      "prompt": "I finished ___ (work) at six.",
+      "answers": [
+        "working"
+      ]
+    },
+    {
+      "id": "en.a2.verb-patterns.ex02",
+      "type": "fill",
+      "prompt": "She wants ___ (become) a doctor.",
+      "answers": [
+        "to become"
+      ]
+    },
+    {
+      "id": "en.a2.verb-patterns.ex03",
+      "type": "fill",
+      "prompt": "Do you mind ___ (wait) a few minutes?",
+      "answers": [
+        "waiting"
+      ]
+    },
+    {
+      "id": "en.a2.verb-patterns.ex04",
+      "type": "choice",
+      "prompt": "We decided ___ a new car.",
+      "options": [
+        "to buy",
+        "buying",
+        "buy"
+      ],
+      "answer": "to buy"
+    },
+    {
+      "id": "en.a2.verb-patterns.ex05",
+      "type": "choice",
+      "prompt": "Let's go ___ this weekend!",
+      "options": [
+        "skiing",
+        "to ski",
+        "ski"
+      ],
+      "answer": "skiing"
+    },
+    {
+      "id": "en.a2.verb-patterns.ex06",
+      "type": "choice",
+      "prompt": "I'm interested in ___ Japanese.",
+      "options": [
+        "learning",
+        "to learn",
+        "learn"
+      ],
+      "answer": "learning"
+    },
+    {
+      "id": "en.a2.verb-patterns.ex07",
+      "type": "fix",
+      "prompt": "I hope seeing you soon.",
+      "answers": [
+        "I hope to see you soon.",
+        "I hope I see you soon.",
+        "I hope I'll see you soon."
+      ]
+    },
+    {
+      "id": "en.a2.verb-patterns.ex08",
+      "type": "fix",
+      "prompt": "My kids love play video games.",
+      "answers": [
+        "My kids love playing video games.",
+        "My kids love to play video games."
+      ]
+    },
+    {
+      "id": "en.a2.verb-patterns.ex09",
+      "type": "transform",
+      "prompt": "Riscrivi con «would like»: I want to visit New York.",
+      "answers": [
+        "I'd like to visit New York.",
+        "I would like to visit New York."
+      ]
+    },
+    {
+      "id": "en.a2.verb-patterns.ex10",
+      "type": "order",
+      "prompt": "Ho bisogno di parlare con te.",
+      "answers": [
+        "I need to talk to you."
+      ]
+    },
+    {
+      "id": "en.a2.verb-patterns.ex11",
+      "type": "translate",
+      "prompt": "Mi piace leggere.",
+      "answers": [
+        "I like reading.",
+        "I like to read.",
+        "I enjoy reading.",
+        "I love reading.",
+        "I love to read."
+      ]
+    },
+    {
+      "id": "en.a2.verb-patterns.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Inviti un amico al cinema stasera.",
+      "options": [
+        "Would you like to go to the movies tonight?",
+        "Would you like going to the movies tonight?",
+        "Would you like go to the movies tonight?",
+        "Do you like go to the movies tonight?"
+      ],
+      "answer": "Would you like to go to the movies tonight?"
+    }
+  ]
+}

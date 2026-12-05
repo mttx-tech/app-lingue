@@ -1,0 +1,195 @@
+{
+  "id": "en.b2.mixed-conditionals",
+  "level": "B2",
+  "title": "Condizionali misti",
+  "rule": "I condizionali misti uniscono tempi diversi nelle due parti della frase. Il più comune collega una condizione passata a una conseguenza presente: *If I had taken the job, I would be rich now* («se avessi accettato il lavoro, ora sarei ricco»). Struttura: *If* + *past perfect*, *would* + *base*.\n\nIl caso opposto collega una condizione presente (o sempre vera) a una conseguenza passata: *If I spoke French, I would have understood the movie* («se parlassi francese, avrei capito il film»). Struttura: *If* + *past simple*, *would have* + participio.\n\nPer scegliere i tempi, chiediti per ciascuna metà della frase se riguarda il passato o il presente. Parole come *now*, *today* e *still* aiutano a riconoscere la parte presente.",
+  "table": {
+    "headers": [
+      "Tipo",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "passato → presente",
+        "If + past perfect, would + base",
+        "If I had slept, I wouldn't be tired now."
+      ],
+      [
+        "presente → passato",
+        "If + past simple, would have + participio",
+        "If I were taller, I would have joined the team."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "If I had studied medicine, I would be a doctor now.",
+      "it": "Se avessi studiato medicina, ora sarei medico."
+    },
+    {
+      "en": "If she weren't so shy, she would have spoken to him.",
+      "it": "Se non fosse così timida, gli avrebbe parlato."
+    },
+    {
+      "en": "We wouldn't be lost if you had brought the map.",
+      "it": "Non saremmo smarriti se avessi portato la mappa."
+    },
+    {
+      "en": "If I didn't love you, I wouldn't have come all this way.",
+      "it": "Se non ti amassi, non avrei fatto tutta questa strada."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "If I had won the lottery, I would have been rich now.",
+      "right": "If I had won the lottery, I would be rich now.",
+      "why": "Con now la conseguenza è presente: would + base."
+    },
+    {
+      "wrong": "If I would speak German, I would have understood.",
+      "right": "If I spoke German, I would have understood.",
+      "why": "Dopo if non si usa would."
+    },
+    {
+      "wrong": "If you went to bed early last night, you wouldn't be tired.",
+      "right": "If you had gone to bed early last night, you wouldn't be tired.",
+      "why": "Last night: la condizione è passata, serve il past perfect."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b2.mixed-conditionals.ex01",
+      "type": "fill",
+      "prompt": "If I ___ (take) that job, I would live in London now.",
+      "answers": [
+        "had taken"
+      ]
+    },
+    {
+      "id": "en.b2.mixed-conditionals.ex02",
+      "type": "fill",
+      "prompt": "If she had caught the train, she ___ (be) here now.",
+      "answers": [
+        "would be"
+      ]
+    },
+    {
+      "id": "en.b2.mixed-conditionals.ex03",
+      "type": "fill",
+      "prompt": "If I ___ (not / be) afraid of flying, I would have visited you.",
+      "answers": [
+        "weren't",
+        "wasn't"
+      ]
+    },
+    {
+      "id": "en.b2.mixed-conditionals.ex04",
+      "type": "choice",
+      "prompt": "If you had listened to me, we ___ in this mess now.",
+      "options": [
+        "wouldn't be",
+        "wouldn't have been",
+        "won't be"
+      ],
+      "answer": "wouldn't be"
+    },
+    {
+      "id": "en.b2.mixed-conditionals.ex05",
+      "type": "choice",
+      "prompt": "Quale frase collega un fatto passato a una conseguenza presente?",
+      "options": [
+        "If I had saved money, I would have a car now.",
+        "If I saved money, I would have a car.",
+        "If I save money, I will have a car."
+      ],
+      "answer": "If I had saved money, I would have a car now."
+    },
+    {
+      "id": "en.b2.mixed-conditionals.ex06",
+      "type": "choice",
+      "prompt": "I'm hungry. If I ___ breakfast, I wouldn't be hungry now.",
+      "options": [
+        "had eaten",
+        "ate",
+        "would have eaten"
+      ],
+      "answer": "had eaten"
+    },
+    {
+      "id": "en.b2.mixed-conditionals.ex07",
+      "type": "transform",
+      "prompt": "Unisci in un condizionale misto partendo da «If I had»: I didn't learn to swim. I'm afraid of water now.",
+      "answers": [
+        "If I had learned to swim, I wouldn't be afraid of water now.",
+        "If I'd learned to swim, I wouldn't be afraid of water now.",
+        "If I had learnt to swim, I wouldn't be afraid of water now.",
+        "If I'd learnt to swim, I wouldn't be afraid of water now."
+      ]
+    },
+    {
+      "id": "en.b2.mixed-conditionals.ex08",
+      "type": "fix",
+      "prompt": "If I had gone to the doctor, I would have felt better now.",
+      "answers": [
+        "If I had gone to the doctor, I would feel better now.",
+        "If I'd gone to the doctor, I would feel better now.",
+        "If I'd gone to the doctor, I'd feel better now.",
+        "If I had gone to the doctor, I'd feel better now."
+      ]
+    },
+    {
+      "id": "en.b2.mixed-conditionals.ex09",
+      "type": "fix",
+      "prompt": "If I would know Spanish, I would have helped them.",
+      "answers": [
+        "If I knew Spanish, I would have helped them.",
+        "If I knew Spanish, I'd have helped them."
+      ]
+    },
+    {
+      "id": "en.b2.mixed-conditionals.ex10",
+      "type": "order",
+      "prompt": "Se avessi dormito di più, ora non sarei stanco.",
+      "answers": [
+        "I would not be tired now if I had slept more.",
+        "If I had slept more I would not be tired now."
+      ]
+    },
+    {
+      "id": "en.b2.mixed-conditionals.ex11",
+      "type": "translate",
+      "prompt": "Se avessi accettato quel lavoro, ora vivrei a New York.",
+      "answers": [
+        "If I had accepted that job, I would live in New York now.",
+        "If I'd accepted that job, I would live in New York now.",
+        "If I had accepted that job, I'd live in New York now.",
+        "If I'd accepted that job, I'd live in New York now.",
+        "If I had taken that job, I would live in New York now.",
+        "If I'd taken that job, I'd live in New York now.",
+        "If I had taken that job, I would be living in New York now.",
+        "If I had accepted that job, I would be living in New York now.",
+        "If I'd accepted that job, I'd be living in New York now.",
+        "If I'd taken that job, I'd be living in New York now.",
+        "If I had accepted that job, I'd be living in New York now.",
+        "If I had taken that job, I'd be living in New York now.",
+        "If I'd taken that job, I would live in New York now.",
+        "If I'd accepted that job, I would be living in New York now.",
+        "If I'd taken that job, I would be living in New York now."
+      ]
+    },
+    {
+      "id": "en.b2.mixed-conditionals.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Sei bloccato nel traffico con un collega. Gli dici che, se foste partiti prima, ora sareste già in ufficio.",
+      "options": [
+        "If we had left earlier, we would be at the office now.",
+        "If we left earlier, we would have been at the office now.",
+        "If we would have left earlier, we would be at the office now.",
+        "If we had left earlier, we will be at the office now."
+      ],
+      "answer": "If we had left earlier, we would be at the office now."
+    }
+  ]
+}

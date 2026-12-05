@@ -1,0 +1,192 @@
+{
+  "id": "en.b2.causative",
+  "level": "B2",
+  "title": "Have e get something done",
+  "rule": "Per dire che qualcuno fa qualcosa per noi (di solito a pagamento) si usa *have* + oggetto + participio: *I had my car repaired* («ho fatto riparare la macchina»). Senza questa struttura, *I repaired my car* significa che l'ho riparata io. È l'equivalente di «farsi fare» o «far fare».\n\n*Get* + oggetto + participio ha lo stesso significato ed è più informale: *I need to get my car fixed*. *Have* o *get* si coniugano nel tempo che serve: *I'm having my kitchen painted*. *We'll get it done tomorrow*.\n\nLa stessa struttura si usa per cose spiacevoli subite: *She had her bag stolen* («le hanno rubato la borsa»). Per far fare qualcosa a una persona si usa *have* + persona + verbo base, oppure *get* + persona + *to* + verbo: *I had the mechanic check the brakes*. *I got my brother to help me*.",
+  "table": {
+    "headers": [
+      "Struttura",
+      "Esempio",
+      "Italiano"
+    ],
+    "rows": [
+      [
+        "have + cosa + participio",
+        "I had my car washed.",
+        "Ho fatto lavare la macchina."
+      ],
+      [
+        "get + cosa + participio",
+        "I'll get the TV repaired.",
+        "Farò riparare la TV."
+      ],
+      [
+        "evento spiacevole",
+        "He had his phone stolen.",
+        "Gli hanno rubato il telefono."
+      ],
+      [
+        "have + persona + base",
+        "I had the plumber fix the sink.",
+        "Ho fatto riparare il lavandino all'idraulico."
+      ],
+      [
+        "get + persona + to + base",
+        "I got him to drive me home.",
+        "L'ho convinto a riaccompagnarmi a casa."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "We're having our house painted next week.",
+      "it": "La settimana prossima facciamo imbiancare la casa."
+    },
+    {
+      "en": "Where do you get your hair cut?",
+      "it": "Dove vai a tagliarti i capelli?"
+    },
+    {
+      "en": "I had my wallet stolen on the subway.",
+      "it": "Mi hanno rubato il portafoglio in metropolitana."
+    },
+    {
+      "en": "She got her sister to babysit.",
+      "it": "Ha convinto sua sorella a fare da babysitter."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I had repaired my car.",
+      "right": "I had my car repaired.",
+      "why": "Qui had è il verbo causativo: l'ordine è have + oggetto + participio. (I had repaired my car esiste, ma è un past perfect: l'ho riparata io.)"
+    },
+    {
+      "wrong": "I'm going to have my computer fix.",
+      "right": "I'm going to have my computer fixed.",
+      "why": "Serve il participio: fixed."
+    },
+    {
+      "wrong": "I got the mechanic check the car.",
+      "right": "I got the mechanic to check the car.",
+      "why": "Get + persona vuole to + verbo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b2.causative.ex01",
+      "type": "fill",
+      "prompt": "I need to have my eyes ___ (test).",
+      "answers": [
+        "tested"
+      ]
+    },
+    {
+      "id": "en.b2.causative.ex02",
+      "type": "fill",
+      "prompt": "We had a new kitchen ___ (install) last year.",
+      "answers": [
+        "installed"
+      ]
+    },
+    {
+      "id": "en.b2.causative.ex03",
+      "type": "fill",
+      "prompt": "She got her brother ___ (help) her move.",
+      "answers": [
+        "to help"
+      ]
+    },
+    {
+      "id": "en.b2.causative.ex04",
+      "type": "choice",
+      "prompt": "I ___ my hair cut every month.",
+      "options": [
+        "get",
+        "make",
+        "do"
+      ],
+      "answer": "get"
+    },
+    {
+      "id": "en.b2.causative.ex05",
+      "type": "choice",
+      "prompt": "Quale frase significa che l'auto l'ha riparata un meccanico?",
+      "options": [
+        "I had my car repaired.",
+        "I repaired my car.",
+        "I had repaired my car."
+      ],
+      "answer": "I had my car repaired."
+    },
+    {
+      "id": "en.b2.causative.ex06",
+      "type": "choice",
+      "prompt": "He had his bike ___ while he was at the gym.",
+      "options": [
+        "stolen",
+        "steal",
+        "stole"
+      ],
+      "answer": "stolen"
+    },
+    {
+      "id": "en.b2.causative.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con «have something done»: The mechanic changed my tires.",
+      "answers": [
+        "I had my tires changed."
+      ]
+    },
+    {
+      "id": "en.b2.causative.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «get something done» e «going to»: Someone is going to clean my apartment.",
+      "answers": [
+        "I'm going to get my apartment cleaned."
+      ]
+    },
+    {
+      "id": "en.b2.causative.ex09",
+      "type": "fix",
+      "prompt": "I had cleaned my carpets by a professional.",
+      "answers": [
+        "I had my carpets cleaned by a professional."
+      ]
+    },
+    {
+      "id": "en.b2.causative.ex10",
+      "type": "fix",
+      "prompt": "I must get my watch repair.",
+      "answers": [
+        "I must get my watch repaired."
+      ]
+    },
+    {
+      "id": "en.b2.causative.ex11",
+      "type": "translate",
+      "prompt": "Mi sono fatto fare una foto per il passaporto.",
+      "answers": [
+        "I had my passport photo taken.",
+        "I got my passport photo taken.",
+        "I had a passport photo taken.",
+        "I got a passport photo taken.",
+        "I had a photo taken for my passport.",
+        "I got a photo taken for my passport."
+      ]
+    },
+    {
+      "id": "en.b2.causative.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico ti chiede perché vai a piedi. La tua auto è dal meccanico per la riparazione.",
+      "options": [
+        "I'm having my car repaired.",
+        "I'm repairing my car.",
+        "I'm having repaired my car.",
+        "I'm having my car repair."
+      ],
+      "answer": "I'm having my car repaired."
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "en.b1.should",
+  "level": "B1",
+  "title": "Should per i consigli",
+  "rule": "*Should* + verbo base si usa per dare consigli e dire ciò che è giusto fare: *You should see a doctor* («dovresti andare dal medico»). Negativa: *shouldn't*. Domanda: *Should I call her?*\n\nÈ uguale per tutte le persone e non vuole *to*: *She should rest*, non *She shoulds rest* o *She should to rest*. *Ought to* ha lo stesso significato ma è più formale e poco usato in americano.\n\nPer un consiglio più forte, quasi un avvertimento, si usa *had better* (*'d better*): *You'd better leave now or you'll miss the train.* Per un rimprovero sul passato si usa *should have* + participio: *You should have told me* («avresti dovuto dirmelo»).",
+  "table": {
+    "headers": [
+      "Forma",
+      "Uso",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "should + base",
+        "consiglio",
+        "You should sleep more."
+      ],
+      [
+        "shouldn't + base",
+        "consiglio negativo",
+        "You shouldn't eat so much sugar."
+      ],
+      [
+        "Should I...?",
+        "chiedere un consiglio",
+        "Should I take an umbrella?"
+      ],
+      [
+        "had better + base",
+        "avvertimento",
+        "You'd better hurry."
+      ],
+      [
+        "should have + participio",
+        "rimprovero sul passato",
+        "You should have called me."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "You should try this cake. It's delicious.",
+      "it": "Dovresti assaggiare questa torta, è buonissima."
+    },
+    {
+      "en": "We shouldn't spend so much money.",
+      "it": "Non dovremmo spendere così tanti soldi."
+    },
+    {
+      "en": "What should I wear to the interview?",
+      "it": "Cosa dovrei mettermi per il colloquio?"
+    },
+    {
+      "en": "I should have studied more.",
+      "it": "Avrei dovuto studiare di più."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "You should to rest.",
+      "right": "You should rest.",
+      "why": "Dopo should il verbo va senza to."
+    },
+    {
+      "wrong": "You should went to bed earlier.",
+      "right": "You should have gone to bed earlier.",
+      "why": "Per il passato si usa should have + participio."
+    },
+    {
+      "wrong": "Do I should call him?",
+      "right": "Should I call him?",
+      "why": "Should forma la domanda da solo, senza do."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b1.should.ex01",
+      "type": "fill",
+      "prompt": "You look tired. You ___ go to bed.",
+      "answers": [
+        "should",
+        "ought to",
+        "had better",
+        "'d better"
+      ]
+    },
+    {
+      "id": "en.b1.should.ex02",
+      "type": "fill",
+      "prompt": "You ___ drive so fast. It's dangerous.",
+      "answers": [
+        "shouldn't"
+      ]
+    },
+    {
+      "id": "en.b1.should.ex03",
+      "type": "choice",
+      "prompt": "She should ___ more water.",
+      "options": [
+        "drink",
+        "to drink",
+        "drinks"
+      ],
+      "answer": "drink"
+    },
+    {
+      "id": "en.b1.should.ex04",
+      "type": "choice",
+      "prompt": "It's going to rain. You'd better ___ an umbrella.",
+      "options": [
+        "take",
+        "to take",
+        "taking"
+      ],
+      "answer": "take"
+    },
+    {
+      "id": "en.b1.should.ex05",
+      "type": "choice",
+      "prompt": "Quale frase è un rimprovero per qualcosa di passato?",
+      "options": [
+        "You should have told me.",
+        "You should tell me."
+      ],
+      "answer": "You should have told me."
+    },
+    {
+      "id": "en.b1.should.ex06",
+      "type": "transform",
+      "prompt": "Dai un consiglio con «should»: I have a headache. (take an aspirin)",
+      "answers": [
+        "You should take an aspirin."
+      ]
+    },
+    {
+      "id": "en.b1.should.ex07",
+      "type": "transform",
+      "prompt": "Rendi negativa: You should eat fast food.",
+      "answers": [
+        "You shouldn't eat fast food."
+      ]
+    },
+    {
+      "id": "en.b1.should.ex08",
+      "type": "fix",
+      "prompt": "You should to call your mother.",
+      "answers": [
+        "You should call your mother."
+      ]
+    },
+    {
+      "id": "en.b1.should.ex09",
+      "type": "fix",
+      "prompt": "He shoulds study more.",
+      "answers": [
+        "He should study more."
+      ]
+    },
+    {
+      "id": "en.b1.should.ex10",
+      "type": "order",
+      "prompt": "Cosa dovrei fare?",
+      "answers": [
+        "What should I do?"
+      ]
+    },
+    {
+      "id": "en.b1.should.ex11",
+      "type": "translate",
+      "prompt": "Avresti dovuto dirmelo.",
+      "answers": [
+        "You should have told me."
+      ]
+    },
+    {
+      "id": "en.b1.should.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico ha mal di denti da una settimana. Gli consigli di andare dal dentista.",
+      "options": [
+        "You should go to the dentist.",
+        "You should to go to the dentist.",
+        "You should going to the dentist.",
+        "You should went to the dentist."
+      ],
+      "answer": "You should go to the dentist."
+    }
+  ]
+}

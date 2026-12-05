@@ -1,0 +1,197 @@
+{
+  "id": "en.b1.for-since",
+  "level": "B1",
+  "title": "How long? For e since",
+  "rule": "Per dire da quanto tempo dura una situazione che continua ancora oggi, l'inglese usa il *present perfect*, non il presente come l'italiano: «Vivo qui da tre anni» si dice *I've lived here for three years*, non *I live here for three years*.\n\n*For* indica una durata (*for ten minutes*, *for two years*, *for a long time*); *since* indica il punto di partenza (*since 2019*, *since Monday*, *since I was a child*). La domanda è *How long have you...?*\n\nCon i verbi di azione si usa spesso il *present perfect continuous* (*have/has been + -ing*), che mette in evidenza l'attività in corso: *I've been waiting for an hour. I've been studying English since September.* Con i verbi di stato (*know*, *have*, *be*) resta il *present perfect* semplice: *I've known her for years.*",
+  "table": {
+    "headers": [
+      "Parola",
+      "Uso",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "for",
+        "durata",
+        "for three years, for a week"
+      ],
+      [
+        "since",
+        "punto di partenza",
+        "since 2020, since Monday"
+      ],
+      [
+        "How long...?",
+        "domanda",
+        "How long have you worked here?"
+      ],
+      [
+        "have been + -ing",
+        "azione che continua",
+        "I've been waiting for an hour."
+      ],
+      [
+        "have + participio",
+        "verbi di stato",
+        "I've known him since school."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I've lived in this city for ten years.",
+      "it": "Vivo in questa città da dieci anni."
+    },
+    {
+      "en": "She's been working here since March.",
+      "it": "Lavora qui da marzo."
+    },
+    {
+      "en": "How long have you known each other?",
+      "it": "Da quanto tempo vi conoscete?"
+    },
+    {
+      "en": "It's been raining since this morning.",
+      "it": "Piove da stamattina."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I live here for five years.",
+      "right": "I've lived here for five years.",
+      "why": "Per una situazione iniziata nel passato e ancora in corso serve il present perfect."
+    },
+    {
+      "wrong": "I've worked here since three years.",
+      "right": "I've worked here for three years.",
+      "why": "Con una durata si usa for."
+    },
+    {
+      "wrong": "How long do you know her?",
+      "right": "How long have you known her?",
+      "why": "How long, riferito a una situazione ancora in corso, vuole il present perfect."
+    },
+    {
+      "wrong": "I'm waiting for two hours.",
+      "right": "I've been waiting for two hours.",
+      "why": "Per un'azione che dura da un certo tempo si usa il present perfect continuous."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b1.for-since.ex01",
+      "type": "fill",
+      "prompt": "I have known Marco ___ 2015.",
+      "answers": [
+        "since"
+      ]
+    },
+    {
+      "id": "en.b1.for-since.ex02",
+      "type": "fill",
+      "prompt": "We have been married ___ twenty years.",
+      "answers": [
+        "for"
+      ]
+    },
+    {
+      "id": "en.b1.for-since.ex03",
+      "type": "fill",
+      "prompt": "She ___ (work) here since January.",
+      "answers": [
+        "has worked",
+        "has been working",
+        "'s worked",
+        "'s been working"
+      ]
+    },
+    {
+      "id": "en.b1.for-since.ex04",
+      "type": "choice",
+      "prompt": "How long ___ you lived in this house?",
+      "options": [
+        "have",
+        "do",
+        "are"
+      ],
+      "answer": "have"
+    },
+    {
+      "id": "en.b1.for-since.ex05",
+      "type": "choice",
+      "prompt": "I've been waiting ___ half an hour.",
+      "options": [
+        "for",
+        "since",
+        "from"
+      ],
+      "answer": "for"
+    },
+    {
+      "id": "en.b1.for-since.ex06",
+      "type": "choice",
+      "prompt": "Quale frase è corretta?",
+      "options": [
+        "I've known her since we were kids.",
+        "I've been knowing her since we were kids.",
+        "I know her since we were kids."
+      ],
+      "answer": "I've known her since we were kids."
+    },
+    {
+      "id": "en.b1.for-since.ex07",
+      "type": "transform",
+      "prompt": "Unisci in una frase con «for»: I moved to Turin three years ago. I still live there.",
+      "answers": [
+        "I've lived in Turin for three years.",
+        "I've been living in Turin for three years."
+      ]
+    },
+    {
+      "id": "en.b1.for-since.ex08",
+      "type": "fix",
+      "prompt": "I am here since 9 o'clock.",
+      "answers": [
+        "I've been here since 9 o'clock."
+      ]
+    },
+    {
+      "id": "en.b1.for-since.ex09",
+      "type": "fix",
+      "prompt": "We know each other for a long time.",
+      "answers": [
+        "We've known each other for a long time."
+      ]
+    },
+    {
+      "id": "en.b1.for-since.ex10",
+      "type": "order",
+      "prompt": "Da quanto tempo studi inglese?",
+      "answers": [
+        "How long have you been studying English?"
+      ]
+    },
+    {
+      "id": "en.b1.for-since.ex11",
+      "type": "translate",
+      "prompt": "Abito a Milano da cinque anni.",
+      "answers": [
+        "I've lived in Milan for five years.",
+        "I've been living in Milan for five years."
+      ]
+    },
+    {
+      "id": "en.b1.for-since.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega nuovo ti chiede da quanto lavori in questa azienda. Ci lavori dal 2018.",
+      "options": [
+        "I've worked here since 2018.",
+        "I work here since 2018.",
+        "I've worked here for 2018.",
+        "I am working here since 2018."
+      ],
+      "answer": "I've worked here since 2018."
+    }
+  ]
+}

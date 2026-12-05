@@ -1,0 +1,1507 @@
+{
+  "topic": "tech",
+  "words": [
+    {
+      "id": "en.tech.computer",
+      "level": "A1",
+      "en": "computer",
+      "ipa": "/kəmˈpjutər/",
+      "pos": "sostantivo",
+      "it": "computer",
+      "examples": [
+        {
+          "en": "My computer is old.",
+          "it": "Il mio computer è vecchio."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.phone",
+      "level": "A1",
+      "en": "phone",
+      "ipa": "/foʊn/",
+      "pos": "sostantivo",
+      "it": "telefono",
+      "examples": [
+        {
+          "en": "Charge your phone.",
+          "it": "Metti in carica il telefono."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.internet",
+      "level": "A1",
+      "en": "internet",
+      "ipa": "/ˈɪntərˌnɛt/",
+      "pos": "sostantivo",
+      "it": "internet",
+      "examples": [
+        {
+          "en": "The internet is slow today.",
+          "it": "Oggi internet è lento."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.app",
+      "level": "A1",
+      "en": "app",
+      "ipa": "/æp/",
+      "pos": "sostantivo",
+      "it": "app",
+      "examples": [
+        {
+          "en": "Download the app.",
+          "it": "Scarica l'app."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.website",
+      "level": "A1",
+      "en": "website",
+      "ipa": "/ˈwɛbˌsaɪt/",
+      "pos": "sostantivo",
+      "it": "sito web",
+      "examples": [
+        {
+          "en": "Visit our website.",
+          "it": "Visita il nostro sito."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.video",
+      "level": "A1",
+      "en": "video",
+      "ipa": "/ˈvɪdioʊ/",
+      "pos": "sostantivo",
+      "it": "video",
+      "examples": [
+        {
+          "en": "I watched a funny video.",
+          "it": "Ho visto un video divertente."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.password",
+      "level": "A1",
+      "en": "password",
+      "ipa": "/ˈpæsˌwɜrd/",
+      "pos": "sostantivo",
+      "it": "password",
+      "examples": [
+        {
+          "en": "I forgot my password.",
+          "it": "Ho dimenticato la password."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.battery",
+      "level": "A1",
+      "en": "battery",
+      "ipa": "/ˈbætəri/",
+      "pos": "sostantivo",
+      "it": "batteria",
+      "examples": [
+        {
+          "en": "My battery is low.",
+          "it": "Ho la batteria scarica."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.mouse",
+      "level": "A1",
+      "en": "mouse",
+      "ipa": "/maʊs/",
+      "pos": "sostantivo",
+      "it": "mouse",
+      "examples": [
+        {
+          "en": "Click with the mouse.",
+          "it": "Clicca con il mouse."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.click",
+      "level": "A1",
+      "en": "click",
+      "ipa": "/klɪk/",
+      "pos": "verbo",
+      "it": "cliccare",
+      "examples": [
+        {
+          "en": "Click here.",
+          "it": "Clicca qui."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.type",
+      "level": "A1",
+      "en": "type",
+      "ipa": "/taɪp/",
+      "pos": "verbo",
+      "it": "digitare",
+      "examples": [
+        {
+          "en": "Type your name.",
+          "it": "Digita il tuo nome."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.save",
+      "level": "A1",
+      "en": "save",
+      "ipa": "/seɪv/",
+      "pos": "verbo",
+      "it": "salvare",
+      "examples": [
+        {
+          "en": "Save your work.",
+          "it": "Salva il lavoro."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.turn-on",
+      "level": "A1",
+      "en": "turn on",
+      "ipa": "/ˌtɜrn ˈɑn/",
+      "pos": "verbo",
+      "it": "accendere",
+      "examples": [
+        {
+          "en": "Turn on the computer.",
+          "it": "Accendi il computer."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.turn-off",
+      "level": "A1",
+      "en": "turn off",
+      "ipa": "/ˌtɜrn ˈɔf/",
+      "pos": "verbo",
+      "it": "spegnere",
+      "examples": [
+        {
+          "en": "Turn off your phone.",
+          "it": "Spegni il telefono."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.laptop",
+      "level": "A2",
+      "en": "laptop",
+      "ipa": "/ˈlæpˌtɑp/",
+      "pos": "sostantivo",
+      "it": "portatile",
+      "examples": [
+        {
+          "en": "I use my laptop at home.",
+          "it": "A casa uso il portatile."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.tablet",
+      "level": "A2",
+      "en": "tablet",
+      "ipa": "/ˈtæblət/",
+      "pos": "sostantivo",
+      "it": "tablet",
+      "examples": [
+        {
+          "en": "The kids use a tablet.",
+          "it": "I bambini usano un tablet."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.smartphone",
+      "level": "A2",
+      "en": "smartphone",
+      "ipa": "/ˈsmɑrtˌfoʊn/",
+      "pos": "sostantivo",
+      "it": "smartphone",
+      "examples": [
+        {
+          "en": "Almost everyone has a smartphone.",
+          "it": "Quasi tutti hanno uno smartphone."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.cell-phone",
+      "level": "A2",
+      "en": "cell phone",
+      "ipa": "/ˈsɛl foʊn/",
+      "pos": "sostantivo",
+      "it": "cellulare",
+      "examples": [
+        {
+          "en": "My cell phone died.",
+          "it": "Mi si è scaricato il cellulare."
+        }
+      ],
+      "notes": "In britannico: mobile."
+    },
+    {
+      "id": "en.tech.charger",
+      "level": "A2",
+      "en": "charger",
+      "ipa": "/ˈtʃɑrdʒər/",
+      "pos": "sostantivo",
+      "it": "caricabatterie",
+      "examples": [
+        {
+          "en": "Did you bring your charger?",
+          "it": "Hai portato il caricabatterie?"
+        }
+      ]
+    },
+    {
+      "id": "en.tech.cable",
+      "level": "A2",
+      "en": "cable",
+      "ipa": "/ˈkeɪbəl/",
+      "pos": "sostantivo",
+      "it": "cavo",
+      "examples": [
+        {
+          "en": "This cable is broken.",
+          "it": "Questo cavo è rotto."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.headphones",
+      "level": "A2",
+      "en": "headphones",
+      "ipa": "/ˈhɛdˌfoʊnz/",
+      "pos": "sostantivo",
+      "it": "cuffie",
+      "examples": [
+        {
+          "en": "I listen with headphones.",
+          "it": "Ascolto con le cuffie."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.speaker",
+      "level": "A2",
+      "en": "speaker",
+      "ipa": "/ˈspikər/",
+      "pos": "sostantivo",
+      "it": "altoparlante, cassa",
+      "examples": [
+        {
+          "en": "Turn up the speaker.",
+          "it": "Alza la cassa."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.microphone",
+      "level": "A2",
+      "en": "microphone",
+      "ipa": "/ˈmaɪkrəˌfoʊn/",
+      "pos": "sostantivo",
+      "it": "microfono",
+      "examples": [
+        {
+          "en": "Your microphone is muted.",
+          "it": "Il tuo microfono è disattivato."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.webcam",
+      "level": "A2",
+      "en": "webcam",
+      "ipa": "/ˈwɛbˌkæm/",
+      "pos": "sostantivo",
+      "it": "webcam",
+      "examples": [
+        {
+          "en": "Please turn on your webcam.",
+          "it": "Accendi la webcam, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.wi-fi",
+      "level": "A2",
+      "en": "Wi-Fi",
+      "ipa": "/ˈwaɪ ˌfaɪ/",
+      "pos": "sostantivo",
+      "it": "Wi-Fi",
+      "examples": [
+        {
+          "en": "What's the Wi-Fi password?",
+          "it": "Qual è la password del Wi-Fi?"
+        }
+      ]
+    },
+    {
+      "id": "en.tech.network",
+      "level": "A2",
+      "en": "network",
+      "ipa": "/ˈnɛtˌwɜrk/",
+      "pos": "sostantivo",
+      "it": "rete",
+      "examples": [
+        {
+          "en": "The network is down.",
+          "it": "La rete non funziona."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.link",
+      "level": "A2",
+      "en": "link",
+      "ipa": "/lɪŋk/",
+      "pos": "sostantivo",
+      "it": "collegamento, link",
+      "examples": [
+        {
+          "en": "Send me the link.",
+          "it": "Mandami il link."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.download",
+      "level": "A2",
+      "en": "download",
+      "ipa": "/ˈdaʊnˌloʊd/",
+      "pos": "verbo",
+      "it": "scaricare",
+      "examples": [
+        {
+          "en": "Download the file.",
+          "it": "Scarica il file."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.upload",
+      "level": "A2",
+      "en": "upload",
+      "ipa": "/ˈʌpˌloʊd/",
+      "pos": "verbo",
+      "it": "caricare (in rete)",
+      "examples": [
+        {
+          "en": "Upload your photo.",
+          "it": "Carica la foto."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.search",
+      "level": "A2",
+      "en": "search",
+      "ipa": "/sɜrtʃ/",
+      "pos": "verbo",
+      "it": "cercare",
+      "examples": [
+        {
+          "en": "Search for it online.",
+          "it": "Cercalo in rete."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.log-in",
+      "level": "A2",
+      "en": "log in",
+      "ipa": "/ˌlɔg ˈɪn/",
+      "pos": "verbo",
+      "it": "accedere",
+      "examples": [
+        {
+          "en": "Log in to your account.",
+          "it": "Accedi al tuo account."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.log-out",
+      "level": "A2",
+      "en": "log out",
+      "ipa": "/ˌlɔg ˈaʊt/",
+      "pos": "verbo",
+      "it": "disconnettersi",
+      "examples": [
+        {
+          "en": "Don't forget to log out.",
+          "it": "Non dimenticare di uscire."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.sign-up",
+      "level": "A2",
+      "en": "sign up",
+      "ipa": "/ˌsaɪn ˈʌp/",
+      "pos": "verbo",
+      "it": "registrarsi",
+      "examples": [
+        {
+          "en": "Sign up for free.",
+          "it": "Registrati gratis."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.delete",
+      "level": "A2",
+      "en": "delete",
+      "ipa": "/dɪˈlit/",
+      "pos": "verbo",
+      "it": "cancellare",
+      "examples": [
+        {
+          "en": "I deleted the message.",
+          "it": "Ho cancellato il messaggio."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.install",
+      "level": "A2",
+      "en": "install",
+      "ipa": "/ɪnˈstɔl/",
+      "pos": "verbo",
+      "it": "installare",
+      "examples": [
+        {
+          "en": "Install the update.",
+          "it": "Installa l'aggiornamento."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.charge",
+      "level": "A2",
+      "en": "charge",
+      "ipa": "/tʃɑrdʒ/",
+      "pos": "verbo",
+      "it": "mettere in carica",
+      "examples": [
+        {
+          "en": "Charge it overnight.",
+          "it": "Mettilo in carica di notte."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.share",
+      "level": "A2",
+      "en": "share",
+      "ipa": "/ʃɛr/",
+      "pos": "verbo",
+      "it": "condividere",
+      "examples": [
+        {
+          "en": "Share the photos with me.",
+          "it": "Condividi le foto con me."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.text",
+      "level": "A2",
+      "en": "text",
+      "ipa": "/tɛkst/",
+      "pos": "verbo",
+      "it": "mandare un messaggio",
+      "examples": [
+        {
+          "en": "Text me when you arrive.",
+          "it": "Scrivimi quando arrivi."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.social-media",
+      "level": "A2",
+      "en": "social media",
+      "ipa": "/ˌsoʊʃəl ˈmidiə/",
+      "pos": "sostantivo",
+      "it": "social network",
+      "examples": [
+        {
+          "en": "I spend too much time on social media.",
+          "it": "Passo troppo tempo sui social."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.robot",
+      "level": "A2",
+      "en": "robot",
+      "ipa": "/ˈroʊˌbɑt/",
+      "pos": "sostantivo",
+      "it": "robot",
+      "examples": [
+        {
+          "en": "A robot cleans the floor.",
+          "it": "Un robot pulisce il pavimento."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.digital",
+      "level": "A2",
+      "en": "digital",
+      "ipa": "/ˈdɪdʒətəl/",
+      "pos": "aggettivo",
+      "it": "digitale",
+      "examples": [
+        {
+          "en": "We keep digital copies.",
+          "it": "Conserviamo copie digitali."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.online",
+      "level": "A2",
+      "en": "online",
+      "ipa": "/ˌɑnˈlaɪn/",
+      "pos": "aggettivo",
+      "it": "in rete",
+      "examples": [
+        {
+          "en": "I'm taking an online course.",
+          "it": "Sto seguendo un corso online."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.software",
+      "level": "B1",
+      "en": "software",
+      "ipa": "/ˈsɔftˌwɛr/",
+      "pos": "sostantivo",
+      "it": "software",
+      "examples": [
+        {
+          "en": "The software is free.",
+          "it": "Il software è gratuito."
+        }
+      ],
+      "notes": "Non numerabile."
+    },
+    {
+      "id": "en.tech.hardware",
+      "level": "B1",
+      "en": "hardware",
+      "ipa": "/ˈhɑrdˌwɛr/",
+      "pos": "sostantivo",
+      "it": "hardware",
+      "examples": [
+        {
+          "en": "The hardware is outdated.",
+          "it": "L'hardware è superato."
+        }
+      ],
+      "notes": "Non numerabile."
+    },
+    {
+      "id": "en.tech.device",
+      "level": "B1",
+      "en": "device",
+      "ipa": "/dɪˈvaɪs/",
+      "pos": "sostantivo",
+      "it": "dispositivo",
+      "examples": [
+        {
+          "en": "Connect your device.",
+          "it": "Collega il dispositivo."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.screen-time",
+      "level": "B1",
+      "en": "screen time",
+      "ipa": "/ˈskrin taɪm/",
+      "pos": "sostantivo",
+      "it": "tempo davanti allo schermo",
+      "examples": [
+        {
+          "en": "Limit your screen time.",
+          "it": "Limita il tempo davanti allo schermo."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.update",
+      "level": "B1",
+      "en": "update",
+      "ipa": "/ˈʌpˌdeɪt/",
+      "pos": "sostantivo",
+      "it": "aggiornamento",
+      "examples": [
+        {
+          "en": "There's a new update.",
+          "it": "C'è un nuovo aggiornamento."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.file",
+      "level": "B1",
+      "en": "file",
+      "ipa": "/faɪl/",
+      "pos": "sostantivo",
+      "it": "file",
+      "examples": [
+        {
+          "en": "The file is too large.",
+          "it": "Il file è troppo grande."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.database",
+      "level": "B1",
+      "en": "database",
+      "ipa": "/ˈdeɪtəˌbeɪs/",
+      "pos": "sostantivo",
+      "it": "database",
+      "examples": [
+        {
+          "en": "The database stores customers.",
+          "it": "Il database conserva i clienti."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.server",
+      "level": "B1",
+      "en": "server",
+      "ipa": "/ˈsɜrvər/",
+      "pos": "sostantivo",
+      "it": "server",
+      "examples": [
+        {
+          "en": "The server crashed.",
+          "it": "Il server si è bloccato."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.browser",
+      "level": "B1",
+      "en": "browser",
+      "ipa": "/ˈbraʊzər/",
+      "pos": "sostantivo",
+      "it": "browser",
+      "examples": [
+        {
+          "en": "Open it in your browser.",
+          "it": "Aprilo nel browser."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.search-engine",
+      "level": "B1",
+      "en": "search engine",
+      "ipa": "/ˈsɜrtʃ ˌɛndʒən/",
+      "pos": "sostantivo",
+      "it": "motore di ricerca",
+      "examples": [
+        {
+          "en": "Use a search engine.",
+          "it": "Usa un motore di ricerca."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.user",
+      "level": "B1",
+      "en": "user",
+      "ipa": "/ˈjuzər/",
+      "pos": "sostantivo",
+      "it": "utente",
+      "examples": [
+        {
+          "en": "The app has many users.",
+          "it": "L'app ha molti utenti."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.username",
+      "level": "B1",
+      "en": "username",
+      "ipa": "/ˈjuzərˌneɪm/",
+      "pos": "sostantivo",
+      "it": "nome utente",
+      "examples": [
+        {
+          "en": "Enter your username.",
+          "it": "Inserisci il nome utente."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.account",
+      "level": "B1",
+      "en": "account",
+      "ipa": "/əˈkaʊnt/",
+      "pos": "sostantivo",
+      "it": "account",
+      "examples": [
+        {
+          "en": "Create an account.",
+          "it": "Crea un account."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.notification",
+      "level": "B1",
+      "en": "notification",
+      "ipa": "/ˌnoʊtəfəˈkeɪʃən/",
+      "pos": "sostantivo",
+      "it": "notifica",
+      "examples": [
+        {
+          "en": "I turned off notifications.",
+          "it": "Ho disattivato le notifiche."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.settings",
+      "level": "B1",
+      "en": "settings",
+      "ipa": "/ˈsɛtɪŋz/",
+      "pos": "sostantivo",
+      "it": "impostazioni",
+      "examples": [
+        {
+          "en": "Check your settings.",
+          "it": "Controlla le impostazioni."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.backup",
+      "level": "B1",
+      "en": "backup",
+      "ipa": "/ˈbæˌkʌp/",
+      "pos": "sostantivo",
+      "it": "copia di sicurezza",
+      "examples": [
+        {
+          "en": "Make a backup.",
+          "it": "Fai un backup."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.storage",
+      "level": "B1",
+      "en": "storage",
+      "ipa": "/ˈstɔrədʒ/",
+      "pos": "sostantivo",
+      "it": "spazio di archiviazione",
+      "examples": [
+        {
+          "en": "My phone is out of storage.",
+          "it": "Il telefono non ha più spazio."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.memory",
+      "level": "B1",
+      "en": "memory",
+      "ipa": "/ˈmɛməri/",
+      "pos": "sostantivo",
+      "it": "memoria",
+      "examples": [
+        {
+          "en": "The laptop has more memory.",
+          "it": "Il portatile ha più memoria."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.processor",
+      "level": "B1",
+      "en": "processor",
+      "ipa": "/ˈprɑˌsɛsər/",
+      "pos": "sostantivo",
+      "it": "processore",
+      "examples": [
+        {
+          "en": "It has a fast processor.",
+          "it": "Ha un processore veloce."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.code",
+      "level": "B1",
+      "en": "code",
+      "ipa": "/koʊd/",
+      "pos": "sostantivo",
+      "it": "codice",
+      "examples": [
+        {
+          "en": "I'm writing code.",
+          "it": "Sto scrivendo codice."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.bug",
+      "level": "B1",
+      "en": "bug",
+      "ipa": "/bʌg/",
+      "pos": "sostantivo",
+      "it": "errore di programma",
+      "examples": [
+        {
+          "en": "We fixed the bug.",
+          "it": "Abbiamo corretto l'errore."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.virus",
+      "level": "B1",
+      "en": "virus",
+      "ipa": "/ˈvaɪrəs/",
+      "pos": "sostantivo",
+      "it": "virus informatico",
+      "examples": [
+        {
+          "en": "My computer has a virus.",
+          "it": "Il mio computer ha un virus."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.artificial-intelligence",
+      "level": "B1",
+      "en": "artificial intelligence",
+      "ipa": "/ˌɑrtəˈfɪʃəl ɪnˈtɛlədʒəns/",
+      "pos": "sostantivo",
+      "it": "intelligenza artificiale",
+      "examples": [
+        {
+          "en": "Artificial intelligence is everywhere.",
+          "it": "L'intelligenza artificiale è ovunque."
+        }
+      ],
+      "notes": "Spesso AI."
+    },
+    {
+      "id": "en.tech.program",
+      "level": "B1",
+      "en": "program",
+      "ipa": "/ˈproʊˌgræm/",
+      "pos": "sostantivo",
+      "it": "programma",
+      "examples": [
+        {
+          "en": "This program is useful.",
+          "it": "Questo programma è utile."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.programmer",
+      "level": "B1",
+      "en": "programmer",
+      "ipa": "/ˈproʊˌgræmər/",
+      "pos": "sostantivo",
+      "it": "programmatore",
+      "examples": [
+        {
+          "en": "She's a programmer.",
+          "it": "Fa la programmatrice."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.connect",
+      "level": "B1",
+      "en": "connect",
+      "ipa": "/kəˈnɛkt/",
+      "pos": "verbo",
+      "it": "collegare",
+      "examples": [
+        {
+          "en": "Connect to the Wi-Fi.",
+          "it": "Collegati al Wi-Fi."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.crash",
+      "level": "B1",
+      "en": "crash",
+      "ipa": "/kræʃ/",
+      "pos": "verbo",
+      "it": "bloccarsi",
+      "examples": [
+        {
+          "en": "The app keeps crashing.",
+          "it": "L'app continua a bloccarsi."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.restart",
+      "level": "B1",
+      "en": "restart",
+      "ipa": "/riˈstɑrt/",
+      "pos": "verbo",
+      "it": "riavviare",
+      "examples": [
+        {
+          "en": "Restart your computer.",
+          "it": "Riavvia il computer."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.back-up",
+      "level": "B1",
+      "en": "back up",
+      "ipa": "/ˌbæk ˈʌp/",
+      "pos": "verbo",
+      "it": "fare la copia di sicurezza",
+      "examples": [
+        {
+          "en": "Back up your files.",
+          "it": "Fai la copia dei file."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.scroll",
+      "level": "B1",
+      "en": "scroll",
+      "ipa": "/skroʊl/",
+      "pos": "verbo",
+      "it": "scorrere",
+      "examples": [
+        {
+          "en": "Scroll down.",
+          "it": "Scorri in basso."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.swipe",
+      "level": "B1",
+      "en": "swipe",
+      "ipa": "/swaɪp/",
+      "pos": "verbo",
+      "it": "scorrere col dito",
+      "examples": [
+        {
+          "en": "Swipe left.",
+          "it": "Scorri a sinistra."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.paste",
+      "level": "B1",
+      "en": "paste",
+      "ipa": "/peɪst/",
+      "pos": "verbo",
+      "it": "incollare",
+      "examples": [
+        {
+          "en": "Paste the text here.",
+          "it": "Incolla qui il testo."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.zoom-in",
+      "level": "B1",
+      "en": "zoom in",
+      "ipa": "/ˌzum ˈɪn/",
+      "pos": "verbo",
+      "it": "ingrandire",
+      "examples": [
+        {
+          "en": "Zoom in on the map.",
+          "it": "Ingrandisci la mappa."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.plug-in",
+      "level": "B1",
+      "en": "plug in",
+      "ipa": "/ˌplʌg ˈɪn/",
+      "pos": "verbo",
+      "it": "attaccare alla presa",
+      "examples": [
+        {
+          "en": "Plug in the laptop.",
+          "it": "Attacca il portatile."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.set-up",
+      "level": "B1",
+      "en": "set up",
+      "ipa": "/ˌsɛt ˈʌp/",
+      "pos": "verbo",
+      "it": "configurare",
+      "examples": [
+        {
+          "en": "I'll set up the printer.",
+          "it": "Configuro la stampante."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.algorithm",
+      "level": "B2",
+      "en": "algorithm",
+      "ipa": "/ˈælgəˌrɪðəm/",
+      "pos": "sostantivo",
+      "it": "algoritmo",
+      "examples": [
+        {
+          "en": "The algorithm ranks results.",
+          "it": "L'algoritmo ordina i risultati."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.machine-learning",
+      "level": "B2",
+      "en": "machine learning",
+      "ipa": "/məˌʃin ˈlɜrnɪŋ/",
+      "pos": "sostantivo",
+      "it": "apprendimento automatico",
+      "examples": [
+        {
+          "en": "Machine learning needs data.",
+          "it": "L'apprendimento automatico richiede dati."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.neural-network",
+      "level": "B2",
+      "en": "neural network",
+      "ipa": "/ˌnʊrəl ˈnɛtˌwɜrk/",
+      "pos": "sostantivo",
+      "it": "rete neurale",
+      "examples": [
+        {
+          "en": "A neural network recognizes faces.",
+          "it": "Una rete neurale riconosce i volti."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.chatbot",
+      "level": "B2",
+      "en": "chatbot",
+      "ipa": "/ˈtʃætˌbɑt/",
+      "pos": "sostantivo",
+      "it": "chatbot",
+      "examples": [
+        {
+          "en": "The chatbot answered my question.",
+          "it": "Il chatbot ha risposto alla mia domanda."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.language-model",
+      "level": "B2",
+      "en": "language model",
+      "ipa": "/ˈlæŋgwɪdʒ ˌmɑdəl/",
+      "pos": "sostantivo",
+      "it": "modello linguistico",
+      "examples": [
+        {
+          "en": "A language model generates text.",
+          "it": "Un modello linguistico genera testo."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.prompt",
+      "level": "B2",
+      "en": "prompt",
+      "ipa": "/prɑmpt/",
+      "pos": "sostantivo",
+      "it": "richiesta (al modello)",
+      "examples": [
+        {
+          "en": "Write a clear prompt.",
+          "it": "Scrivi una richiesta chiara."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.training-data",
+      "level": "B2",
+      "en": "training data",
+      "ipa": "/ˈtreɪnɪŋ ˌdeɪtə/",
+      "pos": "sostantivo",
+      "it": "dati di addestramento",
+      "examples": [
+        {
+          "en": "The training data was biased.",
+          "it": "I dati di addestramento erano distorti."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.bias",
+      "level": "B2",
+      "en": "bias",
+      "ipa": "/ˈbaɪəs/",
+      "pos": "sostantivo",
+      "it": "distorsione, pregiudizio",
+      "examples": [
+        {
+          "en": "AI can show bias.",
+          "it": "L'IA può mostrare distorsioni."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.automation",
+      "level": "B2",
+      "en": "automation",
+      "ipa": "/ˌɔtəˈmeɪʃən/",
+      "pos": "sostantivo",
+      "it": "automazione",
+      "examples": [
+        {
+          "en": "Automation changes jobs.",
+          "it": "L'automazione cambia i lavori."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.encryption",
+      "level": "B2",
+      "en": "encryption",
+      "ipa": "/ɛnˈkrɪpʃən/",
+      "pos": "sostantivo",
+      "it": "crittografia",
+      "examples": [
+        {
+          "en": "Encryption protects your data.",
+          "it": "La crittografia protegge i dati."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.firewall",
+      "level": "B2",
+      "en": "firewall",
+      "ipa": "/ˈfaɪərˌwɔl/",
+      "pos": "sostantivo",
+      "it": "firewall",
+      "examples": [
+        {
+          "en": "The firewall blocked it.",
+          "it": "Il firewall l'ha bloccato."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.hacker",
+      "level": "B2",
+      "en": "hacker",
+      "ipa": "/ˈhækər/",
+      "pos": "sostantivo",
+      "it": "hacker",
+      "examples": [
+        {
+          "en": "A hacker stole the data.",
+          "it": "Un hacker ha rubato i dati."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.malware",
+      "level": "B2",
+      "en": "malware",
+      "ipa": "/ˈmælˌwɛr/",
+      "pos": "sostantivo",
+      "it": "software dannoso",
+      "examples": [
+        {
+          "en": "Malware infected the system.",
+          "it": "Il malware ha infettato il sistema."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.phishing",
+      "level": "B2",
+      "en": "phishing",
+      "ipa": "/ˈfɪʃɪŋ/",
+      "pos": "sostantivo",
+      "it": "truffa via messaggi falsi",
+      "examples": [
+        {
+          "en": "It was a phishing email.",
+          "it": "Era un'email di phishing."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.cybersecurity",
+      "level": "B2",
+      "en": "cybersecurity",
+      "ipa": "/ˌsaɪbərsɪˈkjʊrəti/",
+      "pos": "sostantivo",
+      "it": "sicurezza informatica",
+      "examples": [
+        {
+          "en": "Cybersecurity is a growing field.",
+          "it": "La sicurezza informatica è un settore in crescita."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.privacy",
+      "level": "B2",
+      "en": "privacy",
+      "ipa": "/ˈpraɪvəsi/",
+      "pos": "sostantivo",
+      "it": "riservatezza",
+      "examples": [
+        {
+          "en": "Protect your privacy.",
+          "it": "Proteggi la tua riservatezza."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.cloud-computing",
+      "level": "B2",
+      "en": "cloud computing",
+      "ipa": "/ˌklaʊd kəmˈpjutɪŋ/",
+      "pos": "sostantivo",
+      "it": "servizi su cloud",
+      "examples": [
+        {
+          "en": "Cloud computing saves money.",
+          "it": "Il cloud fa risparmiare."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.bandwidth",
+      "level": "B2",
+      "en": "bandwidth",
+      "ipa": "/ˈbændˌwɪdθ/",
+      "pos": "sostantivo",
+      "it": "larghezza di banda",
+      "examples": [
+        {
+          "en": "Video uses a lot of bandwidth.",
+          "it": "I video consumano molta banda."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.interface",
+      "level": "B2",
+      "en": "interface",
+      "ipa": "/ˈɪntərˌfeɪs/",
+      "pos": "sostantivo",
+      "it": "interfaccia",
+      "examples": [
+        {
+          "en": "The interface is intuitive.",
+          "it": "L'interfaccia è intuitiva."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.browser-extension",
+      "level": "B2",
+      "en": "browser extension",
+      "ipa": "/ˈbraʊzər ɪkˌstɛnʃən/",
+      "pos": "sostantivo",
+      "it": "estensione del browser",
+      "examples": [
+        {
+          "en": "Install this browser extension.",
+          "it": "Installa questa estensione."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.open-source",
+      "level": "B2",
+      "en": "open source",
+      "ipa": "/ˌoʊpən ˈsɔrs/",
+      "pos": "aggettivo",
+      "it": "a codice aperto",
+      "examples": [
+        {
+          "en": "It's an open source project.",
+          "it": "È un progetto a codice aperto."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.wireless",
+      "level": "B2",
+      "en": "wireless",
+      "ipa": "/ˈwaɪərləs/",
+      "pos": "aggettivo",
+      "it": "senza fili",
+      "examples": [
+        {
+          "en": "I bought wireless earbuds.",
+          "it": "Ho comprato auricolari senza fili."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.user-friendly",
+      "level": "B2",
+      "en": "user-friendly",
+      "ipa": "/ˌjuzər ˈfrɛndli/",
+      "pos": "aggettivo",
+      "it": "facile da usare",
+      "examples": [
+        {
+          "en": "The app is user-friendly.",
+          "it": "L'app è facile da usare."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.obsolete",
+      "level": "B2",
+      "en": "obsolete",
+      "ipa": "/ˌɑbsəˈlit/",
+      "pos": "aggettivo",
+      "it": "obsoleto",
+      "examples": [
+        {
+          "en": "That system is obsolete.",
+          "it": "Quel sistema è obsoleto."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.cutting-edge",
+      "level": "B2",
+      "en": "cutting-edge",
+      "ipa": "/ˌkʌtɪŋ ˈɛdʒ/",
+      "pos": "aggettivo",
+      "it": "all'avanguardia",
+      "examples": [
+        {
+          "en": "It uses cutting-edge technology.",
+          "it": "Usa tecnologie all'avanguardia."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.upgrade",
+      "level": "B2",
+      "en": "upgrade",
+      "ipa": "/ʌpˈgreɪd/",
+      "pos": "verbo",
+      "it": "passare a una versione migliore",
+      "examples": [
+        {
+          "en": "I need to upgrade my phone.",
+          "it": "Devo cambiare telefono con uno migliore."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.debug",
+      "level": "B2",
+      "en": "debug",
+      "ipa": "/ˌdiˈbʌg/",
+      "pos": "verbo",
+      "it": "correggere gli errori",
+      "examples": [
+        {
+          "en": "I spent the day debugging.",
+          "it": "Ho passato il giorno a correggere errori."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.deploy",
+      "level": "B2",
+      "en": "deploy",
+      "ipa": "/dɪˈplɔɪ/",
+      "pos": "verbo",
+      "it": "mettere in produzione",
+      "examples": [
+        {
+          "en": "We deploy on Fridays.",
+          "it": "Pubblichiamo il venerdì."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.stream",
+      "level": "B2",
+      "en": "stream",
+      "ipa": "/strim/",
+      "pos": "verbo",
+      "it": "guardare o trasmettere in streaming",
+      "examples": [
+        {
+          "en": "We stream movies at night.",
+          "it": "La sera guardiamo film in streaming."
+        }
+      ]
+    },
+    {
+      "id": "en.tech.automate",
+      "level": "B2",
+      "en": "automate",
+      "ipa": "/ˈɔtəˌmeɪt/",
+      "pos": "verbo",
+      "it": "automatizzare",
+      "examples": [
+        {
+          "en": "We automated the process.",
+          "it": "Abbiamo automatizzato il processo."
+        }
+      ]
+    }
+  ]
+}

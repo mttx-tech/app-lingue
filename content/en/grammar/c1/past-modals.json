@@ -1,0 +1,198 @@
+{
+  "id": "en.c1.past-modals",
+  "level": "C1",
+  "title": "Modali al passato: should have, could have, needn’t have",
+  "rule": "I modali + *have* + participio esprimono giudizi su azioni passate. *Should have* = «avrei dovuto» (e non l'ho fatto): *I should have called you.* *Could have* = «avrei potuto» (ma non l'ho fatto) oppure «poteva succedere»: *You could have told me! It could have been worse.* *Would have* = «avrei fatto», in condizioni diverse.\n\n*Needn't have* + participio = l'ho fatto, ma non era necessario: *I needn't have cooked so much.* *Didn't need to* + base = non era necessario, e di solito non l'ho fatto: *I didn't need to cook, so I ordered pizza.* In americano si usa spesso *didn't need to* (o *didn't have to*) in entrambi i casi.\n\n*Be supposed to* al passato indica ciò che era previsto o programmato: *The train was supposed to leave at eight* («sarebbe dovuto partire alle otto»). Nello stile formale si usa anche *was/were to*: *The meeting was to take place at noon.*",
+  "table": {
+    "headers": [
+      "Forma",
+      "Significato",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "should have + participio",
+        "rimprovero, rimpianto",
+        "You should have listened to me."
+      ],
+      [
+        "could have + participio",
+        "possibilità non realizzata",
+        "We could have won."
+      ],
+      [
+        "needn't have + participio",
+        "fatto, ma inutile",
+        "I needn't have worried."
+      ],
+      [
+        "didn't need to + base",
+        "non necessario",
+        "I didn't need to wait."
+      ],
+      [
+        "was supposed to + base",
+        "era previsto",
+        "The train was supposed to leave at eight."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "You shouldn't have spent so much money.",
+      "it": "Non avresti dovuto spendere così tanti soldi."
+    },
+    {
+      "en": "I could have become a doctor, but I chose engineering.",
+      "it": "Avrei potuto diventare medico, ma ho scelto ingegneria."
+    },
+    {
+      "en": "We needn't have taken a taxi. The station was very close.",
+      "it": "Non c'era bisogno di prendere il taxi: la stazione era vicinissima."
+    },
+    {
+      "en": "The package was supposed to arrive yesterday.",
+      "it": "Il pacco sarebbe dovuto arrivare ieri."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I should called you.",
+      "right": "I should have called you.",
+      "why": "Serve have + participio."
+    },
+    {
+      "wrong": "You could told me!",
+      "right": "You could have told me!",
+      "why": "Serve have + participio."
+    },
+    {
+      "wrong": "I needn't to have bought it.",
+      "right": "I needn't have bought it.",
+      "why": "Needn't, come gli altri modali, non vuole to."
+    },
+    {
+      "wrong": "We must have left earlier. We missed the train.",
+      "right": "We should have left earlier. We missed the train.",
+      "why": "Must have esprime una deduzione; per il rimpianto si usa should have."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c1.past-modals.ex01",
+      "type": "fill",
+      "prompt": "You ___ told me you were coming. I would have picked you up.",
+      "answers": [
+        "should have",
+        "could have"
+      ]
+    },
+    {
+      "id": "en.c1.past-modals.ex02",
+      "type": "fill",
+      "prompt": "It ___ been worse. Nobody was hurt.",
+      "answers": [
+        "could have",
+        "might have"
+      ]
+    },
+    {
+      "id": "en.c1.past-modals.ex03",
+      "type": "fill",
+      "prompt": "The meeting ___ supposed to start at nine, but it started at ten.",
+      "answers": [
+        "was"
+      ]
+    },
+    {
+      "id": "en.c1.past-modals.ex04",
+      "type": "choice",
+      "prompt": "I brought my umbrella, but it didn't rain. I ___ brought it.",
+      "options": [
+        "needn't have",
+        "mustn't have",
+        "shouldn't"
+      ],
+      "answer": "needn't have"
+    },
+    {
+      "id": "en.c1.past-modals.ex05",
+      "type": "choice",
+      "prompt": "Quale frase significa che non era necessario e non l'hai fatto?",
+      "options": [
+        "I didn't need to buy a ticket.",
+        "I needn't have bought a ticket."
+      ],
+      "answer": "I didn't need to buy a ticket."
+    },
+    {
+      "id": "en.c1.past-modals.ex06",
+      "type": "choice",
+      "prompt": "We ___ won the game if our best player hadn't been injured.",
+      "options": [
+        "could have",
+        "can have",
+        "could"
+      ],
+      "answer": "could have"
+    },
+    {
+      "id": "en.c1.past-modals.ex07",
+      "type": "transform",
+      "prompt": "Esprimi un rimpianto con «should have»: I didn't study for the test.",
+      "answers": [
+        "I should have studied for the test."
+      ]
+    },
+    {
+      "id": "en.c1.past-modals.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «needn't have»: I cooked a lot of food, but it wasn't necessary.",
+      "answers": [
+        "I needn't have cooked so much food.",
+        "I needn't have cooked a lot of food.",
+        "I needn't have cooked so much.",
+        "I needn't have cooked that much food.",
+        "I needn't have cooked that much.",
+        "I needn't have cooked a lot."
+      ]
+    },
+    {
+      "id": "en.c1.past-modals.ex09",
+      "type": "fix",
+      "prompt": "You should have tell me earlier.",
+      "answers": [
+        "You should have told me earlier."
+      ]
+    },
+    {
+      "id": "en.c1.past-modals.ex10",
+      "type": "fix",
+      "prompt": "She could has called us.",
+      "answers": [
+        "She could have called us."
+      ]
+    },
+    {
+      "id": "en.c1.past-modals.ex11",
+      "type": "translate",
+      "prompt": "Avresti potuto chiedermelo.",
+      "answers": [
+        "You could have asked me."
+      ]
+    },
+    {
+      "id": "en.c1.past-modals.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega ha consegnato un lavoro sbagliato senza chiedere aiuto. Gli dici, con tatto, che avrebbe potuto chiederti una mano.",
+      "options": [
+        "You could have asked me for help.",
+        "You could asked me for help.",
+        "You can have asked me for help.",
+        "You could have ask me for help."
+      ],
+      "answer": "You could have asked me for help."
+    }
+  ]
+}

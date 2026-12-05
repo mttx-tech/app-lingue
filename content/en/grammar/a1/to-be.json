@@ -1,0 +1,197 @@
+{
+  "id": "en.a1.to-be",
+  "level": "A1",
+  "title": "Il verbo to be",
+  "rule": "*To be* significa «essere», ma si usa anche dove in italiano diciamo «avere», per esempio per l'età (*I'm 30*), la fame (*I'm hungry*) e il freddo (*I'm cold*). Al presente ha tre forme: *am* con *I*, *is* con *he*, *she*, *it*, *are* con *you*, *we*, *they*.\n\nNel parlato si usano quasi sempre le forme contratte: *I'm*, *you're*, *he's*, *she's*, *it's*, *we're*, *they're*. La negativa aggiunge *not* (*I'm not*, *he isn't*, *they aren't*). Nella domanda il verbo va prima del soggetto: *Are you tired?*\n\nIl soggetto non si omette mai: «È tardi» si dice *It's late*, non *Is late*. Per tempo atmosferico, ore e distanze il soggetto è *it*.",
+  "table": {
+    "headers": [
+      "Soggetto",
+      "Affermativa",
+      "Negativa",
+      "Domanda"
+    ],
+    "rows": [
+      [
+        "I",
+        "I am (I'm)",
+        "I'm not",
+        "Am I?"
+      ],
+      [
+        "you",
+        "you are (you're)",
+        "you aren't",
+        "Are you?"
+      ],
+      [
+        "he / she / it",
+        "he is (he's)",
+        "he isn't",
+        "Is he?"
+      ],
+      [
+        "we / they",
+        "we are (we're)",
+        "we aren't",
+        "Are we?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I'm a student.",
+      "it": "Sono uno studente."
+    },
+    {
+      "en": "She's twenty-five years old.",
+      "it": "Ha venticinque anni."
+    },
+    {
+      "en": "We aren't at home.",
+      "it": "Non siamo a casa."
+    },
+    {
+      "en": "Is it cold outside?",
+      "it": "Fa freddo fuori?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I have 30 years.",
+      "right": "I'm 30 years old.",
+      "why": "L'età si esprime con to be, non con have. Basta anche I'm 30."
+    },
+    {
+      "wrong": "Is very cold today.",
+      "right": "It's very cold today.",
+      "why": "Il soggetto è obbligatorio: per il tempo atmosferico si usa it."
+    },
+    {
+      "wrong": "I'm agree.",
+      "right": "I agree.",
+      "why": "Agree è già un verbo («essere d'accordo»), quindi non vuole to be."
+    },
+    {
+      "wrong": "Are you hungry? Yes, I'm.",
+      "right": "Are you hungry? Yes, I am.",
+      "why": "Nelle risposte brevi affermative non si usa la forma contratta."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a1.to-be.ex01",
+      "type": "fill",
+      "prompt": "My brother ___ a doctor.",
+      "answers": [
+        "is"
+      ]
+    },
+    {
+      "id": "en.a1.to-be.ex02",
+      "type": "fill",
+      "prompt": "You ___ late again!",
+      "answers": [
+        "are"
+      ]
+    },
+    {
+      "id": "en.a1.to-be.ex03",
+      "type": "fill",
+      "prompt": "I ___ not ready yet.",
+      "answers": [
+        "am"
+      ]
+    },
+    {
+      "id": "en.a1.to-be.ex04",
+      "type": "choice",
+      "prompt": "___ your parents at home?",
+      "options": [
+        "Are",
+        "Is",
+        "Am"
+      ],
+      "answer": "Are"
+    },
+    {
+      "id": "en.a1.to-be.ex05",
+      "type": "transform",
+      "prompt": "Rendi negativa: She is Italian.",
+      "answers": [
+        "She isn't Italian.",
+        "She's not Italian."
+      ]
+    },
+    {
+      "id": "en.a1.to-be.ex06",
+      "type": "transform",
+      "prompt": "Fai la domanda: They are from Spain.",
+      "answers": [
+        "Are they from Spain?"
+      ]
+    },
+    {
+      "id": "en.a1.to-be.ex07",
+      "type": "fix",
+      "prompt": "I have 20 years.",
+      "answers": [
+        "I'm 20 years old.",
+        "I'm 20.",
+        "I'm twenty years old.",
+        "I'm twenty."
+      ]
+    },
+    {
+      "id": "en.a1.to-be.ex08",
+      "type": "order",
+      "prompt": "Il mio telefono è sul tavolo.",
+      "answers": [
+        "My phone is on the table."
+      ]
+    },
+    {
+      "id": "en.a1.to-be.ex09",
+      "type": "translate",
+      "prompt": "Non siamo stanchi.",
+      "answers": [
+        "We aren't tired.",
+        "We're not tired."
+      ]
+    },
+    {
+      "id": "en.a1.to-be.ex10",
+      "type": "translate",
+      "prompt": "È tardi.",
+      "answers": [
+        "It's late.",
+        "It is late."
+      ]
+    },
+    {
+      "id": "en.a1.to-be.ex11",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega ti chiede se sei italiano. Rispondi di sì, in breve.",
+      "options": [
+        "Yes, I am.",
+        "Yes, I'm.",
+        "Yes, I be.",
+        "Yes, I have."
+      ],
+      "answer": "Yes, I am."
+    },
+    {
+      "id": "en.a1.to-be.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Ti presenti a un nuovo vicino di casa.",
+      "options": [
+        "Hi, I'm Marco.",
+        "Hi, I have Marco.",
+        "Hi, is Marco.",
+        "Hi, I'm call Marco."
+      ],
+      "answer": "Hi, I'm Marco."
+    }
+  ]
+}

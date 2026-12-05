@@ -1,0 +1,185 @@
+{
+  "id": "en.b1.zero-first-conditional",
+  "level": "B1",
+  "title": "Condizionale zero e primo",
+  "rule": "Il condizionale zero (*If + present simple, present simple*) descrive fatti sempre veri e conseguenze automatiche: *If you heat ice, it melts. If I drink coffee at night, I can't sleep.* Qui *if* significa quasi «quando».\n\nIl primo condizionale (*If + present simple, will + base*) descrive una situazione possibile nel futuro e la sua conseguenza: *If it rains tomorrow, we'll stay home.* Attenzione: dopo *if* non si usa *will*, anche se in italiano diciamo «se pioverà».\n\nLa frase con *if* può stare prima o dopo: *We'll stay home if it rains* (in questo caso senza virgola). *Unless* significa «se non»: *I'll be late unless I leave now.* Anche dopo *when*, *as soon as*, *before* e *after* si usa il presente: *I'll call you when I get home.*",
+  "table": {
+    "headers": [
+      "Tipo",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "zero",
+        "If + present, present",
+        "If you press this button, the door opens."
+      ],
+      [
+        "primo",
+        "If + present, will + base",
+        "If you study, you'll pass."
+      ],
+      [
+        "unless",
+        "unless + present = if... not",
+        "You will miss the bus unless you hurry."
+      ],
+      [
+        "when / as soon as",
+        "when + present, will + base",
+        "I will text you when I arrive."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "If you mix red and blue, you get purple.",
+      "it": "Se mescoli il rosso e il blu, ottieni il viola."
+    },
+    {
+      "en": "If I see Anna, I'll tell her.",
+      "it": "Se vedo Anna, glielo dico."
+    },
+    {
+      "en": "We won't go out if it's too cold.",
+      "it": "Non usciremo se fa troppo freddo."
+    },
+    {
+      "en": "Call me as soon as you land.",
+      "it": "Chiamami appena atterri."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "If it will rain, I'll take the car.",
+      "right": "If it rains, I'll take the car.",
+      "why": "Dopo if il verbo va al presente."
+    },
+    {
+      "wrong": "I'll call you when I will arrive.",
+      "right": "I'll call you when I arrive.",
+      "why": "Anche dopo when il verbo va al presente."
+    },
+    {
+      "wrong": "Unless you don't hurry, you'll be late.",
+      "right": "Unless you hurry, you'll be late.",
+      "why": "Unless è già negativo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b1.zero-first-conditional.ex01",
+      "type": "fill",
+      "prompt": "If you ___ (not / water) plants, they die.",
+      "answers": [
+        "don't water"
+      ]
+    },
+    {
+      "id": "en.b1.zero-first-conditional.ex02",
+      "type": "fill",
+      "prompt": "If it ___ (be) sunny tomorrow, we will go to the beach.",
+      "answers": [
+        "is"
+      ]
+    },
+    {
+      "id": "en.b1.zero-first-conditional.ex03",
+      "type": "fill",
+      "prompt": "If you hurry, you ___ (catch) the train.",
+      "answers": [
+        "will catch"
+      ]
+    },
+    {
+      "id": "en.b1.zero-first-conditional.ex04",
+      "type": "choice",
+      "prompt": "I will call you when I ___ home.",
+      "options": [
+        "get",
+        "will get",
+        "got"
+      ],
+      "answer": "get"
+    },
+    {
+      "id": "en.b1.zero-first-conditional.ex05",
+      "type": "choice",
+      "prompt": "You won't pass the exam ___ you study.",
+      "options": [
+        "unless",
+        "if",
+        "when"
+      ],
+      "answer": "unless"
+    },
+    {
+      "id": "en.b1.zero-first-conditional.ex06",
+      "type": "choice",
+      "prompt": "Water ___ if you heat it to 100 degrees Celsius.",
+      "options": [
+        "boils",
+        "boiled",
+        "would boil"
+      ],
+      "answer": "boils"
+    },
+    {
+      "id": "en.b1.zero-first-conditional.ex07",
+      "type": "fix",
+      "prompt": "If I will see him, I will tell him.",
+      "answers": [
+        "If I see him, I will tell him."
+      ]
+    },
+    {
+      "id": "en.b1.zero-first-conditional.ex08",
+      "type": "fix",
+      "prompt": "Unless you don't leave now, you'll miss the flight.",
+      "answers": [
+        "Unless you leave now, you'll miss the flight.",
+        "If you don't leave now, you'll miss the flight."
+      ]
+    },
+    {
+      "id": "en.b1.zero-first-conditional.ex09",
+      "type": "transform",
+      "prompt": "Riscrivi con «unless»: If you don't take an umbrella, you'll get wet.",
+      "answers": [
+        "Unless you take an umbrella, you'll get wet.",
+        "You'll get wet unless you take an umbrella."
+      ]
+    },
+    {
+      "id": "en.b1.zero-first-conditional.ex10",
+      "type": "order",
+      "prompt": "Se piove, resteremo a casa.",
+      "answers": [
+        "We will stay home if it rains."
+      ]
+    },
+    {
+      "id": "en.b1.zero-first-conditional.ex11",
+      "type": "translate",
+      "prompt": "Se lo vedo, glielo dico.",
+      "answers": [
+        "If I see him, I'll tell him.",
+        "I'll tell him if I see him."
+      ]
+    },
+    {
+      "id": "en.b1.zero-first-conditional.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega ti chiede un documento. Gli prometti di mandarglielo appena torni in ufficio.",
+      "options": [
+        "I'll send it to you as soon as I get back to the office.",
+        "I'll send it to you as soon as I will get back to the office.",
+        "I send it to you as soon as I got back to the office.",
+        "I'll send it to you as soon as I'll get back to the office."
+      ],
+      "answer": "I'll send it to you as soon as I get back to the office."
+    }
+  ]
+}

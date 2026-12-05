@@ -1,0 +1,192 @@
+{
+  "id": "en.b1.present-perfect",
+  "level": "B1",
+  "title": "Present perfect",
+  "rule": "Il *present perfect* si forma con *have/has* + participio passato (*worked*, *seen*, *been*). Collega il passato al presente: esperienze nella vita fino a oggi (*I've been to London*), azioni appena successe che hanno effetti adesso (*I've lost my keys*, cioè ora non le trovo) e situazioni ancora aperte.\n\nParole tipiche: *ever* («mai» nelle domande: *Have you ever tried sushi?*), *never* («mai»: *I've never seen snow*), *just* («appena»: *She's just left*), *already* («già»: *I've already eaten*), *yet* («ancora» nelle negative, «già» nelle domande, sempre a fine frase: *I haven't finished yet. Have you finished yet?*).\n\nIl participio dei verbi regolari è uguale al passato (*worked*); quello degli irregolari va imparato: *go* → *gone*, *see* → *seen*, *eat* → *eaten*, *write* → *written*, *be* → *been*. *Been to* (ci è stato ed è tornato) è diverso da *gone to* (ci è andato e non è ancora tornato): *She's gone to Paris* significa che adesso è a Parigi.",
+  "table": {
+    "headers": [
+      "Forma",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "affermativa",
+        "have/has + participio",
+        "I've seen it."
+      ],
+      [
+        "negativa",
+        "haven't/hasn't + participio",
+        "She hasn't called."
+      ],
+      [
+        "domanda",
+        "Have/Has + soggetto + participio?",
+        "Have you eaten?"
+      ],
+      [
+        "con just / already",
+        "have + just/already + participio",
+        "We've just arrived."
+      ],
+      [
+        "con yet",
+        "negativa o domanda + yet",
+        "I haven't decided yet."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I've never been to Japan.",
+      "it": "Non sono mai stato in Giappone."
+    },
+    {
+      "en": "Have you ever eaten Indian food?",
+      "it": "Hai mai mangiato cucina indiana?"
+    },
+    {
+      "en": "She's just finished her exams.",
+      "it": "Ha appena finito gli esami."
+    },
+    {
+      "en": "We haven't booked the hotel yet.",
+      "it": "Non abbiamo ancora prenotato l'albergo."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I've never went to Paris.",
+      "right": "I've never been to Paris.",
+      "why": "Dopo have serve il participio (been, gone), non il passato (went)."
+    },
+    {
+      "wrong": "He has already eat.",
+      "right": "He has already eaten.",
+      "why": "Il participio di eat è eaten."
+    },
+    {
+      "wrong": "I have finished yet.",
+      "right": "I have already finished.",
+      "why": "Yet si usa nelle negative e nelle domande; nelle affermative si usa already."
+    },
+    {
+      "wrong": "My sister isn't here. She's been to the gym.",
+      "right": "My sister isn't here. She's gone to the gym.",
+      "why": "Gone to: è andata e non è ancora tornata."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b1.present-perfect.ex01",
+      "type": "fill",
+      "prompt": "I ___ (never / see) the ocean.",
+      "answers": [
+        "have never seen"
+      ]
+    },
+    {
+      "id": "en.b1.present-perfect.ex02",
+      "type": "fill",
+      "prompt": "She ___ (just / leave) the office.",
+      "answers": [
+        "has just left",
+        "'s just left"
+      ]
+    },
+    {
+      "id": "en.b1.present-perfect.ex03",
+      "type": "fill",
+      "prompt": "We haven't had lunch ___.",
+      "answers": [
+        "yet"
+      ]
+    },
+    {
+      "id": "en.b1.present-perfect.ex04",
+      "type": "choice",
+      "prompt": "Have you ___ been to Canada?",
+      "options": [
+        "ever",
+        "never",
+        "yet"
+      ],
+      "answer": "ever"
+    },
+    {
+      "id": "en.b1.present-perfect.ex05",
+      "type": "choice",
+      "prompt": "My brother ___ to Madrid. He comes back on Monday.",
+      "options": [
+        "has gone",
+        "has been",
+        "is gone"
+      ],
+      "answer": "has gone"
+    },
+    {
+      "id": "en.b1.present-perfect.ex06",
+      "type": "transform",
+      "prompt": "Fai la domanda con «yet»: You have finished your homework.",
+      "answers": [
+        "Have you finished your homework yet?"
+      ]
+    },
+    {
+      "id": "en.b1.present-perfect.ex07",
+      "type": "transform",
+      "prompt": "Rendi negativa: They have arrived.",
+      "answers": [
+        "They haven't arrived.",
+        "They haven't arrived yet."
+      ]
+    },
+    {
+      "id": "en.b1.present-perfect.ex08",
+      "type": "fix",
+      "prompt": "I have already ate.",
+      "answers": [
+        "I've already eaten."
+      ]
+    },
+    {
+      "id": "en.b1.present-perfect.ex09",
+      "type": "fix",
+      "prompt": "Have you ever be to New York?",
+      "answers": [
+        "Have you ever been to New York?"
+      ]
+    },
+    {
+      "id": "en.b1.present-perfect.ex10",
+      "type": "order",
+      "prompt": "Hai mai visto un orso?",
+      "answers": [
+        "Have you ever seen a bear?"
+      ]
+    },
+    {
+      "id": "en.b1.present-perfect.ex11",
+      "type": "translate",
+      "prompt": "Ho perso il portafoglio.",
+      "answers": [
+        "I've lost my wallet.",
+        "I lost my wallet."
+      ]
+    },
+    {
+      "id": "en.b1.present-perfect.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico ti propone il ristorante giapponese. Non hai mai mangiato sushi.",
+      "options": [
+        "I've never eaten sushi.",
+        "I don't have never eaten sushi.",
+        "I haven't never eaten sushi.",
+        "I've never ate sushi."
+      ],
+      "answer": "I've never eaten sushi."
+    }
+  ]
+}

@@ -1,0 +1,1743 @@
+{
+  "topic": "health",
+  "words": [
+    {
+      "id": "en.health.body",
+      "level": "A1",
+      "en": "body",
+      "ipa": "/ˈbɑdi/",
+      "pos": "sostantivo",
+      "it": "corpo",
+      "examples": [
+        {
+          "en": "Exercise is good for your body.",
+          "it": "L'esercizio fa bene al corpo."
+        }
+      ]
+    },
+    {
+      "id": "en.health.head",
+      "level": "A1",
+      "en": "head",
+      "ipa": "/hɛd/",
+      "pos": "sostantivo",
+      "it": "testa",
+      "examples": [
+        {
+          "en": "My head hurts.",
+          "it": "Mi fa male la testa."
+        }
+      ]
+    },
+    {
+      "id": "en.health.face",
+      "level": "A1",
+      "en": "face",
+      "ipa": "/feɪs/",
+      "pos": "sostantivo",
+      "it": "viso",
+      "examples": [
+        {
+          "en": "Wash your face.",
+          "it": "Lavati la faccia."
+        }
+      ]
+    },
+    {
+      "id": "en.health.eye",
+      "level": "A1",
+      "en": "eye",
+      "ipa": "/aɪ/",
+      "pos": "sostantivo",
+      "it": "occhio",
+      "examples": [
+        {
+          "en": "She has green eyes.",
+          "it": "Ha gli occhi verdi."
+        }
+      ]
+    },
+    {
+      "id": "en.health.ear",
+      "level": "A1",
+      "en": "ear",
+      "ipa": "/ɪr/",
+      "pos": "sostantivo",
+      "it": "orecchio",
+      "examples": [
+        {
+          "en": "My ear hurts.",
+          "it": "Mi fa male l'orecchio."
+        }
+      ]
+    },
+    {
+      "id": "en.health.nose",
+      "level": "A1",
+      "en": "nose",
+      "ipa": "/noʊz/",
+      "pos": "sostantivo",
+      "it": "naso",
+      "examples": [
+        {
+          "en": "He has a red nose.",
+          "it": "Ha il naso rosso."
+        }
+      ]
+    },
+    {
+      "id": "en.health.mouth",
+      "level": "A1",
+      "en": "mouth",
+      "ipa": "/maʊθ/",
+      "pos": "sostantivo",
+      "it": "bocca",
+      "examples": [
+        {
+          "en": "Open your mouth.",
+          "it": "Apra la bocca."
+        }
+      ]
+    },
+    {
+      "id": "en.health.tooth",
+      "level": "A1",
+      "en": "tooth",
+      "ipa": "/tuθ/",
+      "pos": "sostantivo",
+      "it": "dente",
+      "examples": [
+        {
+          "en": "I broke a tooth.",
+          "it": "Mi sono rotto un dente."
+        }
+      ],
+      "notes": "Plurale: teeth."
+    },
+    {
+      "id": "en.health.hand",
+      "level": "A1",
+      "en": "hand",
+      "ipa": "/hænd/",
+      "pos": "sostantivo",
+      "it": "mano",
+      "examples": [
+        {
+          "en": "Raise your hand.",
+          "it": "Alza la mano."
+        }
+      ]
+    },
+    {
+      "id": "en.health.arm",
+      "level": "A1",
+      "en": "arm",
+      "ipa": "/ɑrm/",
+      "pos": "sostantivo",
+      "it": "braccio",
+      "examples": [
+        {
+          "en": "I broke my arm.",
+          "it": "Mi sono rotto il braccio."
+        }
+      ],
+      "notes": "Con le parti del corpo si usa il possessivo, non l'articolo."
+    },
+    {
+      "id": "en.health.leg",
+      "level": "A1",
+      "en": "leg",
+      "ipa": "/lɛg/",
+      "pos": "sostantivo",
+      "it": "gamba",
+      "examples": [
+        {
+          "en": "My leg is sore.",
+          "it": "Ho la gamba indolenzita."
+        }
+      ]
+    },
+    {
+      "id": "en.health.foot",
+      "level": "A1",
+      "en": "foot",
+      "ipa": "/fʊt/",
+      "pos": "sostantivo",
+      "it": "piede",
+      "examples": [
+        {
+          "en": "My foot is cold.",
+          "it": "Ho il piede freddo."
+        }
+      ],
+      "notes": "Plurale: feet."
+    },
+    {
+      "id": "en.health.back",
+      "level": "A1",
+      "en": "back",
+      "ipa": "/bæk/",
+      "pos": "sostantivo",
+      "it": "schiena",
+      "examples": [
+        {
+          "en": "My back hurts.",
+          "it": "Mi fa male la schiena."
+        }
+      ]
+    },
+    {
+      "id": "en.health.finger",
+      "level": "A1",
+      "en": "finger",
+      "ipa": "/ˈfɪŋgər/",
+      "pos": "sostantivo",
+      "it": "dito (della mano)",
+      "examples": [
+        {
+          "en": "I cut my finger.",
+          "it": "Mi sono tagliato un dito."
+        }
+      ],
+      "notes": "Il dito del piede è toe."
+    },
+    {
+      "id": "en.health.neck",
+      "level": "A1",
+      "en": "neck",
+      "ipa": "/nɛk/",
+      "pos": "sostantivo",
+      "it": "collo",
+      "examples": [
+        {
+          "en": "I have a stiff neck.",
+          "it": "Ho il torcicollo."
+        }
+      ]
+    },
+    {
+      "id": "en.health.heart",
+      "level": "A1",
+      "en": "heart",
+      "ipa": "/hɑrt/",
+      "pos": "sostantivo",
+      "it": "cuore",
+      "examples": [
+        {
+          "en": "His heart is strong.",
+          "it": "Il suo cuore è forte."
+        }
+      ]
+    },
+    {
+      "id": "en.health.sick",
+      "level": "A1",
+      "en": "sick",
+      "ipa": "/sɪk/",
+      "pos": "aggettivo",
+      "it": "malato",
+      "examples": [
+        {
+          "en": "I feel sick.",
+          "it": "Mi sento male."
+        }
+      ],
+      "notes": "In britannico «ill»; sick indica anche la nausea."
+    },
+    {
+      "id": "en.health.tired",
+      "level": "A1",
+      "en": "tired",
+      "ipa": "/ˈtaɪərd/",
+      "pos": "aggettivo",
+      "it": "stanco",
+      "examples": [
+        {
+          "en": "I'm very tired.",
+          "it": "Sono molto stanco."
+        }
+      ]
+    },
+    {
+      "id": "en.health.well",
+      "level": "A1",
+      "en": "well",
+      "ipa": "/wɛl/",
+      "pos": "aggettivo",
+      "it": "in buona salute",
+      "examples": [
+        {
+          "en": "I'm not feeling well.",
+          "it": "Non mi sento bene."
+        }
+      ]
+    },
+    {
+      "id": "en.health.healthy",
+      "level": "A1",
+      "en": "healthy",
+      "ipa": "/ˈhɛlθi/",
+      "pos": "aggettivo",
+      "it": "sano",
+      "examples": [
+        {
+          "en": "She's very healthy.",
+          "it": "È molto sana."
+        }
+      ]
+    },
+    {
+      "id": "en.health.pain",
+      "level": "A1",
+      "en": "pain",
+      "ipa": "/peɪn/",
+      "pos": "sostantivo",
+      "it": "dolore",
+      "examples": [
+        {
+          "en": "I have a pain in my side.",
+          "it": "Ho un dolore al fianco."
+        }
+      ]
+    },
+    {
+      "id": "en.health.hurt",
+      "level": "A1",
+      "en": "hurt",
+      "ipa": "/hɜrt/",
+      "pos": "verbo",
+      "it": "fare male",
+      "examples": [
+        {
+          "en": "Does it hurt?",
+          "it": "Fa male?"
+        }
+      ],
+      "notes": "Irregolare: hurt, hurt, hurt."
+    },
+    {
+      "id": "en.health.rest",
+      "level": "A1",
+      "en": "rest",
+      "ipa": "/rɛst/",
+      "pos": "verbo",
+      "it": "riposare",
+      "examples": [
+        {
+          "en": "You should rest.",
+          "it": "Dovresti riposare."
+        }
+      ]
+    },
+    {
+      "id": "en.health.shoulder",
+      "level": "A2",
+      "en": "shoulder",
+      "ipa": "/ˈʃoʊldər/",
+      "pos": "sostantivo",
+      "it": "spalla",
+      "examples": [
+        {
+          "en": "I hurt my shoulder.",
+          "it": "Mi sono fatto male alla spalla."
+        }
+      ]
+    },
+    {
+      "id": "en.health.knee",
+      "level": "A2",
+      "en": "knee",
+      "ipa": "/ni/",
+      "pos": "sostantivo",
+      "it": "ginocchio",
+      "examples": [
+        {
+          "en": "My knee is swollen.",
+          "it": "Ho il ginocchio gonfio."
+        }
+      ],
+      "notes": "La k è muta."
+    },
+    {
+      "id": "en.health.elbow",
+      "level": "A2",
+      "en": "elbow",
+      "ipa": "/ˈɛlˌboʊ/",
+      "pos": "sostantivo",
+      "it": "gomito",
+      "examples": [
+        {
+          "en": "He bumped his elbow.",
+          "it": "Ha battuto il gomito."
+        }
+      ]
+    },
+    {
+      "id": "en.health.wrist",
+      "level": "A2",
+      "en": "wrist",
+      "ipa": "/rɪst/",
+      "pos": "sostantivo",
+      "it": "polso",
+      "examples": [
+        {
+          "en": "She sprained her wrist.",
+          "it": "Si è slogata il polso."
+        }
+      ],
+      "notes": "La w è muta."
+    },
+    {
+      "id": "en.health.ankle",
+      "level": "A2",
+      "en": "ankle",
+      "ipa": "/ˈæŋkəl/",
+      "pos": "sostantivo",
+      "it": "caviglia",
+      "examples": [
+        {
+          "en": "I twisted my ankle.",
+          "it": "Ho preso una storta alla caviglia."
+        }
+      ]
+    },
+    {
+      "id": "en.health.toe",
+      "level": "A2",
+      "en": "toe",
+      "ipa": "/toʊ/",
+      "pos": "sostantivo",
+      "it": "dito del piede",
+      "examples": [
+        {
+          "en": "I stubbed my toe.",
+          "it": "Ho battuto il dito del piede."
+        }
+      ]
+    },
+    {
+      "id": "en.health.thumb",
+      "level": "A2",
+      "en": "thumb",
+      "ipa": "/θʌm/",
+      "pos": "sostantivo",
+      "it": "pollice",
+      "examples": [
+        {
+          "en": "He cut his thumb.",
+          "it": "Si è tagliato il pollice."
+        }
+      ],
+      "notes": "La b è muta."
+    },
+    {
+      "id": "en.health.chest",
+      "level": "A2",
+      "en": "chest",
+      "ipa": "/tʃɛst/",
+      "pos": "sostantivo",
+      "it": "petto, torace",
+      "examples": [
+        {
+          "en": "I have chest pain.",
+          "it": "Ho un dolore al petto."
+        }
+      ]
+    },
+    {
+      "id": "en.health.stomach",
+      "level": "A2",
+      "en": "stomach",
+      "ipa": "/ˈstʌmək/",
+      "pos": "sostantivo",
+      "it": "stomaco, pancia",
+      "examples": [
+        {
+          "en": "My stomach is upset.",
+          "it": "Ho lo stomaco sottosopra."
+        }
+      ],
+      "notes": "La ch finale si legge k."
+    },
+    {
+      "id": "en.health.throat",
+      "level": "A2",
+      "en": "throat",
+      "ipa": "/θroʊt/",
+      "pos": "sostantivo",
+      "it": "gola",
+      "examples": [
+        {
+          "en": "I have a sore throat.",
+          "it": "Ho mal di gola."
+        }
+      ]
+    },
+    {
+      "id": "en.health.lip",
+      "level": "A2",
+      "en": "lip",
+      "ipa": "/lɪp/",
+      "pos": "sostantivo",
+      "it": "labbro",
+      "examples": [
+        {
+          "en": "My lips are dry.",
+          "it": "Ho le labbra secche."
+        }
+      ]
+    },
+    {
+      "id": "en.health.tongue",
+      "level": "A2",
+      "en": "tongue",
+      "ipa": "/tʌŋ/",
+      "pos": "sostantivo",
+      "it": "lingua",
+      "examples": [
+        {
+          "en": "I burned my tongue.",
+          "it": "Mi sono bruciato la lingua."
+        }
+      ]
+    },
+    {
+      "id": "en.health.skin",
+      "level": "A2",
+      "en": "skin",
+      "ipa": "/skɪn/",
+      "pos": "sostantivo",
+      "it": "pelle",
+      "examples": [
+        {
+          "en": "Protect your skin from the sun.",
+          "it": "Proteggi la pelle dal sole."
+        }
+      ]
+    },
+    {
+      "id": "en.health.bone",
+      "level": "A2",
+      "en": "bone",
+      "ipa": "/boʊn/",
+      "pos": "sostantivo",
+      "it": "osso",
+      "examples": [
+        {
+          "en": "The bone isn't broken.",
+          "it": "L'osso non è rotto."
+        }
+      ]
+    },
+    {
+      "id": "en.health.blood",
+      "level": "A2",
+      "en": "blood",
+      "ipa": "/blʌd/",
+      "pos": "sostantivo",
+      "it": "sangue",
+      "examples": [
+        {
+          "en": "He lost a lot of blood.",
+          "it": "Ha perso molto sangue."
+        }
+      ]
+    },
+    {
+      "id": "en.health.headache",
+      "level": "A2",
+      "en": "headache",
+      "ipa": "/ˈhɛˌdeɪk/",
+      "pos": "sostantivo",
+      "it": "mal di testa",
+      "examples": [
+        {
+          "en": "I have a headache.",
+          "it": "Ho mal di testa."
+        }
+      ]
+    },
+    {
+      "id": "en.health.stomachache",
+      "level": "A2",
+      "en": "stomachache",
+      "ipa": "/ˈstʌməkˌeɪk/",
+      "pos": "sostantivo",
+      "it": "mal di pancia",
+      "examples": [
+        {
+          "en": "She has a stomachache.",
+          "it": "Ha mal di pancia."
+        }
+      ]
+    },
+    {
+      "id": "en.health.toothache",
+      "level": "A2",
+      "en": "toothache",
+      "ipa": "/ˈtuθˌeɪk/",
+      "pos": "sostantivo",
+      "it": "mal di denti",
+      "examples": [
+        {
+          "en": "This toothache is terrible.",
+          "it": "Questo mal di denti è terribile."
+        }
+      ]
+    },
+    {
+      "id": "en.health.fever",
+      "level": "A2",
+      "en": "fever",
+      "ipa": "/ˈfivər/",
+      "pos": "sostantivo",
+      "it": "febbre",
+      "examples": [
+        {
+          "en": "The baby has a fever.",
+          "it": "Il bimbo ha la febbre."
+        }
+      ]
+    },
+    {
+      "id": "en.health.cough",
+      "level": "A2",
+      "en": "cough",
+      "ipa": "/kɔf/",
+      "pos": "sostantivo",
+      "it": "tosse",
+      "examples": [
+        {
+          "en": "That's a bad cough.",
+          "it": "È una brutta tosse."
+        }
+      ],
+      "notes": "Come verbo significa «tossire»: He coughed all night."
+    },
+    {
+      "id": "en.health.cold",
+      "level": "A2",
+      "en": "cold",
+      "ipa": "/koʊld/",
+      "pos": "sostantivo",
+      "it": "raffreddore",
+      "examples": [
+        {
+          "en": "I caught a cold.",
+          "it": "Mi sono preso un raffreddore."
+        }
+      ]
+    },
+    {
+      "id": "en.health.flu",
+      "level": "A2",
+      "en": "flu",
+      "ipa": "/flu/",
+      "pos": "sostantivo",
+      "it": "influenza",
+      "examples": [
+        {
+          "en": "He's in bed with the flu.",
+          "it": "È a letto con l'influenza."
+        }
+      ]
+    },
+    {
+      "id": "en.health.medicine",
+      "level": "A2",
+      "en": "medicine",
+      "ipa": "/ˈmɛdəsən/",
+      "pos": "sostantivo",
+      "it": "medicina, farmaco",
+      "examples": [
+        {
+          "en": "Take your medicine.",
+          "it": "Prendi la medicina."
+        }
+      ]
+    },
+    {
+      "id": "en.health.pill",
+      "level": "A2",
+      "en": "pill",
+      "ipa": "/pɪl/",
+      "pos": "sostantivo",
+      "it": "pillola",
+      "examples": [
+        {
+          "en": "Take one pill after dinner.",
+          "it": "Prendi una pillola dopo cena."
+        }
+      ]
+    },
+    {
+      "id": "en.health.dentist",
+      "level": "A2",
+      "en": "dentist",
+      "ipa": "/ˈdɛntəst/",
+      "pos": "sostantivo",
+      "it": "dentista",
+      "examples": [
+        {
+          "en": "I have a dentist appointment.",
+          "it": "Ho un appuntamento dal dentista."
+        }
+      ]
+    },
+    {
+      "id": "en.health.patient",
+      "level": "A2",
+      "en": "patient",
+      "ipa": "/ˈpeɪʃənt/",
+      "pos": "sostantivo",
+      "it": "paziente",
+      "examples": [
+        {
+          "en": "The patient is doing well.",
+          "it": "Il paziente sta bene."
+        }
+      ]
+    },
+    {
+      "id": "en.health.clinic",
+      "level": "A2",
+      "en": "clinic",
+      "ipa": "/ˈklɪnɪk/",
+      "pos": "sostantivo",
+      "it": "ambulatorio, clinica",
+      "examples": [
+        {
+          "en": "The clinic opens at eight.",
+          "it": "L'ambulatorio apre alle otto."
+        }
+      ]
+    },
+    {
+      "id": "en.health.ambulance",
+      "level": "A2",
+      "en": "ambulance",
+      "ipa": "/ˈæmbjələns/",
+      "pos": "sostantivo",
+      "it": "ambulanza",
+      "examples": [
+        {
+          "en": "Call an ambulance!",
+          "it": "Chiama un'ambulanza!"
+        }
+      ]
+    },
+    {
+      "id": "en.health.emergency",
+      "level": "A2",
+      "en": "emergency",
+      "ipa": "/ɪˈmɜrdʒənsi/",
+      "pos": "sostantivo",
+      "it": "emergenza",
+      "examples": [
+        {
+          "en": "It's an emergency.",
+          "it": "È un'emergenza."
+        }
+      ]
+    },
+    {
+      "id": "en.health.accident",
+      "level": "A2",
+      "en": "accident",
+      "ipa": "/ˈæksədənt/",
+      "pos": "sostantivo",
+      "it": "incidente",
+      "examples": [
+        {
+          "en": "He had a car accident.",
+          "it": "Ha avuto un incidente d'auto."
+        }
+      ]
+    },
+    {
+      "id": "en.health.cut",
+      "level": "A2",
+      "en": "cut",
+      "ipa": "/kʌt/",
+      "pos": "sostantivo",
+      "it": "taglio",
+      "examples": [
+        {
+          "en": "It's only a small cut.",
+          "it": "È solo un piccolo taglio."
+        }
+      ]
+    },
+    {
+      "id": "en.health.burn",
+      "level": "A2",
+      "en": "burn",
+      "ipa": "/bɜrn/",
+      "pos": "sostantivo",
+      "it": "ustione, bruciatura",
+      "examples": [
+        {
+          "en": "Put cold water on the burn.",
+          "it": "Metti acqua fredda sulla bruciatura."
+        }
+      ]
+    },
+    {
+      "id": "en.health.bandage",
+      "level": "A2",
+      "en": "bandage",
+      "ipa": "/ˈbændɪdʒ/",
+      "pos": "sostantivo",
+      "it": "benda",
+      "examples": [
+        {
+          "en": "The nurse changed the bandage.",
+          "it": "L'infermiera ha cambiato la benda."
+        }
+      ]
+    },
+    {
+      "id": "en.health.weak",
+      "level": "A2",
+      "en": "weak",
+      "ipa": "/wik/",
+      "pos": "aggettivo",
+      "it": "debole",
+      "examples": [
+        {
+          "en": "I feel weak today.",
+          "it": "Oggi mi sento debole."
+        }
+      ],
+      "notes": "Si pronuncia come week."
+    },
+    {
+      "id": "en.health.strong",
+      "level": "A2",
+      "en": "strong",
+      "ipa": "/strɔŋ/",
+      "pos": "aggettivo",
+      "it": "forte",
+      "examples": [
+        {
+          "en": "He's very strong.",
+          "it": "È molto forte."
+        }
+      ]
+    },
+    {
+      "id": "en.health.dizzy",
+      "level": "A2",
+      "en": "dizzy",
+      "ipa": "/ˈdɪzi/",
+      "pos": "aggettivo",
+      "it": "stordito, con capogiro",
+      "examples": [
+        {
+          "en": "I feel dizzy.",
+          "it": "Mi gira la testa."
+        }
+      ]
+    },
+    {
+      "id": "en.health.sore",
+      "level": "A2",
+      "en": "sore",
+      "ipa": "/sɔr/",
+      "pos": "aggettivo",
+      "it": "indolenzito, irritato",
+      "examples": [
+        {
+          "en": "My muscles are sore.",
+          "it": "Ho i muscoli indolenziti."
+        }
+      ]
+    },
+    {
+      "id": "en.health.exercise",
+      "level": "A2",
+      "en": "exercise",
+      "ipa": "/ˈɛksərˌsaɪz/",
+      "pos": "sostantivo",
+      "it": "esercizio fisico",
+      "examples": [
+        {
+          "en": "I need more exercise.",
+          "it": "Mi serve più movimento."
+        }
+      ]
+    },
+    {
+      "id": "en.health.breathe",
+      "level": "A2",
+      "en": "breathe",
+      "ipa": "/brið/",
+      "pos": "verbo",
+      "it": "respirare",
+      "examples": [
+        {
+          "en": "Breathe slowly.",
+          "it": "Respira lentamente."
+        }
+      ],
+      "notes": "Il nome è breath /brɛθ/."
+    },
+    {
+      "id": "en.health.sneeze",
+      "level": "A2",
+      "en": "sneeze",
+      "ipa": "/sniz/",
+      "pos": "verbo",
+      "it": "starnutire",
+      "examples": [
+        {
+          "en": "Cover your mouth when you sneeze.",
+          "it": "Copriti la bocca quando starnutisci."
+        }
+      ]
+    },
+    {
+      "id": "en.health.get-better",
+      "level": "A2",
+      "en": "get better",
+      "ipa": "/ˌgɛt ˈbɛtər/",
+      "pos": "verbo",
+      "it": "migliorare, guarire",
+      "examples": [
+        {
+          "en": "I hope you get better soon.",
+          "it": "Spero che tu guarisca presto."
+        }
+      ]
+    },
+    {
+      "id": "en.health.health",
+      "level": "B1",
+      "en": "health",
+      "ipa": "/hɛlθ/",
+      "pos": "sostantivo",
+      "it": "salute",
+      "examples": [
+        {
+          "en": "Smoking damages your health.",
+          "it": "Il fumo danneggia la salute."
+        }
+      ]
+    },
+    {
+      "id": "en.health.illness",
+      "level": "B1",
+      "en": "illness",
+      "ipa": "/ˈɪlnəs/",
+      "pos": "sostantivo",
+      "it": "malattia",
+      "examples": [
+        {
+          "en": "He's recovering from a long illness.",
+          "it": "Si sta riprendendo da una lunga malattia."
+        }
+      ]
+    },
+    {
+      "id": "en.health.disease",
+      "level": "B1",
+      "en": "disease",
+      "ipa": "/dɪˈziz/",
+      "pos": "sostantivo",
+      "it": "malattia (specifica)",
+      "examples": [
+        {
+          "en": "Heart disease is common.",
+          "it": "Le malattie cardiache sono comuni."
+        }
+      ]
+    },
+    {
+      "id": "en.health.injury",
+      "level": "B1",
+      "en": "injury",
+      "ipa": "/ˈɪndʒəri/",
+      "pos": "sostantivo",
+      "it": "lesione, infortunio",
+      "examples": [
+        {
+          "en": "The player has a knee injury.",
+          "it": "Il giocatore ha un infortunio al ginocchio."
+        }
+      ]
+    },
+    {
+      "id": "en.health.symptom",
+      "level": "B1",
+      "en": "symptom",
+      "ipa": "/ˈsɪmptəm/",
+      "pos": "sostantivo",
+      "it": "sintomo",
+      "examples": [
+        {
+          "en": "What are your symptoms?",
+          "it": "Che sintomi ha?"
+        }
+      ]
+    },
+    {
+      "id": "en.health.treatment",
+      "level": "B1",
+      "en": "treatment",
+      "ipa": "/ˈtritmənt/",
+      "pos": "sostantivo",
+      "it": "cura, trattamento",
+      "examples": [
+        {
+          "en": "The treatment lasts six weeks.",
+          "it": "La cura dura sei settimane."
+        }
+      ]
+    },
+    {
+      "id": "en.health.surgery",
+      "level": "B1",
+      "en": "surgery",
+      "ipa": "/ˈsɜrdʒəri/",
+      "pos": "sostantivo",
+      "it": "intervento chirurgico",
+      "examples": [
+        {
+          "en": "She needs surgery on her hip.",
+          "it": "Deve operarsi all'anca."
+        }
+      ]
+    },
+    {
+      "id": "en.health.surgeon",
+      "level": "B1",
+      "en": "surgeon",
+      "ipa": "/ˈsɜrdʒən/",
+      "pos": "sostantivo",
+      "it": "chirurgo",
+      "examples": [
+        {
+          "en": "The surgeon explained the risks.",
+          "it": "Il chirurgo ha spiegato i rischi."
+        }
+      ]
+    },
+    {
+      "id": "en.health.prescription",
+      "level": "B1",
+      "en": "prescription",
+      "ipa": "/prəˈskrɪpʃən/",
+      "pos": "sostantivo",
+      "it": "ricetta medica",
+      "examples": [
+        {
+          "en": "You need a prescription.",
+          "it": "Serve la ricetta."
+        }
+      ]
+    },
+    {
+      "id": "en.health.painkiller",
+      "level": "B1",
+      "en": "painkiller",
+      "ipa": "/ˈpeɪnˌkɪlər/",
+      "pos": "sostantivo",
+      "it": "antidolorifico",
+      "examples": [
+        {
+          "en": "I took a painkiller.",
+          "it": "Ho preso un antidolorifico."
+        }
+      ]
+    },
+    {
+      "id": "en.health.antibiotic",
+      "level": "B1",
+      "en": "antibiotic",
+      "ipa": "/ˌæntibaɪˈɑtɪk/",
+      "pos": "sostantivo",
+      "it": "antibiotico",
+      "examples": [
+        {
+          "en": "Finish your antibiotics.",
+          "it": "Finisci gli antibiotici."
+        }
+      ]
+    },
+    {
+      "id": "en.health.vaccine",
+      "level": "B1",
+      "en": "vaccine",
+      "ipa": "/vækˈsin/",
+      "pos": "sostantivo",
+      "it": "vaccino",
+      "examples": [
+        {
+          "en": "The vaccine is safe.",
+          "it": "Il vaccino è sicuro."
+        }
+      ]
+    },
+    {
+      "id": "en.health.allergic",
+      "level": "B1",
+      "en": "allergic",
+      "ipa": "/əˈlɜrdʒɪk/",
+      "pos": "aggettivo",
+      "it": "allergico",
+      "examples": [
+        {
+          "en": "I'm allergic to cats.",
+          "it": "Sono allergico ai gatti."
+        }
+      ]
+    },
+    {
+      "id": "en.health.infection",
+      "level": "B1",
+      "en": "infection",
+      "ipa": "/ɪnˈfɛkʃən/",
+      "pos": "sostantivo",
+      "it": "infezione",
+      "examples": [
+        {
+          "en": "You have an ear infection.",
+          "it": "Ha un'infezione all'orecchio."
+        }
+      ]
+    },
+    {
+      "id": "en.health.virus",
+      "level": "B1",
+      "en": "virus",
+      "ipa": "/ˈvaɪrəs/",
+      "pos": "sostantivo",
+      "it": "virus",
+      "examples": [
+        {
+          "en": "It's just a virus.",
+          "it": "È solo un virus."
+        }
+      ]
+    },
+    {
+      "id": "en.health.rash",
+      "level": "B1",
+      "en": "rash",
+      "ipa": "/ræʃ/",
+      "pos": "sostantivo",
+      "it": "eruzione cutanea",
+      "examples": [
+        {
+          "en": "I have a rash on my arm.",
+          "it": "Ho uno sfogo sul braccio."
+        }
+      ]
+    },
+    {
+      "id": "en.health.bruise",
+      "level": "B1",
+      "en": "bruise",
+      "ipa": "/bruz/",
+      "pos": "sostantivo",
+      "it": "livido",
+      "examples": [
+        {
+          "en": "He has a big bruise.",
+          "it": "Ha un grosso livido."
+        }
+      ]
+    },
+    {
+      "id": "en.health.wound",
+      "level": "B1",
+      "en": "wound",
+      "ipa": "/wund/",
+      "pos": "sostantivo",
+      "it": "ferita",
+      "examples": [
+        {
+          "en": "Clean the wound.",
+          "it": "Pulisci la ferita."
+        }
+      ]
+    },
+    {
+      "id": "en.health.broken-bone",
+      "level": "B1",
+      "en": "broken bone",
+      "ipa": "/ˌbroʊkən ˈboʊn/",
+      "pos": "sostantivo",
+      "it": "frattura",
+      "examples": [
+        {
+          "en": "It looks like a broken bone.",
+          "it": "Sembra una frattura."
+        }
+      ]
+    },
+    {
+      "id": "en.health.muscle",
+      "level": "B1",
+      "en": "muscle",
+      "ipa": "/ˈmʌsəl/",
+      "pos": "sostantivo",
+      "it": "muscolo",
+      "examples": [
+        {
+          "en": "I pulled a muscle.",
+          "it": "Mi sono stirato un muscolo."
+        }
+      ],
+      "notes": "La c è muta."
+    },
+    {
+      "id": "en.health.lung",
+      "level": "B1",
+      "en": "lung",
+      "ipa": "/lʌŋ/",
+      "pos": "sostantivo",
+      "it": "polmone",
+      "examples": [
+        {
+          "en": "Smoking harms your lungs.",
+          "it": "Il fumo danneggia i polmoni."
+        }
+      ]
+    },
+    {
+      "id": "en.health.brain",
+      "level": "B1",
+      "en": "brain",
+      "ipa": "/breɪn/",
+      "pos": "sostantivo",
+      "it": "cervello",
+      "examples": [
+        {
+          "en": "Sleep helps the brain.",
+          "it": "Il sonno aiuta il cervello."
+        }
+      ]
+    },
+    {
+      "id": "en.health.nausea",
+      "level": "B1",
+      "en": "nausea",
+      "ipa": "/ˈnɔziə/",
+      "pos": "sostantivo",
+      "it": "nausea",
+      "examples": [
+        {
+          "en": "The medicine may cause nausea.",
+          "it": "Il farmaco può dare nausea."
+        }
+      ]
+    },
+    {
+      "id": "en.health.fatigue",
+      "level": "B1",
+      "en": "fatigue",
+      "ipa": "/fəˈtig/",
+      "pos": "sostantivo",
+      "it": "affaticamento",
+      "examples": [
+        {
+          "en": "Fatigue is a common symptom.",
+          "it": "L'affaticamento è un sintomo comune."
+        }
+      ]
+    },
+    {
+      "id": "en.health.stress",
+      "level": "B1",
+      "en": "stress",
+      "ipa": "/strɛs/",
+      "pos": "sostantivo",
+      "it": "stress",
+      "examples": [
+        {
+          "en": "Work stress affects my sleep.",
+          "it": "Lo stress da lavoro disturba il sonno."
+        }
+      ]
+    },
+    {
+      "id": "en.health.overweight",
+      "level": "B1",
+      "en": "overweight",
+      "ipa": "/ˌoʊvərˈweɪt/",
+      "pos": "aggettivo",
+      "it": "in sovrappeso",
+      "examples": [
+        {
+          "en": "He's slightly overweight.",
+          "it": "È leggermente in sovrappeso."
+        }
+      ]
+    },
+    {
+      "id": "en.health.recover",
+      "level": "B1",
+      "en": "recover",
+      "ipa": "/rɪˈkʌvər/",
+      "pos": "verbo",
+      "it": "riprendersi",
+      "examples": [
+        {
+          "en": "She recovered quickly.",
+          "it": "Si è ripresa in fretta."
+        }
+      ]
+    },
+    {
+      "id": "en.health.injure",
+      "level": "B1",
+      "en": "injure",
+      "ipa": "/ˈɪndʒər/",
+      "pos": "verbo",
+      "it": "ferire, infortunare",
+      "examples": [
+        {
+          "en": "He injured his back.",
+          "it": "Si è fatto male alla schiena."
+        }
+      ]
+    },
+    {
+      "id": "en.health.vomit",
+      "level": "B1",
+      "en": "vomit",
+      "ipa": "/ˈvɑmət/",
+      "pos": "verbo",
+      "it": "vomitare",
+      "examples": [
+        {
+          "en": "He vomited twice.",
+          "it": "Ha vomitato due volte."
+        }
+      ],
+      "notes": "Più informale: throw up."
+    },
+    {
+      "id": "en.health.faint",
+      "level": "B1",
+      "en": "faint",
+      "ipa": "/feɪnt/",
+      "pos": "verbo",
+      "it": "svenire",
+      "examples": [
+        {
+          "en": "She fainted from the heat.",
+          "it": "È svenuta per il caldo."
+        }
+      ]
+    },
+    {
+      "id": "en.health.bleed",
+      "level": "B1",
+      "en": "bleed",
+      "ipa": "/blid/",
+      "pos": "verbo",
+      "it": "sanguinare",
+      "examples": [
+        {
+          "en": "Your nose is bleeding.",
+          "it": "Ti sanguina il naso."
+        }
+      ]
+    },
+    {
+      "id": "en.health.heal",
+      "level": "B1",
+      "en": "heal",
+      "ipa": "/hil/",
+      "pos": "verbo",
+      "it": "guarire (di ferite)",
+      "examples": [
+        {
+          "en": "The cut will heal soon.",
+          "it": "Il taglio guarirà presto."
+        }
+      ]
+    },
+    {
+      "id": "en.health.examine",
+      "level": "B1",
+      "en": "examine",
+      "ipa": "/ɪgˈzæmən/",
+      "pos": "verbo",
+      "it": "visitare, esaminare",
+      "examples": [
+        {
+          "en": "The doctor examined me.",
+          "it": "Il medico mi ha visitato."
+        }
+      ]
+    },
+    {
+      "id": "en.health.pass-out",
+      "level": "B1",
+      "en": "pass out",
+      "ipa": "/ˌpæs ˈaʊt/",
+      "pos": "verbo",
+      "it": "perdere i sensi",
+      "examples": [
+        {
+          "en": "He passed out.",
+          "it": "Ha perso i sensi."
+        }
+      ]
+    },
+    {
+      "id": "en.health.come-down-with",
+      "level": "B1",
+      "en": "come down with",
+      "ipa": "/ˌkʌm ˈdaʊn wɪθ/",
+      "pos": "verbo",
+      "it": "ammalarsi di",
+      "examples": [
+        {
+          "en": "I'm coming down with a cold.",
+          "it": "Mi sta venendo il raffreddore."
+        }
+      ]
+    },
+    {
+      "id": "en.health.checkup",
+      "level": "B1",
+      "en": "checkup",
+      "ipa": "/ˈtʃɛkˌʌp/",
+      "pos": "sostantivo",
+      "it": "controllo medico",
+      "examples": [
+        {
+          "en": "I have an annual checkup.",
+          "it": "Faccio un controllo annuale."
+        }
+      ]
+    },
+    {
+      "id": "en.health.take-your-temperature",
+      "level": "B1",
+      "en": "take your temperature",
+      "ipa": "/ˌteɪk jər ˈtɛmprətʃər/",
+      "pos": "espressione",
+      "it": "misurare la febbre",
+      "examples": [
+        {
+          "en": "Let me take your temperature.",
+          "it": "Le misuro la febbre."
+        }
+      ]
+    },
+    {
+      "id": "en.health.diagnosis",
+      "level": "B2",
+      "en": "diagnosis",
+      "ipa": "/ˌdaɪəgˈnoʊsəs/",
+      "pos": "sostantivo",
+      "it": "diagnosi",
+      "examples": [
+        {
+          "en": "The diagnosis was clear.",
+          "it": "La diagnosi era chiara."
+        }
+      ],
+      "notes": "Plurale: diagnoses."
+    },
+    {
+      "id": "en.health.condition",
+      "level": "B2",
+      "en": "condition",
+      "ipa": "/kənˈdɪʃən/",
+      "pos": "sostantivo",
+      "it": "patologia, condizione",
+      "examples": [
+        {
+          "en": "He has a heart condition.",
+          "it": "Ha un problema al cuore."
+        }
+      ]
+    },
+    {
+      "id": "en.health.chronic",
+      "level": "B2",
+      "en": "chronic",
+      "ipa": "/ˈkrɑnɪk/",
+      "pos": "aggettivo",
+      "it": "cronico",
+      "examples": [
+        {
+          "en": "She suffers from chronic pain.",
+          "it": "Soffre di dolore cronico."
+        }
+      ]
+    },
+    {
+      "id": "en.health.acute",
+      "level": "B2",
+      "en": "acute",
+      "ipa": "/əˈkjut/",
+      "pos": "aggettivo",
+      "it": "acuto",
+      "examples": [
+        {
+          "en": "He had acute appendicitis.",
+          "it": "Ha avuto un'appendicite acuta."
+        }
+      ]
+    },
+    {
+      "id": "en.health.contagious",
+      "level": "B2",
+      "en": "contagious",
+      "ipa": "/kənˈteɪdʒəs/",
+      "pos": "aggettivo",
+      "it": "contagioso",
+      "examples": [
+        {
+          "en": "The disease is highly contagious.",
+          "it": "La malattia è molto contagiosa."
+        }
+      ]
+    },
+    {
+      "id": "en.health.side-effect",
+      "level": "B2",
+      "en": "side effect",
+      "ipa": "/ˈsaɪd ɪˌfɛkt/",
+      "pos": "sostantivo",
+      "it": "effetto collaterale",
+      "examples": [
+        {
+          "en": "Drowsiness is a side effect.",
+          "it": "La sonnolenza è un effetto collaterale."
+        }
+      ]
+    },
+    {
+      "id": "en.health.immune-system",
+      "level": "B2",
+      "en": "immune system",
+      "ipa": "/ɪˈmjun ˌsɪstəm/",
+      "pos": "sostantivo",
+      "it": "sistema immunitario",
+      "examples": [
+        {
+          "en": "Sleep boosts the immune system.",
+          "it": "Il sonno rafforza il sistema immunitario."
+        }
+      ]
+    },
+    {
+      "id": "en.health.blood-pressure",
+      "level": "B2",
+      "en": "blood pressure",
+      "ipa": "/ˈblʌd ˌprɛʃər/",
+      "pos": "sostantivo",
+      "it": "pressione sanguigna",
+      "examples": [
+        {
+          "en": "My blood pressure is high.",
+          "it": "Ho la pressione alta."
+        }
+      ]
+    },
+    {
+      "id": "en.health.cholesterol",
+      "level": "B2",
+      "en": "cholesterol",
+      "ipa": "/kəˈlɛstəˌrɔl/",
+      "pos": "sostantivo",
+      "it": "colesterolo",
+      "examples": [
+        {
+          "en": "Watch your cholesterol.",
+          "it": "Tieni d'occhio il colesterolo."
+        }
+      ]
+    },
+    {
+      "id": "en.health.obesity",
+      "level": "B2",
+      "en": "obesity",
+      "ipa": "/oʊˈbisəti/",
+      "pos": "sostantivo",
+      "it": "obesità",
+      "examples": [
+        {
+          "en": "Obesity is increasing.",
+          "it": "L'obesità è in aumento."
+        }
+      ]
+    },
+    {
+      "id": "en.health.therapy",
+      "level": "B2",
+      "en": "therapy",
+      "ipa": "/ˈθɛrəpi/",
+      "pos": "sostantivo",
+      "it": "terapia",
+      "examples": [
+        {
+          "en": "She's in physical therapy.",
+          "it": "Fa fisioterapia."
+        }
+      ]
+    },
+    {
+      "id": "en.health.mental-health",
+      "level": "B2",
+      "en": "mental health",
+      "ipa": "/ˌmɛntəl ˈhɛlθ/",
+      "pos": "sostantivo",
+      "it": "salute mentale",
+      "examples": [
+        {
+          "en": "Mental health matters.",
+          "it": "La salute mentale è importante."
+        }
+      ]
+    },
+    {
+      "id": "en.health.anxiety",
+      "level": "B2",
+      "en": "anxiety",
+      "ipa": "/æŋˈzaɪəti/",
+      "pos": "sostantivo",
+      "it": "ansia",
+      "examples": [
+        {
+          "en": "He struggles with anxiety.",
+          "it": "Lotta con l'ansia."
+        }
+      ]
+    },
+    {
+      "id": "en.health.depression",
+      "level": "B2",
+      "en": "depression",
+      "ipa": "/dɪˈprɛʃən/",
+      "pos": "sostantivo",
+      "it": "depressione",
+      "examples": [
+        {
+          "en": "Depression can be treated.",
+          "it": "La depressione si può curare."
+        }
+      ]
+    },
+    {
+      "id": "en.health.insomnia",
+      "level": "B2",
+      "en": "insomnia",
+      "ipa": "/ɪnˈsɑmniə/",
+      "pos": "sostantivo",
+      "it": "insonnia",
+      "examples": [
+        {
+          "en": "I suffer from insomnia.",
+          "it": "Soffro d'insonnia."
+        }
+      ]
+    },
+    {
+      "id": "en.health.sprain",
+      "level": "B2",
+      "en": "sprain",
+      "ipa": "/spreɪn/",
+      "pos": "sostantivo",
+      "it": "distorsione",
+      "examples": [
+        {
+          "en": "It's a mild sprain.",
+          "it": "È una lieve distorsione."
+        }
+      ]
+    },
+    {
+      "id": "en.health.swelling",
+      "level": "B2",
+      "en": "swelling",
+      "ipa": "/ˈswɛlɪŋ/",
+      "pos": "sostantivo",
+      "it": "gonfiore",
+      "examples": [
+        {
+          "en": "Ice reduces swelling.",
+          "it": "Il ghiaccio riduce il gonfiore."
+        }
+      ]
+    },
+    {
+      "id": "en.health.relieve",
+      "level": "B2",
+      "en": "relieve",
+      "ipa": "/rɪˈliv/",
+      "pos": "verbo",
+      "it": "alleviare",
+      "examples": [
+        {
+          "en": "This will relieve the pain.",
+          "it": "Questo allevierà il dolore."
+        }
+      ]
+    },
+    {
+      "id": "en.health.prevent",
+      "level": "B2",
+      "en": "prevent",
+      "ipa": "/prɪˈvɛnt/",
+      "pos": "verbo",
+      "it": "prevenire",
+      "examples": [
+        {
+          "en": "Washing hands prevents infection.",
+          "it": "Lavarsi le mani previene le infezioni."
+        }
+      ]
+    },
+    {
+      "id": "en.health.diagnose",
+      "level": "B2",
+      "en": "diagnose",
+      "ipa": "/ˌdaɪəgˈnoʊs/",
+      "pos": "verbo",
+      "it": "diagnosticare",
+      "examples": [
+        {
+          "en": "He was diagnosed with diabetes.",
+          "it": "Gli hanno diagnosticato il diabete."
+        }
+      ]
+    },
+    {
+      "id": "en.health.under-the-weather",
+      "level": "B2",
+      "en": "under the weather",
+      "ipa": "/ˌʌndər ðə ˈwɛðər/",
+      "pos": "espressione",
+      "it": "un po' indisposto",
+      "examples": [
+        {
+          "en": "I'm feeling under the weather.",
+          "it": "Mi sento un po' giù di forma."
+        }
+      ]
+    },
+    {
+      "id": "en.health.run-a-fever",
+      "level": "B2",
+      "en": "run a fever",
+      "ipa": "/ˌrʌn ə ˈfivər/",
+      "pos": "espressione",
+      "it": "avere la febbre",
+      "examples": [
+        {
+          "en": "She's running a fever.",
+          "it": "Ha la febbre."
+        }
+      ]
+    }
+  ]
+}

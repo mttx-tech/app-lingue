@@ -1,0 +1,203 @@
+{
+  "id": "en.b2.reported-questions",
+  "level": "B2",
+  "title": "Discorso indiretto: domande e richieste",
+  "rule": "Nelle domande indirette l'ordine delle parole torna quello della frase affermativa (soggetto + verbo) e *do*/*did* scompare: «*Where do you live?*» diventa *She asked me where I lived*. Il punto interrogativo sparisce.\n\nPer le domande sì/no si usa *if* o *whether*: «*Are you coming?*» diventa *He asked if I was coming*. Valgono gli stessi cambi di tempo delle affermazioni.\n\nOrdini e richieste si riferiscono con *tell*/*ask* + persona + *to* + verbo: «*Close the door*» → *She told me to close the door*. «*Please wait*» → *He asked us to wait*. Alla negativa: *not to* (*She told me not to worry*). Anche le domande indirette di cortesia seguono l'ordine affermativo: *Can you tell me where the station is?*",
+  "table": {
+    "headers": [
+      "Tipo",
+      "Discorso diretto",
+      "Discorso indiretto"
+    ],
+    "rows": [
+      [
+        "domanda con wh-",
+        "\"Where do you work?\"",
+        "She asked where I worked."
+      ],
+      [
+        "domanda sì/no",
+        "\"Do you like it?\"",
+        "He asked if I liked it."
+      ],
+      [
+        "ordine",
+        "\"Sit down.\"",
+        "She told me to sit down."
+      ],
+      [
+        "richiesta",
+        "\"Please help me.\"",
+        "He asked me to help him."
+      ],
+      [
+        "ordine negativo",
+        "\"Don't be late.\"",
+        "She told us not to be late."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "She asked me how old I was.",
+      "it": "Mi ha chiesto quanti anni avevo."
+    },
+    {
+      "en": "He asked if we had seen his dog.",
+      "it": "Ha chiesto se avevamo visto il suo cane."
+    },
+    {
+      "en": "The doctor told me to rest.",
+      "it": "Il medico mi ha detto di riposare."
+    },
+    {
+      "en": "Could you tell me what time it is?",
+      "it": "Mi sa dire che ore sono?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "She asked me where did I live.",
+      "right": "She asked me where I lived.",
+      "why": "Nella domanda indiretta niente do/did e ordine normale."
+    },
+    {
+      "wrong": "He asked me if I am happy.",
+      "right": "He asked me if I was happy.",
+      "why": "Il tempo arretra: am diventa was."
+    },
+    {
+      "wrong": "She told me don't worry.",
+      "right": "She told me not to worry.",
+      "why": "Per un ordine negativo: tell + persona + not to."
+    },
+    {
+      "wrong": "Can you tell me where is the bank?",
+      "right": "Can you tell me where the bank is?",
+      "why": "Nella domanda indiretta il verbo va dopo il soggetto."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b2.reported-questions.ex01",
+      "type": "fill",
+      "prompt": "\"Are you tired?\" → He asked me ___ I was tired.",
+      "answers": [
+        "if",
+        "whether"
+      ]
+    },
+    {
+      "id": "en.b2.reported-questions.ex02",
+      "type": "fill",
+      "prompt": "\"Don't touch it.\" → She told me ___ touch it.",
+      "answers": [
+        "not to"
+      ]
+    },
+    {
+      "id": "en.b2.reported-questions.ex03",
+      "type": "fill",
+      "prompt": "\"What time does the store open?\" → I asked what time the store ___.",
+      "answers": [
+        "opened",
+        "opens"
+      ]
+    },
+    {
+      "id": "en.b2.reported-questions.ex04",
+      "type": "choice",
+      "prompt": "She asked me where ___.",
+      "options": [
+        "I lived",
+        "did I live",
+        "do I live"
+      ],
+      "answer": "I lived"
+    },
+    {
+      "id": "en.b2.reported-questions.ex05",
+      "type": "choice",
+      "prompt": "Can you tell me where ___?",
+      "options": [
+        "the station is",
+        "is the station",
+        "the station is it"
+      ],
+      "answer": "the station is"
+    },
+    {
+      "id": "en.b2.reported-questions.ex06",
+      "type": "choice",
+      "prompt": "The teacher told us ___ quiet.",
+      "options": [
+        "to be",
+        "be",
+        "that be"
+      ],
+      "answer": "to be"
+    },
+    {
+      "id": "en.b2.reported-questions.ex07",
+      "type": "transform",
+      "prompt": "Volgi al discorso indiretto: \"Where are you going?\" she asked me.",
+      "answers": [
+        "She asked me where I was going.",
+        "She asked where I was going."
+      ]
+    },
+    {
+      "id": "en.b2.reported-questions.ex08",
+      "type": "transform",
+      "prompt": "Volgi al discorso indiretto: \"Please call me later,\" he said to me.",
+      "answers": [
+        "He asked me to call him later."
+      ]
+    },
+    {
+      "id": "en.b2.reported-questions.ex09",
+      "type": "fix",
+      "prompt": "He asked me what was my name.",
+      "answers": [
+        "He asked me what my name was."
+      ]
+    },
+    {
+      "id": "en.b2.reported-questions.ex10",
+      "type": "fix",
+      "prompt": "They asked if could they park there.",
+      "answers": [
+        "They asked if they could park there.",
+        "They asked whether they could park there."
+      ]
+    },
+    {
+      "id": "en.b2.reported-questions.ex11",
+      "type": "translate",
+      "prompt": "Mi ha chiesto se parlavo inglese.",
+      "answers": [
+        "He asked me if I spoke English.",
+        "She asked me if I spoke English.",
+        "He asked me whether I spoke English.",
+        "She asked me whether I spoke English.",
+        "He asked if I spoke English.",
+        "She asked if I spoke English.",
+        "He asked whether I spoke English.",
+        "She asked whether I spoke English."
+      ]
+    },
+    {
+      "id": "en.b2.reported-questions.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Per strada chiedi gentilmente a un passante dove si trova la stazione.",
+      "options": [
+        "Excuse me, could you tell me where the station is?",
+        "Excuse me, could you tell me where is the station?",
+        "Excuse me, could you tell me where does the station is?",
+        "Excuse me, could you say me where the station is?"
+      ],
+      "answer": "Excuse me, could you tell me where the station is?"
+    }
+  ]
+}

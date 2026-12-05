@@ -1,0 +1,184 @@
+{
+  "id": "en.c1.participle-clauses",
+  "level": "C1",
+  "title": "Frasi participiali",
+  "rule": "Le frasi participiali sostituiscono una frase secondaria con un participio e rendono il testo più compatto e formale. Con il participio presente (*-ing*) indicano azioni contemporanee o cause: *Walking down the street, I saw an old friend* (= *while I was walking*). *Feeling tired, she went to bed early* (= *because she felt tired*).\n\nCon *having* + participio si indica un'azione avvenuta prima: *Having finished the report, he went home* (= *after he had finished*). Con il participio passato si esprime un senso passivo: *Built in 1850, the house needs repairs* (= *the house, which was built in 1850, ...*).\n\nRegola fondamentale: il soggetto sottinteso deve essere lo stesso della frase principale. *Walking into the room, the lights went off* è sbagliato, perché sembra che le luci camminassero. In quel caso si torna alla frase completa: *When I walked into the room, the lights went off.*",
+  "table": {
+    "headers": [
+      "Forma",
+      "Significato",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "-ing",
+        "contemporaneità, causa",
+        "Not knowing what to say, I kept quiet."
+      ],
+      [
+        "having + participio",
+        "azione precedente",
+        "Having read the book, I didn't want to see the movie."
+      ],
+      [
+        "participio passato",
+        "senso passivo",
+        "Written in 1925, the novel is still popular."
+      ],
+      [
+        "nome + -ing / participio",
+        "relativa ridotta",
+        "The man sitting next to me was asleep."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "Opening the door, she saw a stranger.",
+      "it": "Aprendo la porta, vide uno sconosciuto."
+    },
+    {
+      "en": "Having lived in Rome for years, he speaks perfect Italian.",
+      "it": "Avendo vissuto a Roma per anni, parla un italiano perfetto."
+    },
+    {
+      "en": "Made in Italy, these shoes are very expensive.",
+      "it": "Prodotte in Italia, queste scarpe sono molto costose."
+    },
+    {
+      "en": "The people invited to the party were all colleagues.",
+      "it": "Le persone invitate alla festa erano tutti colleghi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Walking to the station, the rain started.",
+      "right": "As I was walking to the station, the rain started.",
+      "why": "Il soggetto sottinteso deve essere quello della frase principale: non è la pioggia a camminare."
+    },
+    {
+      "wrong": "Having finish my work, I went out.",
+      "right": "Having finished my work, I went out.",
+      "why": "Dopo having serve il participio."
+    },
+    {
+      "wrong": "Writing in 1600, the play is still performed.",
+      "right": "Written in 1600, the play is still performed.",
+      "why": "La commedia è stata scritta: senso passivo, quindi participio passato."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c1.participle-clauses.ex01",
+      "type": "fill",
+      "prompt": "___ (finish) the exam, the students left the room. (azione precedente)",
+      "answers": [
+        "Having finished"
+      ]
+    },
+    {
+      "id": "en.c1.participle-clauses.ex02",
+      "type": "fill",
+      "prompt": "___ (build) in the 12th century, the castle attracts many tourists.",
+      "answers": [
+        "Built"
+      ]
+    },
+    {
+      "id": "en.c1.participle-clauses.ex03",
+      "type": "fill",
+      "prompt": "___ (not / know) the answer, I stayed silent.",
+      "answers": [
+        "Not knowing"
+      ]
+    },
+    {
+      "id": "en.c1.participle-clauses.ex04",
+      "type": "choice",
+      "prompt": "___ the letter, she started to cry.",
+      "options": [
+        "Reading",
+        "Read",
+        "Readed"
+      ],
+      "answer": "Reading"
+    },
+    {
+      "id": "en.c1.participle-clauses.ex05",
+      "type": "choice",
+      "prompt": "The woman ___ to the manager is my aunt.",
+      "options": [
+        "talking",
+        "talked",
+        "talks"
+      ],
+      "answer": "talking"
+    },
+    {
+      "id": "en.c1.participle-clauses.ex06",
+      "type": "choice",
+      "prompt": "Quale frase è corretta?",
+      "options": [
+        "Looking out of the window, I saw a deer.",
+        "Looking out of the window, a deer appeared."
+      ],
+      "answer": "Looking out of the window, I saw a deer."
+    },
+    {
+      "id": "en.c1.participle-clauses.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con una frase participiale: After I had eaten lunch, I went for a walk.",
+      "answers": [
+        "Having eaten lunch, I went for a walk.",
+        "After eating lunch, I went for a walk.",
+        "After having eaten lunch, I went for a walk."
+      ]
+    },
+    {
+      "id": "en.c1.participle-clauses.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con una frase participiale: Because she felt sick, she stayed home.",
+      "answers": [
+        "Feeling sick, she stayed home."
+      ]
+    },
+    {
+      "id": "en.c1.participle-clauses.ex09",
+      "type": "fix",
+      "prompt": "Having saw the movie, I didn't want to read the book.",
+      "answers": [
+        "Having seen the movie, I didn't want to read the book."
+      ]
+    },
+    {
+      "id": "en.c1.participle-clauses.ex10",
+      "type": "fix",
+      "prompt": "Painting by Picasso, the picture is worth millions.",
+      "answers": [
+        "Painted by Picasso, the picture is worth millions."
+      ]
+    },
+    {
+      "id": "en.c1.participle-clauses.ex11",
+      "type": "translate",
+      "prompt": "Non sapendo cosa fare, ho chiamato mia madre.",
+      "answers": [
+        "Not knowing what to do, I called my mother.",
+        "Not knowing what to do, I called my mom."
+      ]
+    },
+    {
+      "id": "en.c1.participle-clauses.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "In una relazione vuoi dire in modo compatto che, dopo aver analizzato i dati, il gruppo di lavoro ha preso una decisione.",
+      "options": [
+        "Having analyzed the data, the team made a decision.",
+        "Having analyze the data, the team made a decision.",
+        "Analyzed the data, the team made a decision.",
+        "Having analyzed the data, a decision was made by the team."
+      ],
+      "answer": "Having analyzed the data, the team made a decision."
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "en.a2.past-continuous",
+  "level": "A2",
+  "title": "Past continuous",
+  "rule": "Il *past continuous* (*was/were* + *-ing*) descrive un'azione in corso in un momento del passato: *At 8 o'clock I was having dinner* («alle 8 stavo cenando»). Spesso corrisponde all'imperfetto italiano.\n\nSi usa spesso insieme al *past simple*: il *continuous* è lo sfondo, il *simple* è l'evento breve che lo interrompe. *I was walking home when it started to rain.* *While* si mette davanti all'azione lunga, *when* davanti a quella breve.\n\nNegativa: *wasn't / weren't* + *-ing*. Domanda: *What were you doing at ten last night?* I verbi di stato (*know*, *want*, *like*...) restano al *past simple*: *I knew*, non *I was knowing*.",
+  "table": {
+    "headers": [
+      "Forma",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "affermativa",
+        "was/were + -ing",
+        "She was sleeping."
+      ],
+      [
+        "negativa",
+        "wasn't/weren't + -ing",
+        "We weren't listening."
+      ],
+      [
+        "domanda",
+        "was/were + soggetto + -ing?",
+        "Were you working?"
+      ],
+      [
+        "con il past simple",
+        "continuous + when + simple",
+        "I was cooking when he called."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I was taking a shower when the phone rang.",
+      "it": "Stavo facendo la doccia quando è squillato il telefono."
+    },
+    {
+      "en": "What were you doing at nine last night?",
+      "it": "Cosa stavi facendo ieri sera alle nove?"
+    },
+    {
+      "en": "While we were driving, the kids were sleeping.",
+      "it": "Mentre guidavamo, i bambini dormivano."
+    },
+    {
+      "en": "It was raining all morning.",
+      "it": "Pioveva per tutta la mattina."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "When you called, I cooked dinner.",
+      "right": "When you called, I was cooking dinner.",
+      "why": "Con I cooked dinner l'azione viene dopo la chiamata. Se stavi già cucinando quando ha chiamato, serve il past continuous."
+    },
+    {
+      "wrong": "I was knowing the answer.",
+      "right": "I knew the answer.",
+      "why": "I verbi di stato non si usano al continuous, neanche al passato."
+    },
+    {
+      "wrong": "They was playing cards.",
+      "right": "They were playing cards.",
+      "why": "Con they si usa were."
+    },
+    {
+      "wrong": "While I was walking, I was seeing an accident.",
+      "right": "While I was walking, I saw an accident.",
+      "why": "L'evento breve va al past simple."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a2.past-continuous.ex01",
+      "type": "fill",
+      "prompt": "At midnight I ___ (read) a book.",
+      "answers": [
+        "was reading"
+      ]
+    },
+    {
+      "id": "en.a2.past-continuous.ex02",
+      "type": "fill",
+      "prompt": "They ___ (not / listen) to the teacher.",
+      "answers": [
+        "weren't listening"
+      ]
+    },
+    {
+      "id": "en.a2.past-continuous.ex03",
+      "type": "choice",
+      "prompt": "I ___ TV when you called.",
+      "options": [
+        "was watching",
+        "watched",
+        "am watching"
+      ],
+      "answer": "was watching"
+    },
+    {
+      "id": "en.a2.past-continuous.ex04",
+      "type": "choice",
+      "prompt": "She was crossing the street when she ___ her phone.",
+      "options": [
+        "dropped",
+        "was dropping",
+        "drops"
+      ],
+      "answer": "dropped"
+    },
+    {
+      "id": "en.a2.past-continuous.ex05",
+      "type": "choice",
+      "prompt": "___ the kids were sleeping, we cleaned the kitchen.",
+      "options": [
+        "While",
+        "During",
+        "For"
+      ],
+      "answer": "While"
+    },
+    {
+      "id": "en.a2.past-continuous.ex06",
+      "type": "transform",
+      "prompt": "Fai la domanda: You were working at nine.",
+      "answers": [
+        "Were you working at nine?"
+      ]
+    },
+    {
+      "id": "en.a2.past-continuous.ex07",
+      "type": "fix",
+      "prompt": "We was having lunch.",
+      "answers": [
+        "We were having lunch."
+      ]
+    },
+    {
+      "id": "en.a2.past-continuous.ex08",
+      "type": "fix",
+      "prompt": "I was walking to work when I was meeting Sara.",
+      "answers": [
+        "I was walking to work when I met Sara."
+      ]
+    },
+    {
+      "id": "en.a2.past-continuous.ex09",
+      "type": "order",
+      "prompt": "Cosa stavi facendo?",
+      "answers": [
+        "What were you doing?"
+      ]
+    },
+    {
+      "id": "en.a2.past-continuous.ex10",
+      "type": "translate",
+      "prompt": "Stavo dormendo.",
+      "answers": [
+        "I was sleeping.",
+        "I was asleep."
+      ]
+    },
+    {
+      "id": "en.a2.past-continuous.ex11",
+      "type": "translate",
+      "prompt": "Mentre cucinavo, ascoltavo la radio.",
+      "answers": [
+        "While I was cooking, I was listening to the radio.",
+        "I was listening to the radio while I was cooking.",
+        "While I was cooking, I listened to the radio."
+      ]
+    },
+    {
+      "id": "en.a2.past-continuous.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Il tuo capo ti chiede perché non hai risposto al telefono. Stavi guidando.",
+      "options": [
+        "Sorry, I was driving.",
+        "Sorry, I drove.",
+        "Sorry, I was drive.",
+        "Sorry, I were driving."
+      ],
+      "answer": "Sorry, I was driving."
+    }
+  ]
+}

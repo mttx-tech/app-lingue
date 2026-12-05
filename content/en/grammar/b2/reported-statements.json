@@ -1,0 +1,206 @@
+{
+  "id": "en.b2.reported-statements",
+  "level": "B2",
+  "title": "Discorso indiretto: le affermazioni",
+  "rule": "Per riferire ciò che ha detto qualcuno si usa il discorso indiretto. Se il verbo che introduce è al passato (*said*, *told*), di solito i tempi «arretrano» di un passo: *present* → *past*, *present perfect* e *past simple* → *past perfect*, *will* → *would*, *can* → *could*. «*I'm tired*» diventa *She said (that) she was tired*.\n\n*Say* e *tell*: *say* si usa senza la persona (*He said that...*), *tell* vuole la persona a cui si parla (*He told me that...*). Non si dice *He said me*. *That* si può omettere.\n\nCambiano anche pronomi ed espressioni di tempo e luogo: *today* → *that day*, *tomorrow* → *the next day*, *yesterday* → *the day before*, *here* → *there*. Se ciò che è stato detto è ancora vero, i tempi possono restare uguali: *He said he lives in Rome*.",
+  "table": {
+    "headers": [
+      "Discorso diretto",
+      "Discorso indiretto"
+    ],
+    "rows": [
+      [
+        "\"I work here.\"",
+        "He said he worked there."
+      ],
+      [
+        "\"I'm working.\"",
+        "She said she was working."
+      ],
+      [
+        "\"I've finished.\"",
+        "He said he had finished."
+      ],
+      [
+        "\"I saw it.\"",
+        "She said she had seen it."
+      ],
+      [
+        "\"I'll call you.\"",
+        "He said he would call me."
+      ],
+      [
+        "\"I can swim.\"",
+        "She said she could swim."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "She said she was tired.",
+      "it": "Ha detto che era stanca."
+    },
+    {
+      "en": "He told me he had lost his keys.",
+      "it": "Mi ha detto che aveva perso le chiavi."
+    },
+    {
+      "en": "They said they would arrive the next day.",
+      "it": "Hanno detto che sarebbero arrivati il giorno dopo."
+    },
+    {
+      "en": "Tom said he couldn't come.",
+      "it": "Tom ha detto che non poteva venire."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "He said me that he was busy.",
+      "right": "He told me that he was busy.",
+      "why": "Con la persona si usa tell, non say."
+    },
+    {
+      "wrong": "She said she will come.",
+      "right": "She said she would come.",
+      "why": "Con un verbo introduttivo al passato di solito will diventa would (will resta possibile solo se l'azione è ancora futura)."
+    },
+    {
+      "wrong": "He told that he was hungry.",
+      "right": "He said that he was hungry.",
+      "why": "Tell vuole sempre la persona."
+    },
+    {
+      "wrong": "She said she has finished.",
+      "right": "She said she had finished.",
+      "why": "Il present perfect diventa past perfect."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b2.reported-statements.ex01",
+      "type": "fill",
+      "prompt": "\"I am hungry.\" → She said she ___ hungry.",
+      "answers": [
+        "was",
+        "is"
+      ]
+    },
+    {
+      "id": "en.b2.reported-statements.ex02",
+      "type": "fill",
+      "prompt": "\"I will help you.\" → He said he ___ help me.",
+      "answers": [
+        "would",
+        "will"
+      ]
+    },
+    {
+      "id": "en.b2.reported-statements.ex03",
+      "type": "fill",
+      "prompt": "\"We have finished.\" → They said they ___ finished.",
+      "answers": [
+        "had",
+        "have"
+      ]
+    },
+    {
+      "id": "en.b2.reported-statements.ex04",
+      "type": "choice",
+      "prompt": "He ___ me that he was leaving.",
+      "options": [
+        "told",
+        "said",
+        "spoke"
+      ],
+      "answer": "told"
+    },
+    {
+      "id": "en.b2.reported-statements.ex05",
+      "type": "choice",
+      "prompt": "She ___ that she liked the movie.",
+      "options": [
+        "said",
+        "told",
+        "talked"
+      ],
+      "answer": "said"
+    },
+    {
+      "id": "en.b2.reported-statements.ex06",
+      "type": "choice",
+      "prompt": "\"I saw him yesterday.\" → She said she had seen him ___.",
+      "options": [
+        "the day before",
+        "yesterday",
+        "tomorrow"
+      ],
+      "answer": "the day before"
+    },
+    {
+      "id": "en.b2.reported-statements.ex07",
+      "type": "transform",
+      "prompt": "Volgi al discorso indiretto: \"I can drive,\" said Anna.",
+      "answers": [
+        "Anna said she could drive.",
+        "Anna said that she could drive."
+      ]
+    },
+    {
+      "id": "en.b2.reported-statements.ex08",
+      "type": "transform",
+      "prompt": "Volgi al discorso indiretto: \"I'm working from home today,\" Mark told me.",
+      "answers": [
+        "Mark told me he was working from home that day.",
+        "Mark told me that he was working from home that day."
+      ]
+    },
+    {
+      "id": "en.b2.reported-statements.ex09",
+      "type": "fix",
+      "prompt": "She said me she was sorry.",
+      "answers": [
+        "She told me she was sorry.",
+        "She told me that she was sorry.",
+        "She said she was sorry.",
+        "She said that she was sorry.",
+        "She said to me she was sorry.",
+        "She said to me that she was sorry."
+      ]
+    },
+    {
+      "id": "en.b2.reported-statements.ex10",
+      "type": "fix",
+      "prompt": "He said he will call me back.",
+      "answers": [
+        "He said he would call me back.",
+        "He said that he would call me back.",
+        "He said he'd call me back.",
+        "He said that he'd call me back."
+      ]
+    },
+    {
+      "id": "en.b2.reported-statements.ex11",
+      "type": "translate",
+      "prompt": "Mi ha detto che era stanco.",
+      "answers": [
+        "He told me he was tired.",
+        "He told me that he was tired.",
+        "He said he was tired.",
+        "He said that he was tired."
+      ]
+    },
+    {
+      "id": "en.b2.reported-statements.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Il tuo capo ha chiamato per dire che arriverà tardi. Lo riferisci a un collega.",
+      "options": [
+        "He said he would be late.",
+        "He said me he would be late.",
+        "He told he will be late.",
+        "He said he will being late."
+      ],
+      "answer": "He said he would be late."
+    }
+  ]
+}

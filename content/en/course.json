@@ -1,0 +1,128 @@
+{
+  "lang": "en",
+  "name": "Inglese",
+  "variant": "en-US",
+  "tts": { "languageCode": "en-US", "voice": "en-US-Neural2-F" },
+  "topics": [
+    {
+      "id": "people",
+      "title": "Persone e famiglia"
+    },
+    {
+      "id": "home",
+      "title": "Casa"
+    },
+    {
+      "id": "food",
+      "title": "Cibo e ristorante"
+    },
+    {
+      "id": "travel",
+      "title": "Viaggi e trasporti"
+    },
+    {
+      "id": "city",
+      "title": "Città e direzioni"
+    },
+    {
+      "id": "work",
+      "title": "Lavoro e ufficio"
+    },
+    {
+      "id": "study",
+      "title": "Università e studio"
+    },
+    {
+      "id": "health",
+      "title": "Salute e corpo"
+    },
+    {
+      "id": "leisure",
+      "title": "Tempo libero e sport"
+    },
+    {
+      "id": "shopping",
+      "title": "Acquisti e soldi"
+    },
+    {
+      "id": "nature",
+      "title": "Natura e meteo"
+    },
+    {
+      "id": "tech",
+      "title": "Tecnologia e IA"
+    },
+    {
+      "id": "engineering",
+      "title": "Ingegneria e costruzioni"
+    },
+    {
+      "id": "emotions",
+      "title": "Emozioni e opinioni"
+    },
+    {
+      "id": "expressions",
+      "title": "Espressioni e phrasal verbs"
+    }
+  ],
+  "grammar": [
+    "en.a1.to-be",
+    "en.a1.pronouns",
+    "en.a1.possessives",
+    "en.a1.articles",
+    "en.a1.plurals",
+    "en.a1.this-that",
+    "en.a1.there-is-are",
+    "en.a1.present-simple",
+    "en.a1.present-simple-questions",
+    "en.a1.frequency-adverbs",
+    "en.a1.can",
+    "en.a1.prepositions-time",
+    "en.a2.present-continuous",
+    "en.a2.simple-vs-continuous",
+    "en.a2.was-were",
+    "en.a2.past-simple",
+    "en.a2.past-continuous",
+    "en.a2.countable-uncountable",
+    "en.a2.comparatives",
+    "en.a2.superlatives",
+    "en.a2.going-to",
+    "en.a2.will",
+    "en.a2.verb-patterns",
+    "en.a2.prepositions-place",
+    "en.b1.present-perfect",
+    "en.b1.perfect-vs-past",
+    "en.b1.for-since",
+    "en.b1.past-perfect",
+    "en.b1.used-to",
+    "en.b1.zero-first-conditional",
+    "en.b1.second-conditional",
+    "en.b1.passive",
+    "en.b1.must-have-to",
+    "en.b1.should",
+    "en.b1.might-may",
+    "en.b1.relative-clauses",
+    "en.b2.third-conditional",
+    "en.b2.mixed-conditionals",
+    "en.b2.wish",
+    "en.b2.reported-statements",
+    "en.b2.reported-questions",
+    "en.b2.passive-advanced",
+    "en.b2.causative",
+    "en.b2.phrasal-verbs",
+    "en.b2.modal-deduction",
+    "en.b2.future-continuous-perfect",
+    "en.b2.gerund-infinitive",
+    "en.b2.linking-words",
+    "en.c1.inversion-negative",
+    "en.c1.inversion-conditional",
+    "en.c1.cleft-sentences",
+    "en.c1.subjunctive",
+    "en.c1.formal-register",
+    "en.c1.participle-clauses",
+    "en.c1.past-modals",
+    "en.c1.emphasis",
+    "en.c1.hedging",
+    "en.c1.unreal-past"
+  ]
+}

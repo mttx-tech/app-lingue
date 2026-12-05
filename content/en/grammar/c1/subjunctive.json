@@ -1,0 +1,199 @@
+{
+  "id": "en.c1.subjunctive",
+  "level": "C1",
+  "title": "Il congiuntivo inglese",
+  "rule": "L'inglese ha un congiuntivo molto ridotto, ma a C1 serve saperlo usare. Il più importante è il congiuntivo di richiesta: dopo verbi come *suggest*, *recommend*, *insist*, *demand*, *request* e dopo espressioni come *it is essential / important / vital that* si usa il verbo base per tutte le persone: *The doctor recommended that he rest* («che si riposasse»). *It is essential that she be present.*\n\nNon c'è la -s alla terza persona e la negativa è *not* + base: *We insisted that he not drive.* È molto usato in inglese americano; in britannico si preferisce spesso *should*: *It is essential that she should be present.*\n\nIl congiuntivo imperfetto *were* compare in *if I were*, *I wish it were*, *as if / as though*: *He talks as if he were the boss* («come se fosse il capo»). Restano anche alcune formule fisse: *God bless you*, *so be it*, *be that as it may* («comunque sia»).",
+  "table": {
+    "headers": [
+      "Uso",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "richiesta, consiglio",
+        "suggest / recommend / insist that + base",
+        "I suggest that she take a break."
+      ],
+      [
+        "necessità",
+        "it's essential / vital that + base",
+        "It's vital that everyone be on time."
+      ],
+      [
+        "negativa",
+        "that + not + base",
+        "They asked that we not smoke."
+      ],
+      [
+        "irrealtà",
+        "as if / as though + were",
+        "She acts as if she were the queen."
+      ],
+      [
+        "formule fisse",
+        "base",
+        "Be that as it may, we must decide."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "The teacher insisted that every student hand in the essay by Friday.",
+      "it": "L'insegnante ha preteso che ogni studente consegnasse il tema entro venerdì."
+    },
+    {
+      "en": "It is important that he understand the risks.",
+      "it": "È importante che capisca i rischi."
+    },
+    {
+      "en": "I suggest that we postpone the meeting.",
+      "it": "Propongo di rimandare la riunione."
+    },
+    {
+      "en": "He spoke as if he were an expert.",
+      "it": "Parlava come se fosse un esperto."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I suggest him to go to the doctor.",
+      "right": "I suggest that he go to the doctor.",
+      "why": "Suggest non vuole persona + to: si usa suggest that + soggetto + verbo base (oppure suggest + -ing)."
+    },
+    {
+      "wrong": "They demanded that he doesn't leave.",
+      "right": "They demanded that he not leave.",
+      "why": "Al congiuntivo la negativa è not + verbo base, senza do."
+    },
+    {
+      "wrong": "I insist that you to come.",
+      "right": "I insist that you come.",
+      "why": "Dopo insist that il verbo va alla forma base, senza to."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c1.subjunctive.ex01",
+      "type": "fill",
+      "prompt": "The doctor recommended that she ___ (stay) in bed for a few days.",
+      "answers": [
+        "stay"
+      ]
+    },
+    {
+      "id": "en.c1.subjunctive.ex02",
+      "type": "fill",
+      "prompt": "It is essential that every employee ___ (be) informed.",
+      "answers": [
+        "be"
+      ]
+    },
+    {
+      "id": "en.c1.subjunctive.ex03",
+      "type": "fill",
+      "prompt": "They requested that we ___ (not / use) our phones during the ceremony.",
+      "answers": [
+        "not use"
+      ]
+    },
+    {
+      "id": "en.c1.subjunctive.ex04",
+      "type": "choice",
+      "prompt": "I suggest that he ___ a lawyer.",
+      "options": [
+        "consult",
+        "consults",
+        "to consult"
+      ],
+      "answer": "consult"
+    },
+    {
+      "id": "en.c1.subjunctive.ex05",
+      "type": "choice",
+      "prompt": "He behaves as if he ___ the owner of the company.",
+      "options": [
+        "were",
+        "is being",
+        "be"
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "en.c1.subjunctive.ex06",
+      "type": "choice",
+      "prompt": "Quale frase è corretta?",
+      "options": [
+        "I suggest that we leave now.",
+        "I suggest us to leave now.",
+        "I suggest that we to leave now."
+      ],
+      "answer": "I suggest that we leave now."
+    },
+    {
+      "id": "en.c1.subjunctive.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con «insisted that»: The manager said: \"Everyone must attend the meeting.\"",
+      "answers": [
+        "The manager insisted that everyone attend the meeting.",
+        "The manager insisted that everyone should attend the meeting.",
+        "The manager insisted that everybody attend the meeting.",
+        "The manager insisted that everybody should attend the meeting."
+      ]
+    },
+    {
+      "id": "en.c1.subjunctive.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «It is vital that»: He must sign the contract today.",
+      "answers": [
+        "It is vital that he sign the contract today.",
+        "It's vital that he sign the contract today."
+      ]
+    },
+    {
+      "id": "en.c1.subjunctive.ex09",
+      "type": "fix",
+      "prompt": "I suggest you to book in advance.",
+      "answers": [
+        "I suggest that you book in advance.",
+        "I suggest you book in advance.",
+        "I suggest booking in advance."
+      ]
+    },
+    {
+      "id": "en.c1.subjunctive.ex10",
+      "type": "fix",
+      "prompt": "She demanded that he apologizes immediately.",
+      "answers": [
+        "She demanded that he apologize immediately."
+      ]
+    },
+    {
+      "id": "en.c1.subjunctive.ex11",
+      "type": "translate",
+      "prompt": "Propongo di rimandare la riunione.",
+      "answers": [
+        "I suggest that we postpone the meeting.",
+        "I suggest we postpone the meeting.",
+        "I suggest postponing the meeting.",
+        "I propose that we postpone the meeting.",
+        "I propose we postpone the meeting.",
+        "I propose postponing the meeting.",
+        "I propose to postpone the meeting."
+      ]
+    },
+    {
+      "id": "en.c1.subjunctive.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "In una relazione formale raccomandi che l'azienda investa di più nella formazione.",
+      "options": [
+        "We recommend that the company invest more in training.",
+        "We recommend the company to invests more in training.",
+        "We recommend that the company investing more in training.",
+        "We recommend to the company invest more in training."
+      ],
+      "answer": "We recommend that the company invest more in training."
+    }
+  ]
+}

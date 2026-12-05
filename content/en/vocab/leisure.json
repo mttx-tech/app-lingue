@@ -1,0 +1,1616 @@
+{
+  "topic": "leisure",
+  "words": [
+    {
+      "id": "en.leisure.sport",
+      "level": "A1",
+      "en": "sport",
+      "ipa": "/spɔrt/",
+      "pos": "sostantivo",
+      "it": "sport",
+      "examples": [
+        {
+          "en": "What sport do you play?",
+          "it": "Che sport fai?"
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.game",
+      "level": "A1",
+      "en": "game",
+      "ipa": "/geɪm/",
+      "pos": "sostantivo",
+      "it": "gioco, partita",
+      "examples": [
+        {
+          "en": "Did you watch the game?",
+          "it": "Hai visto la partita?"
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.soccer",
+      "level": "A1",
+      "en": "soccer",
+      "ipa": "/ˈsɑkər/",
+      "pos": "sostantivo",
+      "it": "calcio",
+      "examples": [
+        {
+          "en": "I play soccer on Sundays.",
+          "it": "La domenica gioco a calcio."
+        }
+      ],
+      "notes": "«Football» in America è il football americano."
+    },
+    {
+      "id": "en.leisure.tennis",
+      "level": "A1",
+      "en": "tennis",
+      "ipa": "/ˈtɛnəs/",
+      "pos": "sostantivo",
+      "it": "tennis",
+      "examples": [
+        {
+          "en": "She plays tennis well.",
+          "it": "Gioca bene a tennis."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.basketball",
+      "level": "A1",
+      "en": "basketball",
+      "ipa": "/ˈbæskətˌbɔl/",
+      "pos": "sostantivo",
+      "it": "pallacanestro",
+      "examples": [
+        {
+          "en": "He loves basketball.",
+          "it": "Adora il basket."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.ball",
+      "level": "A1",
+      "en": "ball",
+      "ipa": "/bɔl/",
+      "pos": "sostantivo",
+      "it": "palla",
+      "examples": [
+        {
+          "en": "Throw me the ball.",
+          "it": "Lanciami la palla."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.music",
+      "level": "A1",
+      "en": "music",
+      "ipa": "/ˈmjuzɪk/",
+      "pos": "sostantivo",
+      "it": "musica",
+      "examples": [
+        {
+          "en": "I listen to music every day.",
+          "it": "Ascolto musica ogni giorno."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.song",
+      "level": "A1",
+      "en": "song",
+      "ipa": "/sɔŋ/",
+      "pos": "sostantivo",
+      "it": "canzone",
+      "examples": [
+        {
+          "en": "I love this song.",
+          "it": "Adoro questa canzone."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.movie",
+      "level": "A1",
+      "en": "movie",
+      "ipa": "/ˈmuvi/",
+      "pos": "sostantivo",
+      "it": "film",
+      "examples": [
+        {
+          "en": "Let's watch a movie.",
+          "it": "Guardiamo un film."
+        }
+      ],
+      "notes": "In britannico: film."
+    },
+    {
+      "id": "en.leisure.party",
+      "level": "A1",
+      "en": "party",
+      "ipa": "/ˈpɑrti/",
+      "pos": "sostantivo",
+      "it": "festa",
+      "examples": [
+        {
+          "en": "Are you coming to the party?",
+          "it": "Vieni alla festa?"
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.photo",
+      "level": "A1",
+      "en": "photo",
+      "ipa": "/ˈfoʊˌtoʊ/",
+      "pos": "sostantivo",
+      "it": "foto",
+      "examples": [
+        {
+          "en": "Can you take a photo?",
+          "it": "Mi fai una foto?"
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.camera",
+      "level": "A1",
+      "en": "camera",
+      "ipa": "/ˈkæmrə/",
+      "pos": "sostantivo",
+      "it": "macchina fotografica",
+      "examples": [
+        {
+          "en": "I bought a new camera.",
+          "it": "Ho comprato una nuova fotocamera."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.guitar",
+      "level": "A1",
+      "en": "guitar",
+      "ipa": "/gɪˈtɑr/",
+      "pos": "sostantivo",
+      "it": "chitarra",
+      "examples": [
+        {
+          "en": "He plays the guitar.",
+          "it": "Suona la chitarra."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.piano",
+      "level": "A1",
+      "en": "piano",
+      "ipa": "/piˈænoʊ/",
+      "pos": "sostantivo",
+      "it": "pianoforte",
+      "examples": [
+        {
+          "en": "She's learning the piano.",
+          "it": "Sta imparando il pianoforte."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.hobby",
+      "level": "A1",
+      "en": "hobby",
+      "ipa": "/ˈhɑbi/",
+      "pos": "sostantivo",
+      "it": "passatempo",
+      "examples": [
+        {
+          "en": "My hobby is cooking.",
+          "it": "Il mio passatempo è cucinare."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.weekend",
+      "level": "A1",
+      "en": "weekend",
+      "ipa": "/ˈwiˌkɛnd/",
+      "pos": "sostantivo",
+      "it": "fine settimana",
+      "examples": [
+        {
+          "en": "Have a nice weekend!",
+          "it": "Buon fine settimana!"
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.swim",
+      "level": "A1",
+      "en": "swim",
+      "ipa": "/swɪm/",
+      "pos": "verbo",
+      "it": "nuotare",
+      "examples": [
+        {
+          "en": "Can you swim?",
+          "it": "Sai nuotare?"
+        }
+      ],
+      "notes": "Irregolare: swim, swam, swum."
+    },
+    {
+      "id": "en.leisure.run",
+      "level": "A1",
+      "en": "run",
+      "ipa": "/rʌn/",
+      "pos": "verbo",
+      "it": "correre",
+      "examples": [
+        {
+          "en": "I run in the park.",
+          "it": "Corro al parco."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.play",
+      "level": "A1",
+      "en": "play",
+      "ipa": "/pleɪ/",
+      "pos": "verbo",
+      "it": "giocare; suonare",
+      "examples": [
+        {
+          "en": "The kids are playing outside.",
+          "it": "I bambini giocano fuori."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.sing",
+      "level": "A1",
+      "en": "sing",
+      "ipa": "/sɪŋ/",
+      "pos": "verbo",
+      "it": "cantare",
+      "examples": [
+        {
+          "en": "She sings in a choir.",
+          "it": "Canta in un coro."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.dance",
+      "level": "A1",
+      "en": "dance",
+      "ipa": "/dæns/",
+      "pos": "verbo",
+      "it": "ballare",
+      "examples": [
+        {
+          "en": "Do you like to dance?",
+          "it": "Ti piace ballare?"
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.draw",
+      "level": "A1",
+      "en": "draw",
+      "ipa": "/drɔ/",
+      "pos": "verbo",
+      "it": "disegnare",
+      "examples": [
+        {
+          "en": "He draws very well.",
+          "it": "Disegna molto bene."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.paint",
+      "level": "A1",
+      "en": "paint",
+      "ipa": "/peɪnt/",
+      "pos": "verbo",
+      "it": "dipingere",
+      "examples": [
+        {
+          "en": "She paints landscapes.",
+          "it": "Dipinge paesaggi."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.win",
+      "level": "A1",
+      "en": "win",
+      "ipa": "/wɪn/",
+      "pos": "verbo",
+      "it": "vincere",
+      "examples": [
+        {
+          "en": "We won the match.",
+          "it": "Abbiamo vinto la partita."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.lose",
+      "level": "A1",
+      "en": "lose",
+      "ipa": "/luz/",
+      "pos": "verbo",
+      "it": "perdere",
+      "examples": [
+        {
+          "en": "They lost two to one.",
+          "it": "Hanno perso due a uno."
+        }
+      ],
+      "notes": "Diverso da loose /lus/ «largo»."
+    },
+    {
+      "id": "en.leisure.team",
+      "level": "A2",
+      "en": "team",
+      "ipa": "/tim/",
+      "pos": "sostantivo",
+      "it": "squadra",
+      "examples": [
+        {
+          "en": "Our team is the best.",
+          "it": "La nostra squadra è la migliore."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.player",
+      "level": "A2",
+      "en": "player",
+      "ipa": "/ˈpleɪər/",
+      "pos": "sostantivo",
+      "it": "giocatore",
+      "examples": [
+        {
+          "en": "He's a great player.",
+          "it": "È un grande giocatore."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.match",
+      "level": "A2",
+      "en": "match",
+      "ipa": "/mætʃ/",
+      "pos": "sostantivo",
+      "it": "partita, incontro",
+      "examples": [
+        {
+          "en": "The match ended in a tie.",
+          "it": "La partita è finita in pareggio."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.score",
+      "level": "A2",
+      "en": "score",
+      "ipa": "/skɔr/",
+      "pos": "sostantivo",
+      "it": "punteggio",
+      "examples": [
+        {
+          "en": "What's the score?",
+          "it": "Quanto stanno?"
+        }
+      ],
+      "notes": "Come verbo significa «segnare»: He scored twice."
+    },
+    {
+      "id": "en.leisure.coach",
+      "level": "A2",
+      "en": "coach",
+      "ipa": "/koʊtʃ/",
+      "pos": "sostantivo",
+      "it": "allenatore",
+      "examples": [
+        {
+          "en": "The coach changed the team.",
+          "it": "L'allenatore ha cambiato la squadra."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.race",
+      "level": "A2",
+      "en": "race",
+      "ipa": "/reɪs/",
+      "pos": "sostantivo",
+      "it": "gara di velocità",
+      "examples": [
+        {
+          "en": "She won the race.",
+          "it": "Ha vinto la gara."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.baseball",
+      "level": "A2",
+      "en": "baseball",
+      "ipa": "/ˈbeɪsˌbɔl/",
+      "pos": "sostantivo",
+      "it": "baseball",
+      "examples": [
+        {
+          "en": "Baseball is popular in the US.",
+          "it": "Il baseball è popolare negli USA."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.volleyball",
+      "level": "A2",
+      "en": "volleyball",
+      "ipa": "/ˈvɑliˌbɔl/",
+      "pos": "sostantivo",
+      "it": "pallavolo",
+      "examples": [
+        {
+          "en": "We played volleyball on the beach.",
+          "it": "Abbiamo giocato a pallavolo in spiaggia."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.swimming",
+      "level": "A2",
+      "en": "swimming",
+      "ipa": "/ˈswɪmɪŋ/",
+      "pos": "sostantivo",
+      "it": "nuoto",
+      "examples": [
+        {
+          "en": "Swimming is good exercise.",
+          "it": "Il nuoto è un buon esercizio."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.running",
+      "level": "A2",
+      "en": "running",
+      "ipa": "/ˈrʌnɪŋ/",
+      "pos": "sostantivo",
+      "it": "corsa (attività)",
+      "examples": [
+        {
+          "en": "I started running last year.",
+          "it": "Ho iniziato a correre l'anno scorso."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.cycling",
+      "level": "A2",
+      "en": "cycling",
+      "ipa": "/ˈsaɪklɪŋ/",
+      "pos": "sostantivo",
+      "it": "ciclismo",
+      "examples": [
+        {
+          "en": "Cycling keeps me fit.",
+          "it": "Andare in bici mi tiene in forma."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.skiing",
+      "level": "A2",
+      "en": "skiing",
+      "ipa": "/ˈskiɪŋ/",
+      "pos": "sostantivo",
+      "it": "sci",
+      "examples": [
+        {
+          "en": "We go skiing in January.",
+          "it": "A gennaio andiamo a sciare."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.hiking",
+      "level": "A2",
+      "en": "hiking",
+      "ipa": "/ˈhaɪkɪŋ/",
+      "pos": "sostantivo",
+      "it": "escursionismo",
+      "examples": [
+        {
+          "en": "I love hiking in the mountains.",
+          "it": "Adoro fare trekking in montagna."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.camping",
+      "level": "A2",
+      "en": "camping",
+      "ipa": "/ˈkæmpɪŋ/",
+      "pos": "sostantivo",
+      "it": "campeggio (attività)",
+      "examples": [
+        {
+          "en": "We're going camping.",
+          "it": "Andiamo in campeggio."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.fishing",
+      "level": "A2",
+      "en": "fishing",
+      "ipa": "/ˈfɪʃɪŋ/",
+      "pos": "sostantivo",
+      "it": "pesca",
+      "examples": [
+        {
+          "en": "Dad likes fishing.",
+          "it": "A papà piace pescare."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.gardening",
+      "level": "A2",
+      "en": "gardening",
+      "ipa": "/ˈgɑrdənɪŋ/",
+      "pos": "sostantivo",
+      "it": "giardinaggio",
+      "examples": [
+        {
+          "en": "Gardening relaxes me.",
+          "it": "Il giardinaggio mi rilassa."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.concert",
+      "level": "A2",
+      "en": "concert",
+      "ipa": "/ˈkɑnsərt/",
+      "pos": "sostantivo",
+      "it": "concerto",
+      "examples": [
+        {
+          "en": "We have concert tickets.",
+          "it": "Abbiamo i biglietti per il concerto."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.band",
+      "level": "A2",
+      "en": "band",
+      "ipa": "/bænd/",
+      "pos": "sostantivo",
+      "it": "gruppo musicale",
+      "examples": [
+        {
+          "en": "My brother plays in a band.",
+          "it": "Mio fratello suona in un gruppo."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.singer",
+      "level": "A2",
+      "en": "singer",
+      "ipa": "/ˈsɪŋər/",
+      "pos": "sostantivo",
+      "it": "cantante",
+      "examples": [
+        {
+          "en": "She's a famous singer.",
+          "it": "È una cantante famosa."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.actor",
+      "level": "A2",
+      "en": "actor",
+      "ipa": "/ˈæktər/",
+      "pos": "sostantivo",
+      "it": "attore",
+      "examples": [
+        {
+          "en": "He's my favorite actor.",
+          "it": "È il mio attore preferito."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.show",
+      "level": "A2",
+      "en": "show",
+      "ipa": "/ʃoʊ/",
+      "pos": "sostantivo",
+      "it": "spettacolo, programma",
+      "examples": [
+        {
+          "en": "The show starts at eight.",
+          "it": "Lo spettacolo inizia alle otto."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.tv-series",
+      "level": "A2",
+      "en": "TV series",
+      "ipa": "/ˌtiˈvi ˌsɪriz/",
+      "pos": "sostantivo",
+      "it": "serie TV",
+      "examples": [
+        {
+          "en": "I'm watching a new TV series.",
+          "it": "Sto guardando una nuova serie."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.novel",
+      "level": "A2",
+      "en": "novel",
+      "ipa": "/ˈnɑvəl/",
+      "pos": "sostantivo",
+      "it": "romanzo",
+      "examples": [
+        {
+          "en": "I'm reading a French novel.",
+          "it": "Sto leggendo un romanzo francese."
+        }
+      ],
+      "notes": "«Novella» è short story."
+    },
+    {
+      "id": "en.leisure.magazine",
+      "level": "A2",
+      "en": "magazine",
+      "ipa": "/ˌmægəˈzin/",
+      "pos": "sostantivo",
+      "it": "rivista",
+      "examples": [
+        {
+          "en": "She reads fashion magazines.",
+          "it": "Legge riviste di moda."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.video-game",
+      "level": "A2",
+      "en": "video game",
+      "ipa": "/ˈvɪdioʊ geɪm/",
+      "pos": "sostantivo",
+      "it": "videogioco",
+      "examples": [
+        {
+          "en": "He plays video games.",
+          "it": "Gioca ai videogiochi."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.chess",
+      "level": "A2",
+      "en": "chess",
+      "ipa": "/tʃɛs/",
+      "pos": "sostantivo",
+      "it": "scacchi",
+      "examples": [
+        {
+          "en": "Do you play chess?",
+          "it": "Giochi a scacchi?"
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.card",
+      "level": "A2",
+      "en": "card",
+      "ipa": "/kɑrd/",
+      "pos": "sostantivo",
+      "it": "carta da gioco",
+      "examples": [
+        {
+          "en": "Let's play cards.",
+          "it": "Giochiamo a carte."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.toy",
+      "level": "A2",
+      "en": "toy",
+      "ipa": "/tɔɪ/",
+      "pos": "sostantivo",
+      "it": "giocattolo",
+      "examples": [
+        {
+          "en": "The toys are everywhere.",
+          "it": "I giocattoli sono dappertutto."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.collect",
+      "level": "A2",
+      "en": "collect",
+      "ipa": "/kəˈlɛkt/",
+      "pos": "verbo",
+      "it": "collezionare",
+      "examples": [
+        {
+          "en": "I collect old coins.",
+          "it": "Colleziono monete antiche."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.exercise",
+      "level": "A2",
+      "en": "exercise",
+      "ipa": "/ˈɛksərˌsaɪz/",
+      "pos": "verbo",
+      "it": "fare esercizio",
+      "examples": [
+        {
+          "en": "I exercise three times a week.",
+          "it": "Faccio esercizio tre volte alla settimana."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.enjoy",
+      "level": "A2",
+      "en": "enjoy",
+      "ipa": "/ɛnˈdʒɔɪ/",
+      "pos": "verbo",
+      "it": "godersi, apprezzare",
+      "examples": [
+        {
+          "en": "I enjoy reading.",
+          "it": "Mi piace leggere."
+        }
+      ],
+      "notes": "Seguito da -ing."
+    },
+    {
+      "id": "en.leisure.relax",
+      "level": "A2",
+      "en": "relax",
+      "ipa": "/rɪˈlæks/",
+      "pos": "verbo",
+      "it": "rilassarsi",
+      "examples": [
+        {
+          "en": "I just want to relax.",
+          "it": "Voglio solo rilassarmi."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.have-fun",
+      "level": "A2",
+      "en": "have fun",
+      "ipa": "/ˌhæv ˈfʌn/",
+      "pos": "espressione",
+      "it": "divertirsi",
+      "examples": [
+        {
+          "en": "Have fun at the party!",
+          "it": "Divertiti alla festa!"
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.go-out",
+      "level": "A2",
+      "en": "go out",
+      "ipa": "/ˌgoʊ ˈaʊt/",
+      "pos": "verbo",
+      "it": "uscire (la sera)",
+      "examples": [
+        {
+          "en": "We go out on Fridays.",
+          "it": "Il venerdì usciamo."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.leisure",
+      "level": "B1",
+      "en": "leisure",
+      "ipa": "/ˈliʒər/",
+      "pos": "sostantivo",
+      "it": "tempo libero",
+      "examples": [
+        {
+          "en": "What do you do in your leisure time?",
+          "it": "Cosa fai nel tempo libero?"
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.pastime",
+      "level": "B1",
+      "en": "pastime",
+      "ipa": "/ˈpæsˌtaɪm/",
+      "pos": "sostantivo",
+      "it": "passatempo",
+      "examples": [
+        {
+          "en": "Fishing is a popular pastime.",
+          "it": "La pesca è un passatempo diffuso."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.entertainment",
+      "level": "B1",
+      "en": "entertainment",
+      "ipa": "/ˌɛntərˈteɪnmənt/",
+      "pos": "sostantivo",
+      "it": "intrattenimento",
+      "examples": [
+        {
+          "en": "The hotel offers evening entertainment.",
+          "it": "L'albergo offre intrattenimento serale."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.audience",
+      "level": "B1",
+      "en": "audience",
+      "ipa": "/ˈɔdiəns/",
+      "pos": "sostantivo",
+      "it": "pubblico",
+      "examples": [
+        {
+          "en": "The audience applauded.",
+          "it": "Il pubblico ha applaudito."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.spectator",
+      "level": "B1",
+      "en": "spectator",
+      "ipa": "/ˈspɛkˌteɪtər/",
+      "pos": "sostantivo",
+      "it": "spettatore (sportivo)",
+      "examples": [
+        {
+          "en": "Thousands of spectators came.",
+          "it": "Sono venuti migliaia di spettatori."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.referee",
+      "level": "B1",
+      "en": "referee",
+      "ipa": "/ˌrɛfəˈri/",
+      "pos": "sostantivo",
+      "it": "arbitro",
+      "examples": [
+        {
+          "en": "The referee blew the whistle.",
+          "it": "L'arbitro ha fischiato."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.championship",
+      "level": "B1",
+      "en": "championship",
+      "ipa": "/ˈtʃæmpiənˌʃɪp/",
+      "pos": "sostantivo",
+      "it": "campionato",
+      "examples": [
+        {
+          "en": "They won the championship.",
+          "it": "Hanno vinto il campionato."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.tournament",
+      "level": "B1",
+      "en": "tournament",
+      "ipa": "/ˈtʊrnəmənt/",
+      "pos": "sostantivo",
+      "it": "torneo",
+      "examples": [
+        {
+          "en": "She played in a tennis tournament.",
+          "it": "Ha partecipato a un torneo di tennis."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.medal",
+      "level": "B1",
+      "en": "medal",
+      "ipa": "/ˈmɛdəl/",
+      "pos": "sostantivo",
+      "it": "medaglia",
+      "examples": [
+        {
+          "en": "He won a gold medal.",
+          "it": "Ha vinto una medaglia d'oro."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.trophy",
+      "level": "B1",
+      "en": "trophy",
+      "ipa": "/ˈtroʊfi/",
+      "pos": "sostantivo",
+      "it": "trofeo",
+      "examples": [
+        {
+          "en": "The trophy is on the shelf.",
+          "it": "Il trofeo è sulla mensola."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.league",
+      "level": "B1",
+      "en": "league",
+      "ipa": "/lig/",
+      "pos": "sostantivo",
+      "it": "lega, campionato",
+      "examples": [
+        {
+          "en": "Which team leads the league?",
+          "it": "Quale squadra è in testa al campionato?"
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.fan",
+      "level": "B1",
+      "en": "fan",
+      "ipa": "/fæn/",
+      "pos": "sostantivo",
+      "it": "tifoso, appassionato",
+      "examples": [
+        {
+          "en": "I'm a big fan of jazz.",
+          "it": "Sono un grande appassionato di jazz."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.opponent",
+      "level": "B1",
+      "en": "opponent",
+      "ipa": "/əˈpoʊnənt/",
+      "pos": "sostantivo",
+      "it": "avversario",
+      "examples": [
+        {
+          "en": "Our opponents were strong.",
+          "it": "I nostri avversari erano forti."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.goal",
+      "level": "B1",
+      "en": "goal",
+      "ipa": "/goʊl/",
+      "pos": "sostantivo",
+      "it": "gol; porta",
+      "examples": [
+        {
+          "en": "He scored a goal.",
+          "it": "Ha segnato un gol."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.court",
+      "level": "B1",
+      "en": "court",
+      "ipa": "/kɔrt/",
+      "pos": "sostantivo",
+      "it": "campo (tennis, basket)",
+      "examples": [
+        {
+          "en": "The tennis court is free.",
+          "it": "Il campo da tennis è libero."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.field",
+      "level": "B1",
+      "en": "field",
+      "ipa": "/fild/",
+      "pos": "sostantivo",
+      "it": "campo (calcio)",
+      "examples": [
+        {
+          "en": "The field is wet.",
+          "it": "Il campo è bagnato."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.track",
+      "level": "B1",
+      "en": "track",
+      "ipa": "/træk/",
+      "pos": "sostantivo",
+      "it": "pista",
+      "examples": [
+        {
+          "en": "They run on the track.",
+          "it": "Corrono in pista."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.equipment",
+      "level": "B1",
+      "en": "equipment",
+      "ipa": "/ɪˈkwɪpmənt/",
+      "pos": "sostantivo",
+      "it": "attrezzatura",
+      "examples": [
+        {
+          "en": "Bring your own equipment.",
+          "it": "Portate la vostra attrezzatura."
+        }
+      ],
+      "notes": "Non numerabile."
+    },
+    {
+      "id": "en.leisure.racket",
+      "level": "B1",
+      "en": "racket",
+      "ipa": "/ˈrækət/",
+      "pos": "sostantivo",
+      "it": "racchetta",
+      "examples": [
+        {
+          "en": "I need a new racket.",
+          "it": "Mi serve una racchetta nuova."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.helmet",
+      "level": "B1",
+      "en": "helmet",
+      "ipa": "/ˈhɛlmət/",
+      "pos": "sostantivo",
+      "it": "casco",
+      "examples": [
+        {
+          "en": "Always wear a helmet.",
+          "it": "Porta sempre il casco."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.sneakers",
+      "level": "B1",
+      "en": "sneakers",
+      "ipa": "/ˈsnikərz/",
+      "pos": "sostantivo",
+      "it": "scarpe da ginnastica",
+      "examples": [
+        {
+          "en": "I need new sneakers.",
+          "it": "Mi servono scarpe da ginnastica nuove."
+        }
+      ],
+      "notes": "In britannico: trainers."
+    },
+    {
+      "id": "en.leisure.workout",
+      "level": "B1",
+      "en": "workout",
+      "ipa": "/ˈwɜrˌkaʊt/",
+      "pos": "sostantivo",
+      "it": "allenamento",
+      "examples": [
+        {
+          "en": "That was a hard workout.",
+          "it": "È stato un allenamento duro."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.fitness",
+      "level": "B1",
+      "en": "fitness",
+      "ipa": "/ˈfɪtnəs/",
+      "pos": "sostantivo",
+      "it": "forma fisica",
+      "examples": [
+        {
+          "en": "He's into fitness.",
+          "it": "È appassionato di fitness."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.rehearsal",
+      "level": "B1",
+      "en": "rehearsal",
+      "ipa": "/rɪˈhɜrsəl/",
+      "pos": "sostantivo",
+      "it": "prove (teatro, musica)",
+      "examples": [
+        {
+          "en": "We have rehearsal tonight.",
+          "it": "Stasera abbiamo le prove."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.performance",
+      "level": "B1",
+      "en": "performance",
+      "ipa": "/pərˈfɔrməns/",
+      "pos": "sostantivo",
+      "it": "esibizione",
+      "examples": [
+        {
+          "en": "Her performance was amazing.",
+          "it": "La sua esibizione è stata fantastica."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.exhibition",
+      "level": "B1",
+      "en": "exhibition",
+      "ipa": "/ˌɛksəˈbɪʃən/",
+      "pos": "sostantivo",
+      "it": "mostra",
+      "examples": [
+        {
+          "en": "There's a new art exhibition.",
+          "it": "C'è una nuova mostra d'arte."
+        }
+      ],
+      "notes": "In americano anche exhibit."
+    },
+    {
+      "id": "en.leisure.gallery",
+      "level": "B1",
+      "en": "gallery",
+      "ipa": "/ˈgæləri/",
+      "pos": "sostantivo",
+      "it": "galleria d'arte",
+      "examples": [
+        {
+          "en": "The gallery is free on Sundays.",
+          "it": "La galleria è gratis la domenica."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.sculpture",
+      "level": "B1",
+      "en": "sculpture",
+      "ipa": "/ˈskʌlptʃər/",
+      "pos": "sostantivo",
+      "it": "scultura",
+      "examples": [
+        {
+          "en": "The sculpture is made of bronze.",
+          "it": "La scultura è di bronzo."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.photography",
+      "level": "B1",
+      "en": "photography",
+      "ipa": "/fəˈtɑgrəfi/",
+      "pos": "sostantivo",
+      "it": "fotografia (arte)",
+      "examples": [
+        {
+          "en": "She studies photography.",
+          "it": "Studia fotografia."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.knitting",
+      "level": "B1",
+      "en": "knitting",
+      "ipa": "/ˈnɪtɪŋ/",
+      "pos": "sostantivo",
+      "it": "lavoro a maglia",
+      "examples": [
+        {
+          "en": "Knitting is relaxing.",
+          "it": "Lavorare a maglia rilassa."
+        }
+      ],
+      "notes": "La k è muta."
+    },
+    {
+      "id": "en.leisure.board-game",
+      "level": "B1",
+      "en": "board game",
+      "ipa": "/ˈbɔrd geɪm/",
+      "pos": "sostantivo",
+      "it": "gioco da tavolo",
+      "examples": [
+        {
+          "en": "We love board games.",
+          "it": "Adoriamo i giochi da tavolo."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.puzzle",
+      "level": "B1",
+      "en": "puzzle",
+      "ipa": "/ˈpʌzəl/",
+      "pos": "sostantivo",
+      "it": "puzzle, rompicapo",
+      "examples": [
+        {
+          "en": "I'm doing a puzzle.",
+          "it": "Sto facendo un puzzle."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.join",
+      "level": "B1",
+      "en": "join",
+      "ipa": "/dʒɔɪn/",
+      "pos": "verbo",
+      "it": "iscriversi a, unirsi a",
+      "examples": [
+        {
+          "en": "I joined a gym.",
+          "it": "Mi sono iscritto in palestra."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.compete",
+      "level": "B1",
+      "en": "compete",
+      "ipa": "/kəmˈpit/",
+      "pos": "verbo",
+      "it": "gareggiare",
+      "examples": [
+        {
+          "en": "She competes at the national level.",
+          "it": "Gareggia a livello nazionale."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.beat",
+      "level": "B1",
+      "en": "beat",
+      "ipa": "/bit/",
+      "pos": "verbo",
+      "it": "battere",
+      "examples": [
+        {
+          "en": "We beat them easily.",
+          "it": "Li abbiamo battuti facilmente."
+        }
+      ],
+      "notes": "Si «batte» qualcuno, si «vince» una partita."
+    },
+    {
+      "id": "en.leisure.train",
+      "level": "B1",
+      "en": "train",
+      "ipa": "/treɪn/",
+      "pos": "verbo",
+      "it": "allenarsi",
+      "examples": [
+        {
+          "en": "He trains every morning.",
+          "it": "Si allena ogni mattina."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.warm-up",
+      "level": "B1",
+      "en": "warm up",
+      "ipa": "/ˌwɔrm ˈʌp/",
+      "pos": "verbo",
+      "it": "riscaldarsi",
+      "examples": [
+        {
+          "en": "Warm up before you run.",
+          "it": "Riscaldati prima di correre."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.take-up",
+      "level": "B1",
+      "en": "take up",
+      "ipa": "/ˌteɪk ˈʌp/",
+      "pos": "verbo",
+      "it": "iniziare (un hobby)",
+      "examples": [
+        {
+          "en": "I took up painting.",
+          "it": "Ho iniziato a dipingere."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.give-up",
+      "level": "B1",
+      "en": "give up",
+      "ipa": "/ˌgɪv ˈʌp/",
+      "pos": "verbo",
+      "it": "smettere, arrendersi",
+      "examples": [
+        {
+          "en": "Don't give up now.",
+          "it": "Non arrenderti ora."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.hang-out",
+      "level": "B1",
+      "en": "hang out",
+      "ipa": "/ˌhæŋ ˈaʊt/",
+      "pos": "verbo",
+      "it": "passare il tempo (con amici)",
+      "examples": [
+        {
+          "en": "We hang out at the café.",
+          "it": "Ci vediamo al caffè a chiacchierare."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.stay-in",
+      "level": "B1",
+      "en": "stay in",
+      "ipa": "/ˌsteɪ ˈɪn/",
+      "pos": "verbo",
+      "it": "restare a casa",
+      "examples": [
+        {
+          "en": "Let's stay in tonight.",
+          "it": "Stasera restiamo a casa."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.keep-fit",
+      "level": "B1",
+      "en": "keep fit",
+      "ipa": "/ˌkip ˈfɪt/",
+      "pos": "espressione",
+      "it": "mantenersi in forma",
+      "examples": [
+        {
+          "en": "I walk to keep fit.",
+          "it": "Cammino per tenermi in forma."
+        }
+      ],
+      "notes": "In americano è più comune stay in shape; keep fit suona britannico."
+    },
+    {
+      "id": "en.leisure.recreation",
+      "level": "B2",
+      "en": "recreation",
+      "ipa": "/ˌrɛkriˈeɪʃən/",
+      "pos": "sostantivo",
+      "it": "svago",
+      "examples": [
+        {
+          "en": "The park is used for recreation.",
+          "it": "Il parco serve per lo svago."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.amateur",
+      "level": "B2",
+      "en": "amateur",
+      "ipa": "/ˈæməˌtʃʊr/",
+      "pos": "sostantivo",
+      "it": "dilettante",
+      "examples": [
+        {
+          "en": "He's an amateur photographer.",
+          "it": "È un fotografo dilettante."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.enthusiast",
+      "level": "B2",
+      "en": "enthusiast",
+      "ipa": "/ɪnˈθuziˌæst/",
+      "pos": "sostantivo",
+      "it": "appassionato",
+      "examples": [
+        {
+          "en": "She's a cycling enthusiast.",
+          "it": "È un'appassionata di ciclismo."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.craft",
+      "level": "B2",
+      "en": "craft",
+      "ipa": "/kræft/",
+      "pos": "sostantivo",
+      "it": "artigianato, lavoretto",
+      "examples": [
+        {
+          "en": "We sell local crafts.",
+          "it": "Vendiamo artigianato locale."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.endurance",
+      "level": "B2",
+      "en": "endurance",
+      "ipa": "/ɪnˈdʊrəns/",
+      "pos": "sostantivo",
+      "it": "resistenza",
+      "examples": [
+        {
+          "en": "Marathons require endurance.",
+          "it": "La maratona richiede resistenza."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.stamina",
+      "level": "B2",
+      "en": "stamina",
+      "ipa": "/ˈstæmənə/",
+      "pos": "sostantivo",
+      "it": "resistenza, fiato",
+      "examples": [
+        {
+          "en": "Swimming builds stamina.",
+          "it": "Il nuoto aumenta la resistenza."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.defeat",
+      "level": "B2",
+      "en": "defeat",
+      "ipa": "/dɪˈfit/",
+      "pos": "sostantivo",
+      "it": "sconfitta",
+      "examples": [
+        {
+          "en": "The defeat was a shock.",
+          "it": "La sconfitta è stata uno shock."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.tie",
+      "level": "B2",
+      "en": "tie",
+      "ipa": "/taɪ/",
+      "pos": "sostantivo",
+      "it": "pareggio",
+      "examples": [
+        {
+          "en": "The game ended in a tie.",
+          "it": "La partita è finita in parità."
+        }
+      ],
+      "notes": "In britannico: draw."
+    },
+    {
+      "id": "en.leisure.underdog",
+      "level": "B2",
+      "en": "underdog",
+      "ipa": "/ˈʌndərˌdɔg/",
+      "pos": "sostantivo",
+      "it": "squadra sfavorita",
+      "examples": [
+        {
+          "en": "Everyone loves an underdog.",
+          "it": "Tutti tifano per lo sfavorito."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.binge-watch",
+      "level": "B2",
+      "en": "binge-watch",
+      "ipa": "/ˈbɪndʒ wɑtʃ/",
+      "pos": "verbo",
+      "it": "guardare di fila molti episodi",
+      "examples": [
+        {
+          "en": "We binge-watched the whole season.",
+          "it": "Abbiamo divorato l'intera stagione."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.unwind",
+      "level": "B2",
+      "en": "unwind",
+      "ipa": "/ˌʌnˈwaɪnd/",
+      "pos": "verbo",
+      "it": "staccare, rilassarsi",
+      "examples": [
+        {
+          "en": "I unwind with a book.",
+          "it": "Mi rilasso con un libro."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.be-into",
+      "level": "B2",
+      "en": "be into",
+      "ipa": "/ˌbi ˈɪntu/",
+      "pos": "espressione",
+      "it": "essere appassionato di",
+      "examples": [
+        {
+          "en": "I'm really into jazz.",
+          "it": "Sono molto appassionato di jazz."
+        }
+      ]
+    },
+    {
+      "id": "en.leisure.be-keen-on",
+      "level": "B2",
+      "en": "be keen on",
+      "ipa": "/ˌbi ˈkin ɑn/",
+      "pos": "espressione",
+      "it": "essere entusiasta di",
+      "examples": [
+        {
+          "en": "He's keen on sailing.",
+          "it": "Va matto per la vela."
+        }
+      ],
+      "notes": "Più comune in britannico."
+    }
+  ]
+}

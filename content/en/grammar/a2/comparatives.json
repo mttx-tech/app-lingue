@@ -1,0 +1,191 @@
+{
+  "id": "en.a2.comparatives",
+  "level": "A2",
+  "title": "Comparativi",
+  "rule": "Per confrontare due cose si usa il comparativo seguito da *than*: *My brother is taller than me.*\n\nAggettivi di una sillaba: + *-er* (*old* → *older*, *cheap* → *cheaper*; *big* → *bigger* con la consonante doppia; *nice* → *nicer*). Aggettivi di due sillabe in *-y*: *-ier* (*easy* → *easier*, *happy* → *happier*). Gli altri aggettivi di due o più sillabe: *more* + aggettivo (*more expensive*, *more interesting*).\n\nIrregolari: *good* → *better*, *bad* → *worse*, *far* → *farther*. «Tanto quanto» si dice *as... as*: *She's as tall as her mother.* *Not as... as* significa «meno... di»: *It's not as cold as yesterday.*",
+  "table": {
+    "headers": [
+      "Aggettivo",
+      "Regola",
+      "Comparativo"
+    ],
+    "rows": [
+      [
+        "cheap",
+        "+ er",
+        "cheaper"
+      ],
+      [
+        "big",
+        "consonante doppia + er",
+        "bigger"
+      ],
+      [
+        "easy",
+        "y → ier",
+        "easier"
+      ],
+      [
+        "expensive",
+        "more + aggettivo",
+        "more expensive"
+      ],
+      [
+        "good / bad",
+        "irregolare",
+        "better / worse"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "Your car is faster than mine.",
+      "it": "La tua macchina è più veloce della mia."
+    },
+    {
+      "en": "This book is more interesting than the movie.",
+      "it": "Questo libro è più interessante del film."
+    },
+    {
+      "en": "Today is better than yesterday.",
+      "it": "Oggi va meglio di ieri."
+    },
+    {
+      "en": "He's not as old as he looks.",
+      "it": "Non è vecchio come sembra."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "She is more tall than me.",
+      "right": "She is taller than me.",
+      "why": "Con gli aggettivi corti si usa -er, non more."
+    },
+    {
+      "wrong": "This is more better.",
+      "right": "This is better.",
+      "why": "Better è già un comparativo."
+    },
+    {
+      "wrong": "He is older of me.",
+      "right": "He is older than me.",
+      "why": "Il «di» del paragone si dice than."
+    },
+    {
+      "wrong": "It's expensiver.",
+      "right": "It's more expensive.",
+      "why": "Expensive è lungo: more expensive."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a2.comparatives.ex01",
+      "type": "fill",
+      "prompt": "A Ferrari is ___ (fast) than a Fiat.",
+      "answers": [
+        "faster"
+      ]
+    },
+    {
+      "id": "en.a2.comparatives.ex02",
+      "type": "fill",
+      "prompt": "English is ___ (easy) than Chinese.",
+      "answers": [
+        "easier"
+      ]
+    },
+    {
+      "id": "en.a2.comparatives.ex03",
+      "type": "fill",
+      "prompt": "This hotel is ___ (expensive) than the other one.",
+      "answers": [
+        "more expensive"
+      ]
+    },
+    {
+      "id": "en.a2.comparatives.ex04",
+      "type": "fill",
+      "prompt": "My cooking is ___ (bad) than yours.",
+      "answers": [
+        "worse"
+      ]
+    },
+    {
+      "id": "en.a2.comparatives.ex05",
+      "type": "choice",
+      "prompt": "Rome is ___ than Florence.",
+      "options": [
+        "bigger",
+        "more big",
+        "biger"
+      ],
+      "answer": "bigger"
+    },
+    {
+      "id": "en.a2.comparatives.ex06",
+      "type": "choice",
+      "prompt": "My sister is as tall ___ me.",
+      "options": [
+        "as",
+        "than",
+        "like"
+      ],
+      "answer": "as"
+    },
+    {
+      "id": "en.a2.comparatives.ex07",
+      "type": "fix",
+      "prompt": "Today is more hot than yesterday.",
+      "answers": [
+        "Today is hotter than yesterday."
+      ]
+    },
+    {
+      "id": "en.a2.comparatives.ex08",
+      "type": "fix",
+      "prompt": "Her English is more good than mine.",
+      "answers": [
+        "Her English is better than mine."
+      ]
+    },
+    {
+      "id": "en.a2.comparatives.ex09",
+      "type": "transform",
+      "prompt": "Riscrivi con «not as... as», partendo da «Turin»: Milan is bigger than Turin.",
+      "answers": [
+        "Turin is not as big as Milan.",
+        "Turin isn't as big as Milan."
+      ]
+    },
+    {
+      "id": "en.a2.comparatives.ex10",
+      "type": "order",
+      "prompt": "Il treno è più comodo dell'autobus.",
+      "answers": [
+        "The train is more comfortable than the bus."
+      ]
+    },
+    {
+      "id": "en.a2.comparatives.ex11",
+      "type": "translate",
+      "prompt": "Mio fratello è più giovane di me.",
+      "answers": [
+        "My brother is younger than me.",
+        "My brother is younger than I am."
+      ]
+    },
+    {
+      "id": "en.a2.comparatives.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Scegli tra due giacche e dici al commesso che prendi quella più economica.",
+      "options": [
+        "I'll take the cheaper one.",
+        "I'll take the more cheap one.",
+        "I'll take the one cheaper.",
+        "I'll take the cheaper than one."
+      ],
+      "answer": "I'll take the cheaper one."
+    }
+  ]
+}

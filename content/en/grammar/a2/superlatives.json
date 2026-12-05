@@ -1,0 +1,200 @@
+{
+  "id": "en.a2.superlatives",
+  "level": "A2",
+  "title": "Superlativi",
+  "rule": "Il superlativo indica il massimo in un gruppo: *the* + *-est* oppure *the most* + aggettivo. *Everest is the highest mountain in the world.*\n\nLe regole sono le stesse dei comparativi: *old* → *the oldest*, *big* → *the biggest*, *happy* → *the happiest*, *beautiful* → *the most beautiful*. Irregolari: *good* → *the best*, *bad* → *the worst*, *far* → *the farthest*.\n\nDopo il superlativo si usa *in* con luoghi e gruppi (*the best restaurant in town*) e spesso *of* con periodi di tempo (*the best day of my life*). Frase utile: *It's the best movie I've ever seen* («il film più bello che abbia mai visto»).",
+  "table": {
+    "headers": [
+      "Aggettivo",
+      "Comparativo",
+      "Superlativo"
+    ],
+    "rows": [
+      [
+        "cold",
+        "colder",
+        "the coldest"
+      ],
+      [
+        "hot",
+        "hotter",
+        "the hottest"
+      ],
+      [
+        "funny",
+        "funnier",
+        "the funniest"
+      ],
+      [
+        "important",
+        "more important",
+        "the most important"
+      ],
+      [
+        "good",
+        "better",
+        "the best"
+      ],
+      [
+        "bad",
+        "worse",
+        "the worst"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "This is the oldest building in the city.",
+      "it": "Questo è l'edificio più antico della città."
+    },
+    {
+      "en": "She's the best student in the class.",
+      "it": "È la migliore studentessa della classe."
+    },
+    {
+      "en": "What's the most expensive thing you own?",
+      "it": "Qual è la cosa più costosa che possiedi?"
+    },
+    {
+      "en": "That was the worst day of my life.",
+      "it": "È stato il giorno peggiore della mia vita."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "He is the most tall in the family.",
+      "right": "He is the tallest in the family.",
+      "why": "Con gli aggettivi corti si usa -est."
+    },
+    {
+      "wrong": "It's the best pizza of the city.",
+      "right": "It's the best pizza in the city.",
+      "why": "Con i luoghi si usa in."
+    },
+    {
+      "wrong": "She is most intelligent student.",
+      "right": "She is the most intelligent student.",
+      "why": "Il superlativo vuole the."
+    },
+    {
+      "wrong": "This is the more beautiful beach.",
+      "right": "This is the most beautiful beach.",
+      "why": "Per il superlativo si usa most, non more."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a2.superlatives.ex01",
+      "type": "fill",
+      "prompt": "July is ___ (hot) month of the year here.",
+      "answers": [
+        "the hottest"
+      ]
+    },
+    {
+      "id": "en.a2.superlatives.ex02",
+      "type": "fill",
+      "prompt": "This is ___ (good) coffee in town.",
+      "answers": [
+        "the best"
+      ]
+    },
+    {
+      "id": "en.a2.superlatives.ex03",
+      "type": "fill",
+      "prompt": "It was ___ (difficult) exam of the year.",
+      "answers": [
+        "the most difficult"
+      ]
+    },
+    {
+      "id": "en.a2.superlatives.ex04",
+      "type": "choice",
+      "prompt": "Who is the ___ person in your family?",
+      "options": [
+        "oldest",
+        "older",
+        "most old"
+      ],
+      "answer": "oldest"
+    },
+    {
+      "id": "en.a2.superlatives.ex05",
+      "type": "choice",
+      "prompt": "This is the best restaurant ___ the city.",
+      "options": [
+        "in",
+        "of",
+        "than"
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "en.a2.superlatives.ex06",
+      "type": "fix",
+      "prompt": "That was the worse movie of the year.",
+      "answers": [
+        "That was the worst movie of the year."
+      ]
+    },
+    {
+      "id": "en.a2.superlatives.ex07",
+      "type": "fix",
+      "prompt": "She is the most young in the class.",
+      "answers": [
+        "She is the youngest in the class.",
+        "She's the youngest in the class."
+      ]
+    },
+    {
+      "id": "en.a2.superlatives.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi al superlativo aggiungendo «in the hotel»: This room is big.",
+      "answers": [
+        "This room is the biggest in the hotel."
+      ]
+    },
+    {
+      "id": "en.a2.superlatives.ex09",
+      "type": "order",
+      "prompt": "Qual è la città più grande d'Italia?",
+      "answers": [
+        "What is the biggest city in Italy?"
+      ]
+    },
+    {
+      "id": "en.a2.superlatives.ex10",
+      "type": "translate",
+      "prompt": "È il film più divertente dell'anno.",
+      "answers": [
+        "It's the funniest movie of the year.",
+        "It is the funniest movie of the year.",
+        "It's the funniest film of the year."
+      ]
+    },
+    {
+      "id": "en.a2.superlatives.ex11",
+      "type": "translate",
+      "prompt": "Oggi è il giorno più freddo dell'inverno.",
+      "answers": [
+        "Today is the coldest day of the winter.",
+        "Today is the coldest day of winter.",
+        "Today's the coldest day of the winter.",
+        "Today's the coldest day of winter."
+      ]
+    },
+    {
+      "id": "en.a2.superlatives.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un turista ti chiede un consiglio. Gli dici che questa è la pizzeria migliore della città.",
+      "options": [
+        "This is the best pizzeria in the city.",
+        "This is the better pizzeria in the city.",
+        "This is the most good pizzeria in the city.",
+        "This is the bestest pizzeria in the city."
+      ],
+      "answer": "This is the best pizzeria in the city."
+    }
+  ]
+}

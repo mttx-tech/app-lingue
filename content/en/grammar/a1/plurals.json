@@ -1,0 +1,200 @@
+{
+  "id": "en.a1.plurals",
+  "level": "A1",
+  "title": "Il plurale dei nomi",
+  "rule": "Di solito si aggiunge -s: *book* → *books*, *car* → *cars*.\n\nSi aggiunge -es dopo s, ss, sh, ch, x e spesso dopo o: *bus* → *buses*, *glass* → *glasses*, *dish* → *dishes*, *box* → *boxes*, *tomato* → *tomatoes* (ma *photo* → *photos*, *piano* → *pianos*). Consonante + y diventa -ies: *city* → *cities*; vocale + y prende solo -s: *day* → *days*. Molti nomi in -f o -fe diventano -ves: *knife* → *knives*, *leaf* → *leaves*.\n\nAlcuni plurali sono irregolari e vanno imparati a memoria: *man* → *men*, *woman* → *women*, *child* → *children*, *person* → *people*, *foot* → *feet*, *tooth* → *teeth*, *mouse* → *mice*. Alcuni nomi non si contano e non hanno plurale: *water*, *information*, *advice*.",
+  "table": {
+    "headers": [
+      "Regola",
+      "Singolare",
+      "Plurale"
+    ],
+    "rows": [
+      [
+        "+ s",
+        "book",
+        "books"
+      ],
+      [
+        "dopo s, ss, sh, ch, x: + es",
+        "box",
+        "boxes"
+      ],
+      [
+        "consonante + y → ies",
+        "baby",
+        "babies"
+      ],
+      [
+        "vocale + y: + s",
+        "key",
+        "keys"
+      ],
+      [
+        "f / fe → ves",
+        "wife",
+        "wives"
+      ],
+      [
+        "irregolare",
+        "child",
+        "children"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I have two children.",
+      "it": "Ho due figli."
+    },
+    {
+      "en": "Many people speak English.",
+      "it": "Molte persone parlano inglese."
+    },
+    {
+      "en": "My feet are cold.",
+      "it": "Ho i piedi freddi."
+    },
+    {
+      "en": "We need two knives.",
+      "it": "Ci servono due coltelli."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I have two childs.",
+      "right": "I have two children.",
+      "why": "Child ha il plurale irregolare children."
+    },
+    {
+      "wrong": "The peoples here are very nice.",
+      "right": "The people here are very nice.",
+      "why": "People è già plurale («persone»)."
+    },
+    {
+      "wrong": "I need some informations.",
+      "right": "I need some information.",
+      "why": "Information non si conta: niente -s, come advice e furniture."
+    },
+    {
+      "wrong": "There are many citys in Italy.",
+      "right": "There are many cities in Italy.",
+      "why": "Consonante + y diventa -ies."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a1.plurals.ex01",
+      "type": "fill",
+      "prompt": "One child, two ___.",
+      "answers": [
+        "children"
+      ]
+    },
+    {
+      "id": "en.a1.plurals.ex02",
+      "type": "fill",
+      "prompt": "One box, three ___.",
+      "answers": [
+        "boxes"
+      ]
+    },
+    {
+      "id": "en.a1.plurals.ex03",
+      "type": "fill",
+      "prompt": "One city, many ___.",
+      "answers": [
+        "cities"
+      ]
+    },
+    {
+      "id": "en.a1.plurals.ex04",
+      "type": "fill",
+      "prompt": "One woman, two ___.",
+      "answers": [
+        "women"
+      ]
+    },
+    {
+      "id": "en.a1.plurals.ex05",
+      "type": "choice",
+      "prompt": "Il plurale di «key» è:",
+      "options": [
+        "keys",
+        "keies",
+        "keyes"
+      ],
+      "answer": "keys"
+    },
+    {
+      "id": "en.a1.plurals.ex06",
+      "type": "choice",
+      "prompt": "Il plurale di «knife» è:",
+      "options": [
+        "knives",
+        "knifes",
+        "knife"
+      ],
+      "answer": "knives"
+    },
+    {
+      "id": "en.a1.plurals.ex07",
+      "type": "fix",
+      "prompt": "My tooths are white.",
+      "answers": [
+        "My teeth are white."
+      ]
+    },
+    {
+      "id": "en.a1.plurals.ex08",
+      "type": "fix",
+      "prompt": "Can you give me some advices?",
+      "answers": [
+        "Can you give me some advice?"
+      ]
+    },
+    {
+      "id": "en.a1.plurals.ex09",
+      "type": "transform",
+      "prompt": "Volgi al plurale: The man is tall.",
+      "answers": [
+        "The men are tall."
+      ]
+    },
+    {
+      "id": "en.a1.plurals.ex10",
+      "type": "order",
+      "prompt": "Ci sono due autobus.",
+      "answers": [
+        "There are two buses."
+      ]
+    },
+    {
+      "id": "en.a1.plurals.ex11",
+      "type": "translate",
+      "prompt": "Qui le persone sono gentili.",
+      "answers": [
+        "People are nice here.",
+        "People are kind here.",
+        "People here are nice.",
+        "People here are kind.",
+        "The people here are nice.",
+        "The people here are kind.",
+        "The people are nice here.",
+        "The people are kind here."
+      ]
+    },
+    {
+      "id": "en.a1.plurals.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Al mercato chiedi tre pomodori.",
+      "options": [
+        "Three tomatoes, please.",
+        "Three tomatos, please.",
+        "Three tomato, please."
+      ],
+      "answer": "Three tomatoes, please."
+    }
+  ]
+}

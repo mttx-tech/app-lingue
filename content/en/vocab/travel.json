@@ -1,0 +1,2304 @@
+{
+  "topic": "travel",
+  "words": [
+    {
+      "id": "en.travel.car",
+      "level": "A1",
+      "en": "car",
+      "ipa": "/kɑr/",
+      "pos": "sostantivo",
+      "it": "macchina",
+      "examples": [
+        {
+          "en": "We go by car.",
+          "it": "Andiamo in macchina."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.bus",
+      "level": "A1",
+      "en": "bus",
+      "ipa": "/bʌs/",
+      "pos": "sostantivo",
+      "it": "autobus",
+      "examples": [
+        {
+          "en": "The bus is late.",
+          "it": "L'autobus è in ritardo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.train",
+      "level": "A1",
+      "en": "train",
+      "ipa": "/treɪn/",
+      "pos": "sostantivo",
+      "it": "treno",
+      "examples": [
+        {
+          "en": "I take the train to work.",
+          "it": "Vado al lavoro in treno."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.plane",
+      "level": "A1",
+      "en": "plane",
+      "ipa": "/pleɪn/",
+      "pos": "sostantivo",
+      "it": "aereo",
+      "examples": [
+        {
+          "en": "The plane lands at five.",
+          "it": "L'aereo atterra alle cinque."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.bike",
+      "level": "A1",
+      "en": "bike",
+      "ipa": "/baɪk/",
+      "pos": "sostantivo",
+      "it": "bici",
+      "examples": [
+        {
+          "en": "She rides her bike to school.",
+          "it": "Va a scuola in bici."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.taxi",
+      "level": "A1",
+      "en": "taxi",
+      "ipa": "/ˈtæksi/",
+      "pos": "sostantivo",
+      "it": "taxi",
+      "examples": [
+        {
+          "en": "Let's take a taxi.",
+          "it": "Prendiamo un taxi."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.boat",
+      "level": "A1",
+      "en": "boat",
+      "ipa": "/boʊt/",
+      "pos": "sostantivo",
+      "it": "barca",
+      "examples": [
+        {
+          "en": "We crossed the lake by boat.",
+          "it": "Abbiamo attraversato il lago in barca."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.ship",
+      "level": "A1",
+      "en": "ship",
+      "ipa": "/ʃɪp/",
+      "pos": "sostantivo",
+      "it": "nave",
+      "examples": [
+        {
+          "en": "The ship leaves tonight.",
+          "it": "La nave parte stasera."
+        }
+      ],
+      "notes": "Vocale breve: da non confondere con sheep."
+    },
+    {
+      "id": "en.travel.ticket",
+      "level": "A1",
+      "en": "ticket",
+      "ipa": "/ˈtɪkət/",
+      "pos": "sostantivo",
+      "it": "biglietto",
+      "examples": [
+        {
+          "en": "Two tickets to Chicago, please.",
+          "it": "Due biglietti per Chicago, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.station",
+      "level": "A1",
+      "en": "station",
+      "ipa": "/ˈsteɪʃən/",
+      "pos": "sostantivo",
+      "it": "stazione",
+      "examples": [
+        {
+          "en": "Meet me at the station.",
+          "it": "Ci vediamo in stazione."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.airport",
+      "level": "A1",
+      "en": "airport",
+      "ipa": "/ˈɛrˌpɔrt/",
+      "pos": "sostantivo",
+      "it": "aeroporto",
+      "examples": [
+        {
+          "en": "The airport is far from here.",
+          "it": "L'aeroporto è lontano."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.hotel",
+      "level": "A1",
+      "en": "hotel",
+      "ipa": "/hoʊˈtɛl/",
+      "pos": "sostantivo",
+      "it": "albergo",
+      "examples": [
+        {
+          "en": "Our hotel is near the beach.",
+          "it": "Il nostro albergo è vicino alla spiaggia."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.trip",
+      "level": "A1",
+      "en": "trip",
+      "ipa": "/trɪp/",
+      "pos": "sostantivo",
+      "it": "viaggio breve, gita",
+      "examples": [
+        {
+          "en": "Have a nice trip!",
+          "it": "Buon viaggio!"
+        }
+      ]
+    },
+    {
+      "id": "en.travel.vacation",
+      "level": "A1",
+      "en": "vacation",
+      "ipa": "/veɪˈkeɪʃən/",
+      "pos": "sostantivo",
+      "it": "vacanza",
+      "examples": [
+        {
+          "en": "We're on vacation.",
+          "it": "Siamo in vacanza."
+        }
+      ],
+      "notes": "In britannico: holiday."
+    },
+    {
+      "id": "en.travel.bag",
+      "level": "A1",
+      "en": "bag",
+      "ipa": "/bæg/",
+      "pos": "sostantivo",
+      "it": "borsa",
+      "examples": [
+        {
+          "en": "Don't forget your bag.",
+          "it": "Non dimenticare la borsa."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.map",
+      "level": "A1",
+      "en": "map",
+      "ipa": "/mæp/",
+      "pos": "sostantivo",
+      "it": "mappa",
+      "examples": [
+        {
+          "en": "Do you have a map?",
+          "it": "Hai una mappa?"
+        }
+      ]
+    },
+    {
+      "id": "en.travel.passport",
+      "level": "A1",
+      "en": "passport",
+      "ipa": "/ˈpæsˌpɔrt/",
+      "pos": "sostantivo",
+      "it": "passaporto",
+      "examples": [
+        {
+          "en": "Show me your passport, please.",
+          "it": "Mi mostri il passaporto, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.beach",
+      "level": "A1",
+      "en": "beach",
+      "ipa": "/bitʃ/",
+      "pos": "sostantivo",
+      "it": "spiaggia",
+      "examples": [
+        {
+          "en": "Let's go to the beach.",
+          "it": "Andiamo in spiaggia."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.country",
+      "level": "A1",
+      "en": "country",
+      "ipa": "/ˈkʌntri/",
+      "pos": "sostantivo",
+      "it": "paese; campagna",
+      "examples": [
+        {
+          "en": "Which country are you from?",
+          "it": "Da quale paese vieni?"
+        }
+      ]
+    },
+    {
+      "id": "en.travel.city",
+      "level": "A1",
+      "en": "city",
+      "ipa": "/ˈsɪti/",
+      "pos": "sostantivo",
+      "it": "città",
+      "examples": [
+        {
+          "en": "Rome is a beautiful city.",
+          "it": "Roma è una bella città."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.drive",
+      "level": "A1",
+      "en": "drive",
+      "ipa": "/draɪv/",
+      "pos": "verbo",
+      "it": "guidare",
+      "examples": [
+        {
+          "en": "Can you drive?",
+          "it": "Sai guidare?"
+        }
+      ],
+      "notes": "Irregolare: drive, drove, driven."
+    },
+    {
+      "id": "en.travel.fly",
+      "level": "A1",
+      "en": "fly",
+      "ipa": "/flaɪ/",
+      "pos": "verbo",
+      "it": "volare, andare in aereo",
+      "examples": [
+        {
+          "en": "We're flying to London.",
+          "it": "Andiamo a Londra in aereo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.walk",
+      "level": "A1",
+      "en": "walk",
+      "ipa": "/wɔk/",
+      "pos": "verbo",
+      "it": "camminare",
+      "examples": [
+        {
+          "en": "Let's walk to the park.",
+          "it": "Andiamo al parco a piedi."
+        }
+      ],
+      "notes": "La l è muta."
+    },
+    {
+      "id": "en.travel.ride",
+      "level": "A1",
+      "en": "ride",
+      "ipa": "/raɪd/",
+      "pos": "verbo",
+      "it": "andare (in bici, moto, a cavallo)",
+      "examples": [
+        {
+          "en": "I ride a bike every day.",
+          "it": "Vado in bici ogni giorno."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.travel",
+      "level": "A1",
+      "en": "travel",
+      "ipa": "/ˈtrævəl/",
+      "pos": "verbo",
+      "it": "viaggiare",
+      "examples": [
+        {
+          "en": "I love to travel.",
+          "it": "Adoro viaggiare."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.arrive",
+      "level": "A1",
+      "en": "arrive",
+      "ipa": "/əˈraɪv/",
+      "pos": "verbo",
+      "it": "arrivare",
+      "examples": [
+        {
+          "en": "What time do we arrive?",
+          "it": "A che ora arriviamo?"
+        }
+      ]
+    },
+    {
+      "id": "en.travel.leave",
+      "level": "A1",
+      "en": "leave",
+      "ipa": "/liv/",
+      "pos": "verbo",
+      "it": "partire; lasciare",
+      "examples": [
+        {
+          "en": "The train leaves at nine.",
+          "it": "Il treno parte alle nove."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.wait",
+      "level": "A1",
+      "en": "wait",
+      "ipa": "/weɪt/",
+      "pos": "verbo",
+      "it": "aspettare",
+      "examples": [
+        {
+          "en": "Wait for me!",
+          "it": "Aspettami!"
+        }
+      ],
+      "notes": "Si dice wait for."
+    },
+    {
+      "id": "en.travel.go",
+      "level": "A1",
+      "en": "go",
+      "ipa": "/goʊ/",
+      "pos": "verbo",
+      "it": "andare",
+      "examples": [
+        {
+          "en": "We go home at six.",
+          "it": "Andiamo a casa alle sei."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.stop",
+      "level": "A1",
+      "en": "stop",
+      "ipa": "/stɑp/",
+      "pos": "sostantivo",
+      "it": "fermata",
+      "examples": [
+        {
+          "en": "Get off at the next stop.",
+          "it": "Scendi alla prossima fermata."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.late",
+      "level": "A1",
+      "en": "late",
+      "ipa": "/leɪt/",
+      "pos": "aggettivo",
+      "it": "in ritardo, tardi",
+      "examples": [
+        {
+          "en": "Sorry I'm late.",
+          "it": "Scusa il ritardo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.early",
+      "level": "A1",
+      "en": "early",
+      "ipa": "/ˈɜrli/",
+      "pos": "aggettivo",
+      "it": "presto, in anticipo",
+      "examples": [
+        {
+          "en": "We arrived early.",
+          "it": "Siamo arrivati in anticipo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.fast",
+      "level": "A1",
+      "en": "fast",
+      "ipa": "/fæst/",
+      "pos": "aggettivo",
+      "it": "veloce",
+      "examples": [
+        {
+          "en": "This train is very fast.",
+          "it": "Questo treno è molto veloce."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.slow",
+      "level": "A1",
+      "en": "slow",
+      "ipa": "/sloʊ/",
+      "pos": "aggettivo",
+      "it": "lento",
+      "examples": [
+        {
+          "en": "The bus is so slow.",
+          "it": "L'autobus è lentissimo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.far",
+      "level": "A1",
+      "en": "far",
+      "ipa": "/fɑr/",
+      "pos": "aggettivo",
+      "it": "lontano",
+      "examples": [
+        {
+          "en": "Is it far from here?",
+          "it": "È lontano da qui?"
+        }
+      ]
+    },
+    {
+      "id": "en.travel.motorcycle",
+      "level": "A2",
+      "en": "motorcycle",
+      "ipa": "/ˈmoʊtərˌsaɪkəl/",
+      "pos": "sostantivo",
+      "it": "moto",
+      "examples": [
+        {
+          "en": "He has a red motorcycle.",
+          "it": "Ha una moto rossa."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.truck",
+      "level": "A2",
+      "en": "truck",
+      "ipa": "/trʌk/",
+      "pos": "sostantivo",
+      "it": "camion",
+      "examples": [
+        {
+          "en": "A truck is blocking the road.",
+          "it": "Un camion blocca la strada."
+        }
+      ],
+      "notes": "In britannico: lorry."
+    },
+    {
+      "id": "en.travel.subway",
+      "level": "A2",
+      "en": "subway",
+      "ipa": "/ˈsʌbˌweɪ/",
+      "pos": "sostantivo",
+      "it": "metropolitana",
+      "examples": [
+        {
+          "en": "Take the subway to the center.",
+          "it": "Prendi la metro per il centro."
+        }
+      ],
+      "notes": "In britannico: underground, tube."
+    },
+    {
+      "id": "en.travel.streetcar",
+      "level": "A2",
+      "en": "streetcar",
+      "ipa": "/ˈstritˌkɑr/",
+      "pos": "sostantivo",
+      "it": "tram",
+      "examples": [
+        {
+          "en": "The streetcar stops here.",
+          "it": "Il tram si ferma qui."
+        }
+      ],
+      "notes": "In britannico: tram."
+    },
+    {
+      "id": "en.travel.helicopter",
+      "level": "A2",
+      "en": "helicopter",
+      "ipa": "/ˈhɛləˌkɑptər/",
+      "pos": "sostantivo",
+      "it": "elicottero",
+      "examples": [
+        {
+          "en": "A helicopter flew overhead.",
+          "it": "Un elicottero ci è passato sopra."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.ferry",
+      "level": "A2",
+      "en": "ferry",
+      "ipa": "/ˈfɛri/",
+      "pos": "sostantivo",
+      "it": "traghetto",
+      "examples": [
+        {
+          "en": "We took the ferry to the island.",
+          "it": "Abbiamo preso il traghetto per l'isola."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.flight",
+      "level": "A2",
+      "en": "flight",
+      "ipa": "/flaɪt/",
+      "pos": "sostantivo",
+      "it": "volo",
+      "examples": [
+        {
+          "en": "My flight was canceled.",
+          "it": "Il mio volo è stato cancellato."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.luggage",
+      "level": "A2",
+      "en": "luggage",
+      "ipa": "/ˈlʌgɪdʒ/",
+      "pos": "sostantivo",
+      "it": "bagagli",
+      "examples": [
+        {
+          "en": "My luggage is too heavy.",
+          "it": "I miei bagagli sono troppo pesanti."
+        }
+      ],
+      "notes": "Non numerabile."
+    },
+    {
+      "id": "en.travel.suitcase",
+      "level": "A2",
+      "en": "suitcase",
+      "ipa": "/ˈsutˌkeɪs/",
+      "pos": "sostantivo",
+      "it": "valigia",
+      "examples": [
+        {
+          "en": "I packed my suitcase.",
+          "it": "Ho fatto la valigia."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.backpack",
+      "level": "A2",
+      "en": "backpack",
+      "ipa": "/ˈbækˌpæk/",
+      "pos": "sostantivo",
+      "it": "zaino",
+      "examples": [
+        {
+          "en": "Put it in your backpack.",
+          "it": "Mettilo nello zaino."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.platform",
+      "level": "A2",
+      "en": "platform",
+      "ipa": "/ˈplætˌfɔrm/",
+      "pos": "sostantivo",
+      "it": "binario, banchina",
+      "examples": [
+        {
+          "en": "The train is on platform two.",
+          "it": "Il treno è al binario due."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.gate",
+      "level": "A2",
+      "en": "gate",
+      "ipa": "/geɪt/",
+      "pos": "sostantivo",
+      "it": "uscita d'imbarco",
+      "examples": [
+        {
+          "en": "Go to gate twelve.",
+          "it": "Vada all'uscita dodici."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.seat",
+      "level": "A2",
+      "en": "seat",
+      "ipa": "/sit/",
+      "pos": "sostantivo",
+      "it": "posto (a sedere)",
+      "examples": [
+        {
+          "en": "Is this seat taken?",
+          "it": "È occupato questo posto?"
+        }
+      ]
+    },
+    {
+      "id": "en.travel.window-seat",
+      "level": "A2",
+      "en": "window seat",
+      "ipa": "/ˈwɪndoʊ sit/",
+      "pos": "sostantivo",
+      "it": "posto finestrino",
+      "examples": [
+        {
+          "en": "I'd like a window seat.",
+          "it": "Vorrei un posto al finestrino."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.aisle-seat",
+      "level": "A2",
+      "en": "aisle seat",
+      "ipa": "/ˈaɪl sit/",
+      "pos": "sostantivo",
+      "it": "posto corridoio",
+      "examples": [
+        {
+          "en": "Do you have an aisle seat?",
+          "it": "Avete un posto corridoio?"
+        }
+      ],
+      "notes": "La s di aisle è muta."
+    },
+    {
+      "id": "en.travel.passenger",
+      "level": "A2",
+      "en": "passenger",
+      "ipa": "/ˈpæsəndʒər/",
+      "pos": "sostantivo",
+      "it": "passeggero",
+      "examples": [
+        {
+          "en": "All passengers must wear seat belts.",
+          "it": "Tutti i passeggeri devono allacciare la cintura."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.pilot",
+      "level": "A2",
+      "en": "pilot",
+      "ipa": "/ˈpaɪlət/",
+      "pos": "sostantivo",
+      "it": "pilota",
+      "examples": [
+        {
+          "en": "The pilot welcomed us aboard.",
+          "it": "Il pilota ci ha dato il benvenuto a bordo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.tourist",
+      "level": "A2",
+      "en": "tourist",
+      "ipa": "/ˈtʊrɪst/",
+      "pos": "sostantivo",
+      "it": "turista",
+      "examples": [
+        {
+          "en": "The city is full of tourists.",
+          "it": "La città è piena di turisti."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.guide",
+      "level": "A2",
+      "en": "guide",
+      "ipa": "/gaɪd/",
+      "pos": "sostantivo",
+      "it": "guida",
+      "examples": [
+        {
+          "en": "Our guide spoke English.",
+          "it": "La nostra guida parlava inglese."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.reception",
+      "level": "A2",
+      "en": "reception",
+      "ipa": "/rɪˈsɛpʃən/",
+      "pos": "sostantivo",
+      "it": "reception (dell'albergo)",
+      "examples": [
+        {
+          "en": "Leave the key at reception.",
+          "it": "Lasci la chiave alla reception."
+        }
+      ],
+      "notes": "Significa anche «ricevimento»."
+    },
+    {
+      "id": "en.travel.single-room",
+      "level": "A2",
+      "en": "single room",
+      "ipa": "/ˌsɪŋgəl ˈrum/",
+      "pos": "sostantivo",
+      "it": "camera singola",
+      "examples": [
+        {
+          "en": "I booked a single room.",
+          "it": "Ho prenotato una camera singola."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.double-room",
+      "level": "A2",
+      "en": "double room",
+      "ipa": "/ˌdʌbəl ˈrum/",
+      "pos": "sostantivo",
+      "it": "camera doppia",
+      "examples": [
+        {
+          "en": "A double room for two nights.",
+          "it": "Una doppia per due notti."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.check-in",
+      "level": "A2",
+      "en": "check in",
+      "ipa": "/ˌtʃɛk ˈɪn/",
+      "pos": "verbo",
+      "it": "registrarsi",
+      "examples": [
+        {
+          "en": "We need to check in by three.",
+          "it": "Dobbiamo fare il check-in entro le tre."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.check-out",
+      "level": "A2",
+      "en": "check out",
+      "ipa": "/ˌtʃɛk ˈaʊt/",
+      "pos": "verbo",
+      "it": "lasciare la camera",
+      "examples": [
+        {
+          "en": "We check out tomorrow.",
+          "it": "Domani lasciamo la camera."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.book",
+      "level": "A2",
+      "en": "book",
+      "ipa": "/bʊk/",
+      "pos": "verbo",
+      "it": "prenotare",
+      "examples": [
+        {
+          "en": "I need to book a flight.",
+          "it": "Devo prenotare un volo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.pack",
+      "level": "A2",
+      "en": "pack",
+      "ipa": "/pæk/",
+      "pos": "verbo",
+      "it": "fare le valigie",
+      "examples": [
+        {
+          "en": "I haven't packed yet.",
+          "it": "Non ho ancora fatto le valigie."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.board",
+      "level": "A2",
+      "en": "board",
+      "ipa": "/bɔrd/",
+      "pos": "verbo",
+      "it": "imbarcarsi",
+      "examples": [
+        {
+          "en": "We're boarding now.",
+          "it": "Ci stiamo imbarcando."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.take-off",
+      "level": "A2",
+      "en": "take off",
+      "ipa": "/ˌteɪk ˈɔf/",
+      "pos": "verbo",
+      "it": "decollare",
+      "examples": [
+        {
+          "en": "The plane took off on time.",
+          "it": "L'aereo è decollato in orario."
+        }
+      ],
+      "notes": "Riferito a un capo significa «togliersi»: Take off your shoes."
+    },
+    {
+      "id": "en.travel.land",
+      "level": "A2",
+      "en": "land",
+      "ipa": "/lænd/",
+      "pos": "verbo",
+      "it": "atterrare",
+      "examples": [
+        {
+          "en": "We landed in Boston.",
+          "it": "Siamo atterrati a Boston."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.get-on",
+      "level": "A2",
+      "en": "get on",
+      "ipa": "/ˌgɛt ˈɑn/",
+      "pos": "verbo",
+      "it": "salire (autobus, treno)",
+      "examples": [
+        {
+          "en": "Get on the bus here.",
+          "it": "Sali sull'autobus qui."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.get-off",
+      "level": "A2",
+      "en": "get off",
+      "ipa": "/ˌgɛt ˈɔf/",
+      "pos": "verbo",
+      "it": "scendere (autobus, treno)",
+      "examples": [
+        {
+          "en": "We get off at the next stop.",
+          "it": "Scendiamo alla prossima."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.get-in",
+      "level": "A2",
+      "en": "get in",
+      "ipa": "/ˌgɛt ˈɪn/",
+      "pos": "verbo",
+      "it": "salire (in auto)",
+      "examples": [
+        {
+          "en": "Get in the car.",
+          "it": "Sali in macchina."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.park",
+      "level": "A2",
+      "en": "park",
+      "ipa": "/pɑrk/",
+      "pos": "verbo",
+      "it": "parcheggiare",
+      "examples": [
+        {
+          "en": "You can't park here.",
+          "it": "Qui non puoi parcheggiare."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.miss",
+      "level": "A2",
+      "en": "miss",
+      "ipa": "/mɪs/",
+      "pos": "verbo",
+      "it": "perdere (un mezzo); sentire la mancanza",
+      "examples": [
+        {
+          "en": "We missed the last train.",
+          "it": "Abbiamo perso l'ultimo treno."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.rent",
+      "level": "A2",
+      "en": "rent",
+      "ipa": "/rɛnt/",
+      "pos": "verbo",
+      "it": "noleggiare",
+      "examples": [
+        {
+          "en": "We rented a car.",
+          "it": "Abbiamo noleggiato un'auto."
+        }
+      ],
+      "notes": "In britannico: hire."
+    },
+    {
+      "id": "en.travel.gas",
+      "level": "A2",
+      "en": "gas",
+      "ipa": "/gæs/",
+      "pos": "sostantivo",
+      "it": "benzina",
+      "examples": [
+        {
+          "en": "We need to get gas.",
+          "it": "Dobbiamo fare benzina."
+        }
+      ],
+      "notes": "In britannico: petrol."
+    },
+    {
+      "id": "en.travel.gas-station",
+      "level": "A2",
+      "en": "gas station",
+      "ipa": "/ˈgæs ˌsteɪʃən/",
+      "pos": "sostantivo",
+      "it": "distributore",
+      "examples": [
+        {
+          "en": "There's a gas station ahead.",
+          "it": "C'è un distributore più avanti."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.traffic",
+      "level": "A2",
+      "en": "traffic",
+      "ipa": "/ˈtræfɪk/",
+      "pos": "sostantivo",
+      "it": "traffico",
+      "examples": [
+        {
+          "en": "There's a lot of traffic.",
+          "it": "C'è molto traffico."
+        }
+      ],
+      "notes": "Non numerabile."
+    },
+    {
+      "id": "en.travel.road",
+      "level": "A2",
+      "en": "road",
+      "ipa": "/roʊd/",
+      "pos": "sostantivo",
+      "it": "strada",
+      "examples": [
+        {
+          "en": "This road goes to the coast.",
+          "it": "Questa strada va verso la costa."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.highway",
+      "level": "A2",
+      "en": "highway",
+      "ipa": "/ˈhaɪˌweɪ/",
+      "pos": "sostantivo",
+      "it": "autostrada, strada statale",
+      "examples": [
+        {
+          "en": "Take the highway north.",
+          "it": "Prendi l'autostrada verso nord."
+        }
+      ],
+      "notes": "In britannico: motorway."
+    },
+    {
+      "id": "en.travel.speed-limit",
+      "level": "A2",
+      "en": "speed limit",
+      "ipa": "/ˈspid ˌlɪmət/",
+      "pos": "sostantivo",
+      "it": "limite di velocità",
+      "examples": [
+        {
+          "en": "The speed limit is 50.",
+          "it": "Il limite è 50."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.drivers-license",
+      "level": "A2",
+      "en": "driver's license",
+      "ipa": "/ˈdraɪvərz ˌlaɪsəns/",
+      "pos": "sostantivo",
+      "it": "patente",
+      "examples": [
+        {
+          "en": "I left my driver's license at home.",
+          "it": "Ho lasciato la patente a casa."
+        }
+      ],
+      "notes": "In britannico: driving licence."
+    },
+    {
+      "id": "en.travel.seat-belt",
+      "level": "A2",
+      "en": "seat belt",
+      "ipa": "/ˈsit bɛlt/",
+      "pos": "sostantivo",
+      "it": "cintura di sicurezza",
+      "examples": [
+        {
+          "en": "Fasten your seat belt.",
+          "it": "Allaccia la cintura."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.wheel",
+      "level": "A2",
+      "en": "wheel",
+      "ipa": "/wil/",
+      "pos": "sostantivo",
+      "it": "ruota; volante",
+      "examples": [
+        {
+          "en": "He sat behind the wheel.",
+          "it": "Si è messo al volante."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.tire",
+      "level": "A2",
+      "en": "tire",
+      "ipa": "/ˈtaɪər/",
+      "pos": "sostantivo",
+      "it": "pneumatico",
+      "examples": [
+        {
+          "en": "We have a flat tire.",
+          "it": "Abbiamo una gomma a terra."
+        }
+      ],
+      "notes": "In britannico: tyre."
+    },
+    {
+      "id": "en.travel.engine",
+      "level": "A2",
+      "en": "engine",
+      "ipa": "/ˈɛndʒən/",
+      "pos": "sostantivo",
+      "it": "motore",
+      "examples": [
+        {
+          "en": "The engine won't start.",
+          "it": "Il motore non parte."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.brake",
+      "level": "A2",
+      "en": "brake",
+      "ipa": "/breɪk/",
+      "pos": "sostantivo",
+      "it": "freno",
+      "examples": [
+        {
+          "en": "The brakes don't work.",
+          "it": "I freni non funzionano."
+        }
+      ],
+      "notes": "Si pronuncia come break."
+    },
+    {
+      "id": "en.travel.trunk",
+      "level": "A2",
+      "en": "trunk",
+      "ipa": "/trʌŋk/",
+      "pos": "sostantivo",
+      "it": "bagagliaio",
+      "examples": [
+        {
+          "en": "Put the bags in the trunk.",
+          "it": "Metti le borse nel bagagliaio."
+        }
+      ],
+      "notes": "In britannico: boot."
+    },
+    {
+      "id": "en.travel.abroad",
+      "level": "A2",
+      "en": "abroad",
+      "ipa": "/əˈbrɔd/",
+      "pos": "espressione",
+      "it": "all'estero",
+      "examples": [
+        {
+          "en": "She works abroad.",
+          "it": "Lavora all'estero."
+        }
+      ],
+      "notes": "Senza «to»: go abroad."
+    },
+    {
+      "id": "en.travel.island",
+      "level": "A2",
+      "en": "island",
+      "ipa": "/ˈaɪlənd/",
+      "pos": "sostantivo",
+      "it": "isola",
+      "examples": [
+        {
+          "en": "We spent a week on an island.",
+          "it": "Abbiamo passato una settimana su un'isola."
+        }
+      ],
+      "notes": "La s è muta."
+    },
+    {
+      "id": "en.travel.mountain",
+      "level": "A2",
+      "en": "mountain",
+      "ipa": "/ˈmaʊntən/",
+      "pos": "sostantivo",
+      "it": "montagna",
+      "examples": [
+        {
+          "en": "We're going to the mountains.",
+          "it": "Andiamo in montagna."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.sightseeing",
+      "level": "A2",
+      "en": "sightseeing",
+      "ipa": "/ˈsaɪtˌsiɪŋ/",
+      "pos": "sostantivo",
+      "it": "visita turistica",
+      "examples": [
+        {
+          "en": "We went sightseeing in Paris.",
+          "it": "Abbiamo visitato Parigi."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.souvenir",
+      "level": "A2",
+      "en": "souvenir",
+      "ipa": "/ˌsuvəˈnɪr/",
+      "pos": "sostantivo",
+      "it": "ricordino",
+      "examples": [
+        {
+          "en": "I bought a souvenir for mom.",
+          "it": "Ho comprato un ricordo per mamma."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.journey",
+      "level": "A2",
+      "en": "journey",
+      "ipa": "/ˈdʒɜrni/",
+      "pos": "sostantivo",
+      "it": "viaggio (tragitto)",
+      "examples": [
+        {
+          "en": "The journey takes three hours.",
+          "it": "Il viaggio dura tre ore."
+        }
+      ],
+      "notes": "In americano per un tragitto si usa più spesso trip; journey è più formale."
+    },
+    {
+      "id": "en.travel.delay",
+      "level": "A2",
+      "en": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "pos": "sostantivo",
+      "it": "ritardo",
+      "examples": [
+        {
+          "en": "There's a one-hour delay.",
+          "it": "C'è un'ora di ritardo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.cancel",
+      "level": "A2",
+      "en": "cancel",
+      "ipa": "/ˈkænsəl/",
+      "pos": "verbo",
+      "it": "annullare",
+      "examples": [
+        {
+          "en": "They canceled the flight.",
+          "it": "Hanno annullato il volo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.crowded",
+      "level": "A2",
+      "en": "crowded",
+      "ipa": "/ˈkraʊdəd/",
+      "pos": "aggettivo",
+      "it": "affollato",
+      "examples": [
+        {
+          "en": "The train was crowded.",
+          "it": "Il treno era affollato."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.direct",
+      "level": "A2",
+      "en": "direct",
+      "ipa": "/dəˈrɛkt/",
+      "pos": "aggettivo",
+      "it": "diretto",
+      "examples": [
+        {
+          "en": "Is there a direct flight?",
+          "it": "C'è un volo diretto?"
+        }
+      ]
+    },
+    {
+      "id": "en.travel.schedule",
+      "level": "B1",
+      "en": "schedule",
+      "ipa": "/ˈskɛdʒul/",
+      "pos": "sostantivo",
+      "it": "orario, programma",
+      "examples": [
+        {
+          "en": "Check the bus schedule.",
+          "it": "Controlla l'orario dei bus."
+        }
+      ],
+      "notes": "In britannico /ˈʃɛdjul/."
+    },
+    {
+      "id": "en.travel.one-way-ticket",
+      "level": "B1",
+      "en": "one-way ticket",
+      "ipa": "/ˌwʌn weɪ ˈtɪkət/",
+      "pos": "sostantivo",
+      "it": "biglietto di sola andata",
+      "examples": [
+        {
+          "en": "A one-way ticket to Denver.",
+          "it": "Un biglietto di sola andata per Denver."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.round-trip",
+      "level": "B1",
+      "en": "round trip",
+      "ipa": "/ˌraʊnd ˈtrɪp/",
+      "pos": "sostantivo",
+      "it": "andata e ritorno",
+      "examples": [
+        {
+          "en": "Round trip or one way?",
+          "it": "Andata e ritorno o solo andata?"
+        }
+      ],
+      "notes": "In britannico: return."
+    },
+    {
+      "id": "en.travel.fare",
+      "level": "B1",
+      "en": "fare",
+      "ipa": "/fɛr/",
+      "pos": "sostantivo",
+      "it": "tariffa, prezzo della corsa",
+      "examples": [
+        {
+          "en": "The bus fare went up.",
+          "it": "Il biglietto del bus è aumentato."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.boarding-pass",
+      "level": "B1",
+      "en": "boarding pass",
+      "ipa": "/ˈbɔrdɪŋ pæs/",
+      "pos": "sostantivo",
+      "it": "carta d'imbarco",
+      "examples": [
+        {
+          "en": "Show your boarding pass.",
+          "it": "Mostri la carta d'imbarco."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.carry-on",
+      "level": "B1",
+      "en": "carry-on",
+      "ipa": "/ˈkæri ɑn/",
+      "pos": "sostantivo",
+      "it": "bagaglio a mano",
+      "examples": [
+        {
+          "en": "You can take one carry-on.",
+          "it": "Si può portare un bagaglio a mano."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.baggage-claim",
+      "level": "B1",
+      "en": "baggage claim",
+      "ipa": "/ˈbægɪdʒ kleɪm/",
+      "pos": "sostantivo",
+      "it": "ritiro bagagli",
+      "examples": [
+        {
+          "en": "Meet me at baggage claim.",
+          "it": "Ci troviamo al ritiro bagagli."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.customs",
+      "level": "B1",
+      "en": "customs",
+      "ipa": "/ˈkʌstəmz/",
+      "pos": "sostantivo",
+      "it": "dogana",
+      "examples": [
+        {
+          "en": "We went through customs quickly.",
+          "it": "Abbiamo passato la dogana in fretta."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.security-check",
+      "level": "B1",
+      "en": "security check",
+      "ipa": "/sɪˈkjʊrəti tʃɛk/",
+      "pos": "sostantivo",
+      "it": "controllo di sicurezza",
+      "examples": [
+        {
+          "en": "The security check took ages.",
+          "it": "Il controllo di sicurezza è durato un'eternità."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.layover",
+      "level": "B1",
+      "en": "layover",
+      "ipa": "/ˈleɪˌoʊvər/",
+      "pos": "sostantivo",
+      "it": "scalo",
+      "examples": [
+        {
+          "en": "We have a two-hour layover.",
+          "it": "Abbiamo uno scalo di due ore."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.connection",
+      "level": "B1",
+      "en": "connection",
+      "ipa": "/kəˈnɛkʃən/",
+      "pos": "sostantivo",
+      "it": "coincidenza",
+      "examples": [
+        {
+          "en": "We missed our connection.",
+          "it": "Abbiamo perso la coincidenza."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.departure",
+      "level": "B1",
+      "en": "departure",
+      "ipa": "/dɪˈpɑrtʃər/",
+      "pos": "sostantivo",
+      "it": "partenza",
+      "examples": [
+        {
+          "en": "Check the departures board.",
+          "it": "Guarda il tabellone partenze."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.arrival",
+      "level": "B1",
+      "en": "arrival",
+      "ipa": "/əˈraɪvəl/",
+      "pos": "sostantivo",
+      "it": "arrivo",
+      "examples": [
+        {
+          "en": "Call me on arrival.",
+          "it": "Chiamami all'arrivo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.destination",
+      "level": "B1",
+      "en": "destination",
+      "ipa": "/ˌdɛstəˈneɪʃən/",
+      "pos": "sostantivo",
+      "it": "destinazione",
+      "examples": [
+        {
+          "en": "What's your final destination?",
+          "it": "Qual è la destinazione finale?"
+        }
+      ]
+    },
+    {
+      "id": "en.travel.route",
+      "level": "B1",
+      "en": "route",
+      "ipa": "/rut/",
+      "pos": "sostantivo",
+      "it": "percorso",
+      "examples": [
+        {
+          "en": "Which route is faster?",
+          "it": "Quale percorso è più veloce?"
+        }
+      ],
+      "notes": "Si sente anche /raʊt/."
+    },
+    {
+      "id": "en.travel.commute",
+      "level": "B1",
+      "en": "commute",
+      "ipa": "/kəˈmjut/",
+      "pos": "sostantivo",
+      "it": "tragitto casa-lavoro",
+      "examples": [
+        {
+          "en": "My commute takes an hour.",
+          "it": "Il mio tragitto dura un'ora."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.rush-hour",
+      "level": "B1",
+      "en": "rush hour",
+      "ipa": "/ˈrʌʃ aʊər/",
+      "pos": "sostantivo",
+      "it": "ora di punta",
+      "examples": [
+        {
+          "en": "Avoid rush hour.",
+          "it": "Evita l'ora di punta."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.traffic-jam",
+      "level": "B1",
+      "en": "traffic jam",
+      "ipa": "/ˈtræfɪk dʒæm/",
+      "pos": "sostantivo",
+      "it": "ingorgo",
+      "examples": [
+        {
+          "en": "I'm stuck in a traffic jam.",
+          "it": "Sono bloccato in un ingorgo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.accommodation",
+      "level": "B1",
+      "en": "accommodation",
+      "ipa": "/əˌkɑməˈdeɪʃən/",
+      "pos": "sostantivo",
+      "it": "alloggio",
+      "examples": [
+        {
+          "en": "Accommodation is expensive here.",
+          "it": "L'alloggio qui è caro."
+        }
+      ],
+      "notes": "In americano si usa anche al plurale."
+    },
+    {
+      "id": "en.travel.hostel",
+      "level": "B1",
+      "en": "hostel",
+      "ipa": "/ˈhɑstəl/",
+      "pos": "sostantivo",
+      "it": "ostello",
+      "examples": [
+        {
+          "en": "We stayed at a youth hostel.",
+          "it": "Siamo stati in un ostello."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.resort",
+      "level": "B1",
+      "en": "resort",
+      "ipa": "/rɪˈzɔrt/",
+      "pos": "sostantivo",
+      "it": "località di villeggiatura",
+      "examples": [
+        {
+          "en": "They stayed at a ski resort.",
+          "it": "Erano in una località sciistica."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.campsite",
+      "level": "B1",
+      "en": "campsite",
+      "ipa": "/ˈkæmpˌsaɪt/",
+      "pos": "sostantivo",
+      "it": "campeggio",
+      "examples": [
+        {
+          "en": "The campsite is by the river.",
+          "it": "Il campeggio è vicino al fiume."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.tent",
+      "level": "B1",
+      "en": "tent",
+      "ipa": "/tɛnt/",
+      "pos": "sostantivo",
+      "it": "tenda",
+      "examples": [
+        {
+          "en": "We slept in a tent.",
+          "it": "Abbiamo dormito in tenda."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.itinerary",
+      "level": "B1",
+      "en": "itinerary",
+      "ipa": "/aɪˈtɪnəˌrɛri/",
+      "pos": "sostantivo",
+      "it": "itinerario",
+      "examples": [
+        {
+          "en": "Here's our itinerary.",
+          "it": "Ecco il nostro itinerario."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.travel-agency",
+      "level": "B1",
+      "en": "travel agency",
+      "ipa": "/ˈtrævəl ˌeɪdʒənsi/",
+      "pos": "sostantivo",
+      "it": "agenzia di viaggi",
+      "examples": [
+        {
+          "en": "We booked through a travel agency.",
+          "it": "Abbiamo prenotato tramite un'agenzia."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.currency",
+      "level": "B1",
+      "en": "currency",
+      "ipa": "/ˈkɜrənsi/",
+      "pos": "sostantivo",
+      "it": "valuta",
+      "examples": [
+        {
+          "en": "What's the local currency?",
+          "it": "Qual è la moneta locale?"
+        }
+      ]
+    },
+    {
+      "id": "en.travel.exchange-rate",
+      "level": "B1",
+      "en": "exchange rate",
+      "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+      "pos": "sostantivo",
+      "it": "tasso di cambio",
+      "examples": [
+        {
+          "en": "The exchange rate is good today.",
+          "it": "Oggi il cambio è favorevole."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.insurance",
+      "level": "B1",
+      "en": "insurance",
+      "ipa": "/ɪnˈʃʊrəns/",
+      "pos": "sostantivo",
+      "it": "assicurazione",
+      "examples": [
+        {
+          "en": "Do you have travel insurance?",
+          "it": "Hai un'assicurazione di viaggio?"
+        }
+      ]
+    },
+    {
+      "id": "en.travel.embassy",
+      "level": "B1",
+      "en": "embassy",
+      "ipa": "/ˈɛmbəsi/",
+      "pos": "sostantivo",
+      "it": "ambasciata",
+      "examples": [
+        {
+          "en": "Call the embassy if you lose it.",
+          "it": "Chiama l'ambasciata se lo perdi."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.visa",
+      "level": "B1",
+      "en": "visa",
+      "ipa": "/ˈvizə/",
+      "pos": "sostantivo",
+      "it": "visto",
+      "examples": [
+        {
+          "en": "Do I need a visa?",
+          "it": "Mi serve il visto?"
+        }
+      ]
+    },
+    {
+      "id": "en.travel.border",
+      "level": "B1",
+      "en": "border",
+      "ipa": "/ˈbɔrdər/",
+      "pos": "sostantivo",
+      "it": "confine",
+      "examples": [
+        {
+          "en": "We crossed the border at night.",
+          "it": "Abbiamo passato il confine di notte."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.landmark",
+      "level": "B1",
+      "en": "landmark",
+      "ipa": "/ˈlændˌmɑrk/",
+      "pos": "sostantivo",
+      "it": "monumento o punto di riferimento",
+      "examples": [
+        {
+          "en": "The tower is a famous landmark.",
+          "it": "La torre è un famoso punto di riferimento."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.scenery",
+      "level": "B1",
+      "en": "scenery",
+      "ipa": "/ˈsinəri/",
+      "pos": "sostantivo",
+      "it": "paesaggio",
+      "examples": [
+        {
+          "en": "The scenery was breathtaking.",
+          "it": "Il paesaggio era mozzafiato."
+        }
+      ],
+      "notes": "Non numerabile."
+    },
+    {
+      "id": "en.travel.countryside",
+      "level": "B1",
+      "en": "countryside",
+      "ipa": "/ˈkʌntriˌsaɪd/",
+      "pos": "sostantivo",
+      "it": "campagna",
+      "examples": [
+        {
+          "en": "We love the countryside.",
+          "it": "Amiamo la campagna."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.cruise",
+      "level": "B1",
+      "en": "cruise",
+      "ipa": "/kruz/",
+      "pos": "sostantivo",
+      "it": "crociera",
+      "examples": [
+        {
+          "en": "They went on a cruise.",
+          "it": "Sono andati in crociera."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.road-trip",
+      "level": "B1",
+      "en": "road trip",
+      "ipa": "/ˈroʊd trɪp/",
+      "pos": "sostantivo",
+      "it": "viaggio in auto",
+      "examples": [
+        {
+          "en": "Let's take a road trip.",
+          "it": "Facciamo un viaggio in macchina."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.hitchhike",
+      "level": "B1",
+      "en": "hitchhike",
+      "ipa": "/ˈhɪtʃˌhaɪk/",
+      "pos": "verbo",
+      "it": "fare l'autostop",
+      "examples": [
+        {
+          "en": "He hitchhiked across Europe.",
+          "it": "Ha attraversato l'Europa in autostop."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.set-off",
+      "level": "B1",
+      "en": "set off",
+      "ipa": "/ˌsɛt ˈɔf/",
+      "pos": "verbo",
+      "it": "mettersi in viaggio",
+      "examples": [
+        {
+          "en": "We set off at dawn.",
+          "it": "Ci siamo messi in viaggio all'alba."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.drop-off",
+      "level": "B1",
+      "en": "drop off",
+      "ipa": "/ˌdrɑp ˈɔf/",
+      "pos": "verbo",
+      "it": "lasciare, accompagnare",
+      "examples": [
+        {
+          "en": "Can you drop me off at work?",
+          "it": "Mi puoi lasciare al lavoro?"
+        }
+      ]
+    },
+    {
+      "id": "en.travel.pick-up",
+      "level": "B1",
+      "en": "pick up",
+      "ipa": "/ˌpɪk ˈʌp/",
+      "pos": "verbo",
+      "it": "andare a prendere",
+      "examples": [
+        {
+          "en": "I'll pick you up at eight.",
+          "it": "Passo a prenderti alle otto."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.break-down",
+      "level": "B1",
+      "en": "break down",
+      "ipa": "/ˌbreɪk ˈdaʊn/",
+      "pos": "verbo",
+      "it": "guastarsi",
+      "examples": [
+        {
+          "en": "Our car broke down.",
+          "it": "La macchina si è guastata."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.pull-over",
+      "level": "B1",
+      "en": "pull over",
+      "ipa": "/ˌpʊl ˈoʊvər/",
+      "pos": "verbo",
+      "it": "accostare",
+      "examples": [
+        {
+          "en": "Pull over here.",
+          "it": "Accosta qui."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.overtake",
+      "level": "B1",
+      "en": "overtake",
+      "ipa": "/ˌoʊvərˈteɪk/",
+      "pos": "verbo",
+      "it": "sorpassare",
+      "examples": [
+        {
+          "en": "Don't overtake on a curve.",
+          "it": "Non sorpassare in curva."
+        }
+      ],
+      "notes": "In americano si usa spesso pass."
+    },
+    {
+      "id": "en.travel.sunburn",
+      "level": "B1",
+      "en": "sunburn",
+      "ipa": "/ˈsʌnˌbɜrn/",
+      "pos": "sostantivo",
+      "it": "scottatura solare",
+      "examples": [
+        {
+          "en": "I got a bad sunburn.",
+          "it": "Mi sono preso una brutta scottatura."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.jet-lag",
+      "level": "B1",
+      "en": "jet lag",
+      "ipa": "/ˈdʒɛt læg/",
+      "pos": "sostantivo",
+      "it": "fuso orario (disturbo)",
+      "examples": [
+        {
+          "en": "I'm still suffering from jet lag.",
+          "it": "Soffro ancora per il fuso."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.motion-sickness",
+      "level": "B1",
+      "en": "motion sickness",
+      "ipa": "/ˈmoʊʃən ˌsɪknəs/",
+      "pos": "sostantivo",
+      "it": "mal d'auto, di mare",
+      "examples": [
+        {
+          "en": "I get motion sickness on boats.",
+          "it": "In barca soffro il mal di mare."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.book-in-advance",
+      "level": "B1",
+      "en": "book in advance",
+      "ipa": "/ˌbʊk ɪn ədˈvæns/",
+      "pos": "espressione",
+      "it": "prenotare in anticipo",
+      "examples": [
+        {
+          "en": "You should book in advance.",
+          "it": "Conviene prenotare in anticipo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.expedition",
+      "level": "B2",
+      "en": "expedition",
+      "ipa": "/ˌɛkspəˈdɪʃən/",
+      "pos": "sostantivo",
+      "it": "spedizione",
+      "examples": [
+        {
+          "en": "The expedition lasted a month.",
+          "it": "La spedizione è durata un mese."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.excursion",
+      "level": "B2",
+      "en": "excursion",
+      "ipa": "/ɪkˈskɜrʒən/",
+      "pos": "sostantivo",
+      "it": "escursione organizzata",
+      "examples": [
+        {
+          "en": "The hotel offers day excursions.",
+          "it": "L'albergo organizza escursioni giornaliere."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.voyage",
+      "level": "B2",
+      "en": "voyage",
+      "ipa": "/ˈvɔɪɪdʒ/",
+      "pos": "sostantivo",
+      "it": "lungo viaggio (per mare o spazio)",
+      "examples": [
+        {
+          "en": "The voyage took six weeks.",
+          "it": "Il viaggio è durato sei settimane."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.backpacking",
+      "level": "B2",
+      "en": "backpacking",
+      "ipa": "/ˈbækˌpækɪŋ/",
+      "pos": "sostantivo",
+      "it": "viaggio zaino in spalla",
+      "examples": [
+        {
+          "en": "She went backpacking in Asia.",
+          "it": "È andata in Asia con lo zaino."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.off-the-beaten-track",
+      "level": "B2",
+      "en": "off the beaten track",
+      "ipa": "/ˌɔf ðə ˌbitən ˈtræk/",
+      "pos": "espressione",
+      "it": "fuori dai percorsi turistici",
+      "examples": [
+        {
+          "en": "We found a village off the beaten track.",
+          "it": "Abbiamo trovato un paesino fuori mano."
+        }
+      ],
+      "notes": "In americano è più comune off the beaten path."
+    },
+    {
+      "id": "en.travel.picturesque",
+      "level": "B2",
+      "en": "picturesque",
+      "ipa": "/ˌpɪktʃəˈrɛsk/",
+      "pos": "aggettivo",
+      "it": "pittoresco",
+      "examples": [
+        {
+          "en": "It's a picturesque harbor.",
+          "it": "È un porticciolo pittoresco."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.breathtaking",
+      "level": "B2",
+      "en": "breathtaking",
+      "ipa": "/ˈbrɛθˌteɪkɪŋ/",
+      "pos": "aggettivo",
+      "it": "mozzafiato",
+      "examples": [
+        {
+          "en": "The view is breathtaking.",
+          "it": "La vista è mozzafiato."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.remote",
+      "level": "B2",
+      "en": "remote",
+      "ipa": "/rɪˈmoʊt/",
+      "pos": "aggettivo",
+      "it": "remoto, isolato",
+      "examples": [
+        {
+          "en": "They live in a remote area.",
+          "it": "Vivono in una zona remota."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.overbooked",
+      "level": "B2",
+      "en": "overbooked",
+      "ipa": "/ˌoʊvərˈbʊkt/",
+      "pos": "aggettivo",
+      "it": "con troppe prenotazioni",
+      "examples": [
+        {
+          "en": "The flight was overbooked.",
+          "it": "Il volo era in overbooking."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.upgrade",
+      "level": "B2",
+      "en": "upgrade",
+      "ipa": "/ˈʌpˌgreɪd/",
+      "pos": "sostantivo",
+      "it": "passaggio a categoria superiore",
+      "examples": [
+        {
+          "en": "We got a free upgrade.",
+          "it": "Ci hanno dato un upgrade gratis."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.compensation",
+      "level": "B2",
+      "en": "compensation",
+      "ipa": "/ˌkɑmpənˈseɪʃən/",
+      "pos": "sostantivo",
+      "it": "risarcimento",
+      "examples": [
+        {
+          "en": "We claimed compensation for the delay.",
+          "it": "Abbiamo chiesto un risarcimento per il ritardo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.fine",
+      "level": "B2",
+      "en": "fine",
+      "ipa": "/faɪn/",
+      "pos": "sostantivo",
+      "it": "multa",
+      "examples": [
+        {
+          "en": "I had to pay a fine.",
+          "it": "Ho dovuto pagare una multa."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.toll",
+      "level": "B2",
+      "en": "toll",
+      "ipa": "/toʊl/",
+      "pos": "sostantivo",
+      "it": "pedaggio",
+      "examples": [
+        {
+          "en": "There's a toll on this bridge.",
+          "it": "Su questo ponte si paga il pedaggio."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.detour",
+      "level": "B2",
+      "en": "detour",
+      "ipa": "/ˈdiˌtʊr/",
+      "pos": "sostantivo",
+      "it": "deviazione",
+      "examples": [
+        {
+          "en": "We had to take a detour.",
+          "it": "Abbiamo dovuto fare una deviazione."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.collision",
+      "level": "B2",
+      "en": "collision",
+      "ipa": "/kəˈlɪʒən/",
+      "pos": "sostantivo",
+      "it": "collisione",
+      "examples": [
+        {
+          "en": "The collision caused long delays.",
+          "it": "La collisione ha causato lunghi ritardi."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.vehicle",
+      "level": "B2",
+      "en": "vehicle",
+      "ipa": "/ˈviəkəl/",
+      "pos": "sostantivo",
+      "it": "veicolo",
+      "examples": [
+        {
+          "en": "No vehicles allowed.",
+          "it": "Vietato l'accesso ai veicoli."
+        }
+      ],
+      "notes": "La h di solito non si sente."
+    },
+    {
+      "id": "en.travel.mileage",
+      "level": "B2",
+      "en": "mileage",
+      "ipa": "/ˈmaɪlɪdʒ/",
+      "pos": "sostantivo",
+      "it": "chilometraggio (in miglia)",
+      "examples": [
+        {
+          "en": "The car has low mileage.",
+          "it": "L'auto ha fatto poche miglia."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.steer",
+      "level": "B2",
+      "en": "steer",
+      "ipa": "/stɪr/",
+      "pos": "verbo",
+      "it": "sterzare, manovrare",
+      "examples": [
+        {
+          "en": "Steer to the left.",
+          "it": "Sterza a sinistra."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.accelerate",
+      "level": "B2",
+      "en": "accelerate",
+      "ipa": "/əkˈsɛləˌreɪt/",
+      "pos": "verbo",
+      "it": "accelerare",
+      "examples": [
+        {
+          "en": "The car accelerated suddenly.",
+          "it": "L'auto ha accelerato di colpo."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.embark",
+      "level": "B2",
+      "en": "embark",
+      "ipa": "/ɛmˈbɑrk/",
+      "pos": "verbo",
+      "it": "imbarcarsi; intraprendere",
+      "examples": [
+        {
+          "en": "We embarked in Naples.",
+          "it": "Ci siamo imbarcati a Napoli."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.disembark",
+      "level": "B2",
+      "en": "disembark",
+      "ipa": "/ˌdɪsəmˈbɑrk/",
+      "pos": "verbo",
+      "it": "sbarcare",
+      "examples": [
+        {
+          "en": "Passengers may now disembark.",
+          "it": "I passeggeri possono sbarcare."
+        }
+      ]
+    },
+    {
+      "id": "en.travel.stranded",
+      "level": "B2",
+      "en": "stranded",
+      "ipa": "/ˈstrændəd/",
+      "pos": "aggettivo",
+      "it": "bloccato, a piedi",
+      "examples": [
+        {
+          "en": "We were stranded at the airport.",
+          "it": "Siamo rimasti bloccati in aeroporto."
+        }
+      ]
+    }
+  ]
+}

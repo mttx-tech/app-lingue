@@ -1,0 +1,194 @@
+{
+  "id": "en.a1.present-simple",
+  "level": "A1",
+  "title": "Present simple: forma affermativa",
+  "rule": "Il *present simple* descrive abitudini, routine e fatti sempre veri: *I work in Milan. Water boils at 100 degrees.*\n\nIl verbo è uguale per tutti tranne *he*, *she*, *it*, che aggiungono -s: *I work*, *she works*. Si aggiunge -es dopo s, sh, ch, x, o: *watch* → *watches*, *go* → *goes*, *do* → *does*. Consonante + y diventa -ies: *study* → *studies* (ma *play* → *plays*). *Have* diventa *has*.\n\nSpesso è accompagnato da espressioni di tempo come *every day*, *on Mondays*, *in the morning*.",
+  "table": {
+    "headers": [
+      "Soggetto",
+      "Verbo",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "I / you / we / they",
+        "forma base",
+        "They live in Turin."
+      ],
+      [
+        "he / she / it",
+        "base + s",
+        "She lives in Turin."
+      ],
+      [
+        "he / she / it (dopo s, sh, ch, x, o)",
+        "base + es",
+        "He watches TV."
+      ],
+      [
+        "he / she / it (consonante + y)",
+        "y → ies",
+        "She studies law."
+      ],
+      [
+        "he / she / it",
+        "have → has",
+        "He has a car."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I work from home on Fridays.",
+      "it": "Il venerdì lavoro da casa."
+    },
+    {
+      "en": "My sister lives in Boston.",
+      "it": "Mia sorella vive a Boston."
+    },
+    {
+      "en": "He goes to the gym every morning.",
+      "it": "Va in palestra tutte le mattine."
+    },
+    {
+      "en": "The store opens at nine.",
+      "it": "Il negozio apre alle nove."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "She work in a hospital.",
+      "right": "She works in a hospital.",
+      "why": "Con he, she, it il verbo prende -s."
+    },
+    {
+      "wrong": "He haves two sisters.",
+      "right": "He has two sisters.",
+      "why": "Have alla terza persona diventa has."
+    },
+    {
+      "wrong": "My brother studys medicine.",
+      "right": "My brother studies medicine.",
+      "why": "Consonante + y diventa -ies."
+    },
+    {
+      "wrong": "I am work in an office.",
+      "right": "I work in an office.",
+      "why": "Il present simple non usa to be davanti al verbo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a1.present-simple.ex01",
+      "type": "fill",
+      "prompt": "My father ___ (drive) a taxi.",
+      "answers": [
+        "drives"
+      ]
+    },
+    {
+      "id": "en.a1.present-simple.ex02",
+      "type": "fill",
+      "prompt": "We ___ (eat) dinner at seven.",
+      "answers": [
+        "eat"
+      ]
+    },
+    {
+      "id": "en.a1.present-simple.ex03",
+      "type": "fill",
+      "prompt": "She ___ (watch) a lot of movies.",
+      "answers": [
+        "watches"
+      ]
+    },
+    {
+      "id": "en.a1.present-simple.ex04",
+      "type": "fill",
+      "prompt": "He ___ (have) two kids.",
+      "answers": [
+        "has"
+      ]
+    },
+    {
+      "id": "en.a1.present-simple.ex05",
+      "type": "choice",
+      "prompt": "Tom ___ English and Spanish.",
+      "options": [
+        "speaks",
+        "speak",
+        "speakes"
+      ],
+      "answer": "speaks"
+    },
+    {
+      "id": "en.a1.present-simple.ex06",
+      "type": "choice",
+      "prompt": "My cousins ___ in Chicago.",
+      "options": [
+        "live",
+        "lives",
+        "living"
+      ],
+      "answer": "live"
+    },
+    {
+      "id": "en.a1.present-simple.ex07",
+      "type": "fix",
+      "prompt": "She go to school by bus.",
+      "answers": [
+        "She goes to school by bus."
+      ]
+    },
+    {
+      "id": "en.a1.present-simple.ex08",
+      "type": "fix",
+      "prompt": "My son play soccer on Saturdays.",
+      "answers": [
+        "My son plays soccer on Saturdays."
+      ]
+    },
+    {
+      "id": "en.a1.present-simple.ex09",
+      "type": "transform",
+      "prompt": "Cambia il soggetto in «she»: I study every evening.",
+      "answers": [
+        "She studies every evening."
+      ]
+    },
+    {
+      "id": "en.a1.present-simple.ex10",
+      "type": "order",
+      "prompt": "Lui lavora in un ristorante.",
+      "answers": [
+        "He works in a restaurant."
+      ]
+    },
+    {
+      "id": "en.a1.present-simple.ex11",
+      "type": "translate",
+      "prompt": "Mia madre si alza alle sei.",
+      "answers": [
+        "My mother gets up at six.",
+        "My mom gets up at six.",
+        "My mother gets up at 6.",
+        "My mom gets up at 6.",
+        "My mother wakes up at six.",
+        "My mom wakes up at six."
+      ]
+    },
+    {
+      "id": "en.a1.present-simple.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Ti chiedono che lavoro fa tuo fratello: insegna matematica.",
+      "options": [
+        "He teaches math.",
+        "He teach math.",
+        "He teachs math.",
+        "He is teach math."
+      ],
+      "answer": "He teaches math."
+    }
+  ]
+}

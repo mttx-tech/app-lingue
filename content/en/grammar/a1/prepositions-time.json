@@ -1,0 +1,195 @@
+{
+  "id": "en.a1.prepositions-time",
+  "level": "A1",
+  "title": "In, on, at con il tempo",
+  "rule": "*At* si usa per gli orari e per alcuni momenti precisi: *at 8 o'clock*, *at noon*, *at night*.\n\n*On* si usa per giorni e date: *on Monday*, *on July 4th*, *on my birthday*. In inglese americano si dice anche *on the weekend* (in britannico *at the weekend*).\n\n*In* si usa per periodi più lunghi e parti della giornata: *in May*, *in the summer*, *in 2025*, *in the morning* (ma *at night*). Con *next*, *last*, *this* ed *every* non si usa nessuna preposizione: *next Monday*, *last year*, *every day*.",
+  "table": {
+    "headers": [
+      "Preposizione",
+      "Quando",
+      "Esempi"
+    ],
+    "rows": [
+      [
+        "at",
+        "orari, momenti precisi",
+        "at 7:30, at noon, at night"
+      ],
+      [
+        "on",
+        "giorni, date, weekend (US)",
+        "on Friday, on May 1st, on the weekend"
+      ],
+      [
+        "in",
+        "mesi, stagioni, anni, parti del giorno",
+        "in June, in the winter, in 1999, in the evening"
+      ],
+      [
+        "nessuna",
+        "con next, last, this, every",
+        "next week, every Sunday"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "The meeting is at three o'clock.",
+      "it": "La riunione è alle tre."
+    },
+    {
+      "en": "I don't work on Sundays.",
+      "it": "La domenica non lavoro."
+    },
+    {
+      "en": "My birthday is in October.",
+      "it": "Il mio compleanno è a ottobre."
+    },
+    {
+      "en": "We go skiing in the winter.",
+      "it": "D'inverno andiamo a sciare."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "See you in Monday.",
+      "right": "See you on Monday.",
+      "why": "Con i giorni si usa on."
+    },
+    {
+      "wrong": "I get up at the morning.",
+      "right": "I get up in the morning.",
+      "why": "Con le parti del giorno si usa in (tranne at night)."
+    },
+    {
+      "wrong": "See you on next Friday.",
+      "right": "See you next Friday.",
+      "why": "Con next, last, this ed every non serve la preposizione."
+    },
+    {
+      "wrong": "The class starts in 9 o'clock.",
+      "right": "The class starts at 9 o'clock.",
+      "why": "Con gli orari si usa at."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a1.prepositions-time.ex01",
+      "type": "fill",
+      "prompt": "The train leaves ___ 6:15.",
+      "answers": [
+        "at"
+      ]
+    },
+    {
+      "id": "en.a1.prepositions-time.ex02",
+      "type": "fill",
+      "prompt": "My sister was born ___ 1998.",
+      "answers": [
+        "in"
+      ]
+    },
+    {
+      "id": "en.a1.prepositions-time.ex03",
+      "type": "fill",
+      "prompt": "We have English class ___ Tuesdays.",
+      "answers": [
+        "on"
+      ]
+    },
+    {
+      "id": "en.a1.prepositions-time.ex04",
+      "type": "choice",
+      "prompt": "I usually read ___ night.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "answer": "at"
+    },
+    {
+      "id": "en.a1.prepositions-time.ex05",
+      "type": "choice",
+      "prompt": "School starts ___ September.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "en.a1.prepositions-time.ex06",
+      "type": "choice",
+      "prompt": "Quale frase è corretta?",
+      "options": [
+        "See you next week.",
+        "See you in next week.",
+        "See you on next week."
+      ],
+      "answer": "See you next week."
+    },
+    {
+      "id": "en.a1.prepositions-time.ex07",
+      "type": "fix",
+      "prompt": "My birthday is in May 5th.",
+      "answers": [
+        "My birthday is on May 5th.",
+        "My birthday is on May 5."
+      ]
+    },
+    {
+      "id": "en.a1.prepositions-time.ex08",
+      "type": "fix",
+      "prompt": "I study at the afternoon.",
+      "answers": [
+        "I study in the afternoon."
+      ]
+    },
+    {
+      "id": "en.a1.prepositions-time.ex09",
+      "type": "order",
+      "prompt": "Il negozio chiude alle otto.",
+      "answers": [
+        "The store closes at eight."
+      ]
+    },
+    {
+      "id": "en.a1.prepositions-time.ex10",
+      "type": "translate",
+      "prompt": "Il sabato mattina gioco a tennis.",
+      "answers": [
+        "I play tennis on Saturday mornings.",
+        "On Saturday mornings I play tennis.",
+        "I play tennis on Saturday morning.",
+        "On Saturday morning I play tennis."
+      ]
+    },
+    {
+      "id": "en.a1.prepositions-time.ex11",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega ti chiede quando è la riunione: lunedì alle dieci.",
+      "options": [
+        "It's on Monday at ten.",
+        "It's in Monday at ten.",
+        "It's on Monday in ten.",
+        "It's at Monday on ten."
+      ],
+      "answer": "It's on Monday at ten."
+    },
+    {
+      "id": "en.a1.prepositions-time.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Saluti un'amica che rivedrai sabato.",
+      "options": [
+        "See you on Saturday!",
+        "See you in Saturday!",
+        "See you at Saturday!"
+      ],
+      "answer": "See you on Saturday!"
+    }
+  ]
+}

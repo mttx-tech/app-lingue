@@ -1,0 +1,200 @@
+{
+  "id": "en.a1.pronouns",
+  "level": "A1",
+  "title": "Pronomi personali",
+  "rule": "I pronomi soggetto (*I*, *you*, *he*, *she*, *it*, *we*, *they*) sono obbligatori prima del verbo, anche quando in italiano li omettiamo: «Parla inglese» si dice *She speaks English*.\n\nDopo un verbo o una preposizione si usano i pronomi complemento: *me*, *you*, *him*, *her*, *it*, *us*, *them* (*Call me. This is for them.*).\n\n*I* si scrive sempre maiuscolo. *It* si usa per cose e animali; *he* e *she* per le persone. *You* vale sia per «tu» sia per «voi».",
+  "table": {
+    "headers": [
+      "Soggetto",
+      "Complemento",
+      "Italiano"
+    ],
+    "rows": [
+      [
+        "I",
+        "me",
+        "io; mi, me"
+      ],
+      [
+        "you",
+        "you",
+        "tu, voi; ti, te, vi"
+      ],
+      [
+        "he",
+        "him",
+        "lui; lo, gli"
+      ],
+      [
+        "she",
+        "her",
+        "lei; la, le"
+      ],
+      [
+        "it",
+        "it",
+        "esso, essa (cose, animali)"
+      ],
+      [
+        "we",
+        "us",
+        "noi; ci"
+      ],
+      [
+        "they",
+        "them",
+        "loro; li, le"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "She works in a bank.",
+      "it": "Lavora in banca."
+    },
+    {
+      "en": "Can you help me?",
+      "it": "Mi puoi aiutare?"
+    },
+    {
+      "en": "This gift is for him.",
+      "it": "Questo regalo è per lui."
+    },
+    {
+      "en": "We see them every week.",
+      "it": "Li vediamo ogni settimana."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Is my sister. Is a teacher.",
+      "right": "She's my sister. She's a teacher.",
+      "why": "Il soggetto non si omette: serve sempre il pronome."
+    },
+    {
+      "wrong": "I see she every day.",
+      "right": "I see her every day.",
+      "why": "Dopo il verbo si usa il pronome complemento (her), non quello soggetto (she)."
+    },
+    {
+      "wrong": "The table? He is new.",
+      "right": "The table? It's new.",
+      "why": "Per le cose si usa it, non he o she."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a1.pronouns.ex01",
+      "type": "fill",
+      "prompt": "Where is Anna? I can't find ___.",
+      "answers": [
+        "her"
+      ]
+    },
+    {
+      "id": "en.a1.pronouns.ex02",
+      "type": "fill",
+      "prompt": "My parents live in Rome. ___ have a small apartment.",
+      "answers": [
+        "They"
+      ]
+    },
+    {
+      "id": "en.a1.pronouns.ex03",
+      "type": "choice",
+      "prompt": "Tom is my friend. I play tennis with ___.",
+      "options": [
+        "him",
+        "he",
+        "his"
+      ],
+      "answer": "him"
+    },
+    {
+      "id": "en.a1.pronouns.ex04",
+      "type": "choice",
+      "prompt": "This is my new car. ___ is red.",
+      "options": [
+        "It",
+        "He",
+        "She"
+      ],
+      "answer": "It"
+    },
+    {
+      "id": "en.a1.pronouns.ex05",
+      "type": "fill",
+      "prompt": "We're lost. Can you help ___?",
+      "answers": [
+        "us"
+      ]
+    },
+    {
+      "id": "en.a1.pronouns.ex06",
+      "type": "fix",
+      "prompt": "Is my brother.",
+      "answers": [
+        "He's my brother.",
+        "He is my brother."
+      ]
+    },
+    {
+      "id": "en.a1.pronouns.ex07",
+      "type": "fix",
+      "prompt": "I don't know they.",
+      "answers": [
+        "I don't know them."
+      ]
+    },
+    {
+      "id": "en.a1.pronouns.ex08",
+      "type": "order",
+      "prompt": "Lui è con noi.",
+      "answers": [
+        "He is with us."
+      ]
+    },
+    {
+      "id": "en.a1.pronouns.ex09",
+      "type": "translate",
+      "prompt": "Questo è per te.",
+      "answers": [
+        "This is for you."
+      ]
+    },
+    {
+      "id": "en.a1.pronouns.ex10",
+      "type": "translate",
+      "prompt": "Siamo amici.",
+      "answers": [
+        "We're friends."
+      ]
+    },
+    {
+      "id": "en.a1.pronouns.ex11",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Indichi una ragazza a un amico e dici che è tua cugina.",
+      "options": [
+        "She's my cousin.",
+        "Her is my cousin.",
+        "Is my cousin.",
+        "He's my cousin."
+      ],
+      "answer": "She's my cousin."
+    },
+    {
+      "id": "en.a1.pronouns.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Al telefono qualcuno chiede di te. Rispondi «Sono io».",
+      "options": [
+        "It's me.",
+        "I'm me.",
+        "Is me.",
+        "Me is."
+      ],
+      "answer": "It's me."
+    }
+  ]
+}

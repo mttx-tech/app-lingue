@@ -1,0 +1,2077 @@
+{
+  "topic": "emotions",
+  "words": [
+    {
+      "id": "en.emotions.angry",
+      "level": "A1",
+      "en": "angry",
+      "ipa": "/ˈæŋgri/",
+      "pos": "aggettivo",
+      "it": "arrabbiato",
+      "examples": [
+        {
+          "en": "Why are you angry?",
+          "it": "Perché sei arrabbiato?"
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.afraid",
+      "level": "A1",
+      "en": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "pos": "aggettivo",
+      "it": "che ha paura",
+      "examples": [
+        {
+          "en": "I'm afraid of dogs.",
+          "it": "Ho paura dei cani."
+        }
+      ],
+      "notes": "Si dice afraid of."
+    },
+    {
+      "id": "en.emotions.scared",
+      "level": "A1",
+      "en": "scared",
+      "ipa": "/skɛrd/",
+      "pos": "aggettivo",
+      "it": "spaventato",
+      "examples": [
+        {
+          "en": "The child is scared.",
+          "it": "Il bambino è spaventato."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.surprised",
+      "level": "A1",
+      "en": "surprised",
+      "ipa": "/sərˈpraɪzd/",
+      "pos": "aggettivo",
+      "it": "sorpreso",
+      "examples": [
+        {
+          "en": "I was surprised to see him.",
+          "it": "Sono rimasto sorpreso di vederlo."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.excited",
+      "level": "A1",
+      "en": "excited",
+      "ipa": "/ɪkˈsaɪtəd/",
+      "pos": "aggettivo",
+      "it": "entusiasta, emozionato",
+      "examples": [
+        {
+          "en": "I'm excited about the trip.",
+          "it": "Non vedo l'ora di partire."
+        }
+      ],
+      "notes": "«Eccitato» ha altre connotazioni: excited è «entusiasta»."
+    },
+    {
+      "id": "en.emotions.bored",
+      "level": "A1",
+      "en": "bored",
+      "ipa": "/bɔrd/",
+      "pos": "aggettivo",
+      "it": "annoiato",
+      "examples": [
+        {
+          "en": "I'm bored.",
+          "it": "Mi annoio."
+        }
+      ],
+      "notes": "Bored = annoiato; boring = noioso."
+    },
+    {
+      "id": "en.emotions.boring",
+      "level": "A1",
+      "en": "boring",
+      "ipa": "/ˈbɔrɪŋ/",
+      "pos": "aggettivo",
+      "it": "noioso",
+      "examples": [
+        {
+          "en": "The movie was boring.",
+          "it": "Il film era noioso."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.interesting",
+      "level": "A1",
+      "en": "interesting",
+      "ipa": "/ˈɪntrəstɪŋ/",
+      "pos": "aggettivo",
+      "it": "interessante",
+      "examples": [
+        {
+          "en": "That's an interesting idea.",
+          "it": "È un'idea interessante."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.good",
+      "level": "A1",
+      "en": "good",
+      "ipa": "/gʊd/",
+      "pos": "aggettivo",
+      "it": "buono, bello",
+      "examples": [
+        {
+          "en": "It's a good book.",
+          "it": "È un bel libro."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.bad",
+      "level": "A1",
+      "en": "bad",
+      "ipa": "/bæd/",
+      "pos": "aggettivo",
+      "it": "cattivo, brutto",
+      "examples": [
+        {
+          "en": "I had a bad day.",
+          "it": "Ho avuto una brutta giornata."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.great",
+      "level": "A1",
+      "en": "great",
+      "ipa": "/greɪt/",
+      "pos": "aggettivo",
+      "it": "ottimo",
+      "examples": [
+        {
+          "en": "That's a great idea.",
+          "it": "È un'ottima idea."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.favorite",
+      "level": "A1",
+      "en": "favorite",
+      "ipa": "/ˈfeɪvərət/",
+      "pos": "aggettivo",
+      "it": "preferito",
+      "examples": [
+        {
+          "en": "Blue is my favorite color.",
+          "it": "Il blu è il mio colore preferito."
+        }
+      ],
+      "notes": "In britannico: favourite."
+    },
+    {
+      "id": "en.emotions.like",
+      "level": "A1",
+      "en": "like",
+      "ipa": "/laɪk/",
+      "pos": "verbo",
+      "it": "piacere (a qualcuno)",
+      "examples": [
+        {
+          "en": "I like this song.",
+          "it": "Mi piace questa canzone."
+        }
+      ],
+      "notes": "Il soggetto è chi prova il piacere: I like it."
+    },
+    {
+      "id": "en.emotions.hate",
+      "level": "A1",
+      "en": "hate",
+      "ipa": "/heɪt/",
+      "pos": "verbo",
+      "it": "odiare",
+      "examples": [
+        {
+          "en": "I hate getting up early.",
+          "it": "Odio alzarmi presto."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.want",
+      "level": "A1",
+      "en": "want",
+      "ipa": "/wɑnt/",
+      "pos": "verbo",
+      "it": "volere",
+      "examples": [
+        {
+          "en": "I want to go home.",
+          "it": "Voglio andare a casa."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.think",
+      "level": "A1",
+      "en": "think",
+      "ipa": "/θɪŋk/",
+      "pos": "verbo",
+      "it": "pensare",
+      "examples": [
+        {
+          "en": "I think you're right.",
+          "it": "Penso che tu abbia ragione."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.feel",
+      "level": "A1",
+      "en": "feel",
+      "ipa": "/fil/",
+      "pos": "verbo",
+      "it": "sentirsi, provare",
+      "examples": [
+        {
+          "en": "I feel happy today.",
+          "it": "Oggi mi sento felice."
+        }
+      ],
+      "notes": "Senza pronome riflessivo: I feel, non I feel myself."
+    },
+    {
+      "id": "en.emotions.laugh",
+      "level": "A1",
+      "en": "laugh",
+      "ipa": "/læf/",
+      "pos": "verbo",
+      "it": "ridere",
+      "examples": [
+        {
+          "en": "Everyone laughed.",
+          "it": "Tutti hanno riso."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.smile",
+      "level": "A1",
+      "en": "smile",
+      "ipa": "/smaɪl/",
+      "pos": "verbo",
+      "it": "sorridere",
+      "examples": [
+        {
+          "en": "She smiled at me.",
+          "it": "Mi ha sorriso."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.cry",
+      "level": "A1",
+      "en": "cry",
+      "ipa": "/kraɪ/",
+      "pos": "verbo",
+      "it": "piangere",
+      "examples": [
+        {
+          "en": "Don't cry.",
+          "it": "Non piangere."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.worried",
+      "level": "A2",
+      "en": "worried",
+      "ipa": "/ˈwɜrid/",
+      "pos": "aggettivo",
+      "it": "preoccupato",
+      "examples": [
+        {
+          "en": "I'm worried about my exam.",
+          "it": "Sono preoccupato per l'esame."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.nervous",
+      "level": "A2",
+      "en": "nervous",
+      "ipa": "/ˈnɜrvəs/",
+      "pos": "aggettivo",
+      "it": "agitato, nervoso (per l'attesa)",
+      "examples": [
+        {
+          "en": "I'm nervous before interviews.",
+          "it": "Sono agitato prima dei colloqui."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.calm",
+      "level": "A2",
+      "en": "calm",
+      "ipa": "/kɑm/",
+      "pos": "aggettivo",
+      "it": "calmo",
+      "examples": [
+        {
+          "en": "Stay calm.",
+          "it": "Resta calmo."
+        }
+      ],
+      "notes": "La l è muta."
+    },
+    {
+      "id": "en.emotions.glad",
+      "level": "A2",
+      "en": "glad",
+      "ipa": "/glæd/",
+      "pos": "aggettivo",
+      "it": "contento",
+      "examples": [
+        {
+          "en": "I'm glad you came.",
+          "it": "Sono contento che tu sia venuto."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.unhappy",
+      "level": "A2",
+      "en": "unhappy",
+      "ipa": "/ʌnˈhæpi/",
+      "pos": "aggettivo",
+      "it": "infelice, scontento",
+      "examples": [
+        {
+          "en": "He's unhappy with the result.",
+          "it": "È scontento del risultato."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.upset",
+      "level": "A2",
+      "en": "upset",
+      "ipa": "/ʌpˈsɛt/",
+      "pos": "aggettivo",
+      "it": "turbato, dispiaciuto",
+      "examples": [
+        {
+          "en": "She was very upset.",
+          "it": "Era molto turbata."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.proud",
+      "level": "A2",
+      "en": "proud",
+      "ipa": "/praʊd/",
+      "pos": "aggettivo",
+      "it": "orgoglioso",
+      "examples": [
+        {
+          "en": "I'm proud of you.",
+          "it": "Sono orgoglioso di te."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.lonely",
+      "level": "A2",
+      "en": "lonely",
+      "ipa": "/ˈloʊnli/",
+      "pos": "aggettivo",
+      "it": "che si sente solo",
+      "examples": [
+        {
+          "en": "He felt lonely in the new city.",
+          "it": "Nella nuova città si sentiva solo."
+        }
+      ],
+      "notes": "Alone = da solo; lonely = che soffre la solitudine."
+    },
+    {
+      "id": "en.emotions.wonderful",
+      "level": "A2",
+      "en": "wonderful",
+      "ipa": "/ˈwʌndərfəl/",
+      "pos": "aggettivo",
+      "it": "meraviglioso",
+      "examples": [
+        {
+          "en": "We had a wonderful time.",
+          "it": "Siamo stati benissimo."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.terrible",
+      "level": "A2",
+      "en": "terrible",
+      "ipa": "/ˈtɛrəbəl/",
+      "pos": "aggettivo",
+      "it": "terribile",
+      "examples": [
+        {
+          "en": "The weather was terrible.",
+          "it": "Il tempo era terribile."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.awful",
+      "level": "A2",
+      "en": "awful",
+      "ipa": "/ˈɔfəl/",
+      "pos": "aggettivo",
+      "it": "pessimo",
+      "examples": [
+        {
+          "en": "The food was awful.",
+          "it": "Il cibo era pessimo."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.amazing",
+      "level": "A2",
+      "en": "amazing",
+      "ipa": "/əˈmeɪzɪŋ/",
+      "pos": "aggettivo",
+      "it": "straordinario",
+      "examples": [
+        {
+          "en": "The view is amazing.",
+          "it": "La vista è straordinaria."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.strange",
+      "level": "A2",
+      "en": "strange",
+      "ipa": "/streɪndʒ/",
+      "pos": "aggettivo",
+      "it": "strano",
+      "examples": [
+        {
+          "en": "I had a strange dream.",
+          "it": "Ho fatto un sogno strano."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.important",
+      "level": "A2",
+      "en": "important",
+      "ipa": "/ɪmˈpɔrtənt/",
+      "pos": "aggettivo",
+      "it": "importante",
+      "examples": [
+        {
+          "en": "It's important to me.",
+          "it": "Per me è importante."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.useful",
+      "level": "A2",
+      "en": "useful",
+      "ipa": "/ˈjusfəl/",
+      "pos": "aggettivo",
+      "it": "utile",
+      "examples": [
+        {
+          "en": "This advice is useful.",
+          "it": "Questo consiglio è utile."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.opinion",
+      "level": "A2",
+      "en": "opinion",
+      "ipa": "/əˈpɪnjən/",
+      "pos": "sostantivo",
+      "it": "opinione",
+      "examples": [
+        {
+          "en": "In my opinion, it's too long.",
+          "it": "Secondo me è troppo lungo."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.idea",
+      "level": "A2",
+      "en": "idea",
+      "ipa": "/aɪˈdiə/",
+      "pos": "sostantivo",
+      "it": "idea",
+      "examples": [
+        {
+          "en": "I have no idea.",
+          "it": "Non ne ho idea."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.feeling",
+      "level": "A2",
+      "en": "feeling",
+      "ipa": "/ˈfilɪŋ/",
+      "pos": "sostantivo",
+      "it": "sentimento, sensazione",
+      "examples": [
+        {
+          "en": "I have a good feeling about this.",
+          "it": "Ho una buona sensazione."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.fear",
+      "level": "A2",
+      "en": "fear",
+      "ipa": "/fɪr/",
+      "pos": "sostantivo",
+      "it": "paura",
+      "examples": [
+        {
+          "en": "She has a fear of heights.",
+          "it": "Ha paura delle altezze."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.joy",
+      "level": "A2",
+      "en": "joy",
+      "ipa": "/dʒɔɪ/",
+      "pos": "sostantivo",
+      "it": "gioia",
+      "examples": [
+        {
+          "en": "He cried with joy.",
+          "it": "Ha pianto di gioia."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.surprise",
+      "level": "A2",
+      "en": "surprise",
+      "ipa": "/sərˈpraɪz/",
+      "pos": "sostantivo",
+      "it": "sorpresa",
+      "examples": [
+        {
+          "en": "What a nice surprise!",
+          "it": "Che bella sorpresa!"
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.agree",
+      "level": "A2",
+      "en": "agree",
+      "ipa": "/əˈgri/",
+      "pos": "verbo",
+      "it": "essere d'accordo",
+      "examples": [
+        {
+          "en": "I agree with you.",
+          "it": "Sono d'accordo con te."
+        }
+      ],
+      "notes": "Mai «I am agree»."
+    },
+    {
+      "id": "en.emotions.disagree",
+      "level": "A2",
+      "en": "disagree",
+      "ipa": "/ˌdɪsəˈgri/",
+      "pos": "verbo",
+      "it": "non essere d'accordo",
+      "examples": [
+        {
+          "en": "I disagree with that.",
+          "it": "Non sono d'accordo."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.believe",
+      "level": "A2",
+      "en": "believe",
+      "ipa": "/bɪˈliv/",
+      "pos": "verbo",
+      "it": "credere",
+      "examples": [
+        {
+          "en": "I don't believe it.",
+          "it": "Non ci credo."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.hope",
+      "level": "A2",
+      "en": "hope",
+      "ipa": "/hoʊp/",
+      "pos": "verbo",
+      "it": "sperare",
+      "examples": [
+        {
+          "en": "I hope you're well.",
+          "it": "Spero che tu stia bene."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.prefer",
+      "level": "A2",
+      "en": "prefer",
+      "ipa": "/prɪˈfɜr/",
+      "pos": "verbo",
+      "it": "preferire",
+      "examples": [
+        {
+          "en": "I prefer tea to coffee.",
+          "it": "Preferisco il tè al caffè."
+        }
+      ],
+      "notes": "Si dice prefer A to B."
+    },
+    {
+      "id": "en.emotions.mind",
+      "level": "A2",
+      "en": "mind",
+      "ipa": "/maɪnd/",
+      "pos": "verbo",
+      "it": "dispiacere, dare fastidio",
+      "examples": [
+        {
+          "en": "Do you mind if I sit here?",
+          "it": "Ti dispiace se mi siedo qui?"
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.worry",
+      "level": "A2",
+      "en": "worry",
+      "ipa": "/ˈwɜri/",
+      "pos": "verbo",
+      "it": "preoccuparsi",
+      "examples": [
+        {
+          "en": "Don't worry about it.",
+          "it": "Non preoccuparti."
+        }
+      ],
+      "notes": "Come nome significa «preoccupazione»: Money is my main worry."
+    },
+    {
+      "id": "en.emotions.guess",
+      "level": "A2",
+      "en": "guess",
+      "ipa": "/gɛs/",
+      "pos": "verbo",
+      "it": "supporre, indovinare",
+      "examples": [
+        {
+          "en": "I guess you're right.",
+          "it": "Immagino che tu abbia ragione."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.i-think-so",
+      "level": "A2",
+      "en": "I think so",
+      "ipa": "/aɪ ˈθɪŋk soʊ/",
+      "pos": "espressione",
+      "it": "penso di sì",
+      "examples": [
+        {
+          "en": "Is it open today? I think so.",
+          "it": "È aperto oggi? Penso di sì."
+        }
+      ],
+      "notes": "Il contrario: I don't think so."
+    },
+    {
+      "id": "en.emotions.of-course",
+      "level": "A2",
+      "en": "of course",
+      "ipa": "/əv ˈkɔrs/",
+      "pos": "espressione",
+      "it": "certamente",
+      "examples": [
+        {
+          "en": "Of course you can.",
+          "it": "Certo che puoi."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.in-my-opinion",
+      "level": "A2",
+      "en": "in my opinion",
+      "ipa": "/ɪn ˌmaɪ əˈpɪnjən/",
+      "pos": "espressione",
+      "it": "secondo me",
+      "examples": [
+        {
+          "en": "In my opinion, he's wrong.",
+          "it": "Secondo me ha torto."
+        }
+      ],
+      "notes": "Non «according to me». «For me» si sente nel parlato informale, ma in una discussione è meglio in my opinion o I think."
+    },
+    {
+      "id": "en.emotions.youre-right",
+      "level": "A2",
+      "en": "you're right",
+      "ipa": "/jʊr ˈraɪt/",
+      "pos": "espressione",
+      "it": "hai ragione",
+      "examples": [
+        {
+          "en": "You're right about the price.",
+          "it": "Hai ragione sul prezzo."
+        }
+      ],
+      "notes": "Mai «you have reason»."
+    },
+    {
+      "id": "en.emotions.youre-wrong",
+      "level": "A2",
+      "en": "you're wrong",
+      "ipa": "/jʊr ˈrɔŋ/",
+      "pos": "espressione",
+      "it": "hai torto",
+      "examples": [
+        {
+          "en": "I think you're wrong.",
+          "it": "Secondo me hai torto."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.annoyed",
+      "level": "B1",
+      "en": "annoyed",
+      "ipa": "/əˈnɔɪd/",
+      "pos": "aggettivo",
+      "it": "infastidito",
+      "examples": [
+        {
+          "en": "I was annoyed by the noise.",
+          "it": "Ero infastidito dal rumore."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.furious",
+      "level": "B1",
+      "en": "furious",
+      "ipa": "/ˈfjʊriəs/",
+      "pos": "aggettivo",
+      "it": "furioso",
+      "examples": [
+        {
+          "en": "My boss was furious.",
+          "it": "Il mio capo era furioso."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.anxious",
+      "level": "B1",
+      "en": "anxious",
+      "ipa": "/ˈæŋkʃəs/",
+      "pos": "aggettivo",
+      "it": "in ansia",
+      "examples": [
+        {
+          "en": "She's anxious about the future.",
+          "it": "È in ansia per il futuro."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.relieved",
+      "level": "B1",
+      "en": "relieved",
+      "ipa": "/rɪˈlivd/",
+      "pos": "aggettivo",
+      "it": "sollevato",
+      "examples": [
+        {
+          "en": "I'm so relieved you're safe.",
+          "it": "Che sollievo che tu stia bene."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.disappointed",
+      "level": "B1",
+      "en": "disappointed",
+      "ipa": "/ˌdɪsəˈpɔɪntəd/",
+      "pos": "aggettivo",
+      "it": "deluso",
+      "examples": [
+        {
+          "en": "We were disappointed with the hotel.",
+          "it": "L'albergo ci ha delusi."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.embarrassed",
+      "level": "B1",
+      "en": "embarrassed",
+      "ipa": "/ɪmˈbɛrəst/",
+      "pos": "aggettivo",
+      "it": "imbarazzato",
+      "examples": [
+        {
+          "en": "I felt really embarrassed.",
+          "it": "Mi sono sentito molto in imbarazzo."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.ashamed",
+      "level": "B1",
+      "en": "ashamed",
+      "ipa": "/əˈʃeɪmd/",
+      "pos": "aggettivo",
+      "it": "che si vergogna",
+      "examples": [
+        {
+          "en": "He was ashamed of his behavior.",
+          "it": "Si vergognava del suo comportamento."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.jealous",
+      "level": "B1",
+      "en": "jealous",
+      "ipa": "/ˈdʒɛləs/",
+      "pos": "aggettivo",
+      "it": "geloso",
+      "examples": [
+        {
+          "en": "Don't be jealous.",
+          "it": "Non essere geloso."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.envious",
+      "level": "B1",
+      "en": "envious",
+      "ipa": "/ˈɛnviəs/",
+      "pos": "aggettivo",
+      "it": "invidioso",
+      "examples": [
+        {
+          "en": "I'm envious of your talent.",
+          "it": "Invidio il tuo talento."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.confused",
+      "level": "B1",
+      "en": "confused",
+      "ipa": "/kənˈfjuzd/",
+      "pos": "aggettivo",
+      "it": "confuso",
+      "examples": [
+        {
+          "en": "I'm a bit confused.",
+          "it": "Sono un po' confuso."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.frustrated",
+      "level": "B1",
+      "en": "frustrated",
+      "ipa": "/ˈfrʌˌstreɪtəd/",
+      "pos": "aggettivo",
+      "it": "frustrato",
+      "examples": [
+        {
+          "en": "She got frustrated and left.",
+          "it": "Si è sentita frustrata e se n'è andata."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.grateful",
+      "level": "B1",
+      "en": "grateful",
+      "ipa": "/ˈgreɪtfəl/",
+      "pos": "aggettivo",
+      "it": "grato",
+      "examples": [
+        {
+          "en": "I'm grateful for your help.",
+          "it": "Ti sono grato per l'aiuto."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.satisfied",
+      "level": "B1",
+      "en": "satisfied",
+      "ipa": "/ˈsætəsˌfaɪd/",
+      "pos": "aggettivo",
+      "it": "soddisfatto",
+      "examples": [
+        {
+          "en": "Are you satisfied with the service?",
+          "it": "È soddisfatto del servizio?"
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.hopeful",
+      "level": "B1",
+      "en": "hopeful",
+      "ipa": "/ˈhoʊpfəl/",
+      "pos": "aggettivo",
+      "it": "fiducioso",
+      "examples": [
+        {
+          "en": "We're hopeful about the results.",
+          "it": "Siamo fiduciosi sui risultati."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.confident",
+      "level": "B1",
+      "en": "confident",
+      "ipa": "/ˈkɑnfədənt/",
+      "pos": "aggettivo",
+      "it": "sicuro di sé",
+      "examples": [
+        {
+          "en": "She's confident she'll pass.",
+          "it": "È sicura di farcela."
+        }
+      ],
+      "notes": "«Confidente» (persona) è confidant."
+    },
+    {
+      "id": "en.emotions.curious",
+      "level": "B1",
+      "en": "curious",
+      "ipa": "/ˈkjʊriəs/",
+      "pos": "aggettivo",
+      "it": "curioso",
+      "examples": [
+        {
+          "en": "I'm curious about your job.",
+          "it": "Sono curioso del tuo lavoro."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.exhausted",
+      "level": "B1",
+      "en": "exhausted",
+      "ipa": "/ɪgˈzɔstəd/",
+      "pos": "aggettivo",
+      "it": "esausto",
+      "examples": [
+        {
+          "en": "I'm completely exhausted.",
+          "it": "Sono completamente esausto."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.overwhelmed",
+      "level": "B1",
+      "en": "overwhelmed",
+      "ipa": "/ˌoʊvərˈwɛlmd/",
+      "pos": "aggettivo",
+      "it": "sopraffatto",
+      "examples": [
+        {
+          "en": "I feel overwhelmed at work.",
+          "it": "Al lavoro mi sento sommerso."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.enthusiastic",
+      "level": "B1",
+      "en": "enthusiastic",
+      "ipa": "/ɪnˌθuziˈæstɪk/",
+      "pos": "aggettivo",
+      "it": "entusiasta",
+      "examples": [
+        {
+          "en": "They're enthusiastic about the project.",
+          "it": "Sono entusiasti del progetto."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.fair",
+      "level": "B1",
+      "en": "fair",
+      "ipa": "/fɛr/",
+      "pos": "aggettivo",
+      "it": "giusto, equo",
+      "examples": [
+        {
+          "en": "That's not fair.",
+          "it": "Non è giusto."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.unfair",
+      "level": "B1",
+      "en": "unfair",
+      "ipa": "/ʌnˈfɛr/",
+      "pos": "aggettivo",
+      "it": "ingiusto",
+      "examples": [
+        {
+          "en": "It's an unfair rule.",
+          "it": "È una regola ingiusta."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.reasonable",
+      "level": "B1",
+      "en": "reasonable",
+      "ipa": "/ˈrizənəbəl/",
+      "pos": "aggettivo",
+      "it": "ragionevole",
+      "examples": [
+        {
+          "en": "That sounds reasonable.",
+          "it": "Mi sembra ragionevole."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.ridiculous",
+      "level": "B1",
+      "en": "ridiculous",
+      "ipa": "/rɪˈdɪkjələs/",
+      "pos": "aggettivo",
+      "it": "ridicolo, assurdo",
+      "examples": [
+        {
+          "en": "That price is ridiculous.",
+          "it": "Quel prezzo è assurdo."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.worth",
+      "level": "B1",
+      "en": "worth",
+      "ipa": "/wɜrθ/",
+      "pos": "aggettivo",
+      "it": "che vale (la pena)",
+      "examples": [
+        {
+          "en": "The museum is worth a visit.",
+          "it": "Il museo merita una visita."
+        }
+      ],
+      "notes": "Seguito da nome o -ing."
+    },
+    {
+      "id": "en.emotions.happiness",
+      "level": "B1",
+      "en": "happiness",
+      "ipa": "/ˈhæpinəs/",
+      "pos": "sostantivo",
+      "it": "felicità",
+      "examples": [
+        {
+          "en": "Money doesn't buy happiness.",
+          "it": "I soldi non comprano la felicità."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.sadness",
+      "level": "B1",
+      "en": "sadness",
+      "ipa": "/ˈsædnəs/",
+      "pos": "sostantivo",
+      "it": "tristezza",
+      "examples": [
+        {
+          "en": "I could hear the sadness in her voice.",
+          "it": "Sentivo la tristezza nella sua voce."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.anger",
+      "level": "B1",
+      "en": "anger",
+      "ipa": "/ˈæŋgər/",
+      "pos": "sostantivo",
+      "it": "rabbia",
+      "examples": [
+        {
+          "en": "He couldn't hide his anger.",
+          "it": "Non riusciva a nascondere la rabbia."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.disappointment",
+      "level": "B1",
+      "en": "disappointment",
+      "ipa": "/ˌdɪsəˈpɔɪntmənt/",
+      "pos": "sostantivo",
+      "it": "delusione",
+      "examples": [
+        {
+          "en": "The result was a big disappointment.",
+          "it": "Il risultato è stata una grande delusione."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.excitement",
+      "level": "B1",
+      "en": "excitement",
+      "ipa": "/ɪkˈsaɪtmənt/",
+      "pos": "sostantivo",
+      "it": "entusiasmo, emozione",
+      "examples": [
+        {
+          "en": "The kids couldn't sleep from excitement.",
+          "it": "I bambini non dormivano per l'emozione."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.pride",
+      "level": "B1",
+      "en": "pride",
+      "ipa": "/praɪd/",
+      "pos": "sostantivo",
+      "it": "orgoglio",
+      "examples": [
+        {
+          "en": "She spoke with pride.",
+          "it": "Parlava con orgoglio."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.shame",
+      "level": "B1",
+      "en": "shame",
+      "ipa": "/ʃeɪm/",
+      "pos": "sostantivo",
+      "it": "vergogna; peccato",
+      "examples": [
+        {
+          "en": "What a shame!",
+          "it": "Che peccato!"
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.guilt",
+      "level": "B1",
+      "en": "guilt",
+      "ipa": "/gɪlt/",
+      "pos": "sostantivo",
+      "it": "senso di colpa",
+      "examples": [
+        {
+          "en": "He was full of guilt.",
+          "it": "Era pieno di sensi di colpa."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.mood",
+      "level": "B1",
+      "en": "mood",
+      "ipa": "/mud/",
+      "pos": "sostantivo",
+      "it": "umore",
+      "examples": [
+        {
+          "en": "I'm in a good mood.",
+          "it": "Sono di buon umore."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.point-of-view",
+      "level": "B1",
+      "en": "point of view",
+      "ipa": "/ˌpɔɪnt əv ˈvju/",
+      "pos": "sostantivo",
+      "it": "punto di vista",
+      "examples": [
+        {
+          "en": "Try to see my point of view.",
+          "it": "Prova a vedere il mio punto di vista."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.argument",
+      "level": "B1",
+      "en": "argument",
+      "ipa": "/ˈɑrgjəmənt/",
+      "pos": "sostantivo",
+      "it": "discussione, litigio; argomentazione",
+      "examples": [
+        {
+          "en": "We had an argument.",
+          "it": "Abbiamo litigato."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.advantage",
+      "level": "B1",
+      "en": "advantage",
+      "ipa": "/ədˈvæntɪdʒ/",
+      "pos": "sostantivo",
+      "it": "vantaggio",
+      "examples": [
+        {
+          "en": "One advantage is the price.",
+          "it": "Un vantaggio è il prezzo."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.disadvantage",
+      "level": "B1",
+      "en": "disadvantage",
+      "ipa": "/ˌdɪsədˈvæntɪdʒ/",
+      "pos": "sostantivo",
+      "it": "svantaggio",
+      "examples": [
+        {
+          "en": "The main disadvantage is the noise.",
+          "it": "Lo svantaggio principale è il rumore."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.complain",
+      "level": "B1",
+      "en": "complain",
+      "ipa": "/kəmˈpleɪn/",
+      "pos": "verbo",
+      "it": "lamentarsi",
+      "examples": [
+        {
+          "en": "He always complains about work.",
+          "it": "Si lamenta sempre del lavoro."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.apologize",
+      "level": "B1",
+      "en": "apologize",
+      "ipa": "/əˈpɑləˌdʒaɪz/",
+      "pos": "verbo",
+      "it": "scusarsi",
+      "examples": [
+        {
+          "en": "I want to apologize.",
+          "it": "Voglio scusarmi."
+        }
+      ],
+      "notes": "Si dice apologize to someone for something."
+    },
+    {
+      "id": "en.emotions.forgive",
+      "level": "B1",
+      "en": "forgive",
+      "ipa": "/fərˈgɪv/",
+      "pos": "verbo",
+      "it": "perdonare",
+      "examples": [
+        {
+          "en": "Please forgive me.",
+          "it": "Perdonami, ti prego."
+        }
+      ],
+      "notes": "Irregolare: forgive, forgave, forgiven."
+    },
+    {
+      "id": "en.emotions.regret",
+      "level": "B1",
+      "en": "regret",
+      "ipa": "/rɪˈgrɛt/",
+      "pos": "verbo",
+      "it": "pentirsi di",
+      "examples": [
+        {
+          "en": "I regret saying that.",
+          "it": "Mi pento di averlo detto."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.care-about",
+      "level": "B1",
+      "en": "care about",
+      "ipa": "/ˈkɛr əˌbaʊt/",
+      "pos": "verbo",
+      "it": "tenere a",
+      "examples": [
+        {
+          "en": "I care about the environment.",
+          "it": "Tengo all'ambiente."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.suppose",
+      "level": "B1",
+      "en": "suppose",
+      "ipa": "/səˈpoʊz/",
+      "pos": "verbo",
+      "it": "supporre",
+      "examples": [
+        {
+          "en": "I suppose so.",
+          "it": "Suppongo di sì."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.doubt",
+      "level": "B1",
+      "en": "doubt",
+      "ipa": "/daʊt/",
+      "pos": "verbo",
+      "it": "dubitare",
+      "examples": [
+        {
+          "en": "I doubt he'll come.",
+          "it": "Dubito che venga."
+        }
+      ],
+      "notes": "La b è muta."
+    },
+    {
+      "id": "en.emotions.suggest",
+      "level": "B1",
+      "en": "suggest",
+      "ipa": "/səgˈdʒɛst/",
+      "pos": "verbo",
+      "it": "suggerire",
+      "examples": [
+        {
+          "en": "I suggest leaving early.",
+          "it": "Suggerisco di partire presto."
+        }
+      ],
+      "notes": "Seguito da -ing o da that, mai dall'infinito: non «I suggest to leave»."
+    },
+    {
+      "id": "en.emotions.support",
+      "level": "B1",
+      "en": "support",
+      "ipa": "/səˈpɔrt/",
+      "pos": "verbo",
+      "it": "sostenere",
+      "examples": [
+        {
+          "en": "I support your decision.",
+          "it": "Sostengo la tua decisione."
+        }
+      ],
+      "notes": "«Sopportare» è stand o put up with."
+    },
+    {
+      "id": "en.emotions.cant-stand",
+      "level": "B1",
+      "en": "can't stand",
+      "ipa": "/ˌkænt ˈstænd/",
+      "pos": "espressione",
+      "it": "non sopportare",
+      "examples": [
+        {
+          "en": "I can't stand this noise.",
+          "it": "Non sopporto questo rumore."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.look-forward-to",
+      "level": "B1",
+      "en": "look forward to",
+      "ipa": "/ˌlʊk ˈfɔrwərd tə/",
+      "pos": "verbo",
+      "it": "non vedere l'ora di",
+      "examples": [
+        {
+          "en": "I look forward to meeting you.",
+          "it": "Non vedo l'ora di conoscerti."
+        }
+      ],
+      "notes": "Seguito da nome o -ing."
+    },
+    {
+      "id": "en.emotions.as-far-as-i-know",
+      "level": "B1",
+      "en": "as far as I know",
+      "ipa": "/əz ˌfɑr əz aɪ ˈnoʊ/",
+      "pos": "espressione",
+      "it": "per quanto ne so",
+      "examples": [
+        {
+          "en": "As far as I know, it's free.",
+          "it": "Per quanto ne so, è gratis."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.to-be-honest",
+      "level": "B1",
+      "en": "to be honest",
+      "ipa": "/tə bi ˈɑnəst/",
+      "pos": "espressione",
+      "it": "a dire il vero",
+      "examples": [
+        {
+          "en": "To be honest, I didn't like it.",
+          "it": "A dire il vero non mi è piaciuto."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.it-depends",
+      "level": "B1",
+      "en": "it depends",
+      "ipa": "/ɪt dɪˈpɛndz/",
+      "pos": "espressione",
+      "it": "dipende",
+      "examples": [
+        {
+          "en": "It depends on the weather.",
+          "it": "Dipende dal tempo."
+        }
+      ],
+      "notes": "Si dice depend on, non depend from."
+    },
+    {
+      "id": "en.emotions.im-not-sure",
+      "level": "B1",
+      "en": "I'm not sure",
+      "ipa": "/aɪm ˌnɑt ˈʃʊr/",
+      "pos": "espressione",
+      "it": "non sono sicuro",
+      "examples": [
+        {
+          "en": "I'm not sure about that.",
+          "it": "Su questo non sono sicuro."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.i-see-what-you-mean",
+      "level": "B1",
+      "en": "I see what you mean",
+      "ipa": "/aɪ ˌsi wət ju ˈmin/",
+      "pos": "espressione",
+      "it": "capisco cosa intendi",
+      "examples": [
+        {
+          "en": "I see what you mean, but it's risky.",
+          "it": "Capisco cosa intendi, ma è rischioso."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.that-makes-sense",
+      "level": "B1",
+      "en": "that makes sense",
+      "ipa": "/ˌðæt ˌmeɪks ˈsɛns/",
+      "pos": "espressione",
+      "it": "ha senso",
+      "examples": [
+        {
+          "en": "Yes, that makes sense.",
+          "it": "Sì, ha senso."
+        }
+      ],
+      "notes": "Si usa make, non «have»."
+    },
+    {
+      "id": "en.emotions.thrilled",
+      "level": "B2",
+      "en": "thrilled",
+      "ipa": "/θrɪld/",
+      "pos": "aggettivo",
+      "it": "felicissimo",
+      "examples": [
+        {
+          "en": "We're thrilled with the news.",
+          "it": "La notizia ci ha resi felicissimi."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.delighted",
+      "level": "B2",
+      "en": "delighted",
+      "ipa": "/dɪˈlaɪtəd/",
+      "pos": "aggettivo",
+      "it": "lietissimo",
+      "examples": [
+        {
+          "en": "I'd be delighted to come.",
+          "it": "Sarei felicissimo di venire."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.content",
+      "level": "B2",
+      "en": "content",
+      "ipa": "/kənˈtɛnt/",
+      "pos": "aggettivo",
+      "it": "appagato",
+      "examples": [
+        {
+          "en": "He's content with his life.",
+          "it": "È appagato della sua vita."
+        }
+      ],
+      "notes": "L'accento è sulla seconda sillaba."
+    },
+    {
+      "id": "en.emotions.resentful",
+      "level": "B2",
+      "en": "resentful",
+      "ipa": "/rɪˈzɛntfəl/",
+      "pos": "aggettivo",
+      "it": "risentito",
+      "examples": [
+        {
+          "en": "She felt resentful about it.",
+          "it": "Si sentiva risentita."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.appalled",
+      "level": "B2",
+      "en": "appalled",
+      "ipa": "/əˈpɔld/",
+      "pos": "aggettivo",
+      "it": "sconvolto, scandalizzato",
+      "examples": [
+        {
+          "en": "I was appalled by what I saw.",
+          "it": "Ciò che ho visto mi ha sconvolto."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.devastated",
+      "level": "B2",
+      "en": "devastated",
+      "ipa": "/ˈdɛvəˌsteɪtəd/",
+      "pos": "aggettivo",
+      "it": "distrutto (dal dolore)",
+      "examples": [
+        {
+          "en": "She was devastated by the loss.",
+          "it": "La perdita l'ha distrutta."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.indifferent",
+      "level": "B2",
+      "en": "indifferent",
+      "ipa": "/ɪnˈdɪfərənt/",
+      "pos": "aggettivo",
+      "it": "indifferente",
+      "examples": [
+        {
+          "en": "He seemed indifferent to criticism.",
+          "it": "Sembrava indifferente alle critiche."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.reluctant",
+      "level": "B2",
+      "en": "reluctant",
+      "ipa": "/rɪˈlʌktənt/",
+      "pos": "aggettivo",
+      "it": "riluttante",
+      "examples": [
+        {
+          "en": "I was reluctant to ask.",
+          "it": "Ero riluttante a chiedere."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.skeptical",
+      "level": "B2",
+      "en": "skeptical",
+      "ipa": "/ˈskɛptɪkəl/",
+      "pos": "aggettivo",
+      "it": "scettico",
+      "examples": [
+        {
+          "en": "I'm skeptical about the plan.",
+          "it": "Sono scettico sul piano."
+        }
+      ],
+      "notes": "In britannico: sceptical."
+    },
+    {
+      "id": "en.emotions.biased",
+      "level": "B2",
+      "en": "biased",
+      "ipa": "/ˈbaɪəst/",
+      "pos": "aggettivo",
+      "it": "di parte",
+      "examples": [
+        {
+          "en": "The article is biased.",
+          "it": "L'articolo è di parte."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.open-minded",
+      "level": "B2",
+      "en": "open-minded",
+      "ipa": "/ˌoʊpən ˈmaɪndəd/",
+      "pos": "aggettivo",
+      "it": "di mente aperta",
+      "examples": [
+        {
+          "en": "Try to be open-minded.",
+          "it": "Cerca di avere una mente aperta."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.narrow-minded",
+      "level": "B2",
+      "en": "narrow-minded",
+      "ipa": "/ˌnæroʊ ˈmaɪndəd/",
+      "pos": "aggettivo",
+      "it": "di mente chiusa",
+      "examples": [
+        {
+          "en": "That's a narrow-minded view.",
+          "it": "È una visione ristretta."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.controversial",
+      "level": "B2",
+      "en": "controversial",
+      "ipa": "/ˌkɑntrəˈvɜrʃəl/",
+      "pos": "aggettivo",
+      "it": "controverso",
+      "examples": [
+        {
+          "en": "It's a controversial topic.",
+          "it": "È un argomento controverso."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.compelling",
+      "level": "B2",
+      "en": "compelling",
+      "ipa": "/kəmˈpɛlɪŋ/",
+      "pos": "aggettivo",
+      "it": "convincente, avvincente",
+      "examples": [
+        {
+          "en": "She made a compelling case.",
+          "it": "Ha presentato argomenti convincenti."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.misleading",
+      "level": "B2",
+      "en": "misleading",
+      "ipa": "/mɪsˈlidɪŋ/",
+      "pos": "aggettivo",
+      "it": "fuorviante",
+      "examples": [
+        {
+          "en": "The title is misleading.",
+          "it": "Il titolo è fuorviante."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.empathy",
+      "level": "B2",
+      "en": "empathy",
+      "ipa": "/ˈɛmpəθi/",
+      "pos": "sostantivo",
+      "it": "empatia",
+      "examples": [
+        {
+          "en": "Good doctors show empathy.",
+          "it": "I bravi medici mostrano empatia."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.resentment",
+      "level": "B2",
+      "en": "resentment",
+      "ipa": "/rɪˈzɛntmənt/",
+      "pos": "sostantivo",
+      "it": "risentimento",
+      "examples": [
+        {
+          "en": "There's a lot of resentment between them.",
+          "it": "Tra loro c'è molto risentimento."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.grief",
+      "level": "B2",
+      "en": "grief",
+      "ipa": "/grif/",
+      "pos": "sostantivo",
+      "it": "dolore per un lutto",
+      "examples": [
+        {
+          "en": "Grief takes time.",
+          "it": "Il dolore del lutto richiede tempo."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.relief",
+      "level": "B2",
+      "en": "relief",
+      "ipa": "/rɪˈlif/",
+      "pos": "sostantivo",
+      "it": "sollievo",
+      "examples": [
+        {
+          "en": "It was a huge relief.",
+          "it": "È stato un enorme sollievo."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.attitude",
+      "level": "B2",
+      "en": "attitude",
+      "ipa": "/ˈætəˌtud/",
+      "pos": "sostantivo",
+      "it": "atteggiamento",
+      "examples": [
+        {
+          "en": "I like your positive attitude.",
+          "it": "Mi piace il tuo atteggiamento positivo."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.belief",
+      "level": "B2",
+      "en": "belief",
+      "ipa": "/bɪˈlif/",
+      "pos": "sostantivo",
+      "it": "convinzione, credenza",
+      "examples": [
+        {
+          "en": "It's a common belief.",
+          "it": "È una convinzione diffusa."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.concern",
+      "level": "B2",
+      "en": "concern",
+      "ipa": "/kənˈsɜrn/",
+      "pos": "sostantivo",
+      "it": "preoccupazione (seria)",
+      "examples": [
+        {
+          "en": "There's growing concern about prices.",
+          "it": "Cresce la preoccupazione per i prezzi."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.drawback",
+      "level": "B2",
+      "en": "drawback",
+      "ipa": "/ˈdrɔˌbæk/",
+      "pos": "sostantivo",
+      "it": "inconveniente",
+      "examples": [
+        {
+          "en": "The only drawback is the cost.",
+          "it": "L'unico inconveniente è il costo."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.claim",
+      "level": "B2",
+      "en": "claim",
+      "ipa": "/kleɪm/",
+      "pos": "verbo",
+      "it": "sostenere (senza prove certe)",
+      "examples": [
+        {
+          "en": "He claims he saw it.",
+          "it": "Sostiene di averlo visto."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.acknowledge",
+      "level": "B2",
+      "en": "acknowledge",
+      "ipa": "/ɪkˈnɑlɪdʒ/",
+      "pos": "verbo",
+      "it": "riconoscere, ammettere",
+      "examples": [
+        {
+          "en": "We acknowledge the problem.",
+          "it": "Riconosciamo il problema."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.assume",
+      "level": "B2",
+      "en": "assume",
+      "ipa": "/əˈsum/",
+      "pos": "verbo",
+      "it": "presumere",
+      "examples": [
+        {
+          "en": "I assumed you knew.",
+          "it": "Davo per scontato che lo sapessi."
+        }
+      ],
+      "notes": "«Assumere» una persona è hire."
+    },
+    {
+      "id": "en.emotions.appreciate",
+      "level": "B2",
+      "en": "appreciate",
+      "ipa": "/əˈpriʃiˌeɪt/",
+      "pos": "verbo",
+      "it": "apprezzare",
+      "examples": [
+        {
+          "en": "I'd appreciate your feedback.",
+          "it": "Apprezzerei un tuo parere."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.resent",
+      "level": "B2",
+      "en": "resent",
+      "ipa": "/rɪˈzɛnt/",
+      "pos": "verbo",
+      "it": "provare risentimento per",
+      "examples": [
+        {
+          "en": "I resent being treated like that.",
+          "it": "Mi offende essere trattato così."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.dread",
+      "level": "B2",
+      "en": "dread",
+      "ipa": "/drɛd/",
+      "pos": "verbo",
+      "it": "temere (qualcosa che arriva)",
+      "examples": [
+        {
+          "en": "I dread Monday mornings.",
+          "it": "Il lunedì mattina mi angoscia."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.cope-with",
+      "level": "B2",
+      "en": "cope with",
+      "ipa": "/ˈkoʊp wɪθ/",
+      "pos": "verbo",
+      "it": "far fronte a",
+      "examples": [
+        {
+          "en": "He can't cope with the pressure.",
+          "it": "Non regge la pressione."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.calm-down",
+      "level": "B2",
+      "en": "calm down",
+      "ipa": "/ˌkɑm ˈdaʊn/",
+      "pos": "verbo",
+      "it": "calmarsi",
+      "examples": [
+        {
+          "en": "Calm down and tell me.",
+          "it": "Calmati e raccontami."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.cheer-up",
+      "level": "B2",
+      "en": "cheer up",
+      "ipa": "/ˌtʃɪr ˈʌp/",
+      "pos": "verbo",
+      "it": "tirarsi su di morale; tirare su di morale (qualcuno)",
+      "examples": [
+        {
+          "en": "Cheer up, it's not so bad.",
+          "it": "Su col morale, non è così grave."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.from-my-perspective",
+      "level": "B2",
+      "en": "from my perspective",
+      "ipa": "/frəm ˌmaɪ pərˈspɛktɪv/",
+      "pos": "espressione",
+      "it": "dal mio punto di vista",
+      "examples": [
+        {
+          "en": "From my perspective, it's a mistake.",
+          "it": "Dal mio punto di vista è un errore."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.i-couldnt-agree-more",
+      "level": "B2",
+      "en": "I couldn't agree more",
+      "ipa": "/aɪ ˌkʊdənt əˌgri ˈmɔr/",
+      "pos": "espressione",
+      "it": "sono assolutamente d'accordo",
+      "examples": [
+        {
+          "en": "I couldn't agree more with you.",
+          "it": "Sono d'accordissimo con te."
+        }
+      ],
+      "notes": "La negazione qui rafforza l'accordo."
+    },
+    {
+      "id": "en.emotions.thats-a-good-point",
+      "level": "B2",
+      "en": "that's a good point",
+      "ipa": "/ˌðæts ə ˌgʊd ˈpɔɪnt/",
+      "pos": "espressione",
+      "it": "è un'osservazione giusta",
+      "examples": [
+        {
+          "en": "That's a good point, I hadn't thought of it.",
+          "it": "Osservazione giusta, non ci avevo pensato."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.i-take-your-point",
+      "level": "B2",
+      "en": "I take your point",
+      "ipa": "/aɪ ˌteɪk jər ˈpɔɪnt/",
+      "pos": "espressione",
+      "it": "capisco la tua obiezione",
+      "examples": [
+        {
+          "en": "I take your point, but I still disagree.",
+          "it": "Capisco la tua obiezione, ma resto contrario."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.on-the-other-hand",
+      "level": "B2",
+      "en": "on the other hand",
+      "ipa": "/ɑn ði ˌʌðər ˈhænd/",
+      "pos": "espressione",
+      "it": "d'altra parte",
+      "examples": [
+        {
+          "en": "On the other hand, it's cheaper.",
+          "it": "D'altra parte costa meno."
+        }
+      ]
+    },
+    {
+      "id": "en.emotions.its-up-to-you",
+      "level": "B2",
+      "en": "it's up to you",
+      "ipa": "/ɪts ˌʌp tə ˈju/",
+      "pos": "espressione",
+      "it": "decidi tu",
+      "examples": [
+        {
+          "en": "Pizza or sushi? It's up to you.",
+          "it": "Pizza o sushi? Decidi tu."
+        }
+      ]
+    }
+  ]
+}

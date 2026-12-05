@@ -1,0 +1,195 @@
+{
+  "id": "en.b1.must-have-to",
+  "level": "B1",
+  "title": "Must, have to, don't have to, mustn't",
+  "rule": "*Must* e *have to* esprimono un obbligo. *Have to* è il più usato, soprattutto in americano, per regole e obblighi che vengono dall'esterno: *I have to wear a uniform at work.* *Must* si usa per obblighi sentiti da chi parla, consigli forti e regolamenti scritti: *I must call my mother. Passengers must show their tickets.*\n\n*Must* non ha passato né futuro: al loro posto si usa *have to*. *I had to work late yesterday. You'll have to wait.*\n\nAttenzione alle negative, che hanno significati diversi: *mustn't* = è vietato (*You mustn't smoke here*); *don't have to* = non è necessario (*You don't have to come if you're busy*).",
+  "table": {
+    "headers": [
+      "Forma",
+      "Significato",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "have to",
+        "è necessario (regola, obbligo esterno)",
+        "I have to get up at six."
+      ],
+      [
+        "must",
+        "è necessario (per chi parla, regolamenti)",
+        "You must see this movie!"
+      ],
+      [
+        "don't have to",
+        "non è necessario",
+        "You don't have to pay. It's free."
+      ],
+      [
+        "mustn't",
+        "è vietato",
+        "You mustn't park here."
+      ],
+      [
+        "had to / will have to",
+        "passato / futuro",
+        "I had to wait for an hour."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I have to finish this report by Friday.",
+      "it": "Devo finire questo rapporto entro venerdì."
+    },
+    {
+      "en": "You don't have to bring anything.",
+      "it": "Non devi portare niente."
+    },
+    {
+      "en": "You mustn't touch that. It's dangerous.",
+      "it": "Non devi toccarlo, è pericoloso."
+    },
+    {
+      "en": "We had to take a taxi because there were no buses.",
+      "it": "Abbiamo dovuto prendere un taxi perché non c'erano autobus."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I must to go.",
+      "right": "I must go.",
+      "why": "Dopo must il verbo va senza to."
+    },
+    {
+      "wrong": "Yesterday I must work late.",
+      "right": "Yesterday I had to work late.",
+      "why": "Must non ha passato: si usa had to."
+    },
+    {
+      "wrong": "You mustn't come if you're tired.",
+      "right": "You don't have to come if you're tired.",
+      "why": "Mustn't significa «è vietato»; per «non è necessario» si usa don't have to."
+    },
+    {
+      "wrong": "She have to leave.",
+      "right": "She has to leave.",
+      "why": "Con he, she, it si usa has to."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b1.must-have-to.ex01",
+      "type": "fill",
+      "prompt": "She ___ wear glasses to read. (have to)",
+      "answers": [
+        "has to"
+      ]
+    },
+    {
+      "id": "en.b1.must-have-to.ex02",
+      "type": "fill",
+      "prompt": "It's Sunday, so I ___ get up early. (non è necessario)",
+      "answers": [
+        "don't have to"
+      ]
+    },
+    {
+      "id": "en.b1.must-have-to.ex03",
+      "type": "fill",
+      "prompt": "You ___ use your phone during the exam. (è vietato)",
+      "answers": [
+        "mustn't",
+        "can't",
+        "cannot"
+      ]
+    },
+    {
+      "id": "en.b1.must-have-to.ex04",
+      "type": "choice",
+      "prompt": "Last year I ___ move to another city for work.",
+      "options": [
+        "had to",
+        "must",
+        "have to"
+      ],
+      "answer": "had to"
+    },
+    {
+      "id": "en.b1.must-have-to.ex05",
+      "type": "choice",
+      "prompt": "___ you have to work tomorrow?",
+      "options": [
+        "Do",
+        "Must",
+        "Are"
+      ],
+      "answer": "Do"
+    },
+    {
+      "id": "en.b1.must-have-to.ex06",
+      "type": "choice",
+      "prompt": "Quale frase significa «non è necessario»?",
+      "options": [
+        "You don't have to call me.",
+        "You mustn't call me."
+      ],
+      "answer": "You don't have to call me."
+    },
+    {
+      "id": "en.b1.must-have-to.ex07",
+      "type": "transform",
+      "prompt": "Volgi al passato: I have to study for the exam.",
+      "answers": [
+        "I had to study for the exam."
+      ]
+    },
+    {
+      "id": "en.b1.must-have-to.ex08",
+      "type": "fix",
+      "prompt": "He must to finish by six.",
+      "answers": [
+        "He must finish by six."
+      ]
+    },
+    {
+      "id": "en.b1.must-have-to.ex09",
+      "type": "fix",
+      "prompt": "We must wait two hours yesterday.",
+      "answers": [
+        "We had to wait two hours yesterday.",
+        "We had to wait for two hours yesterday."
+      ]
+    },
+    {
+      "id": "en.b1.must-have-to.ex10",
+      "type": "order",
+      "prompt": "Devo andare adesso.",
+      "answers": [
+        "I have to go now."
+      ]
+    },
+    {
+      "id": "en.b1.must-have-to.ex11",
+      "type": "translate",
+      "prompt": "Non devi pagare, è gratis.",
+      "answers": [
+        "You don't have to pay. It's free.",
+        "You don't have to pay. It is free."
+      ]
+    },
+    {
+      "id": "en.b1.must-have-to.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Al museo un bambino sta per toccare un quadro. Gli dici che è vietato.",
+      "options": [
+        "You mustn't touch the paintings.",
+        "You don't have to touch the paintings.",
+        "You mustn't to touch the paintings.",
+        "You haven't to touch the paintings."
+      ],
+      "answer": "You mustn't touch the paintings."
+    }
+  ]
+}

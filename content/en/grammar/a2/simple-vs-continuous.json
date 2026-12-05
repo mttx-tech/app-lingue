@@ -1,0 +1,192 @@
+{
+  "id": "en.a2.simple-vs-continuous",
+  "level": "A2",
+  "title": "Present simple o continuous?",
+  "rule": "Il *present simple* descrive abitudini e situazioni stabili (*I work in a bank*); il *present continuous* azioni in corso o temporanee (*I'm working from home this week*).\n\nAlcuni verbi, detti «di stato», di norma non si usano al *continuous* perché descrivono stati e non azioni: *like*, *love*, *hate*, *want*, *need*, *know*, *understand*, *believe*, *remember*, *belong*, *seem*. Si dice *I know*, non *I'm knowing*; *I want a coffee*, non *I'm wanting a coffee*.\n\nAlcuni verbi cambiano significato: *I have a car* (possesso, *simple*) ma *I'm having lunch* (azione, *continuous*); *I think it's good* (opinione) ma *I'm thinking about it* («ci sto pensando»).",
+  "table": {
+    "headers": [
+      "Uso",
+      "Present simple",
+      "Present continuous"
+    ],
+    "rows": [
+      [
+        "abitudine o azione in corso",
+        "I go to the gym on Mondays.",
+        "I'm going to the gym now."
+      ],
+      [
+        "situazione stabile o temporanea",
+        "She lives in Milan.",
+        "She's living with friends this month."
+      ],
+      [
+        "verbi di stato",
+        "I know, I like, I want",
+        "(di norma non si usano)"
+      ],
+      [
+        "have",
+        "I have a dog. (possesso)",
+        "I'm having a shower. (azione)"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I usually drive, but today I'm taking the train.",
+      "it": "Di solito guido, ma oggi prendo il treno."
+    },
+    {
+      "en": "Do you understand the question?",
+      "it": "Capisci la domanda?"
+    },
+    {
+      "en": "She's having breakfast at the moment.",
+      "it": "In questo momento sta facendo colazione."
+    },
+    {
+      "en": "This bag belongs to my sister.",
+      "it": "Questa borsa è di mia sorella."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I'm knowing the answer.",
+      "right": "I know the answer.",
+      "why": "Know è un verbo di stato: non si usa al continuous."
+    },
+    {
+      "wrong": "Every day I'm going to work by car.",
+      "right": "Every day I go to work by car.",
+      "why": "Per le abitudini (every day) si usa il present simple."
+    },
+    {
+      "wrong": "Listen! Somebody sings.",
+      "right": "Listen! Somebody is singing.",
+      "why": "Per un'azione in corso adesso si usa il continuous."
+    },
+    {
+      "wrong": "I'm wanting a glass of water.",
+      "right": "I want a glass of water.",
+      "why": "Want è un verbo di stato."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a2.simple-vs-continuous.ex01",
+      "type": "choice",
+      "prompt": "Quale frase è corretta?",
+      "options": [
+        "I need some help.",
+        "I'm needing some help."
+      ],
+      "answer": "I need some help."
+    },
+    {
+      "id": "en.a2.simple-vs-continuous.ex02",
+      "type": "choice",
+      "prompt": "My father ___ in a bank. (è il suo lavoro)",
+      "options": [
+        "works",
+        "is working"
+      ],
+      "answer": "works"
+    },
+    {
+      "id": "en.a2.simple-vs-continuous.ex03",
+      "type": "choice",
+      "prompt": "Shh! I ___ to the radio.",
+      "options": [
+        "am listening",
+        "listen"
+      ],
+      "answer": "am listening"
+    },
+    {
+      "id": "en.a2.simple-vs-continuous.ex04",
+      "type": "fill",
+      "prompt": "Water ___ (boil) at 100 degrees Celsius.",
+      "answers": [
+        "boils"
+      ]
+    },
+    {
+      "id": "en.a2.simple-vs-continuous.ex05",
+      "type": "fill",
+      "prompt": "Where is Tom? He ___ (have) a shower.",
+      "answers": [
+        "is having",
+        "'s having"
+      ]
+    },
+    {
+      "id": "en.a2.simple-vs-continuous.ex06",
+      "type": "fill",
+      "prompt": "I ___ (not / understand) this word.",
+      "answers": [
+        "don't understand"
+      ]
+    },
+    {
+      "id": "en.a2.simple-vs-continuous.ex07",
+      "type": "fix",
+      "prompt": "I'm liking this song.",
+      "answers": [
+        "I like this song."
+      ]
+    },
+    {
+      "id": "en.a2.simple-vs-continuous.ex08",
+      "type": "fix",
+      "prompt": "Look! It snows.",
+      "answers": [
+        "Look! It's snowing.",
+        "Look! It is snowing."
+      ]
+    },
+    {
+      "id": "en.a2.simple-vs-continuous.ex09",
+      "type": "transform",
+      "prompt": "Riscrivi con «this week»: I work in the office.",
+      "answers": [
+        "I'm working in the office this week.",
+        "This week I'm working in the office."
+      ]
+    },
+    {
+      "id": "en.a2.simple-vs-continuous.ex10",
+      "type": "order",
+      "prompt": "Di solito vado al lavoro a piedi.",
+      "answers": [
+        "I usually walk to work.",
+        "Usually I walk to work."
+      ]
+    },
+    {
+      "id": "en.a2.simple-vs-continuous.ex11",
+      "type": "translate",
+      "prompt": "Cosa ne pensi?",
+      "answers": [
+        "What do you think?",
+        "What do you think about it?",
+        "What do you think of it?",
+        "What do you think about that?",
+        "What do you think of that?"
+      ]
+    },
+    {
+      "id": "en.a2.simple-vs-continuous.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega ti chiama mentre sei in riunione. Gli dici che ora non puoi parlare.",
+      "options": [
+        "Sorry, I'm in a meeting right now.",
+        "Sorry, I meet right now.",
+        "Sorry, I'm meeting now always.",
+        "Sorry, I being in a meeting."
+      ],
+      "answer": "Sorry, I'm in a meeting right now."
+    }
+  ]
+}

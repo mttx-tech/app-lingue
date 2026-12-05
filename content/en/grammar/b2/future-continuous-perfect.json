@@ -1,0 +1,189 @@
+{
+  "id": "en.b2.future-continuous-perfect",
+  "level": "B2",
+  "title": "Future continuous e future perfect",
+  "rule": "Il *future continuous* (*will be* + *-ing*) descrive un'azione in corso in un momento futuro: *This time tomorrow I'll be flying to New York* («domani a quest'ora sarò in volo per New York»). Si usa anche per chiedere con gentilezza dei programmi altrui: *Will you be using the car tonight?*\n\nIl *future perfect* (*will have* + participio) descrive un'azione che sarà conclusa prima di un certo momento futuro: *By 2030, I will have finished my degree* («entro il 2030 avrò finito la laurea»). Va spesso con *by* («entro») e *by the time* («quando, per il momento in cui»).\n\nIl *future perfect continuous* (*will have been* + *-ing*) indica la durata fino a un momento futuro: *In June I'll have been working here for ten years*. Ricorda: dopo *when*, *by the time* e *if* si usa il presente: *By the time you arrive, I'll have cooked dinner*.",
+  "table": {
+    "headers": [
+      "Forma",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "future continuous",
+        "will be + -ing",
+        "At eight I'll be having dinner."
+      ],
+      [
+        "future perfect",
+        "will have + participio",
+        "I'll have finished by Friday."
+      ],
+      [
+        "future perfect continuous",
+        "will have been + -ing",
+        "By May I'll have been living here for a year."
+      ],
+      [
+        "domanda gentile",
+        "Will you be + -ing?",
+        "Will you be needing anything else?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "Don't call at nine. I'll be watching the game.",
+      "it": "Non chiamare alle nove, starò guardando la partita."
+    },
+    {
+      "en": "By the end of the year, we'll have saved enough money.",
+      "it": "Entro la fine dell'anno avremo risparmiato abbastanza soldi."
+    },
+    {
+      "en": "Will you be coming to the meeting?",
+      "it": "Verrai alla riunione?"
+    },
+    {
+      "en": "By the time you get here, the movie will have started.",
+      "it": "Quando arriverai, il film sarà già cominciato."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "By next year I will finish college.",
+      "right": "By next year I will have finished college.",
+      "why": "Con by + momento futuro si usa il future perfect."
+    },
+    {
+      "wrong": "This time tomorrow I will lie on the beach.",
+      "right": "This time tomorrow I will be lying on the beach.",
+      "why": "Per un'azione in corso in un momento futuro serve il future continuous."
+    },
+    {
+      "wrong": "By the time you will arrive, we'll have eaten.",
+      "right": "By the time you arrive, we'll have eaten.",
+      "why": "Dopo by the time si usa il presente."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b2.future-continuous-perfect.ex01",
+      "type": "fill",
+      "prompt": "This time next week I ___ (travel) around Japan.",
+      "answers": [
+        "will be traveling",
+        "will be travelling"
+      ]
+    },
+    {
+      "id": "en.b2.future-continuous-perfect.ex02",
+      "type": "fill",
+      "prompt": "By six tonight I ___ (finish) this report.",
+      "answers": [
+        "will have finished"
+      ]
+    },
+    {
+      "id": "en.b2.future-continuous-perfect.ex03",
+      "type": "fill",
+      "prompt": "By June, she ___ (work) here for five years. (durata)",
+      "answers": [
+        "will have been working",
+        "will have worked"
+      ]
+    },
+    {
+      "id": "en.b2.future-continuous-perfect.ex04",
+      "type": "choice",
+      "prompt": "Don't call me at eight. I ___ dinner.",
+      "options": [
+        "will be having",
+        "will have had",
+        "am have"
+      ],
+      "answer": "will be having"
+    },
+    {
+      "id": "en.b2.future-continuous-perfect.ex05",
+      "type": "choice",
+      "prompt": "By the time we get there, the store ___.",
+      "options": [
+        "will have closed",
+        "will closed",
+        "is closing"
+      ],
+      "answer": "will have closed"
+    },
+    {
+      "id": "en.b2.future-continuous-perfect.ex06",
+      "type": "choice",
+      "prompt": "___ you be using the printer this afternoon?",
+      "options": [
+        "Will",
+        "Are",
+        "Do"
+      ],
+      "answer": "Will"
+    },
+    {
+      "id": "en.b2.future-continuous-perfect.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con il future perfect e «by Friday»: I will finish the project.",
+      "answers": [
+        "I will have finished the project by Friday.",
+        "By Friday I will have finished the project."
+      ]
+    },
+    {
+      "id": "en.b2.future-continuous-perfect.ex08",
+      "type": "fix",
+      "prompt": "By next month they will build the new bridge.",
+      "answers": [
+        "By next month they will have built the new bridge."
+      ]
+    },
+    {
+      "id": "en.b2.future-continuous-perfect.ex09",
+      "type": "fix",
+      "prompt": "When you will arrive, I will have left.",
+      "answers": [
+        "When you arrive, I will have left."
+      ]
+    },
+    {
+      "id": "en.b2.future-continuous-perfect.ex10",
+      "type": "order",
+      "prompt": "Domani a quest'ora starò dormendo.",
+      "answers": [
+        "This time tomorrow I will be sleeping.",
+        "I will be sleeping this time tomorrow."
+      ]
+    },
+    {
+      "id": "en.b2.future-continuous-perfect.ex11",
+      "type": "translate",
+      "prompt": "Entro le dieci avrò finito.",
+      "answers": [
+        "I'll have finished by ten.",
+        "By ten I will have finished.",
+        "I'll have finished by 10.",
+        "By 10 I will have finished."
+      ]
+    },
+    {
+      "id": "en.b2.future-continuous-perfect.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega vuole chiamarti domani alle 15. Gli dici che a quell'ora starai guidando verso Milano.",
+      "options": [
+        "Sorry, I'll be driving to Milan at that time.",
+        "Sorry, I'll have driven to Milan at that time.",
+        "Sorry, I will driving to Milan at that time.",
+        "Sorry, I will be drive to Milan at that time."
+      ],
+      "answer": "Sorry, I'll be driving to Milan at that time."
+    }
+  ]
+}

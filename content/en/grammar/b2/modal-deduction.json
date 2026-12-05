@@ -1,0 +1,179 @@
+{
+  "id": "en.b2.modal-deduction",
+  "level": "B2",
+  "title": "Deduzioni: must, can’t, might",
+  "rule": "I modali servono anche per fare deduzioni, cioè dire quanto siamo sicuri di qualcosa. *Must* = sono quasi sicuro di sì (*She must be tired*: ha lavorato dodici ore). *Can't* = sono quasi sicuro di no (*That can't be Tom*: è a Londra). *Might*, *may* e *could* = forse.\n\nPer le deduzioni sul passato si usa modale + *have* + participio: *He must have forgotten* («deve essersi dimenticato»), *She can't have seen us* («non può averci visto»), *They might have missed the train* («forse hanno perso il treno»).\n\nAttenzione: nelle deduzioni il contrario di *must* non è *mustn't* ma *can't* (o *couldn't*). E qui *must* non indica un obbligo: *You must be hungry* significa «avrai fame». Per un'azione in corso si usa modale + *be* + *-ing*: *They must be sleeping*.",
+  "table": {
+    "headers": [
+      "Certezza",
+      "Presente",
+      "Passato"
+    ],
+    "rows": [
+      [
+        "quasi sicuro di sì",
+        "must + base: He must be home.",
+        "must have + participio: He must have left."
+      ],
+      [
+        "possibile",
+        "might / may / could + base",
+        "might / may / could have + participio"
+      ],
+      [
+        "quasi sicuro di no",
+        "can't + base: It can't be true.",
+        "can't / couldn't have + participio: She can't have known."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "You must be Anna's brother. You look just like her.",
+      "it": "Tu devi essere il fratello di Anna. Le somigli tantissimo."
+    },
+    {
+      "en": "He can't be serious!",
+      "it": "Non può dire sul serio!"
+    },
+    {
+      "en": "I can't find my keys. I must have left them at work.",
+      "it": "Non trovo le chiavi. Devo averle lasciate al lavoro."
+    },
+    {
+      "en": "She might have taken the wrong bus.",
+      "it": "Forse ha preso l'autobus sbagliato."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "He mustn't be at home. The lights are off.",
+      "right": "He can't be at home. The lights are off.",
+      "why": "Per una deduzione negativa si usa can't, non mustn't."
+    },
+    {
+      "wrong": "She must forget the meeting yesterday.",
+      "right": "She must have forgotten the meeting yesterday.",
+      "why": "Per il passato serve must have + participio."
+    },
+    {
+      "wrong": "They might have went home.",
+      "right": "They might have gone home.",
+      "why": "Dopo have serve il participio: gone."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b2.modal-deduction.ex01",
+      "type": "fill",
+      "prompt": "He's been running for an hour. He ___ be exhausted.",
+      "answers": [
+        "must"
+      ]
+    },
+    {
+      "id": "en.b2.modal-deduction.ex02",
+      "type": "fill",
+      "prompt": "That ___ be Maria. She's in Australia this week.",
+      "answers": [
+        "can't"
+      ]
+    },
+    {
+      "id": "en.b2.modal-deduction.ex03",
+      "type": "fill",
+      "prompt": "The streets are wet. It ___ have rained last night.",
+      "answers": [
+        "must"
+      ]
+    },
+    {
+      "id": "en.b2.modal-deduction.ex04",
+      "type": "choice",
+      "prompt": "I'm not sure where Tom is. He ___ be at the gym.",
+      "options": [
+        "might",
+        "must",
+        "can't"
+      ],
+      "answer": "might"
+    },
+    {
+      "id": "en.b2.modal-deduction.ex05",
+      "type": "choice",
+      "prompt": "I'm sure she didn't hear the phone. She ___ have heard it.",
+      "options": [
+        "can't",
+        "mustn't",
+        "must"
+      ],
+      "answer": "can't"
+    },
+    {
+      "id": "en.b2.modal-deduction.ex06",
+      "type": "choice",
+      "prompt": "The ground is wet, so it ___ rained.",
+      "options": [
+        "must have",
+        "must",
+        "can have"
+      ],
+      "answer": "must have"
+    },
+    {
+      "id": "en.b2.modal-deduction.ex07",
+      "type": "transform",
+      "prompt": "Esprimi la deduzione con «must»: I'm sure he missed the bus.",
+      "answers": [
+        "He must have missed the bus."
+      ]
+    },
+    {
+      "id": "en.b2.modal-deduction.ex08",
+      "type": "transform",
+      "prompt": "Esprimi la deduzione con «can't»: I'm sure she isn't at home.",
+      "answers": [
+        "She can't be at home.",
+        "She can't be home."
+      ]
+    },
+    {
+      "id": "en.b2.modal-deduction.ex09",
+      "type": "fix",
+      "prompt": "You mustn't be serious! That's crazy.",
+      "answers": [
+        "You can't be serious! That's crazy."
+      ]
+    },
+    {
+      "id": "en.b2.modal-deduction.ex10",
+      "type": "fix",
+      "prompt": "He must have forget his phone.",
+      "answers": [
+        "He must have forgotten his phone."
+      ]
+    },
+    {
+      "id": "en.b2.modal-deduction.ex11",
+      "type": "translate",
+      "prompt": "Devono essere già partiti.",
+      "answers": [
+        "They must have left already.",
+        "They must have already left."
+      ]
+    },
+    {
+      "id": "en.b2.modal-deduction.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico ha appena finito una maratona. Gli dici che deve essere stanchissimo.",
+      "options": [
+        "You must be exhausted!",
+        "You must to be exhausted!",
+        "You can be exhausted!",
+        "You must being exhausted!"
+      ],
+      "answer": "You must be exhausted!"
+    }
+  ]
+}

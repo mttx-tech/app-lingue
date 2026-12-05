@@ -1,0 +1,194 @@
+{
+  "id": "en.b1.second-conditional",
+  "level": "B1",
+  "title": "Secondo condizionale",
+  "rule": "Il secondo condizionale (*If + past simple, would + base*) descrive situazioni immaginarie o poco probabili nel presente o nel futuro: *If I had more time, I would learn the piano* («se avessi più tempo, imparerei il pianoforte»).\n\nIl *past simple* qui non indica il passato ma l'irrealtà. Con *to be* si usa spesso *were* per tutte le persone, soprattutto per dare consigli: *If I were you, I would talk to her* («se fossi in te...»). Nel parlato si sente anche *If I was*.\n\n*Would* si contrae in *'d*: *I'd*, *you'd*, *she'd*. Negativa: *wouldn't*. Al posto di *would* si possono usare *could* («potrei») o *might* («forse»): *If we won the lottery, we could stop working.* Confronta: *If I win* (primo condizionale, possibile) e *If I won* (secondo, improbabile).",
+  "table": {
+    "headers": [
+      "Tipo",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "secondo",
+        "If + past simple, would + base",
+        "If I lived by the sea, I'd swim every day."
+      ],
+      [
+        "consiglio",
+        "If I were you, I'd + base",
+        "If I were you, I'd accept."
+      ],
+      [
+        "con could",
+        "If + past, could + base",
+        "If I had a car, I could drive you."
+      ],
+      [
+        "domanda",
+        "What would you do if...?",
+        "What would you do if you lost your job?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "If I had a lot of money, I would travel around the world.",
+      "it": "Se avessi tanti soldi, viaggerei per il mondo."
+    },
+    {
+      "en": "If I were you, I wouldn't buy that car.",
+      "it": "Se fossi in te, non comprerei quella macchina."
+    },
+    {
+      "en": "What would you do if you saw a ghost?",
+      "it": "Cosa faresti se vedessi un fantasma?"
+    },
+    {
+      "en": "She'd be happier if she didn't work so much.",
+      "it": "Sarebbe più felice se non lavorasse così tanto."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "If I would have money, I would buy a house.",
+      "right": "If I had money, I would buy a house.",
+      "why": "Dopo if non si usa would: serve il past simple."
+    },
+    {
+      "wrong": "If I am you, I would go.",
+      "right": "If I were you, I would go.",
+      "why": "Per i consigli si dice If I were you."
+    },
+    {
+      "wrong": "If I had time, I will help you.",
+      "right": "If I had time, I would help you.",
+      "why": "Nella seconda parte serve would."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b1.second-conditional.ex01",
+      "type": "fill",
+      "prompt": "If I ___ (know) the answer, I would tell you.",
+      "answers": [
+        "knew"
+      ]
+    },
+    {
+      "id": "en.b1.second-conditional.ex02",
+      "type": "fill",
+      "prompt": "If she had more money, she ___ (buy) a bigger house.",
+      "answers": [
+        "would buy",
+        "'d buy"
+      ]
+    },
+    {
+      "id": "en.b1.second-conditional.ex03",
+      "type": "fill",
+      "prompt": "If I ___ (be) you, I would apologize.",
+      "answers": [
+        "were",
+        "was"
+      ]
+    },
+    {
+      "id": "en.b1.second-conditional.ex04",
+      "type": "choice",
+      "prompt": "What ___ you do if you won a million dollars?",
+      "options": [
+        "would",
+        "will",
+        "did"
+      ],
+      "answer": "would"
+    },
+    {
+      "id": "en.b1.second-conditional.ex05",
+      "type": "choice",
+      "prompt": "If we ___ a car, we could go to the mountains.",
+      "options": [
+        "had",
+        "have",
+        "would have"
+      ],
+      "answer": "had"
+    },
+    {
+      "id": "en.b1.second-conditional.ex06",
+      "type": "choice",
+      "prompt": "Quale frase descrive una situazione immaginaria?",
+      "options": [
+        "If I lived in Paris, I would speak French.",
+        "If I live in Paris, I will speak French."
+      ],
+      "answer": "If I lived in Paris, I would speak French."
+    },
+    {
+      "id": "en.b1.second-conditional.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi come situazione immaginaria: If I have time, I will call him.",
+      "answers": [
+        "If I had time, I would call him.",
+        "If I had time, I'd call him."
+      ]
+    },
+    {
+      "id": "en.b1.second-conditional.ex08",
+      "type": "fix",
+      "prompt": "If I would be rich, I would stop working.",
+      "answers": [
+        "If I were rich, I would stop working.",
+        "If I was rich, I would stop working.",
+        "If I were rich, I'd stop working.",
+        "If I was rich, I'd stop working."
+      ]
+    },
+    {
+      "id": "en.b1.second-conditional.ex09",
+      "type": "fix",
+      "prompt": "If you asked him, he will help you.",
+      "answers": [
+        "If you asked him, he would help you.",
+        "If you asked him, he'd help you.",
+        "If you ask him, he will help you."
+      ]
+    },
+    {
+      "id": "en.b1.second-conditional.ex10",
+      "type": "order",
+      "prompt": "Cosa faresti se fossi in me?",
+      "answers": [
+        "What would you do if you were me?"
+      ]
+    },
+    {
+      "id": "en.b1.second-conditional.ex11",
+      "type": "translate",
+      "prompt": "Se fossi in te, accetterei.",
+      "answers": [
+        "If I were you, I'd accept.",
+        "If I were you, I would accept.",
+        "If I was you, I'd accept.",
+        "If I was you, I would accept.",
+        "If I were you, I'd accept it.",
+        "If I were you, I would accept it."
+      ]
+    },
+    {
+      "id": "en.b1.second-conditional.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico non sa se cambiare lavoro. Gli consigli di farlo.",
+      "options": [
+        "If I were you, I'd change jobs.",
+        "If I am you, I'll change jobs.",
+        "If I would be you, I'd change jobs.",
+        "If I were you, I change jobs."
+      ],
+      "answer": "If I were you, I'd change jobs."
+    }
+  ]
+}

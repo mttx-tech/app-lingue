@@ -1,0 +1,208 @@
+{
+  "id": "en.b2.linking-words",
+  "level": "B2",
+  "title": "Connettivi: although, despite, however",
+  "rule": "Per collegare idee in contrasto: *although* ed *even though* (più forte) introducono una frase con soggetto e verbo: *Although it was raining, we went out*. *Despite* e *in spite of* vogliono invece un nome o un verbo in *-ing*: *Despite the rain, we went out*. *Despite feeling tired, she kept working*. Si può anche dire *despite the fact that* + frase.\n\n*However* («tuttavia») e *nevertheless* (più formale) collegano due frasi separate; stanno di solito all'inizio, seguiti da una virgola: *The hotel was expensive. However, it was worth it*. *But* collega invece due parti della stessa frase.\n\nPer causa ed effetto: *because* + frase, *because of* + nome (*We stayed home because of the storm*); *so* per la conseguenza; *therefore* e *as a result* nei testi formali. Per lo scopo: *so that* + frase, *in order to* + verbo.",
+  "table": {
+    "headers": [
+      "Connettivo",
+      "Seguito da",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "although / even though",
+        "soggetto + verbo",
+        "Although he's rich, he isn't happy."
+      ],
+      [
+        "despite / in spite of",
+        "nome o -ing",
+        "Despite the traffic, we arrived on time."
+      ],
+      [
+        "however",
+        "nuova frase, con virgola",
+        "It was cheap. However, it broke."
+      ],
+      [
+        "because of",
+        "nome",
+        "The flight was delayed because of fog."
+      ],
+      [
+        "so that",
+        "soggetto + verbo",
+        "Speak slowly so that everyone understands."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "Although I studied a lot, I failed the exam.",
+      "it": "Anche se ho studiato molto, non ho passato l'esame."
+    },
+    {
+      "en": "We enjoyed the trip despite the bad weather.",
+      "it": "Il viaggio ci è piaciuto nonostante il brutto tempo."
+    },
+    {
+      "en": "The plan is good. However, it's too expensive.",
+      "it": "Il piano è buono. Tuttavia, costa troppo."
+    },
+    {
+      "en": "I left early so that I wouldn't miss the train.",
+      "it": "Sono partito presto per non perdere il treno."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Despite it was cold, we went swimming.",
+      "right": "Although it was cold, we went swimming.",
+      "why": "Despite non vuole soggetto + verbo."
+    },
+    {
+      "wrong": "Despite of the rain, we played.",
+      "right": "Despite the rain, we played.",
+      "why": "Si dice despite oppure in spite of, mai despite of."
+    },
+    {
+      "wrong": "Although the traffic, we arrived on time.",
+      "right": "Despite the traffic, we arrived on time.",
+      "why": "Although vuole soggetto + verbo; con un nome si usa despite."
+    },
+    {
+      "wrong": "The game was canceled because the rain.",
+      "right": "The game was canceled because of the rain.",
+      "why": "Con un nome serve because of."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b2.linking-words.ex01",
+      "type": "fill",
+      "prompt": "___ the bad weather, the concert was a success. (nonostante)",
+      "answers": [
+        "Despite",
+        "In spite of"
+      ]
+    },
+    {
+      "id": "en.b2.linking-words.ex02",
+      "type": "fill",
+      "prompt": "___ she was tired, she finished the marathon. (anche se)",
+      "answers": [
+        "Although",
+        "Even though",
+        "Though"
+      ]
+    },
+    {
+      "id": "en.b2.linking-words.ex03",
+      "type": "fill",
+      "prompt": "The flight was delayed ___ the snow. (a causa della)",
+      "answers": [
+        "because of",
+        "due to"
+      ]
+    },
+    {
+      "id": "en.b2.linking-words.ex04",
+      "type": "choice",
+      "prompt": "I'd love to come. ___, I have to work that day.",
+      "options": [
+        "However",
+        "Although",
+        "Despite"
+      ],
+      "answer": "However"
+    },
+    {
+      "id": "en.b2.linking-words.ex05",
+      "type": "choice",
+      "prompt": "He went to work ___ feeling sick.",
+      "options": [
+        "despite",
+        "because",
+        "however"
+      ],
+      "answer": "despite"
+    },
+    {
+      "id": "en.b2.linking-words.ex06",
+      "type": "choice",
+      "prompt": "I saved money ___ I could buy a new laptop.",
+      "options": [
+        "so that",
+        "because of",
+        "despite"
+      ],
+      "answer": "so that"
+    },
+    {
+      "id": "en.b2.linking-words.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con «despite»: Although it was late, we went for a walk.",
+      "answers": [
+        "Despite the late hour, we went for a walk.",
+        "Despite it being late, we went for a walk.",
+        "Despite the fact that it was late, we went for a walk."
+      ]
+    },
+    {
+      "id": "en.b2.linking-words.ex08",
+      "type": "transform",
+      "prompt": "Unisci con «although»: He is very young. He is the manager.",
+      "answers": [
+        "Although he is very young, he is the manager.",
+        "Although he's very young, he's the manager.",
+        "Although he is very young, he's the manager.",
+        "Although he's very young, he is the manager.",
+        "He is the manager although he is very young.",
+        "He's the manager although he's very young."
+      ]
+    },
+    {
+      "id": "en.b2.linking-words.ex09",
+      "type": "fix",
+      "prompt": "Despite of the noise, I fell asleep.",
+      "answers": [
+        "Despite the noise, I fell asleep.",
+        "In spite of the noise, I fell asleep."
+      ]
+    },
+    {
+      "id": "en.b2.linking-words.ex10",
+      "type": "fix",
+      "prompt": "Although the rain, we had a great time.",
+      "answers": [
+        "Despite the rain, we had a great time.",
+        "In spite of the rain, we had a great time."
+      ]
+    },
+    {
+      "id": "en.b2.linking-words.ex11",
+      "type": "translate",
+      "prompt": "Nonostante il traffico, siamo arrivati in orario.",
+      "answers": [
+        "Despite the traffic, we arrived on time.",
+        "In spite of the traffic, we arrived on time.",
+        "Despite the traffic, we got there on time.",
+        "We arrived on time despite the traffic."
+      ]
+    },
+    {
+      "id": "en.b2.linking-words.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "In una email di lavoro rifiuti con cortesia un invito: ti piacerebbe partecipare, ma hai già un altro impegno.",
+      "options": [
+        "I would love to attend. However, I already have another commitment.",
+        "I would love to attend. Despite, I already have another commitment.",
+        "I would love to attend. Although, I already have another commitment.",
+        "I would love to attend. In spite, I already have another commitment."
+      ],
+      "answer": "I would love to attend. However, I already have another commitment."
+    }
+  ]
+}

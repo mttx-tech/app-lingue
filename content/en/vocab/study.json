@@ -1,0 +1,1859 @@
+{
+  "topic": "study",
+  "words": [
+    {
+      "id": "en.study.student",
+      "level": "A1",
+      "en": "student",
+      "ipa": "/ˈstudənt/",
+      "pos": "sostantivo",
+      "it": "studente",
+      "examples": [
+        {
+          "en": "I'm a student.",
+          "it": "Sono uno studente."
+        }
+      ]
+    },
+    {
+      "id": "en.study.class",
+      "level": "A1",
+      "en": "class",
+      "ipa": "/klæs/",
+      "pos": "sostantivo",
+      "it": "classe, lezione",
+      "examples": [
+        {
+          "en": "The class starts at nine.",
+          "it": "La lezione inizia alle nove."
+        }
+      ]
+    },
+    {
+      "id": "en.study.lesson",
+      "level": "A1",
+      "en": "lesson",
+      "ipa": "/ˈlɛsən/",
+      "pos": "sostantivo",
+      "it": "lezione",
+      "examples": [
+        {
+          "en": "I have a piano lesson.",
+          "it": "Ho una lezione di piano."
+        }
+      ]
+    },
+    {
+      "id": "en.study.book",
+      "level": "A1",
+      "en": "book",
+      "ipa": "/bʊk/",
+      "pos": "sostantivo",
+      "it": "libro",
+      "examples": [
+        {
+          "en": "Open your book.",
+          "it": "Apri il libro."
+        }
+      ]
+    },
+    {
+      "id": "en.study.notebook",
+      "level": "A1",
+      "en": "notebook",
+      "ipa": "/ˈnoʊtˌbʊk/",
+      "pos": "sostantivo",
+      "it": "quaderno",
+      "examples": [
+        {
+          "en": "Write it in your notebook.",
+          "it": "Scrivilo sul quaderno."
+        }
+      ]
+    },
+    {
+      "id": "en.study.pencil",
+      "level": "A1",
+      "en": "pencil",
+      "ipa": "/ˈpɛnsəl/",
+      "pos": "sostantivo",
+      "it": "matita",
+      "examples": [
+        {
+          "en": "Do you have a pencil?",
+          "it": "Hai una matita?"
+        }
+      ]
+    },
+    {
+      "id": "en.study.word",
+      "level": "A1",
+      "en": "word",
+      "ipa": "/wɜrd/",
+      "pos": "sostantivo",
+      "it": "parola",
+      "examples": [
+        {
+          "en": "What does this word mean?",
+          "it": "Cosa significa questa parola?"
+        }
+      ]
+    },
+    {
+      "id": "en.study.sentence",
+      "level": "A1",
+      "en": "sentence",
+      "ipa": "/ˈsɛntəns/",
+      "pos": "sostantivo",
+      "it": "frase",
+      "examples": [
+        {
+          "en": "Write a sentence.",
+          "it": "Scrivi una frase."
+        }
+      ]
+    },
+    {
+      "id": "en.study.question",
+      "level": "A1",
+      "en": "question",
+      "ipa": "/ˈkwɛstʃən/",
+      "pos": "sostantivo",
+      "it": "domanda",
+      "examples": [
+        {
+          "en": "I have a question.",
+          "it": "Ho una domanda."
+        }
+      ]
+    },
+    {
+      "id": "en.study.answer",
+      "level": "A1",
+      "en": "answer",
+      "ipa": "/ˈænsər/",
+      "pos": "sostantivo",
+      "it": "risposta",
+      "examples": [
+        {
+          "en": "The answer is correct.",
+          "it": "La risposta è corretta."
+        }
+      ],
+      "notes": "La w è muta."
+    },
+    {
+      "id": "en.study.page",
+      "level": "A1",
+      "en": "page",
+      "ipa": "/peɪdʒ/",
+      "pos": "sostantivo",
+      "it": "pagina",
+      "examples": [
+        {
+          "en": "Turn to page ten.",
+          "it": "Vai a pagina dieci."
+        }
+      ]
+    },
+    {
+      "id": "en.study.test",
+      "level": "A1",
+      "en": "test",
+      "ipa": "/tɛst/",
+      "pos": "sostantivo",
+      "it": "test, verifica",
+      "examples": [
+        {
+          "en": "We have a test tomorrow.",
+          "it": "Domani abbiamo un test."
+        }
+      ]
+    },
+    {
+      "id": "en.study.homework",
+      "level": "A1",
+      "en": "homework",
+      "ipa": "/ˈhoʊmˌwɜrk/",
+      "pos": "sostantivo",
+      "it": "compiti a casa",
+      "examples": [
+        {
+          "en": "I do my homework at night.",
+          "it": "Faccio i compiti la sera."
+        }
+      ],
+      "notes": "Non numerabile."
+    },
+    {
+      "id": "en.study.university",
+      "level": "A1",
+      "en": "university",
+      "ipa": "/ˌjunəˈvɜrsəti/",
+      "pos": "sostantivo",
+      "it": "università",
+      "examples": [
+        {
+          "en": "She goes to a university in Boston.",
+          "it": "Frequenta un'università a Boston."
+        }
+      ]
+    },
+    {
+      "id": "en.study.college",
+      "level": "A1",
+      "en": "college",
+      "ipa": "/ˈkɑlɪdʒ/",
+      "pos": "sostantivo",
+      "it": "università, college",
+      "examples": [
+        {
+          "en": "My son is in college.",
+          "it": "Mio figlio fa l'università."
+        }
+      ]
+    },
+    {
+      "id": "en.study.number",
+      "level": "A1",
+      "en": "number",
+      "ipa": "/ˈnʌmbər/",
+      "pos": "sostantivo",
+      "it": "numero",
+      "examples": [
+        {
+          "en": "What's your student number?",
+          "it": "Qual è la tua matricola?"
+        }
+      ]
+    },
+    {
+      "id": "en.study.math",
+      "level": "A1",
+      "en": "math",
+      "ipa": "/mæθ/",
+      "pos": "sostantivo",
+      "it": "matematica",
+      "examples": [
+        {
+          "en": "I'm good at math.",
+          "it": "Sono bravo in matematica."
+        }
+      ],
+      "notes": "In britannico: maths."
+    },
+    {
+      "id": "en.study.history",
+      "level": "A1",
+      "en": "history",
+      "ipa": "/ˈhɪstəri/",
+      "pos": "sostantivo",
+      "it": "storia",
+      "examples": [
+        {
+          "en": "I love history.",
+          "it": "Adoro la storia."
+        }
+      ]
+    },
+    {
+      "id": "en.study.science",
+      "level": "A1",
+      "en": "science",
+      "ipa": "/ˈsaɪəns/",
+      "pos": "sostantivo",
+      "it": "scienze",
+      "examples": [
+        {
+          "en": "Science is my favorite subject.",
+          "it": "Scienze è la mia materia preferita."
+        }
+      ]
+    },
+    {
+      "id": "en.study.english",
+      "level": "A1",
+      "en": "English",
+      "ipa": "/ˈɪŋglɪʃ/",
+      "pos": "sostantivo",
+      "it": "inglese",
+      "examples": [
+        {
+          "en": "Do you speak English?",
+          "it": "Parli inglese?"
+        }
+      ]
+    },
+    {
+      "id": "en.study.learn",
+      "level": "A1",
+      "en": "learn",
+      "ipa": "/lɜrn/",
+      "pos": "verbo",
+      "it": "imparare",
+      "examples": [
+        {
+          "en": "I want to learn Greek.",
+          "it": "Voglio imparare il greco."
+        }
+      ]
+    },
+    {
+      "id": "en.study.study",
+      "level": "A1",
+      "en": "study",
+      "ipa": "/ˈstʌdi/",
+      "pos": "verbo",
+      "it": "studiare",
+      "examples": [
+        {
+          "en": "I study every evening.",
+          "it": "Studio ogni sera."
+        }
+      ]
+    },
+    {
+      "id": "en.study.teach",
+      "level": "A1",
+      "en": "teach",
+      "ipa": "/titʃ/",
+      "pos": "verbo",
+      "it": "insegnare",
+      "examples": [
+        {
+          "en": "She teaches chemistry.",
+          "it": "Insegna chimica."
+        }
+      ],
+      "notes": "Irregolare: teach, taught, taught."
+    },
+    {
+      "id": "en.study.understand",
+      "level": "A1",
+      "en": "understand",
+      "ipa": "/ˌʌndərˈstænd/",
+      "pos": "verbo",
+      "it": "capire",
+      "examples": [
+        {
+          "en": "I don't understand.",
+          "it": "Non capisco."
+        }
+      ]
+    },
+    {
+      "id": "en.study.listen",
+      "level": "A1",
+      "en": "listen",
+      "ipa": "/ˈlɪsən/",
+      "pos": "verbo",
+      "it": "ascoltare",
+      "examples": [
+        {
+          "en": "Listen to the teacher.",
+          "it": "Ascolta l'insegnante."
+        }
+      ],
+      "notes": "La t è muta; si dice listen to."
+    },
+    {
+      "id": "en.study.repeat",
+      "level": "A1",
+      "en": "repeat",
+      "ipa": "/rɪˈpit/",
+      "pos": "verbo",
+      "it": "ripetere",
+      "examples": [
+        {
+          "en": "Could you repeat that?",
+          "it": "Può ripetere?"
+        }
+      ]
+    },
+    {
+      "id": "en.study.spell",
+      "level": "A1",
+      "en": "spell",
+      "ipa": "/spɛl/",
+      "pos": "verbo",
+      "it": "scrivere lettera per lettera",
+      "examples": [
+        {
+          "en": "How do you spell it?",
+          "it": "Come si scrive?"
+        }
+      ]
+    },
+    {
+      "id": "en.study.ask",
+      "level": "A1",
+      "en": "ask",
+      "ipa": "/æsk/",
+      "pos": "verbo",
+      "it": "chiedere",
+      "examples": [
+        {
+          "en": "Ask the teacher.",
+          "it": "Chiedi all'insegnante."
+        }
+      ]
+    },
+    {
+      "id": "en.study.subject",
+      "level": "A2",
+      "en": "subject",
+      "ipa": "/ˈsʌbdʒɛkt/",
+      "pos": "sostantivo",
+      "it": "materia",
+      "examples": [
+        {
+          "en": "What's your favorite subject?",
+          "it": "Qual è la tua materia preferita?"
+        }
+      ]
+    },
+    {
+      "id": "en.study.course",
+      "level": "A2",
+      "en": "course",
+      "ipa": "/kɔrs/",
+      "pos": "sostantivo",
+      "it": "corso",
+      "examples": [
+        {
+          "en": "I'm taking a French course.",
+          "it": "Sto seguendo un corso di francese."
+        }
+      ]
+    },
+    {
+      "id": "en.study.classroom",
+      "level": "A2",
+      "en": "classroom",
+      "ipa": "/ˈklæsˌrum/",
+      "pos": "sostantivo",
+      "it": "aula",
+      "examples": [
+        {
+          "en": "The classroom is on the second floor.",
+          "it": "L'aula è al primo piano."
+        }
+      ],
+      "notes": "Il «second floor» americano è il nostro primo piano."
+    },
+    {
+      "id": "en.study.campus",
+      "level": "A2",
+      "en": "campus",
+      "ipa": "/ˈkæmpəs/",
+      "pos": "sostantivo",
+      "it": "campus",
+      "examples": [
+        {
+          "en": "The library is on campus.",
+          "it": "La biblioteca è nel campus."
+        }
+      ]
+    },
+    {
+      "id": "en.study.professor",
+      "level": "A2",
+      "en": "professor",
+      "ipa": "/prəˈfɛsər/",
+      "pos": "sostantivo",
+      "it": "professore universitario",
+      "examples": [
+        {
+          "en": "The professor was very clear.",
+          "it": "Il professore è stato molto chiaro."
+        }
+      ]
+    },
+    {
+      "id": "en.study.exam",
+      "level": "A2",
+      "en": "exam",
+      "ipa": "/ɪgˈzæm/",
+      "pos": "sostantivo",
+      "it": "esame",
+      "examples": [
+        {
+          "en": "I passed the exam.",
+          "it": "Ho superato l'esame."
+        }
+      ]
+    },
+    {
+      "id": "en.study.grade",
+      "level": "A2",
+      "en": "grade",
+      "ipa": "/greɪd/",
+      "pos": "sostantivo",
+      "it": "voto; classe scolastica",
+      "examples": [
+        {
+          "en": "I got a good grade.",
+          "it": "Ho preso un bel voto."
+        }
+      ],
+      "notes": "In britannico «voto» è mark."
+    },
+    {
+      "id": "en.study.note",
+      "level": "A2",
+      "en": "note",
+      "ipa": "/noʊt/",
+      "pos": "sostantivo",
+      "it": "appunto",
+      "examples": [
+        {
+          "en": "I take notes in class.",
+          "it": "Prendo appunti a lezione."
+        }
+      ]
+    },
+    {
+      "id": "en.study.dictionary",
+      "level": "A2",
+      "en": "dictionary",
+      "ipa": "/ˈdɪkʃəˌnɛri/",
+      "pos": "sostantivo",
+      "it": "dizionario",
+      "examples": [
+        {
+          "en": "Look it up in a dictionary.",
+          "it": "Cercalo sul dizionario."
+        }
+      ]
+    },
+    {
+      "id": "en.study.exercise",
+      "level": "A2",
+      "en": "exercise",
+      "ipa": "/ˈɛksərˌsaɪz/",
+      "pos": "sostantivo",
+      "it": "esercizio",
+      "examples": [
+        {
+          "en": "Do exercise three.",
+          "it": "Fai l'esercizio tre."
+        }
+      ]
+    },
+    {
+      "id": "en.study.example",
+      "level": "A2",
+      "en": "example",
+      "ipa": "/ɪgˈzæmpəl/",
+      "pos": "sostantivo",
+      "it": "esempio",
+      "examples": [
+        {
+          "en": "Can you give an example?",
+          "it": "Puoi fare un esempio?"
+        }
+      ]
+    },
+    {
+      "id": "en.study.mistake",
+      "level": "A2",
+      "en": "mistake",
+      "ipa": "/mɪˈsteɪk/",
+      "pos": "sostantivo",
+      "it": "errore",
+      "examples": [
+        {
+          "en": "I made a mistake.",
+          "it": "Ho fatto un errore."
+        }
+      ]
+    },
+    {
+      "id": "en.study.vocabulary",
+      "level": "A2",
+      "en": "vocabulary",
+      "ipa": "/voʊˈkæbjəˌlɛri/",
+      "pos": "sostantivo",
+      "it": "lessico",
+      "examples": [
+        {
+          "en": "Reading improves vocabulary.",
+          "it": "Leggere migliora il lessico."
+        }
+      ]
+    },
+    {
+      "id": "en.study.grammar",
+      "level": "A2",
+      "en": "grammar",
+      "ipa": "/ˈgræmər/",
+      "pos": "sostantivo",
+      "it": "grammatica",
+      "examples": [
+        {
+          "en": "English grammar isn't hard.",
+          "it": "La grammatica inglese non è difficile."
+        }
+      ]
+    },
+    {
+      "id": "en.study.language",
+      "level": "A2",
+      "en": "language",
+      "ipa": "/ˈlæŋgwɪdʒ/",
+      "pos": "sostantivo",
+      "it": "lingua",
+      "examples": [
+        {
+          "en": "How many languages do you speak?",
+          "it": "Quante lingue parli?"
+        }
+      ]
+    },
+    {
+      "id": "en.study.biology",
+      "level": "A2",
+      "en": "biology",
+      "ipa": "/baɪˈɑlədʒi/",
+      "pos": "sostantivo",
+      "it": "biologia",
+      "examples": [
+        {
+          "en": "She studies biology.",
+          "it": "Studia biologia."
+        }
+      ]
+    },
+    {
+      "id": "en.study.chemistry",
+      "level": "A2",
+      "en": "chemistry",
+      "ipa": "/ˈkɛməstri/",
+      "pos": "sostantivo",
+      "it": "chimica",
+      "examples": [
+        {
+          "en": "The chemistry lab is closed.",
+          "it": "Il laboratorio di chimica è chiuso."
+        }
+      ]
+    },
+    {
+      "id": "en.study.physics",
+      "level": "A2",
+      "en": "physics",
+      "ipa": "/ˈfɪzɪks/",
+      "pos": "sostantivo",
+      "it": "fisica",
+      "examples": [
+        {
+          "en": "Physics uses a lot of math.",
+          "it": "La fisica usa molta matematica."
+        }
+      ]
+    },
+    {
+      "id": "en.study.geography",
+      "level": "A2",
+      "en": "geography",
+      "ipa": "/dʒiˈɑgrəfi/",
+      "pos": "sostantivo",
+      "it": "geografia",
+      "examples": [
+        {
+          "en": "I like geography.",
+          "it": "Mi piace la geografia."
+        }
+      ]
+    },
+    {
+      "id": "en.study.art",
+      "level": "A2",
+      "en": "art",
+      "ipa": "/ɑrt/",
+      "pos": "sostantivo",
+      "it": "arte",
+      "examples": [
+        {
+          "en": "She studies art in Florence.",
+          "it": "Studia arte a Firenze."
+        }
+      ]
+    },
+    {
+      "id": "en.study.economics",
+      "level": "A2",
+      "en": "economics",
+      "ipa": "/ˌɛkəˈnɑmɪks/",
+      "pos": "sostantivo",
+      "it": "economia (materia)",
+      "examples": [
+        {
+          "en": "He has a degree in economics.",
+          "it": "È laureato in economia."
+        }
+      ]
+    },
+    {
+      "id": "en.study.law",
+      "level": "A2",
+      "en": "law",
+      "ipa": "/lɔ/",
+      "pos": "sostantivo",
+      "it": "legge, giurisprudenza",
+      "examples": [
+        {
+          "en": "She studies law.",
+          "it": "Studia giurisprudenza."
+        }
+      ]
+    },
+    {
+      "id": "en.study.medicine",
+      "level": "A2",
+      "en": "medicine",
+      "ipa": "/ˈmɛdəsən/",
+      "pos": "sostantivo",
+      "it": "medicina",
+      "examples": [
+        {
+          "en": "He wants to study medicine.",
+          "it": "Vuole studiare medicina."
+        }
+      ]
+    },
+    {
+      "id": "en.study.engineering",
+      "level": "A2",
+      "en": "engineering",
+      "ipa": "/ˌɛndʒəˈnɪrɪŋ/",
+      "pos": "sostantivo",
+      "it": "ingegneria",
+      "examples": [
+        {
+          "en": "I'm studying engineering.",
+          "it": "Studio ingegneria."
+        }
+      ]
+    },
+    {
+      "id": "en.study.pass",
+      "level": "A2",
+      "en": "pass",
+      "ipa": "/pæs/",
+      "pos": "verbo",
+      "it": "superare (un esame)",
+      "examples": [
+        {
+          "en": "Did you pass?",
+          "it": "L'hai passato?"
+        }
+      ]
+    },
+    {
+      "id": "en.study.fail",
+      "level": "A2",
+      "en": "fail",
+      "ipa": "/feɪl/",
+      "pos": "verbo",
+      "it": "non superare, essere bocciato",
+      "examples": [
+        {
+          "en": "I failed the test.",
+          "it": "Non ho passato il test."
+        }
+      ]
+    },
+    {
+      "id": "en.study.memorize",
+      "level": "A2",
+      "en": "memorize",
+      "ipa": "/ˈmɛməˌraɪz/",
+      "pos": "verbo",
+      "it": "memorizzare",
+      "examples": [
+        {
+          "en": "Memorize these words.",
+          "it": "Memorizza queste parole."
+        }
+      ]
+    },
+    {
+      "id": "en.study.practice",
+      "level": "A2",
+      "en": "practice",
+      "ipa": "/ˈpræktəs/",
+      "pos": "verbo",
+      "it": "esercitarsi",
+      "examples": [
+        {
+          "en": "Practice every day.",
+          "it": "Esercitati ogni giorno."
+        }
+      ],
+      "notes": "In britannico il verbo è practise."
+    },
+    {
+      "id": "en.study.explain",
+      "level": "A2",
+      "en": "explain",
+      "ipa": "/ɪkˈspleɪn/",
+      "pos": "verbo",
+      "it": "spiegare",
+      "examples": [
+        {
+          "en": "Can you explain it to me?",
+          "it": "Me lo spieghi?"
+        }
+      ]
+    },
+    {
+      "id": "en.study.translate",
+      "level": "A2",
+      "en": "translate",
+      "ipa": "/trænzˈleɪt/",
+      "pos": "verbo",
+      "it": "tradurre",
+      "examples": [
+        {
+          "en": "Translate this into Italian.",
+          "it": "Traduci in italiano."
+        }
+      ]
+    },
+    {
+      "id": "en.study.check",
+      "level": "A2",
+      "en": "check",
+      "ipa": "/tʃɛk/",
+      "pos": "verbo",
+      "it": "controllare",
+      "examples": [
+        {
+          "en": "Check your answers.",
+          "it": "Controlla le risposte."
+        }
+      ]
+    },
+    {
+      "id": "en.study.take-an-exam",
+      "level": "A2",
+      "en": "take an exam",
+      "ipa": "/ˌteɪk ən ɪgˈzæm/",
+      "pos": "espressione",
+      "it": "sostenere un esame",
+      "examples": [
+        {
+          "en": "I take my exam in June.",
+          "it": "Do l'esame a giugno."
+        }
+      ],
+      "notes": "Non è pass: si «prende» l'esame."
+    },
+    {
+      "id": "en.study.look-up",
+      "level": "A2",
+      "en": "look up",
+      "ipa": "/ˌlʊk ˈʌp/",
+      "pos": "verbo",
+      "it": "cercare (un'informazione)",
+      "examples": [
+        {
+          "en": "Look up the word.",
+          "it": "Cerca la parola."
+        }
+      ]
+    },
+    {
+      "id": "en.study.difficult",
+      "level": "A2",
+      "en": "difficult",
+      "ipa": "/ˈdɪfəkəlt/",
+      "pos": "aggettivo",
+      "it": "difficile",
+      "examples": [
+        {
+          "en": "This exam is difficult.",
+          "it": "Questo esame è difficile."
+        }
+      ]
+    },
+    {
+      "id": "en.study.easy",
+      "level": "A2",
+      "en": "easy",
+      "ipa": "/ˈizi/",
+      "pos": "aggettivo",
+      "it": "facile",
+      "examples": [
+        {
+          "en": "The lesson was easy.",
+          "it": "La lezione era facile."
+        }
+      ]
+    },
+    {
+      "id": "en.study.degree",
+      "level": "B1",
+      "en": "degree",
+      "ipa": "/dɪˈgri/",
+      "pos": "sostantivo",
+      "it": "laurea; grado",
+      "examples": [
+        {
+          "en": "I have a degree in physics.",
+          "it": "Ho una laurea in fisica."
+        }
+      ]
+    },
+    {
+      "id": "en.study.bachelors-degree",
+      "level": "B1",
+      "en": "bachelor's degree",
+      "ipa": "/ˈbætʃələrz dɪˌgri/",
+      "pos": "sostantivo",
+      "it": "laurea triennale",
+      "examples": [
+        {
+          "en": "She holds a bachelor's degree.",
+          "it": "Ha una laurea triennale."
+        }
+      ]
+    },
+    {
+      "id": "en.study.masters-degree",
+      "level": "B1",
+      "en": "master's degree",
+      "ipa": "/ˈmæstərz dɪˌgri/",
+      "pos": "sostantivo",
+      "it": "laurea magistrale",
+      "examples": [
+        {
+          "en": "He's doing a master's degree.",
+          "it": "Sta facendo la magistrale."
+        }
+      ]
+    },
+    {
+      "id": "en.study.phd",
+      "level": "B1",
+      "en": "PhD",
+      "ipa": "/ˌpi eɪtʃ ˈdi/",
+      "pos": "sostantivo",
+      "it": "dottorato",
+      "examples": [
+        {
+          "en": "She has a PhD in biology.",
+          "it": "Ha un dottorato in biologia."
+        }
+      ]
+    },
+    {
+      "id": "en.study.major",
+      "level": "B1",
+      "en": "major",
+      "ipa": "/ˈmeɪdʒər/",
+      "pos": "sostantivo",
+      "it": "indirizzo di studi principale",
+      "examples": [
+        {
+          "en": "My major is history.",
+          "it": "Il mio indirizzo è storia."
+        }
+      ]
+    },
+    {
+      "id": "en.study.semester",
+      "level": "B1",
+      "en": "semester",
+      "ipa": "/səˈmɛstər/",
+      "pos": "sostantivo",
+      "it": "semestre",
+      "examples": [
+        {
+          "en": "The fall semester starts in August.",
+          "it": "Il semestre autunnale inizia ad agosto."
+        }
+      ]
+    },
+    {
+      "id": "en.study.lecture",
+      "level": "B1",
+      "en": "lecture",
+      "ipa": "/ˈlɛktʃər/",
+      "pos": "sostantivo",
+      "it": "lezione frontale",
+      "examples": [
+        {
+          "en": "The lecture lasted two hours.",
+          "it": "La lezione è durata due ore."
+        }
+      ],
+      "notes": "«Lettura» è reading."
+    },
+    {
+      "id": "en.study.seminar",
+      "level": "B1",
+      "en": "seminar",
+      "ipa": "/ˈsɛməˌnɑr/",
+      "pos": "sostantivo",
+      "it": "seminario",
+      "examples": [
+        {
+          "en": "We discussed it in the seminar.",
+          "it": "Ne abbiamo discusso nel seminario."
+        }
+      ]
+    },
+    {
+      "id": "en.study.assignment",
+      "level": "B1",
+      "en": "assignment",
+      "ipa": "/əˈsaɪnmənt/",
+      "pos": "sostantivo",
+      "it": "compito assegnato",
+      "examples": [
+        {
+          "en": "The assignment is due Friday.",
+          "it": "Il compito va consegnato venerdì."
+        }
+      ]
+    },
+    {
+      "id": "en.study.essay",
+      "level": "B1",
+      "en": "essay",
+      "ipa": "/ˈɛˌseɪ/",
+      "pos": "sostantivo",
+      "it": "saggio, tema",
+      "examples": [
+        {
+          "en": "I'm writing an essay.",
+          "it": "Sto scrivendo un saggio."
+        }
+      ]
+    },
+    {
+      "id": "en.study.paper",
+      "level": "B1",
+      "en": "paper",
+      "ipa": "/ˈpeɪpər/",
+      "pos": "sostantivo",
+      "it": "articolo, tesina",
+      "examples": [
+        {
+          "en": "She published a paper.",
+          "it": "Ha pubblicato un articolo."
+        }
+      ]
+    },
+    {
+      "id": "en.study.thesis",
+      "level": "B1",
+      "en": "thesis",
+      "ipa": "/ˈθisəs/",
+      "pos": "sostantivo",
+      "it": "tesi",
+      "examples": [
+        {
+          "en": "My thesis is about energy.",
+          "it": "La mia tesi riguarda l'energia."
+        }
+      ],
+      "notes": "Plurale: theses."
+    },
+    {
+      "id": "en.study.research",
+      "level": "B1",
+      "en": "research",
+      "ipa": "/ˈriˌsɜrtʃ/",
+      "pos": "sostantivo",
+      "it": "ricerca",
+      "examples": [
+        {
+          "en": "I do research on cancer.",
+          "it": "Faccio ricerca sul cancro."
+        }
+      ],
+      "notes": "Non numerabile. Come verbo significa «fare ricerche su»."
+    },
+    {
+      "id": "en.study.experiment",
+      "level": "B1",
+      "en": "experiment",
+      "ipa": "/ɪkˈspɛrəmənt/",
+      "pos": "sostantivo",
+      "it": "esperimento",
+      "examples": [
+        {
+          "en": "The experiment worked.",
+          "it": "L'esperimento è riuscito."
+        }
+      ]
+    },
+    {
+      "id": "en.study.laboratory",
+      "level": "B1",
+      "en": "laboratory",
+      "ipa": "/ˈlæbrəˌtɔri/",
+      "pos": "sostantivo",
+      "it": "laboratorio",
+      "examples": [
+        {
+          "en": "We work in the laboratory.",
+          "it": "Lavoriamo in laboratorio."
+        }
+      ]
+    },
+    {
+      "id": "en.study.library-card",
+      "level": "B1",
+      "en": "library card",
+      "ipa": "/ˈlaɪˌbrɛri kɑrd/",
+      "pos": "sostantivo",
+      "it": "tessera della biblioteca",
+      "examples": [
+        {
+          "en": "Bring your library card.",
+          "it": "Porta la tessera."
+        }
+      ]
+    },
+    {
+      "id": "en.study.textbook",
+      "level": "B1",
+      "en": "textbook",
+      "ipa": "/ˈtɛkstˌbʊk/",
+      "pos": "sostantivo",
+      "it": "libro di testo",
+      "examples": [
+        {
+          "en": "The textbook is expensive.",
+          "it": "Il libro di testo è caro."
+        }
+      ]
+    },
+    {
+      "id": "en.study.syllabus",
+      "level": "B1",
+      "en": "syllabus",
+      "ipa": "/ˈsɪləbəs/",
+      "pos": "sostantivo",
+      "it": "programma del corso",
+      "examples": [
+        {
+          "en": "Check the syllabus.",
+          "it": "Controlla il programma."
+        }
+      ]
+    },
+    {
+      "id": "en.study.curriculum",
+      "level": "B1",
+      "en": "curriculum",
+      "ipa": "/kəˈrɪkjələm/",
+      "pos": "sostantivo",
+      "it": "piano di studi",
+      "examples": [
+        {
+          "en": "The curriculum changed.",
+          "it": "Il piano di studi è cambiato."
+        }
+      ],
+      "notes": "Il curriculum vitae è résumé."
+    },
+    {
+      "id": "en.study.tuition",
+      "level": "B1",
+      "en": "tuition",
+      "ipa": "/tuˈɪʃən/",
+      "pos": "sostantivo",
+      "it": "tasse universitarie",
+      "examples": [
+        {
+          "en": "Tuition is very high.",
+          "it": "Le tasse universitarie sono molto alte."
+        }
+      ]
+    },
+    {
+      "id": "en.study.scholarship",
+      "level": "B1",
+      "en": "scholarship",
+      "ipa": "/ˈskɑlərˌʃɪp/",
+      "pos": "sostantivo",
+      "it": "borsa di studio",
+      "examples": [
+        {
+          "en": "She won a scholarship.",
+          "it": "Ha vinto una borsa di studio."
+        }
+      ]
+    },
+    {
+      "id": "en.study.student-loan",
+      "level": "B1",
+      "en": "student loan",
+      "ipa": "/ˌstudənt ˈloʊn/",
+      "pos": "sostantivo",
+      "it": "prestito studentesco",
+      "examples": [
+        {
+          "en": "He's still paying his student loan.",
+          "it": "Sta ancora pagando il prestito."
+        }
+      ]
+    },
+    {
+      "id": "en.study.dormitory",
+      "level": "B1",
+      "en": "dormitory",
+      "ipa": "/ˈdɔrməˌtɔri/",
+      "pos": "sostantivo",
+      "it": "studentato",
+      "examples": [
+        {
+          "en": "I live in a dormitory.",
+          "it": "Abito in uno studentato."
+        }
+      ],
+      "notes": "Spesso dorm."
+    },
+    {
+      "id": "en.study.classmate",
+      "level": "B1",
+      "en": "classmate",
+      "ipa": "/ˈklæsˌmeɪt/",
+      "pos": "sostantivo",
+      "it": "compagno di classe",
+      "examples": [
+        {
+          "en": "My classmate helped me.",
+          "it": "Il mio compagno mi ha aiutato."
+        }
+      ]
+    },
+    {
+      "id": "en.study.graduate",
+      "level": "B1",
+      "en": "graduate",
+      "ipa": "/ˈgrædʒuət/",
+      "pos": "sostantivo",
+      "it": "laureato",
+      "examples": [
+        {
+          "en": "She's a Harvard graduate.",
+          "it": "È laureata ad Harvard."
+        }
+      ],
+      "notes": "Come verbo, pronunciato /ˈgrædʒuˌeɪt/, significa «laurearsi»: I will graduate next year."
+    },
+    {
+      "id": "en.study.undergraduate",
+      "level": "B1",
+      "en": "undergraduate",
+      "ipa": "/ˌʌndərˈgrædʒuət/",
+      "pos": "sostantivo",
+      "it": "studente di triennale",
+      "examples": [
+        {
+          "en": "He teaches undergraduates.",
+          "it": "Insegna agli studenti di triennale."
+        }
+      ]
+    },
+    {
+      "id": "en.study.graduation",
+      "level": "B1",
+      "en": "graduation",
+      "ipa": "/ˌgrædʒuˈeɪʃən/",
+      "pos": "sostantivo",
+      "it": "cerimonia di laurea",
+      "examples": [
+        {
+          "en": "My graduation is in May.",
+          "it": "La mia laurea è a maggio."
+        }
+      ]
+    },
+    {
+      "id": "en.study.certificate",
+      "level": "B1",
+      "en": "certificate",
+      "ipa": "/sərˈtɪfɪkət/",
+      "pos": "sostantivo",
+      "it": "certificato",
+      "examples": [
+        {
+          "en": "I got an English certificate.",
+          "it": "Ho preso un certificato d'inglese."
+        }
+      ]
+    },
+    {
+      "id": "en.study.attendance",
+      "level": "B1",
+      "en": "attendance",
+      "ipa": "/əˈtɛndəns/",
+      "pos": "sostantivo",
+      "it": "frequenza",
+      "examples": [
+        {
+          "en": "Attendance is mandatory.",
+          "it": "La frequenza è obbligatoria."
+        }
+      ]
+    },
+    {
+      "id": "en.study.knowledge",
+      "level": "B1",
+      "en": "knowledge",
+      "ipa": "/ˈnɑlədʒ/",
+      "pos": "sostantivo",
+      "it": "conoscenza",
+      "examples": [
+        {
+          "en": "Her knowledge is impressive.",
+          "it": "La sua conoscenza è notevole."
+        }
+      ],
+      "notes": "Non numerabile; la k è muta."
+    },
+    {
+      "id": "en.study.attend",
+      "level": "B1",
+      "en": "attend",
+      "ipa": "/əˈtɛnd/",
+      "pos": "verbo",
+      "it": "frequentare",
+      "examples": [
+        {
+          "en": "She attends every lecture.",
+          "it": "Frequenta tutte le lezioni."
+        }
+      ],
+      "notes": "«Aspettare» non è attend."
+    },
+    {
+      "id": "en.study.enroll",
+      "level": "B1",
+      "en": "enroll",
+      "ipa": "/ɛnˈroʊl/",
+      "pos": "verbo",
+      "it": "iscriversi",
+      "examples": [
+        {
+          "en": "I enrolled in a course.",
+          "it": "Mi sono iscritto a un corso."
+        }
+      ]
+    },
+    {
+      "id": "en.study.revise",
+      "level": "B1",
+      "en": "revise",
+      "ipa": "/rɪˈvaɪz/",
+      "pos": "verbo",
+      "it": "rivedere, correggere",
+      "examples": [
+        {
+          "en": "Revise your essay.",
+          "it": "Rivedi il saggio."
+        }
+      ]
+    },
+    {
+      "id": "en.study.review",
+      "level": "B1",
+      "en": "review",
+      "ipa": "/rɪˈvju/",
+      "pos": "verbo",
+      "it": "ripassare",
+      "examples": [
+        {
+          "en": "I need to review my notes.",
+          "it": "Devo ripassare gli appunti."
+        }
+      ]
+    },
+    {
+      "id": "en.study.summarize",
+      "level": "B1",
+      "en": "summarize",
+      "ipa": "/ˈsʌməˌraɪz/",
+      "pos": "verbo",
+      "it": "riassumere",
+      "examples": [
+        {
+          "en": "Summarize the article.",
+          "it": "Riassumi l'articolo."
+        }
+      ]
+    },
+    {
+      "id": "en.study.hand-in",
+      "level": "B1",
+      "en": "hand in",
+      "ipa": "/ˌhænd ˈɪn/",
+      "pos": "verbo",
+      "it": "consegnare",
+      "examples": [
+        {
+          "en": "Hand in your homework.",
+          "it": "Consegna i compiti."
+        }
+      ]
+    },
+    {
+      "id": "en.study.drop-out",
+      "level": "B1",
+      "en": "drop out",
+      "ipa": "/ˌdrɑp ˈaʊt/",
+      "pos": "verbo",
+      "it": "abbandonare gli studi",
+      "examples": [
+        {
+          "en": "He dropped out of college.",
+          "it": "Ha lasciato l'università."
+        }
+      ]
+    },
+    {
+      "id": "en.study.cram",
+      "level": "B1",
+      "en": "cram",
+      "ipa": "/kræm/",
+      "pos": "verbo",
+      "it": "studiare tutto all'ultimo",
+      "examples": [
+        {
+          "en": "I crammed the night before.",
+          "it": "Ho studiato tutto la sera prima."
+        }
+      ]
+    },
+    {
+      "id": "en.study.take-notes",
+      "level": "B1",
+      "en": "take notes",
+      "ipa": "/ˌteɪk ˈnoʊts/",
+      "pos": "espressione",
+      "it": "prendere appunti",
+      "examples": [
+        {
+          "en": "Take notes during the lecture.",
+          "it": "Prendi appunti a lezione."
+        }
+      ]
+    },
+    {
+      "id": "en.study.multiple-choice",
+      "level": "B1",
+      "en": "multiple choice",
+      "ipa": "/ˌmʌltəpəl ˈtʃɔɪs/",
+      "pos": "aggettivo",
+      "it": "scelta multipla",
+      "examples": [
+        {
+          "en": "It's a multiple choice test.",
+          "it": "È un test a scelta multipla."
+        }
+      ]
+    },
+    {
+      "id": "en.study.faculty",
+      "level": "B2",
+      "en": "faculty",
+      "ipa": "/ˈfækəlti/",
+      "pos": "sostantivo",
+      "it": "corpo docente; facoltà",
+      "examples": [
+        {
+          "en": "The faculty approved the change.",
+          "it": "Il corpo docente ha approvato la modifica."
+        }
+      ]
+    },
+    {
+      "id": "en.study.dean",
+      "level": "B2",
+      "en": "dean",
+      "ipa": "/din/",
+      "pos": "sostantivo",
+      "it": "preside di facoltà",
+      "examples": [
+        {
+          "en": "The dean gave a speech.",
+          "it": "Il preside ha tenuto un discorso."
+        }
+      ]
+    },
+    {
+      "id": "en.study.supervisor",
+      "level": "B2",
+      "en": "supervisor",
+      "ipa": "/ˈsupərˌvaɪzər/",
+      "pos": "sostantivo",
+      "it": "relatore, supervisore",
+      "examples": [
+        {
+          "en": "My supervisor read the draft.",
+          "it": "Il mio relatore ha letto la bozza."
+        }
+      ]
+    },
+    {
+      "id": "en.study.dissertation",
+      "level": "B2",
+      "en": "dissertation",
+      "ipa": "/ˌdɪsərˈteɪʃən/",
+      "pos": "sostantivo",
+      "it": "tesi di dottorato",
+      "examples": [
+        {
+          "en": "Her dissertation took four years.",
+          "it": "La sua tesi ha richiesto quattro anni."
+        }
+      ]
+    },
+    {
+      "id": "en.study.abstract",
+      "level": "B2",
+      "en": "abstract",
+      "ipa": "/ˈæbˌstrækt/",
+      "pos": "sostantivo",
+      "it": "riassunto di un articolo",
+      "examples": [
+        {
+          "en": "Read the abstract first.",
+          "it": "Leggi prima l'abstract."
+        }
+      ]
+    },
+    {
+      "id": "en.study.bibliography",
+      "level": "B2",
+      "en": "bibliography",
+      "ipa": "/ˌbɪbliˈɑgrəfi/",
+      "pos": "sostantivo",
+      "it": "bibliografia",
+      "examples": [
+        {
+          "en": "Add it to the bibliography.",
+          "it": "Aggiungilo alla bibliografia."
+        }
+      ]
+    },
+    {
+      "id": "en.study.citation",
+      "level": "B2",
+      "en": "citation",
+      "ipa": "/saɪˈteɪʃən/",
+      "pos": "sostantivo",
+      "it": "citazione bibliografica",
+      "examples": [
+        {
+          "en": "Every claim needs a citation.",
+          "it": "Ogni affermazione richiede una citazione."
+        }
+      ]
+    },
+    {
+      "id": "en.study.plagiarism",
+      "level": "B2",
+      "en": "plagiarism",
+      "ipa": "/ˈpleɪdʒəˌrɪzəm/",
+      "pos": "sostantivo",
+      "it": "plagio",
+      "examples": [
+        {
+          "en": "Plagiarism is a serious offense.",
+          "it": "Il plagio è grave."
+        }
+      ]
+    },
+    {
+      "id": "en.study.hypothesis",
+      "level": "B2",
+      "en": "hypothesis",
+      "ipa": "/haɪˈpɑθəsəs/",
+      "pos": "sostantivo",
+      "it": "ipotesi",
+      "examples": [
+        {
+          "en": "The data support the hypothesis.",
+          "it": "I dati confermano l'ipotesi."
+        }
+      ],
+      "notes": "Plurale: hypotheses."
+    },
+    {
+      "id": "en.study.theory",
+      "level": "B2",
+      "en": "theory",
+      "ipa": "/ˈθɪri/",
+      "pos": "sostantivo",
+      "it": "teoria",
+      "examples": [
+        {
+          "en": "The theory is widely accepted.",
+          "it": "La teoria è ampiamente accettata."
+        }
+      ]
+    },
+    {
+      "id": "en.study.methodology",
+      "level": "B2",
+      "en": "methodology",
+      "ipa": "/ˌmɛθəˈdɑlədʒi/",
+      "pos": "sostantivo",
+      "it": "metodologia",
+      "examples": [
+        {
+          "en": "Explain your methodology.",
+          "it": "Spiega la metodologia."
+        }
+      ]
+    },
+    {
+      "id": "en.study.data",
+      "level": "B2",
+      "en": "data",
+      "ipa": "/ˈdeɪtə/",
+      "pos": "sostantivo",
+      "it": "dati",
+      "examples": [
+        {
+          "en": "The data are reliable.",
+          "it": "I dati sono affidabili."
+        }
+      ],
+      "notes": "Spesso anche al singolare."
+    },
+    {
+      "id": "en.study.analysis",
+      "level": "B2",
+      "en": "analysis",
+      "ipa": "/əˈnæləsəs/",
+      "pos": "sostantivo",
+      "it": "analisi",
+      "examples": [
+        {
+          "en": "The analysis is complete.",
+          "it": "L'analisi è completa."
+        }
+      ],
+      "notes": "Plurale: analyses."
+    },
+    {
+      "id": "en.study.findings",
+      "level": "B2",
+      "en": "findings",
+      "ipa": "/ˈfaɪndɪŋz/",
+      "pos": "sostantivo",
+      "it": "risultati di una ricerca",
+      "examples": [
+        {
+          "en": "The findings are surprising.",
+          "it": "I risultati sono sorprendenti."
+        }
+      ]
+    },
+    {
+      "id": "en.study.conclusion",
+      "level": "B2",
+      "en": "conclusion",
+      "ipa": "/kənˈkluʒən/",
+      "pos": "sostantivo",
+      "it": "conclusione",
+      "examples": [
+        {
+          "en": "In conclusion, more work is needed.",
+          "it": "In conclusione, serve altro lavoro."
+        }
+      ]
+    },
+    {
+      "id": "en.study.academic",
+      "level": "B2",
+      "en": "academic",
+      "ipa": "/ˌækəˈdɛmɪk/",
+      "pos": "aggettivo",
+      "it": "accademico",
+      "examples": [
+        {
+          "en": "Academic writing is formal.",
+          "it": "La scrittura accademica è formale."
+        }
+      ]
+    },
+    {
+      "id": "en.study.scholar",
+      "level": "B2",
+      "en": "scholar",
+      "ipa": "/ˈskɑlər/",
+      "pos": "sostantivo",
+      "it": "studioso",
+      "examples": [
+        {
+          "en": "He's a respected scholar.",
+          "it": "È uno studioso stimato."
+        }
+      ]
+    },
+    {
+      "id": "en.study.peer-review",
+      "level": "B2",
+      "en": "peer review",
+      "ipa": "/ˌpɪr rɪˈvju/",
+      "pos": "sostantivo",
+      "it": "revisione tra pari",
+      "examples": [
+        {
+          "en": "The article passed peer review.",
+          "it": "L'articolo ha superato la revisione."
+        }
+      ]
+    },
+    {
+      "id": "en.study.coursework",
+      "level": "B2",
+      "en": "coursework",
+      "ipa": "/ˈkɔrsˌwɜrk/",
+      "pos": "sostantivo",
+      "it": "lavori del corso valutati",
+      "examples": [
+        {
+          "en": "Coursework counts for half.",
+          "it": "I lavori del corso valgono metà."
+        }
+      ]
+    },
+    {
+      "id": "en.study.extracurricular",
+      "level": "B2",
+      "en": "extracurricular",
+      "ipa": "/ˌɛkstrəkəˈrɪkjələr/",
+      "pos": "aggettivo",
+      "it": "extrascolastico",
+      "examples": [
+        {
+          "en": "She joined extracurricular activities.",
+          "it": "Si è iscritta ad attività extrascolastiche."
+        }
+      ]
+    },
+    {
+      "id": "en.study.critical-thinking",
+      "level": "B2",
+      "en": "critical thinking",
+      "ipa": "/ˌkrɪtɪkəl ˈθɪŋkɪŋ/",
+      "pos": "sostantivo",
+      "it": "pensiero critico",
+      "examples": [
+        {
+          "en": "Schools should teach critical thinking.",
+          "it": "La scuola dovrebbe insegnare il pensiero critico."
+        }
+      ]
+    },
+    {
+      "id": "en.study.acquire",
+      "level": "B2",
+      "en": "acquire",
+      "ipa": "/əˈkwaɪər/",
+      "pos": "verbo",
+      "it": "acquisire",
+      "examples": [
+        {
+          "en": "You acquire skills over time.",
+          "it": "Le competenze si acquisiscono col tempo."
+        }
+      ]
+    },
+    {
+      "id": "en.study.assess",
+      "level": "B2",
+      "en": "assess",
+      "ipa": "/əˈsɛs/",
+      "pos": "verbo",
+      "it": "valutare",
+      "examples": [
+        {
+          "en": "Teachers assess progress.",
+          "it": "Gli insegnanti valutano i progressi."
+        }
+      ]
+    },
+    {
+      "id": "en.study.cite",
+      "level": "B2",
+      "en": "cite",
+      "ipa": "/saɪt/",
+      "pos": "verbo",
+      "it": "citare",
+      "examples": [
+        {
+          "en": "Cite your sources.",
+          "it": "Cita le fonti."
+        }
+      ]
+    },
+    {
+      "id": "en.study.conduct",
+      "level": "B2",
+      "en": "conduct",
+      "ipa": "/kənˈdʌkt/",
+      "pos": "verbo",
+      "it": "condurre (una ricerca)",
+      "examples": [
+        {
+          "en": "They conducted a survey.",
+          "it": "Hanno condotto un'indagine."
+        }
+      ]
+    },
+    {
+      "id": "en.study.defend-a-thesis",
+      "level": "B2",
+      "en": "defend a thesis",
+      "ipa": "/dɪˌfɛnd ə ˈθisəs/",
+      "pos": "espressione",
+      "it": "discutere la tesi",
+      "examples": [
+        {
+          "en": "I defend my thesis in March.",
+          "it": "Discuto la tesi a marzo."
+        }
+      ]
+    },
+    {
+      "id": "en.study.keep-up-with",
+      "level": "B2",
+      "en": "keep up with",
+      "ipa": "/ˌkip ˈʌp wɪθ/",
+      "pos": "verbo",
+      "it": "stare al passo con",
+      "examples": [
+        {
+          "en": "It's hard to keep up with the class.",
+          "it": "È difficile stare al passo con la classe."
+        }
+      ]
+    },
+    {
+      "id": "en.study.fall-behind",
+      "level": "B2",
+      "en": "fall behind",
+      "ipa": "/ˌfɔl bɪˈhaɪnd/",
+      "pos": "verbo",
+      "it": "rimanere indietro",
+      "examples": [
+        {
+          "en": "Don't fall behind.",
+          "it": "Non restare indietro."
+        }
+      ]
+    }
+  ]
+}

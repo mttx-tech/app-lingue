@@ -1,0 +1,192 @@
+{
+  "id": "en.a2.will",
+  "level": "A2",
+  "title": "Futuro con will",
+  "rule": "*Will* + verbo base si usa per decisioni prese sul momento (*It's cold. I'll close the window.*), promesse e offerte (*I'll help you. I won't tell anyone.*) e previsioni basate su opinioni (*I think it will be a great party*).\n\nLa forma è uguale per tutte le persone e si contrae: *I'll*, *you'll*, *she'll*. Negativa: *won't* (*will not*). Domanda: *Will you...?* *Will* si usa anche per chiedere un favore: *Will you help me?*\n\nDifferenza con *going to*: *going to* indica un progetto deciso prima di parlare (*I'm going to buy a new phone*, ho già deciso); *will* una decisione presa adesso (*Oh, this phone is on sale! I'll buy it*).",
+  "table": {
+    "headers": [
+      "Uso",
+      "Esempio",
+      "Italiano"
+    ],
+    "rows": [
+      [
+        "decisione sul momento",
+        "I'll have the pasta.",
+        "Prendo la pasta."
+      ],
+      [
+        "promessa",
+        "I won't be late.",
+        "Non farò tardi."
+      ],
+      [
+        "offerta",
+        "I'll carry your bag.",
+        "Ti porto io la borsa."
+      ],
+      [
+        "previsione (opinione)",
+        "I think it'll be sunny.",
+        "Penso che ci sarà il sole."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "Don't worry, I'll call you tomorrow.",
+      "it": "Non preoccuparti, ti chiamo domani."
+    },
+    {
+      "en": "I think she'll love the present.",
+      "it": "Penso che il regalo le piacerà."
+    },
+    {
+      "en": "We won't be home before ten.",
+      "it": "Non saremo a casa prima delle dieci."
+    },
+    {
+      "en": "Will you marry me?",
+      "it": "Mi vuoi sposare?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I will to call you.",
+      "right": "I'll call you.",
+      "why": "Dopo will il verbo va senza to."
+    },
+    {
+      "wrong": "The phone is ringing. I answer.",
+      "right": "The phone is ringing. I'll answer it.",
+      "why": "Per una decisione presa adesso si usa will."
+    },
+    {
+      "wrong": "She wills come.",
+      "right": "She will come.",
+      "why": "Will non cambia: niente -s."
+    },
+    {
+      "wrong": "I don't will forget.",
+      "right": "I won't forget.",
+      "why": "La negativa di will è won't."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a2.will.ex01",
+      "type": "fill",
+      "prompt": "It's dark in here. I ___ (turn) on the light.",
+      "answers": [
+        "will turn"
+      ]
+    },
+    {
+      "id": "en.a2.will.ex02",
+      "type": "fill",
+      "prompt": "Don't worry, I ___ (not / tell) anyone.",
+      "answers": [
+        "won't tell"
+      ]
+    },
+    {
+      "id": "en.a2.will.ex03",
+      "type": "choice",
+      "prompt": "I think it ___ rain tomorrow.",
+      "options": [
+        "will",
+        "is",
+        "wills"
+      ],
+      "answer": "will"
+    },
+    {
+      "id": "en.a2.will.ex04",
+      "type": "choice",
+      "prompt": "___ you help me with my bags, please?",
+      "options": [
+        "Will",
+        "Do",
+        "Are"
+      ],
+      "answer": "Will"
+    },
+    {
+      "id": "en.a2.will.ex05",
+      "type": "choice",
+      "prompt": "Quale frase indica un progetto già deciso?",
+      "options": [
+        "I'm going to paint my room next week.",
+        "I'll paint my room next week."
+      ],
+      "answer": "I'm going to paint my room next week."
+    },
+    {
+      "id": "en.a2.will.ex06",
+      "type": "transform",
+      "prompt": "Rendi negativa: He will be at the meeting.",
+      "answers": [
+        "He won't be at the meeting."
+      ]
+    },
+    {
+      "id": "en.a2.will.ex07",
+      "type": "fix",
+      "prompt": "I will to finish it tomorrow.",
+      "answers": [
+        "I'll finish it tomorrow."
+      ]
+    },
+    {
+      "id": "en.a2.will.ex08",
+      "type": "fix",
+      "prompt": "She wills be here at five.",
+      "answers": [
+        "She'll be here at five."
+      ]
+    },
+    {
+      "id": "en.a2.will.ex09",
+      "type": "order",
+      "prompt": "Ti chiamo stasera.",
+      "answers": [
+        "I'll call you tonight."
+      ]
+    },
+    {
+      "id": "en.a2.will.ex10",
+      "type": "translate",
+      "prompt": "Penso che vincerà. (lui)",
+      "answers": [
+        "I think he'll win.",
+        "I think that he'll win."
+      ]
+    },
+    {
+      "id": "en.a2.will.ex11",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Il telefono squilla e decidi di rispondere tu.",
+      "options": [
+        "I'll get it!",
+        "I get it!",
+        "I will getting it!",
+        "I am get it!"
+      ],
+      "answer": "I'll get it!"
+    },
+    {
+      "id": "en.a2.will.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Al ristorante il cameriere chiede cosa prendi. Decidi per la bistecca.",
+      "options": [
+        "I'll have the steak, please.",
+        "I have the steak, please.",
+        "I will having the steak, please.",
+        "I will to have the steak, please."
+      ],
+      "answer": "I'll have the steak, please."
+    }
+  ]
+}

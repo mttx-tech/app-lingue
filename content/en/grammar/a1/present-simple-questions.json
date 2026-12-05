@@ -1,0 +1,184 @@
+{
+  "id": "en.a1.present-simple-questions",
+  "level": "A1",
+  "title": "Present simple: negative e domande",
+  "rule": "La negativa si forma con *don't* (*do not*), oppure *doesn't* (*does not*) con *he*, *she*, *it*, seguiti dal verbo base: *I don't drink coffee. She doesn't drink coffee.*\n\nLa domanda mette *do* o *does* prima del soggetto: *Do you like jazz? Does he work here?* Le parole interrogative vanno all'inizio: *Where do you live? What time does the train leave?*\n\nLa -s della terza persona passa a *does*, quindi il verbo resta alla forma base: *Does she speak French?*, non *Does she speaks*. Con *to be* non si usa *do*: *Are you tired?*, non *Do you are tired?*",
+  "table": {
+    "headers": [
+      "Forma",
+      "I / you / we / they",
+      "he / she / it"
+    ],
+    "rows": [
+      [
+        "negativa",
+        "I don't work.",
+        "She doesn't work."
+      ],
+      [
+        "domanda",
+        "Do you work?",
+        "Does she work?"
+      ],
+      [
+        "risposta breve",
+        "Yes, I do. No, I don't.",
+        "Yes, she does. No, she doesn't."
+      ],
+      [
+        "con parola interrogativa",
+        "Where do you work?",
+        "Where does she work?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I don't eat meat.",
+      "it": "Non mangio carne."
+    },
+    {
+      "en": "Does your brother live with you?",
+      "it": "Tuo fratello vive con te?"
+    },
+    {
+      "en": "What do you do?",
+      "it": "Che lavoro fai?"
+    },
+    {
+      "en": "She doesn't have a car.",
+      "it": "Non ha la macchina."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "She doesn't works on Sundays.",
+      "right": "She doesn't work on Sundays.",
+      "why": "Dopo doesn't il verbo resta alla forma base."
+    },
+    {
+      "wrong": "You like pizza?",
+      "right": "Do you like pizza?",
+      "why": "Nelle domande serve do o does: l'intonazione da sola non basta."
+    },
+    {
+      "wrong": "Where you live?",
+      "right": "Where do you live?",
+      "why": "Anche dopo where, what, when serve do o does."
+    },
+    {
+      "wrong": "I no like fish.",
+      "right": "I don't like fish.",
+      "why": "La negativa si fa con don't, non con no."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a1.present-simple-questions.ex01",
+      "type": "fill",
+      "prompt": "I ___ (not / like) horror movies.",
+      "answers": [
+        "don't like"
+      ]
+    },
+    {
+      "id": "en.a1.present-simple-questions.ex02",
+      "type": "fill",
+      "prompt": "He ___ (not / speak) German.",
+      "answers": [
+        "doesn't speak"
+      ]
+    },
+    {
+      "id": "en.a1.present-simple-questions.ex03",
+      "type": "choice",
+      "prompt": "___ your sister work in a bank?",
+      "options": [
+        "Does",
+        "Do",
+        "Is"
+      ],
+      "answer": "Does"
+    },
+    {
+      "id": "en.a1.present-simple-questions.ex04",
+      "type": "choice",
+      "prompt": "Where ___ they live?",
+      "options": [
+        "do",
+        "does",
+        "are"
+      ],
+      "answer": "do"
+    },
+    {
+      "id": "en.a1.present-simple-questions.ex05",
+      "type": "transform",
+      "prompt": "Fai la domanda: She plays the piano.",
+      "answers": [
+        "Does she play the piano?"
+      ]
+    },
+    {
+      "id": "en.a1.present-simple-questions.ex06",
+      "type": "transform",
+      "prompt": "Rendi negativa: We watch TV in the evening.",
+      "answers": [
+        "We don't watch TV in the evening."
+      ]
+    },
+    {
+      "id": "en.a1.present-simple-questions.ex07",
+      "type": "fix",
+      "prompt": "Does he likes coffee?",
+      "answers": [
+        "Does he like coffee?"
+      ]
+    },
+    {
+      "id": "en.a1.present-simple-questions.ex08",
+      "type": "fix",
+      "prompt": "My father no smokes.",
+      "answers": [
+        "My father doesn't smoke."
+      ]
+    },
+    {
+      "id": "en.a1.present-simple-questions.ex09",
+      "type": "order",
+      "prompt": "A che ora apre la banca?",
+      "answers": [
+        "What time does the bank open?"
+      ]
+    },
+    {
+      "id": "en.a1.present-simple-questions.ex10",
+      "type": "translate",
+      "prompt": "Non abito qui.",
+      "answers": [
+        "I don't live here."
+      ]
+    },
+    {
+      "id": "en.a1.present-simple-questions.ex11",
+      "type": "translate",
+      "prompt": "Parli italiano?",
+      "answers": [
+        "Do you speak Italian?"
+      ]
+    },
+    {
+      "id": "en.a1.present-simple-questions.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "A una festa vuoi sapere che lavoro fa una persona appena conosciuta.",
+      "options": [
+        "What do you do?",
+        "What you do?",
+        "What are you do?",
+        "What does you do?"
+      ],
+      "answer": "What do you do?"
+    }
+  ]
+}

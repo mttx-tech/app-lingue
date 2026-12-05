@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dev-dist/
+.claude/settings.local.json
+scripts/.tts-usage.json
+.env
+.env.*
+*.key
+test-results/
+playwright-report/
+
+# Note di lavoro: restano solo sul PC
+CLAUDE.md

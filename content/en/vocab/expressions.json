@@ -1,0 +1,1875 @@
+{
+  "topic": "expressions",
+  "words": [
+    {
+      "id": "en.expressions.hello",
+      "level": "A1",
+      "en": "hello",
+      "ipa": "/həˈloʊ/",
+      "pos": "espressione",
+      "it": "ciao, salve",
+      "examples": [
+        {
+          "en": "Hello, how are you?",
+          "it": "Ciao, come stai?"
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.goodbye",
+      "level": "A1",
+      "en": "goodbye",
+      "ipa": "/ˌgʊdˈbaɪ/",
+      "pos": "espressione",
+      "it": "arrivederci",
+      "examples": [
+        {
+          "en": "Goodbye, see you tomorrow.",
+          "it": "Arrivederci, a domani."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.good-morning",
+      "level": "A1",
+      "en": "good morning",
+      "ipa": "/ˌgʊd ˈmɔrnɪŋ/",
+      "pos": "espressione",
+      "it": "buongiorno",
+      "examples": [
+        {
+          "en": "Good morning, everyone.",
+          "it": "Buongiorno a tutti."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.good-night",
+      "level": "A1",
+      "en": "good night",
+      "ipa": "/ˌgʊd ˈnaɪt/",
+      "pos": "espressione",
+      "it": "buonanotte",
+      "examples": [
+        {
+          "en": "Good night, sleep well.",
+          "it": "Buonanotte, dormi bene."
+        }
+      ],
+      "notes": "Si usa solo per congedarsi; per salutare la sera: good evening."
+    },
+    {
+      "id": "en.expressions.how-are-you",
+      "level": "A1",
+      "en": "how are you",
+      "ipa": "/ˌhaʊ ˈɑr ju/",
+      "pos": "espressione",
+      "it": "come stai",
+      "examples": [
+        {
+          "en": "Hi Anna, how are you?",
+          "it": "Ciao Anna, come stai?"
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.nice-to-meet-you",
+      "level": "A1",
+      "en": "nice to meet you",
+      "ipa": "/ˌnaɪs tə ˈmit ju/",
+      "pos": "espressione",
+      "it": "piacere di conoscerti",
+      "examples": [
+        {
+          "en": "I'm Luca. Nice to meet you.",
+          "it": "Sono Luca. Piacere."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.please",
+      "level": "A1",
+      "en": "please",
+      "ipa": "/pliz/",
+      "pos": "espressione",
+      "it": "per favore",
+      "examples": [
+        {
+          "en": "Two coffees, please.",
+          "it": "Due caffè, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.thank-you",
+      "level": "A1",
+      "en": "thank you",
+      "ipa": "/ˈθæŋk ju/",
+      "pos": "espressione",
+      "it": "grazie",
+      "examples": [
+        {
+          "en": "Thank you for your help.",
+          "it": "Grazie dell'aiuto."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.youre-welcome",
+      "level": "A1",
+      "en": "you're welcome",
+      "ipa": "/jʊr ˈwɛlkəm/",
+      "pos": "espressione",
+      "it": "prego",
+      "examples": [
+        {
+          "en": "Thanks! You're welcome.",
+          "it": "Grazie! Prego."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.im-sorry",
+      "level": "A1",
+      "en": "I'm sorry",
+      "ipa": "/aɪm ˈsɑri/",
+      "pos": "espressione",
+      "it": "mi dispiace, scusa",
+      "examples": [
+        {
+          "en": "I'm sorry I'm late.",
+          "it": "Scusa il ritardo."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.no-problem",
+      "level": "A1",
+      "en": "no problem",
+      "ipa": "/ˌnoʊ ˈprɑbləm/",
+      "pos": "espressione",
+      "it": "nessun problema",
+      "examples": [
+        {
+          "en": "Can you wait? No problem.",
+          "it": "Puoi aspettare? Nessun problema."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.see-you-later",
+      "level": "A1",
+      "en": "see you later",
+      "ipa": "/ˌsi ju ˈleɪtər/",
+      "pos": "espressione",
+      "it": "a dopo",
+      "examples": [
+        {
+          "en": "Bye, see you later.",
+          "it": "Ciao, a dopo."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.have-a-nice-day",
+      "level": "A1",
+      "en": "have a nice day",
+      "ipa": "/ˌhæv ə ˌnaɪs ˈdeɪ/",
+      "pos": "espressione",
+      "it": "buona giornata",
+      "examples": [
+        {
+          "en": "Thanks, have a nice day.",
+          "it": "Grazie, buona giornata."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.get-up",
+      "level": "A1",
+      "en": "get up",
+      "ipa": "/ˌgɛt ˈʌp/",
+      "pos": "verbo",
+      "it": "alzarsi",
+      "examples": [
+        {
+          "en": "I get up at seven.",
+          "it": "Mi alzo alle sette."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.wake-up",
+      "level": "A1",
+      "en": "wake up",
+      "ipa": "/ˌweɪk ˈʌp/",
+      "pos": "verbo",
+      "it": "svegliarsi",
+      "examples": [
+        {
+          "en": "I wake up early.",
+          "it": "Mi sveglio presto."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.sit-down",
+      "level": "A1",
+      "en": "sit down",
+      "ipa": "/ˌsɪt ˈdaʊn/",
+      "pos": "verbo",
+      "it": "sedersi",
+      "examples": [
+        {
+          "en": "Please sit down.",
+          "it": "Si sieda, prego."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.stand-up",
+      "level": "A1",
+      "en": "stand up",
+      "ipa": "/ˌstænd ˈʌp/",
+      "pos": "verbo",
+      "it": "alzarsi in piedi",
+      "examples": [
+        {
+          "en": "Everyone stood up.",
+          "it": "Tutti si sono alzati in piedi."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.come-in",
+      "level": "A1",
+      "en": "come in",
+      "ipa": "/ˌkʌm ˈɪn/",
+      "pos": "verbo",
+      "it": "entrare",
+      "examples": [
+        {
+          "en": "Come in, please.",
+          "it": "Entra, prego."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.put-on",
+      "level": "A1",
+      "en": "put on",
+      "ipa": "/ˌpʊt ˈɑn/",
+      "pos": "verbo",
+      "it": "indossare, mettersi",
+      "examples": [
+        {
+          "en": "Put on your coat.",
+          "it": "Mettiti il cappotto."
+        }
+      ],
+      "notes": "Con un pronome si separa: put it on."
+    },
+    {
+      "id": "en.expressions.never-mind",
+      "level": "A2",
+      "en": "never mind",
+      "ipa": "/ˌnɛvər ˈmaɪnd/",
+      "pos": "espressione",
+      "it": "non importa",
+      "examples": [
+        {
+          "en": "I forgot it. Never mind.",
+          "it": "L'ho dimenticato. Non importa."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.take-care",
+      "level": "A2",
+      "en": "take care",
+      "ipa": "/ˌteɪk ˈkɛr/",
+      "pos": "espressione",
+      "it": "stammi bene",
+      "examples": [
+        {
+          "en": "Bye, take care.",
+          "it": "Ciao, stammi bene."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.good-luck",
+      "level": "A2",
+      "en": "good luck",
+      "ipa": "/ˌgʊd ˈlʌk/",
+      "pos": "espressione",
+      "it": "buona fortuna",
+      "examples": [
+        {
+          "en": "Good luck with your exam.",
+          "it": "In bocca al lupo per l'esame."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.congratulations",
+      "level": "A2",
+      "en": "congratulations",
+      "ipa": "/kənˌgrætʃəˈleɪʃənz/",
+      "pos": "espressione",
+      "it": "congratulazioni",
+      "examples": [
+        {
+          "en": "Congratulations on your new job.",
+          "it": "Congratulazioni per il nuovo lavoro."
+        }
+      ],
+      "notes": "Si dice congratulations on."
+    },
+    {
+      "id": "en.expressions.whats-up",
+      "level": "A2",
+      "en": "what's up",
+      "ipa": "/ˌwʌts ˈʌp/",
+      "pos": "espressione",
+      "it": "che c'è, come va",
+      "examples": [
+        {
+          "en": "Hey, what's up?",
+          "it": "Ehi, come va?"
+        }
+      ],
+      "notes": "Informale."
+    },
+    {
+      "id": "en.expressions.how-about",
+      "level": "A2",
+      "en": "how about",
+      "ipa": "/ˈhaʊ əˌbaʊt/",
+      "pos": "espressione",
+      "it": "che ne dici di",
+      "examples": [
+        {
+          "en": "How about a coffee?",
+          "it": "Che ne dici di un caffè?"
+        }
+      ],
+      "notes": "Seguito da nome o -ing."
+    },
+    {
+      "id": "en.expressions.by-the-way",
+      "level": "A2",
+      "en": "by the way",
+      "ipa": "/ˌbaɪ ðə ˈweɪ/",
+      "pos": "espressione",
+      "it": "a proposito",
+      "examples": [
+        {
+          "en": "By the way, did you call him?",
+          "it": "A proposito, l'hai chiamato?"
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.at-the-moment",
+      "level": "A2",
+      "en": "at the moment",
+      "ipa": "/ˌæt ðə ˈmoʊmənt/",
+      "pos": "espressione",
+      "it": "in questo momento",
+      "examples": [
+        {
+          "en": "I'm busy at the moment.",
+          "it": "In questo momento sono occupato."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.for-example",
+      "level": "A2",
+      "en": "for example",
+      "ipa": "/fər ɪgˈzæmpəl/",
+      "pos": "espressione",
+      "it": "per esempio",
+      "examples": [
+        {
+          "en": "Some fruits, for example kiwi, have a lot of vitamin C.",
+          "it": "Alcuni frutti, per esempio il kiwi, hanno molta vitamina C."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.look-for",
+      "level": "A2",
+      "en": "look for",
+      "ipa": "/ˈlʊk fər/",
+      "pos": "verbo",
+      "it": "cercare",
+      "examples": [
+        {
+          "en": "I'm looking for my keys.",
+          "it": "Sto cercando le chiavi."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.come-back",
+      "level": "A2",
+      "en": "come back",
+      "ipa": "/ˌkʌm ˈbæk/",
+      "pos": "verbo",
+      "it": "tornare",
+      "examples": [
+        {
+          "en": "Come back soon.",
+          "it": "Torna presto."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.go-back",
+      "level": "A2",
+      "en": "go back",
+      "ipa": "/ˌgoʊ ˈbæk/",
+      "pos": "verbo",
+      "it": "ritornare (altrove)",
+      "examples": [
+        {
+          "en": "I have to go back to work.",
+          "it": "Devo tornare al lavoro."
+        }
+      ],
+      "notes": "Go back si allontana da chi parla, come back si avvicina."
+    },
+    {
+      "id": "en.expressions.go-on",
+      "level": "A2",
+      "en": "go on",
+      "ipa": "/ˌgoʊ ˈɑn/",
+      "pos": "verbo",
+      "it": "continuare; succedere",
+      "examples": [
+        {
+          "en": "What's going on?",
+          "it": "Che succede?"
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.come-on",
+      "level": "A2",
+      "en": "come on",
+      "ipa": "/ˌkʌm ˈɑn/",
+      "pos": "espressione",
+      "it": "dai, forza",
+      "examples": [
+        {
+          "en": "Come on, we're late!",
+          "it": "Dai, siamo in ritardo!"
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.hurry-up",
+      "level": "A2",
+      "en": "hurry up",
+      "ipa": "/ˌhɜri ˈʌp/",
+      "pos": "verbo",
+      "it": "sbrigarsi",
+      "examples": [
+        {
+          "en": "Hurry up or we'll miss it.",
+          "it": "Sbrigati o lo perdiamo."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.slow-down",
+      "level": "A2",
+      "en": "slow down",
+      "ipa": "/ˌsloʊ ˈdaʊn/",
+      "pos": "verbo",
+      "it": "rallentare",
+      "examples": [
+        {
+          "en": "Slow down, please.",
+          "it": "Rallenta, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.write-down",
+      "level": "A2",
+      "en": "write down",
+      "ipa": "/ˌraɪt ˈdaʊn/",
+      "pos": "verbo",
+      "it": "annotare",
+      "examples": [
+        {
+          "en": "Write down the address.",
+          "it": "Segnati l'indirizzo."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.fill-out",
+      "level": "A2",
+      "en": "fill out",
+      "ipa": "/ˌfɪl ˈaʊt/",
+      "pos": "verbo",
+      "it": "compilare",
+      "examples": [
+        {
+          "en": "Fill out this form.",
+          "it": "Compili questo modulo."
+        }
+      ],
+      "notes": "In britannico anche fill in."
+    },
+    {
+      "id": "en.expressions.throw-away",
+      "level": "A2",
+      "en": "throw away",
+      "ipa": "/ˌθroʊ əˈweɪ/",
+      "pos": "verbo",
+      "it": "buttare via",
+      "examples": [
+        {
+          "en": "Don't throw it away.",
+          "it": "Non buttarlo via."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.give-back",
+      "level": "A2",
+      "en": "give back",
+      "ipa": "/ˌgɪv ˈbæk/",
+      "pos": "verbo",
+      "it": "restituire",
+      "examples": [
+        {
+          "en": "Give me back my pen.",
+          "it": "Ridammi la penna."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.take-out",
+      "level": "A2",
+      "en": "take out",
+      "ipa": "/ˌteɪk ˈaʊt/",
+      "pos": "verbo",
+      "it": "tirare fuori",
+      "examples": [
+        {
+          "en": "He took out his wallet.",
+          "it": "Ha tirato fuori il portafoglio."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.pick-out",
+      "level": "A2",
+      "en": "pick out",
+      "ipa": "/ˌpɪk ˈaʊt/",
+      "pos": "verbo",
+      "it": "scegliere",
+      "examples": [
+        {
+          "en": "Pick out a shirt you like.",
+          "it": "Scegli una camicia che ti piace."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.hold-on",
+      "level": "A2",
+      "en": "hold on",
+      "ipa": "/ˌhoʊld ˈɑn/",
+      "pos": "verbo",
+      "it": "aspettare un attimo",
+      "examples": [
+        {
+          "en": "Hold on, I'll check.",
+          "it": "Un attimo, controllo."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.find-out",
+      "level": "B1",
+      "en": "find out",
+      "ipa": "/ˌfaɪnd ˈaʊt/",
+      "pos": "verbo",
+      "it": "scoprire (un'informazione)",
+      "examples": [
+        {
+          "en": "I found out the truth.",
+          "it": "Ho scoperto la verità."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.figure-out",
+      "level": "B1",
+      "en": "figure out",
+      "ipa": "/ˌfɪgjər ˈaʊt/",
+      "pos": "verbo",
+      "it": "capire, risolvere",
+      "examples": [
+        {
+          "en": "I can't figure out this problem.",
+          "it": "Non riesco a venire a capo di questo problema."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.work-out",
+      "level": "B1",
+      "en": "work out",
+      "ipa": "/ˌwɜrk ˈaʊt/",
+      "pos": "verbo",
+      "it": "fare ginnastica; risolversi",
+      "examples": [
+        {
+          "en": "Everything worked out in the end.",
+          "it": "Alla fine è andato tutto bene."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.turn-down",
+      "level": "B1",
+      "en": "turn down",
+      "ipa": "/ˌtɜrn ˈdaʊn/",
+      "pos": "verbo",
+      "it": "rifiutare; abbassare",
+      "examples": [
+        {
+          "en": "She turned down the offer.",
+          "it": "Ha rifiutato l'offerta."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.turn-up",
+      "level": "B1",
+      "en": "turn up",
+      "ipa": "/ˌtɜrn ˈʌp/",
+      "pos": "verbo",
+      "it": "alzare il volume; presentarsi",
+      "examples": [
+        {
+          "en": "He turned up an hour late.",
+          "it": "Si è presentato con un'ora di ritardo."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.put-off",
+      "level": "B1",
+      "en": "put off",
+      "ipa": "/ˌpʊt ˈɔf/",
+      "pos": "verbo",
+      "it": "rimandare",
+      "examples": [
+        {
+          "en": "Don't put off the visit.",
+          "it": "Non rimandare la visita."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.call-off",
+      "level": "B1",
+      "en": "call off",
+      "ipa": "/ˌkɔl ˈɔf/",
+      "pos": "verbo",
+      "it": "annullare",
+      "examples": [
+        {
+          "en": "They called off the game.",
+          "it": "Hanno annullato la partita."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.carry-on",
+      "level": "B1",
+      "en": "carry on",
+      "ipa": "/ˌkæri ˈɑn/",
+      "pos": "verbo",
+      "it": "andare avanti",
+      "examples": [
+        {
+          "en": "Carry on with your work.",
+          "it": "Continuate il lavoro."
+        }
+      ],
+      "notes": "Più comune in britannico."
+    },
+    {
+      "id": "en.expressions.keep-on",
+      "level": "B1",
+      "en": "keep on",
+      "ipa": "/ˌkip ˈɑn/",
+      "pos": "verbo",
+      "it": "continuare (a)",
+      "examples": [
+        {
+          "en": "He kept on talking.",
+          "it": "Continuava a parlare."
+        }
+      ],
+      "notes": "Seguito da -ing."
+    },
+    {
+      "id": "en.expressions.bring-up",
+      "level": "B1",
+      "en": "bring up",
+      "ipa": "/ˌbrɪŋ ˈʌp/",
+      "pos": "verbo",
+      "it": "sollevare (un argomento); crescere",
+      "examples": [
+        {
+          "en": "Don't bring up politics.",
+          "it": "Non tirare fuori la politica."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.point-out",
+      "level": "B1",
+      "en": "point out",
+      "ipa": "/ˌpɔɪnt ˈaʊt/",
+      "pos": "verbo",
+      "it": "far notare",
+      "examples": [
+        {
+          "en": "She pointed out my mistake.",
+          "it": "Mi ha fatto notare l'errore."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.make-up",
+      "level": "B1",
+      "en": "make up",
+      "ipa": "/ˌmeɪk ˈʌp/",
+      "pos": "verbo",
+      "it": "inventare; fare pace",
+      "examples": [
+        {
+          "en": "He made up a story.",
+          "it": "Si è inventato una storia."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.get-over",
+      "level": "B1",
+      "en": "get over",
+      "ipa": "/ˌgɛt ˈoʊvər/",
+      "pos": "verbo",
+      "it": "superare, riprendersi da",
+      "examples": [
+        {
+          "en": "It took me weeks to get over the flu.",
+          "it": "Ci ho messo settimane a riprendermi dall'influenza."
+        }
+      ],
+      "notes": "Inseparabile."
+    },
+    {
+      "id": "en.expressions.get-away",
+      "level": "B1",
+      "en": "get away",
+      "ipa": "/ˌgɛt əˈweɪ/",
+      "pos": "verbo",
+      "it": "scappare; staccare per una vacanza",
+      "examples": [
+        {
+          "en": "We need to get away for a few days.",
+          "it": "Dobbiamo staccare per qualche giorno."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.get-back",
+      "level": "B1",
+      "en": "get back",
+      "ipa": "/ˌgɛt ˈbæk/",
+      "pos": "verbo",
+      "it": "rientrare; riavere",
+      "examples": [
+        {
+          "en": "When did you get back?",
+          "it": "Quando sei rientrato?"
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.get-by",
+      "level": "B1",
+      "en": "get by",
+      "ipa": "/ˌgɛt ˈbaɪ/",
+      "pos": "verbo",
+      "it": "cavarsela",
+      "examples": [
+        {
+          "en": "I can get by in Spanish.",
+          "it": "In spagnolo me la cavo."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.run-into",
+      "level": "B1",
+      "en": "run into",
+      "ipa": "/ˌrʌn ˈɪntu/",
+      "pos": "verbo",
+      "it": "incontrare per caso",
+      "examples": [
+        {
+          "en": "I ran into an old friend.",
+          "it": "Ho incontrato per caso un vecchio amico."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.come-across",
+      "level": "B1",
+      "en": "come across",
+      "ipa": "/ˌkʌm əˈkrɔs/",
+      "pos": "verbo",
+      "it": "imbattersi in",
+      "examples": [
+        {
+          "en": "I came across an old photo.",
+          "it": "Mi sono imbattuto in una vecchia foto."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.go-through",
+      "level": "B1",
+      "en": "go through",
+      "ipa": "/ˌgoʊ ˈθru/",
+      "pos": "verbo",
+      "it": "attraversare (un periodo difficile); esaminare",
+      "examples": [
+        {
+          "en": "She's going through a hard time.",
+          "it": "Sta passando un brutto periodo."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.check-on",
+      "level": "B1",
+      "en": "check on",
+      "ipa": "/ˈtʃɛk ɑn/",
+      "pos": "verbo",
+      "it": "controllare come sta",
+      "examples": [
+        {
+          "en": "Can you check on the baby?",
+          "it": "Puoi controllare il bambino?"
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.show-up",
+      "level": "B1",
+      "en": "show up",
+      "ipa": "/ˌʃoʊ ˈʌp/",
+      "pos": "verbo",
+      "it": "farsi vedere",
+      "examples": [
+        {
+          "en": "Only five people showed up.",
+          "it": "Si sono presentate solo cinque persone."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.show-off",
+      "level": "B1",
+      "en": "show off",
+      "ipa": "/ˌʃoʊ ˈɔf/",
+      "pos": "verbo",
+      "it": "mettersi in mostra",
+      "examples": [
+        {
+          "en": "He likes to show off.",
+          "it": "Gli piace mettersi in mostra."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.let-down",
+      "level": "B1",
+      "en": "let down",
+      "ipa": "/ˌlɛt ˈdaʊn/",
+      "pos": "verbo",
+      "it": "deludere",
+      "examples": [
+        {
+          "en": "I won't let you down.",
+          "it": "Non ti deluderò."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.put-away",
+      "level": "B1",
+      "en": "put away",
+      "ipa": "/ˌpʊt əˈweɪ/",
+      "pos": "verbo",
+      "it": "mettere a posto",
+      "examples": [
+        {
+          "en": "Put away your toys.",
+          "it": "Metti a posto i giocattoli."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.try-out",
+      "level": "B1",
+      "en": "try out",
+      "ipa": "/ˌtraɪ ˈaʊt/",
+      "pos": "verbo",
+      "it": "provare, testare",
+      "examples": [
+        {
+          "en": "Let's try out the new method.",
+          "it": "Proviamo il nuovo metodo."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.used-to",
+      "level": "B1",
+      "en": "used to",
+      "ipa": "/ˈjustə/",
+      "pos": "espressione",
+      "it": "una volta (facevo)",
+      "examples": [
+        {
+          "en": "I used to live in Rome.",
+          "it": "Una volta vivevo a Roma."
+        }
+      ],
+      "notes": "Indica un'abitudine passata finita."
+    },
+    {
+      "id": "en.expressions.in-fact",
+      "level": "B1",
+      "en": "in fact",
+      "ipa": "/ɪn ˈfækt/",
+      "pos": "espressione",
+      "it": "in realtà, anzi",
+      "examples": [
+        {
+          "en": "In fact, it was free.",
+          "it": "In realtà era gratis."
+        }
+      ],
+      "notes": "«Infatti» si dice indeed o that's right."
+    },
+    {
+      "id": "en.expressions.actually",
+      "level": "B1",
+      "en": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "espressione",
+      "it": "in realtà",
+      "examples": [
+        {
+          "en": "Actually, I'm from Spain.",
+          "it": "In realtà sono spagnolo."
+        }
+      ],
+      "notes": "«Attualmente» è currently."
+    },
+    {
+      "id": "en.expressions.eventually",
+      "level": "B1",
+      "en": "eventually",
+      "ipa": "/ɪˈvɛntʃuəli/",
+      "pos": "espressione",
+      "it": "alla fine",
+      "examples": [
+        {
+          "en": "Eventually, we found it.",
+          "it": "Alla fine l'abbiamo trovato."
+        }
+      ],
+      "notes": "«Eventualmente» è possibly."
+    },
+    {
+      "id": "en.expressions.at-least",
+      "level": "B1",
+      "en": "at least",
+      "ipa": "/ət ˈlist/",
+      "pos": "espressione",
+      "it": "almeno",
+      "examples": [
+        {
+          "en": "It takes at least an hour.",
+          "it": "Ci vuole almeno un'ora."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.as-soon-as-possible",
+      "level": "B1",
+      "en": "as soon as possible",
+      "ipa": "/əz ˌsun əz ˈpɑsəbəl/",
+      "pos": "espressione",
+      "it": "il prima possibile",
+      "examples": [
+        {
+          "en": "Reply as soon as possible.",
+          "it": "Rispondi il prima possibile."
+        }
+      ],
+      "notes": "Spesso abbreviato ASAP."
+    },
+    {
+      "id": "en.expressions.all-of-a-sudden",
+      "level": "B1",
+      "en": "all of a sudden",
+      "ipa": "/ˌɔl əv ə ˈsʌdən/",
+      "pos": "espressione",
+      "it": "all'improvviso",
+      "examples": [
+        {
+          "en": "All of a sudden, the lights went out.",
+          "it": "All'improvviso si sono spente le luci."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.on-purpose",
+      "level": "B1",
+      "en": "on purpose",
+      "ipa": "/ɑn ˈpɜrpəs/",
+      "pos": "espressione",
+      "it": "apposta",
+      "examples": [
+        {
+          "en": "He did it on purpose.",
+          "it": "L'ha fatto apposta."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.by-chance",
+      "level": "B1",
+      "en": "by chance",
+      "ipa": "/baɪ ˈtʃæns/",
+      "pos": "espressione",
+      "it": "per caso",
+      "examples": [
+        {
+          "en": "We met by chance.",
+          "it": "Ci siamo conosciuti per caso."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.for-the-time-being",
+      "level": "B1",
+      "en": "for the time being",
+      "ipa": "/fər ðə ˌtaɪm ˈbiɪŋ/",
+      "pos": "espressione",
+      "it": "per ora",
+      "examples": [
+        {
+          "en": "For the time being, we'll stay here.",
+          "it": "Per ora restiamo qui."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.in-a-hurry",
+      "level": "B1",
+      "en": "in a hurry",
+      "ipa": "/ɪn ə ˈhɜri/",
+      "pos": "espressione",
+      "it": "di fretta",
+      "examples": [
+        {
+          "en": "I'm in a hurry.",
+          "it": "Vado di fretta."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.take-it-easy",
+      "level": "B1",
+      "en": "take it easy",
+      "ipa": "/ˌteɪk ɪt ˈizi/",
+      "pos": "espressione",
+      "it": "prendersela con calma",
+      "examples": [
+        {
+          "en": "Take it easy this weekend.",
+          "it": "Questo fine settimana prenditela comoda."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.make-sure",
+      "level": "B1",
+      "en": "make sure",
+      "ipa": "/ˌmeɪk ˈʃʊr/",
+      "pos": "espressione",
+      "it": "assicurarsi",
+      "examples": [
+        {
+          "en": "Make sure the door is locked.",
+          "it": "Assicurati che la porta sia chiusa a chiave."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.pay-attention",
+      "level": "B1",
+      "en": "pay attention",
+      "ipa": "/ˌpeɪ əˈtɛnʃən/",
+      "pos": "espressione",
+      "it": "fare attenzione",
+      "examples": [
+        {
+          "en": "Please pay attention.",
+          "it": "Fate attenzione, per favore."
+        }
+      ],
+      "notes": "Si usa pay, non «make»."
+    },
+    {
+      "id": "en.expressions.make-a-decision",
+      "level": "B1",
+      "en": "make a decision",
+      "ipa": "/ˌmeɪk ə dɪˈsɪʒən/",
+      "pos": "espressione",
+      "it": "prendere una decisione",
+      "examples": [
+        {
+          "en": "We need to make a decision.",
+          "it": "Dobbiamo prendere una decisione."
+        }
+      ],
+      "notes": "Make, non «take», in americano."
+    },
+    {
+      "id": "en.expressions.take-a-picture",
+      "level": "B1",
+      "en": "take a picture",
+      "ipa": "/ˌteɪk ə ˈpɪktʃər/",
+      "pos": "espressione",
+      "it": "fare una foto",
+      "examples": [
+        {
+          "en": "Can you take a picture of us?",
+          "it": "Ci fai una foto?"
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.do-a-favor",
+      "level": "B1",
+      "en": "do a favor",
+      "ipa": "/ˌdu ə ˈfeɪvər/",
+      "pos": "espressione",
+      "it": "fare un favore",
+      "examples": [
+        {
+          "en": "Can you do me a favor?",
+          "it": "Mi fai un favore?"
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.make-a-mistake",
+      "level": "B1",
+      "en": "make a mistake",
+      "ipa": "/ˌmeɪk ə mɪˈsteɪk/",
+      "pos": "espressione",
+      "it": "fare un errore",
+      "examples": [
+        {
+          "en": "Everyone makes mistakes.",
+          "it": "Tutti fanno errori."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.break-the-ice",
+      "level": "B1",
+      "en": "break the ice",
+      "ipa": "/ˌbreɪk ði ˈaɪs/",
+      "pos": "espressione",
+      "it": "rompere il ghiaccio",
+      "examples": [
+        {
+          "en": "A joke helped break the ice.",
+          "it": "Una battuta ha aiutato a rompere il ghiaccio."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.piece-of-cake",
+      "level": "B1",
+      "en": "piece of cake",
+      "ipa": "/ˌpis əv ˈkeɪk/",
+      "pos": "espressione",
+      "it": "un gioco da ragazzi",
+      "examples": [
+        {
+          "en": "The test was a piece of cake.",
+          "it": "Il test è stato un gioco da ragazzi."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.look-into",
+      "level": "B2",
+      "en": "look into",
+      "ipa": "/ˌlʊk ˈɪntu/",
+      "pos": "verbo",
+      "it": "indagare su",
+      "examples": [
+        {
+          "en": "We'll look into the problem.",
+          "it": "Esamineremo il problema."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.look-down-on",
+      "level": "B2",
+      "en": "look down on",
+      "ipa": "/ˌlʊk ˈdaʊn ɑn/",
+      "pos": "verbo",
+      "it": "guardare dall'alto in basso",
+      "examples": [
+        {
+          "en": "He looks down on his colleagues.",
+          "it": "Guarda i colleghi dall'alto in basso."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.look-up-to",
+      "level": "B2",
+      "en": "look up to",
+      "ipa": "/ˌlʊk ˈʌp tu/",
+      "pos": "verbo",
+      "it": "ammirare",
+      "examples": [
+        {
+          "en": "I've always looked up to my aunt.",
+          "it": "Ho sempre ammirato mia zia."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.put-up-with",
+      "level": "B2",
+      "en": "put up with",
+      "ipa": "/ˌpʊt ˈʌp wɪθ/",
+      "pos": "verbo",
+      "it": "sopportare",
+      "examples": [
+        {
+          "en": "I can't put up with the noise.",
+          "it": "Non sopporto il rumore."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.come-up-with",
+      "level": "B2",
+      "en": "come up with",
+      "ipa": "/ˌkʌm ˈʌp wɪθ/",
+      "pos": "verbo",
+      "it": "farsi venire (un'idea)",
+      "examples": [
+        {
+          "en": "She came up with a great idea.",
+          "it": "Le è venuta un'ottima idea."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.catch-up",
+      "level": "B2",
+      "en": "catch up",
+      "ipa": "/ˌkætʃ ˈʌp/",
+      "pos": "verbo",
+      "it": "mettersi in pari; aggiornarsi",
+      "examples": [
+        {
+          "en": "Let's catch up over coffee.",
+          "it": "Aggiorniamoci davanti a un caffè."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.cut-down-on",
+      "level": "B2",
+      "en": "cut down on",
+      "ipa": "/ˌkʌt ˈdaʊn ɑn/",
+      "pos": "verbo",
+      "it": "ridurre il consumo di",
+      "examples": [
+        {
+          "en": "I'm cutting down on sugar.",
+          "it": "Sto riducendo lo zucchero."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.get-rid-of",
+      "level": "B2",
+      "en": "get rid of",
+      "ipa": "/ˌgɛt ˈrɪd əv/",
+      "pos": "verbo",
+      "it": "sbarazzarsi di",
+      "examples": [
+        {
+          "en": "We got rid of the old sofa.",
+          "it": "Ci siamo sbarazzati del vecchio divano."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.go-along-with",
+      "level": "B2",
+      "en": "go along with",
+      "ipa": "/ˌgoʊ əˈlɔŋ wɪθ/",
+      "pos": "verbo",
+      "it": "accettare, assecondare",
+      "examples": [
+        {
+          "en": "I'll go along with your plan.",
+          "it": "Seguirò il tuo piano."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.back-down",
+      "level": "B2",
+      "en": "back down",
+      "ipa": "/ˌbæk ˈdaʊn/",
+      "pos": "verbo",
+      "it": "fare marcia indietro",
+      "examples": [
+        {
+          "en": "Neither side would back down.",
+          "it": "Nessuna delle due parti cedeva."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.back-out",
+      "level": "B2",
+      "en": "back out",
+      "ipa": "/ˌbæk ˈaʊt/",
+      "pos": "verbo",
+      "it": "tirarsi indietro",
+      "examples": [
+        {
+          "en": "He backed out at the last minute.",
+          "it": "Si è tirato indietro all'ultimo."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.fall-through",
+      "level": "B2",
+      "en": "fall through",
+      "ipa": "/ˌfɔl ˈθru/",
+      "pos": "verbo",
+      "it": "andare a monte",
+      "examples": [
+        {
+          "en": "The deal fell through.",
+          "it": "L'affare è saltato."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.fall-out",
+      "level": "B2",
+      "en": "fall out",
+      "ipa": "/ˌfɔl ˈaʊt/",
+      "pos": "verbo",
+      "it": "litigare (rompendo i rapporti)",
+      "examples": [
+        {
+          "en": "They fell out over money.",
+          "it": "Hanno litigato per i soldi."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.brush-up-on",
+      "level": "B2",
+      "en": "brush up on",
+      "ipa": "/ˌbrʌʃ ˈʌp ɑn/",
+      "pos": "verbo",
+      "it": "rinfrescare (una conoscenza)",
+      "examples": [
+        {
+          "en": "I need to brush up on my French.",
+          "it": "Devo rinfrescare il francese."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.count-on",
+      "level": "B2",
+      "en": "count on",
+      "ipa": "/ˈkaʊnt ɑn/",
+      "pos": "verbo",
+      "it": "contare su",
+      "examples": [
+        {
+          "en": "You can count on me.",
+          "it": "Puoi contare su di me."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.rule-out",
+      "level": "B2",
+      "en": "rule out",
+      "ipa": "/ˌrul ˈaʊt/",
+      "pos": "verbo",
+      "it": "escludere",
+      "examples": [
+        {
+          "en": "We can't rule out that option.",
+          "it": "Non possiamo escludere questa opzione."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.sort-out",
+      "level": "B2",
+      "en": "sort out",
+      "ipa": "/ˌsɔrt ˈaʊt/",
+      "pos": "verbo",
+      "it": "sistemare, risolvere",
+      "examples": [
+        {
+          "en": "I'll sort it out tomorrow.",
+          "it": "Lo sistemo domani."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.turn-out",
+      "level": "B2",
+      "en": "turn out",
+      "ipa": "/ˌtɜrn ˈaʊt/",
+      "pos": "verbo",
+      "it": "rivelarsi",
+      "examples": [
+        {
+          "en": "It turned out to be true.",
+          "it": "Si è rivelato vero."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.end-up",
+      "level": "B2",
+      "en": "end up",
+      "ipa": "/ˌɛnd ˈʌp/",
+      "pos": "verbo",
+      "it": "finire per",
+      "examples": [
+        {
+          "en": "We ended up staying home.",
+          "it": "Abbiamo finito per restare a casa."
+        }
+      ],
+      "notes": "Seguito da -ing."
+    },
+    {
+      "id": "en.expressions.make-out",
+      "level": "B2",
+      "en": "make out",
+      "ipa": "/ˌmeɪk ˈaʊt/",
+      "pos": "verbo",
+      "it": "distinguere (a fatica)",
+      "examples": [
+        {
+          "en": "I can't make out the words.",
+          "it": "Non riesco a distinguere le parole."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.stick-to",
+      "level": "B2",
+      "en": "stick to",
+      "ipa": "/ˈstɪk tu/",
+      "pos": "verbo",
+      "it": "attenersi a",
+      "examples": [
+        {
+          "en": "Let's stick to the plan.",
+          "it": "Atteniamoci al piano."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.stand-out",
+      "level": "B2",
+      "en": "stand out",
+      "ipa": "/ˌstænd ˈaʊt/",
+      "pos": "verbo",
+      "it": "distinguersi, spiccare",
+      "examples": [
+        {
+          "en": "Her résumé really stands out.",
+          "it": "Il suo curriculum spicca davvero."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.wear-out",
+      "level": "B2",
+      "en": "wear out",
+      "ipa": "/ˌwɛr ˈaʊt/",
+      "pos": "verbo",
+      "it": "consumare; sfinire",
+      "examples": [
+        {
+          "en": "These shoes are worn out.",
+          "it": "Queste scarpe sono consumate."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.wind-up",
+      "level": "B2",
+      "en": "wind up",
+      "ipa": "/ˌwaɪnd ˈʌp/",
+      "pos": "verbo",
+      "it": "ritrovarsi; concludere",
+      "examples": [
+        {
+          "en": "We wound up at a tiny bar.",
+          "it": "Siamo finiti in un piccolo bar."
+        }
+      ],
+      "notes": "Si pronuncia /waɪnd/, non come il vento."
+    },
+    {
+      "id": "en.expressions.burn-out",
+      "level": "B2",
+      "en": "burn out",
+      "ipa": "/ˌbɜrn ˈaʊt/",
+      "pos": "verbo",
+      "it": "esaurirsi",
+      "examples": [
+        {
+          "en": "You'll burn out if you don't rest.",
+          "it": "Se non ti riposi ti esaurirai."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.pull-off",
+      "level": "B2",
+      "en": "pull off",
+      "ipa": "/ˌpʊl ˈɔf/",
+      "pos": "verbo",
+      "it": "riuscire in un'impresa difficile",
+      "examples": [
+        {
+          "en": "I can't believe we pulled it off.",
+          "it": "Non ci credo che ce l'abbiamo fatta."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.set-back",
+      "level": "B2",
+      "en": "set back",
+      "ipa": "/ˌsɛt ˈbæk/",
+      "pos": "verbo",
+      "it": "ritardare, intralciare",
+      "examples": [
+        {
+          "en": "The storm set back the work.",
+          "it": "Il temporale ha rallentato i lavori."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.live-up-to",
+      "level": "B2",
+      "en": "live up to",
+      "ipa": "/ˌlɪv ˈʌp tu/",
+      "pos": "verbo",
+      "it": "essere all'altezza di",
+      "examples": [
+        {
+          "en": "The movie didn't live up to expectations.",
+          "it": "Il film non è stato all'altezza delle aspettative."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.once-in-a-blue-moon",
+      "level": "B2",
+      "en": "once in a blue moon",
+      "ipa": "/ˌwʌns ɪn ə ˌblu ˈmun/",
+      "pos": "espressione",
+      "it": "molto raramente",
+      "examples": [
+        {
+          "en": "I eat out once in a blue moon.",
+          "it": "Mangio fuori una volta ogni morte di papa."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.break-a-leg",
+      "level": "B2",
+      "en": "break a leg",
+      "ipa": "/ˌbreɪk ə ˈlɛg/",
+      "pos": "espressione",
+      "it": "in bocca al lupo",
+      "examples": [
+        {
+          "en": "You're on next. Break a leg!",
+          "it": "Tocca a te. In bocca al lupo!"
+        }
+      ],
+      "notes": "Si usa soprattutto prima di uno spettacolo."
+    },
+    {
+      "id": "en.expressions.cost-an-arm-and-a-leg",
+      "level": "B2",
+      "en": "cost an arm and a leg",
+      "ipa": "/ˌkɔst ən ˈɑrm ənd ə ˈlɛg/",
+      "pos": "espressione",
+      "it": "costare un occhio della testa",
+      "examples": [
+        {
+          "en": "That car cost an arm and a leg.",
+          "it": "Quella macchina è costata un occhio della testa."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.hit-the-books",
+      "level": "B2",
+      "en": "hit the books",
+      "ipa": "/ˌhɪt ðə ˈbʊks/",
+      "pos": "espressione",
+      "it": "mettersi a studiare",
+      "examples": [
+        {
+          "en": "I have to hit the books tonight.",
+          "it": "Stasera devo mettermi sui libri."
+        }
+      ],
+      "notes": "Informale."
+    },
+    {
+      "id": "en.expressions.hit-the-road",
+      "level": "B2",
+      "en": "hit the road",
+      "ipa": "/ˌhɪt ðə ˈroʊd/",
+      "pos": "espressione",
+      "it": "mettersi in viaggio, andare",
+      "examples": [
+        {
+          "en": "It's late, let's hit the road.",
+          "it": "È tardi, andiamo."
+        }
+      ],
+      "notes": "Informale."
+    },
+    {
+      "id": "en.expressions.call-it-a-day",
+      "level": "B2",
+      "en": "call it a day",
+      "ipa": "/ˌkɔl ɪt ə ˈdeɪ/",
+      "pos": "espressione",
+      "it": "chiudere per oggi",
+      "examples": [
+        {
+          "en": "Let's call it a day.",
+          "it": "Per oggi basta così."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.get-the-hang-of-it",
+      "level": "B2",
+      "en": "get the hang of it",
+      "ipa": "/ˌgɛt ðə ˈhæŋ əv ɪt/",
+      "pos": "espressione",
+      "it": "prenderci la mano",
+      "examples": [
+        {
+          "en": "You'll soon get the hang of it.",
+          "it": "Ci prenderai presto la mano."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.on-the-same-page",
+      "level": "B2",
+      "en": "on the same page",
+      "ipa": "/ɑn ðə ˌseɪm ˈpeɪdʒ/",
+      "pos": "espressione",
+      "it": "intendersi, essere allineati",
+      "examples": [
+        {
+          "en": "Let's make sure we're on the same page.",
+          "it": "Assicuriamoci di intenderci."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.out-of-the-blue",
+      "level": "B2",
+      "en": "out of the blue",
+      "ipa": "/ˌaʊt əv ðə ˈblu/",
+      "pos": "espressione",
+      "it": "di punto in bianco",
+      "examples": [
+        {
+          "en": "He called me out of the blue.",
+          "it": "Mi ha chiamato di punto in bianco."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.pull-someones-leg",
+      "level": "B2",
+      "en": "pull someone's leg",
+      "ipa": "/ˌpʊl ˌsʌmwʌnz ˈlɛg/",
+      "pos": "espressione",
+      "it": "prendere in giro",
+      "examples": [
+        {
+          "en": "Relax, I'm pulling your leg.",
+          "it": "Tranquillo, ti sto prendendo in giro."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.so-far-so-good",
+      "level": "B2",
+      "en": "so far so good",
+      "ipa": "/ˌsoʊ ˌfɑr ˌsoʊ ˈgʊd/",
+      "pos": "espressione",
+      "it": "fin qui tutto bene",
+      "examples": [
+        {
+          "en": "How's the new job? So far so good.",
+          "it": "Come va il nuovo lavoro? Fin qui tutto bene."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.speak-of-the-devil",
+      "level": "B2",
+      "en": "speak of the devil",
+      "ipa": "/ˌspik əv ðə ˈdɛvəl/",
+      "pos": "espressione",
+      "it": "lupus in fabula; parli del diavolo (e spuntano le corna)",
+      "examples": [
+        {
+          "en": "Speak of the devil, here's Mark.",
+          "it": "Lupus in fabula, ecco Mark."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.the-ball-is-in-your-court",
+      "level": "B2",
+      "en": "the ball is in your court",
+      "ipa": "/ðə ˌbɔl ɪz ɪn jər ˈkɔrt/",
+      "pos": "espressione",
+      "it": "la palla passa a te",
+      "examples": [
+        {
+          "en": "I've made my offer; the ball is in your court.",
+          "it": "La mia offerta l'ho fatta: ora tocca a te."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.think-outside-the-box",
+      "level": "B2",
+      "en": "think outside the box",
+      "ipa": "/ˌθɪŋk aʊtˌsaɪd ðə ˈbɑks/",
+      "pos": "espressione",
+      "it": "pensare fuori dagli schemi",
+      "examples": [
+        {
+          "en": "We need to think outside the box.",
+          "it": "Dobbiamo pensare fuori dagli schemi."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.better-late-than-never",
+      "level": "B2",
+      "en": "better late than never",
+      "ipa": "/ˌbɛtər ˌleɪt ðən ˈnɛvər/",
+      "pos": "espressione",
+      "it": "meglio tardi che mai",
+      "examples": [
+        {
+          "en": "You're here! Better late than never.",
+          "it": "Eccoti! Meglio tardi che mai."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.cut-corners",
+      "level": "B2",
+      "en": "cut corners",
+      "ipa": "/ˌkʌt ˈkɔrnərz/",
+      "pos": "espressione",
+      "it": "fare le cose al risparmio",
+      "examples": [
+        {
+          "en": "Don't cut corners on safety.",
+          "it": "Sulla sicurezza non si risparmia."
+        }
+      ]
+    },
+    {
+      "id": "en.expressions.in-the-long-run",
+      "level": "B2",
+      "en": "in the long run",
+      "ipa": "/ɪn ðə ˌlɔŋ ˈrʌn/",
+      "pos": "espressione",
+      "it": "a lungo andare",
+      "examples": [
+        {
+          "en": "It's cheaper in the long run.",
+          "it": "A lungo andare costa meno."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": "en.a2.prepositions-place",
+  "level": "A2",
+  "title": "In, on, at con i luoghi",
+  "rule": "*In* indica l'interno di uno spazio o di un'area: *in the kitchen*, *in the box*, *in Rome*, *in Italy*, *in the park*.\n\n*On* indica una superficie o una linea: *on the table*, *on the wall*, *on the floor*, *on the second floor*. In americano anche le vie vogliono *on*: *on Main Street*.\n\n*At* indica un punto preciso o un luogo in cui si svolge un'attività: *at the bus stop*, *at the door*, *at home*, *at work*, *at school*, *at the airport*, e gli indirizzi completi: *at 25 Oak Street*.",
+  "table": {
+    "headers": [
+      "Preposizione",
+      "Idea",
+      "Esempi"
+    ],
+    "rows": [
+      [
+        "in",
+        "dentro, area",
+        "in the car, in New York, in bed"
+      ],
+      [
+        "on",
+        "superficie, linea, piano",
+        "on the desk, on the wall, on the 3rd floor, on Park Avenue"
+      ],
+      [
+        "at",
+        "punto, attività, indirizzo",
+        "at home, at work, at the station, at 10 Pine Street"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "Your keys are on the table.",
+      "it": "Le tue chiavi sono sul tavolo."
+    },
+    {
+      "en": "She lives in Chicago.",
+      "it": "Vive a Chicago."
+    },
+    {
+      "en": "I'm at the airport.",
+      "it": "Sono all'aeroporto."
+    },
+    {
+      "en": "Our office is on the fifth floor.",
+      "it": "Il nostro ufficio è al quinto piano."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I live at Milan.",
+      "right": "I live in Milan.",
+      "why": "Con città e paesi si usa in."
+    },
+    {
+      "wrong": "The picture is in the wall.",
+      "right": "The picture is on the wall.",
+      "why": "La parete è una superficie: on."
+    },
+    {
+      "wrong": "I'm in home.",
+      "right": "I'm at home.",
+      "why": "Si dice at home, at work, at school."
+    },
+    {
+      "wrong": "My apartment is in the third floor.",
+      "right": "My apartment is on the third floor.",
+      "why": "Con i piani si usa on."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a2.prepositions-place.ex01",
+      "type": "fill",
+      "prompt": "There is a picture ___ the wall.",
+      "answers": [
+        "on"
+      ]
+    },
+    {
+      "id": "en.a2.prepositions-place.ex02",
+      "type": "fill",
+      "prompt": "I'll meet you ___ the bus stop.",
+      "answers": [
+        "at"
+      ]
+    },
+    {
+      "id": "en.a2.prepositions-place.ex03",
+      "type": "fill",
+      "prompt": "My parents live ___ a small town.",
+      "answers": [
+        "in"
+      ]
+    },
+    {
+      "id": "en.a2.prepositions-place.ex04",
+      "type": "choice",
+      "prompt": "Is your brother ___ home?",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "answer": "at"
+    },
+    {
+      "id": "en.a2.prepositions-place.ex05",
+      "type": "choice",
+      "prompt": "The store is ___ Fifth Avenue.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "answer": "on"
+    },
+    {
+      "id": "en.a2.prepositions-place.ex06",
+      "type": "choice",
+      "prompt": "The milk is ___ the fridge.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "en.a2.prepositions-place.ex07",
+      "type": "fix",
+      "prompt": "We arrived in the airport at six.",
+      "answers": [
+        "We arrived at the airport at six."
+      ]
+    },
+    {
+      "id": "en.a2.prepositions-place.ex08",
+      "type": "fix",
+      "prompt": "My office is in the second floor.",
+      "answers": [
+        "My office is on the second floor."
+      ]
+    },
+    {
+      "id": "en.a2.prepositions-place.ex09",
+      "type": "order",
+      "prompt": "Il gatto è sul letto.",
+      "answers": [
+        "The cat is on the bed."
+      ]
+    },
+    {
+      "id": "en.a2.prepositions-place.ex10",
+      "type": "translate",
+      "prompt": "Lavoro in un ospedale.",
+      "answers": [
+        "I work in a hospital.",
+        "I work at a hospital."
+      ]
+    },
+    {
+      "id": "en.a2.prepositions-place.ex11",
+      "type": "translate",
+      "prompt": "Sono al lavoro.",
+      "answers": [
+        "I'm at work."
+      ]
+    },
+    {
+      "id": "en.a2.prepositions-place.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico ti chiama e chiede dove sei. Sei alla stazione.",
+      "options": [
+        "I'm at the station.",
+        "I'm on the station.",
+        "I'm to the station.",
+        "I'm at station."
+      ],
+      "answer": "I'm at the station."
+    }
+  ]
+}

@@ -1,0 +1,1668 @@
+{
+  "topic": "nature",
+  "words": [
+    {
+      "id": "en.nature.sun",
+      "level": "A1",
+      "en": "sun",
+      "ipa": "/sʌn/",
+      "pos": "sostantivo",
+      "it": "sole",
+      "examples": [
+        {
+          "en": "The sun is hot today.",
+          "it": "Oggi il sole scotta."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.rain",
+      "level": "A1",
+      "en": "rain",
+      "ipa": "/reɪn/",
+      "pos": "sostantivo",
+      "it": "pioggia",
+      "examples": [
+        {
+          "en": "I love the sound of rain.",
+          "it": "Adoro il rumore della pioggia."
+        }
+      ],
+      "notes": "Come verbo significa «piovere»: It rains a lot here."
+    },
+    {
+      "id": "en.nature.snow",
+      "level": "A1",
+      "en": "snow",
+      "ipa": "/snoʊ/",
+      "pos": "sostantivo",
+      "it": "neve",
+      "examples": [
+        {
+          "en": "The snow is deep.",
+          "it": "La neve è alta."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.wind",
+      "level": "A1",
+      "en": "wind",
+      "ipa": "/wɪnd/",
+      "pos": "sostantivo",
+      "it": "vento",
+      "examples": [
+        {
+          "en": "The wind is strong.",
+          "it": "Il vento è forte."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.cloud",
+      "level": "A1",
+      "en": "cloud",
+      "ipa": "/klaʊd/",
+      "pos": "sostantivo",
+      "it": "nuvola",
+      "examples": [
+        {
+          "en": "There's a dark cloud.",
+          "it": "C'è una nuvola scura."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.sky",
+      "level": "A1",
+      "en": "sky",
+      "ipa": "/skaɪ/",
+      "pos": "sostantivo",
+      "it": "cielo",
+      "examples": [
+        {
+          "en": "The sky is blue.",
+          "it": "Il cielo è azzurro."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.weather",
+      "level": "A1",
+      "en": "weather",
+      "ipa": "/ˈwɛðər/",
+      "pos": "sostantivo",
+      "it": "tempo (meteo)",
+      "examples": [
+        {
+          "en": "The weather is nice.",
+          "it": "Il tempo è bello."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.tree",
+      "level": "A1",
+      "en": "tree",
+      "ipa": "/tri/",
+      "pos": "sostantivo",
+      "it": "albero",
+      "examples": [
+        {
+          "en": "There's a tree in the yard.",
+          "it": "C'è un albero in cortile."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.flower",
+      "level": "A1",
+      "en": "flower",
+      "ipa": "/ˈflaʊər/",
+      "pos": "sostantivo",
+      "it": "fiore",
+      "examples": [
+        {
+          "en": "She gave me a flower.",
+          "it": "Mi ha regalato un fiore."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.grass",
+      "level": "A1",
+      "en": "grass",
+      "ipa": "/græs/",
+      "pos": "sostantivo",
+      "it": "erba",
+      "examples": [
+        {
+          "en": "Sit on the grass.",
+          "it": "Siediti sull'erba."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.sea",
+      "level": "A1",
+      "en": "sea",
+      "ipa": "/si/",
+      "pos": "sostantivo",
+      "it": "mare",
+      "examples": [
+        {
+          "en": "We swim in the sea.",
+          "it": "Nuotiamo in mare."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.lake",
+      "level": "A1",
+      "en": "lake",
+      "ipa": "/leɪk/",
+      "pos": "sostantivo",
+      "it": "lago",
+      "examples": [
+        {
+          "en": "The lake is calm.",
+          "it": "Il lago è calmo."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.animal",
+      "level": "A1",
+      "en": "animal",
+      "ipa": "/ˈænəməl/",
+      "pos": "sostantivo",
+      "it": "animale",
+      "examples": [
+        {
+          "en": "What's your favorite animal?",
+          "it": "Qual è il tuo animale preferito?"
+        }
+      ]
+    },
+    {
+      "id": "en.nature.dog",
+      "level": "A1",
+      "en": "dog",
+      "ipa": "/dɔg/",
+      "pos": "sostantivo",
+      "it": "cane",
+      "examples": [
+        {
+          "en": "We have a dog.",
+          "it": "Abbiamo un cane."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.cat",
+      "level": "A1",
+      "en": "cat",
+      "ipa": "/kæt/",
+      "pos": "sostantivo",
+      "it": "gatto",
+      "examples": [
+        {
+          "en": "The cat is asleep.",
+          "it": "Il gatto dorme."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.bird",
+      "level": "A1",
+      "en": "bird",
+      "ipa": "/bɜrd/",
+      "pos": "sostantivo",
+      "it": "uccello",
+      "examples": [
+        {
+          "en": "A bird is singing.",
+          "it": "Un uccello canta."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.horse",
+      "level": "A1",
+      "en": "horse",
+      "ipa": "/hɔrs/",
+      "pos": "sostantivo",
+      "it": "cavallo",
+      "examples": [
+        {
+          "en": "She rides a horse.",
+          "it": "Va a cavallo."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.cow",
+      "level": "A1",
+      "en": "cow",
+      "ipa": "/kaʊ/",
+      "pos": "sostantivo",
+      "it": "mucca",
+      "examples": [
+        {
+          "en": "The cows are in the field.",
+          "it": "Le mucche sono nel campo."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.warm",
+      "level": "A1",
+      "en": "warm",
+      "ipa": "/wɔrm/",
+      "pos": "aggettivo",
+      "it": "caldo (tiepido)",
+      "examples": [
+        {
+          "en": "It's warm outside.",
+          "it": "Fuori fa caldo."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.cool",
+      "level": "A1",
+      "en": "cool",
+      "ipa": "/kul/",
+      "pos": "aggettivo",
+      "it": "fresco",
+      "examples": [
+        {
+          "en": "The evening is cool.",
+          "it": "La serata è fresca."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.sunny",
+      "level": "A1",
+      "en": "sunny",
+      "ipa": "/ˈsʌni/",
+      "pos": "aggettivo",
+      "it": "soleggiato",
+      "examples": [
+        {
+          "en": "It's a sunny day.",
+          "it": "È una giornata di sole."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.rainy",
+      "level": "A1",
+      "en": "rainy",
+      "ipa": "/ˈreɪni/",
+      "pos": "aggettivo",
+      "it": "piovoso",
+      "examples": [
+        {
+          "en": "I stay in on rainy days.",
+          "it": "Nei giorni piovosi resto a casa."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.spring",
+      "level": "A1",
+      "en": "spring",
+      "ipa": "/sprɪŋ/",
+      "pos": "sostantivo",
+      "it": "primavera",
+      "examples": [
+        {
+          "en": "Flowers bloom in spring.",
+          "it": "In primavera sbocciano i fiori."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.summer",
+      "level": "A1",
+      "en": "summer",
+      "ipa": "/ˈsʌmər/",
+      "pos": "sostantivo",
+      "it": "estate",
+      "examples": [
+        {
+          "en": "We travel in summer.",
+          "it": "D'estate viaggiamo."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.fall",
+      "level": "A1",
+      "en": "fall",
+      "ipa": "/fɔl/",
+      "pos": "sostantivo",
+      "it": "autunno",
+      "examples": [
+        {
+          "en": "The leaves turn red in fall.",
+          "it": "In autunno le foglie diventano rosse."
+        }
+      ],
+      "notes": "In britannico: autumn."
+    },
+    {
+      "id": "en.nature.winter",
+      "level": "A1",
+      "en": "winter",
+      "ipa": "/ˈwɪntər/",
+      "pos": "sostantivo",
+      "it": "inverno",
+      "examples": [
+        {
+          "en": "Winter is cold here.",
+          "it": "Qui l'inverno è freddo."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.temperature",
+      "level": "A2",
+      "en": "temperature",
+      "ipa": "/ˈtɛmprətʃər/",
+      "pos": "sostantivo",
+      "it": "temperatura",
+      "examples": [
+        {
+          "en": "The temperature is dropping.",
+          "it": "La temperatura sta scendendo."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.degree",
+      "level": "A2",
+      "en": "degree",
+      "ipa": "/dɪˈgri/",
+      "pos": "sostantivo",
+      "it": "grado",
+      "examples": [
+        {
+          "en": "It's seventy degrees.",
+          "it": "Ci sono settanta gradi."
+        }
+      ],
+      "notes": "Gli americani usano i gradi Fahrenheit: 70 °F sono circa 21 °C."
+    },
+    {
+      "id": "en.nature.storm",
+      "level": "A2",
+      "en": "storm",
+      "ipa": "/stɔrm/",
+      "pos": "sostantivo",
+      "it": "temporale",
+      "examples": [
+        {
+          "en": "A storm is coming.",
+          "it": "Arriva un temporale."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.thunder",
+      "level": "A2",
+      "en": "thunder",
+      "ipa": "/ˈθʌndər/",
+      "pos": "sostantivo",
+      "it": "tuono",
+      "examples": [
+        {
+          "en": "The thunder woke me.",
+          "it": "Il tuono mi ha svegliato."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.lightning",
+      "level": "A2",
+      "en": "lightning",
+      "ipa": "/ˈlaɪtnɪŋ/",
+      "pos": "sostantivo",
+      "it": "fulmine",
+      "examples": [
+        {
+          "en": "Lightning struck the tree.",
+          "it": "Un fulmine ha colpito l'albero."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.fog",
+      "level": "A2",
+      "en": "fog",
+      "ipa": "/fɑg/",
+      "pos": "sostantivo",
+      "it": "nebbia",
+      "examples": [
+        {
+          "en": "The fog is thick.",
+          "it": "La nebbia è fitta."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.ice",
+      "level": "A2",
+      "en": "ice",
+      "ipa": "/aɪs/",
+      "pos": "sostantivo",
+      "it": "ghiaccio",
+      "examples": [
+        {
+          "en": "Be careful on the ice.",
+          "it": "Attento al ghiaccio."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.rainbow",
+      "level": "A2",
+      "en": "rainbow",
+      "ipa": "/ˈreɪnˌboʊ/",
+      "pos": "sostantivo",
+      "it": "arcobaleno",
+      "examples": [
+        {
+          "en": "Look, a rainbow!",
+          "it": "Guarda, un arcobaleno!"
+        }
+      ]
+    },
+    {
+      "id": "en.nature.forest",
+      "level": "A2",
+      "en": "forest",
+      "ipa": "/ˈfɔrəst/",
+      "pos": "sostantivo",
+      "it": "foresta",
+      "examples": [
+        {
+          "en": "We walked in the forest.",
+          "it": "Abbiamo camminato nel bosco."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.wood",
+      "level": "A2",
+      "en": "wood",
+      "ipa": "/wʊd/",
+      "pos": "sostantivo",
+      "it": "legno; bosco",
+      "examples": [
+        {
+          "en": "The table is made of wood.",
+          "it": "Il tavolo è di legno."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.hill",
+      "level": "A2",
+      "en": "hill",
+      "ipa": "/hɪl/",
+      "pos": "sostantivo",
+      "it": "collina",
+      "examples": [
+        {
+          "en": "The house is on a hill.",
+          "it": "La casa è su una collina."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.valley",
+      "level": "A2",
+      "en": "valley",
+      "ipa": "/ˈvæli/",
+      "pos": "sostantivo",
+      "it": "valle",
+      "examples": [
+        {
+          "en": "The village is in a valley.",
+          "it": "Il paese è in una valle."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.waterfall",
+      "level": "A2",
+      "en": "waterfall",
+      "ipa": "/ˈwɔtərˌfɔl/",
+      "pos": "sostantivo",
+      "it": "cascata",
+      "examples": [
+        {
+          "en": "We hiked to the waterfall.",
+          "it": "Siamo andati a piedi fino alla cascata."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.desert",
+      "level": "A2",
+      "en": "desert",
+      "ipa": "/ˈdɛzərt/",
+      "pos": "sostantivo",
+      "it": "deserto",
+      "examples": [
+        {
+          "en": "The desert is very dry.",
+          "it": "Il deserto è molto secco."
+        }
+      ],
+      "notes": "Accento sulla prima sillaba; dessert è il dolce."
+    },
+    {
+      "id": "en.nature.rock",
+      "level": "A2",
+      "en": "rock",
+      "ipa": "/rɑk/",
+      "pos": "sostantivo",
+      "it": "roccia",
+      "examples": [
+        {
+          "en": "He sat on a rock.",
+          "it": "Si è seduto su una roccia."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.stone",
+      "level": "A2",
+      "en": "stone",
+      "ipa": "/stoʊn/",
+      "pos": "sostantivo",
+      "it": "pietra",
+      "examples": [
+        {
+          "en": "The wall is made of stone.",
+          "it": "Il muro è di pietra."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.sand",
+      "level": "A2",
+      "en": "sand",
+      "ipa": "/sænd/",
+      "pos": "sostantivo",
+      "it": "sabbia",
+      "examples": [
+        {
+          "en": "The sand is hot.",
+          "it": "La sabbia scotta."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.wave",
+      "level": "A2",
+      "en": "wave",
+      "ipa": "/weɪv/",
+      "pos": "sostantivo",
+      "it": "onda",
+      "examples": [
+        {
+          "en": "The waves are high.",
+          "it": "Le onde sono alte."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.leaf",
+      "level": "A2",
+      "en": "leaf",
+      "ipa": "/lif/",
+      "pos": "sostantivo",
+      "it": "foglia",
+      "examples": [
+        {
+          "en": "A leaf fell.",
+          "it": "È caduta una foglia."
+        }
+      ],
+      "notes": "Plurale: leaves."
+    },
+    {
+      "id": "en.nature.root",
+      "level": "A2",
+      "en": "root",
+      "ipa": "/rut/",
+      "pos": "sostantivo",
+      "it": "radice",
+      "examples": [
+        {
+          "en": "The roots are deep.",
+          "it": "Le radici sono profonde."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.moon",
+      "level": "A2",
+      "en": "moon",
+      "ipa": "/mun/",
+      "pos": "sostantivo",
+      "it": "luna",
+      "examples": [
+        {
+          "en": "The moon is full.",
+          "it": "C'è la luna piena."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.star",
+      "level": "A2",
+      "en": "star",
+      "ipa": "/stɑr/",
+      "pos": "sostantivo",
+      "it": "stella",
+      "examples": [
+        {
+          "en": "We saw many stars.",
+          "it": "Abbiamo visto molte stelle."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.sheep",
+      "level": "A2",
+      "en": "sheep",
+      "ipa": "/ʃip/",
+      "pos": "sostantivo",
+      "it": "pecora",
+      "examples": [
+        {
+          "en": "The sheep are white.",
+          "it": "Le pecore sono bianche."
+        }
+      ],
+      "notes": "Il plurale è uguale."
+    },
+    {
+      "id": "en.nature.pig",
+      "level": "A2",
+      "en": "pig",
+      "ipa": "/pɪg/",
+      "pos": "sostantivo",
+      "it": "maiale",
+      "examples": [
+        {
+          "en": "The pig is in the mud.",
+          "it": "Il maiale è nel fango."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.goat",
+      "level": "A2",
+      "en": "goat",
+      "ipa": "/goʊt/",
+      "pos": "sostantivo",
+      "it": "capra",
+      "examples": [
+        {
+          "en": "The goat eats everything.",
+          "it": "La capra mangia di tutto."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.chicken",
+      "level": "A2",
+      "en": "chicken",
+      "ipa": "/ˈtʃɪkən/",
+      "pos": "sostantivo",
+      "it": "gallina, pollo",
+      "examples": [
+        {
+          "en": "They keep chickens.",
+          "it": "Allevano galline."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.duck",
+      "level": "A2",
+      "en": "duck",
+      "ipa": "/dʌk/",
+      "pos": "sostantivo",
+      "it": "anatra",
+      "examples": [
+        {
+          "en": "Feed the ducks.",
+          "it": "Dai da mangiare alle anatre."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.rabbit",
+      "level": "A2",
+      "en": "rabbit",
+      "ipa": "/ˈræbət/",
+      "pos": "sostantivo",
+      "it": "coniglio",
+      "examples": [
+        {
+          "en": "The rabbit is fast.",
+          "it": "Il coniglio è veloce."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.mouse",
+      "level": "A2",
+      "en": "mouse",
+      "ipa": "/maʊs/",
+      "pos": "sostantivo",
+      "it": "topo",
+      "examples": [
+        {
+          "en": "There's a mouse in the kitchen.",
+          "it": "C'è un topo in cucina."
+        }
+      ],
+      "notes": "Plurale: mice."
+    },
+    {
+      "id": "en.nature.bear",
+      "level": "A2",
+      "en": "bear",
+      "ipa": "/bɛr/",
+      "pos": "sostantivo",
+      "it": "orso",
+      "examples": [
+        {
+          "en": "We saw a bear.",
+          "it": "Abbiamo visto un orso."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.wolf",
+      "level": "A2",
+      "en": "wolf",
+      "ipa": "/wʊlf/",
+      "pos": "sostantivo",
+      "it": "lupo",
+      "examples": [
+        {
+          "en": "Wolves live in packs.",
+          "it": "I lupi vivono in branco."
+        }
+      ],
+      "notes": "Plurale: wolves."
+    },
+    {
+      "id": "en.nature.lion",
+      "level": "A2",
+      "en": "lion",
+      "ipa": "/ˈlaɪən/",
+      "pos": "sostantivo",
+      "it": "leone",
+      "examples": [
+        {
+          "en": "The lion is resting.",
+          "it": "Il leone riposa."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.elephant",
+      "level": "A2",
+      "en": "elephant",
+      "ipa": "/ˈɛləfənt/",
+      "pos": "sostantivo",
+      "it": "elefante",
+      "examples": [
+        {
+          "en": "Elephants have long memories.",
+          "it": "Gli elefanti hanno buona memoria."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.monkey",
+      "level": "A2",
+      "en": "monkey",
+      "ipa": "/ˈmʌŋki/",
+      "pos": "sostantivo",
+      "it": "scimmia",
+      "examples": [
+        {
+          "en": "The monkey stole my hat.",
+          "it": "La scimmia mi ha rubato il cappello."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.snake",
+      "level": "A2",
+      "en": "snake",
+      "ipa": "/sneɪk/",
+      "pos": "sostantivo",
+      "it": "serpente",
+      "examples": [
+        {
+          "en": "I'm afraid of snakes.",
+          "it": "Ho paura dei serpenti."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.insect",
+      "level": "A2",
+      "en": "insect",
+      "ipa": "/ˈɪnˌsɛkt/",
+      "pos": "sostantivo",
+      "it": "insetto",
+      "examples": [
+        {
+          "en": "Insects bite me.",
+          "it": "Gli insetti mi pungono."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.bee",
+      "level": "A2",
+      "en": "bee",
+      "ipa": "/bi/",
+      "pos": "sostantivo",
+      "it": "ape",
+      "examples": [
+        {
+          "en": "A bee stung me.",
+          "it": "Mi ha punto un'ape."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.butterfly",
+      "level": "A2",
+      "en": "butterfly",
+      "ipa": "/ˈbʌtərˌflaɪ/",
+      "pos": "sostantivo",
+      "it": "farfalla",
+      "examples": [
+        {
+          "en": "A butterfly landed on my hand.",
+          "it": "Una farfalla si è posata sulla mia mano."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.windy",
+      "level": "A2",
+      "en": "windy",
+      "ipa": "/ˈwɪndi/",
+      "pos": "aggettivo",
+      "it": "ventoso",
+      "examples": [
+        {
+          "en": "It's very windy today.",
+          "it": "Oggi c'è molto vento."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.cloudy",
+      "level": "A2",
+      "en": "cloudy",
+      "ipa": "/ˈklaʊdi/",
+      "pos": "aggettivo",
+      "it": "nuvoloso",
+      "examples": [
+        {
+          "en": "It's cloudy this morning.",
+          "it": "Stamattina è nuvoloso."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.foggy",
+      "level": "A2",
+      "en": "foggy",
+      "ipa": "/ˈfɑgi/",
+      "pos": "aggettivo",
+      "it": "nebbioso",
+      "examples": [
+        {
+          "en": "It was a foggy night.",
+          "it": "Era una notte di nebbia."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.dry",
+      "level": "A2",
+      "en": "dry",
+      "ipa": "/draɪ/",
+      "pos": "aggettivo",
+      "it": "secco, asciutto",
+      "examples": [
+        {
+          "en": "The soil is dry.",
+          "it": "Il terreno è secco."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.wet",
+      "level": "A2",
+      "en": "wet",
+      "ipa": "/wɛt/",
+      "pos": "aggettivo",
+      "it": "bagnato",
+      "examples": [
+        {
+          "en": "My socks are wet.",
+          "it": "Ho i calzini bagnati."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.shine",
+      "level": "A2",
+      "en": "shine",
+      "ipa": "/ʃaɪn/",
+      "pos": "verbo",
+      "it": "splendere",
+      "examples": [
+        {
+          "en": "The sun is shining.",
+          "it": "Splende il sole."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.climate",
+      "level": "B1",
+      "en": "climate",
+      "ipa": "/ˈklaɪmət/",
+      "pos": "sostantivo",
+      "it": "clima",
+      "examples": [
+        {
+          "en": "The climate is mild.",
+          "it": "Il clima è mite."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.forecast",
+      "level": "B1",
+      "en": "forecast",
+      "ipa": "/ˈfɔrˌkæst/",
+      "pos": "sostantivo",
+      "it": "previsione",
+      "examples": [
+        {
+          "en": "What's the forecast?",
+          "it": "Quali sono le previsioni?"
+        }
+      ]
+    },
+    {
+      "id": "en.nature.humidity",
+      "level": "B1",
+      "en": "humidity",
+      "ipa": "/hjuˈmɪdəti/",
+      "pos": "sostantivo",
+      "it": "umidità",
+      "examples": [
+        {
+          "en": "The humidity is high.",
+          "it": "L'umidità è alta."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.heat-wave",
+      "level": "B1",
+      "en": "heat wave",
+      "ipa": "/ˈhit weɪv/",
+      "pos": "sostantivo",
+      "it": "ondata di caldo",
+      "examples": [
+        {
+          "en": "A heat wave hit Europe.",
+          "it": "Un'ondata di caldo ha colpito l'Europa."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.flood",
+      "level": "B1",
+      "en": "flood",
+      "ipa": "/flʌd/",
+      "pos": "sostantivo",
+      "it": "alluvione",
+      "examples": [
+        {
+          "en": "The flood destroyed homes.",
+          "it": "L'alluvione ha distrutto delle case."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.drought",
+      "level": "B1",
+      "en": "drought",
+      "ipa": "/draʊt/",
+      "pos": "sostantivo",
+      "it": "siccità",
+      "examples": [
+        {
+          "en": "The drought lasted months.",
+          "it": "La siccità è durata mesi."
+        }
+      ],
+      "notes": "La gh è muta."
+    },
+    {
+      "id": "en.nature.earthquake",
+      "level": "B1",
+      "en": "earthquake",
+      "ipa": "/ˈɜrθˌkweɪk/",
+      "pos": "sostantivo",
+      "it": "terremoto",
+      "examples": [
+        {
+          "en": "An earthquake shook the city.",
+          "it": "Un terremoto ha scosso la città."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.hurricane",
+      "level": "B1",
+      "en": "hurricane",
+      "ipa": "/ˈhɜrəˌkeɪn/",
+      "pos": "sostantivo",
+      "it": "uragano",
+      "examples": [
+        {
+          "en": "The hurricane is approaching.",
+          "it": "L'uragano si avvicina."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.tornado",
+      "level": "B1",
+      "en": "tornado",
+      "ipa": "/tɔrˈneɪdoʊ/",
+      "pos": "sostantivo",
+      "it": "tornado",
+      "examples": [
+        {
+          "en": "A tornado damaged the farm.",
+          "it": "Un tornado ha danneggiato la fattoria."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.volcano",
+      "level": "B1",
+      "en": "volcano",
+      "ipa": "/vɑlˈkeɪnoʊ/",
+      "pos": "sostantivo",
+      "it": "vulcano",
+      "examples": [
+        {
+          "en": "The volcano is active.",
+          "it": "Il vulcano è attivo."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.coast",
+      "level": "B1",
+      "en": "coast",
+      "ipa": "/koʊst/",
+      "pos": "sostantivo",
+      "it": "costa",
+      "examples": [
+        {
+          "en": "We drove along the coast.",
+          "it": "Abbiamo percorso la costa in auto."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.shore",
+      "level": "B1",
+      "en": "shore",
+      "ipa": "/ʃɔr/",
+      "pos": "sostantivo",
+      "it": "riva",
+      "examples": [
+        {
+          "en": "We walked on the shore.",
+          "it": "Abbiamo camminato sulla riva."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.cliff",
+      "level": "B1",
+      "en": "cliff",
+      "ipa": "/klɪf/",
+      "pos": "sostantivo",
+      "it": "scogliera, dirupo",
+      "examples": [
+        {
+          "en": "Don't go near the cliff.",
+          "it": "Non avvicinarti al dirupo."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.cave",
+      "level": "B1",
+      "en": "cave",
+      "ipa": "/keɪv/",
+      "pos": "sostantivo",
+      "it": "grotta",
+      "examples": [
+        {
+          "en": "The cave is dark.",
+          "it": "La grotta è buia."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.glacier",
+      "level": "B1",
+      "en": "glacier",
+      "ipa": "/ˈgleɪʃər/",
+      "pos": "sostantivo",
+      "it": "ghiacciaio",
+      "examples": [
+        {
+          "en": "The glacier is shrinking.",
+          "it": "Il ghiacciaio si sta ritirando."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.meadow",
+      "level": "B1",
+      "en": "meadow",
+      "ipa": "/ˈmɛdoʊ/",
+      "pos": "sostantivo",
+      "it": "prato",
+      "examples": [
+        {
+          "en": "Cows graze in the meadow.",
+          "it": "Le mucche pascolano nel prato."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.bush",
+      "level": "B1",
+      "en": "bush",
+      "ipa": "/bʊʃ/",
+      "pos": "sostantivo",
+      "it": "cespuglio",
+      "examples": [
+        {
+          "en": "The cat hid in the bush.",
+          "it": "Il gatto si è nascosto nel cespuglio."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.branch",
+      "level": "B1",
+      "en": "branch",
+      "ipa": "/bræntʃ/",
+      "pos": "sostantivo",
+      "it": "ramo",
+      "examples": [
+        {
+          "en": "The branch broke.",
+          "it": "Il ramo si è rotto."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.seed",
+      "level": "B1",
+      "en": "seed",
+      "ipa": "/sid/",
+      "pos": "sostantivo",
+      "it": "seme",
+      "examples": [
+        {
+          "en": "Plant the seeds in March.",
+          "it": "Pianta i semi a marzo."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.soil",
+      "level": "B1",
+      "en": "soil",
+      "ipa": "/sɔɪl/",
+      "pos": "sostantivo",
+      "it": "terreno",
+      "examples": [
+        {
+          "en": "The soil is rich.",
+          "it": "Il terreno è fertile."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.wildlife",
+      "level": "B1",
+      "en": "wildlife",
+      "ipa": "/ˈwaɪldˌlaɪf/",
+      "pos": "sostantivo",
+      "it": "fauna selvatica",
+      "examples": [
+        {
+          "en": "The park protects wildlife.",
+          "it": "Il parco protegge la fauna."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.species",
+      "level": "B1",
+      "en": "species",
+      "ipa": "/ˈspiʃiz/",
+      "pos": "sostantivo",
+      "it": "specie",
+      "examples": [
+        {
+          "en": "Many species are at risk.",
+          "it": "Molte specie sono a rischio."
+        }
+      ],
+      "notes": "Il plurale è uguale."
+    },
+    {
+      "id": "en.nature.environment",
+      "level": "B1",
+      "en": "environment",
+      "ipa": "/ɛnˈvaɪrənmənt/",
+      "pos": "sostantivo",
+      "it": "ambiente",
+      "examples": [
+        {
+          "en": "We must protect the environment.",
+          "it": "Dobbiamo proteggere l'ambiente."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.recycling",
+      "level": "B1",
+      "en": "recycling",
+      "ipa": "/riˈsaɪklɪŋ/",
+      "pos": "sostantivo",
+      "it": "riciclo",
+      "examples": [
+        {
+          "en": "Recycling reduces waste.",
+          "it": "Il riciclo riduce i rifiuti."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.recycle",
+      "level": "B1",
+      "en": "recycle",
+      "ipa": "/riˈsaɪkəl/",
+      "pos": "verbo",
+      "it": "riciclare",
+      "examples": [
+        {
+          "en": "We recycle glass.",
+          "it": "Ricicliamo il vetro."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.protect",
+      "level": "B1",
+      "en": "protect",
+      "ipa": "/prəˈtɛkt/",
+      "pos": "verbo",
+      "it": "proteggere",
+      "examples": [
+        {
+          "en": "Protect the forests.",
+          "it": "Proteggete le foreste."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.freeze",
+      "level": "B1",
+      "en": "freeze",
+      "ipa": "/friz/",
+      "pos": "verbo",
+      "it": "gelare",
+      "examples": [
+        {
+          "en": "The pond froze.",
+          "it": "Lo stagno si è gelato."
+        }
+      ],
+      "notes": "Irregolare: freeze, froze, frozen."
+    },
+    {
+      "id": "en.nature.melt",
+      "level": "B1",
+      "en": "melt",
+      "ipa": "/mɛlt/",
+      "pos": "verbo",
+      "it": "sciogliersi",
+      "examples": [
+        {
+          "en": "The snow is melting.",
+          "it": "La neve si sta sciogliendo."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.pour",
+      "level": "B1",
+      "en": "pour",
+      "ipa": "/pɔr/",
+      "pos": "verbo",
+      "it": "diluviare",
+      "examples": [
+        {
+          "en": "It's pouring outside.",
+          "it": "Fuori diluvia."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.clear-up",
+      "level": "B1",
+      "en": "clear up",
+      "ipa": "/ˌklɪr ˈʌp/",
+      "pos": "verbo",
+      "it": "schiarirsi, rasserenarsi",
+      "examples": [
+        {
+          "en": "The sky is clearing up.",
+          "it": "Il cielo si sta rasserenando."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.ecosystem",
+      "level": "B2",
+      "en": "ecosystem",
+      "ipa": "/ˈikoʊˌsɪstəm/",
+      "pos": "sostantivo",
+      "it": "ecosistema",
+      "examples": [
+        {
+          "en": "The ecosystem is fragile.",
+          "it": "L'ecosistema è fragile."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.biodiversity",
+      "level": "B2",
+      "en": "biodiversity",
+      "ipa": "/ˌbaɪoʊdaɪˈvɜrsəti/",
+      "pos": "sostantivo",
+      "it": "biodiversità",
+      "examples": [
+        {
+          "en": "Biodiversity is declining.",
+          "it": "La biodiversità è in calo."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.global-warming",
+      "level": "B2",
+      "en": "global warming",
+      "ipa": "/ˌgloʊbəl ˈwɔrmɪŋ/",
+      "pos": "sostantivo",
+      "it": "riscaldamento globale",
+      "examples": [
+        {
+          "en": "Global warming affects everyone.",
+          "it": "Il riscaldamento globale riguarda tutti."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.greenhouse-gas",
+      "level": "B2",
+      "en": "greenhouse gas",
+      "ipa": "/ˈgrinˌhaʊs gæs/",
+      "pos": "sostantivo",
+      "it": "gas serra",
+      "examples": [
+        {
+          "en": "Cars emit greenhouse gases.",
+          "it": "Le auto emettono gas serra."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.emission",
+      "level": "B2",
+      "en": "emission",
+      "ipa": "/ɪˈmɪʃən/",
+      "pos": "sostantivo",
+      "it": "emissione",
+      "examples": [
+        {
+          "en": "We must cut emissions.",
+          "it": "Dobbiamo ridurre le emissioni."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.renewable-energy",
+      "level": "B2",
+      "en": "renewable energy",
+      "ipa": "/rɪˌnuəbəl ˈɛnərdʒi/",
+      "pos": "sostantivo",
+      "it": "energia rinnovabile",
+      "examples": [
+        {
+          "en": "Renewable energy is growing.",
+          "it": "L'energia rinnovabile è in crescita."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.fossil-fuel",
+      "level": "B2",
+      "en": "fossil fuel",
+      "ipa": "/ˈfɑsəl ˌfjuəl/",
+      "pos": "sostantivo",
+      "it": "combustibile fossile",
+      "examples": [
+        {
+          "en": "We rely on fossil fuels.",
+          "it": "Dipendiamo dai combustibili fossili."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.conservation",
+      "level": "B2",
+      "en": "conservation",
+      "ipa": "/ˌkɑnsərˈveɪʃən/",
+      "pos": "sostantivo",
+      "it": "conservazione (della natura)",
+      "examples": [
+        {
+          "en": "Wildlife conservation matters.",
+          "it": "La tutela della fauna è importante."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.deforestation",
+      "level": "B2",
+      "en": "deforestation",
+      "ipa": "/diˌfɔrəˈsteɪʃən/",
+      "pos": "sostantivo",
+      "it": "deforestazione",
+      "examples": [
+        {
+          "en": "Deforestation destroys habitats.",
+          "it": "La deforestazione distrugge gli habitat."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.habitat",
+      "level": "B2",
+      "en": "habitat",
+      "ipa": "/ˈhæbəˌtæt/",
+      "pos": "sostantivo",
+      "it": "habitat",
+      "examples": [
+        {
+          "en": "The animals lost their habitat.",
+          "it": "Gli animali hanno perso il loro habitat."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.endangered",
+      "level": "B2",
+      "en": "endangered",
+      "ipa": "/ɛnˈdeɪndʒərd/",
+      "pos": "aggettivo",
+      "it": "in pericolo di estinzione",
+      "examples": [
+        {
+          "en": "Pandas were once endangered.",
+          "it": "I panda erano in pericolo di estinzione."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.extinct",
+      "level": "B2",
+      "en": "extinct",
+      "ipa": "/ɪkˈstɪŋkt/",
+      "pos": "aggettivo",
+      "it": "estinto",
+      "examples": [
+        {
+          "en": "Dinosaurs are extinct.",
+          "it": "I dinosauri sono estinti."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.sustainable",
+      "level": "B2",
+      "en": "sustainable",
+      "ipa": "/səˈsteɪnəbəl/",
+      "pos": "aggettivo",
+      "it": "sostenibile",
+      "examples": [
+        {
+          "en": "We need sustainable farming.",
+          "it": "Serve un'agricoltura sostenibile."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.downpour",
+      "level": "B2",
+      "en": "downpour",
+      "ipa": "/ˈdaʊnˌpɔr/",
+      "pos": "sostantivo",
+      "it": "acquazzone",
+      "examples": [
+        {
+          "en": "We got caught in a downpour.",
+          "it": "Siamo stati sorpresi da un acquazzone."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.breeze",
+      "level": "B2",
+      "en": "breeze",
+      "ipa": "/briz/",
+      "pos": "sostantivo",
+      "it": "brezza",
+      "examples": [
+        {
+          "en": "A cool breeze came in.",
+          "it": "È entrata una brezza fresca."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.drizzle",
+      "level": "B2",
+      "en": "drizzle",
+      "ipa": "/ˈdrɪzəl/",
+      "pos": "sostantivo",
+      "it": "pioggerellina",
+      "examples": [
+        {
+          "en": "It's just a light drizzle.",
+          "it": "È solo una pioggerellina."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.mild",
+      "level": "B2",
+      "en": "mild",
+      "ipa": "/maɪld/",
+      "pos": "aggettivo",
+      "it": "mite",
+      "examples": [
+        {
+          "en": "We had a mild winter.",
+          "it": "Abbiamo avuto un inverno mite."
+        }
+      ]
+    },
+    {
+      "id": "en.nature.chilly",
+      "level": "B2",
+      "en": "chilly",
+      "ipa": "/ˈtʃɪli/",
+      "pos": "aggettivo",
+      "it": "freschetto",
+      "examples": [
+        {
+          "en": "It's a bit chilly.",
+          "it": "Fa un po' fresco."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2648 @@
+{
+  "topic": "food",
+  "words": [
+    {
+      "id": "en.food.check",
+      "level": "A2",
+      "en": "check",
+      "ipa": "/tʃɛk/",
+      "pos": "sostantivo",
+      "it": "conto (al ristorante)",
+      "examples": [
+        {
+          "en": "Can we have the check, please?",
+          "it": "Possiamo avere il conto, per favore?"
+        }
+      ],
+      "notes": "In inglese britannico si dice «bill»."
+    },
+    {
+      "id": "en.food.menu",
+      "level": "A1",
+      "en": "menu",
+      "ipa": "/ˈmɛnju/",
+      "pos": "sostantivo",
+      "it": "menù",
+      "examples": [
+        {
+          "en": "Can I see the menu, please?",
+          "it": "Posso vedere il menù, per favore?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.waiter",
+      "level": "A1",
+      "en": "waiter",
+      "ipa": "/ˈweɪtər/",
+      "pos": "sostantivo",
+      "it": "cameriere",
+      "examples": [
+        {
+          "en": "The waiter was very kind.",
+          "it": "Il cameriere è stato molto gentile."
+        }
+      ],
+      "notes": "Per una donna si può dire «waitress»; «server» vale per tutti."
+    },
+    {
+      "id": "en.food.bread",
+      "level": "A1",
+      "en": "bread",
+      "ipa": "/brɛd/",
+      "pos": "sostantivo",
+      "it": "pane",
+      "examples": [
+        {
+          "en": "We need some bread.",
+          "it": "Ci serve del pane."
+        }
+      ],
+      "notes": "Non numerabile: non si dice «a bread»."
+    },
+    {
+      "id": "en.food.water",
+      "level": "A1",
+      "en": "water",
+      "ipa": "/ˈwɔtər/",
+      "pos": "sostantivo",
+      "it": "acqua",
+      "examples": [
+        {
+          "en": "Could I have a glass of water?",
+          "it": "Potrei avere un bicchiere d’acqua?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.breakfast",
+      "level": "A1",
+      "en": "breakfast",
+      "ipa": "/ˈbrɛkfəst/",
+      "pos": "sostantivo",
+      "it": "colazione",
+      "examples": [
+        {
+          "en": "I had breakfast at eight.",
+          "it": "Ho fatto colazione alle otto."
+        }
+      ],
+      "notes": "Si dice «have breakfast», senza articolo."
+    },
+    {
+      "id": "en.food.dinner",
+      "level": "A1",
+      "en": "dinner",
+      "ipa": "/ˈdɪnər/",
+      "pos": "sostantivo",
+      "it": "cena",
+      "examples": [
+        {
+          "en": "What time is dinner?",
+          "it": "A che ora è la cena?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.chicken",
+      "level": "A1",
+      "en": "chicken",
+      "ipa": "/ˈtʃɪkɪn/",
+      "pos": "sostantivo",
+      "it": "pollo",
+      "examples": [
+        {
+          "en": "I would like the chicken.",
+          "it": "Vorrei il pollo."
+        }
+      ]
+    },
+    {
+      "id": "en.food.tip",
+      "level": "A2",
+      "en": "tip",
+      "ipa": "/tɪp/",
+      "pos": "sostantivo",
+      "it": "mancia",
+      "examples": [
+        {
+          "en": "We left a good tip.",
+          "it": "Abbiamo lasciato una buona mancia."
+        }
+      ],
+      "notes": "Negli Stati Uniti la mancia al ristorante è attesa."
+    },
+    {
+      "id": "en.food.order",
+      "level": "A2",
+      "en": "order",
+      "ipa": "/ˈɔrdər/",
+      "pos": "verbo",
+      "it": "ordinare",
+      "examples": [
+        {
+          "en": "Are you ready to order?",
+          "it": "Siete pronti per ordinare?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.apple",
+      "level": "A1",
+      "en": "apple",
+      "ipa": "/ˈæpəl/",
+      "pos": "sostantivo",
+      "it": "mela",
+      "examples": [
+        {
+          "en": "I eat an apple every day.",
+          "it": "Mangio una mela ogni giorno."
+        }
+      ]
+    },
+    {
+      "id": "en.food.banana",
+      "level": "A1",
+      "en": "banana",
+      "ipa": "/bəˈnænə/",
+      "pos": "sostantivo",
+      "it": "banana",
+      "examples": [
+        {
+          "en": "She put a banana in her bag.",
+          "it": "Ha messo una banana nella borsa."
+        }
+      ]
+    },
+    {
+      "id": "en.food.orange",
+      "level": "A1",
+      "en": "orange",
+      "ipa": "/ˈɔrɪndʒ/",
+      "pos": "sostantivo",
+      "it": "arancia",
+      "examples": [
+        {
+          "en": "Would you like an orange?",
+          "it": "Vuoi un'arancia?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.egg",
+      "level": "A1",
+      "en": "egg",
+      "ipa": "/ɛg/",
+      "pos": "sostantivo",
+      "it": "uovo",
+      "examples": [
+        {
+          "en": "I had two eggs for breakfast.",
+          "it": "Ho mangiato due uova a colazione."
+        }
+      ]
+    },
+    {
+      "id": "en.food.milk",
+      "level": "A1",
+      "en": "milk",
+      "ipa": "/mɪlk/",
+      "pos": "sostantivo",
+      "it": "latte",
+      "examples": [
+        {
+          "en": "We need some milk.",
+          "it": "Ci serve del latte."
+        }
+      ]
+    },
+    {
+      "id": "en.food.cheese",
+      "level": "A1",
+      "en": "cheese",
+      "ipa": "/tʃiz/",
+      "pos": "sostantivo",
+      "it": "formaggio",
+      "examples": [
+        {
+          "en": "This cheese is very good.",
+          "it": "Questo formaggio è molto buono."
+        }
+      ]
+    },
+    {
+      "id": "en.food.butter",
+      "level": "A1",
+      "en": "butter",
+      "ipa": "/ˈbʌtər/",
+      "pos": "sostantivo",
+      "it": "burro",
+      "examples": [
+        {
+          "en": "Can you pass the butter?",
+          "it": "Mi passi il burro?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.rice",
+      "level": "A1",
+      "en": "rice",
+      "ipa": "/raɪs/",
+      "pos": "sostantivo",
+      "it": "riso",
+      "examples": [
+        {
+          "en": "We had chicken with rice.",
+          "it": "Abbiamo mangiato pollo con riso."
+        }
+      ]
+    },
+    {
+      "id": "en.food.pasta",
+      "level": "A1",
+      "en": "pasta",
+      "ipa": "/ˈpɑstə/",
+      "pos": "sostantivo",
+      "it": "pasta",
+      "examples": [
+        {
+          "en": "She cooks pasta on Sundays.",
+          "it": "La domenica cucina la pasta."
+        }
+      ]
+    },
+    {
+      "id": "en.food.meat",
+      "level": "A1",
+      "en": "meat",
+      "ipa": "/mit/",
+      "pos": "sostantivo",
+      "it": "carne",
+      "examples": [
+        {
+          "en": "He doesn't eat meat.",
+          "it": "Non mangia carne."
+        }
+      ]
+    },
+    {
+      "id": "en.food.fish",
+      "level": "A1",
+      "en": "fish",
+      "ipa": "/fɪʃ/",
+      "pos": "sostantivo",
+      "it": "pesce",
+      "examples": [
+        {
+          "en": "The fish here is fresh.",
+          "it": "Qui il pesce è fresco."
+        }
+      ],
+      "notes": "Il plurale è di solito «fish»."
+    },
+    {
+      "id": "en.food.salad",
+      "level": "A1",
+      "en": "salad",
+      "ipa": "/ˈsæləd/",
+      "pos": "sostantivo",
+      "it": "insalata",
+      "examples": [
+        {
+          "en": "I'll have a salad, please.",
+          "it": "Prendo un'insalata, grazie."
+        }
+      ]
+    },
+    {
+      "id": "en.food.soup",
+      "level": "A1",
+      "en": "soup",
+      "ipa": "/sup/",
+      "pos": "sostantivo",
+      "it": "zuppa, minestra",
+      "examples": [
+        {
+          "en": "The soup is too hot.",
+          "it": "La zuppa è troppo calda."
+        }
+      ]
+    },
+    {
+      "id": "en.food.sandwich",
+      "level": "A1",
+      "en": "sandwich",
+      "ipa": "/ˈsænwɪtʃ/",
+      "pos": "sostantivo",
+      "it": "panino",
+      "examples": [
+        {
+          "en": "I made a ham sandwich.",
+          "it": "Ho fatto un panino al prosciutto."
+        }
+      ]
+    },
+    {
+      "id": "en.food.pizza",
+      "level": "A1",
+      "en": "pizza",
+      "ipa": "/ˈpitsə/",
+      "pos": "sostantivo",
+      "it": "pizza",
+      "examples": [
+        {
+          "en": "Let's order a pizza.",
+          "it": "Ordiniamo una pizza."
+        }
+      ]
+    },
+    {
+      "id": "en.food.salt",
+      "level": "A1",
+      "en": "salt",
+      "ipa": "/sɔlt/",
+      "pos": "sostantivo",
+      "it": "sale",
+      "examples": [
+        {
+          "en": "Add a little salt.",
+          "it": "Aggiungi un po' di sale."
+        }
+      ]
+    },
+    {
+      "id": "en.food.pepper",
+      "level": "A1",
+      "en": "pepper",
+      "ipa": "/ˈpɛpər/",
+      "pos": "sostantivo",
+      "it": "pepe; peperone",
+      "examples": [
+        {
+          "en": "Do you want some pepper?",
+          "it": "Vuoi del pepe?"
+        }
+      ],
+      "notes": "Indica sia il pepe sia il peperone."
+    },
+    {
+      "id": "en.food.sugar",
+      "level": "A1",
+      "en": "sugar",
+      "ipa": "/ˈʃʊgər/",
+      "pos": "sostantivo",
+      "it": "zucchero",
+      "examples": [
+        {
+          "en": "I don't take sugar in my coffee.",
+          "it": "Non metto zucchero nel caffè."
+        }
+      ]
+    },
+    {
+      "id": "en.food.oil",
+      "level": "A1",
+      "en": "oil",
+      "ipa": "/ɔɪl/",
+      "pos": "sostantivo",
+      "it": "olio",
+      "examples": [
+        {
+          "en": "Heat the oil in a pan.",
+          "it": "Scalda l'olio in una padella."
+        }
+      ]
+    },
+    {
+      "id": "en.food.coffee",
+      "level": "A1",
+      "en": "coffee",
+      "ipa": "/ˈkɔfi/",
+      "pos": "sostantivo",
+      "it": "caffè",
+      "examples": [
+        {
+          "en": "I drink coffee in the morning.",
+          "it": "La mattina bevo caffè."
+        }
+      ]
+    },
+    {
+      "id": "en.food.tea",
+      "level": "A1",
+      "en": "tea",
+      "ipa": "/ti/",
+      "pos": "sostantivo",
+      "it": "tè",
+      "examples": [
+        {
+          "en": "Would you like a cup of tea?",
+          "it": "Vuoi una tazza di tè?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.juice",
+      "level": "A1",
+      "en": "juice",
+      "ipa": "/dʒus/",
+      "pos": "sostantivo",
+      "it": "succo",
+      "examples": [
+        {
+          "en": "I'd like orange juice.",
+          "it": "Vorrei un succo d'arancia."
+        }
+      ]
+    },
+    {
+      "id": "en.food.wine",
+      "level": "A1",
+      "en": "wine",
+      "ipa": "/waɪn/",
+      "pos": "sostantivo",
+      "it": "vino",
+      "examples": [
+        {
+          "en": "A glass of red wine, please.",
+          "it": "Un bicchiere di vino rosso, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.food.beer",
+      "level": "A1",
+      "en": "beer",
+      "ipa": "/bɪr/",
+      "pos": "sostantivo",
+      "it": "birra",
+      "examples": [
+        {
+          "en": "He ordered a cold beer.",
+          "it": "Ha ordinato una birra fredda."
+        }
+      ]
+    },
+    {
+      "id": "en.food.lunch",
+      "level": "A1",
+      "en": "lunch",
+      "ipa": "/lʌntʃ/",
+      "pos": "sostantivo",
+      "it": "pranzo",
+      "examples": [
+        {
+          "en": "What do you want for lunch?",
+          "it": "Cosa vuoi per pranzo?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.meal",
+      "level": "A1",
+      "en": "meal",
+      "ipa": "/mil/",
+      "pos": "sostantivo",
+      "it": "pasto",
+      "examples": [
+        {
+          "en": "That was a great meal.",
+          "it": "È stato un ottimo pasto."
+        }
+      ]
+    },
+    {
+      "id": "en.food.food",
+      "level": "A1",
+      "en": "food",
+      "ipa": "/fud/",
+      "pos": "sostantivo",
+      "it": "cibo",
+      "examples": [
+        {
+          "en": "The food is delicious here.",
+          "it": "Qui il cibo è delizioso."
+        }
+      ],
+      "notes": "Di solito non numerabile."
+    },
+    {
+      "id": "en.food.fruit",
+      "level": "A1",
+      "en": "fruit",
+      "ipa": "/frut/",
+      "pos": "sostantivo",
+      "it": "frutta",
+      "examples": [
+        {
+          "en": "You should eat more fruit.",
+          "it": "Dovresti mangiare più frutta."
+        }
+      ]
+    },
+    {
+      "id": "en.food.vegetable",
+      "level": "A1",
+      "en": "vegetable",
+      "ipa": "/ˈvɛdʒtəbəl/",
+      "pos": "sostantivo",
+      "it": "verdura",
+      "examples": [
+        {
+          "en": "Vegetables are good for you.",
+          "it": "Le verdure fanno bene."
+        }
+      ]
+    },
+    {
+      "id": "en.food.potato",
+      "level": "A1",
+      "en": "potato",
+      "ipa": "/pəˈteɪtoʊ/",
+      "pos": "sostantivo",
+      "it": "patata",
+      "examples": [
+        {
+          "en": "I'll have mashed potatoes.",
+          "it": "Prendo il purè di patate."
+        }
+      ]
+    },
+    {
+      "id": "en.food.tomato",
+      "level": "A1",
+      "en": "tomato",
+      "ipa": "/təˈmeɪtoʊ/",
+      "pos": "sostantivo",
+      "it": "pomodoro",
+      "examples": [
+        {
+          "en": "Cut the tomato in half.",
+          "it": "Taglia il pomodoro a metà."
+        }
+      ]
+    },
+    {
+      "id": "en.food.onion",
+      "level": "A1",
+      "en": "onion",
+      "ipa": "/ˈʌnjən/",
+      "pos": "sostantivo",
+      "it": "cipolla",
+      "examples": [
+        {
+          "en": "Chop the onion finely.",
+          "it": "Trita finemente la cipolla."
+        }
+      ]
+    },
+    {
+      "id": "en.food.carrot",
+      "level": "A1",
+      "en": "carrot",
+      "ipa": "/ˈkærət/",
+      "pos": "sostantivo",
+      "it": "carota",
+      "examples": [
+        {
+          "en": "The rabbit likes carrots.",
+          "it": "Al coniglio piacciono le carote."
+        }
+      ]
+    },
+    {
+      "id": "en.food.lemon",
+      "level": "A1",
+      "en": "lemon",
+      "ipa": "/ˈlɛmən/",
+      "pos": "sostantivo",
+      "it": "limone",
+      "examples": [
+        {
+          "en": "Tea with lemon, please.",
+          "it": "Tè al limone, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.food.cake",
+      "level": "A1",
+      "en": "cake",
+      "ipa": "/keɪk/",
+      "pos": "sostantivo",
+      "it": "torta",
+      "examples": [
+        {
+          "en": "She baked a chocolate cake.",
+          "it": "Ha fatto una torta al cioccolato."
+        }
+      ]
+    },
+    {
+      "id": "en.food.ice-cream",
+      "level": "A1",
+      "en": "ice cream",
+      "ipa": "/ˈaɪs krim/",
+      "pos": "sostantivo",
+      "it": "gelato",
+      "examples": [
+        {
+          "en": "We had ice cream for dessert.",
+          "it": "Come dolce abbiamo preso il gelato."
+        }
+      ]
+    },
+    {
+      "id": "en.food.chocolate",
+      "level": "A1",
+      "en": "chocolate",
+      "ipa": "/ˈtʃɔklət/",
+      "pos": "sostantivo",
+      "it": "cioccolato",
+      "examples": [
+        {
+          "en": "I love dark chocolate.",
+          "it": "Adoro il cioccolato fondente."
+        }
+      ]
+    },
+    {
+      "id": "en.food.cookie",
+      "level": "A1",
+      "en": "cookie",
+      "ipa": "/ˈkʊki/",
+      "pos": "sostantivo",
+      "it": "biscotto",
+      "examples": [
+        {
+          "en": "Take a cookie.",
+          "it": "Prendi un biscotto."
+        }
+      ],
+      "notes": "In inglese britannico si dice «biscuit»."
+    },
+    {
+      "id": "en.food.cup",
+      "level": "A1",
+      "en": "cup",
+      "ipa": "/kʌp/",
+      "pos": "sostantivo",
+      "it": "tazza",
+      "examples": [
+        {
+          "en": "I broke my favorite cup.",
+          "it": "Ho rotto la mia tazza preferita."
+        }
+      ]
+    },
+    {
+      "id": "en.food.glass",
+      "level": "A1",
+      "en": "glass",
+      "ipa": "/glæs/",
+      "pos": "sostantivo",
+      "it": "bicchiere",
+      "examples": [
+        {
+          "en": "Can I have a glass of water?",
+          "it": "Posso avere un bicchiere d'acqua?"
+        }
+      ],
+      "notes": "Significa anche «vetro»."
+    },
+    {
+      "id": "en.food.plate",
+      "level": "A1",
+      "en": "plate",
+      "ipa": "/pleɪt/",
+      "pos": "sostantivo",
+      "it": "piatto",
+      "examples": [
+        {
+          "en": "Put the plate on the table.",
+          "it": "Metti il piatto sul tavolo."
+        }
+      ]
+    },
+    {
+      "id": "en.food.fork",
+      "level": "A1",
+      "en": "fork",
+      "ipa": "/fɔrk/",
+      "pos": "sostantivo",
+      "it": "forchetta",
+      "examples": [
+        {
+          "en": "I need a clean fork.",
+          "it": "Mi serve una forchetta pulita."
+        }
+      ]
+    },
+    {
+      "id": "en.food.knife",
+      "level": "A1",
+      "en": "knife",
+      "ipa": "/naɪf/",
+      "pos": "sostantivo",
+      "it": "coltello",
+      "examples": [
+        {
+          "en": "Be careful with that knife.",
+          "it": "Attento con quel coltello."
+        }
+      ],
+      "notes": "La k è muta; plurale «knives»."
+    },
+    {
+      "id": "en.food.spoon",
+      "level": "A1",
+      "en": "spoon",
+      "ipa": "/spun/",
+      "pos": "sostantivo",
+      "it": "cucchiaio",
+      "examples": [
+        {
+          "en": "Eat the soup with a spoon.",
+          "it": "Mangia la zuppa con il cucchiaio."
+        }
+      ]
+    },
+    {
+      "id": "en.food.bottle",
+      "level": "A1",
+      "en": "bottle",
+      "ipa": "/ˈbɑtəl/",
+      "pos": "sostantivo",
+      "it": "bottiglia",
+      "examples": [
+        {
+          "en": "A bottle of water, please.",
+          "it": "Una bottiglia d'acqua, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.food.table",
+      "level": "A1",
+      "en": "table",
+      "ipa": "/ˈteɪbəl/",
+      "pos": "sostantivo",
+      "it": "tavolo",
+      "examples": [
+        {
+          "en": "A table for two, please.",
+          "it": "Un tavolo per due, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.food.restaurant",
+      "level": "A1",
+      "en": "restaurant",
+      "ipa": "/ˈrɛstrɑnt/",
+      "pos": "sostantivo",
+      "it": "ristorante",
+      "examples": [
+        {
+          "en": "There's a good restaurant nearby.",
+          "it": "C'è un buon ristorante qui vicino."
+        }
+      ]
+    },
+    {
+      "id": "en.food.hungry",
+      "level": "A1",
+      "en": "hungry",
+      "ipa": "/ˈhʌŋgri/",
+      "pos": "aggettivo",
+      "it": "affamato",
+      "examples": [
+        {
+          "en": "I'm really hungry.",
+          "it": "Ho una gran fame."
+        }
+      ],
+      "notes": "Si usa con «to be»: I'm hungry."
+    },
+    {
+      "id": "en.food.thirsty",
+      "level": "A1",
+      "en": "thirsty",
+      "ipa": "/ˈθɜrsti/",
+      "pos": "aggettivo",
+      "it": "assetato",
+      "examples": [
+        {
+          "en": "Are you thirsty?",
+          "it": "Hai sete?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.hot",
+      "level": "A1",
+      "en": "hot",
+      "ipa": "/hɑt/",
+      "pos": "aggettivo",
+      "it": "caldo; piccante",
+      "examples": [
+        {
+          "en": "The coffee is very hot.",
+          "it": "Il caffè è molto caldo."
+        }
+      ]
+    },
+    {
+      "id": "en.food.cold",
+      "level": "A1",
+      "en": "cold",
+      "ipa": "/koʊld/",
+      "pos": "aggettivo",
+      "it": "freddo",
+      "examples": [
+        {
+          "en": "I'd like a cold drink.",
+          "it": "Vorrei una bibita fredda."
+        }
+      ]
+    },
+    {
+      "id": "en.food.sweet",
+      "level": "A1",
+      "en": "sweet",
+      "ipa": "/swit/",
+      "pos": "aggettivo",
+      "it": "dolce",
+      "examples": [
+        {
+          "en": "This wine is too sweet.",
+          "it": "Questo vino è troppo dolce."
+        }
+      ]
+    },
+    {
+      "id": "en.food.eat",
+      "level": "A1",
+      "en": "eat",
+      "ipa": "/it/",
+      "pos": "verbo",
+      "it": "mangiare",
+      "examples": [
+        {
+          "en": "We eat dinner at seven.",
+          "it": "Ceniamo alle sette."
+        }
+      ],
+      "notes": "Irregolare: eat, ate, eaten."
+    },
+    {
+      "id": "en.food.drink",
+      "level": "A1",
+      "en": "drink",
+      "ipa": "/drɪŋk/",
+      "pos": "verbo",
+      "it": "bere",
+      "examples": [
+        {
+          "en": "Drink plenty of water.",
+          "it": "Bevi molta acqua."
+        }
+      ],
+      "notes": "Irregolare: drink, drank, drunk."
+    },
+    {
+      "id": "en.food.cook",
+      "level": "A1",
+      "en": "cook",
+      "ipa": "/kʊk/",
+      "pos": "verbo",
+      "it": "cucinare",
+      "examples": [
+        {
+          "en": "My father cooks very well.",
+          "it": "Mio padre cucina molto bene."
+        }
+      ],
+      "notes": "«Cook» è anche il cuoco (She's a good cook). Attenzione: «cooker» non è il cuoco; in britannico è la cucina (in americano «stove»)."
+    },
+    {
+      "id": "en.food.pear",
+      "level": "A2",
+      "en": "pear",
+      "ipa": "/pɛr/",
+      "pos": "sostantivo",
+      "it": "pera",
+      "examples": [
+        {
+          "en": "The pears are ripe.",
+          "it": "Le pere sono mature."
+        }
+      ]
+    },
+    {
+      "id": "en.food.peach",
+      "level": "A2",
+      "en": "peach",
+      "ipa": "/pitʃ/",
+      "pos": "sostantivo",
+      "it": "pesca",
+      "examples": [
+        {
+          "en": "A fresh peach is wonderful.",
+          "it": "Una pesca fresca è una meraviglia."
+        }
+      ]
+    },
+    {
+      "id": "en.food.strawberry",
+      "level": "A2",
+      "en": "strawberry",
+      "ipa": "/ˈstrɔˌbɛri/",
+      "pos": "sostantivo",
+      "it": "fragola",
+      "examples": [
+        {
+          "en": "Strawberries with cream, please.",
+          "it": "Fragole con la panna, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.food.grape",
+      "level": "A2",
+      "en": "grape",
+      "ipa": "/greɪp/",
+      "pos": "sostantivo",
+      "it": "acino d'uva",
+      "examples": [
+        {
+          "en": "Would you like some grapes?",
+          "it": "Vuoi un po' d'uva?"
+        }
+      ],
+      "notes": "«Uva» si dice di solito al plurale: grapes."
+    },
+    {
+      "id": "en.food.watermelon",
+      "level": "A2",
+      "en": "watermelon",
+      "ipa": "/ˈwɔtərˌmɛlən/",
+      "pos": "sostantivo",
+      "it": "anguria",
+      "examples": [
+        {
+          "en": "Watermelon is great in summer.",
+          "it": "L'anguria è ottima d'estate."
+        }
+      ]
+    },
+    {
+      "id": "en.food.pineapple",
+      "level": "A2",
+      "en": "pineapple",
+      "ipa": "/ˈpaɪnˌæpəl/",
+      "pos": "sostantivo",
+      "it": "ananas",
+      "examples": [
+        {
+          "en": "Do you like pineapple on pizza?",
+          "it": "Ti piace l'ananas sulla pizza?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.mushroom",
+      "level": "A2",
+      "en": "mushroom",
+      "ipa": "/ˈmʌʃrum/",
+      "pos": "sostantivo",
+      "it": "fungo",
+      "examples": [
+        {
+          "en": "I ordered a mushroom soup.",
+          "it": "Ho ordinato una zuppa di funghi."
+        }
+      ]
+    },
+    {
+      "id": "en.food.garlic",
+      "level": "A2",
+      "en": "garlic",
+      "ipa": "/ˈgɑrlɪk/",
+      "pos": "sostantivo",
+      "it": "aglio",
+      "examples": [
+        {
+          "en": "This sauce has a lot of garlic.",
+          "it": "Questa salsa ha molto aglio."
+        }
+      ]
+    },
+    {
+      "id": "en.food.cucumber",
+      "level": "A2",
+      "en": "cucumber",
+      "ipa": "/ˈkjuˌkʌmbər/",
+      "pos": "sostantivo",
+      "it": "cetriolo",
+      "examples": [
+        {
+          "en": "Slice the cucumber.",
+          "it": "Affetta il cetriolo."
+        }
+      ]
+    },
+    {
+      "id": "en.food.lettuce",
+      "level": "A2",
+      "en": "lettuce",
+      "ipa": "/ˈlɛtɪs/",
+      "pos": "sostantivo",
+      "it": "lattuga",
+      "examples": [
+        {
+          "en": "Wash the lettuce first.",
+          "it": "Prima lava la lattuga."
+        }
+      ]
+    },
+    {
+      "id": "en.food.spinach",
+      "level": "A2",
+      "en": "spinach",
+      "ipa": "/ˈspɪnɪtʃ/",
+      "pos": "sostantivo",
+      "it": "spinaci",
+      "examples": [
+        {
+          "en": "Spinach is rich in iron.",
+          "it": "Gli spinaci sono ricchi di ferro."
+        }
+      ],
+      "notes": "Non numerabile."
+    },
+    {
+      "id": "en.food.bean",
+      "level": "A2",
+      "en": "bean",
+      "ipa": "/bin/",
+      "pos": "sostantivo",
+      "it": "fagiolo",
+      "examples": [
+        {
+          "en": "Rice and beans is a classic dish.",
+          "it": "Riso e fagioli è un piatto classico."
+        }
+      ]
+    },
+    {
+      "id": "en.food.corn",
+      "level": "A2",
+      "en": "corn",
+      "ipa": "/kɔrn/",
+      "pos": "sostantivo",
+      "it": "mais",
+      "examples": [
+        {
+          "en": "We grilled some corn.",
+          "it": "Abbiamo grigliato del mais."
+        }
+      ]
+    },
+    {
+      "id": "en.food.beef",
+      "level": "A2",
+      "en": "beef",
+      "ipa": "/bif/",
+      "pos": "sostantivo",
+      "it": "manzo",
+      "examples": [
+        {
+          "en": "I'd like the beef stew.",
+          "it": "Vorrei lo spezzatino di manzo."
+        }
+      ]
+    },
+    {
+      "id": "en.food.pork",
+      "level": "A2",
+      "en": "pork",
+      "ipa": "/pɔrk/",
+      "pos": "sostantivo",
+      "it": "maiale (carne)",
+      "examples": [
+        {
+          "en": "She doesn't eat pork.",
+          "it": "Non mangia maiale."
+        }
+      ],
+      "notes": "L'animale è «pig»."
+    },
+    {
+      "id": "en.food.lamb",
+      "level": "A2",
+      "en": "lamb",
+      "ipa": "/læm/",
+      "pos": "sostantivo",
+      "it": "agnello",
+      "examples": [
+        {
+          "en": "Lamb is popular at Easter.",
+          "it": "L'agnello è popolare a Pasqua."
+        }
+      ],
+      "notes": "La b è muta."
+    },
+    {
+      "id": "en.food.ham",
+      "level": "A2",
+      "en": "ham",
+      "ipa": "/hæm/",
+      "pos": "sostantivo",
+      "it": "prosciutto (di solito cotto)",
+      "examples": [
+        {
+          "en": "A ham and cheese sandwich, please.",
+          "it": "Un panino prosciutto e formaggio, grazie."
+        }
+      ],
+      "notes": "Di solito è il prosciutto cotto; il crudo all'italiana negli Stati Uniti si chiama «prosciutto»."
+    },
+    {
+      "id": "en.food.sausage",
+      "level": "A2",
+      "en": "sausage",
+      "ipa": "/ˈsɔsɪdʒ/",
+      "pos": "sostantivo",
+      "it": "salsiccia",
+      "examples": [
+        {
+          "en": "We had sausages and eggs.",
+          "it": "Abbiamo mangiato salsicce e uova."
+        }
+      ]
+    },
+    {
+      "id": "en.food.turkey",
+      "level": "A2",
+      "en": "turkey",
+      "ipa": "/ˈtɜrki/",
+      "pos": "sostantivo",
+      "it": "tacchino",
+      "examples": [
+        {
+          "en": "Turkey is served at Thanksgiving.",
+          "it": "Il tacchino si serve al Ringraziamento."
+        }
+      ]
+    },
+    {
+      "id": "en.food.shrimp",
+      "level": "A2",
+      "en": "shrimp",
+      "ipa": "/ʃrɪmp/",
+      "pos": "sostantivo",
+      "it": "gambero",
+      "examples": [
+        {
+          "en": "The shrimp pasta was excellent.",
+          "it": "La pasta ai gamberi era ottima."
+        }
+      ]
+    },
+    {
+      "id": "en.food.salmon",
+      "level": "A2",
+      "en": "salmon",
+      "ipa": "/ˈsæmən/",
+      "pos": "sostantivo",
+      "it": "salmone",
+      "examples": [
+        {
+          "en": "I'll have the grilled salmon.",
+          "it": "Prendo il salmone alla griglia."
+        }
+      ],
+      "notes": "La l è muta."
+    },
+    {
+      "id": "en.food.tuna",
+      "level": "A2",
+      "en": "tuna",
+      "ipa": "/ˈtunə/",
+      "pos": "sostantivo",
+      "it": "tonno",
+      "examples": [
+        {
+          "en": "A tuna salad, please.",
+          "it": "Un'insalata di tonno, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.food.yogurt",
+      "level": "A2",
+      "en": "yogurt",
+      "ipa": "/ˈjoʊgərt/",
+      "pos": "sostantivo",
+      "it": "yogurt",
+      "examples": [
+        {
+          "en": "I eat yogurt for breakfast.",
+          "it": "A colazione mangio yogurt."
+        }
+      ]
+    },
+    {
+      "id": "en.food.cream",
+      "level": "A2",
+      "en": "cream",
+      "ipa": "/krim/",
+      "pos": "sostantivo",
+      "it": "panna",
+      "examples": [
+        {
+          "en": "Do you want cream in your coffee?",
+          "it": "Vuoi la panna nel caffè?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.honey",
+      "level": "A2",
+      "en": "honey",
+      "ipa": "/ˈhʌni/",
+      "pos": "sostantivo",
+      "it": "miele",
+      "examples": [
+        {
+          "en": "I put honey in my tea.",
+          "it": "Metto il miele nel tè."
+        }
+      ]
+    },
+    {
+      "id": "en.food.flour",
+      "level": "A2",
+      "en": "flour",
+      "ipa": "/ˈflaʊər/",
+      "pos": "sostantivo",
+      "it": "farina",
+      "examples": [
+        {
+          "en": "You need two cups of flour.",
+          "it": "Servono due tazze di farina."
+        }
+      ],
+      "notes": "Si pronuncia come «flower»."
+    },
+    {
+      "id": "en.food.sauce",
+      "level": "A2",
+      "en": "sauce",
+      "ipa": "/sɔs/",
+      "pos": "sostantivo",
+      "it": "salsa, sugo",
+      "examples": [
+        {
+          "en": "The sauce is on the side.",
+          "it": "La salsa è a parte."
+        }
+      ]
+    },
+    {
+      "id": "en.food.vinegar",
+      "level": "A2",
+      "en": "vinegar",
+      "ipa": "/ˈvɪnɪgər/",
+      "pos": "sostantivo",
+      "it": "aceto",
+      "examples": [
+        {
+          "en": "Add oil and vinegar.",
+          "it": "Aggiungi olio e aceto."
+        }
+      ]
+    },
+    {
+      "id": "en.food.snack",
+      "level": "A2",
+      "en": "snack",
+      "ipa": "/snæk/",
+      "pos": "sostantivo",
+      "it": "spuntino",
+      "examples": [
+        {
+          "en": "I always carry a snack.",
+          "it": "Porto sempre uno spuntino."
+        }
+      ]
+    },
+    {
+      "id": "en.food.dessert",
+      "level": "A2",
+      "en": "dessert",
+      "ipa": "/dɪˈzɜrt/",
+      "pos": "sostantivo",
+      "it": "dolce, dessert",
+      "examples": [
+        {
+          "en": "What would you like for dessert?",
+          "it": "Cosa desidera come dolce?"
+        }
+      ],
+      "notes": "Attenzione: «desert» è il deserto."
+    },
+    {
+      "id": "en.food.appetizer",
+      "level": "A2",
+      "en": "appetizer",
+      "ipa": "/ˈæpəˌtaɪzər/",
+      "pos": "sostantivo",
+      "it": "antipasto",
+      "examples": [
+        {
+          "en": "We shared an appetizer.",
+          "it": "Abbiamo diviso un antipasto."
+        }
+      ],
+      "notes": "In britannico: starter."
+    },
+    {
+      "id": "en.food.main-course",
+      "level": "A2",
+      "en": "main course",
+      "ipa": "/ˌmeɪn ˈkɔrs/",
+      "pos": "sostantivo",
+      "it": "secondo, piatto principale",
+      "examples": [
+        {
+          "en": "What's your main course?",
+          "it": "Cosa prendi come piatto principale?"
+        }
+      ],
+      "notes": "In americano «entrée» è il piatto principale."
+    },
+    {
+      "id": "en.food.side-dish",
+      "level": "A2",
+      "en": "side dish",
+      "ipa": "/ˈsaɪd dɪʃ/",
+      "pos": "sostantivo",
+      "it": "contorno",
+      "examples": [
+        {
+          "en": "Fries are a popular side dish.",
+          "it": "Le patatine sono un contorno molto diffuso."
+        }
+      ]
+    },
+    {
+      "id": "en.food.french-fries",
+      "level": "A2",
+      "en": "french fries",
+      "ipa": "/ˌfrɛntʃ ˈfraɪz/",
+      "pos": "sostantivo",
+      "it": "patatine fritte",
+      "examples": [
+        {
+          "en": "A burger with french fries.",
+          "it": "Un hamburger con patatine."
+        }
+      ],
+      "notes": "In britannico: chips."
+    },
+    {
+      "id": "en.food.chips",
+      "level": "A2",
+      "en": "chips",
+      "ipa": "/tʃɪps/",
+      "pos": "sostantivo",
+      "it": "patatine in busta",
+      "examples": [
+        {
+          "en": "We bought a bag of chips.",
+          "it": "Abbiamo comprato un sacchetto di patatine."
+        }
+      ],
+      "notes": "In britannico: crisps."
+    },
+    {
+      "id": "en.food.pancake",
+      "level": "A2",
+      "en": "pancake",
+      "ipa": "/ˈpænˌkeɪk/",
+      "pos": "sostantivo",
+      "it": "pancake, frittella",
+      "examples": [
+        {
+          "en": "I love pancakes with syrup.",
+          "it": "Adoro i pancake con lo sciroppo."
+        }
+      ]
+    },
+    {
+      "id": "en.food.toast",
+      "level": "A2",
+      "en": "toast",
+      "ipa": "/toʊst/",
+      "pos": "sostantivo",
+      "it": "pane tostato",
+      "examples": [
+        {
+          "en": "Two slices of toast, please.",
+          "it": "Due fette di pane tostato, per favore."
+        }
+      ],
+      "notes": "Anche «brindisi»."
+    },
+    {
+      "id": "en.food.jam",
+      "level": "A2",
+      "en": "jam",
+      "ipa": "/dʒæm/",
+      "pos": "sostantivo",
+      "it": "marmellata",
+      "examples": [
+        {
+          "en": "Toast with butter and jam.",
+          "it": "Pane tostato con burro e marmellata."
+        }
+      ],
+      "notes": "«Marmalade» è solo di agrumi."
+    },
+    {
+      "id": "en.food.cereal",
+      "level": "A2",
+      "en": "cereal",
+      "ipa": "/ˈsɪriəl/",
+      "pos": "sostantivo",
+      "it": "cereali",
+      "examples": [
+        {
+          "en": "I have cereal with milk.",
+          "it": "Mangio cereali con il latte."
+        }
+      ]
+    },
+    {
+      "id": "en.food.napkin",
+      "level": "A2",
+      "en": "napkin",
+      "ipa": "/ˈnæpkɪn/",
+      "pos": "sostantivo",
+      "it": "tovagliolo",
+      "examples": [
+        {
+          "en": "Could I have a napkin?",
+          "it": "Potrei avere un tovagliolo?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.bowl",
+      "level": "A2",
+      "en": "bowl",
+      "ipa": "/boʊl/",
+      "pos": "sostantivo",
+      "it": "ciotola, scodella",
+      "examples": [
+        {
+          "en": "A bowl of soup, please.",
+          "it": "Una scodella di zuppa, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.food.pan",
+      "level": "A2",
+      "en": "pan",
+      "ipa": "/pæn/",
+      "pos": "sostantivo",
+      "it": "padella",
+      "examples": [
+        {
+          "en": "Heat the pan first.",
+          "it": "Prima scalda la padella."
+        }
+      ]
+    },
+    {
+      "id": "en.food.pot",
+      "level": "A2",
+      "en": "pot",
+      "ipa": "/pɑt/",
+      "pos": "sostantivo",
+      "it": "pentola",
+      "examples": [
+        {
+          "en": "The pot is full of water.",
+          "it": "La pentola è piena d'acqua."
+        }
+      ]
+    },
+    {
+      "id": "en.food.oven",
+      "level": "A2",
+      "en": "oven",
+      "ipa": "/ˈʌvən/",
+      "pos": "sostantivo",
+      "it": "forno",
+      "examples": [
+        {
+          "en": "Preheat the oven.",
+          "it": "Preriscalda il forno."
+        }
+      ]
+    },
+    {
+      "id": "en.food.stove",
+      "level": "A2",
+      "en": "stove",
+      "ipa": "/stoʊv/",
+      "pos": "sostantivo",
+      "it": "fornello, cucina a gas",
+      "examples": [
+        {
+          "en": "Don't leave the stove on.",
+          "it": "Non lasciare il fornello acceso."
+        }
+      ]
+    },
+    {
+      "id": "en.food.fridge",
+      "level": "A2",
+      "en": "fridge",
+      "ipa": "/frɪdʒ/",
+      "pos": "sostantivo",
+      "it": "frigorifero",
+      "examples": [
+        {
+          "en": "Put the milk in the fridge.",
+          "it": "Metti il latte in frigo."
+        }
+      ]
+    },
+    {
+      "id": "en.food.freezer",
+      "level": "A2",
+      "en": "freezer",
+      "ipa": "/ˈfrizər/",
+      "pos": "sostantivo",
+      "it": "congelatore",
+      "examples": [
+        {
+          "en": "There's ice in the freezer.",
+          "it": "C'è del ghiaccio nel congelatore."
+        }
+      ]
+    },
+    {
+      "id": "en.food.menu-of-the-day",
+      "level": "A2",
+      "en": "daily special",
+      "ipa": "/ˌdeɪli ˈspɛʃəl/",
+      "pos": "espressione",
+      "it": "piatto del giorno",
+      "examples": [
+        {
+          "en": "What's the daily special?",
+          "it": "Qual è il piatto del giorno?"
+        }
+      ],
+      "notes": "Si dice anche today's specials. «Menu of the day» è un calco dall'italiano."
+    },
+    {
+      "id": "en.food.reservation",
+      "level": "A2",
+      "en": "reservation",
+      "ipa": "/ˌrɛzərˈveɪʃən/",
+      "pos": "sostantivo",
+      "it": "prenotazione",
+      "examples": [
+        {
+          "en": "I have a reservation for eight o'clock.",
+          "it": "Ho una prenotazione per le otto."
+        }
+      ],
+      "notes": "In britannico anche «booking»."
+    },
+    {
+      "id": "en.food.book-a-table",
+      "level": "A2",
+      "en": "book a table",
+      "ipa": "/ˌbʊk ə ˈteɪbəl/",
+      "pos": "espressione",
+      "it": "prenotare un tavolo",
+      "examples": [
+        {
+          "en": "I'd like to book a table for four.",
+          "it": "Vorrei prenotare un tavolo per quattro."
+        }
+      ]
+    },
+    {
+      "id": "en.food.customer",
+      "level": "A2",
+      "en": "customer",
+      "ipa": "/ˈkʌstəmər/",
+      "pos": "sostantivo",
+      "it": "cliente",
+      "examples": [
+        {
+          "en": "The customer is waiting.",
+          "it": "Il cliente sta aspettando."
+        }
+      ]
+    },
+    {
+      "id": "en.food.chef",
+      "level": "A2",
+      "en": "chef",
+      "ipa": "/ʃɛf/",
+      "pos": "sostantivo",
+      "it": "chef",
+      "examples": [
+        {
+          "en": "The chef recommends the fish.",
+          "it": "Lo chef consiglia il pesce."
+        }
+      ]
+    },
+    {
+      "id": "en.food.recipe",
+      "level": "A2",
+      "en": "recipe",
+      "ipa": "/ˈrɛsəpi/",
+      "pos": "sostantivo",
+      "it": "ricetta",
+      "examples": [
+        {
+          "en": "Can you give me the recipe?",
+          "it": "Mi dai la ricetta?"
+        }
+      ],
+      "notes": "«Receipt» è lo scontrino."
+    },
+    {
+      "id": "en.food.receipt",
+      "level": "A2",
+      "en": "receipt",
+      "ipa": "/rɪˈsit/",
+      "pos": "sostantivo",
+      "it": "scontrino, ricevuta",
+      "examples": [
+        {
+          "en": "Could I have a receipt?",
+          "it": "Potrei avere la ricevuta?"
+        }
+      ],
+      "notes": "La p è muta."
+    },
+    {
+      "id": "en.food.delicious",
+      "level": "A2",
+      "en": "delicious",
+      "ipa": "/dɪˈlɪʃəs/",
+      "pos": "aggettivo",
+      "it": "delizioso",
+      "examples": [
+        {
+          "en": "The meal was delicious.",
+          "it": "Il pasto era delizioso."
+        }
+      ]
+    },
+    {
+      "id": "en.food.fresh",
+      "level": "A2",
+      "en": "fresh",
+      "ipa": "/frɛʃ/",
+      "pos": "aggettivo",
+      "it": "fresco",
+      "examples": [
+        {
+          "en": "We use fresh ingredients.",
+          "it": "Usiamo ingredienti freschi."
+        }
+      ]
+    },
+    {
+      "id": "en.food.salty",
+      "level": "A2",
+      "en": "salty",
+      "ipa": "/ˈsɔlti/",
+      "pos": "aggettivo",
+      "it": "salato",
+      "examples": [
+        {
+          "en": "The soup is a bit salty.",
+          "it": "La zuppa è un po' salata."
+        }
+      ]
+    },
+    {
+      "id": "en.food.sour",
+      "level": "A2",
+      "en": "sour",
+      "ipa": "/ˈsaʊər/",
+      "pos": "aggettivo",
+      "it": "aspro, acido",
+      "examples": [
+        {
+          "en": "This lemon is very sour.",
+          "it": "Questo limone è molto aspro."
+        }
+      ]
+    },
+    {
+      "id": "en.food.bitter",
+      "level": "A2",
+      "en": "bitter",
+      "ipa": "/ˈbɪtər/",
+      "pos": "aggettivo",
+      "it": "amaro",
+      "examples": [
+        {
+          "en": "Black coffee can taste bitter.",
+          "it": "Il caffè senza zucchero può sapere di amaro."
+        }
+      ],
+      "notes": "Riferito a una persona significa «amareggiato»."
+    },
+    {
+      "id": "en.food.spicy",
+      "level": "A2",
+      "en": "spicy",
+      "ipa": "/ˈspaɪsi/",
+      "pos": "aggettivo",
+      "it": "piccante",
+      "examples": [
+        {
+          "en": "Is this dish very spicy?",
+          "it": "Questo piatto è molto piccante?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.boil",
+      "level": "A2",
+      "en": "boil",
+      "ipa": "/bɔɪl/",
+      "pos": "verbo",
+      "it": "bollire, lessare",
+      "examples": [
+        {
+          "en": "Boil the pasta for ten minutes.",
+          "it": "Lessa la pasta per dieci minuti."
+        }
+      ]
+    },
+    {
+      "id": "en.food.fry",
+      "level": "A2",
+      "en": "fry",
+      "ipa": "/fraɪ/",
+      "pos": "verbo",
+      "it": "friggere",
+      "examples": [
+        {
+          "en": "Fry the eggs in butter.",
+          "it": "Friggi le uova nel burro."
+        }
+      ]
+    },
+    {
+      "id": "en.food.bake",
+      "level": "A2",
+      "en": "bake",
+      "ipa": "/beɪk/",
+      "pos": "verbo",
+      "it": "cuocere al forno",
+      "examples": [
+        {
+          "en": "I'm going to bake some bread.",
+          "it": "Farò il pane in forno."
+        }
+      ]
+    },
+    {
+      "id": "en.food.cut",
+      "level": "A2",
+      "en": "cut",
+      "ipa": "/kʌt/",
+      "pos": "verbo",
+      "it": "tagliare",
+      "examples": [
+        {
+          "en": "Cut the bread into slices.",
+          "it": "Taglia il pane a fette."
+        }
+      ]
+    },
+    {
+      "id": "en.food.mix",
+      "level": "A2",
+      "en": "mix",
+      "ipa": "/mɪks/",
+      "pos": "verbo",
+      "it": "mescolare",
+      "examples": [
+        {
+          "en": "Mix the flour and eggs.",
+          "it": "Mescola farina e uova."
+        }
+      ]
+    },
+    {
+      "id": "en.food.taste",
+      "level": "A2",
+      "en": "taste",
+      "ipa": "/teɪst/",
+      "pos": "verbo",
+      "it": "assaggiare; sapere di",
+      "examples": [
+        {
+          "en": "Taste this sauce.",
+          "it": "Assaggia questa salsa."
+        }
+      ]
+    },
+    {
+      "id": "en.food.serve",
+      "level": "A2",
+      "en": "serve",
+      "ipa": "/sɜrv/",
+      "pos": "verbo",
+      "it": "servire",
+      "examples": [
+        {
+          "en": "Breakfast is served until ten.",
+          "it": "La colazione si serve fino alle dieci."
+        }
+      ]
+    },
+    {
+      "id": "en.food.pay",
+      "level": "A2",
+      "en": "pay",
+      "ipa": "/peɪ/",
+      "pos": "verbo",
+      "it": "pagare",
+      "examples": [
+        {
+          "en": "Can I pay by card?",
+          "it": "Posso pagare con la carta?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.ingredient",
+      "level": "B1",
+      "en": "ingredient",
+      "ipa": "/ɪnˈgridiənt/",
+      "pos": "sostantivo",
+      "it": "ingrediente",
+      "examples": [
+        {
+          "en": "Check the list of ingredients.",
+          "it": "Controlla l'elenco degli ingredienti."
+        }
+      ]
+    },
+    {
+      "id": "en.food.dish",
+      "level": "B1",
+      "en": "dish",
+      "ipa": "/dɪʃ/",
+      "pos": "sostantivo",
+      "it": "piatto, pietanza",
+      "examples": [
+        {
+          "en": "What's your favorite dish?",
+          "it": "Qual è il tuo piatto preferito?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.portion",
+      "level": "B1",
+      "en": "portion",
+      "ipa": "/ˈpɔrʃən/",
+      "pos": "sostantivo",
+      "it": "porzione",
+      "examples": [
+        {
+          "en": "The portions here are huge.",
+          "it": "Le porzioni qui sono enormi."
+        }
+      ]
+    },
+    {
+      "id": "en.food.flavor",
+      "level": "B1",
+      "en": "flavor",
+      "ipa": "/ˈfleɪvər/",
+      "pos": "sostantivo",
+      "it": "sapore, gusto",
+      "examples": [
+        {
+          "en": "Which ice cream flavor do you want?",
+          "it": "Che gusto di gelato vuoi?"
+        }
+      ],
+      "notes": "In britannico: flavour."
+    },
+    {
+      "id": "en.food.seasoning",
+      "level": "B1",
+      "en": "seasoning",
+      "ipa": "/ˈsizənɪŋ/",
+      "pos": "sostantivo",
+      "it": "condimento, aromi",
+      "examples": [
+        {
+          "en": "It needs more seasoning.",
+          "it": "Ha bisogno di più condimento."
+        }
+      ]
+    },
+    {
+      "id": "en.food.herb",
+      "level": "B1",
+      "en": "herb",
+      "ipa": "/ɜrb/",
+      "pos": "sostantivo",
+      "it": "erba aromatica",
+      "examples": [
+        {
+          "en": "I grow herbs on my balcony.",
+          "it": "Coltivo erbe aromatiche sul balcone."
+        }
+      ],
+      "notes": "In americano la h è muta."
+    },
+    {
+      "id": "en.food.spice",
+      "level": "B1",
+      "en": "spice",
+      "ipa": "/spaɪs/",
+      "pos": "sostantivo",
+      "it": "spezia",
+      "examples": [
+        {
+          "en": "Cinnamon is a common spice.",
+          "it": "La cannella è una spezia diffusa."
+        }
+      ]
+    },
+    {
+      "id": "en.food.dough",
+      "level": "B1",
+      "en": "dough",
+      "ipa": "/doʊ/",
+      "pos": "sostantivo",
+      "it": "impasto",
+      "examples": [
+        {
+          "en": "Let the dough rest for an hour.",
+          "it": "Lascia riposare l'impasto per un'ora."
+        }
+      ]
+    },
+    {
+      "id": "en.food.broth",
+      "level": "B1",
+      "en": "broth",
+      "ipa": "/brɔθ/",
+      "pos": "sostantivo",
+      "it": "brodo",
+      "examples": [
+        {
+          "en": "Cook the rice in broth.",
+          "it": "Cuoci il riso nel brodo."
+        }
+      ]
+    },
+    {
+      "id": "en.food.stew",
+      "level": "B1",
+      "en": "stew",
+      "ipa": "/stu/",
+      "pos": "sostantivo",
+      "it": "stufato",
+      "examples": [
+        {
+          "en": "A bowl of beef stew.",
+          "it": "Una scodella di stufato di manzo."
+        }
+      ]
+    },
+    {
+      "id": "en.food.leftovers",
+      "level": "B1",
+      "en": "leftovers",
+      "ipa": "/ˈlɛftˌoʊvərz/",
+      "pos": "sostantivo",
+      "it": "avanzi",
+      "examples": [
+        {
+          "en": "We ate the leftovers for lunch.",
+          "it": "A pranzo abbiamo mangiato gli avanzi."
+        }
+      ]
+    },
+    {
+      "id": "en.food.beverage",
+      "level": "B1",
+      "en": "beverage",
+      "ipa": "/ˈbɛvərɪdʒ/",
+      "pos": "sostantivo",
+      "it": "bevanda",
+      "examples": [
+        {
+          "en": "Beverages are not included.",
+          "it": "Le bevande non sono comprese."
+        }
+      ]
+    },
+    {
+      "id": "en.food.tap-water",
+      "level": "B1",
+      "en": "tap water",
+      "ipa": "/ˈtæp ˌwɔtər/",
+      "pos": "sostantivo",
+      "it": "acqua del rubinetto",
+      "examples": [
+        {
+          "en": "Tap water is fine for me.",
+          "it": "A me va bene l'acqua del rubinetto."
+        }
+      ]
+    },
+    {
+      "id": "en.food.sparkling-water",
+      "level": "B1",
+      "en": "sparkling water",
+      "ipa": "/ˌspɑrklɪŋ ˈwɔtər/",
+      "pos": "sostantivo",
+      "it": "acqua frizzante",
+      "examples": [
+        {
+          "en": "Still or sparkling water?",
+          "it": "Acqua naturale o frizzante?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.still-water",
+      "level": "B1",
+      "en": "still water",
+      "ipa": "/ˌstɪl ˈwɔtər/",
+      "pos": "sostantivo",
+      "it": "acqua naturale",
+      "examples": [
+        {
+          "en": "A bottle of still water, please.",
+          "it": "Una bottiglia di acqua naturale, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.food.vegetarian",
+      "level": "B1",
+      "en": "vegetarian",
+      "ipa": "/ˌvɛdʒəˈtɛriən/",
+      "pos": "aggettivo",
+      "it": "vegetariano",
+      "examples": [
+        {
+          "en": "Do you have vegetarian options?",
+          "it": "Avete opzioni vegetariane?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.vegan",
+      "level": "B1",
+      "en": "vegan",
+      "ipa": "/ˈvigən/",
+      "pos": "aggettivo",
+      "it": "vegano",
+      "examples": [
+        {
+          "en": "This cake is vegan.",
+          "it": "Questa torta è vegana."
+        }
+      ]
+    },
+    {
+      "id": "en.food.allergy",
+      "level": "B1",
+      "en": "allergy",
+      "ipa": "/ˈælərdʒi/",
+      "pos": "sostantivo",
+      "it": "allergia",
+      "examples": [
+        {
+          "en": "I have a nut allergy.",
+          "it": "Sono allergico alla frutta secca."
+        }
+      ]
+    },
+    {
+      "id": "en.food.gluten-free",
+      "level": "B1",
+      "en": "gluten-free",
+      "ipa": "/ˌglutən ˈfri/",
+      "pos": "aggettivo",
+      "it": "senza glutine",
+      "examples": [
+        {
+          "en": "Is the bread gluten-free?",
+          "it": "Il pane è senza glutine?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.nut",
+      "level": "B1",
+      "en": "nut",
+      "ipa": "/nʌt/",
+      "pos": "sostantivo",
+      "it": "frutta secca, noce",
+      "examples": [
+        {
+          "en": "Does it contain nuts?",
+          "it": "Contiene frutta secca?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.peanut",
+      "level": "B1",
+      "en": "peanut",
+      "ipa": "/ˈpiˌnʌt/",
+      "pos": "sostantivo",
+      "it": "arachide",
+      "examples": [
+        {
+          "en": "He is allergic to peanuts.",
+          "it": "È allergico alle arachidi."
+        }
+      ]
+    },
+    {
+      "id": "en.food.takeout",
+      "level": "B1",
+      "en": "takeout",
+      "ipa": "/ˈteɪkˌaʊt/",
+      "pos": "sostantivo",
+      "it": "cibo da asporto",
+      "examples": [
+        {
+          "en": "Let's get takeout tonight.",
+          "it": "Stasera prendiamo qualcosa da asporto."
+        }
+      ],
+      "notes": "In britannico: takeaway."
+    },
+    {
+      "id": "en.food.delivery",
+      "level": "B1",
+      "en": "delivery",
+      "ipa": "/dɪˈlɪvəri/",
+      "pos": "sostantivo",
+      "it": "consegna a domicilio",
+      "examples": [
+        {
+          "en": "The delivery takes thirty minutes.",
+          "it": "La consegna richiede trenta minuti."
+        }
+      ]
+    },
+    {
+      "id": "en.food.bill",
+      "level": "B1",
+      "en": "bill",
+      "ipa": "/bɪl/",
+      "pos": "sostantivo",
+      "it": "conto; banconota",
+      "examples": [
+        {
+          "en": "Let's split the bill.",
+          "it": "Dividiamo il conto."
+        }
+      ]
+    },
+    {
+      "id": "en.food.split-the-check",
+      "level": "B1",
+      "en": "split the check",
+      "ipa": "/ˌsplɪt ðə ˈtʃɛk/",
+      "pos": "espressione",
+      "it": "dividere il conto",
+      "examples": [
+        {
+          "en": "Can we split the check?",
+          "it": "Possiamo dividere il conto?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.service-charge",
+      "level": "B1",
+      "en": "service charge",
+      "ipa": "/ˈsɜrvɪs tʃɑrdʒ/",
+      "pos": "sostantivo",
+      "it": "costo del servizio",
+      "examples": [
+        {
+          "en": "Is the service charge included?",
+          "it": "Il servizio è compreso?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.appetite",
+      "level": "B1",
+      "en": "appetite",
+      "ipa": "/ˈæpəˌtaɪt/",
+      "pos": "sostantivo",
+      "it": "appetito",
+      "examples": [
+        {
+          "en": "The walk gave me an appetite.",
+          "it": "La passeggiata mi ha messo appetito."
+        }
+      ]
+    },
+    {
+      "id": "en.food.diet",
+      "level": "B1",
+      "en": "diet",
+      "ipa": "/ˈdaɪət/",
+      "pos": "sostantivo",
+      "it": "dieta, alimentazione",
+      "examples": [
+        {
+          "en": "A healthy diet is important.",
+          "it": "Un'alimentazione sana è importante."
+        }
+      ]
+    },
+    {
+      "id": "en.food.raw",
+      "level": "B1",
+      "en": "raw",
+      "ipa": "/rɔ/",
+      "pos": "aggettivo",
+      "it": "crudo",
+      "examples": [
+        {
+          "en": "I don't like raw fish.",
+          "it": "Non mi piace il pesce crudo."
+        }
+      ]
+    },
+    {
+      "id": "en.food.ripe",
+      "level": "B1",
+      "en": "ripe",
+      "ipa": "/raɪp/",
+      "pos": "aggettivo",
+      "it": "maturo",
+      "examples": [
+        {
+          "en": "The avocado isn't ripe yet.",
+          "it": "L'avocado non è ancora maturo."
+        }
+      ]
+    },
+    {
+      "id": "en.food.rare",
+      "level": "B1",
+      "en": "rare",
+      "ipa": "/rɛr/",
+      "pos": "aggettivo",
+      "it": "al sangue",
+      "examples": [
+        {
+          "en": "I'd like my steak rare.",
+          "it": "La bistecca la vorrei al sangue."
+        }
+      ]
+    },
+    {
+      "id": "en.food.medium",
+      "level": "B1",
+      "en": "medium",
+      "ipa": "/ˈmidiəm/",
+      "pos": "aggettivo",
+      "it": "cottura media",
+      "examples": [
+        {
+          "en": "Medium, please.",
+          "it": "Media cottura, grazie."
+        }
+      ]
+    },
+    {
+      "id": "en.food.well-done",
+      "level": "B1",
+      "en": "well-done",
+      "ipa": "/ˌwɛl ˈdʌn/",
+      "pos": "aggettivo",
+      "it": "ben cotto",
+      "examples": [
+        {
+          "en": "He likes his steak well-done.",
+          "it": "Gli piace la bistecca ben cotta."
+        }
+      ]
+    },
+    {
+      "id": "en.food.crispy",
+      "level": "B1",
+      "en": "crispy",
+      "ipa": "/ˈkrɪspi/",
+      "pos": "aggettivo",
+      "it": "croccante",
+      "examples": [
+        {
+          "en": "The fries are nice and crispy.",
+          "it": "Le patatine sono belle croccanti."
+        }
+      ]
+    },
+    {
+      "id": "en.food.juicy",
+      "level": "B1",
+      "en": "juicy",
+      "ipa": "/ˈdʒusi/",
+      "pos": "aggettivo",
+      "it": "succoso",
+      "examples": [
+        {
+          "en": "The burger was really juicy.",
+          "it": "L'hamburger era davvero succoso."
+        }
+      ]
+    },
+    {
+      "id": "en.food.creamy",
+      "level": "B1",
+      "en": "creamy",
+      "ipa": "/ˈkrimi/",
+      "pos": "aggettivo",
+      "it": "cremoso",
+      "examples": [
+        {
+          "en": "The sauce is smooth and creamy.",
+          "it": "La salsa è liscia e cremosa."
+        }
+      ]
+    },
+    {
+      "id": "en.food.greasy",
+      "level": "B1",
+      "en": "greasy",
+      "ipa": "/ˈgrisi/",
+      "pos": "aggettivo",
+      "it": "unto, grasso",
+      "examples": [
+        {
+          "en": "That pizza was too greasy.",
+          "it": "Quella pizza era troppo unta."
+        }
+      ]
+    },
+    {
+      "id": "en.food.tasty",
+      "level": "B1",
+      "en": "tasty",
+      "ipa": "/ˈteɪsti/",
+      "pos": "aggettivo",
+      "it": "saporito",
+      "examples": [
+        {
+          "en": "Your soup is very tasty.",
+          "it": "La tua zuppa è molto saporita."
+        }
+      ]
+    },
+    {
+      "id": "en.food.bland",
+      "level": "B1",
+      "en": "bland",
+      "ipa": "/blænd/",
+      "pos": "aggettivo",
+      "it": "insipido",
+      "examples": [
+        {
+          "en": "The rice is a bit bland.",
+          "it": "Il riso è un po' insipido."
+        }
+      ]
+    },
+    {
+      "id": "en.food.grill",
+      "level": "B1",
+      "en": "grill",
+      "ipa": "/grɪl/",
+      "pos": "verbo",
+      "it": "grigliare",
+      "examples": [
+        {
+          "en": "Let's grill some vegetables.",
+          "it": "Grigliamo delle verdure."
+        }
+      ]
+    },
+    {
+      "id": "en.food.roast",
+      "level": "B1",
+      "en": "roast",
+      "ipa": "/roʊst/",
+      "pos": "verbo",
+      "it": "arrostire",
+      "examples": [
+        {
+          "en": "Roast the chicken for an hour.",
+          "it": "Arrostisci il pollo per un'ora."
+        }
+      ]
+    },
+    {
+      "id": "en.food.steam",
+      "level": "B1",
+      "en": "steam",
+      "ipa": "/stim/",
+      "pos": "verbo",
+      "it": "cuocere al vapore",
+      "examples": [
+        {
+          "en": "Steam the vegetables briefly.",
+          "it": "Cuoci le verdure brevemente al vapore."
+        }
+      ]
+    },
+    {
+      "id": "en.food.stir",
+      "level": "B1",
+      "en": "stir",
+      "ipa": "/stɜr/",
+      "pos": "verbo",
+      "it": "mescolare",
+      "examples": [
+        {
+          "en": "Stir the sauce slowly.",
+          "it": "Mescola la salsa lentamente."
+        }
+      ]
+    },
+    {
+      "id": "en.food.peel",
+      "level": "B1",
+      "en": "peel",
+      "ipa": "/pil/",
+      "pos": "verbo",
+      "it": "sbucciare",
+      "examples": [
+        {
+          "en": "Peel the potatoes.",
+          "it": "Sbuccia le patate."
+        }
+      ]
+    },
+    {
+      "id": "en.food.chop",
+      "level": "B1",
+      "en": "chop",
+      "ipa": "/tʃɑp/",
+      "pos": "verbo",
+      "it": "tritare, tagliare a pezzi",
+      "examples": [
+        {
+          "en": "Chop the onion finely.",
+          "it": "Trita finemente la cipolla."
+        }
+      ]
+    },
+    {
+      "id": "en.food.slice",
+      "level": "B1",
+      "en": "slice",
+      "ipa": "/slaɪs/",
+      "pos": "verbo",
+      "it": "affettare",
+      "examples": [
+        {
+          "en": "Slice the tomatoes thinly.",
+          "it": "Affetta sottilmente i pomodori."
+        }
+      ]
+    },
+    {
+      "id": "en.food.pour",
+      "level": "B1",
+      "en": "pour",
+      "ipa": "/pɔr/",
+      "pos": "verbo",
+      "it": "versare",
+      "examples": [
+        {
+          "en": "Could you pour me some water?",
+          "it": "Mi versi un po' d'acqua?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.melt",
+      "level": "B1",
+      "en": "melt",
+      "ipa": "/mɛlt/",
+      "pos": "verbo",
+      "it": "sciogliere",
+      "examples": [
+        {
+          "en": "Melt the butter in the pan.",
+          "it": "Sciogli il burro nella padella."
+        }
+      ]
+    },
+    {
+      "id": "en.food.season",
+      "level": "B1",
+      "en": "season",
+      "ipa": "/ˈsizən/",
+      "pos": "verbo",
+      "it": "condire, insaporire",
+      "examples": [
+        {
+          "en": "Season with salt and pepper.",
+          "it": "Condisci con sale e pepe."
+        }
+      ],
+      "notes": "Significa anche «stagione»."
+    },
+    {
+      "id": "en.food.recommend",
+      "level": "B1",
+      "en": "recommend",
+      "ipa": "/ˌrɛkəˈmɛnd/",
+      "pos": "verbo",
+      "it": "consigliare",
+      "examples": [
+        {
+          "en": "What do you recommend?",
+          "it": "Cosa mi consiglia?"
+        }
+      ]
+    },
+    {
+      "id": "en.food.treat",
+      "level": "B1",
+      "en": "treat",
+      "ipa": "/trit/",
+      "pos": "verbo",
+      "it": "offrire (pagare)",
+      "examples": [
+        {
+          "en": "Let me treat you to lunch.",
+          "it": "Lascia che ti offra il pranzo."
+        }
+      ]
+    },
+    {
+      "id": "en.food.its-on-me",
+      "level": "B1",
+      "en": "it's on me",
+      "ipa": "/ɪts ˈɑn mi/",
+      "pos": "espressione",
+      "it": "offro io",
+      "examples": [
+        {
+          "en": "Don't worry, it's on me.",
+          "it": "Non preoccuparti, offro io."
+        }
+      ]
+    },
+    {
+      "id": "en.food.enjoy-your-meal",
+      "level": "B1",
+      "en": "enjoy your meal",
+      "ipa": "/ɪnˌdʒɔɪ jər ˈmil/",
+      "pos": "espressione",
+      "it": "buon appetito",
+      "examples": [
+        {
+          "en": "Here you are. Enjoy your meal.",
+          "it": "Ecco a lei. Buon appetito."
+        }
+      ],
+      "notes": "In inglese non esiste un equivalente fisso come in italiano."
+    }
+  ]
+}

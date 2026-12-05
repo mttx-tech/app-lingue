@@ -1,0 +1,192 @@
+{
+  "id": "en.b1.passive",
+  "level": "B1",
+  "title": "Il passivo",
+  "rule": "Il passivo si usa quando contano di più l'azione o chi la subisce rispetto a chi la compie: *This house was built in 1920. English is spoken all over the world.*\n\nSi forma con *to be* al tempo giusto + participio passato: presente (*is made*), passato (*was made*), *present perfect* (*has been made*), futuro (*will be made*), con i modali (*can be made*). Chi compie l'azione, se serve, si introduce con *by*: *The Mona Lisa was painted by Leonardo.*\n\nIn italiano spesso usiamo il «si» impersonale: «Qui si parla inglese» si dice *English is spoken here*. Anche «Mi hanno rubato la bici», quando non sappiamo chi è stato, diventa un passivo: *My bike was stolen.*",
+  "table": {
+    "headers": [
+      "Tempo",
+      "Attivo",
+      "Passivo"
+    ],
+    "rows": [
+      [
+        "present simple",
+        "They make cars here.",
+        "Cars are made here."
+      ],
+      [
+        "past simple",
+        "Someone stole my bike.",
+        "My bike was stolen."
+      ],
+      [
+        "present perfect",
+        "They have canceled the flight.",
+        "The flight has been canceled."
+      ],
+      [
+        "will",
+        "They will announce the results.",
+        "The results will be announced."
+      ],
+      [
+        "modale",
+        "You can't use phones here.",
+        "Phones can't be used here."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "Coffee is grown in Brazil.",
+      "it": "In Brasile si coltiva il caffè."
+    },
+    {
+      "en": "The museum was opened in 1990.",
+      "it": "Il museo è stato aperto nel 1990."
+    },
+    {
+      "en": "Your package has been delivered.",
+      "it": "Il tuo pacco è stato consegnato."
+    },
+    {
+      "en": "The results will be announced tomorrow.",
+      "it": "I risultati saranno annunciati domani."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "The bridge was build in 1900.",
+      "right": "The bridge was built in 1900.",
+      "why": "Nel passivo serve il participio passato."
+    },
+    {
+      "wrong": "This song wrote by Lennon.",
+      "right": "This song was written by Lennon.",
+      "why": "Serve to be + participio."
+    },
+    {
+      "wrong": "The thief was arrested from the police.",
+      "right": "The thief was arrested by the police.",
+      "why": "Chi compie l'azione si introduce con by."
+    },
+    {
+      "wrong": "Here is spoken English.",
+      "right": "English is spoken here.",
+      "why": "Il «si» italiano diventa un passivo che comincia con il soggetto vero."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b1.passive.ex01",
+      "type": "fill",
+      "prompt": "Spanish ___ (speak) in Mexico.",
+      "answers": [
+        "is spoken"
+      ]
+    },
+    {
+      "id": "en.b1.passive.ex02",
+      "type": "fill",
+      "prompt": "The Eiffel Tower ___ (build) in 1889.",
+      "answers": [
+        "was built"
+      ]
+    },
+    {
+      "id": "en.b1.passive.ex03",
+      "type": "fill",
+      "prompt": "My car ___ (steal) last night.",
+      "answers": [
+        "was stolen"
+      ]
+    },
+    {
+      "id": "en.b1.passive.ex04",
+      "type": "choice",
+      "prompt": "The meeting has ___ canceled.",
+      "options": [
+        "been",
+        "be",
+        "being"
+      ],
+      "answer": "been"
+    },
+    {
+      "id": "en.b1.passive.ex05",
+      "type": "choice",
+      "prompt": "This picture was painted ___ my grandfather.",
+      "options": [
+        "by",
+        "from",
+        "of"
+      ],
+      "answer": "by"
+    },
+    {
+      "id": "en.b1.passive.ex06",
+      "type": "choice",
+      "prompt": "The new hospital ___ next year.",
+      "options": [
+        "will be opened",
+        "will open by",
+        "is opened"
+      ],
+      "answer": "will be opened"
+    },
+    {
+      "id": "en.b1.passive.ex07",
+      "type": "transform",
+      "prompt": "Volgi al passivo: They clean the rooms every day.",
+      "answers": [
+        "The rooms are cleaned every day."
+      ]
+    },
+    {
+      "id": "en.b1.passive.ex08",
+      "type": "transform",
+      "prompt": "Volgi al passivo: Someone has broken the window.",
+      "answers": [
+        "The window has been broken."
+      ]
+    },
+    {
+      "id": "en.b1.passive.ex09",
+      "type": "fix",
+      "prompt": "The letters was sent yesterday.",
+      "answers": [
+        "The letters were sent yesterday."
+      ]
+    },
+    {
+      "id": "en.b1.passive.ex10",
+      "type": "order",
+      "prompt": "L'auto è stata riparata ieri.",
+      "answers": [
+        "The car was repaired yesterday."
+      ]
+    },
+    {
+      "id": "en.b1.passive.ex11",
+      "type": "translate",
+      "prompt": "Qui si parla italiano.",
+      "answers": [
+        "Italian is spoken here."
+      ]
+    },
+    {
+      "id": "en.b1.passive.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "In albergo chiedi se la colazione è inclusa nel prezzo.",
+      "options": [
+        "Is breakfast included in the price?",
+        "Is breakfast include in the price?",
+        "Does breakfast included in the price?",
+        "Is breakfast including in the price?"
+      ],
+      "answer": "Is breakfast included in the price?"
+    }
+  ]
+}

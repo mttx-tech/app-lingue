@@ -1,0 +1,201 @@
+{
+  "id": "en.b1.relative-clauses",
+  "level": "B1",
+  "title": "Le frasi relative",
+  "rule": "Le frasi relative danno informazioni su un nome. Si usa *who* per le persone, *which* per le cose e gli animali, *that* per entrambi (molto comune nel parlato), *where* per i luoghi e *whose* per il possesso («il cui»): *The woman who lives next door is a doctor. The house where I grew up is very old.*\n\nQuando il pronome relativo è il complemento della relativa (non il soggetto), nel parlato si omette spesso: *The book (that) I'm reading is great.* Non si può omettere quando è il soggetto: *The man who called you is here.*\n\nLe relative che aggiungono solo un'informazione in più stanno tra virgole e non usano mai *that*: *My brother, who lives in London, is a lawyer.* In inglese la preposizione va spesso alla fine: *the girl (that) I was talking to*.",
+  "table": {
+    "headers": [
+      "Pronome",
+      "Uso",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "who",
+        "persone",
+        "the man who called"
+      ],
+      [
+        "which",
+        "cose, animali",
+        "the car which I bought"
+      ],
+      [
+        "that",
+        "persone e cose (non tra virgole)",
+        "the movie that won"
+      ],
+      [
+        "where",
+        "luoghi",
+        "the city where I was born"
+      ],
+      [
+        "whose",
+        "possesso",
+        "the girl whose father is a pilot"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "The man who fixed my car was very kind.",
+      "it": "L'uomo che mi ha riparato la macchina è stato molto gentile."
+    },
+    {
+      "en": "Is this the book you were talking about?",
+      "it": "È questo il libro di cui parlavi?"
+    },
+    {
+      "en": "That's the restaurant where we had our first date.",
+      "it": "Quello è il ristorante dove abbiamo avuto il nostro primo appuntamento."
+    },
+    {
+      "en": "I have a friend whose sister is a famous singer.",
+      "it": "Ho un amico la cui sorella è una cantante famosa."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "The woman which works here is my aunt.",
+      "right": "The woman who works here is my aunt.",
+      "why": "Per le persone si usa who (o that)."
+    },
+    {
+      "wrong": "The movie that I saw it was boring.",
+      "right": "The movie that I saw was boring.",
+      "why": "Il pronome relativo prende il posto del complemento: non si ripete it."
+    },
+    {
+      "wrong": "My mother, that is a nurse, works nights.",
+      "right": "My mother, who is a nurse, works nights.",
+      "why": "Tra virgole non si usa that."
+    },
+    {
+      "wrong": "This is the hotel where we stayed in.",
+      "right": "This is the hotel where we stayed.",
+      "why": "Where contiene già l'idea di «in»."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b1.relative-clauses.ex01",
+      "type": "fill",
+      "prompt": "The girl ___ is talking to Tom is my sister.",
+      "answers": [
+        "who",
+        "that"
+      ]
+    },
+    {
+      "id": "en.b1.relative-clauses.ex02",
+      "type": "fill",
+      "prompt": "This is the town ___ I grew up.",
+      "answers": [
+        "where"
+      ]
+    },
+    {
+      "id": "en.b1.relative-clauses.ex03",
+      "type": "fill",
+      "prompt": "I have a neighbor ___ dog barks all night.",
+      "answers": [
+        "whose"
+      ]
+    },
+    {
+      "id": "en.b1.relative-clauses.ex04",
+      "type": "choice",
+      "prompt": "The phone ___ I bought last week is already broken.",
+      "options": [
+        "that",
+        "who",
+        "where"
+      ],
+      "answer": "that"
+    },
+    {
+      "id": "en.b1.relative-clauses.ex05",
+      "type": "choice",
+      "prompt": "My father, ___ is 70, still works every day.",
+      "options": [
+        "who",
+        "that",
+        "which"
+      ],
+      "answer": "who"
+    },
+    {
+      "id": "en.b1.relative-clauses.ex06",
+      "type": "choice",
+      "prompt": "Quale frase è corretta?",
+      "options": [
+        "The book I lent you is very old.",
+        "The book I lent you it is very old.",
+        "The book what I lent you is very old."
+      ],
+      "answer": "The book I lent you is very old."
+    },
+    {
+      "id": "en.b1.relative-clauses.ex07",
+      "type": "transform",
+      "prompt": "Unisci con «who»: I met a man. He speaks six languages.",
+      "answers": [
+        "I met a man who speaks six languages.",
+        "I met a man that speaks six languages."
+      ]
+    },
+    {
+      "id": "en.b1.relative-clauses.ex08",
+      "type": "transform",
+      "prompt": "Unisci con «where»: This is the café. We first met there.",
+      "answers": [
+        "This is the café where we first met.",
+        "This is the cafe where we first met."
+      ]
+    },
+    {
+      "id": "en.b1.relative-clauses.ex09",
+      "type": "fix",
+      "prompt": "The car which I bought it is red.",
+      "answers": [
+        "The car which I bought is red.",
+        "The car that I bought is red.",
+        "The car I bought is red."
+      ]
+    },
+    {
+      "id": "en.b1.relative-clauses.ex10",
+      "type": "fix",
+      "prompt": "The people which live upstairs are very noisy.",
+      "answers": [
+        "The people who live upstairs are very noisy.",
+        "The people that live upstairs are very noisy."
+      ]
+    },
+    {
+      "id": "en.b1.relative-clauses.ex11",
+      "type": "translate",
+      "prompt": "La ragazza che ho conosciuto ieri è spagnola.",
+      "answers": [
+        "The girl I met yesterday is Spanish.",
+        "The girl who I met yesterday is Spanish.",
+        "The girl that I met yesterday is Spanish.",
+        "The girl whom I met yesterday is Spanish."
+      ]
+    },
+    {
+      "id": "en.b1.relative-clauses.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Al lavoro chiedi chi era la persona che ha chiamato stamattina.",
+      "options": [
+        "Who was the person who called this morning?",
+        "Who was the person which called this morning?",
+        "Who was the person who he called this morning?",
+        "Who was the person what called this morning?"
+      ],
+      "answer": "Who was the person who called this morning?"
+    }
+  ]
+}

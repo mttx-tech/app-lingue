@@ -1,0 +1,204 @@
+{
+  "id": "en.c1.emphasis",
+  "level": "C1",
+  "title": "Dare enfasi: do, so, such, the very",
+  "rule": "Per sottolineare un verbo affermativo si aggiunge *do/does/did*, pronunciato con forza: *I do like your dress* («mi piace davvero»). *She did call you, I promise.* Si usa anche per contraddire: «*You don't care.*» «*I do care!*» All'imperativo rende l'invito più caloroso: *Do come in!*\n\n*So* e *such* rafforzano: *so* + aggettivo o avverbio (*It was so cold*), *such* + (a) + aggettivo + nome (*It was such a cold day. They're such nice people*). Con una conseguenza: *so... that*, *such... that* (*It was so hot that we couldn't sleep*).\n\nAltri modi: *the very* per «proprio quello» (*That's the very book I was looking for*), *at all* e *whatsoever* per rafforzare le negative (*I have no idea whatsoever*), *on earth* nelle domande (*What on earth are you doing?*), e avverbi come *really*, *truly*, *absolutely*.",
+  "table": {
+    "headers": [
+      "Struttura",
+      "Uso",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "do / does / did + base",
+        "enfasi, contraddizione",
+        "I did lock the door!"
+      ],
+      [
+        "so + aggettivo",
+        "intensità",
+        "She's so talented."
+      ],
+      [
+        "such (a) + aggettivo + nome",
+        "intensità con un nome",
+        "It's such a beautiful day."
+      ],
+      [
+        "so / such... that",
+        "conseguenza",
+        "He was so tired that he fell asleep."
+      ],
+      [
+        "the very + nome",
+        "proprio quello",
+        "You're the very person I need."
+      ],
+      [
+        "whatsoever / at all",
+        "negazione forte",
+        "There's no evidence whatsoever."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I do understand your concerns.",
+      "it": "Capisco davvero le tue preoccupazioni."
+    },
+    {
+      "en": "It was such a long trip that we slept the whole next day.",
+      "it": "È stato un viaggio così lungo che abbiamo dormito tutto il giorno dopo."
+    },
+    {
+      "en": "What on earth happened here?",
+      "it": "Ma che cosa è successo qui?"
+    },
+    {
+      "en": "He has no experience whatsoever.",
+      "it": "Non ha alcuna esperienza."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "It was so a beautiful day.",
+      "right": "It was such a beautiful day.",
+      "why": "Prima di (a) + aggettivo + nome si usa such."
+    },
+    {
+      "wrong": "They are such kind.",
+      "right": "They are so kind.",
+      "why": "Con un aggettivo da solo si usa so."
+    },
+    {
+      "wrong": "I did locked the door.",
+      "right": "I did lock the door.",
+      "why": "Dopo do/does/did il verbo va alla forma base."
+    },
+    {
+      "wrong": "She does works hard.",
+      "right": "She does work hard.",
+      "why": "Dopo does il verbo va alla forma base."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c1.emphasis.ex01",
+      "type": "fill",
+      "prompt": "I ___ like your new haircut. It really suits you. (enfasi)",
+      "answers": [
+        "do"
+      ]
+    },
+    {
+      "id": "en.c1.emphasis.ex02",
+      "type": "fill",
+      "prompt": "It was ___ a funny movie that we laughed all the way through.",
+      "answers": [
+        "such"
+      ]
+    },
+    {
+      "id": "en.c1.emphasis.ex03",
+      "type": "fill",
+      "prompt": "The coffee was ___ hot that I burned my tongue.",
+      "answers": [
+        "so"
+      ]
+    },
+    {
+      "id": "en.c1.emphasis.ex04",
+      "type": "choice",
+      "prompt": "«You never listen to me!» «That's not true. I ___ listen to you!»",
+      "options": [
+        "do",
+        "am",
+        "does"
+      ],
+      "answer": "do"
+    },
+    {
+      "id": "en.c1.emphasis.ex05",
+      "type": "choice",
+      "prompt": "They are ___ nice people.",
+      "options": [
+        "such",
+        "so",
+        "such a"
+      ],
+      "answer": "such"
+    },
+    {
+      "id": "en.c1.emphasis.ex06",
+      "type": "choice",
+      "prompt": "What ___ are you talking about?",
+      "options": [
+        "on earth",
+        "in earth",
+        "the very"
+      ],
+      "answer": "on earth"
+    },
+    {
+      "id": "en.c1.emphasis.ex07",
+      "type": "transform",
+      "prompt": "Aggiungi enfasi con «did»: She called me yesterday.",
+      "answers": [
+        "She did call me yesterday."
+      ]
+    },
+    {
+      "id": "en.c1.emphasis.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «such»: The day was so beautiful.",
+      "answers": [
+        "It was such a beautiful day.",
+        "That was such a beautiful day."
+      ]
+    },
+    {
+      "id": "en.c1.emphasis.ex09",
+      "type": "fix",
+      "prompt": "It was so an interesting book.",
+      "answers": [
+        "It was such an interesting book.",
+        "The book was so interesting."
+      ]
+    },
+    {
+      "id": "en.c1.emphasis.ex10",
+      "type": "fix",
+      "prompt": "He does speaks French very well.",
+      "answers": [
+        "He does speak French very well."
+      ]
+    },
+    {
+      "id": "en.c1.emphasis.ex11",
+      "type": "translate",
+      "prompt": "È proprio la persona di cui abbiamo bisogno. (lei)",
+      "answers": [
+        "She's the very person we need.",
+        "She is the very person we need.",
+        "She's the very person that we need.",
+        "She is the very person that we need.",
+        "She's the very person who we need.",
+        "She is the very person who we need."
+      ]
+    },
+    {
+      "id": "en.c1.emphasis.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico pensa che il suo regalo non ti sia piaciuto. Lo rassicuri con enfasi.",
+      "options": [
+        "I do like it. Thank you so much!",
+        "I did liked it. Thank you so much!",
+        "I am like it. Thank you so much!",
+        "I do likes it. Thank you so much!"
+      ],
+      "answer": "I do like it. Thank you so much!"
+    }
+  ]
+}

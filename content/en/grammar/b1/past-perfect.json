@@ -1,0 +1,187 @@
+{
+  "id": "en.b1.past-perfect",
+  "level": "B1",
+  "title": "Past perfect",
+  "rule": "Il *past perfect* (*had* + participio) indica un'azione avvenuta prima di un'altra azione passata. Corrisponde spesso al trapassato prossimo italiano: *When I arrived, the train had left* («quando sono arrivato, il treno era partito»).\n\nConfronta: *When I arrived, the train left* (è partito nel momento in cui sono arrivato) e *When I arrived, the train had left* (era già partito prima). Si usa spesso con *already*, *before*, *by the time*, *because*.\n\nLa forma è uguale per tutte le persone: *I had* (*I'd*) *seen*, *she had* (*she'd*) *seen*. Negativa: *hadn't*. Domanda: *Had you ever...?* Se l'ordine degli eventi è già chiaro grazie a *before* o *after*, va bene anche il *past simple*: *After I finished, I went home.*",
+  "table": {
+    "headers": [
+      "Forma",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "affermativa",
+        "had + participio",
+        "She had left."
+      ],
+      [
+        "negativa",
+        "hadn't + participio",
+        "We hadn't eaten."
+      ],
+      [
+        "domanda",
+        "Had + soggetto + participio?",
+        "Had you met him before?"
+      ],
+      [
+        "con il past simple",
+        "past simple + because + past perfect",
+        "I was tired because I hadn't slept."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "When we got to the theater, the movie had already started.",
+      "it": "Quando siamo arrivati al cinema, il film era già cominciato."
+    },
+    {
+      "en": "I had never seen the sea before that trip.",
+      "it": "Non avevo mai visto il mare prima di quel viaggio."
+    },
+    {
+      "en": "She was angry because he had forgotten her birthday.",
+      "it": "Era arrabbiata perché lui aveva dimenticato il suo compleanno."
+    },
+    {
+      "en": "By the time I called, they had gone to bed.",
+      "it": "Quando ho chiamato, erano già andati a letto."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "When I arrived, the party already finished.",
+      "right": "When I arrived, the party had already finished.",
+      "why": "L'azione avvenuta prima va al past perfect."
+    },
+    {
+      "wrong": "I was hungry because I didn't eat all day.",
+      "right": "I was hungry because I hadn't eaten all day.",
+      "why": "La causa, avvenuta prima, va al past perfect."
+    },
+    {
+      "wrong": "She had went home.",
+      "right": "She had gone home.",
+      "why": "Dopo had serve il participio: gone."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b1.past-perfect.ex01",
+      "type": "fill",
+      "prompt": "When I got home, my wife ___ (already / cook) dinner.",
+      "answers": [
+        "had already cooked",
+        "'d already cooked"
+      ]
+    },
+    {
+      "id": "en.b1.past-perfect.ex02",
+      "type": "fill",
+      "prompt": "I couldn't pay because I ___ (leave) my wallet at home.",
+      "answers": [
+        "had left",
+        "'d left"
+      ]
+    },
+    {
+      "id": "en.b1.past-perfect.ex03",
+      "type": "fill",
+      "prompt": "They ___ (not / see) the movie before.",
+      "answers": [
+        "hadn't seen"
+      ]
+    },
+    {
+      "id": "en.b1.past-perfect.ex04",
+      "type": "choice",
+      "prompt": "By the time the police arrived, the thief ___.",
+      "options": [
+        "had escaped",
+        "has escaped",
+        "escapes"
+      ],
+      "answer": "had escaped"
+    },
+    {
+      "id": "en.b1.past-perfect.ex05",
+      "type": "choice",
+      "prompt": "Quale frase significa che il treno era partito prima del tuo arrivo?",
+      "options": [
+        "When I arrived, the train had left.",
+        "When I arrived, the train left."
+      ],
+      "answer": "When I arrived, the train had left."
+    },
+    {
+      "id": "en.b1.past-perfect.ex06",
+      "type": "choice",
+      "prompt": "___ you ever been to Asia before that trip?",
+      "options": [
+        "Had",
+        "Have",
+        "Did"
+      ],
+      "answer": "Had"
+    },
+    {
+      "id": "en.b1.past-perfect.ex07",
+      "type": "transform",
+      "prompt": "Unisci con «because»: He was tired. He had worked all night.",
+      "answers": [
+        "He was tired because he had worked all night.",
+        "He was tired because he'd worked all night."
+      ]
+    },
+    {
+      "id": "en.b1.past-perfect.ex08",
+      "type": "fix",
+      "prompt": "She was sad because she has lost her job.",
+      "answers": [
+        "She was sad because she had lost her job."
+      ]
+    },
+    {
+      "id": "en.b1.past-perfect.ex09",
+      "type": "fix",
+      "prompt": "I had never ate sushi before.",
+      "answers": [
+        "I had never eaten sushi before."
+      ]
+    },
+    {
+      "id": "en.b1.past-perfect.ex10",
+      "type": "order",
+      "prompt": "Avevo già finito.",
+      "answers": [
+        "I had already finished."
+      ]
+    },
+    {
+      "id": "en.b1.past-perfect.ex11",
+      "type": "translate",
+      "prompt": "Non avevo mai visto la neve.",
+      "answers": [
+        "I had never seen snow.",
+        "I'd never seen snow.",
+        "I had never seen snow before.",
+        "I'd never seen snow before."
+      ]
+    },
+    {
+      "id": "en.b1.past-perfect.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Racconti a un amico che sei arrivato in stazione e il treno era già partito.",
+      "options": [
+        "When I got to the station, the train had already left.",
+        "When I got to the station, the train has already left.",
+        "When I got to the station, the train already leaves.",
+        "When I got to the station, the train had already leave."
+      ],
+      "answer": "When I got to the station, the train had already left."
+    }
+  ]
+}

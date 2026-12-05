@@ -1,0 +1,200 @@
+{
+  "id": "en.c1.inversion-conditional",
+  "level": "C1",
+  "title": "Condizionali con inversione",
+  "rule": "Nello stile formale si può eliminare *if* invertendo ausiliare e soggetto. Terzo condizionale: *Had I known, I would have come* = *If I had known*. Secondo condizionale con *to be*: *Were I in your position, I would resign* = *If I were in your position*.\n\nPer un'ipotesi poco probabile nel futuro si usa *Should* + soggetto + base, frequentissimo nelle email formali: *Should you have any questions, please contact us* («qualora avesse domande...»). Con gli altri verbi al secondo condizionale si usa *Were* + soggetto + *to* + base: *Were we to accept the offer, we would need more staff*.\n\nLa negativa non si contrae: *Had I not seen it*, non *Hadn't I seen it*. Queste strutture appartengono al registro scritto e formale; nel parlato quotidiano si preferisce *if*.",
+  "table": {
+    "headers": [
+      "Condizionale",
+      "Con if",
+      "Con inversione"
+    ],
+    "rows": [
+      [
+        "terzo",
+        "If I had known...",
+        "Had I known..."
+      ],
+      [
+        "secondo (to be)",
+        "If I were you...",
+        "Were I you..."
+      ],
+      [
+        "secondo (altri verbi)",
+        "If we accepted...",
+        "Were we to accept..."
+      ],
+      [
+        "primo (formale)",
+        "If you need help...",
+        "Should you need help..."
+      ],
+      [
+        "negativo",
+        "If I had not seen it...",
+        "Had I not seen it..."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "Had I known about the traffic, I would have left earlier.",
+      "it": "Se avessi saputo del traffico, sarei partito prima."
+    },
+    {
+      "en": "Should you require further information, do not hesitate to contact us.",
+      "it": "Qualora desideri ulteriori informazioni, non esiti a contattarci."
+    },
+    {
+      "en": "Had it not been for your help, I would have failed.",
+      "it": "Se non fosse stato per il tuo aiuto, avrei fallito."
+    },
+    {
+      "en": "Were the company to close, hundreds of people would lose their jobs.",
+      "it": "Se l'azienda dovesse chiudere, centinaia di persone perderebbero il lavoro."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Hadn't I seen the sign, I would have crashed.",
+      "right": "Had I not seen the sign, I would have crashed.",
+      "why": "Con l'inversione la negativa non si contrae."
+    },
+    {
+      "wrong": "Should you will need anything, call me.",
+      "right": "Should you need anything, call me.",
+      "why": "Dopo should + soggetto serve il verbo base."
+    },
+    {
+      "wrong": "If had I known, I would have helped.",
+      "right": "Had I known, I would have helped.",
+      "why": "Con l'inversione if scompare."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c1.inversion-conditional.ex01",
+      "type": "fill",
+      "prompt": "___ I known, I would have called you.",
+      "answers": [
+        "Had"
+      ]
+    },
+    {
+      "id": "en.c1.inversion-conditional.ex02",
+      "type": "fill",
+      "prompt": "___ you have any questions, please contact our office. (senza «if»)",
+      "answers": [
+        "Should"
+      ]
+    },
+    {
+      "id": "en.c1.inversion-conditional.ex03",
+      "type": "fill",
+      "prompt": "___ I in your position, I would accept the offer.",
+      "answers": [
+        "Were"
+      ]
+    },
+    {
+      "id": "en.c1.inversion-conditional.ex04",
+      "type": "choice",
+      "prompt": "___ the weather been better, we would have gone hiking.",
+      "options": [
+        "Had",
+        "If",
+        "Should"
+      ],
+      "answer": "Had"
+    },
+    {
+      "id": "en.c1.inversion-conditional.ex05",
+      "type": "choice",
+      "prompt": "Were the government ___ taxes, people would protest.",
+      "options": [
+        "to raise",
+        "raise",
+        "raising"
+      ],
+      "answer": "to raise"
+    },
+    {
+      "id": "en.c1.inversion-conditional.ex06",
+      "type": "choice",
+      "prompt": "Quale forma è corretta?",
+      "options": [
+        "Had I not been there, she would have been alone.",
+        "Hadn't I been there, she would have been alone.",
+        "Had not I been there, she would have been alone."
+      ],
+      "answer": "Had I not been there, she would have been alone."
+    },
+    {
+      "id": "en.c1.inversion-conditional.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con l'inversione: If I had seen him, I would have told him.",
+      "answers": [
+        "Had I seen him, I would have told him.",
+        "Had I seen him, I'd have told him."
+      ]
+    },
+    {
+      "id": "en.c1.inversion-conditional.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «Should»: If you need any help, please let me know.",
+      "answers": [
+        "Should you need any help, please let me know."
+      ]
+    },
+    {
+      "id": "en.c1.inversion-conditional.ex09",
+      "type": "fix",
+      "prompt": "If had we left earlier, we would have caught the train.",
+      "answers": [
+        "Had we left earlier, we would have caught the train."
+      ]
+    },
+    {
+      "id": "en.c1.inversion-conditional.ex10",
+      "type": "fix",
+      "prompt": "Shouldn't you agree, please reply by Friday.",
+      "answers": [
+        "Should you not agree, please reply by Friday.",
+        "Should you disagree, please reply by Friday."
+      ]
+    },
+    {
+      "id": "en.c1.inversion-conditional.ex11",
+      "type": "translate",
+      "prompt": "Se non fosse stato per lei, mi sarei perso.",
+      "answers": [
+        "Had it not been for her, I would have gotten lost.",
+        "Had it not been for her, I would have got lost.",
+        "Had it not been for her, I'd have gotten lost.",
+        "Had it not been for her, I'd have got lost.",
+        "Had it not been for her, I would have been lost.",
+        "Had it not been for her, I'd have been lost.",
+        "Had it not been for her, I would have lost my way.",
+        "Had it not been for her, I'd have lost my way.",
+        "If it had not been for her, I would have gotten lost.",
+        "If it had not been for her, I'd have gotten lost.",
+        "If it had not been for her, I would have been lost.",
+        "If it had not been for her, I'd have been lost."
+      ]
+    },
+    {
+      "id": "en.c1.inversion-conditional.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Chiudi una email formale a un cliente invitandolo a contattarti in caso di problemi.",
+      "options": [
+        "Should you encounter any problems, please do not hesitate to contact me.",
+        "Should you will encounter any problems, please do not hesitate to contact me.",
+        "If should you encounter any problems, please do not hesitate to contact me.",
+        "Should encounter you any problems, please do not hesitate to contact me."
+      ],
+      "answer": "Should you encounter any problems, please do not hesitate to contact me."
+    }
+  ]
+}

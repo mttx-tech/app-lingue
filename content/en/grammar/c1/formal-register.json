@@ -1,0 +1,215 @@
+{
+  "id": "en.c1.formal-register",
+  "level": "C1",
+  "title": "Il registro formale",
+  "rule": "Nell'inglese scritto formale (email di lavoro, relazioni, lettere ufficiali) si evitano le forme contratte (*do not*, non *don't*), i *phrasal verbs* e le espressioni colloquiali. Al loro posto si usano verbi più precisi, spesso di origine latina e quindi familiari a un italiano: *find out* → *discover*, *get* → *obtain* o *receive*, *ask for* → *request*, *put off* → *postpone*, *need* → *require*, *help* → *assist*.\n\nLo stile formale preferisce il passivo e le forme impersonali (*It has been decided that...*), i nomi al posto dei verbi (*The implementation of the plan...* invece di *When we implement the plan...*) e connettivi come *furthermore*, *however*, *therefore*, *regarding*, *in addition*.\n\nFormule utili per le email: *I am writing to inquire about...* («le scrivo per informarmi su...»), *Please find attached...* («in allegato trova...»), *I would be grateful if you could...* («le sarei grato se potesse...»), *I look forward to hearing from you* («resto in attesa di una sua risposta»). Senza esagerare: un registro troppo formale tra colleghi suona freddo.",
+  "table": {
+    "headers": [
+      "Informale",
+      "Formale"
+    ],
+    "rows": [
+      [
+        "get",
+        "obtain, receive"
+      ],
+      [
+        "ask for",
+        "request"
+      ],
+      [
+        "find out",
+        "discover, ascertain"
+      ],
+      [
+        "put off",
+        "postpone"
+      ],
+      [
+        "need",
+        "require"
+      ],
+      [
+        "help",
+        "assist"
+      ],
+      [
+        "about",
+        "regarding, concerning"
+      ],
+      [
+        "also / but",
+        "furthermore / however"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I am writing to inquire about the position advertised on your website.",
+      "it": "Le scrivo per avere informazioni sulla posizione pubblicata sul vostro sito."
+    },
+    {
+      "en": "Please find attached my résumé.",
+      "it": "In allegato trova il mio curriculum."
+    },
+    {
+      "en": "I would be grateful if you could send me further details.",
+      "it": "Le sarei grato se potesse inviarmi maggiori dettagli."
+    },
+    {
+      "en": "The meeting has been postponed until further notice.",
+      "it": "La riunione è stata rimandata a data da destinarsi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Dear Sir, I wanna know the price.",
+      "right": "Dear Sir, I would like to know the price.",
+      "why": "Wanna e gonna appartengono solo al parlato informale."
+    },
+    {
+      "wrong": "I'm writing to ask for info about the course.",
+      "right": "I am writing to request information about the course.",
+      "why": "Nel registro formale niente contrazioni né abbreviazioni come info."
+    },
+    {
+      "wrong": "Please find attached the documents that you asked.",
+      "right": "Please find attached the documents that you requested.",
+      "why": "Ask vuole for (asked for); nello stile formale si preferisce requested."
+    },
+    {
+      "wrong": "I look forward to hear from you.",
+      "right": "I look forward to hearing from you.",
+      "why": "Look forward to vuole -ing."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c1.formal-register.ex01",
+      "type": "fill",
+      "prompt": "We need to ___ the meeting until next week. (rimandare, formale)",
+      "answers": [
+        "postpone"
+      ]
+    },
+    {
+      "id": "en.c1.formal-register.ex02",
+      "type": "fill",
+      "prompt": "Applicants are ___ to submit two references. (need, formale)",
+      "answers": [
+        "required"
+      ]
+    },
+    {
+      "id": "en.c1.formal-register.ex03",
+      "type": "fill",
+      "prompt": "I look forward to ___ (hear) from you.",
+      "answers": [
+        "hearing"
+      ]
+    },
+    {
+      "id": "en.c1.formal-register.ex04",
+      "type": "choice",
+      "prompt": "Quale frase è adatta a una email formale?",
+      "options": [
+        "I would be grateful if you could reply by Friday.",
+        "Could you get back to me by Friday?",
+        "Pls reply by Fri."
+      ],
+      "answer": "I would be grateful if you could reply by Friday."
+    },
+    {
+      "id": "en.c1.formal-register.ex05",
+      "type": "choice",
+      "prompt": "___ your request, we are pleased to confirm your booking. (riguardo a)",
+      "options": [
+        "Regarding",
+        "About of",
+        "Thanks to"
+      ],
+      "answer": "Regarding"
+    },
+    {
+      "id": "en.c1.formal-register.ex06",
+      "type": "choice",
+      "prompt": "The company ___ a 10% increase in sales last year. (formale per «got»)",
+      "options": [
+        "achieved",
+        "got",
+        "gotten"
+      ],
+      "answer": "achieved"
+    },
+    {
+      "id": "en.c1.formal-register.ex07",
+      "type": "transform",
+      "prompt": "Rendi formale: I'm writing to ask about the job.",
+      "answers": [
+        "I am writing to inquire about the position.",
+        "I am writing to inquire about the job.",
+        "I am writing to enquire about the position.",
+        "I am writing to enquire about the job."
+      ]
+    },
+    {
+      "id": "en.c1.formal-register.ex08",
+      "type": "transform",
+      "prompt": "Rendi formale: Can you help me with this?",
+      "answers": [
+        "Could you assist me with this?",
+        "Could you please assist me with this?",
+        "Would you be able to assist me with this?",
+        "I would be grateful if you could assist me with this."
+      ]
+    },
+    {
+      "id": "en.c1.formal-register.ex09",
+      "type": "fix",
+      "prompt": "Dear Mr. Smith, thanks a lot for the info.",
+      "answers": [
+        "Dear Mr. Smith, thank you very much for the information.",
+        "Dear Mr. Smith, thank you for the information."
+      ]
+    },
+    {
+      "id": "en.c1.formal-register.ex10",
+      "type": "fix",
+      "prompt": "We would like to find out if the room is available.",
+      "answers": [
+        "We would like to inquire whether the room is available.",
+        "We would like to inquire if the room is available.",
+        "We would like to enquire whether the room is available.",
+        "We would like to enquire if the room is available.",
+        "We would like to ascertain whether the room is available.",
+        "We would like to ascertain if the room is available.",
+        "We would like to know whether the room is available.",
+        "We would like to know if the room is available."
+      ]
+    },
+    {
+      "id": "en.c1.formal-register.ex11",
+      "type": "translate",
+      "prompt": "In allegato trova il contratto firmato.",
+      "answers": [
+        "Please find attached the signed contract.",
+        "Please find the signed contract attached.",
+        "Attached is the signed contract.",
+        "Attached please find the signed contract."
+      ]
+    },
+    {
+      "id": "en.c1.formal-register.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Scrivi all'ufficio del personale per chiedere informazioni su una posizione aperta.",
+      "options": [
+        "I am writing to inquire about the vacancy advertised on your website.",
+        "Hey, I wanna know about the job on your website.",
+        "I'm writing cause I need info about the job.",
+        "Tell me about the job on your website, please."
+      ],
+      "answer": "I am writing to inquire about the vacancy advertised on your website."
+    }
+  ]
+}

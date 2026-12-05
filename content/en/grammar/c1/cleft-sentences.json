@@ -1,0 +1,196 @@
+{
+  "id": "en.c1.cleft-sentences",
+  "level": "C1",
+  "title": "Frasi scisse: it is... that, what...",
+  "rule": "Le frasi scisse (*cleft sentences*) dividono una frase in due parti per mettere in risalto un elemento, come facciamo in italiano con «è... che»: *It was Maria who called you, not Anna* («è stata Maria a chiamarti»). Struttura: *It + be* + elemento in evidenza + *that/who* + resto della frase.\n\nCon *what* si mette in risalto un'azione o un oggetto, che si sposta alla fine: *What I need is a vacation* («quello di cui ho bisogno è una vacanza»). *What annoys me is his attitude.* Per un'azione si usa *do*: *What she did was call the police.* *What I'd like to do is travel.*\n\nAltre forme utili: *All I want is some peace* («tutto ciò che voglio...»); *The reason (why) I'm calling is that...*; *The thing that worries me is...* In inglese l'ordine delle parole è rigido, quindi queste strutture sono il modo principale per dare enfasi.",
+  "table": {
+    "headers": [
+      "Struttura",
+      "Frase normale",
+      "Frase scissa"
+    ],
+    "rows": [
+      [
+        "It is/was... that/who",
+        "Tom broke the window.",
+        "It was Tom who broke the window."
+      ],
+      [
+        "What... is/was",
+        "I need a break.",
+        "What I need is a break."
+      ],
+      [
+        "What... do is + base",
+        "He called the police.",
+        "What he did was call the police."
+      ],
+      [
+        "All... is",
+        "I just want to sleep.",
+        "All I want to do is sleep."
+      ],
+      [
+        "The reason... is that",
+        "I'm calling because the bill is wrong.",
+        "The reason I'm calling is that the bill is wrong."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "It was in Paris that they first met.",
+      "it": "È stato a Parigi che si sono conosciuti."
+    },
+    {
+      "en": "What I love about this city is the food.",
+      "it": "Quello che amo di questa città è il cibo."
+    },
+    {
+      "en": "What we need to do is find a solution.",
+      "it": "Quello che dobbiamo fare è trovare una soluzione."
+    },
+    {
+      "en": "All I said was that I was tired.",
+      "it": "Ho solo detto che ero stanco."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Is Marco who organized the party.",
+      "right": "It's Marco who organized the party.",
+      "why": "Serve il soggetto it."
+    },
+    {
+      "wrong": "What I need it is more time.",
+      "right": "What I need is more time.",
+      "why": "Non si aggiunge it."
+    },
+    {
+      "wrong": "It was in 2010 when I moved here.",
+      "right": "It was in 2010 that I moved here.",
+      "why": "Nelle frasi scisse con it si preferisce that (o who per le persone), anche per tempo e luogo; when e where si sentono nel parlato."
+    },
+    {
+      "wrong": "That I like most is the beach.",
+      "right": "What I like most is the beach.",
+      "why": "«Quello che» a inizio frase si dice what."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c1.cleft-sentences.ex01",
+      "type": "fill",
+      "prompt": "___ was my sister who told me the news.",
+      "answers": [
+        "It"
+      ]
+    },
+    {
+      "id": "en.c1.cleft-sentences.ex02",
+      "type": "fill",
+      "prompt": "___ I really need is a good night's sleep.",
+      "answers": [
+        "What"
+      ]
+    },
+    {
+      "id": "en.c1.cleft-sentences.ex03",
+      "type": "fill",
+      "prompt": "What she did ___ call the police.",
+      "answers": [
+        "was"
+      ]
+    },
+    {
+      "id": "en.c1.cleft-sentences.ex04",
+      "type": "choice",
+      "prompt": "It was John ___ found the solution.",
+      "options": [
+        "who",
+        "which",
+        "what"
+      ],
+      "answer": "who"
+    },
+    {
+      "id": "en.c1.cleft-sentences.ex05",
+      "type": "choice",
+      "prompt": "___ I like about my job is the flexibility.",
+      "options": [
+        "What",
+        "That",
+        "Which"
+      ],
+      "answer": "What"
+    },
+    {
+      "id": "en.c1.cleft-sentences.ex06",
+      "type": "choice",
+      "prompt": "Quale frase mette in risalto «a Roma»?",
+      "options": [
+        "It was in Rome that I met her.",
+        "I met her in Rome.",
+        "In Rome I met her it was."
+      ],
+      "answer": "It was in Rome that I met her."
+    },
+    {
+      "id": "en.c1.cleft-sentences.ex07",
+      "type": "transform",
+      "prompt": "Metti in risalto «Sara» con «It was... who»: Sara solved the problem.",
+      "answers": [
+        "It was Sara who solved the problem.",
+        "It was Sara that solved the problem."
+      ]
+    },
+    {
+      "id": "en.c1.cleft-sentences.ex08",
+      "type": "transform",
+      "prompt": "Metti in risalto «a new car» con «What»: We need a new car.",
+      "answers": [
+        "What we need is a new car."
+      ]
+    },
+    {
+      "id": "en.c1.cleft-sentences.ex09",
+      "type": "fix",
+      "prompt": "What I want it is to rest.",
+      "answers": [
+        "What I want is to rest.",
+        "What I want is rest."
+      ]
+    },
+    {
+      "id": "en.c1.cleft-sentences.ex10",
+      "type": "fix",
+      "prompt": "Was the noise that woke me up.",
+      "answers": [
+        "It was the noise that woke me up.",
+        "It was the noise which woke me up."
+      ]
+    },
+    {
+      "id": "en.c1.cleft-sentences.ex11",
+      "type": "translate",
+      "prompt": "È stato Luca a rompere il vaso.",
+      "answers": [
+        "It was Luca who broke the vase.",
+        "It was Luca that broke the vase."
+      ]
+    },
+    {
+      "id": "en.c1.cleft-sentences.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega propone soluzioni complicate. Gli spieghi che ciò di cui avete bisogno è un piano semplice.",
+      "options": [
+        "What we need is a simple plan.",
+        "What we need it is a simple plan.",
+        "That we need is a simple plan.",
+        "Is a simple plan what we need it."
+      ],
+      "answer": "What we need is a simple plan."
+    }
+  ]
+}

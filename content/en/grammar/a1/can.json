@@ -1,0 +1,190 @@
+{
+  "id": "en.a1.can",
+  "level": "A1",
+  "title": "Can e can't",
+  "rule": "*Can* esprime capacità (*I can swim*, «so nuotare»), possibilità (*You can park here*) e richieste o permessi (*Can I open the window?*).\n\nÈ uguale per tutte le persone, senza -s (*she can*, non *she cans*), ed è seguito dal verbo base senza *to*: *I can drive*, non *I can to drive*. Negativa: *can't* (o *cannot*, scritto in una parola). Domanda: *Can you...?* Risposte brevi: *Yes, I can. No, I can't.*\n\nPronuncia americana: nelle frasi affermative *can* è debole /kən/, mentre *can't* è forte /kænt/. Per capire se è positivo o negativo, ascolta la vocale più che la t finale.",
+  "table": {
+    "headers": [
+      "Forma",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "affermativa",
+        "soggetto + can + base",
+        "She can swim."
+      ],
+      [
+        "negativa",
+        "soggetto + can't + base",
+        "I can't drive."
+      ],
+      [
+        "domanda",
+        "Can + soggetto + base?",
+        "Can you help me?"
+      ],
+      [
+        "risposta breve",
+        "Yes, I can. No, I can't.",
+        "Can you cook? Yes, I can."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I can speak three languages.",
+      "it": "So parlare tre lingue."
+    },
+    {
+      "en": "Can you help me, please?",
+      "it": "Mi puoi aiutare, per favore?"
+    },
+    {
+      "en": "You can't smoke here.",
+      "it": "Qui non si può fumare."
+    },
+    {
+      "en": "She can't come tonight.",
+      "it": "Stasera non può venire."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I can to swim.",
+      "right": "I can swim.",
+      "why": "Dopo can il verbo va senza to."
+    },
+    {
+      "wrong": "She cans play the guitar.",
+      "right": "She can play the guitar.",
+      "why": "Can non prende la -s."
+    },
+    {
+      "wrong": "Do you can help me?",
+      "right": "Can you help me?",
+      "why": "Can forma la domanda da solo, senza do."
+    },
+    {
+      "wrong": "I know swim.",
+      "right": "I can swim.",
+      "why": "«Saper fare» qualcosa si dice con can, non con know."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a1.can.ex01",
+      "type": "fill",
+      "prompt": "My grandmother ___ use a smartphone. She's very good with technology.",
+      "answers": [
+        "can"
+      ]
+    },
+    {
+      "id": "en.a1.can.ex02",
+      "type": "fill",
+      "prompt": "Sorry, I ___ come to your party. I'm busy.",
+      "answers": [
+        "can't"
+      ]
+    },
+    {
+      "id": "en.a1.can.ex03",
+      "type": "choice",
+      "prompt": "___ I use your phone?",
+      "options": [
+        "Can",
+        "Do",
+        "Am"
+      ],
+      "answer": "Can"
+    },
+    {
+      "id": "en.a1.can.ex04",
+      "type": "choice",
+      "prompt": "He can ___ very fast.",
+      "options": [
+        "run",
+        "runs",
+        "to run"
+      ],
+      "answer": "run"
+    },
+    {
+      "id": "en.a1.can.ex05",
+      "type": "transform",
+      "prompt": "Fai la domanda: You can play the piano.",
+      "answers": [
+        "Can you play the piano?"
+      ]
+    },
+    {
+      "id": "en.a1.can.ex06",
+      "type": "transform",
+      "prompt": "Rendi negativa: She can drive.",
+      "answers": [
+        "She can't drive."
+      ]
+    },
+    {
+      "id": "en.a1.can.ex07",
+      "type": "fix",
+      "prompt": "I can to speak English.",
+      "answers": [
+        "I can speak English."
+      ]
+    },
+    {
+      "id": "en.a1.can.ex08",
+      "type": "fix",
+      "prompt": "Do you can swim?",
+      "answers": [
+        "Can you swim?"
+      ]
+    },
+    {
+      "id": "en.a1.can.ex09",
+      "type": "order",
+      "prompt": "Possiamo parcheggiare qui?",
+      "answers": [
+        "Can we park here?"
+      ]
+    },
+    {
+      "id": "en.a1.can.ex10",
+      "type": "translate",
+      "prompt": "Non so cucinare.",
+      "answers": [
+        "I can't cook.",
+        "I don't know how to cook."
+      ]
+    },
+    {
+      "id": "en.a1.can.ex11",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Al ristorante chiedi di vedere il menù.",
+      "options": [
+        "Can I see the menu, please?",
+        "Can I to see the menu, please?",
+        "Do I can see the menu, please?",
+        "I can see the menu, please?"
+      ],
+      "answer": "Can I see the menu, please?"
+    },
+    {
+      "id": "en.a1.can.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico ti chiede se sai guidare. Rispondi di no, in breve.",
+      "options": [
+        "No, I can't.",
+        "No, I don't can.",
+        "No, I not can.",
+        "No, I can't to."
+      ],
+      "answer": "No, I can't."
+    }
+  ]
+}

@@ -1,0 +1,1909 @@
+{
+  "topic": "home",
+  "words": [
+    {
+      "id": "en.home.house",
+      "level": "A1",
+      "en": "house",
+      "ipa": "/haʊs/",
+      "pos": "sostantivo",
+      "it": "casa (edificio)",
+      "examples": [
+        {
+          "en": "They live in a big house.",
+          "it": "Vivono in una casa grande."
+        }
+      ]
+    },
+    {
+      "id": "en.home.home",
+      "level": "A1",
+      "en": "home",
+      "ipa": "/hoʊm/",
+      "pos": "sostantivo",
+      "it": "casa (il proprio focolare)",
+      "examples": [
+        {
+          "en": "I'm going home.",
+          "it": "Vado a casa."
+        }
+      ],
+      "notes": "Go home, senza «to»."
+    },
+    {
+      "id": "en.home.apartment",
+      "level": "A1",
+      "en": "apartment",
+      "ipa": "/əˈpɑrtmənt/",
+      "pos": "sostantivo",
+      "it": "appartamento",
+      "examples": [
+        {
+          "en": "Our apartment is small.",
+          "it": "Il nostro appartamento è piccolo."
+        }
+      ],
+      "notes": "In britannico: flat."
+    },
+    {
+      "id": "en.home.room",
+      "level": "A1",
+      "en": "room",
+      "ipa": "/rum/",
+      "pos": "sostantivo",
+      "it": "stanza",
+      "examples": [
+        {
+          "en": "This room is very bright.",
+          "it": "Questa stanza è molto luminosa."
+        }
+      ]
+    },
+    {
+      "id": "en.home.kitchen",
+      "level": "A1",
+      "en": "kitchen",
+      "ipa": "/ˈkɪtʃən/",
+      "pos": "sostantivo",
+      "it": "cucina (stanza)",
+      "examples": [
+        {
+          "en": "We eat in the kitchen.",
+          "it": "Mangiamo in cucina."
+        }
+      ]
+    },
+    {
+      "id": "en.home.bedroom",
+      "level": "A1",
+      "en": "bedroom",
+      "ipa": "/ˈbɛdˌrum/",
+      "pos": "sostantivo",
+      "it": "camera da letto",
+      "examples": [
+        {
+          "en": "My bedroom is upstairs.",
+          "it": "La mia camera è di sopra."
+        }
+      ]
+    },
+    {
+      "id": "en.home.bathroom",
+      "level": "A1",
+      "en": "bathroom",
+      "ipa": "/ˈbæθˌrum/",
+      "pos": "sostantivo",
+      "it": "bagno",
+      "examples": [
+        {
+          "en": "Where's the bathroom?",
+          "it": "Dov'è il bagno?"
+        }
+      ]
+    },
+    {
+      "id": "en.home.living-room",
+      "level": "A1",
+      "en": "living room",
+      "ipa": "/ˈlɪvɪŋ rum/",
+      "pos": "sostantivo",
+      "it": "soggiorno",
+      "examples": [
+        {
+          "en": "The TV is in the living room.",
+          "it": "La TV è in soggiorno."
+        }
+      ]
+    },
+    {
+      "id": "en.home.garden",
+      "level": "A1",
+      "en": "garden",
+      "ipa": "/ˈgɑrdən/",
+      "pos": "sostantivo",
+      "it": "giardino, orto",
+      "examples": [
+        {
+          "en": "She grows flowers in the garden.",
+          "it": "Coltiva fiori in giardino."
+        }
+      ],
+      "notes": "In americano «garden» è la parte coltivata (fiori, orto: a vegetable garden); il giardino intorno alla casa è di solito «yard»."
+    },
+    {
+      "id": "en.home.door",
+      "level": "A1",
+      "en": "door",
+      "ipa": "/dɔr/",
+      "pos": "sostantivo",
+      "it": "porta",
+      "examples": [
+        {
+          "en": "Please close the door.",
+          "it": "Chiudi la porta, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.home.window",
+      "level": "A1",
+      "en": "window",
+      "ipa": "/ˈwɪndoʊ/",
+      "pos": "sostantivo",
+      "it": "finestra",
+      "examples": [
+        {
+          "en": "Open the window, please.",
+          "it": "Apri la finestra, per favore."
+        }
+      ]
+    },
+    {
+      "id": "en.home.wall",
+      "level": "A1",
+      "en": "wall",
+      "ipa": "/wɔl/",
+      "pos": "sostantivo",
+      "it": "muro, parete",
+      "examples": [
+        {
+          "en": "There's a picture on the wall.",
+          "it": "C'è un quadro alla parete."
+        }
+      ]
+    },
+    {
+      "id": "en.home.floor",
+      "level": "A1",
+      "en": "floor",
+      "ipa": "/flɔr/",
+      "pos": "sostantivo",
+      "it": "pavimento; piano",
+      "examples": [
+        {
+          "en": "The keys are on the floor.",
+          "it": "Le chiavi sono per terra."
+        }
+      ],
+      "notes": "Negli Stati Uniti il «first floor» è il piano terra (in britannico «ground floor»)."
+    },
+    {
+      "id": "en.home.bed",
+      "level": "A1",
+      "en": "bed",
+      "ipa": "/bɛd/",
+      "pos": "sostantivo",
+      "it": "letto",
+      "examples": [
+        {
+          "en": "I go to bed at eleven.",
+          "it": "Vado a letto alle undici."
+        }
+      ]
+    },
+    {
+      "id": "en.home.chair",
+      "level": "A1",
+      "en": "chair",
+      "ipa": "/tʃɛr/",
+      "pos": "sostantivo",
+      "it": "sedia",
+      "examples": [
+        {
+          "en": "Take a chair.",
+          "it": "Prendi una sedia."
+        }
+      ]
+    },
+    {
+      "id": "en.home.desk",
+      "level": "A1",
+      "en": "desk",
+      "ipa": "/dɛsk/",
+      "pos": "sostantivo",
+      "it": "scrivania",
+      "examples": [
+        {
+          "en": "My laptop is on the desk.",
+          "it": "Il portatile è sulla scrivania."
+        }
+      ]
+    },
+    {
+      "id": "en.home.sofa",
+      "level": "A1",
+      "en": "sofa",
+      "ipa": "/ˈsoʊfə/",
+      "pos": "sostantivo",
+      "it": "divano",
+      "examples": [
+        {
+          "en": "The cat sleeps on the sofa.",
+          "it": "Il gatto dorme sul divano."
+        }
+      ],
+      "notes": "Si dice anche couch."
+    },
+    {
+      "id": "en.home.lamp",
+      "level": "A1",
+      "en": "lamp",
+      "ipa": "/læmp/",
+      "pos": "sostantivo",
+      "it": "lampada",
+      "examples": [
+        {
+          "en": "Turn on the lamp.",
+          "it": "Accendi la lampada."
+        }
+      ]
+    },
+    {
+      "id": "en.home.light",
+      "level": "A1",
+      "en": "light",
+      "ipa": "/laɪt/",
+      "pos": "sostantivo",
+      "it": "luce",
+      "examples": [
+        {
+          "en": "Turn off the light.",
+          "it": "Spegni la luce."
+        }
+      ]
+    },
+    {
+      "id": "en.home.key",
+      "level": "A1",
+      "en": "key",
+      "ipa": "/ki/",
+      "pos": "sostantivo",
+      "it": "chiave",
+      "examples": [
+        {
+          "en": "I can't find my keys.",
+          "it": "Non trovo le chiavi."
+        }
+      ]
+    },
+    {
+      "id": "en.home.picture",
+      "level": "A1",
+      "en": "picture",
+      "ipa": "/ˈpɪktʃər/",
+      "pos": "sostantivo",
+      "it": "quadro, foto",
+      "examples": [
+        {
+          "en": "What a lovely picture.",
+          "it": "Che bel quadro."
+        }
+      ]
+    },
+    {
+      "id": "en.home.clock",
+      "level": "A1",
+      "en": "clock",
+      "ipa": "/klɑk/",
+      "pos": "sostantivo",
+      "it": "orologio (da parete o tavolo)",
+      "examples": [
+        {
+          "en": "The clock says six.",
+          "it": "L'orologio segna le sei."
+        }
+      ],
+      "notes": "Da polso: watch."
+    },
+    {
+      "id": "en.home.television",
+      "level": "A1",
+      "en": "television",
+      "ipa": "/ˈtɛləˌvɪʒən/",
+      "pos": "sostantivo",
+      "it": "televisione",
+      "examples": [
+        {
+          "en": "We don't watch much television.",
+          "it": "Non guardiamo molta televisione."
+        }
+      ]
+    },
+    {
+      "id": "en.home.box",
+      "level": "A1",
+      "en": "box",
+      "ipa": "/bɑks/",
+      "pos": "sostantivo",
+      "it": "scatola",
+      "examples": [
+        {
+          "en": "The box is under the bed.",
+          "it": "La scatola è sotto il letto."
+        }
+      ]
+    },
+    {
+      "id": "en.home.shower",
+      "level": "A1",
+      "en": "shower",
+      "ipa": "/ˈʃaʊər/",
+      "pos": "sostantivo",
+      "it": "doccia",
+      "examples": [
+        {
+          "en": "I take a shower every morning.",
+          "it": "Faccio la doccia ogni mattina."
+        }
+      ]
+    },
+    {
+      "id": "en.home.toilet",
+      "level": "A1",
+      "en": "toilet",
+      "ipa": "/ˈtɔɪlət/",
+      "pos": "sostantivo",
+      "it": "water, gabinetto",
+      "examples": [
+        {
+          "en": "The toilet is broken.",
+          "it": "Il water è rotto."
+        }
+      ],
+      "notes": "In americano indica soprattutto il sanitario; per chiedere del bagno si dice «bathroom» (nei locali pubblici «restroom»)."
+    },
+    {
+      "id": "en.home.clean",
+      "level": "A1",
+      "en": "clean",
+      "ipa": "/klin/",
+      "pos": "aggettivo",
+      "it": "pulito",
+      "examples": [
+        {
+          "en": "The kitchen is clean.",
+          "it": "La cucina è pulita."
+        }
+      ]
+    },
+    {
+      "id": "en.home.dirty",
+      "level": "A1",
+      "en": "dirty",
+      "ipa": "/ˈdɜrti/",
+      "pos": "aggettivo",
+      "it": "sporco",
+      "examples": [
+        {
+          "en": "My shoes are dirty.",
+          "it": "Le mie scarpe sono sporche."
+        }
+      ]
+    },
+    {
+      "id": "en.home.big",
+      "level": "A1",
+      "en": "big",
+      "ipa": "/bɪg/",
+      "pos": "aggettivo",
+      "it": "grande",
+      "examples": [
+        {
+          "en": "It's a big room.",
+          "it": "È una stanza grande."
+        }
+      ]
+    },
+    {
+      "id": "en.home.small",
+      "level": "A1",
+      "en": "small",
+      "ipa": "/smɔl/",
+      "pos": "aggettivo",
+      "it": "piccolo",
+      "examples": [
+        {
+          "en": "The bathroom is very small.",
+          "it": "Il bagno è molto piccolo."
+        }
+      ]
+    },
+    {
+      "id": "en.home.open",
+      "level": "A1",
+      "en": "open",
+      "ipa": "/ˈoʊpən/",
+      "pos": "verbo",
+      "it": "aprire",
+      "examples": [
+        {
+          "en": "Can you open the door?",
+          "it": "Puoi aprire la porta?"
+        }
+      ]
+    },
+    {
+      "id": "en.home.close",
+      "level": "A1",
+      "en": "close",
+      "ipa": "/kloʊz/",
+      "pos": "verbo",
+      "it": "chiudere",
+      "examples": [
+        {
+          "en": "Close the window, please.",
+          "it": "Chiudi la finestra, per favore."
+        }
+      ],
+      "notes": "Come aggettivo «vicino» si pronuncia /kloʊs/."
+    },
+    {
+      "id": "en.home.sleep",
+      "level": "A1",
+      "en": "sleep",
+      "ipa": "/slip/",
+      "pos": "verbo",
+      "it": "dormire",
+      "examples": [
+        {
+          "en": "I sleep eight hours.",
+          "it": "Dormo otto ore."
+        }
+      ]
+    },
+    {
+      "id": "en.home.wash",
+      "level": "A1",
+      "en": "wash",
+      "ipa": "/wɑʃ/",
+      "pos": "verbo",
+      "it": "lavare",
+      "examples": [
+        {
+          "en": "Wash your hands.",
+          "it": "Lavati le mani."
+        }
+      ]
+    },
+    {
+      "id": "en.home.building",
+      "level": "A2",
+      "en": "building",
+      "ipa": "/ˈbɪldɪŋ/",
+      "pos": "sostantivo",
+      "it": "edificio, palazzo",
+      "examples": [
+        {
+          "en": "Our building has six floors.",
+          "it": "Il nostro palazzo ha sei piani."
+        }
+      ]
+    },
+    {
+      "id": "en.home.dining-room",
+      "level": "A2",
+      "en": "dining room",
+      "ipa": "/ˈdaɪnɪŋ rum/",
+      "pos": "sostantivo",
+      "it": "sala da pranzo",
+      "examples": [
+        {
+          "en": "Dinner is in the dining room.",
+          "it": "La cena è in sala da pranzo."
+        }
+      ]
+    },
+    {
+      "id": "en.home.hallway",
+      "level": "A2",
+      "en": "hallway",
+      "ipa": "/ˈhɔlˌweɪ/",
+      "pos": "sostantivo",
+      "it": "corridoio, ingresso",
+      "examples": [
+        {
+          "en": "Leave your shoes in the hallway.",
+          "it": "Lascia le scarpe nell'ingresso."
+        }
+      ]
+    },
+    {
+      "id": "en.home.stairs",
+      "level": "A2",
+      "en": "stairs",
+      "ipa": "/stɛrz/",
+      "pos": "sostantivo",
+      "it": "scale",
+      "examples": [
+        {
+          "en": "Be careful on the stairs.",
+          "it": "Attento sulle scale."
+        }
+      ]
+    },
+    {
+      "id": "en.home.elevator",
+      "level": "A2",
+      "en": "elevator",
+      "ipa": "/ˈɛləˌveɪtər/",
+      "pos": "sostantivo",
+      "it": "ascensore",
+      "examples": [
+        {
+          "en": "The elevator is out of order.",
+          "it": "L'ascensore è guasto."
+        }
+      ],
+      "notes": "In britannico: lift."
+    },
+    {
+      "id": "en.home.balcony",
+      "level": "A2",
+      "en": "balcony",
+      "ipa": "/ˈbælkəni/",
+      "pos": "sostantivo",
+      "it": "balcone",
+      "examples": [
+        {
+          "en": "We have breakfast on the balcony.",
+          "it": "Facciamo colazione sul balcone."
+        }
+      ]
+    },
+    {
+      "id": "en.home.garage",
+      "level": "A2",
+      "en": "garage",
+      "ipa": "/gəˈrɑʒ/",
+      "pos": "sostantivo",
+      "it": "garage",
+      "examples": [
+        {
+          "en": "The car is in the garage.",
+          "it": "La macchina è in garage."
+        }
+      ]
+    },
+    {
+      "id": "en.home.basement",
+      "level": "A2",
+      "en": "basement",
+      "ipa": "/ˈbeɪsmənt/",
+      "pos": "sostantivo",
+      "it": "seminterrato, cantina",
+      "examples": [
+        {
+          "en": "We keep old things in the basement.",
+          "it": "Teniamo le cose vecchie in cantina."
+        }
+      ]
+    },
+    {
+      "id": "en.home.attic",
+      "level": "A2",
+      "en": "attic",
+      "ipa": "/ˈætɪk/",
+      "pos": "sostantivo",
+      "it": "soffitta",
+      "examples": [
+        {
+          "en": "There are boxes in the attic.",
+          "it": "Ci sono scatole in soffitta."
+        }
+      ]
+    },
+    {
+      "id": "en.home.roof",
+      "level": "A2",
+      "en": "roof",
+      "ipa": "/ruf/",
+      "pos": "sostantivo",
+      "it": "tetto",
+      "examples": [
+        {
+          "en": "The roof needs repair.",
+          "it": "Il tetto va riparato."
+        }
+      ]
+    },
+    {
+      "id": "en.home.ceiling",
+      "level": "A2",
+      "en": "ceiling",
+      "ipa": "/ˈsilɪŋ/",
+      "pos": "sostantivo",
+      "it": "soffitto",
+      "examples": [
+        {
+          "en": "The ceiling is very high.",
+          "it": "Il soffitto è molto alto."
+        }
+      ]
+    },
+    {
+      "id": "en.home.yard",
+      "level": "A2",
+      "en": "yard",
+      "ipa": "/jɑrd/",
+      "pos": "sostantivo",
+      "it": "giardino (intorno a casa), cortile",
+      "examples": [
+        {
+          "en": "The kids are playing in the yard.",
+          "it": "I bambini giocano in giardino."
+        }
+      ],
+      "notes": "Negli Stati Uniti è lo spazio verde intorno alla casa (front yard, backyard); in britannico si dice «garden»."
+    },
+    {
+      "id": "en.home.gate",
+      "level": "A2",
+      "en": "gate",
+      "ipa": "/geɪt/",
+      "pos": "sostantivo",
+      "it": "cancello",
+      "examples": [
+        {
+          "en": "Shut the gate behind you.",
+          "it": "Chiudi il cancello dietro di te."
+        }
+      ]
+    },
+    {
+      "id": "en.home.fence",
+      "level": "A2",
+      "en": "fence",
+      "ipa": "/fɛns/",
+      "pos": "sostantivo",
+      "it": "recinzione",
+      "examples": [
+        {
+          "en": "The dog jumped the fence.",
+          "it": "Il cane ha saltato la recinzione."
+        }
+      ]
+    },
+    {
+      "id": "en.home.furniture",
+      "level": "A2",
+      "en": "furniture",
+      "ipa": "/ˈfɜrnɪtʃər/",
+      "pos": "sostantivo",
+      "it": "mobili",
+      "examples": [
+        {
+          "en": "We bought new furniture.",
+          "it": "Abbiamo comprato mobili nuovi."
+        }
+      ],
+      "notes": "Non numerabile: a piece of furniture."
+    },
+    {
+      "id": "en.home.closet",
+      "level": "A2",
+      "en": "closet",
+      "ipa": "/ˈklɑzət/",
+      "pos": "sostantivo",
+      "it": "armadio a muro",
+      "examples": [
+        {
+          "en": "Hang your coat in the closet.",
+          "it": "Appendi il cappotto nell'armadio."
+        }
+      ]
+    },
+    {
+      "id": "en.home.dresser",
+      "level": "A2",
+      "en": "dresser",
+      "ipa": "/ˈdrɛsər/",
+      "pos": "sostantivo",
+      "it": "cassettiera",
+      "examples": [
+        {
+          "en": "The socks are in the dresser.",
+          "it": "I calzini sono nella cassettiera."
+        }
+      ]
+    },
+    {
+      "id": "en.home.drawer",
+      "level": "A2",
+      "en": "drawer",
+      "ipa": "/drɔr/",
+      "pos": "sostantivo",
+      "it": "cassetto",
+      "examples": [
+        {
+          "en": "Look in the top drawer.",
+          "it": "Guarda nel primo cassetto."
+        }
+      ]
+    },
+    {
+      "id": "en.home.shelf",
+      "level": "A2",
+      "en": "shelf",
+      "ipa": "/ʃɛlf/",
+      "pos": "sostantivo",
+      "it": "mensola, ripiano",
+      "examples": [
+        {
+          "en": "The book is on the shelf.",
+          "it": "Il libro è sulla mensola."
+        }
+      ],
+      "notes": "Plurale: shelves."
+    },
+    {
+      "id": "en.home.bookcase",
+      "level": "A2",
+      "en": "bookcase",
+      "ipa": "/ˈbʊkˌkeɪs/",
+      "pos": "sostantivo",
+      "it": "libreria (mobile)",
+      "examples": [
+        {
+          "en": "The bookcase is full.",
+          "it": "La libreria è piena."
+        }
+      ],
+      "notes": "Il negozio è bookstore."
+    },
+    {
+      "id": "en.home.armchair",
+      "level": "A2",
+      "en": "armchair",
+      "ipa": "/ˈɑrmˌtʃɛr/",
+      "pos": "sostantivo",
+      "it": "poltrona",
+      "examples": [
+        {
+          "en": "Grandpa sits in his armchair.",
+          "it": "Il nonno siede in poltrona."
+        }
+      ]
+    },
+    {
+      "id": "en.home.cupboard",
+      "level": "A2",
+      "en": "cupboard",
+      "ipa": "/ˈkʌbərd/",
+      "pos": "sostantivo",
+      "it": "credenza, pensile",
+      "examples": [
+        {
+          "en": "The glasses are in the cupboard.",
+          "it": "I bicchieri sono nel pensile."
+        }
+      ],
+      "notes": "La p è muta."
+    },
+    {
+      "id": "en.home.carpet",
+      "level": "A2",
+      "en": "carpet",
+      "ipa": "/ˈkɑrpət/",
+      "pos": "sostantivo",
+      "it": "moquette, tappeto",
+      "examples": [
+        {
+          "en": "The carpet is very soft.",
+          "it": "La moquette è molto morbida."
+        }
+      ]
+    },
+    {
+      "id": "en.home.rug",
+      "level": "A2",
+      "en": "rug",
+      "ipa": "/rʌg/",
+      "pos": "sostantivo",
+      "it": "tappeto",
+      "examples": [
+        {
+          "en": "There's a rug by the bed.",
+          "it": "C'è un tappeto accanto al letto."
+        }
+      ]
+    },
+    {
+      "id": "en.home.curtain",
+      "level": "A2",
+      "en": "curtain",
+      "ipa": "/ˈkɜrtən/",
+      "pos": "sostantivo",
+      "it": "tenda",
+      "examples": [
+        {
+          "en": "Close the curtains.",
+          "it": "Chiudi le tende."
+        }
+      ]
+    },
+    {
+      "id": "en.home.mirror",
+      "level": "A2",
+      "en": "mirror",
+      "ipa": "/ˈmɪrər/",
+      "pos": "sostantivo",
+      "it": "specchio",
+      "examples": [
+        {
+          "en": "Look in the mirror.",
+          "it": "Guardati allo specchio."
+        }
+      ]
+    },
+    {
+      "id": "en.home.pillow",
+      "level": "A2",
+      "en": "pillow",
+      "ipa": "/ˈpɪloʊ/",
+      "pos": "sostantivo",
+      "it": "cuscino (del letto)",
+      "examples": [
+        {
+          "en": "I need another pillow.",
+          "it": "Mi serve un altro cuscino."
+        }
+      ]
+    },
+    {
+      "id": "en.home.cushion",
+      "level": "A2",
+      "en": "cushion",
+      "ipa": "/ˈkʊʃən/",
+      "pos": "sostantivo",
+      "it": "cuscino (del divano)",
+      "examples": [
+        {
+          "en": "Put a cushion behind your back.",
+          "it": "Metti un cuscino dietro la schiena."
+        }
+      ]
+    },
+    {
+      "id": "en.home.blanket",
+      "level": "A2",
+      "en": "blanket",
+      "ipa": "/ˈblæŋkət/",
+      "pos": "sostantivo",
+      "it": "coperta",
+      "examples": [
+        {
+          "en": "Take an extra blanket.",
+          "it": "Prendi una coperta in più."
+        }
+      ]
+    },
+    {
+      "id": "en.home.sheet",
+      "level": "A2",
+      "en": "sheet",
+      "ipa": "/ʃit/",
+      "pos": "sostantivo",
+      "it": "lenzuolo; foglio",
+      "examples": [
+        {
+          "en": "I changed the sheets.",
+          "it": "Ho cambiato le lenzuola."
+        }
+      ]
+    },
+    {
+      "id": "en.home.towel",
+      "level": "A2",
+      "en": "towel",
+      "ipa": "/ˈtaʊəl/",
+      "pos": "sostantivo",
+      "it": "asciugamano",
+      "examples": [
+        {
+          "en": "Can I have a clean towel?",
+          "it": "Posso avere un asciugamano pulito?"
+        }
+      ]
+    },
+    {
+      "id": "en.home.soap",
+      "level": "A2",
+      "en": "soap",
+      "ipa": "/soʊp/",
+      "pos": "sostantivo",
+      "it": "sapone",
+      "examples": [
+        {
+          "en": "There's no soap.",
+          "it": "Non c'è sapone."
+        }
+      ]
+    },
+    {
+      "id": "en.home.toothbrush",
+      "level": "A2",
+      "en": "toothbrush",
+      "ipa": "/ˈtuθˌbrʌʃ/",
+      "pos": "sostantivo",
+      "it": "spazzolino",
+      "examples": [
+        {
+          "en": "I forgot my toothbrush.",
+          "it": "Ho dimenticato lo spazzolino."
+        }
+      ]
+    },
+    {
+      "id": "en.home.sink",
+      "level": "A2",
+      "en": "sink",
+      "ipa": "/sɪŋk/",
+      "pos": "sostantivo",
+      "it": "lavandino",
+      "examples": [
+        {
+          "en": "The dishes are in the sink.",
+          "it": "I piatti sono nel lavandino."
+        }
+      ]
+    },
+    {
+      "id": "en.home.bathtub",
+      "level": "A2",
+      "en": "bathtub",
+      "ipa": "/ˈbæθˌtʌb/",
+      "pos": "sostantivo",
+      "it": "vasca da bagno",
+      "examples": [
+        {
+          "en": "The bathtub is full.",
+          "it": "La vasca è piena."
+        }
+      ]
+    },
+    {
+      "id": "en.home.faucet",
+      "level": "A2",
+      "en": "faucet",
+      "ipa": "/ˈfɔsət/",
+      "pos": "sostantivo",
+      "it": "rubinetto",
+      "examples": [
+        {
+          "en": "The faucet is leaking.",
+          "it": "Il rubinetto perde."
+        }
+      ],
+      "notes": "In britannico: tap."
+    },
+    {
+      "id": "en.home.washing-machine",
+      "level": "A2",
+      "en": "washing machine",
+      "ipa": "/ˈwɑʃɪŋ məˌʃin/",
+      "pos": "sostantivo",
+      "it": "lavatrice",
+      "examples": [
+        {
+          "en": "The washing machine is on.",
+          "it": "La lavatrice è in funzione."
+        }
+      ]
+    },
+    {
+      "id": "en.home.dishwasher",
+      "level": "A2",
+      "en": "dishwasher",
+      "ipa": "/ˈdɪʃˌwɑʃər/",
+      "pos": "sostantivo",
+      "it": "lavastoviglie",
+      "examples": [
+        {
+          "en": "Load the dishwasher.",
+          "it": "Carica la lavastoviglie."
+        }
+      ]
+    },
+    {
+      "id": "en.home.microwave",
+      "level": "A2",
+      "en": "microwave",
+      "ipa": "/ˈmaɪkrəˌweɪv/",
+      "pos": "sostantivo",
+      "it": "forno a microonde",
+      "examples": [
+        {
+          "en": "Heat it in the microwave.",
+          "it": "Scaldalo nel microonde."
+        }
+      ]
+    },
+    {
+      "id": "en.home.vacuum-cleaner",
+      "level": "A2",
+      "en": "vacuum cleaner",
+      "ipa": "/ˈvækjum ˌklinər/",
+      "pos": "sostantivo",
+      "it": "aspirapolvere",
+      "examples": [
+        {
+          "en": "The vacuum cleaner is noisy.",
+          "it": "L'aspirapolvere è rumoroso."
+        }
+      ]
+    },
+    {
+      "id": "en.home.trash",
+      "level": "A2",
+      "en": "trash",
+      "ipa": "/træʃ/",
+      "pos": "sostantivo",
+      "it": "spazzatura",
+      "examples": [
+        {
+          "en": "Take out the trash.",
+          "it": "Porta fuori la spazzatura."
+        }
+      ],
+      "notes": "In britannico: rubbish."
+    },
+    {
+      "id": "en.home.trash-can",
+      "level": "A2",
+      "en": "trash can",
+      "ipa": "/ˈtræʃ kæn/",
+      "pos": "sostantivo",
+      "it": "pattumiera",
+      "examples": [
+        {
+          "en": "Throw it in the trash can.",
+          "it": "Buttalo nella pattumiera."
+        }
+      ],
+      "notes": "In britannico: bin."
+    },
+    {
+      "id": "en.home.heating",
+      "level": "A2",
+      "en": "heating",
+      "ipa": "/ˈhitɪŋ/",
+      "pos": "sostantivo",
+      "it": "riscaldamento",
+      "examples": [
+        {
+          "en": "The heating isn't working.",
+          "it": "Il riscaldamento non funziona."
+        }
+      ]
+    },
+    {
+      "id": "en.home.air-conditioner",
+      "level": "A2",
+      "en": "air conditioner",
+      "ipa": "/ˈɛr kənˌdɪʃənər/",
+      "pos": "sostantivo",
+      "it": "condizionatore",
+      "examples": [
+        {
+          "en": "Turn on the air conditioner.",
+          "it": "Accendi il condizionatore."
+        }
+      ]
+    },
+    {
+      "id": "en.home.plant",
+      "level": "A2",
+      "en": "plant",
+      "ipa": "/plænt/",
+      "pos": "sostantivo",
+      "it": "pianta",
+      "examples": [
+        {
+          "en": "Water the plants.",
+          "it": "Annaffia le piante."
+        }
+      ]
+    },
+    {
+      "id": "en.home.upstairs",
+      "level": "A2",
+      "en": "upstairs",
+      "ipa": "/ˌʌpˈstɛrz/",
+      "pos": "espressione",
+      "it": "di sopra",
+      "examples": [
+        {
+          "en": "The kids are upstairs.",
+          "it": "I bambini sono di sopra."
+        }
+      ]
+    },
+    {
+      "id": "en.home.downstairs",
+      "level": "A2",
+      "en": "downstairs",
+      "ipa": "/ˌdaʊnˈstɛrz/",
+      "pos": "espressione",
+      "it": "di sotto",
+      "examples": [
+        {
+          "en": "I'm waiting downstairs.",
+          "it": "Aspetto di sotto."
+        }
+      ]
+    },
+    {
+      "id": "en.home.comfortable",
+      "level": "A2",
+      "en": "comfortable",
+      "ipa": "/ˈkʌmftərbəl/",
+      "pos": "aggettivo",
+      "it": "comodo",
+      "examples": [
+        {
+          "en": "This bed is very comfortable.",
+          "it": "Questo letto è molto comodo."
+        }
+      ]
+    },
+    {
+      "id": "en.home.cozy",
+      "level": "A2",
+      "en": "cozy",
+      "ipa": "/ˈkoʊzi/",
+      "pos": "aggettivo",
+      "it": "accogliente",
+      "examples": [
+        {
+          "en": "What a cozy living room.",
+          "it": "Che soggiorno accogliente."
+        }
+      ],
+      "notes": "In britannico: cosy."
+    },
+    {
+      "id": "en.home.noisy",
+      "level": "A2",
+      "en": "noisy",
+      "ipa": "/ˈnɔɪzi/",
+      "pos": "aggettivo",
+      "it": "rumoroso",
+      "examples": [
+        {
+          "en": "The street is very noisy.",
+          "it": "La strada è molto rumorosa."
+        }
+      ]
+    },
+    {
+      "id": "en.home.broken",
+      "level": "A2",
+      "en": "broken",
+      "ipa": "/ˈbroʊkən/",
+      "pos": "aggettivo",
+      "it": "rotto",
+      "examples": [
+        {
+          "en": "The window is broken.",
+          "it": "La finestra è rotta."
+        }
+      ]
+    },
+    {
+      "id": "en.home.move",
+      "level": "A2",
+      "en": "move",
+      "ipa": "/muv/",
+      "pos": "verbo",
+      "it": "traslocare; spostare",
+      "examples": [
+        {
+          "en": "We're moving next month.",
+          "it": "Traslochiamo il mese prossimo."
+        }
+      ]
+    },
+    {
+      "id": "en.home.rent",
+      "level": "A2",
+      "en": "rent",
+      "ipa": "/rɛnt/",
+      "pos": "verbo",
+      "it": "affittare",
+      "examples": [
+        {
+          "en": "They rent an apartment downtown.",
+          "it": "Affittano un appartamento in centro."
+        }
+      ],
+      "notes": "Come nome: l'affitto."
+    },
+    {
+      "id": "en.home.tidy-up",
+      "level": "A2",
+      "en": "tidy up",
+      "ipa": "/ˌtaɪdi ˈʌp/",
+      "pos": "verbo",
+      "it": "riordinare",
+      "examples": [
+        {
+          "en": "Please tidy up your room.",
+          "it": "Riordina la tua stanza, per favore."
+        }
+      ],
+      "notes": "In americano è più comune «clean up» (Clean up your room!) o «straighten up»."
+    },
+    {
+      "id": "en.home.sweep",
+      "level": "A2",
+      "en": "sweep",
+      "ipa": "/swip/",
+      "pos": "verbo",
+      "it": "spazzare",
+      "examples": [
+        {
+          "en": "I sweep the floor every day.",
+          "it": "Spazzo il pavimento ogni giorno."
+        }
+      ]
+    },
+    {
+      "id": "en.home.lock",
+      "level": "A2",
+      "en": "lock",
+      "ipa": "/lɑk/",
+      "pos": "verbo",
+      "it": "chiudere a chiave",
+      "examples": [
+        {
+          "en": "Did you lock the door?",
+          "it": "Hai chiuso a chiave?"
+        }
+      ]
+    },
+    {
+      "id": "en.home.suburbs",
+      "level": "B1",
+      "en": "suburbs",
+      "ipa": "/ˈsʌbɜrbz/",
+      "pos": "sostantivo",
+      "it": "periferia residenziale",
+      "examples": [
+        {
+          "en": "They moved to the suburbs.",
+          "it": "Si sono trasferiti in periferia."
+        }
+      ]
+    },
+    {
+      "id": "en.home.landlord",
+      "level": "B1",
+      "en": "landlord",
+      "ipa": "/ˈlændˌlɔrd/",
+      "pos": "sostantivo",
+      "it": "padrone di casa",
+      "examples": [
+        {
+          "en": "The landlord raised the rent.",
+          "it": "Il padrone di casa ha alzato l'affitto."
+        }
+      ],
+      "notes": "Femminile anche landlady."
+    },
+    {
+      "id": "en.home.tenant",
+      "level": "B1",
+      "en": "tenant",
+      "ipa": "/ˈtɛnənt/",
+      "pos": "sostantivo",
+      "it": "inquilino",
+      "examples": [
+        {
+          "en": "The new tenant moves in today.",
+          "it": "Il nuovo inquilino arriva oggi."
+        }
+      ]
+    },
+    {
+      "id": "en.home.roommate",
+      "level": "B1",
+      "en": "roommate",
+      "ipa": "/ˈrumˌmeɪt/",
+      "pos": "sostantivo",
+      "it": "coinquilino",
+      "examples": [
+        {
+          "en": "My roommate is never home.",
+          "it": "Il mio coinquilino non è mai a casa."
+        }
+      ],
+      "notes": "In britannico: flatmate."
+    },
+    {
+      "id": "en.home.lease",
+      "level": "B1",
+      "en": "lease",
+      "ipa": "/lis/",
+      "pos": "sostantivo",
+      "it": "contratto d'affitto",
+      "examples": [
+        {
+          "en": "I signed a one-year lease.",
+          "it": "Ho firmato un contratto di un anno."
+        }
+      ]
+    },
+    {
+      "id": "en.home.deposit",
+      "level": "B1",
+      "en": "deposit",
+      "ipa": "/dɪˈpɑzət/",
+      "pos": "sostantivo",
+      "it": "cauzione",
+      "examples": [
+        {
+          "en": "The deposit is two months' rent.",
+          "it": "La cauzione è di due mesi."
+        }
+      ]
+    },
+    {
+      "id": "en.home.mortgage",
+      "level": "B1",
+      "en": "mortgage",
+      "ipa": "/ˈmɔrgɪdʒ/",
+      "pos": "sostantivo",
+      "it": "mutuo",
+      "examples": [
+        {
+          "en": "We're still paying the mortgage.",
+          "it": "Stiamo ancora pagando il mutuo."
+        }
+      ],
+      "notes": "La t è muta."
+    },
+    {
+      "id": "en.home.utilities",
+      "level": "B1",
+      "en": "utilities",
+      "ipa": "/juˈtɪlətiz/",
+      "pos": "sostantivo",
+      "it": "utenze",
+      "examples": [
+        {
+          "en": "Are utilities included?",
+          "it": "Le utenze sono comprese?"
+        }
+      ]
+    },
+    {
+      "id": "en.home.electricity",
+      "level": "B1",
+      "en": "electricity",
+      "ipa": "/ɪˌlɛkˈtrɪsəti/",
+      "pos": "sostantivo",
+      "it": "elettricità, corrente",
+      "examples": [
+        {
+          "en": "The electricity went out.",
+          "it": "È andata via la corrente."
+        }
+      ]
+    },
+    {
+      "id": "en.home.plumbing",
+      "level": "B1",
+      "en": "plumbing",
+      "ipa": "/ˈplʌmɪŋ/",
+      "pos": "sostantivo",
+      "it": "impianto idraulico",
+      "examples": [
+        {
+          "en": "The plumbing is very old.",
+          "it": "L'impianto idraulico è molto vecchio."
+        }
+      ],
+      "notes": "La b è muta."
+    },
+    {
+      "id": "en.home.plumber",
+      "level": "B1",
+      "en": "plumber",
+      "ipa": "/ˈplʌmər/",
+      "pos": "sostantivo",
+      "it": "idraulico",
+      "examples": [
+        {
+          "en": "We need to call a plumber.",
+          "it": "Dobbiamo chiamare un idraulico."
+        }
+      ]
+    },
+    {
+      "id": "en.home.electrician",
+      "level": "B1",
+      "en": "electrician",
+      "ipa": "/ɪˌlɛkˈtrɪʃən/",
+      "pos": "sostantivo",
+      "it": "elettricista",
+      "examples": [
+        {
+          "en": "The electrician came this morning.",
+          "it": "L'elettricista è venuto stamattina."
+        }
+      ]
+    },
+    {
+      "id": "en.home.appliance",
+      "level": "B1",
+      "en": "appliance",
+      "ipa": "/əˈplaɪəns/",
+      "pos": "sostantivo",
+      "it": "elettrodomestico",
+      "examples": [
+        {
+          "en": "The kitchen appliances are new.",
+          "it": "Gli elettrodomestici sono nuovi."
+        }
+      ]
+    },
+    {
+      "id": "en.home.outlet",
+      "level": "B1",
+      "en": "outlet",
+      "ipa": "/ˈaʊtˌlɛt/",
+      "pos": "sostantivo",
+      "it": "presa di corrente",
+      "examples": [
+        {
+          "en": "Is there an outlet near the bed?",
+          "it": "C'è una presa vicino al letto?"
+        }
+      ],
+      "notes": "In britannico: socket."
+    },
+    {
+      "id": "en.home.plug",
+      "level": "B1",
+      "en": "plug",
+      "ipa": "/plʌg/",
+      "pos": "sostantivo",
+      "it": "spina; tappo",
+      "examples": [
+        {
+          "en": "The plug doesn't fit.",
+          "it": "La spina non entra."
+        }
+      ]
+    },
+    {
+      "id": "en.home.switch",
+      "level": "B1",
+      "en": "switch",
+      "ipa": "/swɪtʃ/",
+      "pos": "sostantivo",
+      "it": "interruttore",
+      "examples": [
+        {
+          "en": "Where's the light switch?",
+          "it": "Dov'è l'interruttore della luce?"
+        }
+      ]
+    },
+    {
+      "id": "en.home.light-bulb",
+      "level": "B1",
+      "en": "light bulb",
+      "ipa": "/ˈlaɪt bʌlb/",
+      "pos": "sostantivo",
+      "it": "lampadina",
+      "examples": [
+        {
+          "en": "The light bulb burned out.",
+          "it": "La lampadina si è fulminata."
+        }
+      ]
+    },
+    {
+      "id": "en.home.smoke-detector",
+      "level": "B1",
+      "en": "smoke detector",
+      "ipa": "/ˈsmoʊk dɪˌtɛktər/",
+      "pos": "sostantivo",
+      "it": "rilevatore di fumo",
+      "examples": [
+        {
+          "en": "Test the smoke detector.",
+          "it": "Controlla il rilevatore di fumo."
+        }
+      ]
+    },
+    {
+      "id": "en.home.doorbell",
+      "level": "B1",
+      "en": "doorbell",
+      "ipa": "/ˈdɔrˌbɛl/",
+      "pos": "sostantivo",
+      "it": "campanello",
+      "examples": [
+        {
+          "en": "The doorbell rang.",
+          "it": "È suonato il campanello."
+        }
+      ]
+    },
+    {
+      "id": "en.home.mailbox",
+      "level": "B1",
+      "en": "mailbox",
+      "ipa": "/ˈmeɪlˌbɑks/",
+      "pos": "sostantivo",
+      "it": "cassetta delle lettere",
+      "examples": [
+        {
+          "en": "Check the mailbox.",
+          "it": "Controlla la cassetta delle lettere."
+        }
+      ]
+    },
+    {
+      "id": "en.home.countertop",
+      "level": "B1",
+      "en": "countertop",
+      "ipa": "/ˈkaʊntərˌtɑp/",
+      "pos": "sostantivo",
+      "it": "piano di lavoro",
+      "examples": [
+        {
+          "en": "Wipe the countertop.",
+          "it": "Pulisci il piano di lavoro."
+        }
+      ]
+    },
+    {
+      "id": "en.home.fireplace",
+      "level": "B1",
+      "en": "fireplace",
+      "ipa": "/ˈfaɪərˌpleɪs/",
+      "pos": "sostantivo",
+      "it": "camino",
+      "examples": [
+        {
+          "en": "We sat by the fireplace.",
+          "it": "Ci siamo seduti vicino al camino."
+        }
+      ]
+    },
+    {
+      "id": "en.home.chimney",
+      "level": "B1",
+      "en": "chimney",
+      "ipa": "/ˈtʃɪmni/",
+      "pos": "sostantivo",
+      "it": "comignolo, canna fumaria",
+      "examples": [
+        {
+          "en": "Smoke came out of the chimney.",
+          "it": "Dal comignolo usciva fumo."
+        }
+      ]
+    },
+    {
+      "id": "en.home.porch",
+      "level": "B1",
+      "en": "porch",
+      "ipa": "/pɔrtʃ/",
+      "pos": "sostantivo",
+      "it": "veranda, portico",
+      "examples": [
+        {
+          "en": "She was sitting on the porch.",
+          "it": "Era seduta sotto il portico."
+        }
+      ]
+    },
+    {
+      "id": "en.home.driveway",
+      "level": "B1",
+      "en": "driveway",
+      "ipa": "/ˈdraɪvˌweɪ/",
+      "pos": "sostantivo",
+      "it": "vialetto d'accesso",
+      "examples": [
+        {
+          "en": "Park in the driveway.",
+          "it": "Parcheggia nel vialetto."
+        }
+      ]
+    },
+    {
+      "id": "en.home.housework",
+      "level": "B1",
+      "en": "housework",
+      "ipa": "/ˈhaʊsˌwɜrk/",
+      "pos": "sostantivo",
+      "it": "faccende domestiche",
+      "examples": [
+        {
+          "en": "We share the housework.",
+          "it": "Dividiamo le faccende."
+        }
+      ],
+      "notes": "Non numerabile; «compiti a casa» è homework."
+    },
+    {
+      "id": "en.home.chore",
+      "level": "B1",
+      "en": "chore",
+      "ipa": "/tʃɔr/",
+      "pos": "sostantivo",
+      "it": "faccenda, mansione",
+      "examples": [
+        {
+          "en": "Washing dishes is my least favorite chore.",
+          "it": "Lavare i piatti è la faccenda che amo meno."
+        }
+      ]
+    },
+    {
+      "id": "en.home.laundry",
+      "level": "B1",
+      "en": "laundry",
+      "ipa": "/ˈlɔndri/",
+      "pos": "sostantivo",
+      "it": "bucato",
+      "examples": [
+        {
+          "en": "I do the laundry on Saturdays.",
+          "it": "Faccio il bucato il sabato."
+        }
+      ]
+    },
+    {
+      "id": "en.home.iron",
+      "level": "B1",
+      "en": "iron",
+      "ipa": "/ˈaɪərn/",
+      "pos": "sostantivo",
+      "it": "ferro da stiro; ferro",
+      "examples": [
+        {
+          "en": "The iron is still hot.",
+          "it": "Il ferro è ancora caldo."
+        }
+      ],
+      "notes": "La r prima della n si sente in americano."
+    },
+    {
+      "id": "en.home.broom",
+      "level": "B1",
+      "en": "broom",
+      "ipa": "/brum/",
+      "pos": "sostantivo",
+      "it": "scopa",
+      "examples": [
+        {
+          "en": "Where's the broom?",
+          "it": "Dov'è la scopa?"
+        }
+      ]
+    },
+    {
+      "id": "en.home.mop",
+      "level": "B1",
+      "en": "mop",
+      "ipa": "/mɑp/",
+      "pos": "sostantivo",
+      "it": "mocio",
+      "examples": [
+        {
+          "en": "Use the mop on the floor.",
+          "it": "Usa il mocio sul pavimento."
+        }
+      ]
+    },
+    {
+      "id": "en.home.bucket",
+      "level": "B1",
+      "en": "bucket",
+      "ipa": "/ˈbʌkət/",
+      "pos": "sostantivo",
+      "it": "secchio",
+      "examples": [
+        {
+          "en": "Fill the bucket with water.",
+          "it": "Riempi il secchio d'acqua."
+        }
+      ]
+    },
+    {
+      "id": "en.home.detergent",
+      "level": "B1",
+      "en": "detergent",
+      "ipa": "/dɪˈtɜrdʒənt/",
+      "pos": "sostantivo",
+      "it": "detersivo",
+      "examples": [
+        {
+          "en": "We're out of detergent.",
+          "it": "Abbiamo finito il detersivo."
+        }
+      ]
+    },
+    {
+      "id": "en.home.spacious",
+      "level": "B1",
+      "en": "spacious",
+      "ipa": "/ˈspeɪʃəs/",
+      "pos": "aggettivo",
+      "it": "spazioso",
+      "examples": [
+        {
+          "en": "The apartment is spacious.",
+          "it": "L'appartamento è spazioso."
+        }
+      ]
+    },
+    {
+      "id": "en.home.cramped",
+      "level": "B1",
+      "en": "cramped",
+      "ipa": "/kræmpt/",
+      "pos": "aggettivo",
+      "it": "angusto",
+      "examples": [
+        {
+          "en": "The office is a bit cramped.",
+          "it": "L'ufficio è un po' angusto."
+        }
+      ]
+    },
+    {
+      "id": "en.home.furnished",
+      "level": "B1",
+      "en": "furnished",
+      "ipa": "/ˈfɜrnɪʃt/",
+      "pos": "aggettivo",
+      "it": "arredato",
+      "examples": [
+        {
+          "en": "Is the apartment furnished?",
+          "it": "L'appartamento è arredato?"
+        }
+      ]
+    },
+    {
+      "id": "en.home.messy",
+      "level": "B1",
+      "en": "messy",
+      "ipa": "/ˈmɛsi/",
+      "pos": "aggettivo",
+      "it": "disordinato",
+      "examples": [
+        {
+          "en": "His room is always messy.",
+          "it": "La sua stanza è sempre in disordine."
+        }
+      ]
+    },
+    {
+      "id": "en.home.renovate",
+      "level": "B1",
+      "en": "renovate",
+      "ipa": "/ˈrɛnəˌveɪt/",
+      "pos": "verbo",
+      "it": "ristrutturare",
+      "examples": [
+        {
+          "en": "They're renovating the kitchen.",
+          "it": "Stanno ristrutturando la cucina."
+        }
+      ]
+    },
+    {
+      "id": "en.home.decorate",
+      "level": "B1",
+      "en": "decorate",
+      "ipa": "/ˈdɛkəˌreɪt/",
+      "pos": "verbo",
+      "it": "decorare, arredare",
+      "examples": [
+        {
+          "en": "We decorated the living room.",
+          "it": "Abbiamo decorato il soggiorno."
+        }
+      ]
+    },
+    {
+      "id": "en.home.repair",
+      "level": "B1",
+      "en": "repair",
+      "ipa": "/rɪˈpɛr/",
+      "pos": "verbo",
+      "it": "riparare",
+      "examples": [
+        {
+          "en": "Can you repair the shower?",
+          "it": "Puoi riparare la doccia?"
+        }
+      ]
+    },
+    {
+      "id": "en.home.leak",
+      "level": "B1",
+      "en": "leak",
+      "ipa": "/lik/",
+      "pos": "verbo",
+      "it": "perdere (acqua, gas)",
+      "examples": [
+        {
+          "en": "The roof is leaking.",
+          "it": "Dal tetto entra acqua."
+        }
+      ]
+    },
+    {
+      "id": "en.home.dust",
+      "level": "B1",
+      "en": "dust",
+      "ipa": "/dʌst/",
+      "pos": "verbo",
+      "it": "spolverare",
+      "examples": [
+        {
+          "en": "I need to dust the shelves.",
+          "it": "Devo spolverare le mensole."
+        }
+      ],
+      "notes": "Come nome: la polvere."
+    },
+    {
+      "id": "en.home.mow-the-lawn",
+      "level": "B1",
+      "en": "mow the lawn",
+      "ipa": "/ˌmoʊ ðə ˈlɔn/",
+      "pos": "espressione",
+      "it": "tagliare l'erba del prato",
+      "examples": [
+        {
+          "en": "Dad mows the lawn on Sundays.",
+          "it": "La domenica papà taglia il prato."
+        }
+      ]
+    },
+    {
+      "id": "en.home.move-in",
+      "level": "B1",
+      "en": "move in",
+      "ipa": "/ˌmuv ˈɪn/",
+      "pos": "verbo",
+      "it": "andare ad abitare",
+      "examples": [
+        {
+          "en": "We moved in last week.",
+          "it": "Ci siamo trasferiti la settimana scorsa."
+        }
+      ]
+    }
+  ]
+}

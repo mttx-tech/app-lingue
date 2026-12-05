@@ -1,0 +1,203 @@
+{
+  "id": "en.c1.hedging",
+  "level": "C1",
+  "title": "Esprimersi con prudenza",
+  "rule": "Nei testi accademici, nelle relazioni e nelle discussioni di lavoro si evita di presentare le opinioni come certezze assolute. Questa tecnica si chiama *hedging* («attenuazione»): invece di *The plan will fail* si dice *The plan may not succeed* o *It seems unlikely that the plan will succeed*.\n\nStrumenti principali: verbi come *seem*, *appear*, *tend to*, *suggest* (*The data suggest that...*), modali come *may*, *might*, *could*, avverbi come *arguably*, *apparently*, *possibly*, *likely*, e strutture impersonali come *It could be argued that...* o *There is some evidence that...*\n\nServe anche per essere diplomatici: *I'm not sure that's the best idea* invece di *That's a bad idea*; *It might be worth considering...* («varrebbe la pena di valutare...»). Senza esagerare: troppe attenuazioni rendono il testo vago.",
+  "table": {
+    "headers": [
+      "Diretto",
+      "Prudente"
+    ],
+    "rows": [
+      [
+        "This is the cause.",
+        "This appears to be the main cause."
+      ],
+      [
+        "Prices will rise.",
+        "Prices are likely to rise."
+      ],
+      [
+        "People prefer online shopping.",
+        "People tend to prefer online shopping."
+      ],
+      [
+        "The study proves that...",
+        "The study suggests that..."
+      ],
+      [
+        "Your plan is wrong.",
+        "I'm not sure the plan will work."
+      ],
+      [
+        "It's the best option.",
+        "It is arguably the best option."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "The results seem to confirm our hypothesis.",
+      "it": "I risultati sembrano confermare la nostra ipotesi."
+    },
+    {
+      "en": "Young people tend to spend more time online.",
+      "it": "I giovani tendono a passare più tempo online."
+    },
+    {
+      "en": "It could be argued that the policy has failed.",
+      "it": "Si potrebbe sostenere che la politica abbia fallito."
+    },
+    {
+      "en": "This is likely to cause some delays.",
+      "it": "Questo causerà probabilmente qualche ritardo."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Prices are likely rise.",
+      "right": "Prices are likely to rise.",
+      "why": "Likely vuole to + verbo."
+    },
+    {
+      "wrong": "He seems being tired.",
+      "right": "He seems to be tired.",
+      "why": "Seem vuole to + verbo."
+    },
+    {
+      "wrong": "People tend eat less in summer.",
+      "right": "People tend to eat less in summer.",
+      "why": "Tend vuole to + verbo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c1.hedging.ex01",
+      "type": "fill",
+      "prompt": "The new policy seems ___ (work) well so far.",
+      "answers": [
+        "to be working",
+        "to work"
+      ]
+    },
+    {
+      "id": "en.c1.hedging.ex02",
+      "type": "fill",
+      "prompt": "Prices are likely ___ (increase) next year.",
+      "answers": [
+        "to increase"
+      ]
+    },
+    {
+      "id": "en.c1.hedging.ex03",
+      "type": "fill",
+      "prompt": "Children tend ___ (learn) languages faster than adults.",
+      "answers": [
+        "to learn"
+      ]
+    },
+    {
+      "id": "en.c1.hedging.ex04",
+      "type": "choice",
+      "prompt": "Quale frase è più prudente?",
+      "options": [
+        "The data suggest that the treatment may be effective.",
+        "The data prove that the treatment is effective.",
+        "The treatment is effective."
+      ],
+      "answer": "The data suggest that the treatment may be effective."
+    },
+    {
+      "id": "en.c1.hedging.ex05",
+      "type": "choice",
+      "prompt": "It ___ be argued that the project was a success.",
+      "options": [
+        "could",
+        "should",
+        "must"
+      ],
+      "answer": "could"
+    },
+    {
+      "id": "en.c1.hedging.ex06",
+      "type": "choice",
+      "prompt": "There appears ___ a problem with your account.",
+      "options": [
+        "to be",
+        "being",
+        "be"
+      ],
+      "answer": "to be"
+    },
+    {
+      "id": "en.c1.hedging.ex07",
+      "type": "transform",
+      "prompt": "Rendi più prudente con «seem»: The government is losing support.",
+      "answers": [
+        "The government seems to be losing support."
+      ]
+    },
+    {
+      "id": "en.c1.hedging.ex08",
+      "type": "transform",
+      "prompt": "Rendi più prudente con «likely»: The meeting will be postponed.",
+      "answers": [
+        "The meeting is likely to be postponed.",
+        "The meeting will likely be postponed.",
+        "It is likely that the meeting will be postponed.",
+        "It's likely that the meeting will be postponed."
+      ]
+    },
+    {
+      "id": "en.c1.hedging.ex09",
+      "type": "fix",
+      "prompt": "Women tend living longer than men.",
+      "answers": [
+        "Women tend to live longer than men."
+      ]
+    },
+    {
+      "id": "en.c1.hedging.ex10",
+      "type": "fix",
+      "prompt": "The price appears being too high.",
+      "answers": [
+        "The price appears to be too high.",
+        "The price appears too high."
+      ]
+    },
+    {
+      "id": "en.c1.hedging.ex11",
+      "type": "translate",
+      "prompt": "Sembra che ci sia un errore.",
+      "answers": [
+        "There seems to be a mistake.",
+        "There seems to be an error.",
+        "It seems that there is a mistake.",
+        "It seems that there is an error.",
+        "It seems there is a mistake.",
+        "It seems there is an error.",
+        "It seems that there's a mistake.",
+        "It seems that there's an error.",
+        "It seems there's a mistake.",
+        "It seems there's an error.",
+        "There appears to be a mistake.",
+        "There appears to be an error.",
+        "It appears that there is a mistake.",
+        "It appears that there is an error."
+      ]
+    },
+    {
+      "id": "en.c1.hedging.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "In riunione il tuo capo propone un piano che ti sembra rischioso. Glielo fai notare con diplomazia.",
+      "options": [
+        "I'm not sure this is the best approach. It might be worth considering the risks.",
+        "This plan is stupid and it will fail.",
+        "I'm not sure this is the best approach. It might worth considering the risks.",
+        "I'm not sure this is the best approach. It might be worth to consider the risks."
+      ],
+      "answer": "I'm not sure this is the best approach. It might be worth considering the risks."
+    }
+  ]
+}

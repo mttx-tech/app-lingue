@@ -1,0 +1,1978 @@
+{
+  "topic": "people",
+  "words": [
+    {
+      "id": "en.people.family",
+      "level": "A1",
+      "en": "family",
+      "ipa": "/ˈfæməli/",
+      "pos": "sostantivo",
+      "it": "famiglia",
+      "examples": [
+        {
+          "en": "I have a big family.",
+          "it": "Ho una famiglia numerosa."
+        }
+      ]
+    },
+    {
+      "id": "en.people.mother",
+      "level": "A1",
+      "en": "mother",
+      "ipa": "/ˈmʌðər/",
+      "pos": "sostantivo",
+      "it": "madre",
+      "examples": [
+        {
+          "en": "My mother is a nurse.",
+          "it": "Mia madre è infermiera."
+        }
+      ]
+    },
+    {
+      "id": "en.people.father",
+      "level": "A1",
+      "en": "father",
+      "ipa": "/ˈfɑðər/",
+      "pos": "sostantivo",
+      "it": "padre",
+      "examples": [
+        {
+          "en": "His father works in a bank.",
+          "it": "Suo padre lavora in banca."
+        }
+      ]
+    },
+    {
+      "id": "en.people.mom",
+      "level": "A1",
+      "en": "mom",
+      "ipa": "/mɑm/",
+      "pos": "sostantivo",
+      "it": "mamma",
+      "examples": [
+        {
+          "en": "My mom calls me every day.",
+          "it": "La mamma mi chiama ogni giorno."
+        }
+      ],
+      "notes": "In britannico: mum."
+    },
+    {
+      "id": "en.people.dad",
+      "level": "A1",
+      "en": "dad",
+      "ipa": "/dæd/",
+      "pos": "sostantivo",
+      "it": "papà",
+      "examples": [
+        {
+          "en": "Dad is cooking tonight.",
+          "it": "Stasera cucina papà."
+        }
+      ]
+    },
+    {
+      "id": "en.people.parents",
+      "level": "A1",
+      "en": "parents",
+      "ipa": "/ˈpɛrənts/",
+      "pos": "sostantivo",
+      "it": "genitori",
+      "examples": [
+        {
+          "en": "My parents live in Turin.",
+          "it": "I miei genitori vivono a Torino."
+        }
+      ],
+      "notes": "«Parenti» si dice relatives."
+    },
+    {
+      "id": "en.people.son",
+      "level": "A1",
+      "en": "son",
+      "ipa": "/sʌn/",
+      "pos": "sostantivo",
+      "it": "figlio",
+      "examples": [
+        {
+          "en": "Their son is five.",
+          "it": "Il loro figlio ha cinque anni."
+        }
+      ]
+    },
+    {
+      "id": "en.people.daughter",
+      "level": "A1",
+      "en": "daughter",
+      "ipa": "/ˈdɔtər/",
+      "pos": "sostantivo",
+      "it": "figlia",
+      "examples": [
+        {
+          "en": "She has a daughter.",
+          "it": "Ha una figlia."
+        }
+      ]
+    },
+    {
+      "id": "en.people.child",
+      "level": "A1",
+      "en": "child",
+      "ipa": "/tʃaɪld/",
+      "pos": "sostantivo",
+      "it": "bambino; figlio",
+      "examples": [
+        {
+          "en": "The child is sleeping.",
+          "it": "Il bambino dorme."
+        }
+      ],
+      "notes": "Plurale irregolare: children."
+    },
+    {
+      "id": "en.people.brother",
+      "level": "A1",
+      "en": "brother",
+      "ipa": "/ˈbrʌðər/",
+      "pos": "sostantivo",
+      "it": "fratello",
+      "examples": [
+        {
+          "en": "I have one brother.",
+          "it": "Ho un fratello."
+        }
+      ]
+    },
+    {
+      "id": "en.people.sister",
+      "level": "A1",
+      "en": "sister",
+      "ipa": "/ˈsɪstər/",
+      "pos": "sostantivo",
+      "it": "sorella",
+      "examples": [
+        {
+          "en": "My sister is younger than me.",
+          "it": "Mia sorella è più giovane di me."
+        }
+      ]
+    },
+    {
+      "id": "en.people.baby",
+      "level": "A1",
+      "en": "baby",
+      "ipa": "/ˈbeɪbi/",
+      "pos": "sostantivo",
+      "it": "neonato, bimbo",
+      "examples": [
+        {
+          "en": "The baby is crying.",
+          "it": "Il bimbo piange."
+        }
+      ]
+    },
+    {
+      "id": "en.people.boy",
+      "level": "A1",
+      "en": "boy",
+      "ipa": "/bɔɪ/",
+      "pos": "sostantivo",
+      "it": "ragazzo, bambino",
+      "examples": [
+        {
+          "en": "The boy is playing outside.",
+          "it": "Il bambino gioca fuori."
+        }
+      ]
+    },
+    {
+      "id": "en.people.girl",
+      "level": "A1",
+      "en": "girl",
+      "ipa": "/gɜrl/",
+      "pos": "sostantivo",
+      "it": "ragazza, bambina",
+      "examples": [
+        {
+          "en": "That girl is my neighbor.",
+          "it": "Quella ragazza è la mia vicina."
+        }
+      ]
+    },
+    {
+      "id": "en.people.man",
+      "level": "A1",
+      "en": "man",
+      "ipa": "/mæn/",
+      "pos": "sostantivo",
+      "it": "uomo",
+      "examples": [
+        {
+          "en": "The man is reading a book.",
+          "it": "L'uomo legge un libro."
+        }
+      ],
+      "notes": "Plurale: men."
+    },
+    {
+      "id": "en.people.woman",
+      "level": "A1",
+      "en": "woman",
+      "ipa": "/ˈwʊmən/",
+      "pos": "sostantivo",
+      "it": "donna",
+      "examples": [
+        {
+          "en": "The woman over there is a doctor.",
+          "it": "La donna laggiù è un medico."
+        }
+      ],
+      "notes": "Plurale women, si pronuncia /ˈwɪmən/."
+    },
+    {
+      "id": "en.people.people",
+      "level": "A1",
+      "en": "people",
+      "ipa": "/ˈpipəl/",
+      "pos": "sostantivo",
+      "it": "persone, gente",
+      "examples": [
+        {
+          "en": "Many people live here.",
+          "it": "Qui vivono molte persone."
+        }
+      ],
+      "notes": "È già plurale."
+    },
+    {
+      "id": "en.people.person",
+      "level": "A1",
+      "en": "person",
+      "ipa": "/ˈpɜrsən/",
+      "pos": "sostantivo",
+      "it": "persona",
+      "examples": [
+        {
+          "en": "She's a very kind person.",
+          "it": "È una persona molto gentile."
+        }
+      ]
+    },
+    {
+      "id": "en.people.friend",
+      "level": "A1",
+      "en": "friend",
+      "ipa": "/frɛnd/",
+      "pos": "sostantivo",
+      "it": "amico",
+      "examples": [
+        {
+          "en": "He's my best friend.",
+          "it": "È il mio migliore amico."
+        }
+      ]
+    },
+    {
+      "id": "en.people.husband",
+      "level": "A1",
+      "en": "husband",
+      "ipa": "/ˈhʌzbənd/",
+      "pos": "sostantivo",
+      "it": "marito",
+      "examples": [
+        {
+          "en": "Her husband is a teacher.",
+          "it": "Suo marito fa l'insegnante."
+        }
+      ]
+    },
+    {
+      "id": "en.people.wife",
+      "level": "A1",
+      "en": "wife",
+      "ipa": "/waɪf/",
+      "pos": "sostantivo",
+      "it": "moglie",
+      "examples": [
+        {
+          "en": "I met his wife yesterday.",
+          "it": "Ieri ho conosciuto sua moglie."
+        }
+      ],
+      "notes": "Plurale: wives."
+    },
+    {
+      "id": "en.people.grandmother",
+      "level": "A1",
+      "en": "grandmother",
+      "ipa": "/ˈgrændˌmʌðər/",
+      "pos": "sostantivo",
+      "it": "nonna",
+      "examples": [
+        {
+          "en": "My grandmother makes great pasta.",
+          "it": "Mia nonna fa una pasta ottima."
+        }
+      ]
+    },
+    {
+      "id": "en.people.grandfather",
+      "level": "A1",
+      "en": "grandfather",
+      "ipa": "/ˈgrændˌfɑðər/",
+      "pos": "sostantivo",
+      "it": "nonno",
+      "examples": [
+        {
+          "en": "My grandfather is eighty.",
+          "it": "Mio nonno ha ottant'anni."
+        }
+      ]
+    },
+    {
+      "id": "en.people.grandma",
+      "level": "A1",
+      "en": "grandma",
+      "ipa": "/ˈgrænˌmɑ/",
+      "pos": "sostantivo",
+      "it": "nonna (affettuoso)",
+      "examples": [
+        {
+          "en": "Grandma, look at this!",
+          "it": "Nonna, guarda questo!"
+        }
+      ]
+    },
+    {
+      "id": "en.people.grandpa",
+      "level": "A1",
+      "en": "grandpa",
+      "ipa": "/ˈgrænˌpɑ/",
+      "pos": "sostantivo",
+      "it": "nonno (affettuoso)",
+      "examples": [
+        {
+          "en": "Grandpa tells great stories.",
+          "it": "Il nonno racconta storie bellissime."
+        }
+      ]
+    },
+    {
+      "id": "en.people.name",
+      "level": "A1",
+      "en": "name",
+      "ipa": "/neɪm/",
+      "pos": "sostantivo",
+      "it": "nome",
+      "examples": [
+        {
+          "en": "What's your name?",
+          "it": "Come ti chiami?"
+        }
+      ]
+    },
+    {
+      "id": "en.people.age",
+      "level": "A1",
+      "en": "age",
+      "ipa": "/eɪdʒ/",
+      "pos": "sostantivo",
+      "it": "età",
+      "examples": [
+        {
+          "en": "We are the same age.",
+          "it": "Abbiamo la stessa età."
+        }
+      ]
+    },
+    {
+      "id": "en.people.young",
+      "level": "A1",
+      "en": "young",
+      "ipa": "/jʌŋ/",
+      "pos": "aggettivo",
+      "it": "giovane",
+      "examples": [
+        {
+          "en": "He's too young to drive.",
+          "it": "È troppo giovane per guidare."
+        }
+      ]
+    },
+    {
+      "id": "en.people.old",
+      "level": "A1",
+      "en": "old",
+      "ipa": "/oʊld/",
+      "pos": "aggettivo",
+      "it": "vecchio, anziano",
+      "examples": [
+        {
+          "en": "My dog is very old.",
+          "it": "Il mio cane è molto vecchio."
+        }
+      ]
+    },
+    {
+      "id": "en.people.tall",
+      "level": "A1",
+      "en": "tall",
+      "ipa": "/tɔl/",
+      "pos": "aggettivo",
+      "it": "alto (di statura)",
+      "examples": [
+        {
+          "en": "My brother is very tall.",
+          "it": "Mio fratello è molto alto."
+        }
+      ]
+    },
+    {
+      "id": "en.people.short",
+      "level": "A1",
+      "en": "short",
+      "ipa": "/ʃɔrt/",
+      "pos": "aggettivo",
+      "it": "basso; corto",
+      "examples": [
+        {
+          "en": "She is short and thin.",
+          "it": "È bassa e magra."
+        }
+      ]
+    },
+    {
+      "id": "en.people.beautiful",
+      "level": "A1",
+      "en": "beautiful",
+      "ipa": "/ˈbjutəfəl/",
+      "pos": "aggettivo",
+      "it": "bello",
+      "examples": [
+        {
+          "en": "She has beautiful eyes.",
+          "it": "Ha dei begli occhi."
+        }
+      ]
+    },
+    {
+      "id": "en.people.happy",
+      "level": "A1",
+      "en": "happy",
+      "ipa": "/ˈhæpi/",
+      "pos": "aggettivo",
+      "it": "felice",
+      "examples": [
+        {
+          "en": "The children are happy.",
+          "it": "I bambini sono felici."
+        }
+      ]
+    },
+    {
+      "id": "en.people.sad",
+      "level": "A1",
+      "en": "sad",
+      "ipa": "/sæd/",
+      "pos": "aggettivo",
+      "it": "triste",
+      "examples": [
+        {
+          "en": "Why are you sad?",
+          "it": "Perché sei triste?"
+        }
+      ]
+    },
+    {
+      "id": "en.people.nice",
+      "level": "A1",
+      "en": "nice",
+      "ipa": "/naɪs/",
+      "pos": "aggettivo",
+      "it": "simpatico, gentile",
+      "examples": [
+        {
+          "en": "Your friends are very nice.",
+          "it": "I tuoi amici sono molto simpatici."
+        }
+      ],
+      "notes": "«Simpatico» non è sympathetic."
+    },
+    {
+      "id": "en.people.kind",
+      "level": "A1",
+      "en": "kind",
+      "ipa": "/kaɪnd/",
+      "pos": "aggettivo",
+      "it": "gentile",
+      "examples": [
+        {
+          "en": "That's very kind of you.",
+          "it": "È molto gentile da parte tua."
+        }
+      ]
+    },
+    {
+      "id": "en.people.funny",
+      "level": "A1",
+      "en": "funny",
+      "ipa": "/ˈfʌni/",
+      "pos": "aggettivo",
+      "it": "divertente",
+      "examples": [
+        {
+          "en": "My uncle is really funny.",
+          "it": "Mio zio è davvero divertente."
+        }
+      ]
+    },
+    {
+      "id": "en.people.married",
+      "level": "A1",
+      "en": "married",
+      "ipa": "/ˈmærid/",
+      "pos": "aggettivo",
+      "it": "sposato",
+      "examples": [
+        {
+          "en": "Are you married?",
+          "it": "Sei sposato?"
+        }
+      ]
+    },
+    {
+      "id": "en.people.single",
+      "level": "A1",
+      "en": "single",
+      "ipa": "/ˈsɪŋgəl/",
+      "pos": "aggettivo",
+      "it": "single, celibe, nubile",
+      "examples": [
+        {
+          "en": "He's still single.",
+          "it": "È ancora single."
+        }
+      ]
+    },
+    {
+      "id": "en.people.live",
+      "level": "A1",
+      "en": "live",
+      "ipa": "/lɪv/",
+      "pos": "verbo",
+      "it": "vivere, abitare",
+      "examples": [
+        {
+          "en": "We live with our parents.",
+          "it": "Viviamo con i nostri genitori."
+        }
+      ]
+    },
+    {
+      "id": "en.people.love",
+      "level": "A1",
+      "en": "love",
+      "ipa": "/lʌv/",
+      "pos": "verbo",
+      "it": "amare",
+      "examples": [
+        {
+          "en": "I love my family.",
+          "it": "Voglio bene alla mia famiglia."
+        }
+      ]
+    },
+    {
+      "id": "en.people.relative",
+      "level": "A2",
+      "en": "relative",
+      "ipa": "/ˈrɛlətɪv/",
+      "pos": "sostantivo",
+      "it": "parente",
+      "examples": [
+        {
+          "en": "We have relatives in Canada.",
+          "it": "Abbiamo parenti in Canada."
+        }
+      ]
+    },
+    {
+      "id": "en.people.uncle",
+      "level": "A2",
+      "en": "uncle",
+      "ipa": "/ˈʌŋkəl/",
+      "pos": "sostantivo",
+      "it": "zio",
+      "examples": [
+        {
+          "en": "My uncle lives in Boston.",
+          "it": "Mio zio vive a Boston."
+        }
+      ]
+    },
+    {
+      "id": "en.people.aunt",
+      "level": "A2",
+      "en": "aunt",
+      "ipa": "/ænt/",
+      "pos": "sostantivo",
+      "it": "zia",
+      "examples": [
+        {
+          "en": "Aunt Rosa is visiting us.",
+          "it": "La zia Rosa viene a trovarci."
+        }
+      ],
+      "notes": "Si sente anche /ɑnt/."
+    },
+    {
+      "id": "en.people.cousin",
+      "level": "A2",
+      "en": "cousin",
+      "ipa": "/ˈkʌzən/",
+      "pos": "sostantivo",
+      "it": "cugino, cugina",
+      "examples": [
+        {
+          "en": "My cousin is a student.",
+          "it": "Mio cugino è studente."
+        }
+      ]
+    },
+    {
+      "id": "en.people.nephew",
+      "level": "A2",
+      "en": "nephew",
+      "ipa": "/ˈnɛfju/",
+      "pos": "sostantivo",
+      "it": "nipote (maschio, di zii)",
+      "examples": [
+        {
+          "en": "My nephew is two years old.",
+          "it": "Mio nipote ha due anni."
+        }
+      ]
+    },
+    {
+      "id": "en.people.niece",
+      "level": "A2",
+      "en": "niece",
+      "ipa": "/nis/",
+      "pos": "sostantivo",
+      "it": "nipote (femmina, di zii)",
+      "examples": [
+        {
+          "en": "I bought a gift for my niece.",
+          "it": "Ho comprato un regalo a mia nipote."
+        }
+      ]
+    },
+    {
+      "id": "en.people.grandson",
+      "level": "A2",
+      "en": "grandson",
+      "ipa": "/ˈgrændˌsʌn/",
+      "pos": "sostantivo",
+      "it": "nipote (maschio, di nonni)",
+      "examples": [
+        {
+          "en": "Her grandson visits every weekend.",
+          "it": "Il nipote va a trovarla ogni weekend."
+        }
+      ]
+    },
+    {
+      "id": "en.people.granddaughter",
+      "level": "A2",
+      "en": "granddaughter",
+      "ipa": "/ˈgrænˌdɔtər/",
+      "pos": "sostantivo",
+      "it": "nipote (femmina, di nonni)",
+      "examples": [
+        {
+          "en": "He adores his granddaughter.",
+          "it": "Adora sua nipote."
+        }
+      ]
+    },
+    {
+      "id": "en.people.grandparents",
+      "level": "A2",
+      "en": "grandparents",
+      "ipa": "/ˈgrændˌpɛrənts/",
+      "pos": "sostantivo",
+      "it": "nonni",
+      "examples": [
+        {
+          "en": "I spend summers with my grandparents.",
+          "it": "Passo le estati con i nonni."
+        }
+      ]
+    },
+    {
+      "id": "en.people.grandchildren",
+      "level": "A2",
+      "en": "grandchildren",
+      "ipa": "/ˈgrændˌtʃɪldrən/",
+      "pos": "sostantivo",
+      "it": "nipoti (di nonni)",
+      "examples": [
+        {
+          "en": "They have six grandchildren.",
+          "it": "Hanno sei nipoti."
+        }
+      ]
+    },
+    {
+      "id": "en.people.twin",
+      "level": "A2",
+      "en": "twin",
+      "ipa": "/twɪn/",
+      "pos": "sostantivo",
+      "it": "gemello",
+      "examples": [
+        {
+          "en": "Marco and Luca are twins.",
+          "it": "Marco e Luca sono gemelli."
+        }
+      ]
+    },
+    {
+      "id": "en.people.neighbor",
+      "level": "A2",
+      "en": "neighbor",
+      "ipa": "/ˈneɪbər/",
+      "pos": "sostantivo",
+      "it": "vicino di casa",
+      "examples": [
+        {
+          "en": "Our neighbors are very quiet.",
+          "it": "I nostri vicini sono molto tranquilli."
+        }
+      ],
+      "notes": "In britannico: neighbour."
+    },
+    {
+      "id": "en.people.guest",
+      "level": "A2",
+      "en": "guest",
+      "ipa": "/gɛst/",
+      "pos": "sostantivo",
+      "it": "ospite",
+      "examples": [
+        {
+          "en": "We have guests for dinner.",
+          "it": "Abbiamo ospiti a cena."
+        }
+      ]
+    },
+    {
+      "id": "en.people.adult",
+      "level": "A2",
+      "en": "adult",
+      "ipa": "/əˈdʌlt/",
+      "pos": "sostantivo",
+      "it": "adulto",
+      "examples": [
+        {
+          "en": "The ticket is for one adult.",
+          "it": "Il biglietto è per un adulto."
+        }
+      ]
+    },
+    {
+      "id": "en.people.teenager",
+      "level": "A2",
+      "en": "teenager",
+      "ipa": "/ˈtinˌeɪdʒər/",
+      "pos": "sostantivo",
+      "it": "adolescente",
+      "examples": [
+        {
+          "en": "Teenagers sleep a lot.",
+          "it": "Gli adolescenti dormono molto."
+        }
+      ]
+    },
+    {
+      "id": "en.people.boyfriend",
+      "level": "A2",
+      "en": "boyfriend",
+      "ipa": "/ˈbɔɪˌfrɛnd/",
+      "pos": "sostantivo",
+      "it": "ragazzo, fidanzato",
+      "examples": [
+        {
+          "en": "Her boyfriend is from Spain.",
+          "it": "Il suo ragazzo è spagnolo."
+        }
+      ]
+    },
+    {
+      "id": "en.people.girlfriend",
+      "level": "A2",
+      "en": "girlfriend",
+      "ipa": "/ˈgɜrlˌfrɛnd/",
+      "pos": "sostantivo",
+      "it": "ragazza, fidanzata",
+      "examples": [
+        {
+          "en": "He lives with his girlfriend.",
+          "it": "Vive con la sua ragazza."
+        }
+      ]
+    },
+    {
+      "id": "en.people.partner",
+      "level": "A2",
+      "en": "partner",
+      "ipa": "/ˈpɑrtnər/",
+      "pos": "sostantivo",
+      "it": "compagno, compagna",
+      "examples": [
+        {
+          "en": "Bring your partner to the party.",
+          "it": "Porta il tuo compagno alla festa."
+        }
+      ]
+    },
+    {
+      "id": "en.people.couple",
+      "level": "A2",
+      "en": "couple",
+      "ipa": "/ˈkʌpəl/",
+      "pos": "sostantivo",
+      "it": "coppia",
+      "examples": [
+        {
+          "en": "They are a lovely couple.",
+          "it": "Sono una bella coppia."
+        }
+      ]
+    },
+    {
+      "id": "en.people.wedding",
+      "level": "A2",
+      "en": "wedding",
+      "ipa": "/ˈwɛdɪŋ/",
+      "pos": "sostantivo",
+      "it": "matrimonio (cerimonia)",
+      "examples": [
+        {
+          "en": "The wedding is in June.",
+          "it": "Il matrimonio è a giugno."
+        }
+      ]
+    },
+    {
+      "id": "en.people.birthday",
+      "level": "A2",
+      "en": "birthday",
+      "ipa": "/ˈbɜrθˌdeɪ/",
+      "pos": "sostantivo",
+      "it": "compleanno",
+      "examples": [
+        {
+          "en": "Happy birthday!",
+          "it": "Buon compleanno!"
+        }
+      ]
+    },
+    {
+      "id": "en.people.birth",
+      "level": "A2",
+      "en": "birth",
+      "ipa": "/bɜrθ/",
+      "pos": "sostantivo",
+      "it": "nascita",
+      "examples": [
+        {
+          "en": "What's your date of birth?",
+          "it": "Qual è la tua data di nascita?"
+        }
+      ]
+    },
+    {
+      "id": "en.people.address",
+      "level": "A2",
+      "en": "address",
+      "ipa": "/ˈædrɛs/",
+      "pos": "sostantivo",
+      "it": "indirizzo",
+      "examples": [
+        {
+          "en": "What's your address?",
+          "it": "Qual è il tuo indirizzo?"
+        }
+      ]
+    },
+    {
+      "id": "en.people.last-name",
+      "level": "A2",
+      "en": "last name",
+      "ipa": "/ˈlæst neɪm/",
+      "pos": "sostantivo",
+      "it": "cognome",
+      "examples": [
+        {
+          "en": "Please spell your last name.",
+          "it": "Mi dica il cognome lettera per lettera."
+        }
+      ],
+      "notes": "In britannico: surname."
+    },
+    {
+      "id": "en.people.first-name",
+      "level": "A2",
+      "en": "first name",
+      "ipa": "/ˈfɜrst neɪm/",
+      "pos": "sostantivo",
+      "it": "nome di battesimo",
+      "examples": [
+        {
+          "en": "My first name is Anna.",
+          "it": "Il mio nome è Anna."
+        }
+      ]
+    },
+    {
+      "id": "en.people.nickname",
+      "level": "A2",
+      "en": "nickname",
+      "ipa": "/ˈnɪkˌneɪm/",
+      "pos": "sostantivo",
+      "it": "soprannome",
+      "examples": [
+        {
+          "en": "Everyone uses his nickname.",
+          "it": "Tutti usano il suo soprannome."
+        }
+      ]
+    },
+    {
+      "id": "en.people.hair",
+      "level": "A2",
+      "en": "hair",
+      "ipa": "/hɛr/",
+      "pos": "sostantivo",
+      "it": "capelli",
+      "examples": [
+        {
+          "en": "She has long hair.",
+          "it": "Ha i capelli lunghi."
+        }
+      ],
+      "notes": "Non numerabile."
+    },
+    {
+      "id": "en.people.beard",
+      "level": "A2",
+      "en": "beard",
+      "ipa": "/bɪrd/",
+      "pos": "sostantivo",
+      "it": "barba",
+      "examples": [
+        {
+          "en": "He's growing a beard.",
+          "it": "Si sta facendo crescere la barba."
+        }
+      ]
+    },
+    {
+      "id": "en.people.mustache",
+      "level": "A2",
+      "en": "mustache",
+      "ipa": "/ˈmʌˌstæʃ/",
+      "pos": "sostantivo",
+      "it": "baffi",
+      "examples": [
+        {
+          "en": "My dad has a mustache.",
+          "it": "Mio padre ha i baffi."
+        }
+      ],
+      "notes": "Singolare in inglese."
+    },
+    {
+      "id": "en.people.glasses",
+      "level": "A2",
+      "en": "glasses",
+      "ipa": "/ˈglæsɪz/",
+      "pos": "sostantivo",
+      "it": "occhiali",
+      "examples": [
+        {
+          "en": "He wears glasses.",
+          "it": "Porta gli occhiali."
+        }
+      ]
+    },
+    {
+      "id": "en.people.blond",
+      "level": "A2",
+      "en": "blond",
+      "ipa": "/blɑnd/",
+      "pos": "aggettivo",
+      "it": "biondo",
+      "examples": [
+        {
+          "en": "The baby has blond hair.",
+          "it": "Il bimbo ha i capelli biondi."
+        }
+      ]
+    },
+    {
+      "id": "en.people.curly",
+      "level": "A2",
+      "en": "curly",
+      "ipa": "/ˈkɜrli/",
+      "pos": "aggettivo",
+      "it": "riccio",
+      "examples": [
+        {
+          "en": "I have curly hair.",
+          "it": "Ho i capelli ricci."
+        }
+      ]
+    },
+    {
+      "id": "en.people.straight",
+      "level": "A2",
+      "en": "straight",
+      "ipa": "/streɪt/",
+      "pos": "aggettivo",
+      "it": "liscio",
+      "examples": [
+        {
+          "en": "Her hair is long and straight.",
+          "it": "I suoi capelli sono lunghi e lisci."
+        }
+      ]
+    },
+    {
+      "id": "en.people.bald",
+      "level": "A2",
+      "en": "bald",
+      "ipa": "/bɔld/",
+      "pos": "aggettivo",
+      "it": "calvo",
+      "examples": [
+        {
+          "en": "My uncle is going bald.",
+          "it": "Mio zio sta diventando calvo."
+        }
+      ]
+    },
+    {
+      "id": "en.people.slim",
+      "level": "A2",
+      "en": "slim",
+      "ipa": "/slɪm/",
+      "pos": "aggettivo",
+      "it": "snello",
+      "examples": [
+        {
+          "en": "She is tall and slim.",
+          "it": "È alta e snella."
+        }
+      ]
+    },
+    {
+      "id": "en.people.pretty",
+      "level": "A2",
+      "en": "pretty",
+      "ipa": "/ˈprɪti/",
+      "pos": "aggettivo",
+      "it": "carino, grazioso",
+      "examples": [
+        {
+          "en": "What a pretty dress.",
+          "it": "Che vestito carino."
+        }
+      ]
+    },
+    {
+      "id": "en.people.handsome",
+      "level": "A2",
+      "en": "handsome",
+      "ipa": "/ˈhænsəm/",
+      "pos": "aggettivo",
+      "it": "bello (uomo)",
+      "examples": [
+        {
+          "en": "Her father is very handsome.",
+          "it": "Suo padre è molto bello."
+        }
+      ]
+    },
+    {
+      "id": "en.people.shy",
+      "level": "A2",
+      "en": "shy",
+      "ipa": "/ʃaɪ/",
+      "pos": "aggettivo",
+      "it": "timido",
+      "examples": [
+        {
+          "en": "He was shy as a child.",
+          "it": "Da bambino era timido."
+        }
+      ]
+    },
+    {
+      "id": "en.people.friendly",
+      "level": "A2",
+      "en": "friendly",
+      "ipa": "/ˈfrɛndli/",
+      "pos": "aggettivo",
+      "it": "cordiale",
+      "examples": [
+        {
+          "en": "The people here are friendly.",
+          "it": "Qui la gente è cordiale."
+        }
+      ]
+    },
+    {
+      "id": "en.people.quiet",
+      "level": "A2",
+      "en": "quiet",
+      "ipa": "/ˈkwaɪət/",
+      "pos": "aggettivo",
+      "it": "tranquillo, silenzioso",
+      "examples": [
+        {
+          "en": "She's a quiet girl.",
+          "it": "È una ragazza tranquilla."
+        }
+      ]
+    },
+    {
+      "id": "en.people.smart",
+      "level": "A2",
+      "en": "smart",
+      "ipa": "/smɑrt/",
+      "pos": "aggettivo",
+      "it": "intelligente, sveglio",
+      "examples": [
+        {
+          "en": "Your daughter is very smart.",
+          "it": "Tua figlia è molto sveglia."
+        }
+      ],
+      "notes": "In britannico anche «elegante»."
+    },
+    {
+      "id": "en.people.lazy",
+      "level": "A2",
+      "en": "lazy",
+      "ipa": "/ˈleɪzi/",
+      "pos": "aggettivo",
+      "it": "pigro",
+      "examples": [
+        {
+          "en": "My cat is very lazy.",
+          "it": "Il mio gatto è molto pigro."
+        }
+      ]
+    },
+    {
+      "id": "en.people.polite",
+      "level": "A2",
+      "en": "polite",
+      "ipa": "/pəˈlaɪt/",
+      "pos": "aggettivo",
+      "it": "educato, cortese",
+      "examples": [
+        {
+          "en": "Always be polite to guests.",
+          "it": "Sii sempre cortese con gli ospiti."
+        }
+      ]
+    },
+    {
+      "id": "en.people.rude",
+      "level": "A2",
+      "en": "rude",
+      "ipa": "/rud/",
+      "pos": "aggettivo",
+      "it": "maleducato",
+      "examples": [
+        {
+          "en": "It's rude to interrupt.",
+          "it": "È maleducato interrompere."
+        }
+      ]
+    },
+    {
+      "id": "en.people.busy",
+      "level": "A2",
+      "en": "busy",
+      "ipa": "/ˈbɪzi/",
+      "pos": "aggettivo",
+      "it": "occupato, impegnato",
+      "examples": [
+        {
+          "en": "My parents are always busy.",
+          "it": "I miei sono sempre impegnati."
+        }
+      ]
+    },
+    {
+      "id": "en.people.alone",
+      "level": "A2",
+      "en": "alone",
+      "ipa": "/əˈloʊn/",
+      "pos": "aggettivo",
+      "it": "da solo",
+      "examples": [
+        {
+          "en": "He lives alone.",
+          "it": "Vive da solo."
+        }
+      ]
+    },
+    {
+      "id": "en.people.born",
+      "level": "A2",
+      "en": "born",
+      "ipa": "/bɔrn/",
+      "pos": "aggettivo",
+      "it": "nato",
+      "examples": [
+        {
+          "en": "I was born in 2000.",
+          "it": "Sono nato nel 2000."
+        }
+      ],
+      "notes": "Si usa con to be: I was born."
+    },
+    {
+      "id": "en.people.marry",
+      "level": "A2",
+      "en": "marry",
+      "ipa": "/ˈmæri/",
+      "pos": "verbo",
+      "it": "sposare",
+      "examples": [
+        {
+          "en": "Will you marry me?",
+          "it": "Mi vuoi sposare?"
+        }
+      ],
+      "notes": "Senza «with»."
+    },
+    {
+      "id": "en.people.visit",
+      "level": "A2",
+      "en": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "pos": "verbo",
+      "it": "andare a trovare",
+      "examples": [
+        {
+          "en": "We visit grandma on Sundays.",
+          "it": "La domenica andiamo a trovare la nonna."
+        }
+      ]
+    },
+    {
+      "id": "en.people.meet",
+      "level": "A2",
+      "en": "meet",
+      "ipa": "/mit/",
+      "pos": "verbo",
+      "it": "conoscere; incontrare",
+      "examples": [
+        {
+          "en": "Nice to meet you.",
+          "it": "Piacere di conoscerti."
+        }
+      ]
+    },
+    {
+      "id": "en.people.introduce",
+      "level": "A2",
+      "en": "introduce",
+      "ipa": "/ˌɪntrəˈdus/",
+      "pos": "verbo",
+      "it": "presentare",
+      "examples": [
+        {
+          "en": "Let me introduce my sister.",
+          "it": "Ti presento mia sorella."
+        }
+      ]
+    },
+    {
+      "id": "en.people.grow-up",
+      "level": "A2",
+      "en": "grow up",
+      "ipa": "/ˌgroʊ ˈʌp/",
+      "pos": "verbo",
+      "it": "crescere",
+      "examples": [
+        {
+          "en": "I grew up in a small town.",
+          "it": "Sono cresciuto in un paesino."
+        }
+      ]
+    },
+    {
+      "id": "en.people.sibling",
+      "level": "B1",
+      "en": "sibling",
+      "ipa": "/ˈsɪblɪŋ/",
+      "pos": "sostantivo",
+      "it": "fratello o sorella",
+      "examples": [
+        {
+          "en": "Do you have any siblings?",
+          "it": "Hai fratelli o sorelle?"
+        }
+      ]
+    },
+    {
+      "id": "en.people.only-child",
+      "level": "B1",
+      "en": "only child",
+      "ipa": "/ˌoʊnli ˈtʃaɪld/",
+      "pos": "sostantivo",
+      "it": "figlio unico",
+      "examples": [
+        {
+          "en": "I'm an only child.",
+          "it": "Sono figlio unico."
+        }
+      ]
+    },
+    {
+      "id": "en.people.stepmother",
+      "level": "B1",
+      "en": "stepmother",
+      "ipa": "/ˈstɛpˌmʌðər/",
+      "pos": "sostantivo",
+      "it": "matrigna (seconda moglie del padre)",
+      "examples": [
+        {
+          "en": "I get along with my stepmother.",
+          "it": "Vado d'accordo con la moglie di mio padre."
+        }
+      ]
+    },
+    {
+      "id": "en.people.stepfather",
+      "level": "B1",
+      "en": "stepfather",
+      "ipa": "/ˈstɛpˌfɑðər/",
+      "pos": "sostantivo",
+      "it": "patrigno",
+      "examples": [
+        {
+          "en": "His stepfather is very kind.",
+          "it": "Il suo patrigno è molto gentile."
+        }
+      ]
+    },
+    {
+      "id": "en.people.half-brother",
+      "level": "B1",
+      "en": "half-brother",
+      "ipa": "/ˈhæf ˌbrʌðər/",
+      "pos": "sostantivo",
+      "it": "fratellastro (un genitore in comune)",
+      "examples": [
+        {
+          "en": "My half-brother is ten.",
+          "it": "Il mio fratellastro ha dieci anni."
+        }
+      ]
+    },
+    {
+      "id": "en.people.in-laws",
+      "level": "B1",
+      "en": "in-laws",
+      "ipa": "/ˈɪn lɔz/",
+      "pos": "sostantivo",
+      "it": "suoceri, parenti acquisiti",
+      "examples": [
+        {
+          "en": "We're having lunch with my in-laws.",
+          "it": "Pranziamo con i suoceri."
+        }
+      ]
+    },
+    {
+      "id": "en.people.mother-in-law",
+      "level": "B1",
+      "en": "mother-in-law",
+      "ipa": "/ˈmʌðər ɪn ˌlɔ/",
+      "pos": "sostantivo",
+      "it": "suocera",
+      "examples": [
+        {
+          "en": "My mother-in-law cooks well.",
+          "it": "Mia suocera cucina bene."
+        }
+      ]
+    },
+    {
+      "id": "en.people.brother-in-law",
+      "level": "B1",
+      "en": "brother-in-law",
+      "ipa": "/ˈbrʌðər ɪn ˌlɔ/",
+      "pos": "sostantivo",
+      "it": "cognato",
+      "examples": [
+        {
+          "en": "My brother-in-law is a lawyer.",
+          "it": "Mio cognato è avvocato."
+        }
+      ]
+    },
+    {
+      "id": "en.people.sister-in-law",
+      "level": "B1",
+      "en": "sister-in-law",
+      "ipa": "/ˈsɪstər ɪn ˌlɔ/",
+      "pos": "sostantivo",
+      "it": "cognata",
+      "examples": [
+        {
+          "en": "I like my sister-in-law.",
+          "it": "Mia cognata mi piace."
+        }
+      ]
+    },
+    {
+      "id": "en.people.fianc",
+      "level": "B1",
+      "en": "fiancé",
+      "ipa": "/ˌfiɑnˈseɪ/",
+      "pos": "sostantivo",
+      "it": "fidanzato ufficiale",
+      "examples": [
+        {
+          "en": "Her fiancé is an engineer.",
+          "it": "Il suo fidanzato è ingegnere."
+        }
+      ],
+      "notes": "Femminile: fiancée, stessa pronuncia."
+    },
+    {
+      "id": "en.people.widow",
+      "level": "B1",
+      "en": "widow",
+      "ipa": "/ˈwɪdoʊ/",
+      "pos": "sostantivo",
+      "it": "vedova",
+      "examples": [
+        {
+          "en": "She has been a widow for years.",
+          "it": "È vedova da anni."
+        }
+      ],
+      "notes": "Maschile: widower."
+    },
+    {
+      "id": "en.people.ancestor",
+      "level": "B1",
+      "en": "ancestor",
+      "ipa": "/ˈænˌsɛstər/",
+      "pos": "sostantivo",
+      "it": "antenato",
+      "examples": [
+        {
+          "en": "My ancestors came from Greece.",
+          "it": "I miei antenati venivano dalla Grecia."
+        }
+      ]
+    },
+    {
+      "id": "en.people.generation",
+      "level": "B1",
+      "en": "generation",
+      "ipa": "/ˌdʒɛnəˈreɪʃən/",
+      "pos": "sostantivo",
+      "it": "generazione",
+      "examples": [
+        {
+          "en": "Three generations live here.",
+          "it": "Qui vivono tre generazioni."
+        }
+      ]
+    },
+    {
+      "id": "en.people.household",
+      "level": "B1",
+      "en": "household",
+      "ipa": "/ˈhaʊsˌhoʊld/",
+      "pos": "sostantivo",
+      "it": "nucleo familiare",
+      "examples": [
+        {
+          "en": "The average household is small.",
+          "it": "Il nucleo familiare medio è piccolo."
+        }
+      ]
+    },
+    {
+      "id": "en.people.childhood",
+      "level": "B1",
+      "en": "childhood",
+      "ipa": "/ˈtʃaɪldˌhʊd/",
+      "pos": "sostantivo",
+      "it": "infanzia",
+      "examples": [
+        {
+          "en": "I had a happy childhood.",
+          "it": "Ho avuto un'infanzia felice."
+        }
+      ]
+    },
+    {
+      "id": "en.people.upbringing",
+      "level": "B1",
+      "en": "upbringing",
+      "ipa": "/ˈʌpˌbrɪŋɪŋ/",
+      "pos": "sostantivo",
+      "it": "educazione ricevuta",
+      "examples": [
+        {
+          "en": "She had a strict upbringing.",
+          "it": "Ha avuto un'educazione severa."
+        }
+      ],
+      "notes": "«Education» è l'istruzione."
+    },
+    {
+      "id": "en.people.relationship",
+      "level": "B1",
+      "en": "relationship",
+      "ipa": "/rɪˈleɪʃənˌʃɪp/",
+      "pos": "sostantivo",
+      "it": "relazione, rapporto",
+      "examples": [
+        {
+          "en": "We have a close relationship.",
+          "it": "Abbiamo un rapporto stretto."
+        }
+      ]
+    },
+    {
+      "id": "en.people.friendship",
+      "level": "B1",
+      "en": "friendship",
+      "ipa": "/ˈfrɛndʃɪp/",
+      "pos": "sostantivo",
+      "it": "amicizia",
+      "examples": [
+        {
+          "en": "Our friendship began at school.",
+          "it": "La nostra amicizia è nata a scuola."
+        }
+      ]
+    },
+    {
+      "id": "en.people.marriage",
+      "level": "B1",
+      "en": "marriage",
+      "ipa": "/ˈmærɪdʒ/",
+      "pos": "sostantivo",
+      "it": "matrimonio (vita coniugale)",
+      "examples": [
+        {
+          "en": "Their marriage lasted forty years.",
+          "it": "Il loro matrimonio è durato quarant'anni."
+        }
+      ]
+    },
+    {
+      "id": "en.people.divorce",
+      "level": "B1",
+      "en": "divorce",
+      "ipa": "/dɪˈvɔrs/",
+      "pos": "sostantivo",
+      "it": "divorzio",
+      "examples": [
+        {
+          "en": "The divorce was difficult.",
+          "it": "Il divorzio è stato difficile."
+        }
+      ]
+    },
+    {
+      "id": "en.people.stranger",
+      "level": "B1",
+      "en": "stranger",
+      "ipa": "/ˈstreɪndʒər/",
+      "pos": "sostantivo",
+      "it": "sconosciuto",
+      "examples": [
+        {
+          "en": "Don't talk to strangers.",
+          "it": "Non parlare con gli sconosciuti."
+        }
+      ],
+      "notes": "«Straniero» è foreigner."
+    },
+    {
+      "id": "en.people.acquaintance",
+      "level": "B1",
+      "en": "acquaintance",
+      "ipa": "/əˈkweɪntəns/",
+      "pos": "sostantivo",
+      "it": "conoscente",
+      "examples": [
+        {
+          "en": "He's just an acquaintance.",
+          "it": "È solo un conoscente."
+        }
+      ]
+    },
+    {
+      "id": "en.people.personality",
+      "level": "B1",
+      "en": "personality",
+      "ipa": "/ˌpɜrsəˈnæləti/",
+      "pos": "sostantivo",
+      "it": "personalità, carattere",
+      "examples": [
+        {
+          "en": "She has a strong personality.",
+          "it": "Ha un carattere forte."
+        }
+      ],
+      "notes": "Per il temperamento di una persona si usa spesso «personality»; «character» indica soprattutto le qualità morali (a man of good character)."
+    },
+    {
+      "id": "en.people.appearance",
+      "level": "B1",
+      "en": "appearance",
+      "ipa": "/əˈpɪrəns/",
+      "pos": "sostantivo",
+      "it": "aspetto",
+      "examples": [
+        {
+          "en": "Don't judge people by their appearance.",
+          "it": "Non giudicare le persone dall'aspetto."
+        }
+      ]
+    },
+    {
+      "id": "en.people.generous",
+      "level": "B1",
+      "en": "generous",
+      "ipa": "/ˈdʒɛnərəs/",
+      "pos": "aggettivo",
+      "it": "generoso",
+      "examples": [
+        {
+          "en": "My uncle is very generous.",
+          "it": "Mio zio è molto generoso."
+        }
+      ]
+    },
+    {
+      "id": "en.people.selfish",
+      "level": "B1",
+      "en": "selfish",
+      "ipa": "/ˈsɛlfɪʃ/",
+      "pos": "aggettivo",
+      "it": "egoista",
+      "examples": [
+        {
+          "en": "Don't be so selfish.",
+          "it": "Non essere così egoista."
+        }
+      ]
+    },
+    {
+      "id": "en.people.honest",
+      "level": "B1",
+      "en": "honest",
+      "ipa": "/ˈɑnɪst/",
+      "pos": "aggettivo",
+      "it": "onesto, sincero",
+      "examples": [
+        {
+          "en": "Be honest with me.",
+          "it": "Sii sincero con me."
+        }
+      ],
+      "notes": "La h è muta."
+    },
+    {
+      "id": "en.people.reliable",
+      "level": "B1",
+      "en": "reliable",
+      "ipa": "/rɪˈlaɪəbəl/",
+      "pos": "aggettivo",
+      "it": "affidabile",
+      "examples": [
+        {
+          "en": "He's a reliable friend.",
+          "it": "È un amico affidabile."
+        }
+      ]
+    },
+    {
+      "id": "en.people.stubborn",
+      "level": "B1",
+      "en": "stubborn",
+      "ipa": "/ˈstʌbərn/",
+      "pos": "aggettivo",
+      "it": "testardo",
+      "examples": [
+        {
+          "en": "My father is very stubborn.",
+          "it": "Mio padre è molto testardo."
+        }
+      ]
+    },
+    {
+      "id": "en.people.cheerful",
+      "level": "B1",
+      "en": "cheerful",
+      "ipa": "/ˈtʃɪrfəl/",
+      "pos": "aggettivo",
+      "it": "allegro",
+      "examples": [
+        {
+          "en": "She's always cheerful.",
+          "it": "È sempre allegra."
+        }
+      ]
+    },
+    {
+      "id": "en.people.moody",
+      "level": "B1",
+      "en": "moody",
+      "ipa": "/ˈmudi/",
+      "pos": "aggettivo",
+      "it": "lunatico",
+      "examples": [
+        {
+          "en": "Teenagers can be moody.",
+          "it": "Gli adolescenti possono essere lunatici."
+        }
+      ]
+    },
+    {
+      "id": "en.people.sensible",
+      "level": "B1",
+      "en": "sensible",
+      "ipa": "/ˈsɛnsəbəl/",
+      "pos": "aggettivo",
+      "it": "assennato",
+      "examples": [
+        {
+          "en": "That was a sensible decision.",
+          "it": "È stata una decisione assennata."
+        }
+      ],
+      "notes": "«Sensibile» si dice sensitive."
+    },
+    {
+      "id": "en.people.sensitive",
+      "level": "B1",
+      "en": "sensitive",
+      "ipa": "/ˈsɛnsətɪv/",
+      "pos": "aggettivo",
+      "it": "sensibile",
+      "examples": [
+        {
+          "en": "He's a sensitive child.",
+          "it": "È un bambino sensibile."
+        }
+      ]
+    },
+    {
+      "id": "en.people.outgoing",
+      "level": "B1",
+      "en": "outgoing",
+      "ipa": "/ˈaʊtˌgoʊɪŋ/",
+      "pos": "aggettivo",
+      "it": "estroverso",
+      "examples": [
+        {
+          "en": "Her sister is very outgoing.",
+          "it": "Sua sorella è molto estroversa."
+        }
+      ]
+    },
+    {
+      "id": "en.people.mature",
+      "level": "B1",
+      "en": "mature",
+      "ipa": "/məˈtʊr/",
+      "pos": "aggettivo",
+      "it": "maturo",
+      "examples": [
+        {
+          "en": "He's mature for his age.",
+          "it": "È maturo per la sua età."
+        }
+      ]
+    },
+    {
+      "id": "en.people.strict",
+      "level": "B1",
+      "en": "strict",
+      "ipa": "/strɪkt/",
+      "pos": "aggettivo",
+      "it": "severo",
+      "examples": [
+        {
+          "en": "My parents were strict.",
+          "it": "I miei genitori erano severi."
+        }
+      ]
+    },
+    {
+      "id": "en.people.elderly",
+      "level": "B1",
+      "en": "elderly",
+      "ipa": "/ˈɛldərli/",
+      "pos": "aggettivo",
+      "it": "anziano",
+      "examples": [
+        {
+          "en": "She helps elderly people.",
+          "it": "Aiuta le persone anziane."
+        }
+      ],
+      "notes": "Più cortese di old."
+    },
+    {
+      "id": "en.people.raise",
+      "level": "B1",
+      "en": "raise",
+      "ipa": "/reɪz/",
+      "pos": "verbo",
+      "it": "crescere, allevare",
+      "examples": [
+        {
+          "en": "They raised three children.",
+          "it": "Hanno cresciuto tre figli."
+        }
+      ]
+    },
+    {
+      "id": "en.people.look-after",
+      "level": "B1",
+      "en": "look after",
+      "ipa": "/ˌlʊk ˈæftər/",
+      "pos": "verbo",
+      "it": "prendersi cura di",
+      "examples": [
+        {
+          "en": "Who looks after the kids?",
+          "it": "Chi bada ai bambini?"
+        }
+      ]
+    },
+    {
+      "id": "en.people.take-after",
+      "level": "B1",
+      "en": "take after",
+      "ipa": "/ˌteɪk ˈæftər/",
+      "pos": "verbo",
+      "it": "assomigliare a (un parente)",
+      "examples": [
+        {
+          "en": "I take after my mother.",
+          "it": "Ho preso da mia madre."
+        }
+      ]
+    },
+    {
+      "id": "en.people.get-along",
+      "level": "B1",
+      "en": "get along",
+      "ipa": "/ˌgɛt əˈlɔŋ/",
+      "pos": "verbo",
+      "it": "andare d'accordo",
+      "examples": [
+        {
+          "en": "I get along with my brother.",
+          "it": "Vado d'accordo con mio fratello."
+        }
+      ],
+      "notes": "In britannico anche get on."
+    },
+    {
+      "id": "en.people.fall-in-love",
+      "level": "B1",
+      "en": "fall in love",
+      "ipa": "/ˌfɔl ɪn ˈlʌv/",
+      "pos": "verbo",
+      "it": "innamorarsi",
+      "examples": [
+        {
+          "en": "They fell in love in Paris.",
+          "it": "Si sono innamorati a Parigi."
+        }
+      ]
+    },
+    {
+      "id": "en.people.break-up",
+      "level": "B1",
+      "en": "break up",
+      "ipa": "/ˌbreɪk ˈʌp/",
+      "pos": "verbo",
+      "it": "lasciarsi",
+      "examples": [
+        {
+          "en": "They broke up last month.",
+          "it": "Si sono lasciati il mese scorso."
+        }
+      ]
+    },
+    {
+      "id": "en.people.get-married",
+      "level": "B1",
+      "en": "get married",
+      "ipa": "/ˌgɛt ˈmærid/",
+      "pos": "verbo",
+      "it": "sposarsi",
+      "examples": [
+        {
+          "en": "We got married in May.",
+          "it": "Ci siamo sposati a maggio."
+        }
+      ]
+    },
+    {
+      "id": "en.people.argue",
+      "level": "B1",
+      "en": "argue",
+      "ipa": "/ˈɑrgju/",
+      "pos": "verbo",
+      "it": "litigare, discutere",
+      "examples": [
+        {
+          "en": "My parents never argue.",
+          "it": "I miei genitori non litigano mai."
+        }
+      ],
+      "notes": "Significa anche «sostenere con argomenti»: Some argue that it is too late."
+    },
+    {
+      "id": "en.people.trust",
+      "level": "B1",
+      "en": "trust",
+      "ipa": "/trʌst/",
+      "pos": "verbo",
+      "it": "fidarsi di",
+      "examples": [
+        {
+          "en": "I trust my best friend.",
+          "it": "Mi fido del mio migliore amico."
+        }
+      ],
+      "notes": "Senza «of»."
+    }
+  ]
+}

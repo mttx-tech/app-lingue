@@ -1,0 +1,189 @@
+{
+  "id": "en.a2.was-were",
+  "level": "A2",
+  "title": "Il passato di to be: was e were",
+  "rule": "Il passato di *to be* ha due forme: *was* con *I*, *he*, *she*, *it* e *were* con *you*, *we*, *they*. Corrisponde a «ero, era» ma anche a «sono stato, è stato»: *I was in Rome last week* («sono stato a Roma la settimana scorsa»).\n\nNegativa: *wasn't*, *weren't*. Domanda: *Was she at home?* *Were you tired?* Risposte brevi: *Yes, I was.* *No, they weren't.*\n\nEspressioni utili: *I was born in 1995* («sono nato nel 1995»); *there was* e *there were* («c'era, c'erano»).",
+  "table": {
+    "headers": [
+      "Soggetto",
+      "Affermativa",
+      "Negativa",
+      "Domanda"
+    ],
+    "rows": [
+      [
+        "I / he / she / it",
+        "was",
+        "wasn't",
+        "Was he?"
+      ],
+      [
+        "you / we / they",
+        "were",
+        "weren't",
+        "Were you?"
+      ],
+      [
+        "there + singolare",
+        "there was",
+        "there wasn't",
+        "Was there?"
+      ],
+      [
+        "there + plurale",
+        "there were",
+        "there weren't",
+        "Were there?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I was very tired yesterday.",
+      "it": "Ieri ero molto stanco."
+    },
+    {
+      "en": "Where were you last night?",
+      "it": "Dov'eri ieri sera?"
+    },
+    {
+      "en": "There were a lot of people at the concert.",
+      "it": "Al concerto c'era tantissima gente."
+    },
+    {
+      "en": "My grandparents were born in Sicily.",
+      "it": "I miei nonni sono nati in Sicilia."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "We was at home.",
+      "right": "We were at home.",
+      "why": "Con we, you, they si usa were."
+    },
+    {
+      "wrong": "I am born in 1990.",
+      "right": "I was born in 1990.",
+      "why": "La nascita è un fatto passato: was/were born."
+    },
+    {
+      "wrong": "Was you at the party?",
+      "right": "Were you at the party?",
+      "why": "You vuole sempre were, anche quando è singolare."
+    },
+    {
+      "wrong": "There was many cars.",
+      "right": "There were many cars.",
+      "why": "Con un plurale serve there were."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a2.was-were.ex01",
+      "type": "fill",
+      "prompt": "The movie ___ really good.",
+      "answers": [
+        "was"
+      ]
+    },
+    {
+      "id": "en.a2.was-were.ex02",
+      "type": "fill",
+      "prompt": "My parents ___ at home yesterday.",
+      "answers": [
+        "were"
+      ]
+    },
+    {
+      "id": "en.a2.was-were.ex03",
+      "type": "fill",
+      "prompt": "I ___ (not) at work on Monday.",
+      "answers": [
+        "wasn't"
+      ]
+    },
+    {
+      "id": "en.a2.was-were.ex04",
+      "type": "choice",
+      "prompt": "___ there a lot of traffic this morning?",
+      "options": [
+        "Was",
+        "Were",
+        "Did"
+      ],
+      "answer": "Was"
+    },
+    {
+      "id": "en.a2.was-were.ex05",
+      "type": "choice",
+      "prompt": "Where ___ you born?",
+      "options": [
+        "were",
+        "was",
+        "did"
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "en.a2.was-were.ex06",
+      "type": "transform",
+      "prompt": "Fai la domanda: The exam was difficult.",
+      "answers": [
+        "Was the exam difficult?"
+      ]
+    },
+    {
+      "id": "en.a2.was-were.ex07",
+      "type": "transform",
+      "prompt": "Volgi al passato: They are in Paris.",
+      "answers": [
+        "They were in Paris."
+      ]
+    },
+    {
+      "id": "en.a2.was-were.ex08",
+      "type": "fix",
+      "prompt": "She were very happy.",
+      "answers": [
+        "She was very happy."
+      ]
+    },
+    {
+      "id": "en.a2.was-were.ex09",
+      "type": "fix",
+      "prompt": "There was three people in the room.",
+      "answers": [
+        "There were three people in the room."
+      ]
+    },
+    {
+      "id": "en.a2.was-were.ex10",
+      "type": "order",
+      "prompt": "Dove eri ieri?",
+      "answers": [
+        "Where were you yesterday?"
+      ]
+    },
+    {
+      "id": "en.a2.was-were.ex11",
+      "type": "translate",
+      "prompt": "Sono nato a Napoli.",
+      "answers": [
+        "I was born in Naples."
+      ]
+    },
+    {
+      "id": "en.a2.was-were.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico ti chiede com'era la festa di sabato. Era fantastica.",
+      "options": [
+        "It was great!",
+        "It were great!",
+        "It is great!",
+        "It be great!"
+      ],
+      "answer": "It was great!"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "en.a2.past-simple",
+  "level": "A2",
+  "title": "Past simple",
+  "rule": "Il *past simple* si usa per azioni concluse in un momento passato definito (*yesterday*, *last week*, *in 2020*, *two days ago*). In italiano spesso corrisponde al passato prossimo: «Ieri ho visto Marco» si dice *I saw Marco yesterday.*\n\nI verbi regolari aggiungono *-ed*: *work* → *worked*, *live* → *lived*, *study* → *studied*, *stop* → *stopped*. La *-ed* si pronuncia /t/ dopo suoni sordi (*worked*), /d/ dopo suoni sonori (*lived*) e /ɪd/ dopo *t* e *d* (*wanted*, *needed*). I verbi irregolari hanno una forma propria da imparare: *go* → *went*, *see* → *saw*, *buy* → *bought*, *have* → *had*.\n\nNegativa e domanda usano *did* + verbo base, uguale per tutte le persone: *I didn't go.* *Did you see it?* *Where did they go?*",
+  "table": {
+    "headers": [
+      "Forma",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "affermativa",
+        "soggetto + passato",
+        "I worked."
+      ],
+      [
+        "negativa",
+        "soggetto + didn't + base",
+        "I didn't work."
+      ],
+      [
+        "domanda",
+        "Did + soggetto + base?",
+        "Did you work?"
+      ],
+      [
+        "con parola interrogativa",
+        "Where + did + soggetto + base?",
+        "Where did you go?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I visited Rome last year.",
+      "it": "Ho visitato Roma l'anno scorso."
+    },
+    {
+      "en": "She didn't call me yesterday.",
+      "it": "Ieri non mi ha chiamato."
+    },
+    {
+      "en": "Did you see that movie?",
+      "it": "Hai visto quel film?"
+    },
+    {
+      "en": "We went to the beach two days ago.",
+      "it": "Siamo andati al mare due giorni fa."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I didn't went there.",
+      "right": "I didn't go there.",
+      "why": "Dopo did e didn't il verbo resta alla forma base."
+    },
+    {
+      "wrong": "I have seen him yesterday.",
+      "right": "I saw him yesterday.",
+      "why": "Con un momento passato definito si usa il past simple, anche se in italiano diciamo «ho visto»."
+    },
+    {
+      "wrong": "I buyed a new phone.",
+      "right": "I bought a new phone.",
+      "why": "Buy è irregolare: bought."
+    },
+    {
+      "wrong": "Where you went?",
+      "right": "Where did you go?",
+      "why": "Nelle domande serve did, e il verbo torna alla forma base."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a2.past-simple.ex01",
+      "type": "fill",
+      "prompt": "Yesterday I ___ (go) to the supermarket.",
+      "answers": [
+        "went"
+      ]
+    },
+    {
+      "id": "en.a2.past-simple.ex02",
+      "type": "fill",
+      "prompt": "She ___ (not / watch) TV last night.",
+      "answers": [
+        "didn't watch"
+      ]
+    },
+    {
+      "id": "en.a2.past-simple.ex03",
+      "type": "choice",
+      "prompt": "___ you call your mother yesterday?",
+      "options": [
+        "Did",
+        "Do",
+        "Were"
+      ],
+      "answer": "Did"
+    },
+    {
+      "id": "en.a2.past-simple.ex04",
+      "type": "transform",
+      "prompt": "Rendi negativa: He bought a car.",
+      "answers": [
+        "He didn't buy a car."
+      ]
+    },
+    {
+      "id": "en.a2.past-simple.ex05",
+      "type": "fix",
+      "prompt": "I didn't saw the email.",
+      "answers": [
+        "I didn't see the email."
+      ]
+    },
+    {
+      "id": "en.a2.past-simple.ex06",
+      "type": "fix",
+      "prompt": "She goed home early.",
+      "answers": [
+        "She went home early."
+      ]
+    },
+    {
+      "id": "en.a2.past-simple.ex07",
+      "type": "order",
+      "prompt": "Sabato scorso abbiamo cenato fuori.",
+      "answers": [
+        "We ate out last Saturday.",
+        "Last Saturday we ate out."
+      ]
+    },
+    {
+      "id": "en.a2.past-simple.ex08",
+      "type": "translate",
+      "prompt": "Ieri ho perso le chiavi.",
+      "answers": [
+        "I lost my keys yesterday.",
+        "I lost the keys yesterday.",
+        "Yesterday I lost my keys.",
+        "Yesterday I lost the keys."
+      ]
+    },
+    {
+      "id": "en.a2.past-simple.ex09",
+      "type": "translate",
+      "prompt": "Dove sei andato lo scorso fine settimana?",
+      "answers": [
+        "Where did you go last weekend?"
+      ]
+    },
+    {
+      "id": "en.a2.past-simple.ex10",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega ti chiede come è andato il fine settimana.",
+      "options": [
+        "It was great, I visited my parents.",
+        "It is great, I visit my parents.",
+        "I have visited them last weekend.",
+        "I did visited my parents."
+      ],
+      "answer": "It was great, I visited my parents."
+    },
+    {
+      "id": "en.a2.past-simple.ex11",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Vuoi sapere se un amico ha visto la partita ieri sera.",
+      "options": [
+        "Did you watch the game last night?",
+        "Do you watch the game last night?",
+        "Did you watched the game last night?",
+        "Have you watched the game last night?"
+      ],
+      "answer": "Did you watch the game last night?"
+    },
+    {
+      "id": "en.a2.past-simple.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Arrivi in ritardo e spieghi che hai perso l’autobus.",
+      "options": [
+        "Sorry, I missed the bus.",
+        "Sorry, I miss the bus yesterday.",
+        "Sorry, I did missed the bus.",
+        "Sorry, I was miss the bus."
+      ],
+      "answer": "Sorry, I missed the bus."
+    }
+  ]
+}

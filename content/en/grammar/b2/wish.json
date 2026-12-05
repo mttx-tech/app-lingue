@@ -1,0 +1,196 @@
+{
+  "id": "en.b2.wish",
+  "level": "B2",
+  "title": "Wish e if only",
+  "rule": "*Wish* esprime un desiderio che non corrisponde alla realtà. Per il presente si usa *wish* + *past simple*: *I wish I had more time* («vorrei avere più tempo», ma non ce l'ho). Con *to be* si usa spesso *were*: *I wish I were taller*.\n\nPer un rimpianto sul passato si usa *wish* + *past perfect*: *I wish I had studied harder* («vorrei aver studiato di più»). Per lamentarsi di un comportamento altrui che si vorrebbe cambiare si usa *wish* + *would*: *I wish you would stop smoking*.\n\n*If only* ha lo stesso significato ma è più forte ed emotivo: *If only I had listened to you!* Per desideri realizzabili non si usa *wish* ma *hope* (con un nome, invece, *wish* va bene per gli auguri: *I wish you luck*): *I hope you pass the exam*, non *I wish you pass*.",
+  "table": {
+    "headers": [
+      "Desiderio",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "presente",
+        "wish + past simple",
+        "I wish I lived by the sea."
+      ],
+      [
+        "passato",
+        "wish + past perfect",
+        "I wish I hadn't said that."
+      ],
+      [
+        "comportamento altrui",
+        "wish + would + base",
+        "I wish he would call me."
+      ],
+      [
+        "più emotivo",
+        "If only + past / past perfect",
+        "If only I knew the answer!"
+      ],
+      [
+        "possibile",
+        "hope + present",
+        "I hope it doesn't rain."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I wish I could speak Japanese.",
+      "it": "Vorrei saper parlare giapponese."
+    },
+    {
+      "en": "I wish I hadn't eaten so much.",
+      "it": "Vorrei non aver mangiato così tanto."
+    },
+    {
+      "en": "I wish you wouldn't leave your clothes on the floor.",
+      "it": "Vorrei che non lasciassi i vestiti per terra."
+    },
+    {
+      "en": "If only we had more time!",
+      "it": "Se solo avessimo più tempo!"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I wish I have a car.",
+      "right": "I wish I had a car.",
+      "why": "Per un desiderio presente si usa il past simple."
+    },
+    {
+      "wrong": "I wish I didn't go to that party.",
+      "right": "I wish I hadn't gone to that party.",
+      "why": "Per un rimpianto sul passato serve il past perfect."
+    },
+    {
+      "wrong": "I wish you pass your exam.",
+      "right": "I hope you pass your exam.",
+      "why": "Per un augurio realizzabile si usa hope."
+    },
+    {
+      "wrong": "I wish I would be taller.",
+      "right": "I wish I were taller.",
+      "why": "Per sé stessi non si usa would: serve il past simple."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b2.wish.ex01",
+      "type": "fill",
+      "prompt": "I wish I ___ (have) a bigger apartment.",
+      "answers": [
+        "had"
+      ]
+    },
+    {
+      "id": "en.b2.wish.ex02",
+      "type": "fill",
+      "prompt": "I wish I ___ (not / spend) all my money last weekend.",
+      "answers": [
+        "hadn't spent"
+      ]
+    },
+    {
+      "id": "en.b2.wish.ex03",
+      "type": "fill",
+      "prompt": "I wish it ___ (stop) raining. I want to go out.",
+      "answers": [
+        "would stop"
+      ]
+    },
+    {
+      "id": "en.b2.wish.ex04",
+      "type": "choice",
+      "prompt": "I wish I ___ taller.",
+      "options": [
+        "were",
+        "am",
+        "will be"
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "en.b2.wish.ex05",
+      "type": "choice",
+      "prompt": "I ___ you have a great time on your vacation!",
+      "options": [
+        "hope",
+        "wish",
+        "would"
+      ],
+      "answer": "hope"
+    },
+    {
+      "id": "en.b2.wish.ex06",
+      "type": "choice",
+      "prompt": "If only I ___ the truth earlier!",
+      "options": [
+        "had known",
+        "knew",
+        "have known"
+      ],
+      "answer": "had known"
+    },
+    {
+      "id": "en.b2.wish.ex07",
+      "type": "transform",
+      "prompt": "Esprimi un rimpianto con «I wish»: I didn't take the job.",
+      "answers": [
+        "I wish I had taken the job.",
+        "I wish I'd taken the job."
+      ]
+    },
+    {
+      "id": "en.b2.wish.ex08",
+      "type": "transform",
+      "prompt": "Esprimi un desiderio con «I wish»: I can't play the guitar.",
+      "answers": [
+        "I wish I could play the guitar."
+      ]
+    },
+    {
+      "id": "en.b2.wish.ex09",
+      "type": "fix",
+      "prompt": "I wish I know her phone number.",
+      "answers": [
+        "I wish I knew her phone number."
+      ]
+    },
+    {
+      "id": "en.b2.wish.ex10",
+      "type": "fix",
+      "prompt": "I wish you will come to my party.",
+      "answers": [
+        "I hope you will come to my party.",
+        "I hope you come to my party.",
+        "I wish you would come to my party."
+      ]
+    },
+    {
+      "id": "en.b2.wish.ex11",
+      "type": "translate",
+      "prompt": "Vorrei non averlo detto.",
+      "answers": [
+        "I wish I hadn't said that.",
+        "I wish I hadn't said it."
+      ]
+    },
+    {
+      "id": "en.b2.wish.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Il tuo coinquilino lascia sempre i piatti sporchi. Ti lamenti con lui.",
+      "options": [
+        "I wish you would wash your dishes.",
+        "I wish you wash your dishes.",
+        "I hope you would wash your dishes.",
+        "I wish you will wash your dishes."
+      ],
+      "answer": "I wish you would wash your dishes."
+    }
+  ]
+}

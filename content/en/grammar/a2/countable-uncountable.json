@@ -1,0 +1,186 @@
+{
+  "id": "en.a2.countable-uncountable",
+  "level": "A2",
+  "title": "Some, any, much, many",
+  "rule": "I nomi numerabili si possono contare e hanno il plurale (*an apple*, *two apples*). I non numerabili no: *water*, *money*, *bread*, *information*, *advice*, *furniture*. Con questi niente *a/an* e niente *-s*: *some bread*, non *a bread*.\n\n*Some* si usa di solito nelle frasi affermative, *any* nelle negative e nelle domande: *I have some friends in Boston.* *I don't have any money.* *Do you have any questions?* Nelle offerte e nelle richieste si usa *some*: *Would you like some coffee?*\n\nPer le quantità: *many* con i numerabili (*many people*), *much* con i non numerabili (*much time*), soprattutto nelle negative e nelle domande. *A lot of* va bene con tutti, soprattutto nelle affermative. Per chiedere: *How many...? How much...?*",
+  "table": {
+    "headers": [
+      "Forma",
+      "Numerabili",
+      "Non numerabili"
+    ],
+    "rows": [
+      [
+        "affermativa",
+        "some eggs, a lot of eggs",
+        "some milk, a lot of milk"
+      ],
+      [
+        "negativa",
+        "not any eggs, not many eggs",
+        "not any milk, not much milk"
+      ],
+      [
+        "domanda",
+        "any eggs? How many eggs?",
+        "any milk? How much milk?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "There are some eggs in the fridge.",
+      "it": "Ci sono delle uova nel frigorifero."
+    },
+    {
+      "en": "We don't have much time.",
+      "it": "Non abbiamo molto tempo."
+    },
+    {
+      "en": "How many people are coming?",
+      "it": "Quante persone vengono?"
+    },
+    {
+      "en": "Would you like some tea?",
+      "it": "Vuoi del tè?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Can I have a bread?",
+      "right": "Can I have some bread?",
+      "why": "Bread non si conta: niente a."
+    },
+    {
+      "wrong": "How much people live here?",
+      "right": "How many people live here?",
+      "why": "People è numerabile: many."
+    },
+    {
+      "wrong": "I don't have some money.",
+      "right": "I don't have any money.",
+      "why": "Nelle negative si usa any."
+    },
+    {
+      "wrong": "She gave me a good advice.",
+      "right": "She gave me some good advice.",
+      "why": "Advice non si conta. «Un consiglio» si dice a piece of advice."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a2.countable-uncountable.ex01",
+      "type": "fill",
+      "prompt": "There isn't ___ milk left.",
+      "answers": [
+        "any"
+      ]
+    },
+    {
+      "id": "en.a2.countable-uncountable.ex02",
+      "type": "fill",
+      "prompt": "I'd like ___ water, please.",
+      "answers": [
+        "some"
+      ]
+    },
+    {
+      "id": "en.a2.countable-uncountable.ex03",
+      "type": "choice",
+      "prompt": "How ___ apples do you need?",
+      "options": [
+        "many",
+        "much",
+        "any"
+      ],
+      "answer": "many"
+    },
+    {
+      "id": "en.a2.countable-uncountable.ex04",
+      "type": "choice",
+      "prompt": "We don't have ___ time.",
+      "options": [
+        "much",
+        "many",
+        "some"
+      ],
+      "answer": "much"
+    },
+    {
+      "id": "en.a2.countable-uncountable.ex05",
+      "type": "choice",
+      "prompt": "Quale frase è corretta?",
+      "options": [
+        "I need some information.",
+        "I need an information.",
+        "I need some informations."
+      ],
+      "answer": "I need some information."
+    },
+    {
+      "id": "en.a2.countable-uncountable.ex06",
+      "type": "transform",
+      "prompt": "Rendi negativa: I have some questions.",
+      "answers": [
+        "I don't have any questions."
+      ]
+    },
+    {
+      "id": "en.a2.countable-uncountable.ex07",
+      "type": "transform",
+      "prompt": "Fai la domanda sul prezzo con «How much»: The ticket costs 20 dollars.",
+      "answers": [
+        "How much does the ticket cost?",
+        "How much is the ticket?"
+      ]
+    },
+    {
+      "id": "en.a2.countable-uncountable.ex08",
+      "type": "fix",
+      "prompt": "There are much cars on this street.",
+      "answers": [
+        "There are many cars on this street.",
+        "There are a lot of cars on this street."
+      ]
+    },
+    {
+      "id": "en.a2.countable-uncountable.ex09",
+      "type": "fix",
+      "prompt": "I bought two breads.",
+      "answers": [
+        "I bought two loaves of bread.",
+        "I bought some bread."
+      ]
+    },
+    {
+      "id": "en.a2.countable-uncountable.ex10",
+      "type": "order",
+      "prompt": "Quanti soldi hai?",
+      "answers": [
+        "How much money do you have?"
+      ]
+    },
+    {
+      "id": "en.a2.countable-uncountable.ex11",
+      "type": "translate",
+      "prompt": "Ci sono delle mele sul tavolo.",
+      "answers": [
+        "There are some apples on the table.",
+        "There are apples on the table."
+      ]
+    },
+    {
+      "id": "en.a2.countable-uncountable.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Offri qualcosa da bere a un amico che è venuto a trovarti.",
+      "options": [
+        "Would you like some coffee?",
+        "Would you like a coffees?",
+        "Would you like many coffee?",
+        "Would you like coffees some?"
+      ],
+      "answer": "Would you like some coffee?"
+    }
+  ]
+}

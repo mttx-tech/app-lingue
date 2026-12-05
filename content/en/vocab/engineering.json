@@ -1,0 +1,1569 @@
+{
+  "topic": "engineering",
+  "words": [
+    {
+      "id": "en.engineering.machine",
+      "level": "A2",
+      "en": "machine",
+      "ipa": "/məˈʃin/",
+      "pos": "sostantivo",
+      "it": "macchina, macchinario",
+      "examples": [
+        {
+          "en": "This machine makes bottles.",
+          "it": "Questa macchina produce bottiglie."
+        }
+      ],
+      "notes": "La ch si legge come sc di «sci»."
+    },
+    {
+      "id": "en.engineering.tool",
+      "level": "A2",
+      "en": "tool",
+      "ipa": "/tul/",
+      "pos": "sostantivo",
+      "it": "attrezzo",
+      "examples": [
+        {
+          "en": "Pass me the tool.",
+          "it": "Passami l'attrezzo."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.hammer",
+      "level": "A2",
+      "en": "hammer",
+      "ipa": "/ˈhæmər/",
+      "pos": "sostantivo",
+      "it": "martello",
+      "examples": [
+        {
+          "en": "I need a hammer.",
+          "it": "Mi serve un martello."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.nail",
+      "level": "A2",
+      "en": "nail",
+      "ipa": "/neɪl/",
+      "pos": "sostantivo",
+      "it": "chiodo",
+      "examples": [
+        {
+          "en": "Hit the nail.",
+          "it": "Colpisci il chiodo."
+        }
+      ],
+      "notes": "Significa anche «unghia»."
+    },
+    {
+      "id": "en.engineering.screw",
+      "level": "A2",
+      "en": "screw",
+      "ipa": "/skru/",
+      "pos": "sostantivo",
+      "it": "vite",
+      "examples": [
+        {
+          "en": "The screw is loose.",
+          "it": "La vite è lenta."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.screwdriver",
+      "level": "A2",
+      "en": "screwdriver",
+      "ipa": "/ˈskruˌdraɪvər/",
+      "pos": "sostantivo",
+      "it": "cacciavite",
+      "examples": [
+        {
+          "en": "Use a screwdriver.",
+          "it": "Usa un cacciavite."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.saw",
+      "level": "A2",
+      "en": "saw",
+      "ipa": "/sɔ/",
+      "pos": "sostantivo",
+      "it": "sega",
+      "examples": [
+        {
+          "en": "Cut it with a saw.",
+          "it": "Taglialo con la sega."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.ladder",
+      "level": "A2",
+      "en": "ladder",
+      "ipa": "/ˈlædər/",
+      "pos": "sostantivo",
+      "it": "scala a pioli",
+      "examples": [
+        {
+          "en": "Hold the ladder.",
+          "it": "Tieni ferma la scala."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.brick",
+      "level": "A2",
+      "en": "brick",
+      "ipa": "/brɪk/",
+      "pos": "sostantivo",
+      "it": "mattone",
+      "examples": [
+        {
+          "en": "The wall is made of brick.",
+          "it": "Il muro è di mattoni."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.metal",
+      "level": "A2",
+      "en": "metal",
+      "ipa": "/ˈmɛtəl/",
+      "pos": "sostantivo",
+      "it": "metallo",
+      "examples": [
+        {
+          "en": "It's made of metal.",
+          "it": "È di metallo."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.steel",
+      "level": "A2",
+      "en": "steel",
+      "ipa": "/stil/",
+      "pos": "sostantivo",
+      "it": "acciaio",
+      "examples": [
+        {
+          "en": "The beams are made of steel.",
+          "it": "Le travi sono d'acciaio."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.iron",
+      "level": "A2",
+      "en": "iron",
+      "ipa": "/ˈaɪərn/",
+      "pos": "sostantivo",
+      "it": "ferro",
+      "examples": [
+        {
+          "en": "The gate is made of iron.",
+          "it": "Il cancello è di ferro."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.plastic",
+      "level": "A2",
+      "en": "plastic",
+      "ipa": "/ˈplæstɪk/",
+      "pos": "sostantivo",
+      "it": "plastica",
+      "examples": [
+        {
+          "en": "This pipe is plastic.",
+          "it": "Questo tubo è di plastica."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.glass",
+      "level": "A2",
+      "en": "glass",
+      "ipa": "/glæs/",
+      "pos": "sostantivo",
+      "it": "vetro",
+      "examples": [
+        {
+          "en": "The glass is thick.",
+          "it": "Il vetro è spesso."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.wood",
+      "level": "A2",
+      "en": "wood",
+      "ipa": "/wʊd/",
+      "pos": "sostantivo",
+      "it": "legno",
+      "examples": [
+        {
+          "en": "It's solid wood.",
+          "it": "È legno massello."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.pipe",
+      "level": "A2",
+      "en": "pipe",
+      "ipa": "/paɪp/",
+      "pos": "sostantivo",
+      "it": "tubo",
+      "examples": [
+        {
+          "en": "The pipe is leaking.",
+          "it": "Il tubo perde."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.wire",
+      "level": "A2",
+      "en": "wire",
+      "ipa": "/ˈwaɪər/",
+      "pos": "sostantivo",
+      "it": "filo (elettrico o metallico)",
+      "examples": [
+        {
+          "en": "Don't touch the wire.",
+          "it": "Non toccare il filo."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.motor",
+      "level": "A2",
+      "en": "motor",
+      "ipa": "/ˈmoʊtər/",
+      "pos": "sostantivo",
+      "it": "motore elettrico",
+      "examples": [
+        {
+          "en": "The motor is running.",
+          "it": "Il motore è in funzione."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.power",
+      "level": "A2",
+      "en": "power",
+      "ipa": "/ˈpaʊər/",
+      "pos": "sostantivo",
+      "it": "corrente; potenza",
+      "examples": [
+        {
+          "en": "The power is off.",
+          "it": "Manca la corrente."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.measure",
+      "level": "A2",
+      "en": "measure",
+      "ipa": "/ˈmɛʒər/",
+      "pos": "verbo",
+      "it": "misurare",
+      "examples": [
+        {
+          "en": "Measure the length.",
+          "it": "Misura la lunghezza."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.build",
+      "level": "A2",
+      "en": "build",
+      "ipa": "/bɪld/",
+      "pos": "verbo",
+      "it": "costruire",
+      "examples": [
+        {
+          "en": "They're building a school.",
+          "it": "Stanno costruendo una scuola."
+        }
+      ],
+      "notes": "Irregolare: build, built, built."
+    },
+    {
+      "id": "en.engineering.design",
+      "level": "A2",
+      "en": "design",
+      "ipa": "/dɪˈzaɪn/",
+      "pos": "verbo",
+      "it": "progettare",
+      "examples": [
+        {
+          "en": "She designs bridges.",
+          "it": "Progetta ponti."
+        }
+      ],
+      "notes": "La g è muta."
+    },
+    {
+      "id": "en.engineering.fix",
+      "level": "A2",
+      "en": "fix",
+      "ipa": "/fɪks/",
+      "pos": "verbo",
+      "it": "aggiustare",
+      "examples": [
+        {
+          "en": "Can you fix it?",
+          "it": "Puoi aggiustarlo?"
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.heavy",
+      "level": "A2",
+      "en": "heavy",
+      "ipa": "/ˈhɛvi/",
+      "pos": "aggettivo",
+      "it": "pesante",
+      "examples": [
+        {
+          "en": "This beam is very heavy.",
+          "it": "Questa trave è molto pesante."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.light",
+      "level": "A2",
+      "en": "light",
+      "ipa": "/laɪt/",
+      "pos": "aggettivo",
+      "it": "leggero",
+      "examples": [
+        {
+          "en": "Aluminum is light.",
+          "it": "L'alluminio è leggero."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.safe",
+      "level": "A2",
+      "en": "safe",
+      "ipa": "/seɪf/",
+      "pos": "aggettivo",
+      "it": "sicuro",
+      "examples": [
+        {
+          "en": "Is the building safe?",
+          "it": "L'edificio è sicuro?"
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.dangerous",
+      "level": "A2",
+      "en": "dangerous",
+      "ipa": "/ˈdeɪndʒərəs/",
+      "pos": "aggettivo",
+      "it": "pericoloso",
+      "examples": [
+        {
+          "en": "It's a dangerous job.",
+          "it": "È un lavoro pericoloso."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.safety",
+      "level": "A2",
+      "en": "safety",
+      "ipa": "/ˈseɪfti/",
+      "pos": "sostantivo",
+      "it": "sicurezza",
+      "examples": [
+        {
+          "en": "Safety comes first.",
+          "it": "La sicurezza prima di tutto."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.construction",
+      "level": "B1",
+      "en": "construction",
+      "ipa": "/kənˈstrʌkʃən/",
+      "pos": "sostantivo",
+      "it": "costruzione",
+      "examples": [
+        {
+          "en": "The road is under construction.",
+          "it": "La strada è in costruzione."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.construction-site",
+      "level": "B1",
+      "en": "construction site",
+      "ipa": "/kənˈstrʌkʃən saɪt/",
+      "pos": "sostantivo",
+      "it": "cantiere",
+      "examples": [
+        {
+          "en": "Wear a helmet on the construction site.",
+          "it": "In cantiere porta il casco."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.contractor",
+      "level": "B1",
+      "en": "contractor",
+      "ipa": "/ˈkɑnˌtræktər/",
+      "pos": "sostantivo",
+      "it": "impresa appaltatrice",
+      "examples": [
+        {
+          "en": "We hired a contractor.",
+          "it": "Abbiamo incaricato un'impresa."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.builder",
+      "level": "B1",
+      "en": "builder",
+      "ipa": "/ˈbɪldər/",
+      "pos": "sostantivo",
+      "it": "costruttore",
+      "examples": [
+        {
+          "en": "The builder is behind schedule.",
+          "it": "Il costruttore è in ritardo."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.civil-engineer",
+      "level": "B1",
+      "en": "civil engineer",
+      "ipa": "/ˌsɪvəl ˌɛndʒəˈnɪr/",
+      "pos": "sostantivo",
+      "it": "ingegnere civile",
+      "examples": [
+        {
+          "en": "She's a civil engineer.",
+          "it": "È ingegnere civile."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.mechanical-engineer",
+      "level": "B1",
+      "en": "mechanical engineer",
+      "ipa": "/məˌkænɪkəl ˌɛndʒəˈnɪr/",
+      "pos": "sostantivo",
+      "it": "ingegnere meccanico",
+      "examples": [
+        {
+          "en": "He's a mechanical engineer.",
+          "it": "È ingegnere meccanico."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.blueprint",
+      "level": "B1",
+      "en": "blueprint",
+      "ipa": "/ˈbluˌprɪnt/",
+      "pos": "sostantivo",
+      "it": "progetto tecnico",
+      "examples": [
+        {
+          "en": "Check the blueprint.",
+          "it": "Controlla il progetto."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.drawing",
+      "level": "B1",
+      "en": "drawing",
+      "ipa": "/ˈdrɔɪŋ/",
+      "pos": "sostantivo",
+      "it": "disegno tecnico",
+      "examples": [
+        {
+          "en": "The drawing shows the section.",
+          "it": "Il disegno mostra la sezione."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.plan",
+      "level": "B1",
+      "en": "plan",
+      "ipa": "/plæn/",
+      "pos": "sostantivo",
+      "it": "pianta, piano",
+      "examples": [
+        {
+          "en": "Here is the floor plan.",
+          "it": "Ecco la pianta del piano."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.material",
+      "level": "B1",
+      "en": "material",
+      "ipa": "/məˈtɪriəl/",
+      "pos": "sostantivo",
+      "it": "materiale",
+      "examples": [
+        {
+          "en": "The materials arrived.",
+          "it": "I materiali sono arrivati."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.concrete",
+      "level": "B1",
+      "en": "concrete",
+      "ipa": "/ˈkɑnˌkrit/",
+      "pos": "sostantivo",
+      "it": "calcestruzzo",
+      "examples": [
+        {
+          "en": "Concrete needs time to set.",
+          "it": "Il calcestruzzo richiede tempo per far presa."
+        }
+      ],
+      "notes": "«Concreto» come aggettivo si dice anche concrete."
+    },
+    {
+      "id": "en.engineering.cement",
+      "level": "B1",
+      "en": "cement",
+      "ipa": "/sɪˈmɛnt/",
+      "pos": "sostantivo",
+      "it": "cemento",
+      "examples": [
+        {
+          "en": "Cement is a binder.",
+          "it": "Il cemento è un legante."
+        }
+      ],
+      "notes": "Il cemento è solo un componente del concrete."
+    },
+    {
+      "id": "en.engineering.aluminum",
+      "level": "B1",
+      "en": "aluminum",
+      "ipa": "/əˈlumənəm/",
+      "pos": "sostantivo",
+      "it": "alluminio",
+      "examples": [
+        {
+          "en": "The frame is aluminum.",
+          "it": "Il telaio è di alluminio."
+        }
+      ],
+      "notes": "In britannico aluminium."
+    },
+    {
+      "id": "en.engineering.copper",
+      "level": "B1",
+      "en": "copper",
+      "ipa": "/ˈkɑpər/",
+      "pos": "sostantivo",
+      "it": "rame",
+      "examples": [
+        {
+          "en": "Copper conducts electricity.",
+          "it": "Il rame conduce la corrente."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.foundation",
+      "level": "B1",
+      "en": "foundation",
+      "ipa": "/faʊnˈdeɪʃən/",
+      "pos": "sostantivo",
+      "it": "fondazione",
+      "examples": [
+        {
+          "en": "The foundation is deep.",
+          "it": "La fondazione è profonda."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.beam",
+      "level": "B1",
+      "en": "beam",
+      "ipa": "/bim/",
+      "pos": "sostantivo",
+      "it": "trave",
+      "examples": [
+        {
+          "en": "The beam supports the roof.",
+          "it": "La trave sostiene il tetto."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.column",
+      "level": "B1",
+      "en": "column",
+      "ipa": "/ˈkɑləm/",
+      "pos": "sostantivo",
+      "it": "pilastro, colonna",
+      "examples": [
+        {
+          "en": "Four columns hold the floor.",
+          "it": "Quattro pilastri reggono il solaio."
+        }
+      ],
+      "notes": "La n è muta."
+    },
+    {
+      "id": "en.engineering.crane",
+      "level": "B1",
+      "en": "crane",
+      "ipa": "/kreɪn/",
+      "pos": "sostantivo",
+      "it": "gru",
+      "examples": [
+        {
+          "en": "The crane lifts the steel.",
+          "it": "La gru solleva l'acciaio."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.bulldozer",
+      "level": "B1",
+      "en": "bulldozer",
+      "ipa": "/ˈbʊlˌdoʊzər/",
+      "pos": "sostantivo",
+      "it": "ruspa",
+      "examples": [
+        {
+          "en": "A bulldozer cleared the land.",
+          "it": "Una ruspa ha spianato il terreno."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.excavator",
+      "level": "B1",
+      "en": "excavator",
+      "ipa": "/ˈɛkskəˌveɪtər/",
+      "pos": "sostantivo",
+      "it": "escavatore",
+      "examples": [
+        {
+          "en": "The excavator is digging.",
+          "it": "L'escavatore sta scavando."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.scaffolding",
+      "level": "B1",
+      "en": "scaffolding",
+      "ipa": "/ˈskæfəldɪŋ/",
+      "pos": "sostantivo",
+      "it": "impalcatura",
+      "examples": [
+        {
+          "en": "Workers climbed the scaffolding.",
+          "it": "Gli operai sono saliti sull'impalcatura."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.drill",
+      "level": "B1",
+      "en": "drill",
+      "ipa": "/drɪl/",
+      "pos": "sostantivo",
+      "it": "trapano",
+      "examples": [
+        {
+          "en": "I need a drill.",
+          "it": "Mi serve un trapano."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.wrench",
+      "level": "B1",
+      "en": "wrench",
+      "ipa": "/rɛntʃ/",
+      "pos": "sostantivo",
+      "it": "chiave inglese",
+      "examples": [
+        {
+          "en": "Tighten it with a wrench.",
+          "it": "Stringilo con la chiave inglese."
+        }
+      ],
+      "notes": "La w è muta; in britannico spanner."
+    },
+    {
+      "id": "en.engineering.pliers",
+      "level": "B1",
+      "en": "pliers",
+      "ipa": "/ˈplaɪərz/",
+      "pos": "sostantivo",
+      "it": "pinze",
+      "examples": [
+        {
+          "en": "Hand me the pliers.",
+          "it": "Passami le pinze."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.bolt",
+      "level": "B1",
+      "en": "bolt",
+      "ipa": "/boʊlt/",
+      "pos": "sostantivo",
+      "it": "bullone",
+      "examples": [
+        {
+          "en": "Tighten the bolts.",
+          "it": "Stringi i bulloni."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.nut",
+      "level": "B1",
+      "en": "nut",
+      "ipa": "/nʌt/",
+      "pos": "sostantivo",
+      "it": "dado",
+      "examples": [
+        {
+          "en": "The nut doesn't fit.",
+          "it": "Il dado non entra."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.gear",
+      "level": "B1",
+      "en": "gear",
+      "ipa": "/gɪr/",
+      "pos": "sostantivo",
+      "it": "ingranaggio, marcia",
+      "examples": [
+        {
+          "en": "The gears are worn.",
+          "it": "Gli ingranaggi sono usurati."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.valve",
+      "level": "B1",
+      "en": "valve",
+      "ipa": "/vælv/",
+      "pos": "sostantivo",
+      "it": "valvola",
+      "examples": [
+        {
+          "en": "Close the valve.",
+          "it": "Chiudi la valvola."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.pump",
+      "level": "B1",
+      "en": "pump",
+      "ipa": "/pʌmp/",
+      "pos": "sostantivo",
+      "it": "pompa",
+      "examples": [
+        {
+          "en": "The pump moves water.",
+          "it": "La pompa muove l'acqua."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.engine",
+      "level": "B1",
+      "en": "engine",
+      "ipa": "/ˈɛndʒən/",
+      "pos": "sostantivo",
+      "it": "motore (termico)",
+      "examples": [
+        {
+          "en": "The engine overheated.",
+          "it": "Il motore si è surriscaldato."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.sensor",
+      "level": "B1",
+      "en": "sensor",
+      "ipa": "/ˈsɛnsər/",
+      "pos": "sostantivo",
+      "it": "sensore",
+      "examples": [
+        {
+          "en": "The sensor detects heat.",
+          "it": "Il sensore rileva il calore."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.circuit",
+      "level": "B1",
+      "en": "circuit",
+      "ipa": "/ˈsɜrkət/",
+      "pos": "sostantivo",
+      "it": "circuito",
+      "examples": [
+        {
+          "en": "The circuit is open.",
+          "it": "Il circuito è aperto."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.voltage",
+      "level": "B1",
+      "en": "voltage",
+      "ipa": "/ˈvoʊltɪdʒ/",
+      "pos": "sostantivo",
+      "it": "tensione elettrica",
+      "examples": [
+        {
+          "en": "The voltage is too high.",
+          "it": "La tensione è troppo alta."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.current",
+      "level": "B1",
+      "en": "current",
+      "ipa": "/ˈkɜrənt/",
+      "pos": "sostantivo",
+      "it": "corrente",
+      "examples": [
+        {
+          "en": "The current is ten amps.",
+          "it": "La corrente è di dieci ampere."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.weight",
+      "level": "B1",
+      "en": "weight",
+      "ipa": "/weɪt/",
+      "pos": "sostantivo",
+      "it": "peso",
+      "examples": [
+        {
+          "en": "Check the weight limit.",
+          "it": "Controlla il limite di peso."
+        }
+      ],
+      "notes": "La gh è muta."
+    },
+    {
+      "id": "en.engineering.length",
+      "level": "B1",
+      "en": "length",
+      "ipa": "/lɛŋθ/",
+      "pos": "sostantivo",
+      "it": "lunghezza",
+      "examples": [
+        {
+          "en": "The length is two meters.",
+          "it": "La lunghezza è di due metri."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.width",
+      "level": "B1",
+      "en": "width",
+      "ipa": "/wɪdθ/",
+      "pos": "sostantivo",
+      "it": "larghezza",
+      "examples": [
+        {
+          "en": "What's the width?",
+          "it": "Qual è la larghezza?"
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.height",
+      "level": "B1",
+      "en": "height",
+      "ipa": "/haɪt/",
+      "pos": "sostantivo",
+      "it": "altezza",
+      "examples": [
+        {
+          "en": "The height is three meters.",
+          "it": "L'altezza è di tre metri."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.depth",
+      "level": "B1",
+      "en": "depth",
+      "ipa": "/dɛpθ/",
+      "pos": "sostantivo",
+      "it": "profondità",
+      "examples": [
+        {
+          "en": "The depth is one meter.",
+          "it": "La profondità è un metro."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.assemble",
+      "level": "B1",
+      "en": "assemble",
+      "ipa": "/əˈsɛmbəl/",
+      "pos": "verbo",
+      "it": "montare, assemblare",
+      "examples": [
+        {
+          "en": "We assembled the frame.",
+          "it": "Abbiamo montato il telaio."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.weld",
+      "level": "B1",
+      "en": "weld",
+      "ipa": "/wɛld/",
+      "pos": "verbo",
+      "it": "saldare",
+      "examples": [
+        {
+          "en": "He welded the pipes.",
+          "it": "Ha saldato i tubi."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.dig",
+      "level": "B1",
+      "en": "dig",
+      "ipa": "/dɪg/",
+      "pos": "verbo",
+      "it": "scavare",
+      "examples": [
+        {
+          "en": "They're digging a trench.",
+          "it": "Stanno scavando una trincea."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.maintain",
+      "level": "B1",
+      "en": "maintain",
+      "ipa": "/meɪnˈteɪn/",
+      "pos": "verbo",
+      "it": "fare manutenzione",
+      "examples": [
+        {
+          "en": "We maintain the equipment.",
+          "it": "Facciamo la manutenzione delle attrezzature."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.inspect",
+      "level": "B1",
+      "en": "inspect",
+      "ipa": "/ɪnˈspɛkt/",
+      "pos": "verbo",
+      "it": "ispezionare",
+      "examples": [
+        {
+          "en": "Engineers inspect the bridge.",
+          "it": "Gli ingegneri ispezionano il ponte."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.collapse",
+      "level": "B1",
+      "en": "collapse",
+      "ipa": "/kəˈlæps/",
+      "pos": "verbo",
+      "it": "crollare",
+      "examples": [
+        {
+          "en": "The roof collapsed.",
+          "it": "Il tetto è crollato."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.demolish",
+      "level": "B1",
+      "en": "demolish",
+      "ipa": "/dɪˈmɑlɪʃ/",
+      "pos": "verbo",
+      "it": "demolire",
+      "examples": [
+        {
+          "en": "They demolished the old factory.",
+          "it": "Hanno demolito la vecchia fabbrica."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.structure",
+      "level": "B2",
+      "en": "structure",
+      "ipa": "/ˈstrʌktʃər/",
+      "pos": "sostantivo",
+      "it": "struttura",
+      "examples": [
+        {
+          "en": "The structure is stable.",
+          "it": "La struttura è stabile."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.load",
+      "level": "B2",
+      "en": "load",
+      "ipa": "/loʊd/",
+      "pos": "sostantivo",
+      "it": "carico",
+      "examples": [
+        {
+          "en": "The beam carries a heavy load.",
+          "it": "La trave sopporta un carico pesante."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.stress",
+      "level": "B2",
+      "en": "stress",
+      "ipa": "/strɛs/",
+      "pos": "sostantivo",
+      "it": "sforzo, tensione",
+      "examples": [
+        {
+          "en": "The stress exceeds the limit.",
+          "it": "La tensione supera il limite."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.strain",
+      "level": "B2",
+      "en": "strain",
+      "ipa": "/streɪn/",
+      "pos": "sostantivo",
+      "it": "deformazione",
+      "examples": [
+        {
+          "en": "We measured the strain.",
+          "it": "Abbiamo misurato la deformazione."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.strength",
+      "level": "B2",
+      "en": "strength",
+      "ipa": "/strɛŋθ/",
+      "pos": "sostantivo",
+      "it": "resistenza",
+      "examples": [
+        {
+          "en": "Concrete has high compressive strength.",
+          "it": "Il calcestruzzo ha alta resistenza a compressione."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.stiffness",
+      "level": "B2",
+      "en": "stiffness",
+      "ipa": "/ˈstɪfnəs/",
+      "pos": "sostantivo",
+      "it": "rigidezza",
+      "examples": [
+        {
+          "en": "Stiffness depends on the shape.",
+          "it": "La rigidezza dipende dalla forma."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.tension",
+      "level": "B2",
+      "en": "tension",
+      "ipa": "/ˈtɛnʃən/",
+      "pos": "sostantivo",
+      "it": "trazione",
+      "examples": [
+        {
+          "en": "The cable is in tension.",
+          "it": "Il cavo è in trazione."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.compression",
+      "level": "B2",
+      "en": "compression",
+      "ipa": "/kəmˈprɛʃən/",
+      "pos": "sostantivo",
+      "it": "compressione",
+      "examples": [
+        {
+          "en": "The column is in compression.",
+          "it": "Il pilastro è in compressione."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.bending",
+      "level": "B2",
+      "en": "bending",
+      "ipa": "/ˈbɛndɪŋ/",
+      "pos": "sostantivo",
+      "it": "flessione",
+      "examples": [
+        {
+          "en": "The beam resists bending.",
+          "it": "La trave resiste alla flessione."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.shear",
+      "level": "B2",
+      "en": "shear",
+      "ipa": "/ʃɪr/",
+      "pos": "sostantivo",
+      "it": "taglio (sforzo)",
+      "examples": [
+        {
+          "en": "Check the shear force.",
+          "it": "Controlla la forza di taglio."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.torque",
+      "level": "B2",
+      "en": "torque",
+      "ipa": "/tɔrk/",
+      "pos": "sostantivo",
+      "it": "coppia (torsione)",
+      "examples": [
+        {
+          "en": "Apply the correct torque.",
+          "it": "Applica la coppia corretta."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.fatigue",
+      "level": "B2",
+      "en": "fatigue",
+      "ipa": "/fəˈtig/",
+      "pos": "sostantivo",
+      "it": "fatica del materiale",
+      "examples": [
+        {
+          "en": "Metal fatigue caused the crack.",
+          "it": "La fatica del metallo ha causato la cricca."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.crack",
+      "level": "B2",
+      "en": "crack",
+      "ipa": "/kræk/",
+      "pos": "sostantivo",
+      "it": "crepa",
+      "examples": [
+        {
+          "en": "There's a crack in the wall.",
+          "it": "C'è una crepa nel muro."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.corrosion",
+      "level": "B2",
+      "en": "corrosion",
+      "ipa": "/kəˈroʊʒən/",
+      "pos": "sostantivo",
+      "it": "corrosione",
+      "examples": [
+        {
+          "en": "Paint prevents corrosion.",
+          "it": "La vernice previene la corrosione."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.rust",
+      "level": "B2",
+      "en": "rust",
+      "ipa": "/rʌst/",
+      "pos": "sostantivo",
+      "it": "ruggine",
+      "examples": [
+        {
+          "en": "The pipe is covered in rust.",
+          "it": "Il tubo è coperto di ruggine."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.reinforced-concrete",
+      "level": "B2",
+      "en": "reinforced concrete",
+      "ipa": "/ˌriɪnˌfɔrst ˈkɑnˌkrit/",
+      "pos": "sostantivo",
+      "it": "cemento armato",
+      "examples": [
+        {
+          "en": "The slab is reinforced concrete.",
+          "it": "Il solaio è in cemento armato."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.rebar",
+      "level": "B2",
+      "en": "rebar",
+      "ipa": "/ˈriˌbɑr/",
+      "pos": "sostantivo",
+      "it": "tondino per armatura",
+      "examples": [
+        {
+          "en": "Place the rebar first.",
+          "it": "Posa prima i tondini."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.slab",
+      "level": "B2",
+      "en": "slab",
+      "ipa": "/slæb/",
+      "pos": "sostantivo",
+      "it": "soletta, solaio",
+      "examples": [
+        {
+          "en": "The slab was poured yesterday.",
+          "it": "La soletta è stata gettata ieri."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.girder",
+      "level": "B2",
+      "en": "girder",
+      "ipa": "/ˈgɜrdər/",
+      "pos": "sostantivo",
+      "it": "trave principale",
+      "examples": [
+        {
+          "en": "Steel girders support the deck.",
+          "it": "Travi d'acciaio sostengono l'impalcato."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.truss",
+      "level": "B2",
+      "en": "truss",
+      "ipa": "/trʌs/",
+      "pos": "sostantivo",
+      "it": "travatura reticolare; capriata (del tetto)",
+      "examples": [
+        {
+          "en": "The roof uses a steel truss.",
+          "it": "Il tetto è sorretto da una capriata d'acciaio."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.retaining-wall",
+      "level": "B2",
+      "en": "retaining wall",
+      "ipa": "/rɪˈteɪnɪŋ wɔl/",
+      "pos": "sostantivo",
+      "it": "muro di sostegno",
+      "examples": [
+        {
+          "en": "The retaining wall holds the soil.",
+          "it": "Il muro di sostegno trattiene il terreno."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.insulation",
+      "level": "B2",
+      "en": "insulation",
+      "ipa": "/ˌɪnsəˈleɪʃən/",
+      "pos": "sostantivo",
+      "it": "isolamento",
+      "examples": [
+        {
+          "en": "Better insulation saves energy.",
+          "it": "Un isolamento migliore fa risparmiare energia."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.ventilation",
+      "level": "B2",
+      "en": "ventilation",
+      "ipa": "/ˌvɛntəˈleɪʃən/",
+      "pos": "sostantivo",
+      "it": "ventilazione",
+      "examples": [
+        {
+          "en": "The lab needs ventilation.",
+          "it": "Il laboratorio richiede ventilazione."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.drainage",
+      "level": "B2",
+      "en": "drainage",
+      "ipa": "/ˈdreɪnɪdʒ/",
+      "pos": "sostantivo",
+      "it": "drenaggio",
+      "examples": [
+        {
+          "en": "Poor drainage causes flooding.",
+          "it": "Un cattivo drenaggio causa allagamenti."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.manufacturing",
+      "level": "B2",
+      "en": "manufacturing",
+      "ipa": "/ˌmænjəˈfæktʃərɪŋ/",
+      "pos": "sostantivo",
+      "it": "produzione industriale",
+      "examples": [
+        {
+          "en": "Manufacturing employs many people.",
+          "it": "La produzione dà lavoro a molti."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.assembly-line",
+      "level": "B2",
+      "en": "assembly line",
+      "ipa": "/əˈsɛmbli laɪn/",
+      "pos": "sostantivo",
+      "it": "catena di montaggio",
+      "examples": [
+        {
+          "en": "He works on the assembly line.",
+          "it": "Lavora alla catena di montaggio."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.prototype",
+      "level": "B2",
+      "en": "prototype",
+      "ipa": "/ˈproʊtəˌtaɪp/",
+      "pos": "sostantivo",
+      "it": "prototipo",
+      "examples": [
+        {
+          "en": "We tested the prototype.",
+          "it": "Abbiamo testato il prototipo."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.tolerance",
+      "level": "B2",
+      "en": "tolerance",
+      "ipa": "/ˈtɑlərəns/",
+      "pos": "sostantivo",
+      "it": "tolleranza",
+      "examples": [
+        {
+          "en": "The part is within tolerance.",
+          "it": "Il pezzo è in tolleranza."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.specification",
+      "level": "B2",
+      "en": "specification",
+      "ipa": "/ˌspɛsəfəˈkeɪʃən/",
+      "pos": "sostantivo",
+      "it": "specifica tecnica",
+      "examples": [
+        {
+          "en": "Follow the specifications.",
+          "it": "Segui le specifiche."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.feasibility-study",
+      "level": "B2",
+      "en": "feasibility study",
+      "ipa": "/ˌfizəˈbɪləti ˌstʌdi/",
+      "pos": "sostantivo",
+      "it": "studio di fattibilità",
+      "examples": [
+        {
+          "en": "They ordered a feasibility study.",
+          "it": "Hanno commissionato uno studio di fattibilità."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.maintenance",
+      "level": "B2",
+      "en": "maintenance",
+      "ipa": "/ˈmeɪntənəns/",
+      "pos": "sostantivo",
+      "it": "manutenzione",
+      "examples": [
+        {
+          "en": "The elevator needs maintenance.",
+          "it": "L'ascensore richiede manutenzione."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.efficiency",
+      "level": "B2",
+      "en": "efficiency",
+      "ipa": "/ɪˈfɪʃənsi/",
+      "pos": "sostantivo",
+      "it": "rendimento",
+      "examples": [
+        {
+          "en": "The turbine has high efficiency.",
+          "it": "La turbina ha un rendimento elevato."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.reliability",
+      "level": "B2",
+      "en": "reliability",
+      "ipa": "/rɪˌlaɪəˈbɪləti/",
+      "pos": "sostantivo",
+      "it": "affidabilità",
+      "examples": [
+        {
+          "en": "Reliability is essential.",
+          "it": "L'affidabilità è essenziale."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.withstand",
+      "level": "B2",
+      "en": "withstand",
+      "ipa": "/wɪðˈstænd/",
+      "pos": "verbo",
+      "it": "resistere a",
+      "examples": [
+        {
+          "en": "The bridge can withstand earthquakes.",
+          "it": "Il ponte può resistere ai terremoti."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.reinforce",
+      "level": "B2",
+      "en": "reinforce",
+      "ipa": "/ˌriɪnˈfɔrs/",
+      "pos": "verbo",
+      "it": "rinforzare",
+      "examples": [
+        {
+          "en": "We reinforced the beam.",
+          "it": "Abbiamo rinforzato la trave."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.manufacture",
+      "level": "B2",
+      "en": "manufacture",
+      "ipa": "/ˌmænjəˈfæktʃər/",
+      "pos": "verbo",
+      "it": "fabbricare",
+      "examples": [
+        {
+          "en": "They manufacture car parts.",
+          "it": "Producono ricambi auto."
+        }
+      ]
+    },
+    {
+      "id": "en.engineering.comply-with",
+      "level": "B2",
+      "en": "comply with",
+      "ipa": "/kəmˈplaɪ wɪθ/",
+      "pos": "verbo",
+      "it": "rispettare (le norme)",
+      "examples": [
+        {
+          "en": "The design complies with the code.",
+          "it": "Il progetto rispetta la normativa."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "en.a1.articles",
+  "level": "A1",
+  "title": "Articoli: a, an, the",
+  "rule": "*A* e *an* significano «un, uno, una». Si usa *an* davanti a un suono vocalico: *an apple*, *an hour* (la h non si pronuncia). Si usa *a* davanti a un suono consonantico, anche se la lettera è una vocale: *a university*, *a European city*.\n\n*The* è l'unico articolo determinativo e vale per maschile, femminile, singolare e plurale: *the boy*, *the girls*.\n\nDifferenze con l'italiano: le professioni vogliono *a/an* (*She's a nurse*); quando si parla in generale non si usa l'articolo (*I like music*, *Dogs are friendly*); niente articolo nemmeno con pasti, sport e lingue (*have breakfast*, *play tennis*, *speak English*).",
+  "table": {
+    "headers": [
+      "Caso",
+      "Articolo",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "una cosa qualsiasi, suono consonantico",
+        "a",
+        "a book, a university"
+      ],
+      [
+        "una cosa qualsiasi, suono vocalico",
+        "an",
+        "an egg, an hour"
+      ],
+      [
+        "cosa precisa o già nominata",
+        "the",
+        "the book on the table"
+      ],
+      [
+        "in generale",
+        "nessuno",
+        "I love coffee."
+      ],
+      [
+        "professione",
+        "a / an",
+        "He's an engineer."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I have a cat and a dog.",
+      "it": "Ho un gatto e un cane."
+    },
+    {
+      "en": "She's an engineer.",
+      "it": "Fa l'ingegnere."
+    },
+    {
+      "en": "The coffee here is great.",
+      "it": "Il caffè qui è ottimo."
+    },
+    {
+      "en": "Life is beautiful.",
+      "it": "La vita è bella."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "My mother is teacher.",
+      "right": "My mother is a teacher.",
+      "why": "Con le professioni serve a/an."
+    },
+    {
+      "wrong": "The life is beautiful.",
+      "right": "Life is beautiful.",
+      "why": "Quando si parla in generale non si usa the."
+    },
+    {
+      "wrong": "She goes to an university.",
+      "right": "She goes to a university.",
+      "why": "University comincia con il suono «iu», che è consonantico: quindi a."
+    },
+    {
+      "wrong": "I play the tennis.",
+      "right": "I play tennis.",
+      "why": "Con sport, pasti e lingue non si usa l'articolo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a1.articles.ex01",
+      "type": "fill",
+      "prompt": "I'm ___ student.",
+      "answers": [
+        "a"
+      ]
+    },
+    {
+      "id": "en.a1.articles.ex02",
+      "type": "fill",
+      "prompt": "Can I have ___ orange juice?",
+      "answers": [
+        "an"
+      ]
+    },
+    {
+      "id": "en.a1.articles.ex03",
+      "type": "fill",
+      "prompt": "Close ___ door, please.",
+      "answers": [
+        "the"
+      ]
+    },
+    {
+      "id": "en.a1.articles.ex04",
+      "type": "choice",
+      "prompt": "It takes ___ hour by train.",
+      "options": [
+        "an",
+        "a"
+      ],
+      "answer": "an"
+    },
+    {
+      "id": "en.a1.articles.ex05",
+      "type": "choice",
+      "prompt": "Quale frase parla dei cani in generale?",
+      "options": [
+        "Dogs are loyal animals.",
+        "The dogs are loyal animals."
+      ],
+      "answer": "Dogs are loyal animals."
+    },
+    {
+      "id": "en.a1.articles.ex06",
+      "type": "fix",
+      "prompt": "He is engineer.",
+      "answers": [
+        "He's an engineer.",
+        "He is an engineer."
+      ]
+    },
+    {
+      "id": "en.a1.articles.ex07",
+      "type": "fix",
+      "prompt": "I love the music.",
+      "answers": [
+        "I love music."
+      ]
+    },
+    {
+      "id": "en.a1.articles.ex08",
+      "type": "order",
+      "prompt": "Lei ha un'idea interessante.",
+      "answers": [
+        "She has an interesting idea."
+      ]
+    },
+    {
+      "id": "en.a1.articles.ex09",
+      "type": "translate",
+      "prompt": "Mio padre è architetto.",
+      "answers": [
+        "My father is an architect.",
+        "My dad is an architect."
+      ]
+    },
+    {
+      "id": "en.a1.articles.ex10",
+      "type": "translate",
+      "prompt": "Il latte è nel frigorifero.",
+      "answers": [
+        "The milk is in the fridge.",
+        "The milk is in the refrigerator."
+      ]
+    },
+    {
+      "id": "en.a1.articles.ex11",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Al bar vuoi ordinare un caffè.",
+      "options": [
+        "A coffee, please.",
+        "An coffee, please.",
+        "Coffee a, please."
+      ],
+      "answer": "A coffee, please."
+    },
+    {
+      "id": "en.a1.articles.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Ti chiedono che lavoro fai. Sei infermiere.",
+      "options": [
+        "I'm a nurse.",
+        "I'm nurse.",
+        "I'm the nurse.",
+        "I'm an nurse."
+      ],
+      "answer": "I'm a nurse."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "en.a1.there-is-are",
+  "level": "A1",
+  "title": "There is e there are",
+  "rule": "*There is* (*there's*) e *there are* significano «c'è» e «ci sono». Si usa *there is* con un nome singolare o non numerabile, *there are* con un plurale.\n\nNegativa: *there isn't*, *there aren't*. Con i plurali e i non numerabili si aggiunge spesso *any*: *There aren't any chairs. There isn't any milk.*\n\nDomanda: *Is there...? Are there...?* Risposte brevi: *Yes, there is. No, there aren't.* Per chiedere quanti: *How many... are there?*",
+  "table": {
+    "headers": [
+      "Forma",
+      "Singolare",
+      "Plurale"
+    ],
+    "rows": [
+      [
+        "affermativa",
+        "There's a bank.",
+        "There are two banks."
+      ],
+      [
+        "negativa",
+        "There isn't a bank.",
+        "There aren't any banks."
+      ],
+      [
+        "domanda",
+        "Is there a bank?",
+        "Are there any banks?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "There's a pharmacy near here.",
+      "it": "C'è una farmacia qui vicino."
+    },
+    {
+      "en": "There are twenty students in my class.",
+      "it": "Ci sono venti studenti nella mia classe."
+    },
+    {
+      "en": "Is there a problem?",
+      "it": "C'è un problema?"
+    },
+    {
+      "en": "There isn't any coffee.",
+      "it": "Non c'è caffè."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "There is three bedrooms.",
+      "right": "There are three bedrooms.",
+      "why": "Con un plurale serve there are."
+    },
+    {
+      "wrong": "It has a park near my house.",
+      "right": "There's a park near my house.",
+      "why": "«C'è» si dice there is, non it has."
+    },
+    {
+      "wrong": "Are there a bank near here?",
+      "right": "Is there a bank near here?",
+      "why": "A bank è singolare: is there."
+    },
+    {
+      "wrong": "There are any eggs.",
+      "right": "There aren't any eggs.",
+      "why": "Any si usa soprattutto nelle negative e nelle domande."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a1.there-is-are.ex01",
+      "type": "fill",
+      "prompt": "There ___ a cat in the garden.",
+      "answers": [
+        "is"
+      ]
+    },
+    {
+      "id": "en.a1.there-is-are.ex02",
+      "type": "fill",
+      "prompt": "There ___ two windows in my room.",
+      "answers": [
+        "are"
+      ]
+    },
+    {
+      "id": "en.a1.there-is-are.ex03",
+      "type": "choice",
+      "prompt": "___ any eggs in the fridge?",
+      "options": [
+        "Are there",
+        "Is there",
+        "There are"
+      ],
+      "answer": "Are there"
+    },
+    {
+      "id": "en.a1.there-is-are.ex04",
+      "type": "fill",
+      "prompt": "There ___ any milk. (negativa)",
+      "answers": [
+        "isn't"
+      ]
+    },
+    {
+      "id": "en.a1.there-is-are.ex05",
+      "type": "transform",
+      "prompt": "Fai la domanda: There is a supermarket near here.",
+      "answers": [
+        "Is there a supermarket near here?"
+      ]
+    },
+    {
+      "id": "en.a1.there-is-are.ex06",
+      "type": "transform",
+      "prompt": "Rendi negativa: There are some chairs.",
+      "answers": [
+        "There aren't any chairs.",
+        "There are no chairs."
+      ]
+    },
+    {
+      "id": "en.a1.there-is-are.ex07",
+      "type": "fix",
+      "prompt": "There is many people here.",
+      "answers": [
+        "There are many people here.",
+        "There are a lot of people here."
+      ]
+    },
+    {
+      "id": "en.a1.there-is-are.ex08",
+      "type": "fix",
+      "prompt": "It has a good restaurant on this street.",
+      "answers": [
+        "There's a good restaurant on this street.",
+        "There is a good restaurant on this street."
+      ]
+    },
+    {
+      "id": "en.a1.there-is-are.ex09",
+      "type": "order",
+      "prompt": "Ci sono tre camere da letto.",
+      "answers": [
+        "There are three bedrooms."
+      ]
+    },
+    {
+      "id": "en.a1.there-is-are.ex10",
+      "type": "translate",
+      "prompt": "C'è un bancomat qui vicino?",
+      "answers": [
+        "Is there an ATM near here?",
+        "Is there an ATM nearby?",
+        "Is there an ATM around here?"
+      ]
+    },
+    {
+      "id": "en.a1.there-is-are.ex11",
+      "type": "choice",
+      "situation": true,
+      "prompt": "In albergo vuoi sapere se c'è il Wi-Fi in camera.",
+      "options": [
+        "Is there Wi-Fi in the room?",
+        "Are there Wi-Fi in the room?",
+        "Is it Wi-Fi in the room?",
+        "Have it Wi-Fi in the room?"
+      ],
+      "answer": "Is there Wi-Fi in the room?"
+    },
+    {
+      "id": "en.a1.there-is-are.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un turista ti chiede se c'è una farmacia qui vicino. Rispondi di no.",
+      "options": [
+        "No, there isn't.",
+        "No, there aren't.",
+        "No, it isn't.",
+        "No, there not."
+      ],
+      "answer": "No, there isn't."
+    }
+  ]
+}

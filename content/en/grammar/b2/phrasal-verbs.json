@@ -1,0 +1,196 @@
+{
+  "id": "en.b2.phrasal-verbs",
+  "level": "B2",
+  "title": "Phrasal verbs",
+  "rule": "I *phrasal verbs* sono verbi seguiti da una particella (*up*, *out*, *off*, *on*, *down*, *away*...) che spesso ne cambia il significato: *give* («dare») → *give up* («rinunciare»), *look* («guardare») → *look after* («prendersi cura di»). Sono molto frequenti nel parlato; nei testi formali si usa spesso un verbo unico (*put off* = *postpone*).\n\nMolti sono separabili: l'oggetto può stare prima o dopo la particella (*Turn off the light* / *Turn the light off*). Se l'oggetto è un pronome, va per forza in mezzo: *Turn it off*, non *Turn off it*.\n\nAltri sono inseparabili, soprattutto quelli con una preposizione: *look after the kids*, *look after them*. Quelli di tre parole sono sempre inseparabili: *look forward to*, *run out of*, *get along with*, *put up with*. Non c'è una regola sicura per riconoscerli: conviene impararli con un esempio.",
+  "table": {
+    "headers": [
+      "Tipo",
+      "Esempi",
+      "Con un pronome"
+    ],
+    "rows": [
+      [
+        "separabile",
+        "turn off, pick up, give back, fill out, put off",
+        "Turn it off. Pick her up."
+      ],
+      [
+        "inseparabile",
+        "look after, get over, come across, run into",
+        "Look after them."
+      ],
+      [
+        "tre parole",
+        "look forward to, run out of, put up with, get along with",
+        "I can't put up with him."
+      ],
+      [
+        "senza oggetto",
+        "wake up, show up, break down, grow up",
+        "My car broke down."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "Can you pick me up at the airport?",
+      "it": "Puoi venirmi a prendere all'aeroporto?"
+    },
+    {
+      "en": "We've run out of milk.",
+      "it": "Abbiamo finito il latte."
+    },
+    {
+      "en": "I'm looking forward to seeing you.",
+      "it": "Non vedo l'ora di vederti."
+    },
+    {
+      "en": "She gave up smoking two years ago.",
+      "it": "Ha smesso di fumare due anni fa."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Turn off it, please.",
+      "right": "Turn it off, please.",
+      "why": "Nei verbi separabili il pronome va in mezzo."
+    },
+    {
+      "wrong": "I'm looking forward to see you.",
+      "right": "I'm looking forward to seeing you.",
+      "why": "Qui to è una preposizione: segue -ing."
+    },
+    {
+      "wrong": "We ran out milk.",
+      "right": "We ran out of milk.",
+      "why": "Run out of ha tre parti."
+    },
+    {
+      "wrong": "I get along well my sister.",
+      "right": "I get along well with my sister.",
+      "why": "Get along with ha tre parti."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b2.phrasal-verbs.ex01",
+      "type": "fill",
+      "prompt": "Can you turn the music ___? It's too loud.",
+      "answers": [
+        "down"
+      ]
+    },
+    {
+      "id": "en.b2.phrasal-verbs.ex02",
+      "type": "fill",
+      "prompt": "I'm looking forward ___ meeting you.",
+      "answers": [
+        "to"
+      ]
+    },
+    {
+      "id": "en.b2.phrasal-verbs.ex03",
+      "type": "fill",
+      "prompt": "Please fill ___ this form.",
+      "answers": [
+        "out",
+        "in"
+      ]
+    },
+    {
+      "id": "en.b2.phrasal-verbs.ex04",
+      "type": "choice",
+      "prompt": "That jacket looks great. Why don't you try it ___?",
+      "options": [
+        "on",
+        "off",
+        "up"
+      ],
+      "answer": "on"
+    },
+    {
+      "id": "en.b2.phrasal-verbs.ex05",
+      "type": "choice",
+      "prompt": "The meeting has been ___ until next week. (rimandata)",
+      "options": [
+        "put off",
+        "put on",
+        "put up"
+      ],
+      "answer": "put off"
+    },
+    {
+      "id": "en.b2.phrasal-verbs.ex06",
+      "type": "choice",
+      "prompt": "Quale frase è corretta?",
+      "options": [
+        "Pick it up.",
+        "Pick up it."
+      ],
+      "answer": "Pick it up."
+    },
+    {
+      "id": "en.b2.phrasal-verbs.ex07",
+      "type": "choice",
+      "prompt": "I ran ___ an old friend at the supermarket. (incontrare per caso)",
+      "options": [
+        "into",
+        "over",
+        "out"
+      ],
+      "answer": "into"
+    },
+    {
+      "id": "en.b2.phrasal-verbs.ex08",
+      "type": "transform",
+      "prompt": "Sostituisci il nome con un pronome: Put on your coat.",
+      "answers": [
+        "Put it on."
+      ]
+    },
+    {
+      "id": "en.b2.phrasal-verbs.ex09",
+      "type": "fix",
+      "prompt": "We've run out gas.",
+      "answers": [
+        "We've run out of gas."
+      ]
+    },
+    {
+      "id": "en.b2.phrasal-verbs.ex10",
+      "type": "fix",
+      "prompt": "Can you look after for my cat?",
+      "answers": [
+        "Can you look after my cat?"
+      ]
+    },
+    {
+      "id": "en.b2.phrasal-verbs.ex11",
+      "type": "translate",
+      "prompt": "Ha smesso di fumare. (lei)",
+      "answers": [
+        "She gave up smoking.",
+        "She has given up smoking.",
+        "She's given up smoking.",
+        "She quit smoking.",
+        "She has quit smoking.",
+        "She's quit smoking.",
+        "She stopped smoking."
+      ]
+    },
+    {
+      "id": "en.b2.phrasal-verbs.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico ti chiede se vai d'accordo con tuo fratello. Rispondi di sì.",
+      "options": [
+        "Yes, we get along really well.",
+        "Yes, we get on along really well.",
+        "Yes, we get really well along.",
+        "Yes, we get along with really well."
+      ],
+      "answer": "Yes, we get along really well."
+    }
+  ]
+}

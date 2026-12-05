@@ -1,0 +1,192 @@
+{
+  "id": "en.b1.used-to",
+  "level": "B1",
+  "title": "Used to",
+  "rule": "*Used to* + verbo base indica abitudini o situazioni del passato che oggi non sono più vere: *I used to smoke* («fumavo», ora non più). *We used to live in Naples.* Corrisponde spesso all'imperfetto italiano.\n\nNegativa: *didn't use to*, senza *d* (*I didn't use to like vegetables*). Domanda: *Did you use to...?* Per un'azione singola o con una durata precisa si usa il *past simple*: *I lived in Naples for five years.*\n\nNon confondere *used to* + base (abitudine passata) con *be used to* + *-ing* («essere abituato a»): *I'm used to getting up early.*",
+  "table": {
+    "headers": [
+      "Forma",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "affermativa",
+        "used to + base",
+        "I used to play soccer."
+      ],
+      [
+        "negativa",
+        "didn't use to + base",
+        "She didn't use to drink coffee."
+      ],
+      [
+        "domanda",
+        "Did + soggetto + use to + base?",
+        "Did you use to live here?"
+      ],
+      [
+        "essere abituato",
+        "be used to + -ing",
+        "I'm used to working at night."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I used to have long hair.",
+      "it": "Avevo i capelli lunghi."
+    },
+    {
+      "en": "There used to be a movie theater here.",
+      "it": "Qui c'era un cinema."
+    },
+    {
+      "en": "Did you use to play any sports at school?",
+      "it": "A scuola facevi qualche sport?"
+    },
+    {
+      "en": "He's used to driving on the right.",
+      "it": "È abituato a guidare a destra."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I use to play tennis when I was young.",
+      "right": "I used to play tennis when I was young.",
+      "why": "Nelle frasi affermative si scrive used to."
+    },
+    {
+      "wrong": "I didn't used to like coffee.",
+      "right": "I didn't use to like coffee.",
+      "why": "Dopo did e didn't si scrive use to, senza d."
+    },
+    {
+      "wrong": "I used to go to Paris last year.",
+      "right": "I went to Paris last year.",
+      "why": "Used to è per abitudini ripetute, non per un'azione singola."
+    },
+    {
+      "wrong": "I'm used to get up early.",
+      "right": "I'm used to getting up early.",
+      "why": "Be used to vuole -ing."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b1.used-to.ex01",
+      "type": "fill",
+      "prompt": "When I was a child, I ___ (live) in the country.",
+      "answers": [
+        "used to live"
+      ]
+    },
+    {
+      "id": "en.b1.used-to.ex02",
+      "type": "fill",
+      "prompt": "She ___ (not / like) cats, but now she has three.",
+      "answers": [
+        "didn't use to like"
+      ]
+    },
+    {
+      "id": "en.b1.used-to.ex03",
+      "type": "choice",
+      "prompt": "___ you use to walk to school?",
+      "options": [
+        "Did",
+        "Do",
+        "Were"
+      ],
+      "answer": "Did"
+    },
+    {
+      "id": "en.b1.used-to.ex04",
+      "type": "choice",
+      "prompt": "There ___ a bakery on this corner.",
+      "options": [
+        "used to be",
+        "use to be",
+        "was used to be"
+      ],
+      "answer": "used to be"
+    },
+    {
+      "id": "en.b1.used-to.ex05",
+      "type": "choice",
+      "prompt": "I've lived in New York for years, so I'm used to ___ the subway.",
+      "options": [
+        "taking",
+        "take",
+        "took"
+      ],
+      "answer": "taking"
+    },
+    {
+      "id": "en.b1.used-to.ex06",
+      "type": "transform",
+      "prompt": "Riscrivi con «used to»: I smoked when I was younger, but I stopped.",
+      "answers": [
+        "I used to smoke when I was younger.",
+        "I used to smoke."
+      ]
+    },
+    {
+      "id": "en.b1.used-to.ex07",
+      "type": "fix",
+      "prompt": "We use to go camping every summer.",
+      "answers": [
+        "We used to go camping every summer."
+      ]
+    },
+    {
+      "id": "en.b1.used-to.ex08",
+      "type": "fix",
+      "prompt": "Did you used to have a dog?",
+      "answers": [
+        "Did you use to have a dog?"
+      ]
+    },
+    {
+      "id": "en.b1.used-to.ex09",
+      "type": "order",
+      "prompt": "Andavo al lavoro in bicicletta.",
+      "answers": [
+        "I used to ride my bike to work."
+      ]
+    },
+    {
+      "id": "en.b1.used-to.ex10",
+      "type": "translate",
+      "prompt": "Mio nonno faceva il pescatore.",
+      "answers": [
+        "My grandfather used to be a fisherman.",
+        "My grandpa used to be a fisherman.",
+        "My grandfather was a fisherman.",
+        "My grandpa was a fisherman."
+      ]
+    },
+    {
+      "id": "en.b1.used-to.ex11",
+      "type": "translate",
+      "prompt": "Non sono abituato al freddo.",
+      "answers": [
+        "I'm not used to the cold.",
+        "I'm not used to cold weather."
+      ]
+    },
+    {
+      "id": "en.b1.used-to.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico vede una tua vecchia foto con i capelli lunghi. Gli spieghi che una volta li portavi così.",
+      "options": [
+        "I used to have long hair.",
+        "I use to have long hair.",
+        "I was used to have long hair.",
+        "I used to having long hair."
+      ],
+      "answer": "I used to have long hair."
+    }
+  ]
+}

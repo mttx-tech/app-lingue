@@ -1,0 +1,187 @@
+{
+  "id": "en.a2.present-continuous",
+  "level": "A2",
+  "title": "Present continuous",
+  "rule": "Il *present continuous* descrive azioni in corso adesso (*I'm cooking*, «sto cucinando») o in questo periodo (*She's studying for an exam this month*). Si forma con *to be* + verbo in *-ing*.\n\nOrtografia: si toglie la *-e* finale (*make* → *making*, *write* → *writing*); si raddoppia la consonante finale quando la parola finisce con una sola vocale accentata + consonante (*run* → *running*, *swim* → *swimming*, *stop* → *stopping*); *-ie* diventa *-y* (*lie* → *lying*).\n\nNegativa: *I'm not working*, *she isn't working*. Domanda: *Are you working?* *What are you doing?* Spesso si accompagna a *now*, *right now*, *at the moment*, *today*, *this week*.",
+  "table": {
+    "headers": [
+      "Forma",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "affermativa",
+        "soggetto + am/is/are + -ing",
+        "She's reading."
+      ],
+      [
+        "negativa",
+        "soggetto + am/is/are not + -ing",
+        "They aren't listening."
+      ],
+      [
+        "domanda",
+        "am/is/are + soggetto + -ing?",
+        "Is it raining?"
+      ],
+      [
+        "con parola interrogativa",
+        "What/Where + am/is/are + soggetto + -ing?",
+        "What are you doing?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I'm talking on the phone right now.",
+      "it": "Sto parlando al telefono in questo momento."
+    },
+    {
+      "en": "Look! It's snowing.",
+      "it": "Guarda! Nevica."
+    },
+    {
+      "en": "What are you reading?",
+      "it": "Cosa stai leggendo?"
+    },
+    {
+      "en": "We aren't staying at a hotel this time.",
+      "it": "Questa volta non stiamo in albergo."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I working now.",
+      "right": "I'm working now.",
+      "why": "Serve sempre to be prima del verbo in -ing."
+    },
+    {
+      "wrong": "She is writeing an email.",
+      "right": "She is writing an email.",
+      "why": "Si toglie la -e finale prima di -ing."
+    },
+    {
+      "wrong": "Where you are going?",
+      "right": "Where are you going?",
+      "why": "Nella domanda to be va prima del soggetto."
+    },
+    {
+      "wrong": "He is runing in the park.",
+      "right": "He is running in the park.",
+      "why": "Run raddoppia la n: running."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.a2.present-continuous.ex01",
+      "type": "fill",
+      "prompt": "Be quiet! The baby ___ (sleep).",
+      "answers": [
+        "is sleeping",
+        "'s sleeping"
+      ]
+    },
+    {
+      "id": "en.a2.present-continuous.ex02",
+      "type": "fill",
+      "prompt": "I ___ (not / watch) TV. You can turn it off.",
+      "answers": [
+        "am not watching"
+      ]
+    },
+    {
+      "id": "en.a2.present-continuous.ex03",
+      "type": "fill",
+      "prompt": "They ___ (swim) in the lake right now.",
+      "answers": [
+        "are swimming"
+      ]
+    },
+    {
+      "id": "en.a2.present-continuous.ex04",
+      "type": "choice",
+      "prompt": "What ___ you doing?",
+      "options": [
+        "are",
+        "is",
+        "do"
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "en.a2.present-continuous.ex05",
+      "type": "choice",
+      "prompt": "Look! The bus ___.",
+      "options": [
+        "is coming",
+        "comes",
+        "coming"
+      ],
+      "answer": "is coming"
+    },
+    {
+      "id": "en.a2.present-continuous.ex06",
+      "type": "transform",
+      "prompt": "Fai la domanda: She is cooking dinner.",
+      "answers": [
+        "Is she cooking dinner?"
+      ]
+    },
+    {
+      "id": "en.a2.present-continuous.ex07",
+      "type": "transform",
+      "prompt": "Rendi negativa: We are waiting for you.",
+      "answers": [
+        "We aren't waiting for you."
+      ]
+    },
+    {
+      "id": "en.a2.present-continuous.ex08",
+      "type": "fix",
+      "prompt": "He is siting on the sofa.",
+      "answers": [
+        "He is sitting on the sofa.",
+        "He's sitting on the sofa."
+      ]
+    },
+    {
+      "id": "en.a2.present-continuous.ex09",
+      "type": "fix",
+      "prompt": "I am study English this year.",
+      "answers": [
+        "I'm studying English this year."
+      ]
+    },
+    {
+      "id": "en.a2.present-continuous.ex10",
+      "type": "order",
+      "prompt": "Cosa stai mangiando?",
+      "answers": [
+        "What are you eating?"
+      ]
+    },
+    {
+      "id": "en.a2.present-continuous.ex11",
+      "type": "translate",
+      "prompt": "Sta piovendo.",
+      "answers": [
+        "It's raining.",
+        "It is raining."
+      ]
+    },
+    {
+      "id": "en.a2.present-continuous.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico ti chiama e ti chiede cosa stai facendo. Stai cucinando.",
+      "options": [
+        "I'm cooking.",
+        "I cook.",
+        "I'm cook.",
+        "I cooking."
+      ],
+      "answer": "I'm cooking."
+    }
+  ]
+}

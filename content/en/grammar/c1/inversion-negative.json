@@ -1,0 +1,201 @@
+{
+  "id": "en.c1.inversion-negative",
+  "level": "C1",
+  "title": "Inversione dopo espressioni negative",
+  "rule": "Nello stile formale o enfatico, quando una frase comincia con un'espressione negativa o restrittiva, ausiliare e soggetto si invertono come nelle domande: *Never have I seen such a mess* («non ho mai visto un tale disordine»). *Rarely do we meet people like her.*\n\nEspressioni tipiche: *never*, *rarely*, *seldom*, *little* (*Little did he know...*), *not only... but also*, *no sooner... than*, *hardly* / *scarcely... when*, *under no circumstances*, *at no time*, *not until*, *only then*, *only after*. Se manca un ausiliare si usa *do/does/did*: *Not only did she win, but she also broke the record.*\n\nCon *no sooner* e *hardly* si usa di solito il *past perfect*: *No sooner had I sat down than the phone rang* («mi ero appena seduto quando squillò il telefono»). Con *not until* e *only after* l'inversione va nella seconda parte: *Not until I got home did I realize I had lost my wallet.* Nel parlato quotidiano queste strutture suonano enfatiche o letterarie.",
+  "table": {
+    "headers": [
+      "Espressione",
+      "Struttura",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "never / rarely / seldom",
+        "+ ausiliare + soggetto",
+        "Seldom have I felt so tired."
+      ],
+      [
+        "not only",
+        "+ ausiliare + soggetto..., but also",
+        "Not only did he lie, but he also stole."
+      ],
+      [
+        "no sooner / hardly",
+        "+ had + soggetto + participio... than / when",
+        "Hardly had we left when it started to rain."
+      ],
+      [
+        "under no circumstances",
+        "+ ausiliare + soggetto",
+        "Under no circumstances should you open this door."
+      ],
+      [
+        "not until / only after",
+        "inversione nella seconda parte",
+        "Only after the meeting did I understand."
+      ],
+      [
+        "little",
+        "+ did + soggetto + base",
+        "Little did they know the truth."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "Never have I seen such a beautiful sunset.",
+      "it": "Non ho mai visto un tramonto così bello."
+    },
+    {
+      "en": "Not only is she smart, but she is also very kind.",
+      "it": "Non solo è intelligente, ma è anche molto gentile."
+    },
+    {
+      "en": "No sooner had we arrived than it started to snow.",
+      "it": "Eravamo appena arrivati quando ha cominciato a nevicare."
+    },
+    {
+      "en": "Under no circumstances should you share your password.",
+      "it": "Non devi condividere la password per nessun motivo."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Never I have seen anything like it.",
+      "right": "Never have I seen anything like it.",
+      "why": "Dopo never a inizio frase serve l'inversione."
+    },
+    {
+      "wrong": "Not only she sings, but she also dances.",
+      "right": "Not only does she sing, but she also dances.",
+      "why": "Senza un ausiliare si usa do/does/did."
+    },
+    {
+      "wrong": "No sooner had I arrived when the meeting started.",
+      "right": "No sooner had I arrived than the meeting started.",
+      "why": "No sooner va con than; hardly e scarcely vanno con when."
+    },
+    {
+      "wrong": "Only after I read it I understood.",
+      "right": "Only after I read it did I understand.",
+      "why": "Con only after l'inversione va nella seconda parte."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c1.inversion-negative.ex01",
+      "type": "fill",
+      "prompt": "Rarely ___ he arrive on time.",
+      "answers": [
+        "does"
+      ]
+    },
+    {
+      "id": "en.c1.inversion-negative.ex02",
+      "type": "fill",
+      "prompt": "Never ___ I been so embarrassed.",
+      "answers": [
+        "have"
+      ]
+    },
+    {
+      "id": "en.c1.inversion-negative.ex03",
+      "type": "fill",
+      "prompt": "No sooner had we sat down ___ the lights went out.",
+      "answers": [
+        "than"
+      ]
+    },
+    {
+      "id": "en.c1.inversion-negative.ex04",
+      "type": "choice",
+      "prompt": "Not only ___ the exam, but she also got the highest grade.",
+      "options": [
+        "did she pass",
+        "she passed",
+        "she did pass"
+      ],
+      "answer": "did she pass"
+    },
+    {
+      "id": "en.c1.inversion-negative.ex05",
+      "type": "choice",
+      "prompt": "Hardly had I closed my eyes ___ the alarm went off.",
+      "options": [
+        "when",
+        "than",
+        "that"
+      ],
+      "answer": "when"
+    },
+    {
+      "id": "en.c1.inversion-negative.ex06",
+      "type": "choice",
+      "prompt": "Under no circumstances ___ leave the building.",
+      "options": [
+        "should you",
+        "you should",
+        "you"
+      ],
+      "answer": "should you"
+    },
+    {
+      "id": "en.c1.inversion-negative.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con «Never»: I have never tasted such delicious food.",
+      "answers": [
+        "Never have I tasted such delicious food."
+      ]
+    },
+    {
+      "id": "en.c1.inversion-negative.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «Little»: He didn't know that the police were watching him.",
+      "answers": [
+        "Little did he know that the police were watching him.",
+        "Little did he know the police were watching him."
+      ]
+    },
+    {
+      "id": "en.c1.inversion-negative.ex09",
+      "type": "fix",
+      "prompt": "Seldom we go to the theater these days. (con inversione)",
+      "answers": [
+        "Seldom do we go to the theater these days."
+      ]
+    },
+    {
+      "id": "en.c1.inversion-negative.ex10",
+      "type": "fix",
+      "prompt": "Not until I got home I noticed the mistake. (con inversione)",
+      "answers": [
+        "Not until I got home did I notice the mistake."
+      ]
+    },
+    {
+      "id": "en.c1.inversion-negative.ex11",
+      "type": "translate",
+      "prompt": "Solo allora ho capito cosa era successo.",
+      "answers": [
+        "Only then did I understand what had happened.",
+        "Only then did I realize what had happened.",
+        "Only then did I understand what happened.",
+        "Only then did I realize what happened."
+      ]
+    },
+    {
+      "id": "en.c1.inversion-negative.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "In un discorso formale vuoi sottolineare che l'azienda non ha mai avuto un anno così positivo.",
+      "options": [
+        "Never before has our company had such a successful year.",
+        "Never before our company has had such a successful year.",
+        "Never before did our company has such a successful year.",
+        "Never before has had our company such a successful year."
+      ],
+      "answer": "Never before has our company had such a successful year."
+    }
+  ]
+}

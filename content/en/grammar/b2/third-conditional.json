@@ -1,0 +1,192 @@
+{
+  "id": "en.b2.third-conditional",
+  "level": "B2",
+  "title": "Terzo condizionale",
+  "rule": "Il terzo condizionale (*If* + *past perfect*, *would have* + participio) parla di situazioni passate che non sono avvenute e delle loro conseguenze immaginarie: *If I had left earlier, I would have caught the train* («se fossi partito prima, avrei preso il treno»). Si usa spesso per rimpianti e critiche.\n\nAl posto di *would have* si possono usare *could have* («avrei potuto») e *might have* («forse avrei»): *If you had asked me, I could have helped you*.\n\nNel parlato le forme si contraggono: *If I'd known, I'd have come*. Il primo *'d* è *had*, il secondo è *would*. Errore tipico degli italiani: mettere *would* dopo *if* (*If I would have known*). Dopo *if* va sempre il *past perfect*.",
+  "table": {
+    "headers": [
+      "Parte",
+      "Forma",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "condizione",
+        "If + past perfect",
+        "If she had studied,"
+      ],
+      [
+        "conseguenza",
+        "would have + participio",
+        "she would have passed."
+      ],
+      [
+        "possibilità",
+        "could / might have + participio",
+        "we could have won."
+      ],
+      [
+        "forma contratta",
+        "If I'd + participio, I'd have + participio",
+        "If I'd known, I'd have called."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "If we had taken a taxi, we wouldn't have missed the flight.",
+      "it": "Se avessimo preso un taxi, non avremmo perso il volo."
+    },
+    {
+      "en": "If you had told me, I would have helped you.",
+      "it": "Se me l'avessi detto, ti avrei aiutato."
+    },
+    {
+      "en": "She might have won if she hadn't fallen.",
+      "it": "Forse avrebbe vinto se non fosse caduta."
+    },
+    {
+      "en": "What would you have done in my place?",
+      "it": "Cosa avresti fatto al mio posto?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "If I would have known, I would have come.",
+      "right": "If I had known, I would have come.",
+      "why": "Dopo if serve il past perfect, non would."
+    },
+    {
+      "wrong": "If I had studied, I would pass.",
+      "right": "If I had studied, I would have passed.",
+      "why": "La conseguenza nel passato vuole would have + participio."
+    },
+    {
+      "wrong": "If she had came, she would have enjoyed it.",
+      "right": "If she had come, she would have enjoyed it.",
+      "why": "Il participio di come è come."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.b2.third-conditional.ex01",
+      "type": "fill",
+      "prompt": "If I ___ (know) about the party, I would have gone.",
+      "answers": [
+        "had known"
+      ]
+    },
+    {
+      "id": "en.b2.third-conditional.ex02",
+      "type": "fill",
+      "prompt": "If you had asked me, I ___ (help) you.",
+      "answers": [
+        "would have helped"
+      ]
+    },
+    {
+      "id": "en.b2.third-conditional.ex03",
+      "type": "fill",
+      "prompt": "We ___ (not / get) lost if we had used the GPS.",
+      "answers": [
+        "wouldn't have gotten",
+        "wouldn't have got"
+      ]
+    },
+    {
+      "id": "en.b2.third-conditional.ex04",
+      "type": "choice",
+      "prompt": "If they had left earlier, they ___ the train.",
+      "options": [
+        "would have caught",
+        "would catch",
+        "had caught"
+      ],
+      "answer": "would have caught"
+    },
+    {
+      "id": "en.b2.third-conditional.ex05",
+      "type": "choice",
+      "prompt": "If I ___ harder, I would have passed the exam.",
+      "options": [
+        "had studied",
+        "would have studied",
+        "studied"
+      ],
+      "answer": "had studied"
+    },
+    {
+      "id": "en.b2.third-conditional.ex06",
+      "type": "choice",
+      "prompt": "Nella frase «If I'd known, I'd have called» i due 'd significano:",
+      "options": [
+        "had... would",
+        "would... had",
+        "would... would"
+      ],
+      "answer": "had... would"
+    },
+    {
+      "id": "en.b2.third-conditional.ex07",
+      "type": "transform",
+      "prompt": "Esprimi il rimpianto partendo da «If I»: I didn't see the sign, so I didn't stop.",
+      "answers": [
+        "If I had seen the sign, I would have stopped.",
+        "If I'd seen the sign, I would have stopped.",
+        "If I had seen the sign, I'd have stopped.",
+        "If I'd seen the sign, I'd have stopped."
+      ]
+    },
+    {
+      "id": "en.b2.third-conditional.ex08",
+      "type": "fix",
+      "prompt": "If you would have called me, I would have come.",
+      "answers": [
+        "If you had called me, I would have come.",
+        "If you'd called me, I would have come.",
+        "If you had called me, I'd have come.",
+        "If you'd called me, I'd have come."
+      ]
+    },
+    {
+      "id": "en.b2.third-conditional.ex09",
+      "type": "fix",
+      "prompt": "If he had saw the car, he would have stopped.",
+      "answers": [
+        "If he had seen the car, he would have stopped."
+      ]
+    },
+    {
+      "id": "en.b2.third-conditional.ex10",
+      "type": "order",
+      "prompt": "Cosa avresti fatto?",
+      "answers": [
+        "What would you have done?"
+      ]
+    },
+    {
+      "id": "en.b2.third-conditional.ex11",
+      "type": "translate",
+      "prompt": "Se avessi saputo, sarei venuto.",
+      "answers": [
+        "If I had known, I would have come.",
+        "If I'd known, I would have come.",
+        "If I had known, I'd have come.",
+        "If I'd known, I'd have come."
+      ]
+    },
+    {
+      "id": "en.b2.third-conditional.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico è arrivato tardi alla festa e non ha trovato più torta. Gli dici che se fosse arrivato prima l'avrebbe assaggiata.",
+      "options": [
+        "If you'd come earlier, you would have had some cake.",
+        "If you would come earlier, you would have had some cake.",
+        "If you came earlier, you would have had some cake.",
+        "If you'd come earlier, you would had some cake."
+      ],
+      "answer": "If you'd come earlier, you would have had some cake."
+    }
+  ]
+}
