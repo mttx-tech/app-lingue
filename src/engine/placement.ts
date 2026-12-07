@@ -14,6 +14,12 @@ export interface PlacementResult {
   start: Level;
 }
 
+/** Prima lezione non completata dal livello di partenza in su; se non c'è, la prima rimasta. */
+export function nextLesson<T extends { id: string; level: Level }>(lessons: T[], completed: Set<string>, start: Level = 'A1'): T | undefined {
+  const open = lessons.filter((l) => !completed.has(l.id));
+  return open.find((l) => levelIndex(l.level) >= levelIndex(start)) ?? open[0];
+}
+
 export function placementResult(answers: { level: Level; correct: boolean }[]): PlacementResult {
   const scores = levels.map((level) => {
     const items = answers.filter((a) => a.level === level);

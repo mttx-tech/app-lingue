@@ -1,13 +1,18 @@
 import { completeLesson, uncompleteLesson } from '../db/progress.ts';
 import { lessons } from '../engine/content.ts';
-import { levels } from '../schema/content.ts';
+import { nextLesson } from '../engine/placement.ts';
+import { levels, type Level } from '../schema/content.ts';
 import { AudioButton } from '../ui/AudioButton.tsx';
 import { Marked, Page, Row } from '../ui/components.tsx';
 import { Exercises } from './Exercises.tsx';
 
-export function Grammar({ lessonId, view, completed }: { lessonId?: string; view?: string; completed: Set<string> }) {
+/** Tendine aperte o chiuse a mano: restano così tornando da una lezione, fino alla chiusura dell'app. */
+const toggled = new Map<Level, boolean>();
+
+export function Grammar({ lessonId, view, completed, start }: { lessonId?: string; view?: string; completed: Set<string>; start?: Level }) {
   const lesson = lessons.find((l) => l.id === lessonId);
   if (!lesson) {
+    const studying = nextLesson(lessons, completed, start)?.level;
     return (
       <Page title="Grammatica">
         {levels.map((level) => {
@@ -15,12 +20,15 @@ export function Grammar({ lessonId, view, completed }: { lessonId?: string; view
           if (items.length === 0) return null;
           const done = items.filter((l) => completed.has(l.id)).length;
           return (
-            <section key={level}>
-              <h2>{level} <span className="muted">· {done} / {items.length} completate</span></h2>
+            <details className="level" key={level} open={toggled.get(level) ?? level === studying}>
+              <summary className="card" onClick={(e) => toggled.set(level, !(e.currentTarget.parentElement as HTMLDetailsElement).open)}>
+                <h2>{level}</h2>
+                <span className="muted">{done}/{items.length} completate</span>
+              </summary>
               {items.map((l) => (
                 <Row key={l.id} href={`#/grammar/${l.id}`} title={l.title} detail={completed.has(l.id) ? '✓ completata' : undefined} />
               ))}
-            </section>
+            </details>
           );
         })}
       </Page>

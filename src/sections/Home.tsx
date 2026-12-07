@@ -1,16 +1,13 @@
 import type { getSummary } from '../db/progress.ts';
 import { skipPlacement } from '../db/placement.ts';
 import { lessons } from '../engine/content.ts';
-import { levelIndex } from '../engine/placement.ts';
+import { nextLesson } from '../engine/placement.ts';
 import { Page, Row } from '../ui/components.tsx';
 
 export type Summary = Awaited<ReturnType<typeof getSummary>>;
 
 export function Home({ summary }: { summary: Summary }) {
-  const start = summary.placement?.start ?? 'A1';
-  const open = lessons.filter((l) => !summary.completed.has(l.id));
-  // Prima lezione non completata dal livello di partenza in su; se non c'è, la prima rimasta.
-  const next = open.find((l) => levelIndex(l.level) >= levelIndex(start)) ?? open[0];
+  const next = nextLesson(lessons, summary.completed, summary.placement?.start);
   return (
     <Page title="Inglese">
       <p className="muted">15 minuti al giorno. Prima la regola, poi l’allenamento.</p>

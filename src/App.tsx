@@ -30,7 +30,7 @@ export function App() {
 
   let screen;
   switch (section) {
-    case 'grammar': screen = <Grammar lessonId={param} view={sub} completed={summary.completed} />; break;
+    case 'grammar': screen = <Grammar lessonId={param} view={sub} completed={summary.completed} start={summary.placement?.start} />; break;
     case 'listening': screen = <Listening activity={param} param={sub} />; break;
     case 'vocab': screen = <Vocab param={param} />; break;
     case 'game': screen = <Game mode={param} due={summary.due} />; break;

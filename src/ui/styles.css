@@ -51,6 +51,12 @@ th, td { border: 1px solid var(--border); padding: 8px; text-align: left; }
 a.button { text-decoration: none; }
 .card a:not(.button), p a { color: var(--accent); }
 a.card.row { color: inherit; }
+.level summary { display: flex; align-items: center; gap: 12px; min-height: 52px; cursor: pointer; list-style: none; }
+.level summary::-webkit-details-marker { display: none; }
+.level summary h2 { margin: 0; }
+.level summary .muted { margin-left: auto; }
+.level summary::after { content: '▸'; color: var(--accent); }
+.level[open] summary::after { content: '▾'; }
 .option { display: block; width: 100%; min-height: 48px; margin: 8px 0; padding: 8px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); font: inherit; text-align: left; cursor: pointer; overflow-wrap: anywhere; }
 .option:disabled { cursor: default; }
 .option.right { color: var(--ok); background: var(--ok-bg); border-color: var(--ok); }
