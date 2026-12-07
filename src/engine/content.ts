@@ -2,9 +2,10 @@
 // La validazione avviene in fase di build (scripts/validate.ts).
 import courseJson from '../../content/en/course.json';
 import placementJson from '../../content/en/placement.json';
-import type { Course, Lesson, Placement, VocabFile, Word } from '../schema/content.ts';
+import type { Course, Lesson, ListeningFile, Placement, VocabFile, Word } from '../schema/content.ts';
 
 const lessonFiles = import.meta.glob<Lesson>('../../content/en/grammar/**/*.json', { eager: true, import: 'default' });
+const listeningFiles = import.meta.glob<ListeningFile>('../../content/en/listening/*.json', { eager: true, import: 'default' });
 const vocabFiles = import.meta.glob<VocabFile>('../../content/en/vocab/*.json', { eager: true, import: 'default' });
 
 export const course = courseJson as unknown as Course;
@@ -29,3 +30,7 @@ export function findCardContent(id: string) {
   const word = findWord(id);
   return word ? { type: 'word' as const, word } : undefined;
 }
+
+/** Il file di Ascolto del tipo richiesto. */
+export const listening = <T extends ListeningFile['type']>(type: T) =>
+  Object.values(listeningFiles).find((f) => f.type === type) as Extract<ListeningFile, { type: T }>;

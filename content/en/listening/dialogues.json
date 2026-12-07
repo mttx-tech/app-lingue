@@ -10,6 +10,7 @@
         "A": "Barista",
         "B": "Anna"
       },
+      "male": "A",
       "lines": [
         {
           "speaker": "A",
@@ -82,6 +83,7 @@
         "A": "Luca",
         "B": "Emma"
       },
+      "male": "A",
       "lines": [
         {
           "speaker": "A",
@@ -163,6 +165,7 @@
         "A": "Turista",
         "B": "Passante"
       },
+      "male": "B",
       "lines": [
         {
           "speaker": "A",
@@ -244,6 +247,7 @@
         "A": "Receptionist",
         "B": "Marco"
       },
+      "male": "B",
       "lines": [
         {
           "speaker": "A",
@@ -325,6 +329,7 @@
         "A": "Dottoressa",
         "B": "Paolo"
       },
+      "male": "B",
       "lines": [
         {
           "speaker": "A",
@@ -406,6 +411,7 @@
         "A": "Sara",
         "B": "Tom"
       },
+      "male": "B",
       "lines": [
         {
           "speaker": "A",
@@ -487,6 +493,7 @@
         "A": "Laura",
         "B": "Mr. Davis"
       },
+      "male": "B",
       "lines": [
         {
           "speaker": "A",
@@ -565,9 +572,10 @@
       "title": "Colloquio di lavoro",
       "situation": "Giulia sostiene un colloquio per un nuovo lavoro.",
       "speakers": {
-        "A": "Selezionatrice",
+        "A": "Selezionatore",
         "B": "Giulia"
       },
+      "male": "A",
       "lines": [
         {
           "speaker": "A",

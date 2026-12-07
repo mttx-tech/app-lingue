@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { listeningClips } from '../src/engine/audio.ts';
 import { listeningFileSchema, type ListeningFile } from '../src/schema/content.ts';
 
 const files: ListeningFile[] = readdirSync('content/en/listening').map((f) =>
@@ -28,5 +29,15 @@ describe('contenuti di Ascolto', () => {
       expect(unit.pairs.length, unit.id).toBeGreaterThanOrEqual(5);
       for (const [a, b] of unit.pairs) expect(a.ipa, `${unit.id} ${a.en}`).not.toBe(b.ipa);
     }
+  });
+});
+
+describe('voci della sezione Ascolto', () => {
+  it('solo il personaggio maschile di un dialogo usa la seconda voce', () => {
+    const clips = listeningClips(files, 'principale', 'seconda');
+    const dialogues = byType('dialogue').items;
+    const expected = dialogues.flatMap((d) => d.lines.filter((l) => l.speaker === d.male)).length;
+    expect(clips.filter((c) => c.voice === 'seconda')).toHaveLength(expected);
+    expect(expected).toBe(dialogues.length * 4);
   });
 });

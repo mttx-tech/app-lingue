@@ -2,7 +2,7 @@
   "lang": "en",
   "name": "Inglese",
   "variant": "en-US",
-  "tts": { "languageCode": "en-US", "voice": "en-US-Neural2-F" },
+  "tts": { "languageCode": "en-US", "voice": "en-US-Neural2-F", "altVoice": "en-US-Neural2-D" },
   "topics": [
     {
       "id": "people",

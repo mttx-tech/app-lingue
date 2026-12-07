@@ -1,3 +1,5 @@
+import type { ListeningFile } from '../schema/content.ts';
+
 // Audio: nome del file (hash SHA-1 di voce + testo) ed elenco dei testi da sintetizzare.
 // Usato sia dallo script scripts/generate-audio.ts sia dall'app (stesso calcolo, nessuna deriva).
 
@@ -11,6 +13,8 @@ export async function audioKey(voice: string, text: string): Promise<string> {
   return [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, '0')).join('');
 }
 
+export interface Clip { voice: string; text: string }
+
 interface WithExamples { examples: { en: string }[] }
 
 /** Tutti i testi inglesi che ricevono audio: parole, esempi delle parole ed esempi delle lezioni. */
@@ -22,4 +26,38 @@ export function collectTexts(lessons: WithExamples[], words: (WithExamples & { e
     for (const e of word.examples) texts.add(normalizeText(e.en));
   }
   return [...texts].filter(Boolean).sort();
+}
+
+/** Testi della sezione Ascolto; nei dialoghi il personaggio maschile usa la seconda voce. */
+export function listeningClips(files: ListeningFile[], voice: string, altVoice: string): Clip[] {
+  return files.flatMap((file): Clip[] => {
+    const main = (text: string): Clip => ({ voice, text });
+    switch (file.type) {
+      case 'minimal-pair':
+        return file.units.flatMap((u) => u.pairs.flatMap((pair) => pair.map((w) => main(w.en))));
+      case 'pick-meaning':
+      case 'dictation':
+        return file.items.map((i) => main(i.en));
+      case 'dialogue':
+        return file.items.flatMap((d) => d.lines.map((l) => ({ voice: l.speaker === d.male ? altVoice : voice, text: l.en })));
+      case 'shadowing':
+        return file.items.flatMap((s) => s.sentences.map((x) => main(x.en)));
+    }
+  });
+}
+
+/** Tutte le clip necessarie, per chiave (nome del file). */
+export async function allClips(
+  tts: { voice: string; altVoice: string },
+  lessons: WithExamples[],
+  words: (WithExamples & { en: string })[],
+  listening: ListeningFile[],
+): Promise<Map<string, Clip>> {
+  const clips = [
+    ...collectTexts(lessons, words).map((text) => ({ voice: tts.voice, text })),
+    ...listeningClips(listening, tts.voice, tts.altVoice),
+  ];
+  const map = new Map<string, Clip>();
+  for (const clip of clips) map.set(await audioKey(clip.voice, clip.text), { voice: clip.voice, text: normalizeText(clip.text) });
+  return map;
 }

@@ -14,6 +14,14 @@ export const setGrade = (value: GradeId) => db.settings.put({ key: 'grade', valu
 
 export const getActivityDays = () => readList<number>('activityDays');
 
+/** Segna il giorno come studiato (conta per la serie di giorni). */
+export async function markActivity(now = new Date()): Promise<void> {
+  await db.transaction('rw', db.settings, async () => {
+    const days = await getActivityDays();
+    if (!days.includes(startOfDay(now))) await db.settings.put({ key: 'activityDays', value: [...days, startOfDay(now)] });
+  });
+}
+
 export interface Outcome { points: number; record: number; newRecord: boolean; promotedTo?: GradeId }
 
 export async function saveGame(mode: ModeId, result: GameResult, now = new Date()): Promise<Outcome> {

@@ -12,7 +12,7 @@ export const courseSchema = z.strictObject({
   variant: text,
   dir: z.enum(['ltr', 'rtl']).default('ltr'),
   /** Voce di Google Text-to-Speech usata per l'audio. */
-  tts: z.strictObject({ languageCode: text, voice: text }),
+  tts: z.strictObject({ languageCode: text, voice: text, altVoice: text }),
   topics: z.array(z.strictObject({ id: text, title: text })).min(1),
   /** Ordine delle lezioni di grammatica nel corso. */
   grammar: z.array(id).min(1),
@@ -80,6 +80,8 @@ export const listeningFileSchema = z.discriminatedUnion('type', [
     items: z.array(z.strictObject({
       id, level, title: text, situation: text,
       speakers: z.strictObject({ A: text, B: text }),
+      /** Personaggio con la voce maschile (tts.altVoice). */
+      male: z.enum(['A', 'B']),
       lines: z.array(z.strictObject({ speaker: z.enum(['A', 'B']), en: text, it: text })).min(4),
       questions: z.array(question).min(1),
     })).min(1),

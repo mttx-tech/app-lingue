@@ -70,6 +70,8 @@ a.card.row { color: inherit; }
 em[lang='en'] { font-style: italic; }
 .audio { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
 .audio-button { min-height: 44px; padding: 8px 14px; border: 1px solid var(--border); border-radius: 12px; background: var(--accent-bg); color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; }
+.line { display: flex; flex-direction: column; gap: 4px; }
+.line.playing { border-color: var(--accent); background: var(--accent-bg); }
 .nav { position: fixed; inset: auto 0 0 0; display: flex; justify-content: center; background: var(--surface); border-top: 1px solid var(--border); padding-bottom: env(safe-area-inset-bottom); }
 .nav a { flex: 1; max-width: 128px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 0; color: var(--muted); text-decoration: none; font-size: 0.7rem; }
 .nav a[aria-current='page'] { color: var(--accent); font-weight: 600; }

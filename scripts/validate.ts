@@ -2,7 +2,8 @@
 // Il controllo degli mp3 arriva allo step 8.
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, sep } from 'node:path';
-import { audioKey, collectTexts } from '../src/engine/audio.ts';
+import { allClips } from '../src/engine/audio.ts';
+import type { ListeningFile } from '../src/schema/content.ts';
 import { courseSchema, lessonSchema, levels, listeningFileSchema, placementSchema, vocabFileSchema } from '../src/schema/content.ts';
 
 const errors: string[] = [];
@@ -16,7 +17,8 @@ const files = (readdirSync('content', { recursive: true }) as string[]).filter((
 // course.json per primo: serve a controllare i riferimenti.
 files.sort((a, b) => Number(b.endsWith('course.json')) - Number(a.endsWith('course.json')));
 
-const courses = new Map<string, { topics: Set<string>; grammar: string[]; voice: string }>();
+const courses = new Map<string, { topics: Set<string>; grammar: string[]; tts: { voice: string; altVoice: string } }>();
+const allListening = new Map<string, ListeningFile[]>();
 const allLessons = new Map<string, { examples: { en: string }[] }[]>();
 const allWords = new Map<string, { en: string; examples: { en: string }[] }[]>();
 const push = <T>(map: Map<string, T[]>, lang: string, items: T[]) => map.set(lang, [...(map.get(lang) ?? []), ...items]);
@@ -32,7 +34,7 @@ for (const relative of files) {
     const data: unknown = JSON.parse(readFileSync(file, 'utf8'));
     if (kind === 'course.json') {
       const course = courseSchema.parse(data);
-      courses.set(lang, { topics: new Set(course.topics.map((t) => t.id)), grammar: course.grammar, voice: course.tts.voice });
+      courses.set(lang, { topics: new Set(course.topics.map((t) => t.id)), grammar: course.grammar, tts: course.tts });
     } else if (kind === 'placement.json') {
       const placement = placementSchema.parse(data);
       for (const q of placement.questions) {
@@ -79,6 +81,7 @@ for (const relative of files) {
       }
     } else if (kind === 'listening') {
       const data2 = listeningFileSchema.parse(data);
+      push(allListening, lang, [data2]);
       const inOptions = (where: string, options: string[], answer: string) => {
         if (!options.includes(answer)) fail(`${where}: la risposta non è tra le opzioni`);
         if (new Set(options).size !== options.length) fail(`${where}: opzioni ripetute`);
@@ -120,8 +123,7 @@ for (const [lang, course] of courses) {
 // Audio: l'elenco dei file presenti deve corrispondere ai file su disco. I file mancanti non bloccano
 // la build (si generano con scripts/generate-audio.ts); con --strict-audio sì.
 for (const [lang, course] of courses) {
-  const keys = new Map<string, string>();
-  for (const text of collectTexts(allLessons.get(lang) ?? [], allWords.get(lang) ?? [])) keys.set(await audioKey(course.voice, text), text);
+  const keys = await allClips(course.tts, allLessons.get(lang) ?? [], allWords.get(lang) ?? [], allListening.get(lang) ?? []);
   const manifestFile = `content/${lang}/audio-manifest.json`;
   const listed = new Set<string>(existsSync(manifestFile) ? JSON.parse(readFileSync(manifestFile, 'utf8')) : []);
   for (const key of listed) {

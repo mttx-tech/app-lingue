@@ -243,14 +243,15 @@ dict('B2', [
 
 // ---------------------------------------------------------------------------------------
 // Dialoghi: battute «A|inglese|italiano» o «B|...», domande «domanda|giusta|sbagliata|sbagliata».
-const dialogue = (level, slug, title, situation, speakers, lines, questions) => ({
-  id: `en.dlg.${level.toLowerCase()}-${slug}`, level, title, situation, speakers,
+// `male` = quale personaggio usa la voce maschile; l'altro usa la voce principale.
+const dialogue = (level, slug, title, situation, speakers, male, lines, questions) => ({
+  id: `en.dlg.${level.toLowerCase()}-${slug}`, level, title, situation, speakers, male,
   lines: lines.map((l) => { const [speaker, en, it] = l.split('|'); return { speaker, en, it }; }),
   questions: questions.map((q) => { const [prompt, ...options] = q.split('|'); return { prompt, options, answer: options[0] }; }),
 });
 
 const dialogues = [
-  dialogue('A1', 'cafe', 'Al bar', 'Anna ordina qualcosa in un bar.', { A: 'Barista', B: 'Anna' }, [
+  dialogue('A1', 'cafe', 'Al bar', 'Anna ordina qualcosa in un bar.', { A: 'Barista', B: 'Anna' }, 'A', [
     'A|Hi! What can I get you?|Ciao! Cosa ti porto?',
     'B|Hi. Can I have a coffee, please?|Ciao. Posso avere un caffè, per favore?',
     'A|Sure. Small or large?|Certo. Piccolo o grande?',
@@ -261,7 +262,7 @@ const dialogues = [
     'B|Here you are. Thank you!|Ecco a te. Grazie!',
   ], ['Cosa ordina Anna?|Un caffè piccolo e un croissant|Un caffè grande|Un tè e un croissant',
     'Quanto paga?|5.50 dollari|15 dollari|5 dollari']),
-  dialogue('A1', 'neighbors', 'Nuovi vicini', 'Luca conosce una nuova vicina di casa.', { A: 'Luca', B: 'Emma' }, [
+  dialogue('A1', 'neighbors', 'Nuovi vicini', 'Luca conosce una nuova vicina di casa.', { A: 'Luca', B: 'Emma' }, 'A', [
     "A|Hi, I'm Luca. I live next door.|Ciao, sono Luca. Abito qui accanto.",
     "B|Oh, hi! I'm Emma. Nice to meet you.|Oh, ciao! Sono Emma. Piacere.",
     'A|Nice to meet you too. Are you new here?|Piacere mio. Sei nuova qui?',
@@ -273,7 +274,7 @@ const dialogues = [
   ], ['Dove abita Luca?|Nella casa accanto|Al piano di sopra|Lontano da Emma',
     'Da dove viene Emma?|Dal Canada|Dall\'Italia|Dagli Stati Uniti',
     'Quando si è trasferita Emma?|La settimana scorsa|Ieri|Un anno fa']),
-  dialogue('A2', 'directions', 'Chiedere indicazioni', 'Un turista chiede la strada per il museo.', { A: 'Turista', B: 'Passante' }, [
+  dialogue('A2', 'directions', 'Chiedere indicazioni', 'Un turista chiede la strada per il museo.', { A: 'Turista', B: 'Passante' }, 'B', [
     'A|Excuse me, how do I get to the museum?|Mi scusi, come arrivo al museo?',
     'B|Go straight ahead and take the second left.|Vada sempre dritto e prenda la seconda a sinistra.',
     'A|The second left?|La seconda a sinistra?',
@@ -285,7 +286,7 @@ const dialogues = [
   ], ['Dove deve girare il turista?|Alla seconda a sinistra|Alla prima a destra|Alla seconda a destra',
     'Quanto ci vuole a piedi?|Circa dieci minuti|Circa venti minuti|Un\'ora',
     'Dov\'è il museo?|Dopo il parco, sulla destra|Davanti al parco|Dopo il parco, sulla sinistra']),
-  dialogue('A2', 'hotel', 'In albergo', 'Marco arriva in albergo.', { A: 'Receptionist', B: 'Marco' }, [
+  dialogue('A2', 'hotel', 'In albergo', 'Marco arriva in albergo.', { A: 'Receptionist', B: 'Marco' }, 'B', [
     'A|Good evening. How can I help you?|Buonasera. Come posso aiutarla?',
     'B|Hi, I have a reservation. My name is Marco Bianchi.|Salve, ho una prenotazione. Mi chiamo Marco Bianchi.',
     'A|Let me check. Yes, a double room for three nights.|Controllo. Sì, una camera doppia per tre notti.',
@@ -297,7 +298,7 @@ const dialogues = [
   ], ['Per quante notti ha prenotato Marco?|Tre|Due|Una settimana',
     'Fino a che ora si fa colazione?|Fino alle dieci|Fino alle nove|Fino alle undici',
     'Dov\'è il ristorante? (attenzione: è un albergo americano)|Al piano terra|Al primo piano|Al secondo piano']),
-  dialogue('B1', 'doctor', 'Dal medico', 'Paolo va dalla dottoressa perché sta male.', { A: 'Dottoressa', B: 'Paolo' }, [
+  dialogue('B1', 'doctor', 'Dal medico', 'Paolo va dalla dottoressa perché sta male.', { A: 'Dottoressa', B: 'Paolo' }, 'B', [
     'A|So, what seems to be the problem?|Allora, qual è il problema?',
     "B|I've had a sore throat for three days, and now I've got a fever.|Ho mal di gola da tre giorni, e adesso ho anche la febbre.",
     'A|Have you taken anything for it?|Ha preso qualcosa?',
@@ -309,7 +310,7 @@ const dialogues = [
   ], ['Da quanto tempo Paolo ha mal di gola?|Da tre giorni|Da una settimana|Da ieri',
     'Cosa ha preso finora?|Degli antidolorifici|Degli antibiotici|Niente',
     'Cosa gli consiglia la dottoressa?|Bere molto e riposare|Prendere subito gli antibiotici|Tornare domani']),
-  dialogue('B1', 'meeting', 'Spostare una riunione', 'Sara chiede a un collega di spostare una riunione.', { A: 'Sara', B: 'Tom' }, [
+  dialogue('B1', 'meeting', 'Spostare una riunione', 'Sara chiede a un collega di spostare una riunione.', { A: 'Sara', B: 'Tom' }, 'B', [
     'A|Hi Tom, do you have a minute?|Ciao Tom, hai un minuto?',
     "B|Sure. What's up?|Certo. Che c'è?",
     "A|I can't make the meeting on Thursday. Could we move it to Friday morning?|Giovedì non riesco a venire alla riunione. Possiamo spostarla a venerdì mattina?",
@@ -321,7 +322,7 @@ const dialogues = [
   ], ['Perché Sara chiede di spostare la riunione?|Giovedì non può esserci|Vuole più tempo per il report|Tom è malato',
     'Quando sarà la riunione?|Venerdì alle due|Venerdì alle dieci|Giovedì alle due',
     'Cosa farà Tom?|Manderà un nuovo invito a tutti|Chiamerà Sara venerdì mattina|Scriverà il report delle vendite']),
-  dialogue('B2', 'landlord', 'Il riscaldamento guasto', 'Laura telefona al padrone di casa perché il riscaldamento non funziona.', { A: 'Laura', B: 'Mr. Davis' }, [
+  dialogue('B2', 'landlord', 'Il riscaldamento guasto', 'Laura telefona al padrone di casa perché il riscaldamento non funziona.', { A: 'Laura', B: 'Mr. Davis' }, 'B', [
     "A|Hi, Mr. Davis. I'm calling about the heating. It's been broken since Monday.|Buongiorno, signor Davis. La chiamo per il riscaldamento: è guasto da lunedì.",
     "B|I'm sorry to hear that. Have you tried resetting the boiler?|Mi dispiace. Ha provato a resettare la caldaia?",
     'A|Yes, twice. It comes on for a few minutes and then it shuts off again.|Sì, due volte. Si accende per qualche minuto e poi si spegne di nuovo.',
@@ -333,7 +334,7 @@ const dialogues = [
   ], ['Da quando non funziona il riscaldamento?|Da lunedì|Da ieri|Da una settimana',
     'Quando potrebbe arrivare l\'idraulico?|Probabilmente non prima di domattina|Oggi pomeriggio, sicuramente|Tra una settimana',
     'Cosa propone il signor Davis per la stufetta?|Di scalarne il costo dall\'affitto|Di dividere la spesa|Di non usarla']),
-  dialogue('B2', 'interview', 'Colloquio di lavoro', 'Giulia sostiene un colloquio per un nuovo lavoro.', { A: 'Selezionatrice', B: 'Giulia' }, [
+  dialogue('B2', 'interview', 'Colloquio di lavoro', 'Giulia sostiene un colloquio per un nuovo lavoro.', { A: 'Selezionatore', B: 'Giulia' }, 'A', [
     'A|Thanks for coming in, Giulia. Could you tell me a bit about your current role?|Grazie di essere venuta, Giulia. Mi parla un po\' del suo ruolo attuale?',
     "B|Sure. I'm a project engineer at a construction company. I've been there for four years.|Certo. Sono ingegnere di progetto in un'impresa di costruzioni. Ci lavoro da quattro anni.",
     'A|And why are you looking to leave?|E perché vuole cambiare?',
