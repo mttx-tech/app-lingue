@@ -53,6 +53,45 @@ export const placementSchema = z.strictObject({
   questions: z.array(z.strictObject({ id, level, prompt: text, options: z.array(text).min(2), answer: text })).min(1),
 });
 
+// --- Ascolto: un file per tipo di attività in content/<lingua>/listening/ ---
+const ipa = z.string().regex(/^\/.+\/$/, 'IPA tra barre');
+const heardWord = z.strictObject({ en: text, ipa, it: text });
+const question = z.strictObject({ prompt: text, options: z.array(text).min(2), answer: text });
+
+export const listeningFileSchema = z.discriminatedUnion('type', [
+  // Coppie minime: si sente una delle due parole e si sceglie quale.
+  z.strictObject({
+    type: z.literal('minimal-pair'),
+    units: z.array(z.strictObject({ id, level, title: text, sounds: z.tuple([text, text]), tip: text, pairs: z.array(z.tuple([heardWord, heardWord])).min(4) })).min(1),
+  }),
+  // Ascolta e scegli: "heard" = quale frase hai sentito (opzioni in inglese); "meaning" = cosa significa (opzioni in italiano).
+  z.strictObject({
+    type: z.literal('pick-meaning'),
+    items: z.array(z.strictObject({ id, level, mode: z.enum(['heard', 'meaning']), en: text, it: text, options: z.array(text).min(2), answer: text })).min(1),
+  }),
+  // Dettato: si scrive la frase sentita; `alt` = altre scritture accettate (oltre a `en`).
+  z.strictObject({
+    type: z.literal('dictation'),
+    items: z.array(z.strictObject({ id, level, en: text, it: text, alt: z.array(text).optional() })).min(1),
+  }),
+  // Dialoghi: battute di due persone (A e B, con voci diverse) e domande di comprensione in italiano.
+  z.strictObject({
+    type: z.literal('dialogue'),
+    items: z.array(z.strictObject({
+      id, level, title: text, situation: text,
+      speakers: z.strictObject({ A: text, B: text }),
+      lines: z.array(z.strictObject({ speaker: z.enum(['A', 'B']), en: text, it: text })).min(4),
+      questions: z.array(question).min(1),
+    })).min(1),
+  }),
+  // Shadowing: si ripete subito dopo la voce, copiando ritmo e intonazione (nessuna valutazione).
+  z.strictObject({
+    type: z.literal('shadowing'),
+    items: z.array(z.strictObject({ id, level, title: text, tip: text, sentences: z.array(z.strictObject({ en: text, it: text, focus: text })).min(4) })).min(1),
+  }),
+]);
+
+export type ListeningFile = z.infer<typeof listeningFileSchema>;
 export type Course = z.infer<typeof courseSchema>;
 export type Lesson = z.infer<typeof lessonSchema>;
 export type Word = z.infer<typeof wordSchema>;

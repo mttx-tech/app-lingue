@@ -3,7 +3,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, sep } from 'node:path';
 import { audioKey, collectTexts } from '../src/engine/audio.ts';
-import { courseSchema, lessonSchema, levels, placementSchema, vocabFileSchema } from '../src/schema/content.ts';
+import { courseSchema, lessonSchema, levels, listeningFileSchema, placementSchema, vocabFileSchema } from '../src/schema/content.ts';
 
 const errors: string[] = [];
 const ids = new Set<string>();
@@ -76,6 +76,32 @@ for (const relative of files) {
         const key = `${w.en.toLowerCase()}|${w.pos}`;
         if (seen.has(key)) fail(`${w.id}: parola ripetuta`);
         seen.add(key);
+      }
+    } else if (kind === 'listening') {
+      const data2 = listeningFileSchema.parse(data);
+      const inOptions = (where: string, options: string[], answer: string) => {
+        if (!options.includes(answer)) fail(`${where}: la risposta non è tra le opzioni`);
+        if (new Set(options).size !== options.length) fail(`${where}: opzioni ripetute`);
+      };
+      if (data2.type === 'minimal-pair') {
+        for (const u of data2.units) {
+          addId(u.id, file);
+          for (const [a, b] of u.pairs) if (a.en.toLowerCase() === b.en.toLowerCase()) fail(`${u.id}: coppia con due parole uguali`);
+        }
+      } else if (data2.type === 'pick-meaning') {
+        for (const item of data2.items) {
+          addId(item.id, file);
+          inOptions(item.id, item.options, item.answer);
+          if (item.mode === 'heard' && item.answer !== item.en) fail(`${item.id}: in modalità heard la risposta deve essere la frase sentita`);
+        }
+      } else if (data2.type === 'dialogue') {
+        for (const d of data2.items) {
+          addId(d.id, file);
+          d.questions.forEach((q, i) => inOptions(`${d.id} domanda ${i + 1}`, q.options, q.answer));
+          if (!d.lines.some((l) => l.speaker === 'A') || !d.lines.some((l) => l.speaker === 'B')) fail(`${d.id}: servono entrambi i personaggi`);
+        }
+      } else {
+        for (const item of data2.items) addId(item.id, file);
       }
     } else {
       fail('tipo di file non riconosciuto');

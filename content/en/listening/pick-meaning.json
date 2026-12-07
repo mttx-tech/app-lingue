@@ -1,0 +1,606 @@
+{
+  "type": "pick-meaning",
+  "items": [
+    {
+      "id": "en.pick.a1-01",
+      "level": "A1",
+      "mode": "heard",
+      "en": "I can swim.",
+      "it": "So nuotare.",
+      "options": [
+        "I can swim.",
+        "I can't swim."
+      ],
+      "answer": "I can swim."
+    },
+    {
+      "id": "en.pick.a1-02",
+      "level": "A1",
+      "mode": "heard",
+      "en": "She's fifteen.",
+      "it": "Ha quindici anni.",
+      "options": [
+        "She's fifteen.",
+        "She's fifty."
+      ],
+      "answer": "She's fifteen."
+    },
+    {
+      "id": "en.pick.a1-03",
+      "level": "A1",
+      "mode": "heard",
+      "en": "He lives here.",
+      "it": "Abita qui.",
+      "options": [
+        "He lives here.",
+        "He lived here."
+      ],
+      "answer": "He lives here."
+    },
+    {
+      "id": "en.pick.a1-04",
+      "level": "A1",
+      "mode": "heard",
+      "en": "It's thirteen dollars.",
+      "it": "Costa tredici dollari.",
+      "options": [
+        "It's thirteen dollars.",
+        "It's thirty dollars."
+      ],
+      "answer": "It's thirteen dollars."
+    },
+    {
+      "id": "en.pick.a1-05",
+      "level": "A1",
+      "mode": "heard",
+      "en": "This is my bag.",
+      "it": "Questa è la mia borsa.",
+      "options": [
+        "This is my bag.",
+        "These are my bags."
+      ],
+      "answer": "This is my bag."
+    },
+    {
+      "id": "en.pick.a1-06",
+      "level": "A1",
+      "mode": "meaning",
+      "en": "What time is it?",
+      "it": "Che ore sono?",
+      "options": [
+        "Che ore sono?",
+        "Quanto costa?",
+        "Dove abiti?"
+      ],
+      "answer": "Che ore sono?"
+    },
+    {
+      "id": "en.pick.a1-07",
+      "level": "A1",
+      "mode": "meaning",
+      "en": "How much is this?",
+      "it": "Quanto costa questo?",
+      "options": [
+        "Quanto costa questo?",
+        "Che cos'è questo?",
+        "Di chi è questo?"
+      ],
+      "answer": "Quanto costa questo?"
+    },
+    {
+      "id": "en.pick.a1-08",
+      "level": "A1",
+      "mode": "meaning",
+      "en": "I'm not hungry.",
+      "it": "Non ho fame.",
+      "options": [
+        "Non ho fame.",
+        "Ho fame.",
+        "Non ho sete."
+      ],
+      "answer": "Non ho fame."
+    },
+    {
+      "id": "en.pick.a1-09",
+      "level": "A1",
+      "mode": "meaning",
+      "en": "Can you help me, please?",
+      "it": "Mi puoi aiutare, per favore?",
+      "options": [
+        "Mi puoi aiutare, per favore?",
+        "Posso aiutarti?",
+        "Mi puoi chiamare, per favore?"
+      ],
+      "answer": "Mi puoi aiutare, per favore?"
+    },
+    {
+      "id": "en.pick.a1-10",
+      "level": "A1",
+      "mode": "meaning",
+      "en": "My brother works in a bank.",
+      "it": "Mio fratello lavora in banca.",
+      "options": [
+        "Mio fratello lavora in banca.",
+        "Mio fratello lavorava in banca.",
+        "Mio fratello va in banca."
+      ],
+      "answer": "Mio fratello lavora in banca."
+    },
+    {
+      "id": "en.pick.a1-11",
+      "level": "A1",
+      "mode": "meaning",
+      "en": "See you on Monday.",
+      "it": "Ci vediamo lunedì.",
+      "options": [
+        "Ci vediamo lunedì.",
+        "Ci vediamo domenica.",
+        "Ci vediamo domani."
+      ],
+      "answer": "Ci vediamo lunedì."
+    },
+    {
+      "id": "en.pick.a1-12",
+      "level": "A1",
+      "mode": "meaning",
+      "en": "There's a bank near here.",
+      "it": "C'è una banca qui vicino.",
+      "options": [
+        "C'è una banca qui vicino.",
+        "Ci sono due banche qui vicino.",
+        "La banca è lontana da qui."
+      ],
+      "answer": "C'è una banca qui vicino."
+    },
+    {
+      "id": "en.pick.a2-01",
+      "level": "A2",
+      "mode": "heard",
+      "en": "I'd like a coffee.",
+      "it": "Vorrei un caffè.",
+      "options": [
+        "I'd like a coffee.",
+        "I like coffee."
+      ],
+      "answer": "I'd like a coffee."
+    },
+    {
+      "id": "en.pick.a2-02",
+      "level": "A2",
+      "mode": "heard",
+      "en": "He was working.",
+      "it": "Stava lavorando.",
+      "options": [
+        "He was working.",
+        "He's working."
+      ],
+      "answer": "He was working."
+    },
+    {
+      "id": "en.pick.a2-03",
+      "level": "A2",
+      "mode": "heard",
+      "en": "We walked to work.",
+      "it": "Siamo andati al lavoro a piedi.",
+      "options": [
+        "We walked to work.",
+        "We walk to work."
+      ],
+      "answer": "We walked to work."
+    },
+    {
+      "id": "en.pick.a2-04",
+      "level": "A2",
+      "mode": "heard",
+      "en": "It's going to rain.",
+      "it": "Sta per piovere.",
+      "options": [
+        "It's going to rain.",
+        "It's raining."
+      ],
+      "answer": "It's going to rain."
+    },
+    {
+      "id": "en.pick.a2-05",
+      "level": "A2",
+      "mode": "heard",
+      "en": "I didn't see it.",
+      "it": "Non l'ho visto.",
+      "options": [
+        "I didn't see it.",
+        "I did see it."
+      ],
+      "answer": "I didn't see it."
+    },
+    {
+      "id": "en.pick.a2-06",
+      "level": "A2",
+      "mode": "heard",
+      "en": "The meeting is at two thirty.",
+      "it": "La riunione è alle due e mezza.",
+      "options": [
+        "The meeting is at two thirty.",
+        "The meeting is at two forty."
+      ],
+      "answer": "The meeting is at two thirty."
+    },
+    {
+      "id": "en.pick.a2-07",
+      "level": "A2",
+      "mode": "meaning",
+      "en": "I'll call you later.",
+      "it": "Ti chiamo più tardi.",
+      "options": [
+        "Ti chiamo più tardi.",
+        "Ti ho chiamato prima.",
+        "Chiamami più tardi."
+      ],
+      "answer": "Ti chiamo più tardi."
+    },
+    {
+      "id": "en.pick.a2-08",
+      "level": "A2",
+      "mode": "meaning",
+      "en": "She's taller than her sister.",
+      "it": "È più alta di sua sorella.",
+      "options": [
+        "È più alta di sua sorella.",
+        "È alta come sua sorella.",
+        "È più bassa di sua sorella."
+      ],
+      "answer": "È più alta di sua sorella."
+    },
+    {
+      "id": "en.pick.a2-09",
+      "level": "A2",
+      "mode": "meaning",
+      "en": "Did you have a good weekend?",
+      "it": "Hai passato un bel fine settimana?",
+      "options": [
+        "Hai passato un bel fine settimana?",
+        "Hai programmi per il fine settimana?",
+        "Ti piacciono i fine settimana?"
+      ],
+      "answer": "Hai passato un bel fine settimana?"
+    },
+    {
+      "id": "en.pick.a2-10",
+      "level": "A2",
+      "mode": "meaning",
+      "en": "We're meeting at the station at six.",
+      "it": "Ci vediamo alla stazione alle sei.",
+      "options": [
+        "Ci vediamo alla stazione alle sei.",
+        "Ci siamo visti alla stazione alle sei.",
+        "Il treno parte alle sei."
+      ],
+      "answer": "Ci vediamo alla stazione alle sei."
+    },
+    {
+      "id": "en.pick.a2-11",
+      "level": "A2",
+      "mode": "meaning",
+      "en": "How long does it take?",
+      "it": "Quanto tempo ci vuole?",
+      "options": [
+        "Quanto tempo ci vuole?",
+        "Quanto è lungo?",
+        "Quanto costa?"
+      ],
+      "answer": "Quanto tempo ci vuole?"
+    },
+    {
+      "id": "en.pick.a2-12",
+      "level": "A2",
+      "mode": "meaning",
+      "en": "I'm looking for the post office.",
+      "it": "Sto cercando l'ufficio postale.",
+      "options": [
+        "Sto cercando l'ufficio postale.",
+        "Sto guardando l'ufficio postale.",
+        "Ho trovato l'ufficio postale."
+      ],
+      "answer": "Sto cercando l'ufficio postale."
+    },
+    {
+      "id": "en.pick.b1-01",
+      "level": "B1",
+      "mode": "heard",
+      "en": "I've lived here for ten years.",
+      "it": "Vivo qui da dieci anni.",
+      "options": [
+        "I've lived here for ten years.",
+        "I lived here for ten years."
+      ],
+      "answer": "I've lived here for ten years."
+    },
+    {
+      "id": "en.pick.b1-02",
+      "level": "B1",
+      "mode": "heard",
+      "en": "If I had time, I'd help you.",
+      "it": "Se avessi tempo, ti aiuterei.",
+      "options": [
+        "If I had time, I'd help you.",
+        "If I have time, I'll help you."
+      ],
+      "answer": "If I had time, I'd help you."
+    },
+    {
+      "id": "en.pick.b1-03",
+      "level": "B1",
+      "mode": "heard",
+      "en": "She used to work there.",
+      "it": "Una volta lavorava lì.",
+      "options": [
+        "She used to work there.",
+        "She's used to working there."
+      ],
+      "answer": "She used to work there."
+    },
+    {
+      "id": "en.pick.b1-04",
+      "level": "B1",
+      "mode": "heard",
+      "en": "You should have called me.",
+      "it": "Avresti dovuto chiamarmi.",
+      "options": [
+        "You should have called me.",
+        "You should call me."
+      ],
+      "answer": "You should have called me."
+    },
+    {
+      "id": "en.pick.b1-05",
+      "level": "B1",
+      "mode": "heard",
+      "en": "He's been to Japan.",
+      "it": "È stato in Giappone.",
+      "options": [
+        "He's been to Japan.",
+        "He's gone to Japan."
+      ],
+      "answer": "He's been to Japan."
+    },
+    {
+      "id": "en.pick.b1-06",
+      "level": "B1",
+      "mode": "heard",
+      "en": "The rooms are cleaned every day.",
+      "it": "Le camere vengono pulite ogni giorno.",
+      "options": [
+        "The rooms are cleaned every day.",
+        "The rooms were cleaned every day."
+      ],
+      "answer": "The rooms are cleaned every day."
+    },
+    {
+      "id": "en.pick.b1-07",
+      "level": "B1",
+      "mode": "meaning",
+      "en": "I'm afraid we're fully booked.",
+      "it": "Mi dispiace, siamo al completo.",
+      "options": [
+        "Mi dispiace, siamo al completo.",
+        "Ho paura, siamo in ritardo.",
+        "Purtroppo abbiamo finito i libri."
+      ],
+      "answer": "Mi dispiace, siamo al completo."
+    },
+    {
+      "id": "en.pick.b1-08",
+      "level": "B1",
+      "mode": "meaning",
+      "en": "Could you speak up a little?",
+      "it": "Potrebbe parlare un po' più forte?",
+      "options": [
+        "Potrebbe parlare un po' più forte?",
+        "Potrebbe parlare un po' più lentamente?",
+        "Potrebbe alzarsi un attimo?"
+      ],
+      "answer": "Potrebbe parlare un po' più forte?"
+    },
+    {
+      "id": "en.pick.b1-09",
+      "level": "B1",
+      "mode": "meaning",
+      "en": "The flight has been delayed.",
+      "it": "Il volo è in ritardo.",
+      "options": [
+        "Il volo è in ritardo.",
+        "Il volo è stato cancellato.",
+        "Il volo è in anticipo."
+      ],
+      "answer": "Il volo è in ritardo."
+    },
+    {
+      "id": "en.pick.b1-10",
+      "level": "B1",
+      "mode": "meaning",
+      "en": "I'd rather stay in tonight.",
+      "it": "Stasera preferirei restare a casa.",
+      "options": [
+        "Stasera preferirei restare a casa.",
+        "Stasera devo restare a casa.",
+        "Stasera vorrei uscire."
+      ],
+      "answer": "Stasera preferirei restare a casa."
+    },
+    {
+      "id": "en.pick.b1-11",
+      "level": "B1",
+      "mode": "meaning",
+      "en": "It's not worth it.",
+      "it": "Non ne vale la pena.",
+      "options": [
+        "Non ne vale la pena.",
+        "Non è il mio turno.",
+        "Non è colpa mia."
+      ],
+      "answer": "Non ne vale la pena."
+    },
+    {
+      "id": "en.pick.b1-12",
+      "level": "B1",
+      "mode": "meaning",
+      "en": "Let me know if anything changes.",
+      "it": "Fammi sapere se cambia qualcosa.",
+      "options": [
+        "Fammi sapere se cambia qualcosa.",
+        "Dimmi cosa vuoi cambiare.",
+        "Non cambiare niente."
+      ],
+      "answer": "Fammi sapere se cambia qualcosa."
+    },
+    {
+      "id": "en.pick.b2-01",
+      "level": "B2",
+      "mode": "heard",
+      "en": "If I'd known, I would have come.",
+      "it": "Se l'avessi saputo, sarei venuto.",
+      "options": [
+        "If I'd known, I would have come.",
+        "If I knew, I would come."
+      ],
+      "answer": "If I'd known, I would have come."
+    },
+    {
+      "id": "en.pick.b2-02",
+      "level": "B2",
+      "mode": "heard",
+      "en": "She must have forgotten.",
+      "it": "Deve essersene dimenticata.",
+      "options": [
+        "She must have forgotten.",
+        "She must not forget."
+      ],
+      "answer": "She must have forgotten."
+    },
+    {
+      "id": "en.pick.b2-03",
+      "level": "B2",
+      "mode": "heard",
+      "en": "I wish I'd taken the job.",
+      "it": "Vorrei aver accettato quel lavoro.",
+      "options": [
+        "I wish I'd taken the job.",
+        "I wish I took the job."
+      ],
+      "answer": "I wish I'd taken the job."
+    },
+    {
+      "id": "en.pick.b2-04",
+      "level": "B2",
+      "mode": "heard",
+      "en": "He told me he'd call.",
+      "it": "Mi ha detto che avrebbe chiamato.",
+      "options": [
+        "He told me he'd call.",
+        "He told me he called."
+      ],
+      "answer": "He told me he'd call."
+    },
+    {
+      "id": "en.pick.b2-05",
+      "level": "B2",
+      "mode": "heard",
+      "en": "I'm not used to it yet.",
+      "it": "Non ci sono ancora abituato.",
+      "options": [
+        "I'm not used to it yet.",
+        "I didn't use it yet."
+      ],
+      "answer": "I'm not used to it yet."
+    },
+    {
+      "id": "en.pick.b2-06",
+      "level": "B2",
+      "mode": "heard",
+      "en": "We should've left earlier.",
+      "it": "Saremmo dovuti partire prima.",
+      "options": [
+        "We should've left earlier.",
+        "We should leave earlier."
+      ],
+      "answer": "We should've left earlier."
+    },
+    {
+      "id": "en.pick.b2-07",
+      "level": "B2",
+      "mode": "meaning",
+      "en": "We'll have to play it by ear.",
+      "it": "Dovremo decidere sul momento.",
+      "options": [
+        "Dovremo decidere sul momento.",
+        "Dovremo suonare a orecchio.",
+        "Dovremo ascoltare con attenzione."
+      ],
+      "answer": "Dovremo decidere sul momento."
+    },
+    {
+      "id": "en.pick.b2-08",
+      "level": "B2",
+      "mode": "meaning",
+      "en": "I can't make it on Friday.",
+      "it": "Venerdì non riesco a esserci.",
+      "options": [
+        "Venerdì non riesco a esserci.",
+        "Venerdì non posso cucinare.",
+        "Venerdì non lavoro."
+      ],
+      "answer": "Venerdì non riesco a esserci."
+    },
+    {
+      "id": "en.pick.b2-09",
+      "level": "B2",
+      "mode": "meaning",
+      "en": "That's beside the point.",
+      "it": "Non è questo il punto.",
+      "options": [
+        "Non è questo il punto.",
+        "È proprio questo il punto.",
+        "Il punto è un altro posto."
+      ],
+      "answer": "Non è questo il punto."
+    },
+    {
+      "id": "en.pick.b2-10",
+      "level": "B2",
+      "mode": "meaning",
+      "en": "She's been under a lot of pressure lately.",
+      "it": "Ultimamente è molto sotto pressione.",
+      "options": [
+        "Ultimamente è molto sotto pressione.",
+        "Ultimamente lavora pochissimo.",
+        "Una volta era molto sotto pressione."
+      ],
+      "answer": "Ultimamente è molto sotto pressione."
+    },
+    {
+      "id": "en.pick.b2-11",
+      "level": "B2",
+      "mode": "meaning",
+      "en": "Let's call it a day.",
+      "it": "Per oggi basta così.",
+      "options": [
+        "Per oggi basta così.",
+        "Chiamiamolo domani.",
+        "Diamogli un nome."
+      ],
+      "answer": "Per oggi basta così."
+    },
+    {
+      "id": "en.pick.b2-12",
+      "level": "B2",
+      "mode": "meaning",
+      "en": "It turned out to be a mistake.",
+      "it": "Si è rivelato un errore.",
+      "options": [
+        "Si è rivelato un errore.",
+        "Ha corretto un errore.",
+        "Non era un errore."
+      ],
+      "answer": "Si è rivelato un errore."
+    }
+  ]
+}

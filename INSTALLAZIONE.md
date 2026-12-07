@@ -1,32 +1,26 @@
 # Installare App Lingue
 
-## PC (Windows), senza pubblicare nulla
+Indirizzo dell'app: https://mttx-tech.github.io/app-lingue/
 
-1. Nella cartella dell'app, in PowerShell:
+## PC (Windows)
 
-   ```powershell
-   npm run build
-   ```
-
-   ```powershell
-   npm run preview -- --port 4173 --strictPort
-   ```
-
-2. Apri `http://localhost:4173` in Edge.
-3. Menu `…` in alto a destra → **App** → **Installa questo sito come app** (o l'icona di installazione nella barra dell'indirizzo).
-4. Apri l'app installata → **Home → Progressi e backup → Scarica tutto l'audio**.
-5. Ora puoi chiudere PowerShell: l'app si apre anche senza il server.
-
-Usa sempre la porta 4173: i progressi sono legati all'indirizzo, e cambiandolo l'app risulterebbe vuota.
-
-**Aggiornare l'app** dopo una modifica: rifai il punto 1, apri l'app con il server acceso, poi chiudila e riaprila.
-
-**Prima di cancellare i dati di Edge o disinstallare:** esporta un backup da Progressi.
+1. Apri l'indirizzo in Edge.
+2. Menu `…` → **App** → **Installa questo sito come app** (o l'icona di installazione nella barra dell'indirizzo).
+3. Nell'app installata: **Home → Progressi e backup → Scarica tutto l'audio** (circa 56 MB).
 
 ## Android
 
-Serve un indirizzo HTTPS (connessione protetta) oppure il collegamento via cavo USB al PC. Da definire allo step 11.
+1. Apri l'indirizzo in Chrome, con il Wi-Fi.
+2. Menu `⋮` → **Aggiungi a schermata Home** → **Installa** (le scritte possono variare).
+3. Apri l'app dall'icona: **Home → Progressi e backup → Scarica tutto l'audio**.
+4. Prova: attiva la modalità aereo e riapri l'app.
+
+## Aggiornamenti
+
+Dopo una pubblicazione, apri l'app con la rete, chiudila e riaprila.
 
 ## Passare i progressi tra PC e telefono
 
 Progressi → **Esporta backup** su un dispositivo, trasferisci il file, **Importa backup** sull'altro. L'importazione sostituisce i progressi presenti.
+
+Esporta un backup ogni tanto, e sempre prima di cancellare i dati del browser o disinstallare l'app.

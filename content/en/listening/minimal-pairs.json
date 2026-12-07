@@ -1,0 +1,1169 @@
+{
+  "type": "minimal-pair",
+  "units": [
+    {
+      "id": "en.mp.ih-ee",
+      "level": "A1",
+      "title": "ship o sheep: /ɪ/ e /i/",
+      "sounds": [
+        "/ɪ/",
+        "/i/"
+      ],
+      "tip": "/i/ (sheep) è come la i italiana, ma più lunga e tesa. /ɪ/ (ship) è più breve e rilassata, con la lingua un po' più bassa: sta tra la i e la e. Gli italiani tendono a dire /i/ in tutti e due i casi, e ship diventa sheep.",
+      "pairs": [
+        [
+          {
+            "en": "ship",
+            "ipa": "/ʃɪp/",
+            "it": "nave"
+          },
+          {
+            "en": "sheep",
+            "ipa": "/ʃip/",
+            "it": "pecora"
+          }
+        ],
+        [
+          {
+            "en": "fit",
+            "ipa": "/fɪt/",
+            "it": "stare bene (di misura)"
+          },
+          {
+            "en": "feet",
+            "ipa": "/fit/",
+            "it": "piedi"
+          }
+        ],
+        [
+          {
+            "en": "sit",
+            "ipa": "/sɪt/",
+            "it": "sedersi"
+          },
+          {
+            "en": "seat",
+            "ipa": "/sit/",
+            "it": "posto a sedere"
+          }
+        ],
+        [
+          {
+            "en": "fill",
+            "ipa": "/fɪl/",
+            "it": "riempire"
+          },
+          {
+            "en": "feel",
+            "ipa": "/fil/",
+            "it": "sentire, provare"
+          }
+        ],
+        [
+          {
+            "en": "hit",
+            "ipa": "/hɪt/",
+            "it": "colpire"
+          },
+          {
+            "en": "heat",
+            "ipa": "/hit/",
+            "it": "calore"
+          }
+        ],
+        [
+          {
+            "en": "chip",
+            "ipa": "/tʃɪp/",
+            "it": "patatina; scheggia"
+          },
+          {
+            "en": "cheap",
+            "ipa": "/tʃip/",
+            "it": "economico"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.h",
+      "level": "A1",
+      "title": "hair o air: la h",
+      "sounds": [
+        "/h/",
+        "—"
+      ],
+      "tip": "In inglese la h si pronuncia quasi sempre: è un soffio leggero, come quando appanni un vetro. Se la salti, hair (capelli) diventa air (aria). Attenzione anche al contrario: non aggiungerla dove non c'è.",
+      "pairs": [
+        [
+          {
+            "en": "hair",
+            "ipa": "/hɛr/",
+            "it": "capelli"
+          },
+          {
+            "en": "air",
+            "ipa": "/ɛr/",
+            "it": "aria"
+          }
+        ],
+        [
+          {
+            "en": "hat",
+            "ipa": "/hæt/",
+            "it": "cappello"
+          },
+          {
+            "en": "at",
+            "ipa": "/æt/",
+            "it": "a, presso"
+          }
+        ],
+        [
+          {
+            "en": "heat",
+            "ipa": "/hit/",
+            "it": "calore"
+          },
+          {
+            "en": "eat",
+            "ipa": "/it/",
+            "it": "mangiare"
+          }
+        ],
+        [
+          {
+            "en": "hold",
+            "ipa": "/hoʊld/",
+            "it": "tenere"
+          },
+          {
+            "en": "old",
+            "ipa": "/oʊld/",
+            "it": "vecchio"
+          }
+        ],
+        [
+          {
+            "en": "hill",
+            "ipa": "/hɪl/",
+            "it": "collina"
+          },
+          {
+            "en": "ill",
+            "ipa": "/ɪl/",
+            "it": "malato"
+          }
+        ],
+        [
+          {
+            "en": "high",
+            "ipa": "/haɪ/",
+            "it": "alto"
+          },
+          {
+            "en": "eye",
+            "ipa": "/aɪ/",
+            "it": "occhio"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.th-t",
+      "level": "A1",
+      "title": "thin o tin: /θ/ e /t/",
+      "sounds": [
+        "/θ/",
+        "/t/"
+      ],
+      "tip": "/θ/ (thin) si fa con la punta della lingua tra i denti, soffiando senza voce, come una s «sdentata». Non è una t: con /t/ la lingua tocca il palato subito dietro i denti e l'aria esce di colpo.",
+      "pairs": [
+        [
+          {
+            "en": "thin",
+            "ipa": "/θɪn/",
+            "it": "sottile, magro"
+          },
+          {
+            "en": "tin",
+            "ipa": "/tɪn/",
+            "it": "latta, stagno"
+          }
+        ],
+        [
+          {
+            "en": "three",
+            "ipa": "/θri/",
+            "it": "tre"
+          },
+          {
+            "en": "tree",
+            "ipa": "/tri/",
+            "it": "albero"
+          }
+        ],
+        [
+          {
+            "en": "thank",
+            "ipa": "/θæŋk/",
+            "it": "ringraziare"
+          },
+          {
+            "en": "tank",
+            "ipa": "/tæŋk/",
+            "it": "serbatoio"
+          }
+        ],
+        [
+          {
+            "en": "both",
+            "ipa": "/boʊθ/",
+            "it": "entrambi"
+          },
+          {
+            "en": "boat",
+            "ipa": "/boʊt/",
+            "it": "barca"
+          }
+        ],
+        [
+          {
+            "en": "thought",
+            "ipa": "/θɔt/",
+            "it": "pensiero; pensò"
+          },
+          {
+            "en": "taught",
+            "ipa": "/tɔt/",
+            "it": "insegnò"
+          }
+        ],
+        [
+          {
+            "en": "path",
+            "ipa": "/pæθ/",
+            "it": "sentiero"
+          },
+          {
+            "en": "pat",
+            "ipa": "/pæt/",
+            "it": "dare un colpetto"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.ae-e",
+      "level": "A1",
+      "title": "bad o bed: /æ/ e /ɛ/",
+      "sounds": [
+        "/æ/",
+        "/ɛ/"
+      ],
+      "tip": "/ɛ/ (bed) è simile alla e aperta italiana di «bello». /æ/ (bad) non esiste in italiano: apri di più la bocca, come per dire a, ma con la lingua in avanti come per e. Se dici bad con la e, un americano capisce bed.",
+      "pairs": [
+        [
+          {
+            "en": "bad",
+            "ipa": "/bæd/",
+            "it": "cattivo"
+          },
+          {
+            "en": "bed",
+            "ipa": "/bɛd/",
+            "it": "letto"
+          }
+        ],
+        [
+          {
+            "en": "man",
+            "ipa": "/mæn/",
+            "it": "uomo"
+          },
+          {
+            "en": "men",
+            "ipa": "/mɛn/",
+            "it": "uomini"
+          }
+        ],
+        [
+          {
+            "en": "sat",
+            "ipa": "/sæt/",
+            "it": "si è seduto"
+          },
+          {
+            "en": "set",
+            "ipa": "/sɛt/",
+            "it": "impostare; serie"
+          }
+        ],
+        [
+          {
+            "en": "pan",
+            "ipa": "/pæn/",
+            "it": "padella"
+          },
+          {
+            "en": "pen",
+            "ipa": "/pɛn/",
+            "it": "penna"
+          }
+        ],
+        [
+          {
+            "en": "had",
+            "ipa": "/hæd/",
+            "it": "aveva"
+          },
+          {
+            "en": "head",
+            "ipa": "/hɛd/",
+            "it": "testa"
+          }
+        ],
+        [
+          {
+            "en": "sad",
+            "ipa": "/sæd/",
+            "it": "triste"
+          },
+          {
+            "en": "said",
+            "ipa": "/sɛd/",
+            "it": "ha detto"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.ae-uh",
+      "level": "A2",
+      "title": "cat o cut: /æ/ e /ʌ/",
+      "sounds": [
+        "/æ/",
+        "/ʌ/"
+      ],
+      "tip": "/ʌ/ (cut) è una a breve e rilassata, con la bocca poco aperta, come la a di «casa» detta in fretta. /æ/ (cat) è più aperta e spostata verso la e.",
+      "pairs": [
+        [
+          {
+            "en": "cat",
+            "ipa": "/kæt/",
+            "it": "gatto"
+          },
+          {
+            "en": "cut",
+            "ipa": "/kʌt/",
+            "it": "tagliare"
+          }
+        ],
+        [
+          {
+            "en": "bag",
+            "ipa": "/bæg/",
+            "it": "borsa"
+          },
+          {
+            "en": "bug",
+            "ipa": "/bʌg/",
+            "it": "insetto"
+          }
+        ],
+        [
+          {
+            "en": "cap",
+            "ipa": "/kæp/",
+            "it": "berretto"
+          },
+          {
+            "en": "cup",
+            "ipa": "/kʌp/",
+            "it": "tazza"
+          }
+        ],
+        [
+          {
+            "en": "ran",
+            "ipa": "/ræn/",
+            "it": "ha corso"
+          },
+          {
+            "en": "run",
+            "ipa": "/rʌn/",
+            "it": "correre"
+          }
+        ],
+        [
+          {
+            "en": "match",
+            "ipa": "/mætʃ/",
+            "it": "partita; fiammifero"
+          },
+          {
+            "en": "much",
+            "ipa": "/mʌtʃ/",
+            "it": "molto"
+          }
+        ],
+        [
+          {
+            "en": "hat",
+            "ipa": "/hæt/",
+            "it": "cappello"
+          },
+          {
+            "en": "hut",
+            "ipa": "/hʌt/",
+            "it": "capanna"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.ah-uh",
+      "level": "A2",
+      "title": "hot o hut: /ɑ/ e /ʌ/",
+      "sounds": [
+        "/ɑ/",
+        "/ʌ/"
+      ],
+      "tip": "In americano /ɑ/ (hot) è una a lunga e aperta, come quella di «papà» con la bocca ben aperta: per questo hot, not e shop si pronunciano con una a, non con una o. /ʌ/ (hut) è più breve, centrale e rilassata.",
+      "pairs": [
+        [
+          {
+            "en": "hot",
+            "ipa": "/hɑt/",
+            "it": "caldo"
+          },
+          {
+            "en": "hut",
+            "ipa": "/hʌt/",
+            "it": "capanna"
+          }
+        ],
+        [
+          {
+            "en": "shot",
+            "ipa": "/ʃɑt/",
+            "it": "sparo, colpo"
+          },
+          {
+            "en": "shut",
+            "ipa": "/ʃʌt/",
+            "it": "chiudere"
+          }
+        ],
+        [
+          {
+            "en": "lock",
+            "ipa": "/lɑk/",
+            "it": "serratura"
+          },
+          {
+            "en": "luck",
+            "ipa": "/lʌk/",
+            "it": "fortuna"
+          }
+        ],
+        [
+          {
+            "en": "cop",
+            "ipa": "/kɑp/",
+            "it": "poliziotto (informale)"
+          },
+          {
+            "en": "cup",
+            "ipa": "/kʌp/",
+            "it": "tazza"
+          }
+        ],
+        [
+          {
+            "en": "not",
+            "ipa": "/nɑt/",
+            "it": "non"
+          },
+          {
+            "en": "nut",
+            "ipa": "/nʌt/",
+            "it": "noce"
+          }
+        ],
+        [
+          {
+            "en": "robber",
+            "ipa": "/ˈrɑbər/",
+            "it": "rapinatore"
+          },
+          {
+            "en": "rubber",
+            "ipa": "/ˈrʌbər/",
+            "it": "gomma"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.dh-d",
+      "level": "A2",
+      "title": "they o day: /ð/ e /d/",
+      "sounds": [
+        "/ð/",
+        "/d/"
+      ],
+      "tip": "/ð/ (they) è la versione «con la voce» di /θ/: lingua tra i denti e corde vocali che vibrano, come una z dolce «sdentata». Gli italiani tendono a dire d, e they diventa day.",
+      "pairs": [
+        [
+          {
+            "en": "they",
+            "ipa": "/ðeɪ/",
+            "it": "loro"
+          },
+          {
+            "en": "day",
+            "ipa": "/deɪ/",
+            "it": "giorno"
+          }
+        ],
+        [
+          {
+            "en": "then",
+            "ipa": "/ðɛn/",
+            "it": "poi, allora"
+          },
+          {
+            "en": "den",
+            "ipa": "/dɛn/",
+            "it": "tana"
+          }
+        ],
+        [
+          {
+            "en": "those",
+            "ipa": "/ðoʊz/",
+            "it": "quelli"
+          },
+          {
+            "en": "doze",
+            "ipa": "/doʊz/",
+            "it": "sonnecchiare"
+          }
+        ],
+        [
+          {
+            "en": "though",
+            "ipa": "/ðoʊ/",
+            "it": "però"
+          },
+          {
+            "en": "dough",
+            "ipa": "/doʊ/",
+            "it": "impasto"
+          }
+        ],
+        [
+          {
+            "en": "breathe",
+            "ipa": "/brið/",
+            "it": "respirare"
+          },
+          {
+            "en": "breed",
+            "ipa": "/brid/",
+            "it": "razza; allevare"
+          }
+        ],
+        [
+          {
+            "en": "there",
+            "ipa": "/ðɛr/",
+            "it": "là"
+          },
+          {
+            "en": "dare",
+            "ipa": "/dɛr/",
+            "it": "osare"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.sh-ch",
+      "level": "A2",
+      "title": "ship o chip: /ʃ/ e /tʃ/",
+      "sounds": [
+        "/ʃ/",
+        "/tʃ/"
+      ],
+      "tip": "/ʃ/ (ship) è come «sc» di «scena»: un suono continuo. /tʃ/ (chip) è come la c di «ciao»: comincia con un piccolo stacco, come una t.",
+      "pairs": [
+        [
+          {
+            "en": "ship",
+            "ipa": "/ʃɪp/",
+            "it": "nave"
+          },
+          {
+            "en": "chip",
+            "ipa": "/tʃɪp/",
+            "it": "patatina; scheggia"
+          }
+        ],
+        [
+          {
+            "en": "shop",
+            "ipa": "/ʃɑp/",
+            "it": "negozio"
+          },
+          {
+            "en": "chop",
+            "ipa": "/tʃɑp/",
+            "it": "tritare"
+          }
+        ],
+        [
+          {
+            "en": "share",
+            "ipa": "/ʃɛr/",
+            "it": "condividere"
+          },
+          {
+            "en": "chair",
+            "ipa": "/tʃɛr/",
+            "it": "sedia"
+          }
+        ],
+        [
+          {
+            "en": "wash",
+            "ipa": "/wɑʃ/",
+            "it": "lavare"
+          },
+          {
+            "en": "watch",
+            "ipa": "/wɑtʃ/",
+            "it": "guardare; orologio"
+          }
+        ],
+        [
+          {
+            "en": "cash",
+            "ipa": "/kæʃ/",
+            "it": "contanti"
+          },
+          {
+            "en": "catch",
+            "ipa": "/kætʃ/",
+            "it": "prendere, afferrare"
+          }
+        ],
+        [
+          {
+            "en": "sheep",
+            "ipa": "/ʃip/",
+            "it": "pecora"
+          },
+          {
+            "en": "cheap",
+            "ipa": "/tʃip/",
+            "it": "economico"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.ay-e",
+      "level": "A2",
+      "title": "late o let: /eɪ/ e /ɛ/",
+      "sounds": [
+        "/eɪ/",
+        "/ɛ/"
+      ],
+      "tip": "/eɪ/ (late) è un dittongo: parte da e e scivola verso i, come «ei» in «lei». /ɛ/ (let) è una e sola e breve. Se non fai scivolare il suono, late diventa let.",
+      "pairs": [
+        [
+          {
+            "en": "late",
+            "ipa": "/leɪt/",
+            "it": "tardi"
+          },
+          {
+            "en": "let",
+            "ipa": "/lɛt/",
+            "it": "lasciare, permettere"
+          }
+        ],
+        [
+          {
+            "en": "wait",
+            "ipa": "/weɪt/",
+            "it": "aspettare"
+          },
+          {
+            "en": "wet",
+            "ipa": "/wɛt/",
+            "it": "bagnato"
+          }
+        ],
+        [
+          {
+            "en": "pain",
+            "ipa": "/peɪn/",
+            "it": "dolore"
+          },
+          {
+            "en": "pen",
+            "ipa": "/pɛn/",
+            "it": "penna"
+          }
+        ],
+        [
+          {
+            "en": "sale",
+            "ipa": "/seɪl/",
+            "it": "vendita; saldo"
+          },
+          {
+            "en": "sell",
+            "ipa": "/sɛl/",
+            "it": "vendere"
+          }
+        ],
+        [
+          {
+            "en": "taste",
+            "ipa": "/teɪst/",
+            "it": "sapore; assaggiare"
+          },
+          {
+            "en": "test",
+            "ipa": "/tɛst/",
+            "it": "prova, test"
+          }
+        ],
+        [
+          {
+            "en": "main",
+            "ipa": "/meɪn/",
+            "it": "principale"
+          },
+          {
+            "en": "men",
+            "ipa": "/mɛn/",
+            "it": "uomini"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.uu-oo",
+      "level": "B1",
+      "title": "full o fool: /ʊ/ e /u/",
+      "sounds": [
+        "/ʊ/",
+        "/u/"
+      ],
+      "tip": "/u/ (fool) è come la u italiana, ma più lunga. /ʊ/ (full) è più breve e rilassata, con le labbra meno arrotondate: quasi una via di mezzo tra u e o chiusa.",
+      "pairs": [
+        [
+          {
+            "en": "full",
+            "ipa": "/fʊl/",
+            "it": "pieno"
+          },
+          {
+            "en": "fool",
+            "ipa": "/ful/",
+            "it": "sciocco"
+          }
+        ],
+        [
+          {
+            "en": "pull",
+            "ipa": "/pʊl/",
+            "it": "tirare"
+          },
+          {
+            "en": "pool",
+            "ipa": "/pul/",
+            "it": "piscina"
+          }
+        ],
+        [
+          {
+            "en": "look",
+            "ipa": "/lʊk/",
+            "it": "guardare"
+          },
+          {
+            "en": "Luke",
+            "ipa": "/luk/",
+            "it": "Luca"
+          }
+        ],
+        [
+          {
+            "en": "soot",
+            "ipa": "/sʊt/",
+            "it": "fuliggine"
+          },
+          {
+            "en": "suit",
+            "ipa": "/sut/",
+            "it": "completo, abito"
+          }
+        ],
+        [
+          {
+            "en": "hood",
+            "ipa": "/hʊd/",
+            "it": "cappuccio"
+          },
+          {
+            "en": "who'd",
+            "ipa": "/hud/",
+            "it": "chi avrebbe"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.ng-n",
+      "level": "B1",
+      "title": "sing o sin: /ŋ/ e /n/",
+      "sounds": [
+        "/ŋ/",
+        "/n/"
+      ],
+      "tip": "/ŋ/ (sing) è il suono della n di «banca», ma senza la g dopo: la parte posteriore della lingua tocca il palato e il suono esce dal naso. Gli italiani tendono a dire «sing-g». /n/ (sin) si fa invece con la punta della lingua dietro i denti.",
+      "pairs": [
+        [
+          {
+            "en": "sing",
+            "ipa": "/sɪŋ/",
+            "it": "cantare"
+          },
+          {
+            "en": "sin",
+            "ipa": "/sɪn/",
+            "it": "peccato"
+          }
+        ],
+        [
+          {
+            "en": "thing",
+            "ipa": "/θɪŋ/",
+            "it": "cosa"
+          },
+          {
+            "en": "thin",
+            "ipa": "/θɪn/",
+            "it": "sottile"
+          }
+        ],
+        [
+          {
+            "en": "wing",
+            "ipa": "/wɪŋ/",
+            "it": "ala"
+          },
+          {
+            "en": "win",
+            "ipa": "/wɪn/",
+            "it": "vincere"
+          }
+        ],
+        [
+          {
+            "en": "rang",
+            "ipa": "/ræŋ/",
+            "it": "ha suonato"
+          },
+          {
+            "en": "ran",
+            "ipa": "/ræn/",
+            "it": "ha corso"
+          }
+        ],
+        [
+          {
+            "en": "sung",
+            "ipa": "/sʌŋ/",
+            "it": "cantato"
+          },
+          {
+            "en": "sun",
+            "ipa": "/sʌn/",
+            "it": "sole"
+          }
+        ],
+        [
+          {
+            "en": "tongue",
+            "ipa": "/tʌŋ/",
+            "it": "lingua"
+          },
+          {
+            "en": "ton",
+            "ipa": "/tʌn/",
+            "it": "tonnellata"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.w-v",
+      "level": "B1",
+      "title": "wet o vet: /w/ e /v/",
+      "sounds": [
+        "/w/",
+        "/v/"
+      ],
+      "tip": "/w/ (wet) è come la u di «uomo»: labbra arrotondate che non toccano i denti. /v/ (vet) si fa con i denti superiori appoggiati al labbro inferiore, come in italiano.",
+      "pairs": [
+        [
+          {
+            "en": "wet",
+            "ipa": "/wɛt/",
+            "it": "bagnato"
+          },
+          {
+            "en": "vet",
+            "ipa": "/vɛt/",
+            "it": "veterinario"
+          }
+        ],
+        [
+          {
+            "en": "west",
+            "ipa": "/wɛst/",
+            "it": "ovest"
+          },
+          {
+            "en": "vest",
+            "ipa": "/vɛst/",
+            "it": "gilet"
+          }
+        ],
+        [
+          {
+            "en": "wine",
+            "ipa": "/waɪn/",
+            "it": "vino"
+          },
+          {
+            "en": "vine",
+            "ipa": "/vaɪn/",
+            "it": "vite, rampicante"
+          }
+        ],
+        [
+          {
+            "en": "while",
+            "ipa": "/waɪl/",
+            "it": "mentre"
+          },
+          {
+            "en": "vile",
+            "ipa": "/vaɪl/",
+            "it": "ignobile"
+          }
+        ],
+        [
+          {
+            "en": "worse",
+            "ipa": "/wɜrs/",
+            "it": "peggio"
+          },
+          {
+            "en": "verse",
+            "ipa": "/vɜrs/",
+            "it": "strofa, verso"
+          }
+        ],
+        [
+          {
+            "en": "wheel",
+            "ipa": "/wil/",
+            "it": "ruota"
+          },
+          {
+            "en": "veal",
+            "ipa": "/vil/",
+            "it": "carne di vitello"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.s-z",
+      "level": "B1",
+      "title": "price o prize: /s/ e /z/ in fondo alla parola",
+      "sounds": [
+        "/s/",
+        "/z/"
+      ],
+      "tip": "In fondo alla parola /s/ (price) è sorda e /z/ (prize) è sonora: con /z/ le corde vocali vibrano, come nella s di «rosa» detta al nord. La vocale prima di /z/ è anche un po' più lunga. Non aggiungere una vocale finale («price-e»).",
+      "pairs": [
+        [
+          {
+            "en": "price",
+            "ipa": "/praɪs/",
+            "it": "prezzo"
+          },
+          {
+            "en": "prize",
+            "ipa": "/praɪz/",
+            "it": "premio"
+          }
+        ],
+        [
+          {
+            "en": "place",
+            "ipa": "/pleɪs/",
+            "it": "posto, luogo"
+          },
+          {
+            "en": "plays",
+            "ipa": "/pleɪz/",
+            "it": "gioca; suona"
+          }
+        ],
+        [
+          {
+            "en": "ice",
+            "ipa": "/aɪs/",
+            "it": "ghiaccio"
+          },
+          {
+            "en": "eyes",
+            "ipa": "/aɪz/",
+            "it": "occhi"
+          }
+        ],
+        [
+          {
+            "en": "bus",
+            "ipa": "/bʌs/",
+            "it": "autobus"
+          },
+          {
+            "en": "buzz",
+            "ipa": "/bʌz/",
+            "it": "ronzio"
+          }
+        ],
+        [
+          {
+            "en": "loose",
+            "ipa": "/lus/",
+            "it": "largo, allentato"
+          },
+          {
+            "en": "lose",
+            "ipa": "/luz/",
+            "it": "perdere"
+          }
+        ],
+        [
+          {
+            "en": "rice",
+            "ipa": "/raɪs/",
+            "it": "riso"
+          },
+          {
+            "en": "rise",
+            "ipa": "/raɪz/",
+            "it": "aumento; alzarsi"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.er-ar",
+      "level": "B2",
+      "title": "heard o hard: /ɜr/ e /ɑr/",
+      "sounds": [
+        "/ɜr/",
+        "/ɑr/"
+      ],
+      "tip": "/ɜr/ (heard) è una vocale centrale «colorata» dalla r americana, con la lingua che si arriccia indietro: non è né una e né una u chiare. /ɑr/ (hard) è una a aperta seguita dalla r. Le parole scritte con er, ir, ur hanno quasi sempre /ɜr/.",
+      "pairs": [
+        [
+          {
+            "en": "heard",
+            "ipa": "/hɜrd/",
+            "it": "sentito"
+          },
+          {
+            "en": "hard",
+            "ipa": "/hɑrd/",
+            "it": "duro, difficile"
+          }
+        ],
+        [
+          {
+            "en": "firm",
+            "ipa": "/fɜrm/",
+            "it": "azienda; deciso"
+          },
+          {
+            "en": "farm",
+            "ipa": "/fɑrm/",
+            "it": "fattoria"
+          }
+        ],
+        [
+          {
+            "en": "hurt",
+            "ipa": "/hɜrt/",
+            "it": "fare male"
+          },
+          {
+            "en": "heart",
+            "ipa": "/hɑrt/",
+            "it": "cuore"
+          }
+        ],
+        [
+          {
+            "en": "burn",
+            "ipa": "/bɜrn/",
+            "it": "bruciare"
+          },
+          {
+            "en": "barn",
+            "ipa": "/bɑrn/",
+            "it": "fienile"
+          }
+        ],
+        [
+          {
+            "en": "stir",
+            "ipa": "/stɜr/",
+            "it": "mescolare"
+          },
+          {
+            "en": "star",
+            "ipa": "/stɑr/",
+            "it": "stella"
+          }
+        ],
+        [
+          {
+            "en": "bird",
+            "ipa": "/bɜrd/",
+            "it": "uccello"
+          },
+          {
+            "en": "bard",
+            "ipa": "/bɑrd/",
+            "it": "poeta, bardo"
+          }
+        ]
+      ]
+    }
+  ]
+}

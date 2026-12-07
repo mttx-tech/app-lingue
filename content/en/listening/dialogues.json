@@ -1,0 +1,644 @@
+{
+  "type": "dialogue",
+  "items": [
+    {
+      "id": "en.dlg.a1-cafe",
+      "level": "A1",
+      "title": "Al bar",
+      "situation": "Anna ordina qualcosa in un bar.",
+      "speakers": {
+        "A": "Barista",
+        "B": "Anna"
+      },
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Hi! What can I get you?",
+          "it": "Ciao! Cosa ti porto?"
+        },
+        {
+          "speaker": "B",
+          "en": "Hi. Can I have a coffee, please?",
+          "it": "Ciao. Posso avere un caffè, per favore?"
+        },
+        {
+          "speaker": "A",
+          "en": "Sure. Small or large?",
+          "it": "Certo. Piccolo o grande?"
+        },
+        {
+          "speaker": "B",
+          "en": "Small, please. And a croissant.",
+          "it": "Piccolo, grazie. E un croissant."
+        },
+        {
+          "speaker": "A",
+          "en": "Anything else?",
+          "it": "Altro?"
+        },
+        {
+          "speaker": "B",
+          "en": "No, thanks. How much is it?",
+          "it": "No, grazie. Quanto viene?"
+        },
+        {
+          "speaker": "A",
+          "en": "That's five fifty.",
+          "it": "Sono cinque dollari e cinquanta."
+        },
+        {
+          "speaker": "B",
+          "en": "Here you are. Thank you!",
+          "it": "Ecco a te. Grazie!"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Cosa ordina Anna?",
+          "options": [
+            "Un caffè piccolo e un croissant",
+            "Un caffè grande",
+            "Un tè e un croissant"
+          ],
+          "answer": "Un caffè piccolo e un croissant"
+        },
+        {
+          "prompt": "Quanto paga?",
+          "options": [
+            "5.50 dollari",
+            "15 dollari",
+            "5 dollari"
+          ],
+          "answer": "5.50 dollari"
+        }
+      ]
+    },
+    {
+      "id": "en.dlg.a1-neighbors",
+      "level": "A1",
+      "title": "Nuovi vicini",
+      "situation": "Luca conosce una nuova vicina di casa.",
+      "speakers": {
+        "A": "Luca",
+        "B": "Emma"
+      },
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Hi, I'm Luca. I live next door.",
+          "it": "Ciao, sono Luca. Abito qui accanto."
+        },
+        {
+          "speaker": "B",
+          "en": "Oh, hi! I'm Emma. Nice to meet you.",
+          "it": "Oh, ciao! Sono Emma. Piacere."
+        },
+        {
+          "speaker": "A",
+          "en": "Nice to meet you too. Are you new here?",
+          "it": "Piacere mio. Sei nuova qui?"
+        },
+        {
+          "speaker": "B",
+          "en": "Yes, I moved in last week.",
+          "it": "Sì, mi sono trasferita la settimana scorsa."
+        },
+        {
+          "speaker": "A",
+          "en": "Where are you from?",
+          "it": "Di dove sei?"
+        },
+        {
+          "speaker": "B",
+          "en": "I'm from Canada, but I work here now.",
+          "it": "Sono canadese, ma adesso lavoro qui."
+        },
+        {
+          "speaker": "A",
+          "en": "Welcome! If you need anything, just knock.",
+          "it": "Benvenuta! Se ti serve qualcosa, bussa pure."
+        },
+        {
+          "speaker": "B",
+          "en": "Thanks, that's very kind.",
+          "it": "Grazie, sei molto gentile."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Dove abita Luca?",
+          "options": [
+            "Nella casa accanto",
+            "Al piano di sopra",
+            "Lontano da Emma"
+          ],
+          "answer": "Nella casa accanto"
+        },
+        {
+          "prompt": "Da dove viene Emma?",
+          "options": [
+            "Dal Canada",
+            "Dall'Italia",
+            "Dagli Stati Uniti"
+          ],
+          "answer": "Dal Canada"
+        },
+        {
+          "prompt": "Quando si è trasferita Emma?",
+          "options": [
+            "La settimana scorsa",
+            "Ieri",
+            "Un anno fa"
+          ],
+          "answer": "La settimana scorsa"
+        }
+      ]
+    },
+    {
+      "id": "en.dlg.a2-directions",
+      "level": "A2",
+      "title": "Chiedere indicazioni",
+      "situation": "Un turista chiede la strada per il museo.",
+      "speakers": {
+        "A": "Turista",
+        "B": "Passante"
+      },
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Excuse me, how do I get to the museum?",
+          "it": "Mi scusi, come arrivo al museo?"
+        },
+        {
+          "speaker": "B",
+          "en": "Go straight ahead and take the second left.",
+          "it": "Vada sempre dritto e prenda la seconda a sinistra."
+        },
+        {
+          "speaker": "A",
+          "en": "The second left?",
+          "it": "La seconda a sinistra?"
+        },
+        {
+          "speaker": "B",
+          "en": "Yes. Then walk past the park. The museum is on your right.",
+          "it": "Sì. Poi superi il parco. Il museo è sulla destra."
+        },
+        {
+          "speaker": "A",
+          "en": "Is it far?",
+          "it": "È lontano?"
+        },
+        {
+          "speaker": "B",
+          "en": "Not really. It's about ten minutes on foot.",
+          "it": "Non molto. Sono circa dieci minuti a piedi."
+        },
+        {
+          "speaker": "A",
+          "en": "Great, thank you so much!",
+          "it": "Perfetto, grazie mille!"
+        },
+        {
+          "speaker": "B",
+          "en": "You're welcome. Enjoy your visit!",
+          "it": "Prego. Buona visita!"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Dove deve girare il turista?",
+          "options": [
+            "Alla seconda a sinistra",
+            "Alla prima a destra",
+            "Alla seconda a destra"
+          ],
+          "answer": "Alla seconda a sinistra"
+        },
+        {
+          "prompt": "Quanto ci vuole a piedi?",
+          "options": [
+            "Circa dieci minuti",
+            "Circa venti minuti",
+            "Un'ora"
+          ],
+          "answer": "Circa dieci minuti"
+        },
+        {
+          "prompt": "Dov'è il museo?",
+          "options": [
+            "Dopo il parco, sulla destra",
+            "Davanti al parco",
+            "Dopo il parco, sulla sinistra"
+          ],
+          "answer": "Dopo il parco, sulla destra"
+        }
+      ]
+    },
+    {
+      "id": "en.dlg.a2-hotel",
+      "level": "A2",
+      "title": "In albergo",
+      "situation": "Marco arriva in albergo.",
+      "speakers": {
+        "A": "Receptionist",
+        "B": "Marco"
+      },
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Good evening. How can I help you?",
+          "it": "Buonasera. Come posso aiutarla?"
+        },
+        {
+          "speaker": "B",
+          "en": "Hi, I have a reservation. My name is Marco Bianchi.",
+          "it": "Salve, ho una prenotazione. Mi chiamo Marco Bianchi."
+        },
+        {
+          "speaker": "A",
+          "en": "Let me check. Yes, a double room for three nights.",
+          "it": "Controllo. Sì, una camera doppia per tre notti."
+        },
+        {
+          "speaker": "B",
+          "en": "That's right. What time is breakfast?",
+          "it": "Esatto. A che ora è la colazione?"
+        },
+        {
+          "speaker": "A",
+          "en": "From seven to ten, in the restaurant on the first floor.",
+          "it": "Dalle sette alle dieci, nel ristorante al piano terra."
+        },
+        {
+          "speaker": "B",
+          "en": "And is there Wi-Fi in the room?",
+          "it": "E in camera c'è il Wi-Fi?"
+        },
+        {
+          "speaker": "A",
+          "en": "Yes, the password is on your key card.",
+          "it": "Sì, la password è sulla tessera della camera."
+        },
+        {
+          "speaker": "B",
+          "en": "Perfect. Thanks a lot.",
+          "it": "Perfetto. Grazie mille."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Per quante notti ha prenotato Marco?",
+          "options": [
+            "Tre",
+            "Due",
+            "Una settimana"
+          ],
+          "answer": "Tre"
+        },
+        {
+          "prompt": "Fino a che ora si fa colazione?",
+          "options": [
+            "Fino alle dieci",
+            "Fino alle nove",
+            "Fino alle undici"
+          ],
+          "answer": "Fino alle dieci"
+        },
+        {
+          "prompt": "Dov'è il ristorante? (attenzione: è un albergo americano)",
+          "options": [
+            "Al piano terra",
+            "Al primo piano",
+            "Al secondo piano"
+          ],
+          "answer": "Al piano terra"
+        }
+      ]
+    },
+    {
+      "id": "en.dlg.b1-doctor",
+      "level": "B1",
+      "title": "Dal medico",
+      "situation": "Paolo va dalla dottoressa perché sta male.",
+      "speakers": {
+        "A": "Dottoressa",
+        "B": "Paolo"
+      },
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "So, what seems to be the problem?",
+          "it": "Allora, qual è il problema?"
+        },
+        {
+          "speaker": "B",
+          "en": "I've had a sore throat for three days, and now I've got a fever.",
+          "it": "Ho mal di gola da tre giorni, e adesso ho anche la febbre."
+        },
+        {
+          "speaker": "A",
+          "en": "Have you taken anything for it?",
+          "it": "Ha preso qualcosa?"
+        },
+        {
+          "speaker": "B",
+          "en": "Just some painkillers, but they haven't helped much.",
+          "it": "Solo degli antidolorifici, ma non sono serviti a molto."
+        },
+        {
+          "speaker": "A",
+          "en": "Let me have a look. Your throat is quite red. It might be an infection.",
+          "it": "Vediamo. La gola è piuttosto arrossata. Potrebbe essere un'infezione."
+        },
+        {
+          "speaker": "B",
+          "en": "Do I need antibiotics?",
+          "it": "Mi servono gli antibiotici?"
+        },
+        {
+          "speaker": "A",
+          "en": "Not yet. Drink plenty of fluids and rest. If you don't feel better by Friday, come back.",
+          "it": "Per ora no. Beva molto e si riposi. Se entro venerdì non sta meglio, torni da me."
+        },
+        {
+          "speaker": "B",
+          "en": "OK, thank you, doctor.",
+          "it": "Va bene, grazie dottoressa."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Da quanto tempo Paolo ha mal di gola?",
+          "options": [
+            "Da tre giorni",
+            "Da una settimana",
+            "Da ieri"
+          ],
+          "answer": "Da tre giorni"
+        },
+        {
+          "prompt": "Cosa ha preso finora?",
+          "options": [
+            "Degli antidolorifici",
+            "Degli antibiotici",
+            "Niente"
+          ],
+          "answer": "Degli antidolorifici"
+        },
+        {
+          "prompt": "Cosa gli consiglia la dottoressa?",
+          "options": [
+            "Bere molto e riposare",
+            "Prendere subito gli antibiotici",
+            "Tornare domani"
+          ],
+          "answer": "Bere molto e riposare"
+        }
+      ]
+    },
+    {
+      "id": "en.dlg.b1-meeting",
+      "level": "B1",
+      "title": "Spostare una riunione",
+      "situation": "Sara chiede a un collega di spostare una riunione.",
+      "speakers": {
+        "A": "Sara",
+        "B": "Tom"
+      },
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Hi Tom, do you have a minute?",
+          "it": "Ciao Tom, hai un minuto?"
+        },
+        {
+          "speaker": "B",
+          "en": "Sure. What's up?",
+          "it": "Certo. Che c'è?"
+        },
+        {
+          "speaker": "A",
+          "en": "I can't make the meeting on Thursday. Could we move it to Friday morning?",
+          "it": "Giovedì non riesco a venire alla riunione. Possiamo spostarla a venerdì mattina?"
+        },
+        {
+          "speaker": "B",
+          "en": "Friday morning is tricky. I have a client call at ten. How about the afternoon?",
+          "it": "Venerdì mattina è complicato: alle dieci ho una chiamata con un cliente. E il pomeriggio?"
+        },
+        {
+          "speaker": "A",
+          "en": "Two o'clock would work for me.",
+          "it": "Per me le due andrebbero bene."
+        },
+        {
+          "speaker": "B",
+          "en": "Great. I'll send everyone a new invite.",
+          "it": "Perfetto. Mando a tutti un nuovo invito."
+        },
+        {
+          "speaker": "A",
+          "en": "Thanks. And could you add the sales report to the agenda?",
+          "it": "Grazie. E potresti aggiungere il report delle vendite all'ordine del giorno?"
+        },
+        {
+          "speaker": "B",
+          "en": "Sure, no problem.",
+          "it": "Certo, nessun problema."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Perché Sara chiede di spostare la riunione?",
+          "options": [
+            "Giovedì non può esserci",
+            "Vuole più tempo per il report",
+            "Tom è malato"
+          ],
+          "answer": "Giovedì non può esserci"
+        },
+        {
+          "prompt": "Quando sarà la riunione?",
+          "options": [
+            "Venerdì alle due",
+            "Venerdì alle dieci",
+            "Giovedì alle due"
+          ],
+          "answer": "Venerdì alle due"
+        },
+        {
+          "prompt": "Cosa farà Tom?",
+          "options": [
+            "Manderà un nuovo invito a tutti",
+            "Chiamerà Sara venerdì mattina",
+            "Scriverà il report delle vendite"
+          ],
+          "answer": "Manderà un nuovo invito a tutti"
+        }
+      ]
+    },
+    {
+      "id": "en.dlg.b2-landlord",
+      "level": "B2",
+      "title": "Il riscaldamento guasto",
+      "situation": "Laura telefona al padrone di casa perché il riscaldamento non funziona.",
+      "speakers": {
+        "A": "Laura",
+        "B": "Mr. Davis"
+      },
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Hi, Mr. Davis. I'm calling about the heating. It's been broken since Monday.",
+          "it": "Buongiorno, signor Davis. La chiamo per il riscaldamento: è guasto da lunedì."
+        },
+        {
+          "speaker": "B",
+          "en": "I'm sorry to hear that. Have you tried resetting the boiler?",
+          "it": "Mi dispiace. Ha provato a resettare la caldaia?"
+        },
+        {
+          "speaker": "A",
+          "en": "Yes, twice. It comes on for a few minutes and then it shuts off again.",
+          "it": "Sì, due volte. Si accende per qualche minuto e poi si spegne di nuovo."
+        },
+        {
+          "speaker": "B",
+          "en": "That sounds like a problem with the pressure. I'll get a plumber to take a look.",
+          "it": "Sembra un problema di pressione. Faccio venire un idraulico a dare un'occhiata."
+        },
+        {
+          "speaker": "A",
+          "en": "Could it be today? It's freezing in here, and I work from home.",
+          "it": "Potrebbe essere oggi? Qui dentro si gela, e io lavoro da casa."
+        },
+        {
+          "speaker": "B",
+          "en": "I'll do my best, but I can't promise anything before tomorrow morning.",
+          "it": "Farò il possibile, ma prima di domattina non posso promettere niente."
+        },
+        {
+          "speaker": "A",
+          "en": "All right. In the meantime, would you mind if I used an electric heater?",
+          "it": "D'accordo. Nel frattempo, le dispiace se uso una stufetta elettrica?"
+        },
+        {
+          "speaker": "B",
+          "en": "Not at all. Just keep the receipt, and I'll take it off next month's rent.",
+          "it": "Per niente. Tenga lo scontrino e glielo scalo dall'affitto del mese prossimo."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Da quando non funziona il riscaldamento?",
+          "options": [
+            "Da lunedì",
+            "Da ieri",
+            "Da una settimana"
+          ],
+          "answer": "Da lunedì"
+        },
+        {
+          "prompt": "Quando potrebbe arrivare l'idraulico?",
+          "options": [
+            "Probabilmente non prima di domattina",
+            "Oggi pomeriggio, sicuramente",
+            "Tra una settimana"
+          ],
+          "answer": "Probabilmente non prima di domattina"
+        },
+        {
+          "prompt": "Cosa propone il signor Davis per la stufetta?",
+          "options": [
+            "Di scalarne il costo dall'affitto",
+            "Di dividere la spesa",
+            "Di non usarla"
+          ],
+          "answer": "Di scalarne il costo dall'affitto"
+        }
+      ]
+    },
+    {
+      "id": "en.dlg.b2-interview",
+      "level": "B2",
+      "title": "Colloquio di lavoro",
+      "situation": "Giulia sostiene un colloquio per un nuovo lavoro.",
+      "speakers": {
+        "A": "Selezionatrice",
+        "B": "Giulia"
+      },
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Thanks for coming in, Giulia. Could you tell me a bit about your current role?",
+          "it": "Grazie di essere venuta, Giulia. Mi parla un po' del suo ruolo attuale?"
+        },
+        {
+          "speaker": "B",
+          "en": "Sure. I'm a project engineer at a construction company. I've been there for four years.",
+          "it": "Certo. Sono ingegnere di progetto in un'impresa di costruzioni. Ci lavoro da quattro anni."
+        },
+        {
+          "speaker": "A",
+          "en": "And why are you looking to leave?",
+          "it": "E perché vuole cambiare?"
+        },
+        {
+          "speaker": "B",
+          "en": "I've learned a lot, but I'd like to take on more responsibility, and your company works on larger projects.",
+          "it": "Ho imparato molto, ma vorrei avere più responsabilità, e la vostra azienda lavora su progetti più grandi."
+        },
+        {
+          "speaker": "A",
+          "en": "What would you say is your biggest weakness?",
+          "it": "Qual è secondo lei il suo punto debole?"
+        },
+        {
+          "speaker": "B",
+          "en": "I sometimes find it hard to delegate. I'm working on it by trusting my team with more of the planning.",
+          "it": "A volte faccio fatica a delegare. Ci sto lavorando, affidando al mio gruppo una parte maggiore della pianificazione."
+        },
+        {
+          "speaker": "A",
+          "en": "That's a good answer. Do you have any questions for us?",
+          "it": "Ottima risposta. Ha qualche domanda per noi?"
+        },
+        {
+          "speaker": "B",
+          "en": "Yes. What would a typical week look like in this position?",
+          "it": "Sì. Come sarebbe una settimana tipo in questo ruolo?"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Da quanto tempo Giulia lavora nell'azienda attuale?",
+          "options": [
+            "Da quattro anni",
+            "Da due anni",
+            "Da sei mesi"
+          ],
+          "answer": "Da quattro anni"
+        },
+        {
+          "prompt": "Perché vuole cambiare lavoro?",
+          "options": [
+            "Vuole più responsabilità e progetti più grandi",
+            "Vuole uno stipendio più alto",
+            "Non va d'accordo con il suo capo"
+          ],
+          "answer": "Vuole più responsabilità e progetti più grandi"
+        },
+        {
+          "prompt": "Qual è il suo punto debole?",
+          "options": [
+            "Fa fatica a delegare",
+            "Arriva spesso in ritardo",
+            "Non sa lavorare in gruppo"
+          ],
+          "answer": "Fa fatica a delegare"
+        }
+      ]
+    }
+  ]
+}

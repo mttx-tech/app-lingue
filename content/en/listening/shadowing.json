@@ -1,0 +1,197 @@
+{
+  "type": "shadowing",
+  "items": [
+    {
+      "id": "en.shadow.a1",
+      "level": "A1",
+      "title": "Frasi brevi e accento della frase",
+      "tip": "Ascolta la frase, poi ripetila subito, insieme alla voce o appena dopo, copiando ritmo e intonazione. In inglese le parole importanti (nomi, verbi, aggettivi) sono accentate; le altre si dicono più deboli e veloci. Nelle note le sillabe accentate sono in MAIUSCOLO.",
+      "sentences": [
+        {
+          "en": "Nice to meet you.",
+          "it": "Piacere di conoscerti.",
+          "focus": "Accento su NICE e MEET; to è debole, quasi /tə/."
+        },
+        {
+          "en": "What's your name?",
+          "it": "Come ti chiami?",
+          "focus": "What's your si lega in un blocco unico; accento su NAME e voce che scende alla fine."
+        },
+        {
+          "en": "I'm from Italy.",
+          "it": "Vengo dall'Italia.",
+          "focus": "Accento su IT- di Italy; I'm è breve."
+        },
+        {
+          "en": "Can I have a coffee, please?",
+          "it": "Posso avere un caffè, per favore?",
+          "focus": "Can è debole (/kən/); accento su COF- e PLEASE."
+        },
+        {
+          "en": "Where do you live?",
+          "it": "Dove abiti?",
+          "focus": "Do you si riduce e si lega; accento su WHERE e LIVE, voce che scende."
+        },
+        {
+          "en": "I don't understand.",
+          "it": "Non capisco.",
+          "focus": "Accento su DON'T e -STAND; la t di don't quasi non si sente."
+        },
+        {
+          "en": "Could you say that again?",
+          "it": "Puoi ripetere?",
+          "focus": "Could you si lega quasi in «cugiu»; accento su SAY e -GAIN."
+        },
+        {
+          "en": "See you tomorrow!",
+          "it": "Ci vediamo domani!",
+          "focus": "Accento su -MOR-; see you si pronuncia tutto attaccato."
+        }
+      ]
+    },
+    {
+      "id": "en.shadow.a2",
+      "level": "A2",
+      "title": "Forme deboli e parole legate",
+      "tip": "Le parole grammaticali (to, of, and, can, was) si riducono: la vocale diventa /ə/. La consonante finale di una parola si lega alla vocale della parola dopo, come se fossero una sola.",
+      "sentences": [
+        {
+          "en": "I want to go home.",
+          "it": "Voglio andare a casa.",
+          "focus": "Want to nel parlato veloce diventa quasi «wanna»; accento su GO e HOME."
+        },
+        {
+          "en": "A cup of tea, please.",
+          "it": "Una tazza di tè, per favore.",
+          "focus": "Cup of si lega: «cuppa»; of è debole (/əv/ o solo /ə/)."
+        },
+        {
+          "en": "I was at work all day.",
+          "it": "Sono stato al lavoro tutto il giorno.",
+          "focus": "Was è debole (/wəz/); at work si lega; accento su WORK e DAY."
+        },
+        {
+          "en": "What are you doing tonight?",
+          "it": "Cosa fai stasera?",
+          "focus": "What are you si riduce molto; accento su DO- e -NIGHT."
+        },
+        {
+          "en": "Salt and pepper, please.",
+          "it": "Sale e pepe, per favore.",
+          "focus": "And si riduce a /ən/: «salt'n pepper»."
+        },
+        {
+          "en": "Can you pick it up?",
+          "it": "Puoi andarlo a prendere?",
+          "focus": "Pick it up si lega in un'unica parola; accento su UP."
+        },
+        {
+          "en": "It's going to rain.",
+          "it": "Sta per piovere.",
+          "focus": "Going to nel parlato diventa spesso «gonna»; accento su RAIN."
+        },
+        {
+          "en": "Let's meet at eight.",
+          "it": "Vediamoci alle otto.",
+          "focus": "Meet at eight si lega: in americano la t tra due vocali diventa una d veloce («mee-dat eight»)."
+        }
+      ]
+    },
+    {
+      "id": "en.shadow.b1",
+      "level": "B1",
+      "title": "Intonazione delle domande e delle liste",
+      "tip": "Nelle domande sì/no la voce sale alla fine; in quelle con what, where, how di solito scende. Negli elenchi la voce sale su ogni elemento e scende sull'ultimo.",
+      "sentences": [
+        {
+          "en": "Are you coming tonight?",
+          "it": "Vieni stasera?",
+          "focus": "Domanda sì/no: la voce sale alla fine."
+        },
+        {
+          "en": "Where did you park the car?",
+          "it": "Dove hai parcheggiato la macchina?",
+          "focus": "Domanda con where: la voce scende alla fine; did you si lega quasi in «didja»."
+        },
+        {
+          "en": "We need eggs, milk, and bread.",
+          "it": "Ci servono uova, latte e pane.",
+          "focus": "Elenco: la voce sale su EGGS e MILK e scende su BREAD."
+        },
+        {
+          "en": "I've been here since nine.",
+          "it": "Sono qui dalle nove.",
+          "focus": "I've been si dice veloce; accento su HERE e NINE."
+        },
+        {
+          "en": "You're joking, right?",
+          "it": "Stai scherzando, vero?",
+          "focus": "Right, in fondo, chiede conferma: la voce sale."
+        },
+        {
+          "en": "If I were you, I'd take it.",
+          "it": "Se fossi in te, lo prenderei.",
+          "focus": "Breve pausa dopo YOU; I'd è breve, accento su TAKE."
+        },
+        {
+          "en": "It's not what I expected.",
+          "it": "Non è quello che mi aspettavo.",
+          "focus": "Accento su NOT e -PECT-."
+        },
+        {
+          "en": "Could you tell me where the station is?",
+          "it": "Mi sa dire dov'è la stazione?",
+          "focus": "Domanda indiretta: l'ordine è quello della frase affermativa (the station is); tono cortese."
+        }
+      ]
+    },
+    {
+      "id": "en.shadow.b2",
+      "level": "B2",
+      "title": "Frasi lunghe: gruppi di parole e pause",
+      "tip": "Nelle frasi lunghe la voce si divide in gruppi di parole, con una breve pausa e un accento principale in ciascuno. Ripeti un gruppo alla volta, poi la frase intera.",
+      "sentences": [
+        {
+          "en": "If I'd known about the traffic, I would have left earlier.",
+          "it": "Se avessi saputo del traffico, sarei partito prima.",
+          "focus": "Pausa dopo TRAFFIC; would have si riduce a «would've» (/ˈwʊdəv/)."
+        },
+        {
+          "en": "The meeting has been postponed until next week.",
+          "it": "La riunione è stata rimandata alla settimana prossima.",
+          "focus": "Has been è debole e veloce; accento su -PONED e WEEK."
+        },
+        {
+          "en": "Despite the rain, we had a great time.",
+          "it": "Nonostante la pioggia, ci siamo divertiti molto.",
+          "focus": "Pausa dopo RAIN; accento su GREAT."
+        },
+        {
+          "en": "She must have forgotten about it.",
+          "it": "Deve essersene dimenticata.",
+          "focus": "Must have diventa «must've» (/ˈmʌstəv/); accento su -GOT-."
+        },
+        {
+          "en": "What I really need is a long vacation.",
+          "it": "Quello di cui ho davvero bisogno è una lunga vacanza.",
+          "focus": "Breve pausa dopo NEED; accento su NEED e -CA- di vacation."
+        },
+        {
+          "en": "I'm looking forward to hearing from you.",
+          "it": "Resto in attesa di una tua risposta.",
+          "focus": "Forward to si lega; to è debole (/tə/); accento su HEAR-."
+        },
+        {
+          "en": "To be honest, I'm not sure it's worth it.",
+          "it": "A dire il vero, non sono sicuro che ne valga la pena.",
+          "focus": "Pausa dopo HONEST; accento su SURE e WORTH."
+        },
+        {
+          "en": "By the time we got there, the store had already closed.",
+          "it": "Quando siamo arrivati, il negozio aveva già chiuso.",
+          "focus": "Pausa dopo THERE; had è debole; accento su -READ- di already e CLOSED."
+        }
+      ]
+    }
+  ]
+}
