@@ -1,0 +1,518 @@
+{
+  "id": "en.reading.missed-train",
+  "level": "A2",
+  "topic": "travel",
+  "title": "The Missed Train",
+  "titleIt": "Il treno perso",
+  "sentences": [
+    {
+      "en": "Laura had a job interview in Boston on Monday morning.",
+      "it": "Laura aveva un colloquio di lavoro a Boston lunedì mattina."
+    },
+    {
+      "en": "She wanted to take the seven o'clock train, so she set her alarm for six.",
+      "it": "Voleva prendere il treno delle sette, quindi mise la sveglia alle sei."
+    },
+    {
+      "en": "Unfortunately, her phone died during the night, and the alarm never rang.",
+      "it": "Purtroppo il telefono si scaricò durante la notte e la sveglia non suonò mai."
+    },
+    {
+      "en": "When she woke up, it was already half past six.",
+      "it": "Quando si svegliò, erano già le sei e mezza.",
+      "p": true
+    },
+    {
+      "en": "She got dressed in a hurry, grabbed her bag, and ran out of the house.",
+      "it": "Si vestì in fretta, afferrò la borsa e corse fuori di casa."
+    },
+    {
+      "en": "The station was not far, but she arrived just in time to see the train leave.",
+      "it": "La stazione non era lontana, ma arrivò giusto in tempo per vedere il treno partire."
+    },
+    {
+      "en": "At the ticket office, a friendly man told her not to worry.",
+      "it": "In biglietteria un signore gentile le disse di non preoccuparsi.",
+      "p": true
+    },
+    {
+      "en": "\"There's a bus at seven fifteen,\" he said.",
+      "it": "«C'è un autobus alle sette e un quarto», disse."
+    },
+    {
+      "en": "\"It takes a little longer, but you'll get there by nine.\"",
+      "it": "«Ci mette un po' di più, ma arriverà entro le nove.»"
+    },
+    {
+      "en": "Laura bought a ticket and found a seat by the window.",
+      "it": "Laura comprò un biglietto e trovò un posto vicino al finestrino.",
+      "p": true
+    },
+    {
+      "en": "On the way, she charged her phone and went over her notes.",
+      "it": "Durante il viaggio ricaricò il telefono e ripassò i suoi appunti."
+    },
+    {
+      "en": "She got to the office ten minutes early, and a week later she got the job.",
+      "it": "Arrivò in ufficio con dieci minuti di anticipo e una settimana dopo ottenne il lavoro."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "had a job interview",
+      "it": "aveva un colloquio di lavoro"
+    },
+    {
+      "en": "job interview",
+      "it": "colloquio di lavoro"
+    },
+    {
+      "en": "set her alarm",
+      "it": "mise la sveglia"
+    },
+    {
+      "en": "phone died",
+      "it": "il telefono si scaricò"
+    },
+    {
+      "en": "woke up",
+      "it": "si svegliò"
+    },
+    {
+      "en": "half past six",
+      "it": "le sei e mezza"
+    },
+    {
+      "en": "got dressed",
+      "it": "si vestì"
+    },
+    {
+      "en": "in a hurry",
+      "it": "in fretta"
+    },
+    {
+      "en": "ran out of",
+      "it": "corse fuori da"
+    },
+    {
+      "en": "just in time",
+      "it": "giusto in tempo"
+    },
+    {
+      "en": "ticket office",
+      "it": "biglietteria"
+    },
+    {
+      "en": "not to worry",
+      "it": "di non preoccuparsi"
+    },
+    {
+      "en": "seven fifteen",
+      "it": "le sette e un quarto"
+    },
+    {
+      "en": "a little longer",
+      "it": "un po' di più"
+    },
+    {
+      "en": "get there",
+      "it": "arrivare (lì)"
+    },
+    {
+      "en": "by nine",
+      "it": "entro le nove"
+    },
+    {
+      "en": "by the window",
+      "it": "vicino al finestrino"
+    },
+    {
+      "en": "on the way",
+      "it": "durante il viaggio"
+    },
+    {
+      "en": "went over",
+      "it": "ripassò"
+    },
+    {
+      "en": "got to",
+      "it": "arrivò a"
+    },
+    {
+      "en": "ten minutes early",
+      "it": "con dieci minuti di anticipo"
+    },
+    {
+      "en": "got the job",
+      "it": "ottenne il lavoro"
+    },
+    {
+      "en": "Laura",
+      "it": "Laura (nome)"
+    },
+    {
+      "en": "had",
+      "it": "aveva"
+    },
+    {
+      "en": "a",
+      "it": "un, una"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "interview",
+      "it": "colloquio"
+    },
+    {
+      "en": "in",
+      "it": "in, a"
+    },
+    {
+      "en": "Boston",
+      "it": "Boston (città)"
+    },
+    {
+      "en": "on",
+      "it": "di, su"
+    },
+    {
+      "en": "Monday",
+      "it": "lunedì"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva"
+    },
+    {
+      "en": "to",
+      "it": "a, di, per (davanti ai verbi)"
+    },
+    {
+      "en": "take",
+      "it": "prendere"
+    },
+    {
+      "en": "the",
+      "it": "il, la, i, le"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "o'clock",
+      "it": "in punto (ora)"
+    },
+    {
+      "en": "train",
+      "it": "treno"
+    },
+    {
+      "en": "so",
+      "it": "quindi"
+    },
+    {
+      "en": "set",
+      "it": "mise, impostò"
+    },
+    {
+      "en": "her",
+      "it": "suo, sua"
+    },
+    {
+      "en": "alarm",
+      "it": "sveglia"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "unfortunately",
+      "it": "purtroppo"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "died",
+      "it": "si scaricò (letteralmente: morì)"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "rang",
+      "it": "suonò"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "woke",
+      "it": "si svegliò"
+    },
+    {
+      "en": "up",
+      "it": "su (con woke: svegliarsi)"
+    },
+    {
+      "en": "it",
+      "it": "esso (soggetto neutro)"
+    },
+    {
+      "en": "was",
+      "it": "era"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "half",
+      "it": "mezzo, mezza"
+    },
+    {
+      "en": "past",
+      "it": "dopo, passate"
+    },
+    {
+      "en": "got",
+      "it": "ottenne, arrivò, diventò"
+    },
+    {
+      "en": "dressed",
+      "it": "vestito"
+    },
+    {
+      "en": "hurry",
+      "it": "fretta"
+    },
+    {
+      "en": "grabbed",
+      "it": "afferrò"
+    },
+    {
+      "en": "bag",
+      "it": "borsa"
+    },
+    {
+      "en": "ran",
+      "it": "corse"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "station",
+      "it": "stazione"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "far",
+      "it": "lontano"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "arrived",
+      "it": "arrivò"
+    },
+    {
+      "en": "just",
+      "it": "giusto, appena"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "leave",
+      "it": "partire"
+    },
+    {
+      "en": "at",
+      "it": "a"
+    },
+    {
+      "en": "ticket",
+      "it": "biglietto"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "friendly",
+      "it": "gentile, cordiale"
+    },
+    {
+      "en": "man",
+      "it": "uomo, signore"
+    },
+    {
+      "en": "told",
+      "it": "disse (a qualcuno)"
+    },
+    {
+      "en": "worry",
+      "it": "preoccuparsi"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "bus",
+      "it": "autobus"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "said",
+      "it": "disse"
+    },
+    {
+      "en": "takes",
+      "it": "ci mette (tempo)"
+    },
+    {
+      "en": "little",
+      "it": "poco"
+    },
+    {
+      "en": "longer",
+      "it": "più a lungo"
+    },
+    {
+      "en": "you'll",
+      "it": "tu (lei) + futuro"
+    },
+    {
+      "en": "get",
+      "it": "arrivare, ottenere"
+    },
+    {
+      "en": "there",
+      "it": "lì"
+    },
+    {
+      "en": "by",
+      "it": "entro, vicino a"
+    },
+    {
+      "en": "nine",
+      "it": "nove"
+    },
+    {
+      "en": "bought",
+      "it": "comprò"
+    },
+    {
+      "en": "found",
+      "it": "trovò"
+    },
+    {
+      "en": "seat",
+      "it": "posto a sedere"
+    },
+    {
+      "en": "window",
+      "it": "finestra, finestrino"
+    },
+    {
+      "en": "way",
+      "it": "tragitto, strada"
+    },
+    {
+      "en": "charged",
+      "it": "ricaricò"
+    },
+    {
+      "en": "went",
+      "it": "andò"
+    },
+    {
+      "en": "over",
+      "it": "sopra (con went: ripassare)"
+    },
+    {
+      "en": "notes",
+      "it": "appunti"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "early",
+      "it": "in anticipo"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    }
+  ]
+}

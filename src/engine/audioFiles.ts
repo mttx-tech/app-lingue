@@ -14,6 +14,15 @@ export const availableKeys = (): Promise<Set<string>> =>
     () => new Set<string>(),
   ));
 
+let timings: Promise<Record<string, number[]>> | undefined;
+
+/** Istanti delle parole per le frasi del lettore (elenco vuoto o assente: si evidenzia solo la frase). */
+export const wordTimings = (): Promise<Record<string, number[]>> =>
+  (timings ??= import('../../content/en/reading-timings.json').then(
+    (m) => m.default as Record<string, number[]>,
+    () => ({}),
+  ));
+
 /** Quanti file sono già salvati per l'uso offline. */
 export async function cachedCount(): Promise<number> {
   if (!('caches' in globalThis)) return 0;

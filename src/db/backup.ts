@@ -13,6 +13,11 @@ const backupSchema = z.object({
     lessons: z.array(z.object({ id: z.string(), completedAt: num })),
     reviewLog: z.array(z.object({ id: num.optional(), cardId: z.string(), rating: num, at: num })),
     gameStats: z.array(z.object({ mode: z.string(), record: num, xp: num, plays: num })),
+    // Assente nei backup fatti prima di «Da Imparare».
+    saved: z.array(z.object({
+      id: z.string(), en: z.string(), it: z.string(), kind: z.enum(['word', 'phrase']), addedAt: num,
+      context: z.string().optional(), contextIt: z.string().optional(), source: z.string().optional(), voice: z.string().optional(),
+    })).default([]),
   }),
 });
 
@@ -29,6 +34,7 @@ export async function exportBackup(): Promise<Backup> {
       lessons: await db.lessons.toArray(),
       reviewLog: await db.reviewLog.toArray(),
       gameStats: await db.gameStats.toArray(),
+      saved: await db.saved.toArray(),
     },
   }));
 }
@@ -47,5 +53,6 @@ export async function restoreBackup({ data }: Backup): Promise<void> {
     await db.lessons.bulkAdd(data.lessons);
     await db.reviewLog.bulkAdd(data.reviewLog);
     await db.gameStats.bulkAdd(data.gameStats);
+    await db.saved.bulkAdd(data.saved);
   });
 }

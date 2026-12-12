@@ -2,13 +2,21 @@
 // La validazione avviene in fase di build (scripts/validate.ts).
 import courseJson from '../../content/en/course.json';
 import placementJson from '../../content/en/placement.json';
-import type { Course, Lesson, ListeningFile, Placement, VocabFile, Word } from '../schema/content.ts';
+import { levels, type Course, type Lesson, type ListeningFile, type Placement, type Reading, type VocabFile, type Word } from '../schema/content.ts';
+import { normalize } from './reader.ts';
 
 const lessonFiles = import.meta.glob<Lesson>('../../content/en/grammar/**/*.json', { eager: true, import: 'default' });
 const listeningFiles = import.meta.glob<ListeningFile>('../../content/en/listening/*.json', { eager: true, import: 'default' });
 const vocabFiles = import.meta.glob<VocabFile>('../../content/en/vocab/*.json', { eager: true, import: 'default' });
 
+const readingFiles = import.meta.glob<Reading>('../../content/en/reading/*.json', { eager: true, import: 'default' });
+
 export const course = courseJson as unknown as Course;
+
+/** Testi del lettore, dal livello più basso. */
+export const readings: Reading[] = Object.values(readingFiles).sort(
+  (a, b) => levels.indexOf(a.level) - levels.indexOf(b.level) || a.title.localeCompare(b.title),
+);
 
 /** Lezioni nell'ordine del corso (elenco "grammar" di course.json). */
 export const lessons: Lesson[] = Object.values(lessonFiles).sort(
@@ -20,6 +28,12 @@ export const placementQuestions = (placementJson as unknown as Placement).questi
 const vocab = Object.values(vocabFiles);
 export const wordsByTopic = (topic: string): Word[] => vocab.filter((v) => v.topic === topic).flatMap((v) => v.words);
 export const findWord = (id: string): Word | undefined => vocab.flatMap((v) => v.words).find((w) => w.id === id);
+
+/** Parola del Vocabolario scritta come il testo dato (per le traduzioni nel lettore). */
+export const wordByText = (text: string): Word | undefined => {
+  const wanted = normalize(text);
+  return vocab.flatMap((v) => v.words).find((w) => normalize(w.en) === wanted);
+};
 
 export const findLesson = (id: string): Lesson | undefined => lessons.find((l) => l.id === id);
 

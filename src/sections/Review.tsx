@@ -1,6 +1,6 @@
 // Ripasso del giorno: al massimo 15 schede in scadenza.
 import { useEffect, useRef, useState } from 'react';
-import type { Card } from '../db/db.ts';
+import { db, type Card, type Saved } from '../db/db.ts';
 import { getQueue, rateCard, stateOf } from '../db/srs.ts';
 import { findCardContent } from '../engine/content.ts';
 import { exerciseQuestion, shuffle, type Question } from '../engine/games.ts';
@@ -65,6 +65,31 @@ function WordCard({ word, item, onRate }: { word: Word; item: Item; onRate: (r: 
   );
 }
 
+function SavedCard({ saved, item, onRate }: { saved: Saved; item: Item; onRate: (r: Rating) => void }) {
+  const [shown, setShown] = useState(false);
+  const toEnglish = stateOf(item.card).reps >= 2;
+  return (
+    <>
+      <p className="muted">Da Imparare · {toEnglish ? 'come si dice in inglese?' : 'che cosa significa?'}</p>
+      <p className="prompt" lang={toEnglish ? 'it' : 'en'}>{toEnglish ? saved.it : saved.en}</p>
+      {shown ? (
+        <>
+          <div className="card" role="status">
+            <strong lang="en">{saved.en}</strong>
+            <div>{saved.it}</div>
+            {saved.context && <div lang="en">{saved.context}</div>}
+            {saved.contextIt && <div className="muted">{saved.contextIt}</div>}
+            <AudioButton text={saved.en} voice={saved.voice} />
+          </div>
+          <Ratings item={item} onRate={onRate} />
+        </>
+      ) : (
+        <button className="button" onClick={() => setShown(true)}>Mostra la risposta</button>
+      )}
+    </>
+  );
+}
+
 function ruleQuestion(lesson: Lesson): Question {
   const exercise = shuffle(lesson.exercises)[0];
   if (exercise) return exerciseQuestion(exercise, lesson.level);
@@ -85,14 +110,19 @@ function RuleCard({ lesson, item, onRate }: { lesson: Lesson; item: Item; onRate
 export function Review() {
   const [queue, setQueue] = useState<Item[]>();
   const [position, setPosition] = useState(0);
+  const [saved, setSaved] = useState(new Map<string, Saved>());
   const [error, setError] = useState('');
   const busy = useRef(false);
 
   useEffect(() => {
     let active = true;
-    void getQueue((id) => findCardContent(id) !== undefined).then((cards) => {
-      if (active) setQueue(cards.map((card) => ({ card, practice: false })));
-    });
+    void (async () => {
+      const own = new Map((await db.saved.toArray()).map((s) => [s.id, s]));
+      const cards = await getQueue((id) => own.has(id) || findCardContent(id) !== undefined);
+      if (!active) return;
+      setSaved(own);
+      setQueue(cards.map((card) => ({ card, practice: false })));
+    })();
     return () => { active = false; };
   }, []);
 
@@ -119,23 +149,22 @@ export function Review() {
     return (
       <Page title="Ripasso del giorno" back="#/game">
         <p className="card">
-          {position === 0 ? 'Niente da ripassare per oggi. Completa una lezione o aggiungi parole al ripasso.' : 'Ripasso finito. A domani!'}
+          {position === 0 ? 'Niente da ripassare per oggi. Completa una lezione, aggiungi parole al ripasso o salvane dalle letture.' : 'Ripasso finito. A domani!'}
         </p>
         <a className="button secondary" href="#/">Torna alla Home</a>
       </Page>
     );
   }
 
-  const content = findCardContent(item.card.id)!;
+  const content = findCardContent(item.card.id);
+  const own = saved.get(item.card.id);
   const onRate = (r: Rating) => void rate(item, r);
   return (
     <Page title="Ripasso del giorno" back="#/game">
       <p className="muted">Scheda {position + 1} di {queue.length}{item.practice && ' · di nuovo'}</p>
-      {content.type === 'word' ? (
-        <WordCard key={position} word={content.word} item={item} onRate={onRate} />
-      ) : (
-        <RuleCard key={position} lesson={content.lesson} item={item} onRate={onRate} />
-      )}
+      {own && <SavedCard key={position} saved={own} item={item} onRate={onRate} />}
+      {content?.type === 'word' && <WordCard key={position} word={content.word} item={item} onRate={onRate} />}
+      {content?.type === 'lesson' && <RuleCard key={position} lesson={content.lesson} item={item} onRate={onRate} />}
       <p role="status">{error}</p>
     </Page>
   );

@@ -7,6 +7,8 @@ import { Home } from './sections/Home.tsx';
 import { Placement } from './sections/Placement.tsx';
 import { Listening } from './sections/Listening.tsx';
 import { Progress } from './sections/Progress.tsx';
+import { Reading } from './sections/Reading.tsx';
+import { SavedList } from './sections/Saved.tsx';
 import { Vocab } from './sections/Vocab.tsx';
 import { Nav } from './ui/components.tsx';
 import { useRoute } from './ui/router.ts';
@@ -34,6 +36,8 @@ export function App() {
     case 'listening': screen = <Listening activity={param} param={sub} />; break;
     case 'vocab': screen = <Vocab param={param} />; break;
     case 'game': screen = <Game mode={param} due={summary.due} />; break;
+    case 'reading': screen = <Reading textId={param} />; break;
+    case 'saved': screen = <SavedList />; break;
     case 'placement': screen = <Placement />; break;
     case 'progress': screen = <Progress summary={summary} theme={theme} />; break;
     default: screen = <Home summary={summary} />;
@@ -42,7 +46,7 @@ export function App() {
   return (
     <>
       {screen}
-      <Nav current={section === 'progress' || section === 'placement' ? '' : section} />
+      <Nav current={['progress', 'placement', 'reading', 'saved'].includes(section) ? '' : section} />
     </>
   );
 }

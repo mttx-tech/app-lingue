@@ -1,4 +1,4 @@
-import type { ListeningFile } from '../schema/content.ts';
+import type { ListeningFile, Reading } from '../schema/content.ts';
 
 // Audio: nome del file (hash SHA-1 di voce + testo) ed elenco dei testi da sintetizzare.
 // Usato sia dallo script scripts/generate-audio.ts sia dall'app (stesso calcolo, nessuna deriva).
@@ -13,7 +13,12 @@ export async function audioKey(voice: string, text: string): Promise<string> {
   return [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, '0')).join('');
 }
 
-export interface Clip { voice: string; text: string }
+export interface Clip {
+  voice: string;
+  text: string;
+  /** Servono anche gli istanti delle parole (frasi del lettore). */
+  timed?: boolean;
+}
 
 interface WithExamples { examples: { en: string }[] }
 
@@ -46,18 +51,32 @@ export function listeningClips(files: ListeningFile[], voice: string, altVoice: 
   });
 }
 
+/** Voce di una frase del lettore: nei dialoghi il personaggio maschile usa la seconda voce. */
+export const readingVoice = (text: Pick<Reading, 'male'>, speaker: string | undefined, voice: string, altVoice: string): string =>
+  speaker !== undefined && speaker === text.male ? altVoice : voice;
+
+/** Le frasi dei testi del lettore, una clip ciascuna. */
+export const readingClips = (texts: Reading[], voice: string, altVoice: string): Clip[] =>
+  texts.flatMap((t) => t.sentences.map((s) => ({ voice: readingVoice(t, s.speaker, voice, altVoice), text: s.en, timed: true })));
+
 /** Tutte le clip necessarie, per chiave (nome del file). */
 export async function allClips(
   tts: { voice: string; altVoice: string },
   lessons: WithExamples[],
   words: (WithExamples & { en: string })[],
   listening: ListeningFile[],
+  reading: Reading[] = [],
 ): Promise<Map<string, Clip>> {
-  const clips = [
+  const clips: Clip[] = [
     ...collectTexts(lessons, words).map((text) => ({ voice: tts.voice, text })),
     ...listeningClips(listening, tts.voice, tts.altVoice),
+    ...readingClips(reading, tts.voice, tts.altVoice),
   ];
   const map = new Map<string, Clip>();
-  for (const clip of clips) map.set(await audioKey(clip.voice, clip.text), { voice: clip.voice, text: normalizeText(clip.text) });
+  for (const clip of clips) {
+    const key = await audioKey(clip.voice, clip.text);
+    const timed = clip.timed || map.get(key)?.timed;
+    map.set(key, { voice: clip.voice, text: normalizeText(clip.text), ...(timed && { timed }) });
+  }
   return map;
 }

@@ -3,8 +3,9 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, sep } from 'node:path';
 import { allClips } from '../src/engine/audio.ts';
-import type { ListeningFile } from '../src/schema/content.ts';
-import { courseSchema, lessonSchema, levels, listeningFileSchema, placementSchema, vocabFileSchema } from '../src/schema/content.ts';
+import { findGloss, normalize, wordsOf } from '../src/engine/reader.ts';
+import type { ListeningFile, Reading } from '../src/schema/content.ts';
+import { courseSchema, lessonSchema, levels, listeningFileSchema, placementSchema, readingSchema, vocabFileSchema } from '../src/schema/content.ts';
 
 const errors: string[] = [];
 const ids = new Set<string>();
@@ -13,12 +14,13 @@ const addId = (id: string, file: string) => {
   ids.add(id);
 };
 
-const files = (readdirSync('content', { recursive: true }) as string[]).filter((f) => f.endsWith('.json') && !f.endsWith('audio-manifest.json'));
+const files = (readdirSync('content', { recursive: true }) as string[]).filter((f) => f.endsWith('.json') && !f.endsWith('audio-manifest.json') && !f.endsWith('reading-timings.json'));
 // course.json per primo: serve a controllare i riferimenti.
 files.sort((a, b) => Number(b.endsWith('course.json')) - Number(a.endsWith('course.json')));
 
 const courses = new Map<string, { topics: Set<string>; grammar: string[]; tts: { voice: string; altVoice: string } }>();
 const allListening = new Map<string, ListeningFile[]>();
+const allReading = new Map<string, Reading[]>();
 const allLessons = new Map<string, { examples: { en: string }[] }[]>();
 const allWords = new Map<string, { en: string; examples: { en: string }[] }[]>();
 const push = <T>(map: Map<string, T[]>, lang: string, items: T[]) => map.set(lang, [...(map.get(lang) ?? []), ...items]);
@@ -106,6 +108,25 @@ for (const relative of files) {
       } else {
         for (const item of data2.items) addId(item.id, file);
       }
+    } else if (kind === 'reading') {
+      const reading = readingSchema.parse(data);
+      addId(reading.id, file);
+      push(allReading, lang, [reading]);
+      if (!courses.get(lang)?.topics.has(reading.topic)) fail(`argomento sconosciuto ${reading.topic}`);
+      if (reading.speakers ? !reading.male || reading.sentences.some((s) => !s.speaker) : reading.sentences.some((s) => s.speaker)) {
+        fail('nei dialoghi servono speakers, male e chi parla in ogni frase; negli altri testi nessuno dei tre');
+      }
+      const all = ` ${reading.sentences.map((s) => normalize(s.en)).join(' | ')} `;
+      const names = Object.values(reading.speakers ?? {}).map(normalize);
+      const seen = new Set<string>();
+      for (const g of reading.glossary) {
+        const key = normalize(g.en);
+        if (seen.has(key)) fail(`glossario: «${g.en}» ripetuto`);
+        seen.add(key);
+        if (!all.includes(` ${key} `) && !names.includes(key)) fail(`glossario: «${g.en}» non compare nel testo`);
+      }
+      const uncovered = [...new Set(reading.sentences.flatMap((s) => wordsOf(s.en)).map(normalize))].filter((w) => !findGloss(reading.glossary, w));
+      if (uncovered.length) console.log(`${file}: parole senza traduzione preparata: ${uncovered.join(', ')}`);
     } else {
       fail('tipo di file non riconosciuto');
     }
@@ -123,7 +144,7 @@ for (const [lang, course] of courses) {
 // Audio: l'elenco dei file presenti deve corrispondere ai file su disco. I file mancanti non bloccano
 // la build (si generano con scripts/generate-audio.ts); con --strict-audio sì.
 for (const [lang, course] of courses) {
-  const keys = await allClips(course.tts, allLessons.get(lang) ?? [], allWords.get(lang) ?? [], allListening.get(lang) ?? []);
+  const keys = await allClips(course.tts, allLessons.get(lang) ?? [], allWords.get(lang) ?? [], allListening.get(lang) ?? [], allReading.get(lang) ?? []);
   const manifestFile = `content/${lang}/audio-manifest.json`;
   const listed = new Set<string>(existsSync(manifestFile) ? JSON.parse(readFileSync(manifestFile, 'utf8')) : []);
   for (const key of listed) {

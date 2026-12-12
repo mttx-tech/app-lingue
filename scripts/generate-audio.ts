@@ -13,15 +13,20 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { allClips, type Clip } from '../src/engine/audio.ts';
-import type { ListeningFile } from '../src/schema/content.ts';
+import { toSsml, wordsOf } from '../src/engine/reader.ts';
+import type { ListeningFile, Reading } from '../src/schema/content.ts';
 
 const LANG = 'en';
 const AUDIO_DIR = `public/audio/${LANG}`;
 const MANIFEST = `content/${LANG}/audio-manifest.json`;
 const USAGE_FILE = 'scripts/.tts-usage.json';
+// Istanti (in secondi) in cui inizia ogni parola delle frasi del lettore.
+const TIMINGS = `content/${LANG}/reading-timings.json`;
 // Soglia mensile prudente: sotto la più bassa delle soglie gratuite viste (1 milione di caratteri).
 const MONTHLY_LIMIT = Number(process.env.TTS_MONTHLY_LIMIT ?? 900_000);
 const ENDPOINT = 'https://texttospeech.googleapis.com/v1';
+// Gli istanti delle parole si ottengono solo dalla versione «beta» dell'API.
+const BETA_ENDPOINT = 'https://texttospeech.googleapis.com/v1beta1';
 
 const args = process.argv.slice(2);
 const flag = (name: string) => args.includes(`--${name}`);
@@ -39,7 +44,13 @@ const read = <T>(file: string) => JSON.parse(readFileSync(file, 'utf8')) as T;
 const lessons = jsonFiles(`content/${LANG}/grammar`).map((f) => read<{ examples: { en: string }[] }>(f));
 const words = jsonFiles(`content/${LANG}/vocab`).flatMap((f) => read<{ words: { en: string; examples: { en: string }[] }[] }>(f).words);
 const listening = jsonFiles(`content/${LANG}/listening`).map((f) => read<ListeningFile>(f));
-const wanted: Map<string, Clip> = await allClips(course.tts, lessons, words, listening);
+const reading = existsSync(`content/${LANG}/reading`) ? jsonFiles(`content/${LANG}/reading`).map((f) => read<Reading>(f)) : [];
+const wanted: Map<string, Clip> = await allClips(course.tts, lessons, words, listening, reading);
+const timings: Record<string, number[]> = existsSync(TIMINGS) ? read(TIMINGS) : {};
+const saveTimings = () => {
+  const keys = Object.keys(timings).filter((k) => wanted.get(k)?.timed).sort();
+  writeFileSync(TIMINGS, JSON.stringify(Object.fromEntries(keys.map((k) => [k, timings[k]]))) + '\n');
+};
 
 const onDisk = (): Set<string> =>
   new Set(existsSync(AUDIO_DIR) ? readdirSync(AUDIO_DIR).filter((f) => f.endsWith('.mp3')).map((f) => f.slice(0, -4)) : []);
@@ -67,8 +78,8 @@ function apiKey(): string {
   return key;
 }
 
-async function google(path: string, key: string, body?: unknown): Promise<{ status: number; json: any }> {
-  const res = await fetch(`${ENDPOINT}/${path}`, {
+async function google(path: string, key: string, body?: unknown, endpoint = ENDPOINT): Promise<{ status: number; json: any }> {
+  const res = await fetch(`${endpoint}/${path}`, {
     method: body ? 'POST' : 'GET',
     headers: body ? { 'X-Goog-Api-Key': key, 'Content-Type': 'application/json' } : { 'X-Goog-Api-Key': key },
     body: body ? JSON.stringify(body) : undefined,
@@ -92,12 +103,14 @@ if (flag('manifest')) {
 }
 
 const present = onDisk();
-const missing = [...wanted].filter(([k]) => !present.has(k));
+// Una frase del lettore è da (ri)generare anche se c'è l'mp3 ma mancano i tempi.
+const missing = [...wanted].filter(([k, c]) => !present.has(k) || (c.timed && !timings[k]));
 const orphans = [...present].filter((k) => !wanted.has(k));
 const missingChars = missing.reduce((n, [, c]) => n + c.text.length, 0);
 
 if (flag('prune')) {
   for (const k of orphans) unlinkSync(join(AUDIO_DIR, `${k}.mp3`));
+  saveTimings();
   console.log(`Cancellati ${orphans.length} mp3 inutilizzati.`);
   console.log(`Elenco aggiornato: ${writeManifest()} clip presenti.`);
   process.exit(0);
@@ -136,14 +149,24 @@ function fail(status: number, json: any): never {
   process.exit(1);
 }
 
-async function generate({ text, voice: name }: Clip): Promise<Buffer> {
+async function generate(k: string, { text, voice: name, timed }: Clip): Promise<Buffer> {
   for (let attempt = 1; ; attempt++) {
     const { status, json } = await google('text:synthesize', key, {
-      input: { text },
+      input: timed ? { ssml: toSsml(text) } : { text },
       voice: { languageCode, name },
       audioConfig: { audioEncoding: 'MP3', sampleRateHertz: 24000 },
-    });
-    if (status === 200) return Buffer.from(json.audioContent as string, 'base64');
+      ...(timed && { enableTimePointing: ['SSML_MARK'] }),
+    }, timed ? BETA_ENDPOINT : ENDPOINT);
+    if (status === 200) {
+      if (timed) {
+        const marks = new Map<string, number>((json.timepoints ?? []).map((p: any) => [p.markName, p.timeSeconds ?? 0]));
+        const starts = wordsOf(text).map((_, i) => marks.get(String(i)));
+        // Elenco vuoto = la voce non ha dato tutti i tempi: niente evidenziazione parola per parola.
+        timings[k] = starts.every((t) => t !== undefined) ? starts.map((t) => Math.round(t! * 1000) / 1000) : [];
+        console.log(`  tempi: ${marks.size} su ${starts.length} parole  ${text}`);
+      }
+      return Buffer.from(json.audioContent as string, 'base64');
+    }
     if ((status === 429 || status >= 500) && attempt < 5) {
       await sleep(1000 * 2 ** attempt);
       continue;
@@ -158,18 +181,20 @@ const queue = [...todo];
 async function worker() {
   for (let item = queue.shift(); item; item = queue.shift()) {
     const [k, clip] = item;
-    const audio = await generate(clip);
+    const audio = await generate(k, clip);
     writeFileSync(join(AUDIO_DIR, `${k}.mp3`), audio);
     usage[month] = used() + clip.text.length;
     bytes += audio.length;
     if (++done % 25 === 0) {
       saveUsage();
+      saveTimings();
       console.log(`${done} / ${todo.length}`);
     }
   }
 }
 await Promise.all(Array.from({ length: 4 }, worker));
 saveUsage();
+saveTimings();
 
 for (const [k, c] of todo.slice(0, 10)) console.log(`  ${k}.mp3  ${c.voice}  ${c.text}`);
 console.log(`Generate ${done} clip (${(bytes / 1024 / 1024).toFixed(1)} MB, media ${(bytes / done / 1024).toFixed(1)} KB a clip).`);

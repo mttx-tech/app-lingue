@@ -1,0 +1,577 @@
+{
+  "id": "en.reading.weekend-plans",
+  "level": "B1",
+  "topic": "leisure",
+  "title": "Plans for the Weekend",
+  "titleIt": "Programmi per il fine settimana",
+  "speakers": {
+    "A": "Emma",
+    "B": "Jake"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hey Jake, have you made any plans for the weekend?",
+      "it": "Ehi Jake, hai fatto programmi per il fine settimana?",
+      "speaker": "A"
+    },
+    {
+      "en": "Not really.",
+      "it": "Non proprio.",
+      "speaker": "B"
+    },
+    {
+      "en": "I was going to stay home and catch up on some sleep.",
+      "it": "Pensavo di stare a casa e recuperare un po' di sonno.",
+      "speaker": "B"
+    },
+    {
+      "en": "That sounds a bit boring.",
+      "it": "Sembra un po' noioso.",
+      "speaker": "A"
+    },
+    {
+      "en": "A few of us are going hiking on Saturday.",
+      "it": "Alcuni di noi sabato vanno a fare un'escursione.",
+      "speaker": "A"
+    },
+    {
+      "en": "Why don't you come along?",
+      "it": "Perché non vieni con noi?",
+      "speaker": "A"
+    },
+    {
+      "en": "I haven't been hiking in ages.",
+      "it": "Non faccio un'escursione da secoli.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "How long is the trail?",
+      "it": "Quanto è lungo il sentiero?",
+      "speaker": "B"
+    },
+    {
+      "en": "About six miles, and it's mostly flat.",
+      "it": "Circa sei miglia, ed è quasi tutto in piano.",
+      "speaker": "A"
+    },
+    {
+      "en": "You can turn back whenever you like.",
+      "it": "Puoi tornare indietro quando vuoi.",
+      "speaker": "A"
+    },
+    {
+      "en": "What if it rains?",
+      "it": "E se piove?",
+      "speaker": "B"
+    },
+    {
+      "en": "We'll put it off until Sunday.",
+      "it": "Lo rimandiamo a domenica.",
+      "speaker": "A"
+    },
+    {
+      "en": "All right, count me in.",
+      "it": "Va bene, conta su di me.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Should I bring anything?",
+      "it": "Devo portare qualcosa?",
+      "speaker": "B"
+    },
+    {
+      "en": "Just some water and a pair of comfortable shoes.",
+      "it": "Solo un po' d'acqua e un paio di scarpe comode.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'll take care of the sandwiches.",
+      "it": "Ai panini ci penso io.",
+      "speaker": "A"
+    },
+    {
+      "en": "Great, I'm looking forward to it already.",
+      "it": "Ottimo, non vedo già l'ora.",
+      "speaker": "B"
+    },
+    {
+      "en": "Don't oversleep.",
+      "it": "Non dormire troppo.",
+      "speaker": "A"
+    },
+    {
+      "en": "We're meeting at eight sharp!",
+      "it": "Ci vediamo alle otto in punto!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "made any plans",
+      "it": "fatto dei programmi"
+    },
+    {
+      "en": "not really",
+      "it": "non proprio"
+    },
+    {
+      "en": "was going to",
+      "it": "avevo intenzione di"
+    },
+    {
+      "en": "stay home",
+      "it": "stare a casa"
+    },
+    {
+      "en": "catch up on",
+      "it": "recuperare"
+    },
+    {
+      "en": "a bit",
+      "it": "un po'"
+    },
+    {
+      "en": "a few of us",
+      "it": "alcuni di noi"
+    },
+    {
+      "en": "going hiking",
+      "it": "andare a fare un'escursione"
+    },
+    {
+      "en": "why don't you",
+      "it": "perché non (proposta)"
+    },
+    {
+      "en": "come along",
+      "it": "venire con noi"
+    },
+    {
+      "en": "in ages",
+      "it": "da secoli"
+    },
+    {
+      "en": "how long",
+      "it": "quanto è lungo, quanto tempo"
+    },
+    {
+      "en": "turn back",
+      "it": "tornare indietro"
+    },
+    {
+      "en": "what if",
+      "it": "e se"
+    },
+    {
+      "en": "put it off",
+      "it": "rimandarlo"
+    },
+    {
+      "en": "all right",
+      "it": "va bene"
+    },
+    {
+      "en": "count me in",
+      "it": "conta su di me, ci sto"
+    },
+    {
+      "en": "a pair of",
+      "it": "un paio di"
+    },
+    {
+      "en": "take care of",
+      "it": "occuparsi di"
+    },
+    {
+      "en": "looking forward to",
+      "it": "non vedere l'ora di"
+    },
+    {
+      "en": "eight sharp",
+      "it": "le otto in punto"
+    },
+    {
+      "en": "hey",
+      "it": "ehi"
+    },
+    {
+      "en": "Jake",
+      "it": "Jake (nome)"
+    },
+    {
+      "en": "have",
+      "it": "avere (ausiliare)"
+    },
+    {
+      "en": "you",
+      "it": "tu"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "any",
+      "it": "qualche, dei"
+    },
+    {
+      "en": "plans",
+      "it": "programmi"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "the",
+      "it": "il, la, i, le"
+    },
+    {
+      "en": "weekend",
+      "it": "fine settimana"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "really",
+      "it": "davvero"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "was",
+      "it": "ero"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "to",
+      "it": "a, di"
+    },
+    {
+      "en": "stay",
+      "it": "stare, restare"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "catch",
+      "it": "prendere"
+    },
+    {
+      "en": "up",
+      "it": "su"
+    },
+    {
+      "en": "on",
+      "it": "su, di"
+    },
+    {
+      "en": "some",
+      "it": "un po' di"
+    },
+    {
+      "en": "sleep",
+      "it": "sonno"
+    },
+    {
+      "en": "that",
+      "it": "quello, ciò"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "a",
+      "it": "un, uno"
+    },
+    {
+      "en": "bit",
+      "it": "pochino"
+    },
+    {
+      "en": "boring",
+      "it": "noioso"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "us",
+      "it": "noi"
+    },
+    {
+      "en": "are",
+      "it": "sono"
+    },
+    {
+      "en": "hiking",
+      "it": "escursionismo"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "why",
+      "it": "perché"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "along",
+      "it": "insieme"
+    },
+    {
+      "en": "haven't",
+      "it": "non ho (ausiliare)"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "in",
+      "it": "in, da"
+    },
+    {
+      "en": "ages",
+      "it": "secoli, un'eternità"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "trail",
+      "it": "sentiero"
+    },
+    {
+      "en": "about",
+      "it": "circa"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "miles",
+      "it": "miglia"
+    },
+    {
+      "en": "it's",
+      "it": "è"
+    },
+    {
+      "en": "mostly",
+      "it": "per lo più"
+    },
+    {
+      "en": "flat",
+      "it": "piatto, in piano"
+    },
+    {
+      "en": "can",
+      "it": "puoi, potere"
+    },
+    {
+      "en": "turn",
+      "it": "girare"
+    },
+    {
+      "en": "back",
+      "it": "indietro"
+    },
+    {
+      "en": "whenever",
+      "it": "ogni volta che, quando"
+    },
+    {
+      "en": "like",
+      "it": "piacere, volere"
+    },
+    {
+      "en": "what",
+      "it": "che cosa"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "it",
+      "it": "lo, esso"
+    },
+    {
+      "en": "rains",
+      "it": "piove"
+    },
+    {
+      "en": "we'll",
+      "it": "noi + futuro"
+    },
+    {
+      "en": "put",
+      "it": "mettere"
+    },
+    {
+      "en": "off",
+      "it": "via (con put: rimandare)"
+    },
+    {
+      "en": "until",
+      "it": "fino a"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "all",
+      "it": "tutto"
+    },
+    {
+      "en": "right",
+      "it": "giusto"
+    },
+    {
+      "en": "count",
+      "it": "contare"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "should",
+      "it": "dovrei"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa"
+    },
+    {
+      "en": "just",
+      "it": "solo"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "pair",
+      "it": "paio"
+    },
+    {
+      "en": "comfortable",
+      "it": "comodo"
+    },
+    {
+      "en": "shoes",
+      "it": "scarpe"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "take",
+      "it": "prendere"
+    },
+    {
+      "en": "care",
+      "it": "cura"
+    },
+    {
+      "en": "sandwiches",
+      "it": "panini"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "looking",
+      "it": "guardando"
+    },
+    {
+      "en": "forward",
+      "it": "avanti"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "oversleep",
+      "it": "dormire troppo, non svegliarsi in tempo"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "meeting",
+      "it": "ci incontriamo"
+    },
+    {
+      "en": "at",
+      "it": "a"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "sharp",
+      "it": "in punto"
+    },
+    {
+      "en": "Emma",
+      "it": "Emma (nome)"
+    }
+  ]
+}

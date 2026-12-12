@@ -14,7 +14,7 @@ export default defineConfig({
           groups: [
             { name: 'content-vocab', test: /content[\/].*[\/]vocab[\/]/, maxSize: 400_000 },
             // L'elenco dei file audio si carica a parte, solo quando serve un pulsante audio.
-            { name: 'content-grammar', test: /content[\/](?!.*audio-manifest)/, maxSize: 400_000 },
+            { name: 'content-grammar', test: /content[\/](?!.*(audio-manifest|reading-timings))/, maxSize: 400_000 },
             { name: 'vendor', test: /node_modules/ },
           ],
         },

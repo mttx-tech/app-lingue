@@ -2,6 +2,7 @@ import { findCardContent } from '../engine/content.ts';
 import { db } from './db.ts';
 import { getActivityDays } from './games.ts';
 import { getPlacement } from './placement.ts';
+import { savedIds } from './saved.ts';
 import { addCard, getQueue, removeCardIfNew } from './srs.ts';
 
 export type Theme = 'system' | 'light' | 'dark';
@@ -36,11 +37,12 @@ export function streakFrom(timestamps: number[], now = new Date()): number {
 }
 
 export async function getSummary() {
+  const saved = await savedIds();
   const [done, reviews, stats, queue, gameDays, placement] = await Promise.all([
     db.lessons.toArray(),
     db.reviewLog.toArray(),
     db.gameStats.toArray(),
-    getQueue((id) => findCardContent(id) !== undefined),
+    getQueue((id) => saved.has(id) || findCardContent(id) !== undefined),
     getActivityDays(),
     getPlacement(),
   ]);
@@ -50,6 +52,7 @@ export async function getSummary() {
     xp: stats.reduce((sum, s) => sum + s.xp, 0),
     reviews: reviews.length,
     due: queue.length,
+    saved: saved.size,
     placement,
   };
 }

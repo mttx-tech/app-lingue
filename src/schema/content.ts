@@ -93,6 +93,24 @@ export const listeningFileSchema = z.discriminatedUnion('type', [
   }),
 ]);
 
+// --- Lettore: un file per testo in content/<lingua>/reading/ ---
+export const readingSchema = z.strictObject({
+  id,
+  level,
+  /** Argomento: uno di quelli di course.json. */
+  topic: text,
+  title: text,
+  titleIt: text,
+  /** Solo nei dialoghi: i due personaggi e quello con la voce maschile. */
+  speakers: z.strictObject({ A: text, B: text }).optional(),
+  male: z.enum(['A', 'B']).optional(),
+  /** `p` apre un nuovo paragrafo. */
+  sentences: z.array(z.strictObject({ en: text, it: text, speaker: z.enum(['A', 'B']).optional(), p: z.boolean().optional() })).min(3),
+  /** Traduzioni preparate di parole ed espressioni del testo. */
+  glossary: z.array(z.strictObject({ en: text, it: text })),
+});
+
+export type Reading = z.infer<typeof readingSchema>;
 export type ListeningFile = z.infer<typeof listeningFileSchema>;
 export type Course = z.infer<typeof courseSchema>;
 export type Lesson = z.infer<typeof lessonSchema>;
