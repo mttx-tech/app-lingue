@@ -1,0 +1,341 @@
+{
+  "id": "en.reading.food-shopping-list",
+  "level": "A1",
+  "topic": "food",
+  "title": "At the Supermarket",
+  "titleIt": "Al supermercato",
+  "sentences": [
+    {
+      "en": "It is Saturday morning, and Mark is at the supermarket.",
+      "it": "È sabato mattina e Mark è al supermercato."
+    },
+    {
+      "en": "He has a shopping list in his hand.",
+      "it": "Ha la lista della spesa in mano."
+    },
+    {
+      "en": "He needs bread, milk, rice, chicken, and fruit.",
+      "it": "Gli servono pane, latte, riso, pollo e frutta."
+    },
+    {
+      "en": "The fruit is near the door.",
+      "it": "La frutta è vicino alla porta.",
+      "p": true
+    },
+    {
+      "en": "Mark takes six oranges and a bag of grapes.",
+      "it": "Mark prende sei arance e un sacchetto d'uva."
+    },
+    {
+      "en": "The milk and the cheese are at the back of the store.",
+      "it": "Il latte e il formaggio sono in fondo al negozio."
+    },
+    {
+      "en": "He can't find the rice, so he asks a woman who works there.",
+      "it": "Non trova il riso, quindi chiede a una donna che lavora lì."
+    },
+    {
+      "en": "\"It's in aisle four, next to the pasta,\" she says.",
+      "it": "«È nella corsia quattro, accanto alla pasta», dice."
+    },
+    {
+      "en": "At the checkout, Mark pays thirty-two dollars.",
+      "it": "Alla cassa Mark paga trentadue dollari.",
+      "p": true
+    },
+    {
+      "en": "He puts everything in two bags and walks home.",
+      "it": "Mette tutto in due borse e torna a casa a piedi."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Saturday morning",
+      "it": "sabato mattina"
+    },
+    {
+      "en": "shopping list",
+      "it": "lista della spesa"
+    },
+    {
+      "en": "in his hand",
+      "it": "in mano"
+    },
+    {
+      "en": "a bag of grapes",
+      "it": "un sacchetto d'uva"
+    },
+    {
+      "en": "at the back of",
+      "it": "in fondo a"
+    },
+    {
+      "en": "can't find",
+      "it": "non riesce a trovare"
+    },
+    {
+      "en": "aisle four",
+      "it": "corsia quattro"
+    },
+    {
+      "en": "next to",
+      "it": "accanto a"
+    },
+    {
+      "en": "at the checkout",
+      "it": "alla cassa"
+    },
+    {
+      "en": "thirty-two dollars",
+      "it": "trentadue dollari"
+    },
+    {
+      "en": "walks home",
+      "it": "torna a casa a piedi"
+    },
+    {
+      "en": "Mark",
+      "it": "Mark (nome)"
+    },
+    {
+      "en": "supermarket",
+      "it": "supermercato"
+    },
+    {
+      "en": "shopping",
+      "it": "spesa"
+    },
+    {
+      "en": "list",
+      "it": "lista"
+    },
+    {
+      "en": "hand",
+      "it": "mano"
+    },
+    {
+      "en": "needs",
+      "it": "gli serve, ha bisogno di"
+    },
+    {
+      "en": "bread",
+      "it": "pane"
+    },
+    {
+      "en": "milk",
+      "it": "latte"
+    },
+    {
+      "en": "rice",
+      "it": "riso"
+    },
+    {
+      "en": "chicken",
+      "it": "pollo"
+    },
+    {
+      "en": "fruit",
+      "it": "frutta"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "takes",
+      "it": "prende"
+    },
+    {
+      "en": "oranges",
+      "it": "arance"
+    },
+    {
+      "en": "bag",
+      "it": "sacchetto, borsa"
+    },
+    {
+      "en": "grapes",
+      "it": "uva"
+    },
+    {
+      "en": "cheese",
+      "it": "formaggio"
+    },
+    {
+      "en": "store",
+      "it": "negozio"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "asks",
+      "it": "chiede"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "aisle",
+      "it": "corsia"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "pasta",
+      "it": "pasta"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "checkout",
+      "it": "cassa"
+    },
+    {
+      "en": "pays",
+      "it": "paga"
+    },
+    {
+      "en": "thirty-two",
+      "it": "trentadue"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "puts",
+      "it": "mette"
+    },
+    {
+      "en": "bags",
+      "it": "borse, sacchetti"
+    },
+    {
+      "en": "walks",
+      "it": "cammina, va a piedi"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    }
+  ]
+}

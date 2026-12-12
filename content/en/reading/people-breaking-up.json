@@ -1,0 +1,853 @@
+{
+  "id": "en.reading.people-breaking-up",
+  "level": "B2",
+  "topic": "people",
+  "title": "I Think We Should Talk",
+  "titleIt": "Penso che dovremmo parlare",
+  "speakers": {
+    "A": "Natalie",
+    "B": "Chris"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Chris, there's something I've been wanting to talk to you about for a while.",
+      "it": "Chris, c'è una cosa di cui volevo parlarti da un po'.",
+      "speaker": "A"
+    },
+    {
+      "en": "That sounds serious. Is everything okay?",
+      "it": "Sembra una cosa seria. Va tutto bene?",
+      "speaker": "B"
+    },
+    {
+      "en": "Not really. I've been feeling like we're drifting apart.",
+      "it": "Non proprio. Ho la sensazione che ci stiamo allontanando.",
+      "speaker": "A"
+    },
+    {
+      "en": "We hardly spend any time together anymore, and when we do, we're both on our phones.",
+      "it": "Non passiamo quasi più tempo insieme, e quando lo facciamo siamo tutti e due al telefono.",
+      "speaker": "A"
+    },
+    {
+      "en": "I know I've been working a lot lately, but that's only temporary.",
+      "it": "Lo so che ultimamente ho lavorato molto, ma è solo temporaneo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Once this project is over, things will go back to normal.",
+      "it": "Appena questo progetto sarà finito, le cose torneranno alla normalità.",
+      "speaker": "B"
+    },
+    {
+      "en": "You said the same thing about the last project, and the one before that.",
+      "it": "Hai detto la stessa cosa del progetto precedente e di quello prima ancora.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "It isn't only your job, though.",
+      "it": "Però non è solo il tuo lavoro.",
+      "speaker": "A"
+    },
+    {
+      "en": "I feel like we want different things now.",
+      "it": "Ho la sensazione che ora vogliamo cose diverse.",
+      "speaker": "A"
+    },
+    {
+      "en": "You want to move to New York, and I want to stay close to my family.",
+      "it": "Tu vuoi trasferirti a New York e io voglio restare vicino alla mia famiglia.",
+      "speaker": "A"
+    },
+    {
+      "en": "I thought we'd agreed to talk about that later.",
+      "it": "Pensavo fossimo d'accordo di parlarne più avanti.",
+      "speaker": "B"
+    },
+    {
+      "en": "We have been putting it off for two years, Chris.",
+      "it": "Lo rimandiamo da due anni, Chris.",
+      "speaker": "A"
+    },
+    {
+      "en": "So what are you saying? That you want to break up?",
+      "it": "Quindi cosa stai dicendo? Che vuoi lasciarmi?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "I'm saying I'm not happy, and I don't think you are either.",
+      "it": "Sto dicendo che non sono felice e non credo che lo sia neanche tu.",
+      "speaker": "A"
+    },
+    {
+      "en": "If we're honest with ourselves, we haven't been happy for a long time.",
+      "it": "Se siamo sinceri con noi stessi, non siamo felici da molto tempo.",
+      "speaker": "A"
+    },
+    {
+      "en": "I don't know what to say. I didn't see this coming.",
+      "it": "Non so cosa dire. Non me l'aspettavo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Isn't there anything we can do? Maybe we could see a counselor.",
+      "it": "Non c'è niente che possiamo fare? Magari potremmo andare da un consulente di coppia.",
+      "speaker": "B"
+    },
+    {
+      "en": "Maybe. I'm not saying it's definitely over.",
+      "it": "Forse. Non sto dicendo che è finita di sicuro.",
+      "speaker": "A"
+    },
+    {
+      "en": "But if we try again, things have to really change, not just for a few weeks.",
+      "it": "Ma se ci riproviamo, le cose devono cambiare davvero, non solo per qualche settimana.",
+      "speaker": "A"
+    },
+    {
+      "en": "I understand. I need some time to think about all of this.",
+      "it": "Capisco. Ho bisogno di un po' di tempo per pensare a tutto questo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Of course. Take all the time you need.",
+      "it": "Certo. Prenditi tutto il tempo che ti serve.",
+      "speaker": "A"
+    },
+    {
+      "en": "Whatever happens, I care about you. I hope you know that.",
+      "it": "Qualunque cosa succeda, ci tengo a te. Spero che tu lo sappia.",
+      "speaker": "A"
+    },
+    {
+      "en": "I know. I care about you too.",
+      "it": "Lo so. Anch'io ci tengo a te.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I've been wanting to talk to you about",
+      "it": "volevo parlarti di"
+    },
+    {
+      "en": "for a while",
+      "it": "da un po'"
+    },
+    {
+      "en": "that sounds serious",
+      "it": "sembra una cosa seria"
+    },
+    {
+      "en": "is everything okay",
+      "it": "va tutto bene"
+    },
+    {
+      "en": "not really",
+      "it": "non proprio"
+    },
+    {
+      "en": "I've been feeling like",
+      "it": "ho la sensazione che"
+    },
+    {
+      "en": "we're drifting apart",
+      "it": "ci stiamo allontanando"
+    },
+    {
+      "en": "we hardly spend any time together anymore",
+      "it": "non passiamo quasi più tempo insieme"
+    },
+    {
+      "en": "on our phones",
+      "it": "al telefono"
+    },
+    {
+      "en": "I've been working a lot lately",
+      "it": "ultimamente ho lavorato molto"
+    },
+    {
+      "en": "only temporary",
+      "it": "solo temporaneo"
+    },
+    {
+      "en": "once this project is over",
+      "it": "appena questo progetto sarà finito"
+    },
+    {
+      "en": "go back to normal",
+      "it": "tornare alla normalità"
+    },
+    {
+      "en": "the same thing",
+      "it": "la stessa cosa"
+    },
+    {
+      "en": "the last project",
+      "it": "il progetto precedente"
+    },
+    {
+      "en": "the one before that",
+      "it": "quello prima ancora"
+    },
+    {
+      "en": "I feel like",
+      "it": "ho la sensazione che"
+    },
+    {
+      "en": "we want different things",
+      "it": "vogliamo cose diverse"
+    },
+    {
+      "en": "move to New York",
+      "it": "trasferirsi a New York"
+    },
+    {
+      "en": "stay close to my family",
+      "it": "restare vicino alla mia famiglia"
+    },
+    {
+      "en": "I thought we'd agreed",
+      "it": "pensavo fossimo d'accordo"
+    },
+    {
+      "en": "talk about that later",
+      "it": "parlarne più avanti"
+    },
+    {
+      "en": "we have been putting it off for two years",
+      "it": "lo rimandiamo da due anni"
+    },
+    {
+      "en": "what are you saying",
+      "it": "cosa stai dicendo"
+    },
+    {
+      "en": "break up",
+      "it": "lasciarsi"
+    },
+    {
+      "en": "I don't think you are either",
+      "it": "non credo che lo sia neanche tu"
+    },
+    {
+      "en": "honest with ourselves",
+      "it": "sinceri con noi stessi"
+    },
+    {
+      "en": "for a long time",
+      "it": "da molto tempo"
+    },
+    {
+      "en": "what to say",
+      "it": "cosa dire"
+    },
+    {
+      "en": "I didn't see this coming",
+      "it": "non me l'aspettavo"
+    },
+    {
+      "en": "isn't there anything we can do",
+      "it": "non c'è niente che possiamo fare"
+    },
+    {
+      "en": "see a counselor",
+      "it": "andare da un consulente (di coppia)"
+    },
+    {
+      "en": "it's definitely over",
+      "it": "è finita di sicuro"
+    },
+    {
+      "en": "try again",
+      "it": "riprovarci"
+    },
+    {
+      "en": "for a few weeks",
+      "it": "per qualche settimana"
+    },
+    {
+      "en": "think about all of this",
+      "it": "pensare a tutto questo"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "take all the time you need",
+      "it": "prenditi tutto il tempo che ti serve"
+    },
+    {
+      "en": "whatever happens",
+      "it": "qualunque cosa succeda"
+    },
+    {
+      "en": "I care about you",
+      "it": "ci tengo a te"
+    },
+    {
+      "en": "I hope you know that",
+      "it": "spero che tu lo sappia"
+    },
+    {
+      "en": "I care about you too",
+      "it": "anch'io ci tengo a te"
+    },
+    {
+      "en": "Natalie",
+      "it": "Natalie (nome)"
+    },
+    {
+      "en": "Chris",
+      "it": "Chris (nome)"
+    },
+    {
+      "en": "wanting",
+      "it": "volendo"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "feeling",
+      "it": "sentendo"
+    },
+    {
+      "en": "drifting",
+      "it": "allontanandosi"
+    },
+    {
+      "en": "apart",
+      "it": "separati"
+    },
+    {
+      "en": "hardly",
+      "it": "quasi non"
+    },
+    {
+      "en": "spend",
+      "it": "passare"
+    },
+    {
+      "en": "anymore",
+      "it": "più (non più)"
+    },
+    {
+      "en": "phones",
+      "it": "telefoni"
+    },
+    {
+      "en": "working",
+      "it": "lavorando"
+    },
+    {
+      "en": "lately",
+      "it": "ultimamente"
+    },
+    {
+      "en": "temporary",
+      "it": "temporaneo"
+    },
+    {
+      "en": "project",
+      "it": "progetto"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "normal",
+      "it": "normalità, normale"
+    },
+    {
+      "en": "said",
+      "it": "detto"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "feel",
+      "it": "sento"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "move",
+      "it": "trasferirsi"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "stay",
+      "it": "restare"
+    },
+    {
+      "en": "close",
+      "it": "vicino"
+    },
+    {
+      "en": "thought",
+      "it": "pensavo"
+    },
+    {
+      "en": "we'd",
+      "it": "noi + condizionale, noi avevamo"
+    },
+    {
+      "en": "agreed",
+      "it": "d'accordo"
+    },
+    {
+      "en": "putting",
+      "it": "mettendo (putting off: rimandare)"
+    },
+    {
+      "en": "saying",
+      "it": "dicendo"
+    },
+    {
+      "en": "break",
+      "it": "rompere (break up: lasciarsi)"
+    },
+    {
+      "en": "happy",
+      "it": "felice"
+    },
+    {
+      "en": "honest",
+      "it": "sincero"
+    },
+    {
+      "en": "ourselves",
+      "it": "noi stessi"
+    },
+    {
+      "en": "coming",
+      "it": "arrivare"
+    },
+    {
+      "en": "counselor",
+      "it": "consulente, terapeuta"
+    },
+    {
+      "en": "definitely",
+      "it": "di sicuro"
+    },
+    {
+      "en": "try",
+      "it": "provare"
+    },
+    {
+      "en": "change",
+      "it": "cambiare"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "understand",
+      "it": "capisco"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "take",
+      "it": "prendere"
+    },
+    {
+      "en": "whatever",
+      "it": "qualunque cosa"
+    },
+    {
+      "en": "happens",
+      "it": "succeda"
+    },
+    {
+      "en": "care",
+      "it": "tenerci (care about: tenere a)"
+    },
+    {
+      "en": "hope",
+      "it": "spero"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "haven't",
+      "it": "non ho, non hanno"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "either",
+      "it": "nemmeno, o"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "think",
+      "it": "pensare, credere"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    }
+  ]
+}

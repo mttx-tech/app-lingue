@@ -1,0 +1,468 @@
+{
+  "id": "en.reading.home-looking-for-apartment",
+  "level": "A1",
+  "topic": "home",
+  "title": "Is the Apartment Still Free?",
+  "titleIt": "L'appartamento è ancora libero?",
+  "speakers": {
+    "A": "Julia",
+    "B": "Mr. Brown"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hello, Brown Apartments.",
+      "it": "Pronto, Brown Apartments.",
+      "speaker": "B"
+    },
+    {
+      "en": "Hi, I'm calling about the apartment on Pine Street.",
+      "it": "Salve, chiamo per l'appartamento su Pine Street.",
+      "speaker": "A"
+    },
+    {
+      "en": "Is it still free?",
+      "it": "È ancora libero?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, it is.",
+      "it": "Sì.",
+      "speaker": "B"
+    },
+    {
+      "en": "Great! How many rooms does it have?",
+      "it": "Ottimo! Quante stanze ha?",
+      "speaker": "A"
+    },
+    {
+      "en": "It has one bedroom, a living room, a kitchen, and a bathroom.",
+      "it": "Ha una camera da letto, un soggiorno, una cucina e un bagno.",
+      "speaker": "B"
+    },
+    {
+      "en": "Is it big?",
+      "it": "È grande?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "It's not very big, but it's very bright.",
+      "it": "Non è molto grande, ma è molto luminoso.",
+      "speaker": "B"
+    },
+    {
+      "en": "What floor is it on?",
+      "it": "A che piano è?",
+      "speaker": "A"
+    },
+    {
+      "en": "The second floor.",
+      "it": "Al secondo piano.",
+      "speaker": "B"
+    },
+    {
+      "en": "Is there a washing machine?",
+      "it": "C'è la lavatrice?",
+      "speaker": "A"
+    },
+    {
+      "en": "No, but there's a laundry room in the basement.",
+      "it": "No, ma c'è una lavanderia nel seminterrato.",
+      "speaker": "B"
+    },
+    {
+      "en": "How much is the rent?",
+      "it": "Quanto è l'affitto?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "It's one thousand two hundred dollars a month.",
+      "it": "Sono milleduecento dollari al mese.",
+      "speaker": "B"
+    },
+    {
+      "en": "Can I see it this week?",
+      "it": "Posso vederlo questa settimana?",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure. Is Thursday at five okay?",
+      "it": "Certo. Giovedì alle cinque va bene?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, perfect. Thank you!",
+      "it": "Sì, perfetto. Grazie!",
+      "speaker": "A"
+    },
+    {
+      "en": "You're welcome. See you on Thursday.",
+      "it": "Prego. Ci vediamo giovedì.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Brown Apartments",
+      "it": "Brown Apartments (nome dell'agenzia)"
+    },
+    {
+      "en": "I'm calling about",
+      "it": "chiamo per"
+    },
+    {
+      "en": "Pine Street",
+      "it": "Pine Street (nome di strada)"
+    },
+    {
+      "en": "is it still free",
+      "it": "è ancora libero"
+    },
+    {
+      "en": "how many rooms",
+      "it": "quante stanze"
+    },
+    {
+      "en": "living room",
+      "it": "soggiorno"
+    },
+    {
+      "en": "what floor is it on",
+      "it": "a che piano è"
+    },
+    {
+      "en": "the second floor",
+      "it": "il secondo piano"
+    },
+    {
+      "en": "washing machine",
+      "it": "lavatrice"
+    },
+    {
+      "en": "laundry room",
+      "it": "lavanderia"
+    },
+    {
+      "en": "in the basement",
+      "it": "nel seminterrato"
+    },
+    {
+      "en": "how much is the rent",
+      "it": "quanto è l'affitto"
+    },
+    {
+      "en": "one thousand two hundred dollars",
+      "it": "milleduecento dollari"
+    },
+    {
+      "en": "a month",
+      "it": "al mese"
+    },
+    {
+      "en": "this week",
+      "it": "questa settimana"
+    },
+    {
+      "en": "is Thursday at five okay",
+      "it": "giovedì alle cinque va bene"
+    },
+    {
+      "en": "you're welcome",
+      "it": "prego"
+    },
+    {
+      "en": "see you on Thursday",
+      "it": "ci vediamo giovedì"
+    },
+    {
+      "en": "Julia",
+      "it": "Julia (nome)"
+    },
+    {
+      "en": "Brown",
+      "it": "Brown (cognome)"
+    },
+    {
+      "en": "Apartments",
+      "it": "appartamenti"
+    },
+    {
+      "en": "calling",
+      "it": "chiamando"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "Pine",
+      "it": "pino (nome di strada)"
+    },
+    {
+      "en": "Street",
+      "it": "strada"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "rooms",
+      "it": "stanze"
+    },
+    {
+      "en": "bedroom",
+      "it": "camera da letto"
+    },
+    {
+      "en": "living",
+      "it": "vivere (living room: soggiorno)"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "bathroom",
+      "it": "bagno"
+    },
+    {
+      "en": "bright",
+      "it": "luminoso"
+    },
+    {
+      "en": "floor",
+      "it": "piano"
+    },
+    {
+      "en": "washing",
+      "it": "lavare"
+    },
+    {
+      "en": "machine",
+      "it": "macchina"
+    },
+    {
+      "en": "laundry",
+      "it": "lavanderia, bucato"
+    },
+    {
+      "en": "basement",
+      "it": "seminterrato"
+    },
+    {
+      "en": "rent",
+      "it": "affitto"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "Thursday",
+      "it": "giovedì"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto (you're welcome: prego)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "hello",
+      "it": "ciao, salve"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    }
+  ]
+}

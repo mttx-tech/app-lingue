@@ -1,0 +1,935 @@
+{
+  "id": "en.reading.people-aging-parents",
+  "level": "B2",
+  "topic": "people",
+  "title": "Caring for Aging Parents",
+  "titleIt": "Prendersi cura dei genitori anziani",
+  "sentences": [
+    {
+      "en": "Three years ago, my father had a stroke.",
+      "it": "Tre anni fa mio padre ha avuto un ictus."
+    },
+    {
+      "en": "He survived, but he could no longer drive, cook, or manage his own finances.",
+      "it": "È sopravvissuto, ma non poteva più guidare, cucinare né gestire le proprie finanze."
+    },
+    {
+      "en": "Almost overnight, I went from being his daughter to being his caregiver.",
+      "it": "Quasi da un giorno all'altro sono passata dall'essere sua figlia all'essere la persona che lo assiste."
+    },
+    {
+      "en": "I'm far from alone.",
+      "it": "Sono tutt'altro che sola.",
+      "p": true
+    },
+    {
+      "en": "Millions of Americans, most of them women in their forties and fifties, look after an elderly parent while also working and raising their own children.",
+      "it": "Milioni di americani, per lo più donne tra i quaranta e i cinquant'anni, si prendono cura di un genitore anziano mentre lavorano e crescono i propri figli."
+    },
+    {
+      "en": "They're sometimes called the \"sandwich generation,\" because they're squeezed between the needs of two generations.",
+      "it": "A volte vengono chiamati la «generazione sandwich», perché sono schiacciati tra i bisogni di due generazioni."
+    },
+    {
+      "en": "The first year was overwhelming.",
+      "it": "Il primo anno è stato travolgente.",
+      "p": true
+    },
+    {
+      "en": "I had to learn about medications, insurance, and physical therapy, while trying to keep my job and spend time with my kids.",
+      "it": "Ho dovuto imparare tutto su farmaci, assicurazioni e fisioterapia, cercando nel frattempo di non perdere il lavoro e di passare del tempo con i miei figli."
+    },
+    {
+      "en": "I felt guilty all the time: guilty for not doing enough for my dad, and guilty for neglecting my own family.",
+      "it": "Mi sentivo sempre in colpa: in colpa per non fare abbastanza per mio papà e in colpa per trascurare la mia famiglia."
+    },
+    {
+      "en": "At one point, I was so exhausted that I fell asleep at a red light.",
+      "it": "A un certo punto ero così esausta che mi sono addormentata a un semaforo rosso."
+    },
+    {
+      "en": "Things improved when I finally accepted that I couldn't do everything myself.",
+      "it": "Le cose sono migliorate quando ho finalmente accettato che non potevo fare tutto da sola.",
+      "p": true
+    },
+    {
+      "en": "My brother, who lives in another state, now handles the paperwork and pays some of the bills.",
+      "it": "Mio fratello, che vive in un altro stato, ora si occupa delle pratiche e paga alcune bollette."
+    },
+    {
+      "en": "A nurse comes three mornings a week, and my dad goes to a day center where he plays cards and has lunch with other seniors.",
+      "it": "Un'infermiera viene tre mattine alla settimana e mio papà va in un centro diurno dove gioca a carte e pranza con altri anziani."
+    },
+    {
+      "en": "Caring for a parent is exhausting, but it has also brought us closer than we've ever been.",
+      "it": "Prendersi cura di un genitore è sfiancante, ma ci ha anche avvicinati come non lo eravamo mai stati.",
+      "p": true
+    },
+    {
+      "en": "We've had conversations I never imagined having with him.",
+      "it": "Abbiamo avuto conversazioni che non avrei mai immaginato di avere con lui."
+    },
+    {
+      "en": "If I could give one piece of advice to someone in my situation, it would be this: ask for help before you reach your breaking point.",
+      "it": "Se potessi dare un consiglio a qualcuno nella mia situazione, sarebbe questo: chiedi aiuto prima di arrivare al limite."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "caring for",
+      "it": "prendersi cura di"
+    },
+    {
+      "en": "three years ago",
+      "it": "tre anni fa"
+    },
+    {
+      "en": "had a stroke",
+      "it": "ha avuto un ictus"
+    },
+    {
+      "en": "could no longer drive",
+      "it": "non poteva più guidare"
+    },
+    {
+      "en": "manage his own finances",
+      "it": "gestire le proprie finanze"
+    },
+    {
+      "en": "almost overnight",
+      "it": "quasi da un giorno all'altro"
+    },
+    {
+      "en": "went from being",
+      "it": "sono passata dall'essere"
+    },
+    {
+      "en": "I'm far from alone",
+      "it": "sono tutt'altro che sola"
+    },
+    {
+      "en": "most of them",
+      "it": "per lo più"
+    },
+    {
+      "en": "in their forties and fifties",
+      "it": "tra i quaranta e i cinquant'anni"
+    },
+    {
+      "en": "look after",
+      "it": "prendersi cura di"
+    },
+    {
+      "en": "an elderly parent",
+      "it": "un genitore anziano"
+    },
+    {
+      "en": "raising their own children",
+      "it": "crescendo i propri figli"
+    },
+    {
+      "en": "sandwich generation",
+      "it": "generazione sandwich"
+    },
+    {
+      "en": "squeezed between",
+      "it": "schiacciati tra"
+    },
+    {
+      "en": "the needs of two generations",
+      "it": "i bisogni di due generazioni"
+    },
+    {
+      "en": "the first year was overwhelming",
+      "it": "il primo anno è stato travolgente"
+    },
+    {
+      "en": "physical therapy",
+      "it": "fisioterapia"
+    },
+    {
+      "en": "keep my job",
+      "it": "non perdere il lavoro"
+    },
+    {
+      "en": "spend time with my kids",
+      "it": "passare del tempo con i miei figli"
+    },
+    {
+      "en": "I felt guilty",
+      "it": "mi sentivo in colpa"
+    },
+    {
+      "en": "all the time",
+      "it": "sempre"
+    },
+    {
+      "en": "not doing enough",
+      "it": "non fare abbastanza"
+    },
+    {
+      "en": "neglecting my own family",
+      "it": "trascurare la mia famiglia"
+    },
+    {
+      "en": "at one point",
+      "it": "a un certo punto"
+    },
+    {
+      "en": "so exhausted that",
+      "it": "così esausta che"
+    },
+    {
+      "en": "fell asleep",
+      "it": "mi sono addormentata"
+    },
+    {
+      "en": "at a red light",
+      "it": "a un semaforo rosso"
+    },
+    {
+      "en": "things improved",
+      "it": "le cose sono migliorate"
+    },
+    {
+      "en": "I couldn't do everything myself",
+      "it": "non potevo fare tutto da sola"
+    },
+    {
+      "en": "in another state",
+      "it": "in un altro stato"
+    },
+    {
+      "en": "handles the paperwork",
+      "it": "si occupa delle pratiche"
+    },
+    {
+      "en": "pays some of the bills",
+      "it": "paga alcune bollette"
+    },
+    {
+      "en": "three mornings a week",
+      "it": "tre mattine alla settimana"
+    },
+    {
+      "en": "day center",
+      "it": "centro diurno"
+    },
+    {
+      "en": "plays cards",
+      "it": "gioca a carte"
+    },
+    {
+      "en": "has lunch",
+      "it": "pranza"
+    },
+    {
+      "en": "other seniors",
+      "it": "altri anziani"
+    },
+    {
+      "en": "has also brought us closer than we've ever been",
+      "it": "ci ha anche avvicinati come non lo eravamo mai stati"
+    },
+    {
+      "en": "I never imagined having",
+      "it": "non avrei mai immaginato di avere"
+    },
+    {
+      "en": "one piece of advice",
+      "it": "un consiglio"
+    },
+    {
+      "en": "in my situation",
+      "it": "nella mia situazione"
+    },
+    {
+      "en": "ask for help",
+      "it": "chiedi aiuto"
+    },
+    {
+      "en": "reach your breaking point",
+      "it": "arrivare al limite"
+    },
+    {
+      "en": "breaking point",
+      "it": "limite di sopportazione"
+    },
+    {
+      "en": "caring",
+      "it": "prendersi cura"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "stroke",
+      "it": "ictus"
+    },
+    {
+      "en": "survived",
+      "it": "sopravvissuto"
+    },
+    {
+      "en": "longer",
+      "it": "più (no longer: non più)"
+    },
+    {
+      "en": "drive",
+      "it": "guidare"
+    },
+    {
+      "en": "cook",
+      "it": "cucinare"
+    },
+    {
+      "en": "manage",
+      "it": "gestire"
+    },
+    {
+      "en": "finances",
+      "it": "finanze"
+    },
+    {
+      "en": "overnight",
+      "it": "da un giorno all'altro"
+    },
+    {
+      "en": "daughter",
+      "it": "figlia"
+    },
+    {
+      "en": "caregiver",
+      "it": "chi assiste un malato"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "forties",
+      "it": "quarant'anni"
+    },
+    {
+      "en": "fifties",
+      "it": "cinquant'anni"
+    },
+    {
+      "en": "elderly",
+      "it": "anziano"
+    },
+    {
+      "en": "parent",
+      "it": "genitore"
+    },
+    {
+      "en": "working",
+      "it": "lavorando"
+    },
+    {
+      "en": "raising",
+      "it": "crescendo"
+    },
+    {
+      "en": "children",
+      "it": "figli"
+    },
+    {
+      "en": "called",
+      "it": "chiamati"
+    },
+    {
+      "en": "sandwich",
+      "it": "sandwich, panino"
+    },
+    {
+      "en": "generation",
+      "it": "generazione"
+    },
+    {
+      "en": "squeezed",
+      "it": "schiacciato"
+    },
+    {
+      "en": "needs",
+      "it": "bisogni"
+    },
+    {
+      "en": "generations",
+      "it": "generazioni"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "overwhelming",
+      "it": "travolgente"
+    },
+    {
+      "en": "medications",
+      "it": "farmaci"
+    },
+    {
+      "en": "insurance",
+      "it": "assicurazione"
+    },
+    {
+      "en": "physical",
+      "it": "fisico"
+    },
+    {
+      "en": "therapy",
+      "it": "terapia"
+    },
+    {
+      "en": "trying",
+      "it": "cercando"
+    },
+    {
+      "en": "keep",
+      "it": "mantenere"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "spend",
+      "it": "passare"
+    },
+    {
+      "en": "kids",
+      "it": "figli"
+    },
+    {
+      "en": "felt",
+      "it": "mi sentivo"
+    },
+    {
+      "en": "guilty",
+      "it": "in colpa"
+    },
+    {
+      "en": "dad",
+      "it": "papà"
+    },
+    {
+      "en": "neglecting",
+      "it": "trascurare"
+    },
+    {
+      "en": "point",
+      "it": "momento, punto"
+    },
+    {
+      "en": "exhausted",
+      "it": "esausto"
+    },
+    {
+      "en": "fell",
+      "it": "caddi (fell asleep: mi addormentai)"
+    },
+    {
+      "en": "asleep",
+      "it": "addormentato"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "light",
+      "it": "semaforo, luce"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "improved",
+      "it": "migliorate"
+    },
+    {
+      "en": "finally",
+      "it": "finalmente"
+    },
+    {
+      "en": "accepted",
+      "it": "accettato"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "lives",
+      "it": "vive"
+    },
+    {
+      "en": "state",
+      "it": "stato"
+    },
+    {
+      "en": "handles",
+      "it": "si occupa di"
+    },
+    {
+      "en": "paperwork",
+      "it": "pratiche, documenti"
+    },
+    {
+      "en": "pays",
+      "it": "paga"
+    },
+    {
+      "en": "bills",
+      "it": "bollette"
+    },
+    {
+      "en": "nurse",
+      "it": "infermiera"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "mornings",
+      "it": "mattine"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    },
+    {
+      "en": "center",
+      "it": "centro"
+    },
+    {
+      "en": "plays",
+      "it": "gioca"
+    },
+    {
+      "en": "cards",
+      "it": "carte"
+    },
+    {
+      "en": "lunch",
+      "it": "pranzo"
+    },
+    {
+      "en": "seniors",
+      "it": "anziani"
+    },
+    {
+      "en": "exhausting",
+      "it": "sfiancante"
+    },
+    {
+      "en": "brought",
+      "it": "portato"
+    },
+    {
+      "en": "closer",
+      "it": "più vicini"
+    },
+    {
+      "en": "conversations",
+      "it": "conversazioni"
+    },
+    {
+      "en": "imagined",
+      "it": "immaginato"
+    },
+    {
+      "en": "having",
+      "it": "avere"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "piece",
+      "it": "pezzo (piece of advice: consiglio)"
+    },
+    {
+      "en": "advice",
+      "it": "consigli"
+    },
+    {
+      "en": "situation",
+      "it": "situazione"
+    },
+    {
+      "en": "help",
+      "it": "aiuto"
+    },
+    {
+      "en": "reach",
+      "it": "raggiungere"
+    },
+    {
+      "en": "breaking",
+      "it": "rottura"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "myself",
+      "it": "me stesso, io stesso"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "we've",
+      "it": "noi abbiamo"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "doing",
+      "it": "facendo"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "went",
+      "it": "andò, sono andato"
+    },
+    {
+      "en": "look",
+      "it": "guardare, sembrare"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "learn",
+      "it": "imparare"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

@@ -1,0 +1,674 @@
+{
+  "id": "en.reading.home-house-of-memories",
+  "level": "B1",
+  "topic": "home",
+  "title": "A House Full of Memories",
+  "titleIt": "Una casa piena di ricordi",
+  "sentences": [
+    {
+      "en": "Last month, my parents sold the house where I grew up.",
+      "it": "Il mese scorso i miei genitori hanno venduto la casa in cui sono cresciuto."
+    },
+    {
+      "en": "They're getting older, and the stairs had become too difficult for my mother.",
+      "it": "Stanno invecchiando e le scale erano diventate troppo difficili per mia madre."
+    },
+    {
+      "en": "Now they live in a small apartment near my sister.",
+      "it": "Ora vivono in un piccolo appartamento vicino a mia sorella."
+    },
+    {
+      "en": "It's the right decision, but it still feels strange.",
+      "it": "È la decisione giusta, ma fa comunque uno strano effetto."
+    },
+    {
+      "en": "Before the new owners moved in, I went back one last time.",
+      "it": "Prima che arrivassero i nuovi proprietari, ci sono tornato un'ultima volta.",
+      "p": true
+    },
+    {
+      "en": "Without the furniture, the rooms looked much bigger than I remembered.",
+      "it": "Senza i mobili le stanze sembravano molto più grandi di come le ricordavo."
+    },
+    {
+      "en": "I walked slowly from room to room, and the memories came back one by one.",
+      "it": "Ho camminato lentamente di stanza in stanza e i ricordi sono tornati uno dopo l'altro."
+    },
+    {
+      "en": "In the kitchen, I remembered how my mother used to make pancakes every Sunday morning.",
+      "it": "In cucina mi sono ricordato di come mia madre preparava i pancake ogni domenica mattina.",
+      "p": true
+    },
+    {
+      "en": "My brother and I used to fight over who got the first one.",
+      "it": "Io e mio fratello litigavamo per chi avesse il primo."
+    },
+    {
+      "en": "In the living room, there was still a small mark on the wall where I had hit it with a hockey stick.",
+      "it": "In soggiorno c'era ancora un piccolo segno sul muro dove l'avevo colpito con una mazza da hockey."
+    },
+    {
+      "en": "My dad never painted over it.",
+      "it": "Mio papà non l'ha mai coperto con la vernice."
+    },
+    {
+      "en": "He used to say it was part of the house's history.",
+      "it": "Diceva che faceva parte della storia della casa."
+    },
+    {
+      "en": "My old bedroom was the hardest to see.",
+      "it": "La mia vecchia camera è stata la più difficile da vedere.",
+      "p": true
+    },
+    {
+      "en": "On the door frame, there were still pencil lines showing how tall my brother and I had been every year.",
+      "it": "Sullo stipite della porta c'erano ancora le righe a matita che mostravano quanto eravamo alti io e mio fratello ogni anno."
+    },
+    {
+      "en": "Before I left, I took a photo of those lines.",
+      "it": "Prima di andarmene ho fatto una foto a quelle righe."
+    },
+    {
+      "en": "A house is just a building, but some places become part of who you are.",
+      "it": "Una casa è solo un edificio, ma certi posti diventano parte di chi sei."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "last month",
+      "it": "il mese scorso"
+    },
+    {
+      "en": "the house where I grew up",
+      "it": "la casa in cui sono cresciuto"
+    },
+    {
+      "en": "they're getting older",
+      "it": "stanno invecchiando"
+    },
+    {
+      "en": "had become too difficult for",
+      "it": "erano diventate troppo difficili per"
+    },
+    {
+      "en": "the right decision",
+      "it": "la decisione giusta"
+    },
+    {
+      "en": "it still feels strange",
+      "it": "fa comunque uno strano effetto"
+    },
+    {
+      "en": "the new owners moved in",
+      "it": "arrivarono i nuovi proprietari"
+    },
+    {
+      "en": "I went back one last time",
+      "it": "ci sono tornato un'ultima volta"
+    },
+    {
+      "en": "much bigger than I remembered",
+      "it": "molto più grandi di come le ricordavo"
+    },
+    {
+      "en": "from room to room",
+      "it": "di stanza in stanza"
+    },
+    {
+      "en": "came back one by one",
+      "it": "sono tornati uno dopo l'altro"
+    },
+    {
+      "en": "used to make pancakes",
+      "it": "preparava (di solito) i pancake"
+    },
+    {
+      "en": "every Sunday morning",
+      "it": "ogni domenica mattina"
+    },
+    {
+      "en": "used to fight over",
+      "it": "litigavamo per"
+    },
+    {
+      "en": "got the first one",
+      "it": "avesse il primo"
+    },
+    {
+      "en": "living room",
+      "it": "soggiorno"
+    },
+    {
+      "en": "a small mark on the wall",
+      "it": "un piccolo segno sul muro"
+    },
+    {
+      "en": "hit it with a hockey stick",
+      "it": "l'avevo colpito con una mazza da hockey"
+    },
+    {
+      "en": "never painted over it",
+      "it": "non l'ha mai coperto con la vernice"
+    },
+    {
+      "en": "used to say",
+      "it": "diceva"
+    },
+    {
+      "en": "part of the house's history",
+      "it": "parte della storia della casa"
+    },
+    {
+      "en": "the hardest to see",
+      "it": "la più difficile da vedere"
+    },
+    {
+      "en": "door frame",
+      "it": "stipite della porta"
+    },
+    {
+      "en": "pencil lines",
+      "it": "righe a matita"
+    },
+    {
+      "en": "how tall my brother and I had been",
+      "it": "quanto eravamo alti io e mio fratello"
+    },
+    {
+      "en": "every year",
+      "it": "ogni anno"
+    },
+    {
+      "en": "took a photo of",
+      "it": "ho fatto una foto a"
+    },
+    {
+      "en": "just a building",
+      "it": "solo un edificio"
+    },
+    {
+      "en": "part of who you are",
+      "it": "parte di chi sei"
+    },
+    {
+      "en": "memories",
+      "it": "ricordi"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "sold",
+      "it": "venduto"
+    },
+    {
+      "en": "grew",
+      "it": "cresciuto (grew up)"
+    },
+    {
+      "en": "getting",
+      "it": "diventando"
+    },
+    {
+      "en": "older",
+      "it": "più vecchio"
+    },
+    {
+      "en": "stairs",
+      "it": "scale"
+    },
+    {
+      "en": "become",
+      "it": "diventate"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "right",
+      "it": "giusto"
+    },
+    {
+      "en": "decision",
+      "it": "decisione"
+    },
+    {
+      "en": "feels",
+      "it": "sembra, fa effetto"
+    },
+    {
+      "en": "strange",
+      "it": "strano"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "owners",
+      "it": "proprietari"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferirono"
+    },
+    {
+      "en": "went",
+      "it": "andai"
+    },
+    {
+      "en": "furniture",
+      "it": "mobili"
+    },
+    {
+      "en": "rooms",
+      "it": "stanze"
+    },
+    {
+      "en": "looked",
+      "it": "sembravano"
+    },
+    {
+      "en": "bigger",
+      "it": "più grande"
+    },
+    {
+      "en": "remembered",
+      "it": "ricordavo"
+    },
+    {
+      "en": "walked",
+      "it": "camminai"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "came",
+      "it": "tornarono"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "used",
+      "it": "solevo (used to: abitudine passata)"
+    },
+    {
+      "en": "make",
+      "it": "preparare"
+    },
+    {
+      "en": "pancakes",
+      "it": "pancake (frittelle dolci)"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "fight",
+      "it": "litigare"
+    },
+    {
+      "en": "got",
+      "it": "prendeva"
+    },
+    {
+      "en": "living",
+      "it": "vivere (living room: soggiorno)"
+    },
+    {
+      "en": "mark",
+      "it": "segno"
+    },
+    {
+      "en": "wall",
+      "it": "muro"
+    },
+    {
+      "en": "hit",
+      "it": "colpito"
+    },
+    {
+      "en": "hockey",
+      "it": "hockey"
+    },
+    {
+      "en": "stick",
+      "it": "mazza"
+    },
+    {
+      "en": "dad",
+      "it": "papà"
+    },
+    {
+      "en": "painted",
+      "it": "dipinto"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "house's",
+      "it": "della casa"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "bedroom",
+      "it": "camera da letto"
+    },
+    {
+      "en": "hardest",
+      "it": "più difficile"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "frame",
+      "it": "telaio, stipite"
+    },
+    {
+      "en": "pencil",
+      "it": "matita"
+    },
+    {
+      "en": "lines",
+      "it": "righe"
+    },
+    {
+      "en": "showing",
+      "it": "che mostravano"
+    },
+    {
+      "en": "tall",
+      "it": "alto"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "left",
+      "it": "me ne andai"
+    },
+    {
+      "en": "took",
+      "it": "feci"
+    },
+    {
+      "en": "photo",
+      "it": "foto"
+    },
+    {
+      "en": "building",
+      "it": "edificio"
+    },
+    {
+      "en": "places",
+      "it": "posti"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    }
+  ]
+}

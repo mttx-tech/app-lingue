@@ -1,0 +1,736 @@
+{
+  "id": "en.reading.people-meeting-the-parents",
+  "level": "B1",
+  "topic": "people",
+  "title": "Meeting the Parents",
+  "titleIt": "Conoscere i genitori",
+  "speakers": {
+    "A": "Chloe",
+    "B": "Andrew"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Chloe, I'm really nervous about Sunday.",
+      "it": "Chloe, sono davvero nervoso per domenica.",
+      "speaker": "B"
+    },
+    {
+      "en": "What if your parents don't like me?",
+      "it": "E se non piaccio ai tuoi genitori?",
+      "speaker": "B"
+    },
+    {
+      "en": "Don't be silly. They're going to love you.",
+      "it": "Non dire sciocchezze. Ti adoreranno.",
+      "speaker": "A"
+    },
+    {
+      "en": "I've told them so much about you.",
+      "it": "Gli ho parlato tantissimo di te.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's what worries me! What did you tell them?",
+      "it": "È proprio questo che mi preoccupa! Cosa gli hai detto?",
+      "speaker": "B"
+    },
+    {
+      "en": "Only good things, I promise.",
+      "it": "Solo cose belle, te lo prometto.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay. Is there anything I should know?",
+      "it": "Va bene. C'è qualcosa che dovrei sapere?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Any topics I should avoid?",
+      "it": "Qualche argomento da evitare?",
+      "speaker": "B"
+    },
+    {
+      "en": "Well, my dad is a big football fan, so if you mention the Packers, he'll talk for hours.",
+      "it": "Beh, mio papà è un grande tifoso di football, quindi se nomini i Packers parlerà per ore.",
+      "speaker": "A"
+    },
+    {
+      "en": "But don't talk about politics. He has very strong opinions.",
+      "it": "Ma non parlare di politica. Ha opinioni molto decise.",
+      "speaker": "A"
+    },
+    {
+      "en": "Got it. No politics. What about your mom?",
+      "it": "Capito. Niente politica. E tua mamma?",
+      "speaker": "B"
+    },
+    {
+      "en": "She's a teacher, and she loves gardening and cooking.",
+      "it": "Fa l'insegnante e adora il giardinaggio e la cucina.",
+      "speaker": "A"
+    },
+    {
+      "en": "If you compliment her food, she'll like you immediately.",
+      "it": "Se le fai i complimenti per il cibo, le piacerai subito.",
+      "speaker": "A"
+    },
+    {
+      "en": "Should I bring something? Flowers or a bottle of wine?",
+      "it": "Dovrei portare qualcosa? Fiori o una bottiglia di vino?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Flowers would be lovely. My mom doesn't drink.",
+      "it": "I fiori sarebbero perfetti. Mia mamma non beve.",
+      "speaker": "A"
+    },
+    {
+      "en": "And what should I wear? A suit?",
+      "it": "E cosa mi metto? Un completo?",
+      "speaker": "B"
+    },
+    {
+      "en": "No, that's too formal. A nice shirt is fine.",
+      "it": "No, è troppo formale. Una bella camicia va bene.",
+      "speaker": "A"
+    },
+    {
+      "en": "Oh, and one more thing.",
+      "it": "Ah, e un'altra cosa.",
+      "speaker": "A"
+    },
+    {
+      "en": "My grandmother will be there too, and she's a bit deaf.",
+      "it": "Ci sarà anche mia nonna, ed è un po' sorda.",
+      "speaker": "A"
+    },
+    {
+      "en": "You'll need to speak slowly and loudly.",
+      "it": "Dovrai parlare piano e a voce alta.",
+      "speaker": "A"
+    },
+    {
+      "en": "Anything else? Maybe a test I need to pass?",
+      "it": "Altro? Magari un esame da superare?",
+      "speaker": "B"
+    },
+    {
+      "en": "Ha! Just be yourself. That's why I love you.",
+      "it": "Ah! Sii te stesso e basta. È per questo che ti amo.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I'm really nervous about Sunday",
+      "it": "sono davvero nervoso per domenica"
+    },
+    {
+      "en": "what if",
+      "it": "e se"
+    },
+    {
+      "en": "your parents don't like me",
+      "it": "non piaccio ai tuoi genitori"
+    },
+    {
+      "en": "don't be silly",
+      "it": "non dire sciocchezze"
+    },
+    {
+      "en": "they're going to love you",
+      "it": "ti adoreranno"
+    },
+    {
+      "en": "I've told them so much about you",
+      "it": "gli ho parlato tantissimo di te"
+    },
+    {
+      "en": "that's what worries me",
+      "it": "è proprio questo che mi preoccupa"
+    },
+    {
+      "en": "only good things",
+      "it": "solo cose belle"
+    },
+    {
+      "en": "I promise",
+      "it": "te lo prometto"
+    },
+    {
+      "en": "is there anything I should know",
+      "it": "c'è qualcosa che dovrei sapere"
+    },
+    {
+      "en": "topics I should avoid",
+      "it": "argomenti da evitare"
+    },
+    {
+      "en": "a big football fan",
+      "it": "un grande tifoso di football"
+    },
+    {
+      "en": "the Packers",
+      "it": "i Packers (squadra di football)"
+    },
+    {
+      "en": "he'll talk for hours",
+      "it": "parlerà per ore"
+    },
+    {
+      "en": "strong opinions",
+      "it": "opinioni decise"
+    },
+    {
+      "en": "got it",
+      "it": "capito"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "compliment her food",
+      "it": "farle i complimenti per il cibo"
+    },
+    {
+      "en": "she'll like you immediately",
+      "it": "le piacerai subito"
+    },
+    {
+      "en": "a bottle of wine",
+      "it": "una bottiglia di vino"
+    },
+    {
+      "en": "would be lovely",
+      "it": "sarebbero perfetti"
+    },
+    {
+      "en": "what should I wear",
+      "it": "cosa mi metto"
+    },
+    {
+      "en": "too formal",
+      "it": "troppo formale"
+    },
+    {
+      "en": "a nice shirt",
+      "it": "una bella camicia"
+    },
+    {
+      "en": "is fine",
+      "it": "va bene"
+    },
+    {
+      "en": "one more thing",
+      "it": "un'altra cosa"
+    },
+    {
+      "en": "a bit deaf",
+      "it": "un po' sorda"
+    },
+    {
+      "en": "speak slowly and loudly",
+      "it": "parlare piano e a voce alta"
+    },
+    {
+      "en": "anything else",
+      "it": "altro"
+    },
+    {
+      "en": "a test I need to pass",
+      "it": "un esame da superare"
+    },
+    {
+      "en": "just be yourself",
+      "it": "sii te stesso e basta"
+    },
+    {
+      "en": "that's why",
+      "it": "è per questo che"
+    },
+    {
+      "en": "Chloe",
+      "it": "Chloe (nome)"
+    },
+    {
+      "en": "Andrew",
+      "it": "Andrew (nome)"
+    },
+    {
+      "en": "nervous",
+      "it": "nervoso"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "silly",
+      "it": "sciocco"
+    },
+    {
+      "en": "told",
+      "it": "detto, parlato"
+    },
+    {
+      "en": "worries",
+      "it": "preoccupa"
+    },
+    {
+      "en": "tell",
+      "it": "dire"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "promise",
+      "it": "prometto"
+    },
+    {
+      "en": "avoid",
+      "it": "evitare"
+    },
+    {
+      "en": "topics",
+      "it": "argomenti"
+    },
+    {
+      "en": "dad",
+      "it": "papà"
+    },
+    {
+      "en": "football",
+      "it": "football americano"
+    },
+    {
+      "en": "fan",
+      "it": "tifoso"
+    },
+    {
+      "en": "mention",
+      "it": "nominare"
+    },
+    {
+      "en": "Packers",
+      "it": "Packers (squadra di Green Bay)"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "politics",
+      "it": "politica"
+    },
+    {
+      "en": "strong",
+      "it": "deciso, forte"
+    },
+    {
+      "en": "opinions",
+      "it": "opinioni"
+    },
+    {
+      "en": "got",
+      "it": "capito (got it)"
+    },
+    {
+      "en": "mom",
+      "it": "mamma"
+    },
+    {
+      "en": "teacher",
+      "it": "insegnante"
+    },
+    {
+      "en": "gardening",
+      "it": "giardinaggio"
+    },
+    {
+      "en": "cooking",
+      "it": "cucina, cucinare"
+    },
+    {
+      "en": "compliment",
+      "it": "fare i complimenti a"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "immediately",
+      "it": "subito"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "flowers",
+      "it": "fiori"
+    },
+    {
+      "en": "bottle",
+      "it": "bottiglia"
+    },
+    {
+      "en": "wine",
+      "it": "vino"
+    },
+    {
+      "en": "lovely",
+      "it": "perfetto, delizioso"
+    },
+    {
+      "en": "drink",
+      "it": "bere"
+    },
+    {
+      "en": "wear",
+      "it": "indossare"
+    },
+    {
+      "en": "suit",
+      "it": "completo (giacca e pantaloni)"
+    },
+    {
+      "en": "formal",
+      "it": "formale"
+    },
+    {
+      "en": "nice",
+      "it": "bello"
+    },
+    {
+      "en": "shirt",
+      "it": "camicia"
+    },
+    {
+      "en": "fine",
+      "it": "bene"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "grandmother",
+      "it": "nonna"
+    },
+    {
+      "en": "bit",
+      "it": "pochino (a bit: un po')"
+    },
+    {
+      "en": "deaf",
+      "it": "sordo"
+    },
+    {
+      "en": "speak",
+      "it": "parlare"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente, piano"
+    },
+    {
+      "en": "loudly",
+      "it": "a voce alta"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "test",
+      "it": "esame, prova"
+    },
+    {
+      "en": "pass",
+      "it": "superare"
+    },
+    {
+      "en": "ha",
+      "it": "ah"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "yourself",
+      "it": "te stesso"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "doesn't",
+      "it": "non (lui, lei)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "you'll",
+      "it": "tu + futuro"
+    },
+    {
+      "en": "he'll",
+      "it": "lui + futuro"
+    },
+    {
+      "en": "she'll",
+      "it": "lei + futuro"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "loves",
+      "it": "ama, adora"
+    }
+  ]
+}

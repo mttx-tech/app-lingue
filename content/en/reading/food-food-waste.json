@@ -1,0 +1,910 @@
+{
+  "id": "en.reading.food-food-waste",
+  "level": "B2",
+  "topic": "food",
+  "title": "The Hidden Cost of Food Waste",
+  "titleIt": "Il costo nascosto dello spreco di cibo",
+  "sentences": [
+    {
+      "en": "It is estimated that between thirty and forty percent of the food produced in the United States is never eaten.",
+      "it": "Si stima che tra il trenta e il quaranta per cento del cibo prodotto negli Stati Uniti non venga mai mangiato."
+    },
+    {
+      "en": "Some of it is lost on farms or during transport, but a large part is thrown away by stores, restaurants, and ordinary families.",
+      "it": "Una parte va persa nei campi o durante il trasporto, ma gran parte viene buttata via da negozi, ristoranti e famiglie comuni."
+    },
+    {
+      "en": "The average household wastes hundreds of dollars' worth of groceries every year, often without realizing it.",
+      "it": "La famiglia media spreca ogni anno centinaia di dollari di spesa, spesso senza rendersene conto."
+    },
+    {
+      "en": "One of the main causes is confusion about expiration dates.",
+      "it": "Una delle cause principali è la confusione sulle date di scadenza.",
+      "p": true
+    },
+    {
+      "en": "Labels such as \"best by\" and \"sell by\" refer to quality, not safety, yet many people throw food away as soon as the date has passed.",
+      "it": "Diciture come «da consumarsi preferibilmente entro» e «vendere entro» si riferiscono alla qualità, non alla sicurezza, eppure molte persone buttano il cibo appena la data è passata."
+    },
+    {
+      "en": "Another cause is the way we shop.",
+      "it": "Un'altra causa è il modo in cui facciamo la spesa."
+    },
+    {
+      "en": "Large packages and \"buy one, get one free\" offers encourage us to buy more than we actually need.",
+      "it": "Le confezioni grandi e le offerte «prendi due, paghi uno» ci spingono a comprare più di quanto ci serva davvero."
+    },
+    {
+      "en": "The consequences go far beyond our wallets.",
+      "it": "Le conseguenze vanno ben oltre il nostro portafoglio.",
+      "p": true
+    },
+    {
+      "en": "When food ends up in a landfill, it produces methane, a gas that contributes to climate change.",
+      "it": "Quando il cibo finisce in discarica produce metano, un gas che contribuisce al cambiamento climatico."
+    },
+    {
+      "en": "Moreover, all the water, energy, and work that went into growing and transporting it are wasted as well.",
+      "it": "Inoltre, va sprecata anche tutta l'acqua, l'energia e il lavoro che sono serviti a coltivarlo e trasportarlo."
+    },
+    {
+      "en": "Fortunately, there are simple ways to make a difference.",
+      "it": "Per fortuna ci sono modi semplici per fare la differenza.",
+      "p": true
+    },
+    {
+      "en": "Planning meals for the week, checking the fridge before going shopping, and freezing leftovers can significantly reduce waste.",
+      "it": "Programmare i pasti della settimana, controllare il frigo prima di fare la spesa e congelare gli avanzi possono ridurre molto lo spreco."
+    },
+    {
+      "en": "Some cities have also introduced composting programs, while apps now allow restaurants to sell unsold meals at a discount at the end of the day.",
+      "it": "Alcune città hanno anche introdotto programmi di compostaggio, mentre ora delle app permettono ai ristoranti di vendere a prezzo scontato i pasti invenduti a fine giornata."
+    },
+    {
+      "en": "None of these solutions will solve the problem on its own, but together they show that change is possible.",
+      "it": "Nessuna di queste soluzioni risolverà il problema da sola, ma insieme dimostrano che il cambiamento è possibile."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "it is estimated that",
+      "it": "si stima che"
+    },
+    {
+      "en": "thirty and forty percent",
+      "it": "il trenta e il quaranta per cento"
+    },
+    {
+      "en": "the food produced",
+      "it": "il cibo prodotto"
+    },
+    {
+      "en": "the United States",
+      "it": "gli Stati Uniti"
+    },
+    {
+      "en": "is never eaten",
+      "it": "non viene mai mangiato"
+    },
+    {
+      "en": "some of it",
+      "it": "una parte"
+    },
+    {
+      "en": "is lost",
+      "it": "va perso"
+    },
+    {
+      "en": "a large part",
+      "it": "gran parte"
+    },
+    {
+      "en": "is thrown away",
+      "it": "viene buttato via"
+    },
+    {
+      "en": "ordinary families",
+      "it": "famiglie comuni"
+    },
+    {
+      "en": "the average household",
+      "it": "la famiglia media"
+    },
+    {
+      "en": "hundreds of dollars' worth of groceries",
+      "it": "centinaia di dollari di spesa"
+    },
+    {
+      "en": "without realizing it",
+      "it": "senza rendersene conto"
+    },
+    {
+      "en": "one of the main causes",
+      "it": "una delle cause principali"
+    },
+    {
+      "en": "expiration dates",
+      "it": "date di scadenza"
+    },
+    {
+      "en": "best by",
+      "it": "da consumarsi preferibilmente entro"
+    },
+    {
+      "en": "sell by",
+      "it": "vendere entro"
+    },
+    {
+      "en": "refer to",
+      "it": "si riferiscono a"
+    },
+    {
+      "en": "throw food away",
+      "it": "buttano via il cibo"
+    },
+    {
+      "en": "as soon as",
+      "it": "appena"
+    },
+    {
+      "en": "the date has passed",
+      "it": "la data è passata"
+    },
+    {
+      "en": "another cause",
+      "it": "un'altra causa"
+    },
+    {
+      "en": "the way we shop",
+      "it": "il modo in cui facciamo la spesa"
+    },
+    {
+      "en": "buy one, get one free",
+      "it": "prendi due, paghi uno"
+    },
+    {
+      "en": "encourage us to",
+      "it": "ci spingono a"
+    },
+    {
+      "en": "more than we actually need",
+      "it": "più di quanto ci serva davvero"
+    },
+    {
+      "en": "go far beyond",
+      "it": "vanno ben oltre"
+    },
+    {
+      "en": "ends up in a landfill",
+      "it": "finisce in discarica"
+    },
+    {
+      "en": "contributes to",
+      "it": "contribuisce a"
+    },
+    {
+      "en": "climate change",
+      "it": "cambiamento climatico"
+    },
+    {
+      "en": "went into growing and transporting it",
+      "it": "sono serviti a coltivarlo e trasportarlo"
+    },
+    {
+      "en": "are wasted as well",
+      "it": "vanno sprecati anche"
+    },
+    {
+      "en": "make a difference",
+      "it": "fare la differenza"
+    },
+    {
+      "en": "planning meals",
+      "it": "programmare i pasti"
+    },
+    {
+      "en": "going shopping",
+      "it": "fare la spesa"
+    },
+    {
+      "en": "freezing leftovers",
+      "it": "congelare gli avanzi"
+    },
+    {
+      "en": "can significantly reduce",
+      "it": "possono ridurre molto"
+    },
+    {
+      "en": "composting programs",
+      "it": "programmi di compostaggio"
+    },
+    {
+      "en": "allow restaurants to",
+      "it": "permettono ai ristoranti di"
+    },
+    {
+      "en": "unsold meals",
+      "it": "pasti invenduti"
+    },
+    {
+      "en": "at a discount",
+      "it": "a prezzo scontato"
+    },
+    {
+      "en": "at the end of the day",
+      "it": "a fine giornata"
+    },
+    {
+      "en": "none of these solutions",
+      "it": "nessuna di queste soluzioni"
+    },
+    {
+      "en": "on its own",
+      "it": "da solo"
+    },
+    {
+      "en": "change is possible",
+      "it": "il cambiamento è possibile"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "waste",
+      "it": "spreco"
+    },
+    {
+      "en": "estimated",
+      "it": "stimato"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "percent",
+      "it": "per cento"
+    },
+    {
+      "en": "produced",
+      "it": "prodotto"
+    },
+    {
+      "en": "United",
+      "it": "Uniti"
+    },
+    {
+      "en": "States",
+      "it": "Stati"
+    },
+    {
+      "en": "eaten",
+      "it": "mangiato"
+    },
+    {
+      "en": "lost",
+      "it": "perso"
+    },
+    {
+      "en": "farms",
+      "it": "campi, fattorie"
+    },
+    {
+      "en": "transport",
+      "it": "trasporto"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "thrown",
+      "it": "buttato"
+    },
+    {
+      "en": "stores",
+      "it": "negozi"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "ordinary",
+      "it": "comune, normale"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "average",
+      "it": "medio"
+    },
+    {
+      "en": "household",
+      "it": "famiglia, nucleo familiare"
+    },
+    {
+      "en": "wastes",
+      "it": "spreca"
+    },
+    {
+      "en": "hundreds",
+      "it": "centinaia"
+    },
+    {
+      "en": "dollars'",
+      "it": "di dollari"
+    },
+    {
+      "en": "worth",
+      "it": "valore"
+    },
+    {
+      "en": "groceries",
+      "it": "spesa (alimentari)"
+    },
+    {
+      "en": "realizing",
+      "it": "rendersi conto"
+    },
+    {
+      "en": "main",
+      "it": "principale"
+    },
+    {
+      "en": "causes",
+      "it": "cause"
+    },
+    {
+      "en": "confusion",
+      "it": "confusione"
+    },
+    {
+      "en": "expiration",
+      "it": "scadenza"
+    },
+    {
+      "en": "dates",
+      "it": "date"
+    },
+    {
+      "en": "labels",
+      "it": "etichette, diciture"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "sell",
+      "it": "vendere"
+    },
+    {
+      "en": "refer",
+      "it": "riferirsi"
+    },
+    {
+      "en": "quality",
+      "it": "qualità"
+    },
+    {
+      "en": "safety",
+      "it": "sicurezza"
+    },
+    {
+      "en": "throw",
+      "it": "buttare"
+    },
+    {
+      "en": "soon",
+      "it": "presto (as soon as: appena)"
+    },
+    {
+      "en": "date",
+      "it": "data"
+    },
+    {
+      "en": "passed",
+      "it": "passata"
+    },
+    {
+      "en": "cause",
+      "it": "causa"
+    },
+    {
+      "en": "shop",
+      "it": "fare la spesa"
+    },
+    {
+      "en": "packages",
+      "it": "confezioni"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "get",
+      "it": "ricevere, prendere"
+    },
+    {
+      "en": "free",
+      "it": "gratis"
+    },
+    {
+      "en": "offers",
+      "it": "offerte"
+    },
+    {
+      "en": "encourage",
+      "it": "spingono, incoraggiano"
+    },
+    {
+      "en": "actually",
+      "it": "davvero"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "consequences",
+      "it": "conseguenze"
+    },
+    {
+      "en": "far",
+      "it": "ben, lontano"
+    },
+    {
+      "en": "beyond",
+      "it": "oltre"
+    },
+    {
+      "en": "wallets",
+      "it": "portafogli"
+    },
+    {
+      "en": "ends",
+      "it": "finisce (con up)"
+    },
+    {
+      "en": "landfill",
+      "it": "discarica"
+    },
+    {
+      "en": "produces",
+      "it": "produce"
+    },
+    {
+      "en": "methane",
+      "it": "metano"
+    },
+    {
+      "en": "gas",
+      "it": "gas"
+    },
+    {
+      "en": "contributes",
+      "it": "contribuisce"
+    },
+    {
+      "en": "climate",
+      "it": "clima"
+    },
+    {
+      "en": "change",
+      "it": "cambiamento"
+    },
+    {
+      "en": "moreover",
+      "it": "inoltre"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "energy",
+      "it": "energia"
+    },
+    {
+      "en": "growing",
+      "it": "coltivare"
+    },
+    {
+      "en": "transporting",
+      "it": "trasportare"
+    },
+    {
+      "en": "wasted",
+      "it": "sprecato"
+    },
+    {
+      "en": "well",
+      "it": "bene (as well: anche)"
+    },
+    {
+      "en": "fortunately",
+      "it": "per fortuna"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "ways",
+      "it": "modi"
+    },
+    {
+      "en": "make",
+      "it": "fare"
+    },
+    {
+      "en": "difference",
+      "it": "differenza"
+    },
+    {
+      "en": "planning",
+      "it": "programmare"
+    },
+    {
+      "en": "meals",
+      "it": "pasti"
+    },
+    {
+      "en": "checking",
+      "it": "controllare"
+    },
+    {
+      "en": "fridge",
+      "it": "frigo"
+    },
+    {
+      "en": "shopping",
+      "it": "spesa"
+    },
+    {
+      "en": "freezing",
+      "it": "congelare"
+    },
+    {
+      "en": "leftovers",
+      "it": "avanzi"
+    },
+    {
+      "en": "significantly",
+      "it": "notevolmente"
+    },
+    {
+      "en": "reduce",
+      "it": "ridurre"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "introduced",
+      "it": "introdotto"
+    },
+    {
+      "en": "composting",
+      "it": "compostaggio"
+    },
+    {
+      "en": "programs",
+      "it": "programmi"
+    },
+    {
+      "en": "apps",
+      "it": "app"
+    },
+    {
+      "en": "allow",
+      "it": "permettono"
+    },
+    {
+      "en": "unsold",
+      "it": "invenduto"
+    },
+    {
+      "en": "discount",
+      "it": "sconto"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "none",
+      "it": "nessuno"
+    },
+    {
+      "en": "solutions",
+      "it": "soluzioni"
+    },
+    {
+      "en": "solve",
+      "it": "risolvere"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    },
+    {
+      "en": "show",
+      "it": "dimostrano"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "went",
+      "it": "andò, sono andato"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    }
+  ]
+}

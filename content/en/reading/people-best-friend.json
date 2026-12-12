@@ -1,0 +1,385 @@
+{
+  "id": "en.reading.people-best-friend",
+  "level": "A1",
+  "topic": "people",
+  "title": "My Best Friend",
+  "titleIt": "La mia migliore amica",
+  "sentences": [
+    {
+      "en": "My best friend is Ava.",
+      "it": "La mia migliore amica è Ava."
+    },
+    {
+      "en": "We are in the same class at school.",
+      "it": "Siamo nella stessa classe a scuola."
+    },
+    {
+      "en": "Ava is tall and thin, and she has long red hair.",
+      "it": "Ava è alta e magra e ha i capelli lunghi e rossi."
+    },
+    {
+      "en": "She has green eyes and a big smile.",
+      "it": "Ha gli occhi verdi e un grande sorriso."
+    },
+    {
+      "en": "Ava is smart and kind.",
+      "it": "Ava è intelligente e gentile.",
+      "p": true
+    },
+    {
+      "en": "She is good at math, and she helps me with my homework.",
+      "it": "È brava in matematica e mi aiuta con i compiti."
+    },
+    {
+      "en": "I am good at art, so I help her with her drawings.",
+      "it": "Io sono brava in disegno, quindi la aiuto con i suoi disegni."
+    },
+    {
+      "en": "After school, we often go to the park together.",
+      "it": "Dopo la scuola andiamo spesso al parco insieme.",
+      "p": true
+    },
+    {
+      "en": "We ride our bikes, and we talk about everything.",
+      "it": "Andiamo in bicicletta e parliamo di tutto."
+    },
+    {
+      "en": "On Saturdays, she sometimes sleeps at my house.",
+      "it": "Il sabato a volte dorme a casa mia."
+    },
+    {
+      "en": "We watch movies and eat popcorn until midnight.",
+      "it": "Guardiamo film e mangiamo popcorn fino a mezzanotte."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "best friend",
+      "it": "migliore amica, migliore amico"
+    },
+    {
+      "en": "in the same class",
+      "it": "nella stessa classe"
+    },
+    {
+      "en": "at school",
+      "it": "a scuola"
+    },
+    {
+      "en": "tall and thin",
+      "it": "alta e magra"
+    },
+    {
+      "en": "long red hair",
+      "it": "capelli lunghi e rossi"
+    },
+    {
+      "en": "green eyes",
+      "it": "occhi verdi"
+    },
+    {
+      "en": "a big smile",
+      "it": "un grande sorriso"
+    },
+    {
+      "en": "good at math",
+      "it": "brava in matematica"
+    },
+    {
+      "en": "good at art",
+      "it": "brava in disegno"
+    },
+    {
+      "en": "with my homework",
+      "it": "con i compiti"
+    },
+    {
+      "en": "after school",
+      "it": "dopo la scuola"
+    },
+    {
+      "en": "go to the park",
+      "it": "andare al parco"
+    },
+    {
+      "en": "ride our bikes",
+      "it": "andiamo in bicicletta"
+    },
+    {
+      "en": "talk about everything",
+      "it": "parliamo di tutto"
+    },
+    {
+      "en": "on Saturdays",
+      "it": "il sabato"
+    },
+    {
+      "en": "at my house",
+      "it": "a casa mia"
+    },
+    {
+      "en": "watch movies",
+      "it": "guardiamo film"
+    },
+    {
+      "en": "until midnight",
+      "it": "fino a mezzanotte"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "friend",
+      "it": "amica, amico"
+    },
+    {
+      "en": "Ava",
+      "it": "Ava (nome)"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "class",
+      "it": "classe"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "tall",
+      "it": "alto"
+    },
+    {
+      "en": "thin",
+      "it": "magro"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "hair",
+      "it": "capelli"
+    },
+    {
+      "en": "green",
+      "it": "verde"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "smile",
+      "it": "sorriso"
+    },
+    {
+      "en": "smart",
+      "it": "intelligente"
+    },
+    {
+      "en": "kind",
+      "it": "gentile"
+    },
+    {
+      "en": "good",
+      "it": "bravo"
+    },
+    {
+      "en": "math",
+      "it": "matematica"
+    },
+    {
+      "en": "helps",
+      "it": "aiuta"
+    },
+    {
+      "en": "homework",
+      "it": "compiti"
+    },
+    {
+      "en": "art",
+      "it": "disegno, arte"
+    },
+    {
+      "en": "help",
+      "it": "aiuto, aiutare"
+    },
+    {
+      "en": "drawings",
+      "it": "disegni"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "park",
+      "it": "parco"
+    },
+    {
+      "en": "ride",
+      "it": "andare (in bici)"
+    },
+    {
+      "en": "bikes",
+      "it": "biciclette"
+    },
+    {
+      "en": "talk",
+      "it": "parliamo"
+    },
+    {
+      "en": "Saturdays",
+      "it": "sabati"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "sleeps",
+      "it": "dorme"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "watch",
+      "it": "guardiamo"
+    },
+    {
+      "en": "movies",
+      "it": "film"
+    },
+    {
+      "en": "eat",
+      "it": "mangiamo"
+    },
+    {
+      "en": "popcorn",
+      "it": "popcorn"
+    },
+    {
+      "en": "midnight",
+      "it": "mezzanotte"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "am",
+      "it": "sono"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    }
+  ]
+}

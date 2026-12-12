@@ -1,0 +1,655 @@
+{
+  "id": "en.reading.food-ordering",
+  "level": "A2",
+  "topic": "food",
+  "title": "Ordering at a Restaurant",
+  "titleIt": "Ordinare al ristorante",
+  "speakers": {
+    "A": "Nicole",
+    "B": "Waiter"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hi there, my name is Chris, and I'll be your server tonight.",
+      "it": "Salve, mi chiamo Chris e stasera sarò il vostro cameriere.",
+      "speaker": "B"
+    },
+    {
+      "en": "Can I get you something to drink?",
+      "it": "Posso portarvi qualcosa da bere?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, I'll have a glass of iced tea, please.",
+      "it": "Sì, prendo un tè freddo, per favore.",
+      "speaker": "A"
+    },
+    {
+      "en": "Are you ready to order, or do you need a few more minutes?",
+      "it": "Siete pronti a ordinare o vi servono ancora alcuni minuti?",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm ready, thanks.",
+      "it": "Sono pronta, grazie.",
+      "speaker": "A"
+    },
+    {
+      "en": "What's the daily special?",
+      "it": "Qual è il piatto del giorno?",
+      "speaker": "A"
+    },
+    {
+      "en": "Today it's grilled salmon with rice and vegetables.",
+      "it": "Oggi è salmone alla griglia con riso e verdure.",
+      "speaker": "B"
+    },
+    {
+      "en": "Hmm, I'm not a big fan of salmon.",
+      "it": "Mmm, il salmone non mi fa impazzire.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "How is the steak?",
+      "it": "Com'è la bistecca?",
+      "speaker": "A"
+    },
+    {
+      "en": "It's very popular.",
+      "it": "È molto richiesta.",
+      "speaker": "B"
+    },
+    {
+      "en": "It comes with french fries or a baked potato.",
+      "it": "È servita con patatine fritte o una patata al forno.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'll have the steak with a baked potato, then.",
+      "it": "Allora prendo la bistecca con la patata al forno.",
+      "speaker": "A"
+    },
+    {
+      "en": "How would you like it cooked?",
+      "it": "Come la desidera, la cottura?",
+      "speaker": "B"
+    },
+    {
+      "en": "Medium, please.",
+      "it": "Media, per favore.",
+      "speaker": "A"
+    },
+    {
+      "en": "And would you like soup or salad with that?",
+      "it": "E lo desidera con una zuppa o un'insalata?",
+      "speaker": "B"
+    },
+    {
+      "en": "A salad, please, with the dressing on the side.",
+      "it": "Un'insalata, per favore, con il condimento a parte.",
+      "speaker": "A"
+    },
+    {
+      "en": "Here's your steak.",
+      "it": "Ecco la sua bistecca.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Be careful, the plate is very hot.",
+      "it": "Faccia attenzione, il piatto è molto caldo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you. It smells wonderful.",
+      "it": "Grazie. Ha un profumo meraviglioso.",
+      "speaker": "A"
+    },
+    {
+      "en": "Is everything okay with your meal?",
+      "it": "Va tutto bene con il suo pasto?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, it's delicious.",
+      "it": "Sì, è buonissimo.",
+      "speaker": "A"
+    },
+    {
+      "en": "Could I have some more water, please?",
+      "it": "Potrei avere ancora un po' d'acqua, per favore?",
+      "speaker": "A"
+    },
+    {
+      "en": "Of course. And would you like to see the dessert menu?",
+      "it": "Certo. E desidera vedere il menù dei dolci?",
+      "speaker": "B"
+    },
+    {
+      "en": "No, thanks, I'm full.",
+      "it": "No, grazie, sono sazia.",
+      "speaker": "A"
+    },
+    {
+      "en": "Just the check, please.",
+      "it": "Solo il conto, per favore.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "hi there",
+      "it": "salve"
+    },
+    {
+      "en": "my name is",
+      "it": "mi chiamo"
+    },
+    {
+      "en": "I'll be your server",
+      "it": "sarò il vostro cameriere"
+    },
+    {
+      "en": "can I get you",
+      "it": "posso portarvi"
+    },
+    {
+      "en": "something to drink",
+      "it": "qualcosa da bere"
+    },
+    {
+      "en": "I'll have",
+      "it": "prendo"
+    },
+    {
+      "en": "a glass of iced tea",
+      "it": "un tè freddo"
+    },
+    {
+      "en": "iced tea",
+      "it": "tè freddo"
+    },
+    {
+      "en": "ready to order",
+      "it": "pronti a ordinare"
+    },
+    {
+      "en": "a few more minutes",
+      "it": "ancora alcuni minuti"
+    },
+    {
+      "en": "daily special",
+      "it": "piatto del giorno"
+    },
+    {
+      "en": "grilled salmon",
+      "it": "salmone alla griglia"
+    },
+    {
+      "en": "I'm not a big fan of",
+      "it": "non mi fa impazzire"
+    },
+    {
+      "en": "a big fan of",
+      "it": "un grande appassionato di"
+    },
+    {
+      "en": "it comes with",
+      "it": "è servito con"
+    },
+    {
+      "en": "french fries",
+      "it": "patatine fritte"
+    },
+    {
+      "en": "baked potato",
+      "it": "patata al forno"
+    },
+    {
+      "en": "how would you like it cooked",
+      "it": "come desidera la cottura"
+    },
+    {
+      "en": "would you like",
+      "it": "desidera, vorrebbe"
+    },
+    {
+      "en": "soup or salad",
+      "it": "zuppa o insalata"
+    },
+    {
+      "en": "on the side",
+      "it": "a parte"
+    },
+    {
+      "en": "be careful",
+      "it": "faccia attenzione"
+    },
+    {
+      "en": "it smells wonderful",
+      "it": "ha un profumo meraviglioso"
+    },
+    {
+      "en": "is everything okay",
+      "it": "va tutto bene"
+    },
+    {
+      "en": "could I have",
+      "it": "potrei avere"
+    },
+    {
+      "en": "some more water",
+      "it": "ancora un po' d'acqua"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "dessert menu",
+      "it": "menù dei dolci"
+    },
+    {
+      "en": "I'm full",
+      "it": "sono sazia"
+    },
+    {
+      "en": "the check",
+      "it": "il conto"
+    },
+    {
+      "en": "Nicole",
+      "it": "Nicole (nome)"
+    },
+    {
+      "en": "Waiter",
+      "it": "cameriere"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Chris",
+      "it": "Chris (nome)"
+    },
+    {
+      "en": "server",
+      "it": "cameriere"
+    },
+    {
+      "en": "get",
+      "it": "portare, prendere"
+    },
+    {
+      "en": "drink",
+      "it": "bere"
+    },
+    {
+      "en": "glass",
+      "it": "bicchiere"
+    },
+    {
+      "en": "iced",
+      "it": "ghiacciato, freddo"
+    },
+    {
+      "en": "tea",
+      "it": "tè"
+    },
+    {
+      "en": "ready",
+      "it": "pronto"
+    },
+    {
+      "en": "order",
+      "it": "ordinare"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "daily",
+      "it": "del giorno"
+    },
+    {
+      "en": "special",
+      "it": "specialità, piatto speciale"
+    },
+    {
+      "en": "grilled",
+      "it": "alla griglia"
+    },
+    {
+      "en": "salmon",
+      "it": "salmone"
+    },
+    {
+      "en": "rice",
+      "it": "riso"
+    },
+    {
+      "en": "vegetables",
+      "it": "verdure"
+    },
+    {
+      "en": "hmm",
+      "it": "mmm"
+    },
+    {
+      "en": "fan",
+      "it": "appassionato, fan"
+    },
+    {
+      "en": "steak",
+      "it": "bistecca"
+    },
+    {
+      "en": "popular",
+      "it": "richiesto, popolare"
+    },
+    {
+      "en": "comes",
+      "it": "viene servito"
+    },
+    {
+      "en": "french",
+      "it": "francese"
+    },
+    {
+      "en": "fries",
+      "it": "patatine fritte"
+    },
+    {
+      "en": "baked",
+      "it": "al forno"
+    },
+    {
+      "en": "potato",
+      "it": "patata"
+    },
+    {
+      "en": "cooked",
+      "it": "cotto"
+    },
+    {
+      "en": "medium",
+      "it": "media (cottura)"
+    },
+    {
+      "en": "soup",
+      "it": "zuppa, minestra"
+    },
+    {
+      "en": "salad",
+      "it": "insalata"
+    },
+    {
+      "en": "dressing",
+      "it": "condimento"
+    },
+    {
+      "en": "side",
+      "it": "lato (on the side: a parte)"
+    },
+    {
+      "en": "careful",
+      "it": "attento"
+    },
+    {
+      "en": "plate",
+      "it": "piatto"
+    },
+    {
+      "en": "hot",
+      "it": "caldo"
+    },
+    {
+      "en": "smells",
+      "it": "ha un profumo, odora"
+    },
+    {
+      "en": "wonderful",
+      "it": "meraviglioso"
+    },
+    {
+      "en": "okay",
+      "it": "bene"
+    },
+    {
+      "en": "meal",
+      "it": "pasto"
+    },
+    {
+      "en": "delicious",
+      "it": "buonissimo"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "dessert",
+      "it": "dolce, dessert"
+    },
+    {
+      "en": "menu",
+      "it": "menù"
+    },
+    {
+      "en": "full",
+      "it": "sazio, pieno"
+    },
+    {
+      "en": "check",
+      "it": "conto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    }
+  ]
+}

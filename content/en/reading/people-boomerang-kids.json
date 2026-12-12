@@ -1,0 +1,922 @@
+{
+  "id": "en.reading.people-boomerang-kids",
+  "level": "B2",
+  "topic": "people",
+  "title": "Boomerang Kids",
+  "titleIt": "I figli boomerang",
+  "sentences": [
+    {
+      "en": "When Jessica graduated from college at twenty-two, she was convinced she would never live with her parents again.",
+      "it": "Quando Jessica si è laureata a ventidue anni, era convinta che non avrebbe mai più vissuto con i suoi genitori."
+    },
+    {
+      "en": "Four years later, she's back in her childhood bedroom, surrounded by posters she put on the walls as a teenager.",
+      "it": "Quattro anni dopo è di nuovo nella sua cameretta d'infanzia, circondata dai poster che aveva appeso alle pareti da adolescente."
+    },
+    {
+      "en": "She is one of millions of young Americans who have been nicknamed \"boomerang kids\": they leave home, only to return a few years later.",
+      "it": "È una dei milioni di giovani americani soprannominati «figli boomerang»: se ne vanno di casa solo per tornarci qualche anno dopo."
+    },
+    {
+      "en": "The reasons are mostly economic.",
+      "it": "I motivi sono soprattutto economici.",
+      "p": true
+    },
+    {
+      "en": "Many graduates start their careers with tens of thousands of dollars in student loans, while rents in major cities have risen much faster than salaries.",
+      "it": "Molti laureati iniziano la carriera con decine di migliaia di dollari di prestiti universitari, mentre gli affitti nelle grandi città sono aumentati molto più in fretta degli stipendi."
+    },
+    {
+      "en": "For Jessica, moving back home wasn't a sign of failure but a strategic decision.",
+      "it": "Per Jessica tornare a casa non è stato un segno di fallimento, ma una decisione strategica."
+    },
+    {
+      "en": "\"If I hadn't moved back, I'd still be paying off my loans when I'm forty,\" she explains.",
+      "it": "«Se non fossi tornata, starei ancora pagando i miei prestiti a quarant'anni», spiega."
+    },
+    {
+      "en": "Not everyone sees it that way.",
+      "it": "Non tutti la vedono così.",
+      "p": true
+    },
+    {
+      "en": "In American culture, independence has traditionally been considered a key sign of adulthood, and some people still view adult children living at home as lazy or immature.",
+      "it": "Nella cultura americana l'indipendenza è stata tradizionalmente considerata un segno chiave dell'età adulta, e alcuni vedono ancora i figli adulti che vivono in casa come pigri o immaturi."
+    },
+    {
+      "en": "In many other parts of the world, including Italy, the situation is perceived very differently, since it's common for young adults to stay at home until they marry.",
+      "it": "In molte altre parti del mondo, Italia compresa, la situazione viene percepita in modo molto diverso, dato che è normale che i giovani restino a casa finché non si sposano."
+    },
+    {
+      "en": "Living together again also requires some adjustment from the parents.",
+      "it": "Vivere di nuovo insieme richiede qualche adattamento anche ai genitori.",
+      "p": true
+    },
+    {
+      "en": "Jessica's mother admits that she had to stop treating her daughter like a teenager.",
+      "it": "La madre di Jessica ammette di aver dovuto smettere di trattare sua figlia come un'adolescente."
+    },
+    {
+      "en": "\"At first, I kept asking her what time she'd be home,\" she laughs.",
+      "it": "«All'inizio continuavo a chiederle a che ora sarebbe tornata», dice ridendo."
+    },
+    {
+      "en": "\"Now we're more like roommates who happen to love each other.\"",
+      "it": "«Ora siamo più come coinquiline che per caso si vogliono bene.»"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "boomerang kids",
+      "it": "figli boomerang (che tornano a vivere dai genitori)"
+    },
+    {
+      "en": "graduated from college",
+      "it": "si è laureata"
+    },
+    {
+      "en": "at twenty-two",
+      "it": "a ventidue anni"
+    },
+    {
+      "en": "was convinced",
+      "it": "era convinta"
+    },
+    {
+      "en": "would never live with her parents again",
+      "it": "non avrebbe mai più vissuto con i suoi genitori"
+    },
+    {
+      "en": "four years later",
+      "it": "quattro anni dopo"
+    },
+    {
+      "en": "she's back in",
+      "it": "è di nuovo in"
+    },
+    {
+      "en": "her childhood bedroom",
+      "it": "la sua cameretta d'infanzia"
+    },
+    {
+      "en": "surrounded by",
+      "it": "circondata da"
+    },
+    {
+      "en": "put on the walls",
+      "it": "aveva appeso alle pareti"
+    },
+    {
+      "en": "as a teenager",
+      "it": "da adolescente"
+    },
+    {
+      "en": "one of millions of",
+      "it": "una dei milioni di"
+    },
+    {
+      "en": "young Americans",
+      "it": "giovani americani"
+    },
+    {
+      "en": "have been nicknamed",
+      "it": "sono stati soprannominati"
+    },
+    {
+      "en": "leave home",
+      "it": "se ne vanno di casa"
+    },
+    {
+      "en": "only to return",
+      "it": "solo per tornare"
+    },
+    {
+      "en": "a few years later",
+      "it": "qualche anno dopo"
+    },
+    {
+      "en": "the reasons are mostly economic",
+      "it": "i motivi sono soprattutto economici"
+    },
+    {
+      "en": "start their careers",
+      "it": "iniziano la carriera"
+    },
+    {
+      "en": "tens of thousands of dollars",
+      "it": "decine di migliaia di dollari"
+    },
+    {
+      "en": "student loans",
+      "it": "prestiti universitari"
+    },
+    {
+      "en": "major cities",
+      "it": "grandi città"
+    },
+    {
+      "en": "have risen much faster than salaries",
+      "it": "sono aumentati molto più in fretta degli stipendi"
+    },
+    {
+      "en": "moving back home",
+      "it": "tornare a vivere a casa"
+    },
+    {
+      "en": "a sign of failure",
+      "it": "un segno di fallimento"
+    },
+    {
+      "en": "a strategic decision",
+      "it": "una decisione strategica"
+    },
+    {
+      "en": "if I hadn't moved back",
+      "it": "se non fossi tornata"
+    },
+    {
+      "en": "I'd still be paying off my loans",
+      "it": "starei ancora pagando i miei prestiti"
+    },
+    {
+      "en": "when I'm forty",
+      "it": "a quarant'anni"
+    },
+    {
+      "en": "not everyone sees it that way",
+      "it": "non tutti la vedono così"
+    },
+    {
+      "en": "has traditionally been considered",
+      "it": "è stata tradizionalmente considerata"
+    },
+    {
+      "en": "a key sign of adulthood",
+      "it": "un segno chiave dell'età adulta"
+    },
+    {
+      "en": "view adult children living at home as",
+      "it": "vedono i figli adulti che vivono in casa come"
+    },
+    {
+      "en": "lazy or immature",
+      "it": "pigri o immaturi"
+    },
+    {
+      "en": "in many other parts of the world",
+      "it": "in molte altre parti del mondo"
+    },
+    {
+      "en": "including Italy",
+      "it": "Italia compresa"
+    },
+    {
+      "en": "is perceived very differently",
+      "it": "viene percepita in modo molto diverso"
+    },
+    {
+      "en": "it's common for young adults to",
+      "it": "è normale che i giovani"
+    },
+    {
+      "en": "stay at home",
+      "it": "restare a casa"
+    },
+    {
+      "en": "until they marry",
+      "it": "finché non si sposano"
+    },
+    {
+      "en": "living together again",
+      "it": "vivere di nuovo insieme"
+    },
+    {
+      "en": "requires some adjustment",
+      "it": "richiede qualche adattamento"
+    },
+    {
+      "en": "had to stop treating",
+      "it": "ha dovuto smettere di trattare"
+    },
+    {
+      "en": "like a teenager",
+      "it": "come un'adolescente"
+    },
+    {
+      "en": "at first",
+      "it": "all'inizio"
+    },
+    {
+      "en": "kept asking her",
+      "it": "continuavo a chiederle"
+    },
+    {
+      "en": "what time she'd be home",
+      "it": "a che ora sarebbe tornata"
+    },
+    {
+      "en": "more like roommates",
+      "it": "più come coinquiline"
+    },
+    {
+      "en": "who happen to love each other",
+      "it": "che per caso si vogliono bene"
+    },
+    {
+      "en": "boomerang",
+      "it": "boomerang"
+    },
+    {
+      "en": "kids",
+      "it": "figli, ragazzi"
+    },
+    {
+      "en": "Jessica",
+      "it": "Jessica (nome)"
+    },
+    {
+      "en": "graduated",
+      "it": "si è laureata"
+    },
+    {
+      "en": "college",
+      "it": "università"
+    },
+    {
+      "en": "twenty-two",
+      "it": "ventidue"
+    },
+    {
+      "en": "convinced",
+      "it": "convinto"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "childhood",
+      "it": "infanzia"
+    },
+    {
+      "en": "bedroom",
+      "it": "camera da letto"
+    },
+    {
+      "en": "surrounded",
+      "it": "circondato"
+    },
+    {
+      "en": "posters",
+      "it": "poster"
+    },
+    {
+      "en": "walls",
+      "it": "pareti"
+    },
+    {
+      "en": "teenager",
+      "it": "adolescente"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    },
+    {
+      "en": "nicknamed",
+      "it": "soprannominato"
+    },
+    {
+      "en": "return",
+      "it": "tornare"
+    },
+    {
+      "en": "reasons",
+      "it": "motivi"
+    },
+    {
+      "en": "mostly",
+      "it": "soprattutto"
+    },
+    {
+      "en": "economic",
+      "it": "economico"
+    },
+    {
+      "en": "graduates",
+      "it": "laureati"
+    },
+    {
+      "en": "careers",
+      "it": "carriere"
+    },
+    {
+      "en": "tens",
+      "it": "decine"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "student",
+      "it": "studente, universitario"
+    },
+    {
+      "en": "loans",
+      "it": "prestiti"
+    },
+    {
+      "en": "rents",
+      "it": "affitti"
+    },
+    {
+      "en": "major",
+      "it": "grande, principale"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "risen",
+      "it": "aumentato"
+    },
+    {
+      "en": "faster",
+      "it": "più in fretta"
+    },
+    {
+      "en": "salaries",
+      "it": "stipendi"
+    },
+    {
+      "en": "moving",
+      "it": "trasferirsi"
+    },
+    {
+      "en": "sign",
+      "it": "segno"
+    },
+    {
+      "en": "failure",
+      "it": "fallimento"
+    },
+    {
+      "en": "strategic",
+      "it": "strategico"
+    },
+    {
+      "en": "decision",
+      "it": "decisione"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale"
+    },
+    {
+      "en": "paying",
+      "it": "pagando (paying off: estinguere)"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "sees",
+      "it": "vede"
+    },
+    {
+      "en": "culture",
+      "it": "cultura"
+    },
+    {
+      "en": "independence",
+      "it": "indipendenza"
+    },
+    {
+      "en": "traditionally",
+      "it": "tradizionalmente"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "key",
+      "it": "chiave"
+    },
+    {
+      "en": "adulthood",
+      "it": "età adulta"
+    },
+    {
+      "en": "view",
+      "it": "vedere, considerare"
+    },
+    {
+      "en": "adult",
+      "it": "adulto"
+    },
+    {
+      "en": "children",
+      "it": "figli"
+    },
+    {
+      "en": "living",
+      "it": "che vivono"
+    },
+    {
+      "en": "lazy",
+      "it": "pigro"
+    },
+    {
+      "en": "immature",
+      "it": "immaturo"
+    },
+    {
+      "en": "parts",
+      "it": "parti"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "including",
+      "it": "compreso"
+    },
+    {
+      "en": "Italy",
+      "it": "Italia"
+    },
+    {
+      "en": "situation",
+      "it": "situazione"
+    },
+    {
+      "en": "perceived",
+      "it": "percepito"
+    },
+    {
+      "en": "differently",
+      "it": "diversamente"
+    },
+    {
+      "en": "common",
+      "it": "normale, comune"
+    },
+    {
+      "en": "adults",
+      "it": "adulti"
+    },
+    {
+      "en": "marry",
+      "it": "sposarsi"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    },
+    {
+      "en": "requires",
+      "it": "richiede"
+    },
+    {
+      "en": "adjustment",
+      "it": "adattamento"
+    },
+    {
+      "en": "Jessica's",
+      "it": "di Jessica"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    },
+    {
+      "en": "admits",
+      "it": "ammette"
+    },
+    {
+      "en": "treating",
+      "it": "trattare"
+    },
+    {
+      "en": "daughter",
+      "it": "figlia"
+    },
+    {
+      "en": "kept",
+      "it": "continuavo"
+    },
+    {
+      "en": "asking",
+      "it": "chiedere"
+    },
+    {
+      "en": "she'd",
+      "it": "lei + condizionale"
+    },
+    {
+      "en": "laughs",
+      "it": "ride"
+    },
+    {
+      "en": "roommates",
+      "it": "coinquilini"
+    },
+    {
+      "en": "happen",
+      "it": "capitare (happen to: per caso)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "wasn't",
+      "it": "non era"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "hadn't",
+      "it": "non aveva"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    },
+    {
+      "en": "put",
+      "it": "mettere, messo"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare, partire"
+    },
+    {
+      "en": "stay",
+      "it": "restare"
+    },
+    {
+      "en": "start",
+      "it": "cominciare"
+    },
+    {
+      "en": "stop",
+      "it": "smettere, fermarsi"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferì"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    }
+  ]
+}

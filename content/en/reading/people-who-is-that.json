@@ -1,0 +1,478 @@
+{
+  "id": "en.reading.people-who-is-that",
+  "level": "A1",
+  "topic": "people",
+  "title": "Who Is That Man?",
+  "titleIt": "Chi è quell’uomo?",
+  "speakers": {
+    "A": "Grace",
+    "B": "Tom"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Tom, there are so many people at this party!",
+      "it": "Tom, ci sono così tante persone a questa festa!",
+      "speaker": "A"
+    },
+    {
+      "en": "I only know you and Lisa.",
+      "it": "Conosco solo te e Lisa.",
+      "speaker": "A"
+    },
+    {
+      "en": "Don't worry, I can introduce you.",
+      "it": "Non preoccuparti, posso presentarti.",
+      "speaker": "B"
+    },
+    {
+      "en": "Who is the tall man by the window?",
+      "it": "Chi è l'uomo alto vicino alla finestra?",
+      "speaker": "A"
+    },
+    {
+      "en": "The man with the gray jacket?",
+      "it": "L'uomo con la giacca grigia?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, him.",
+      "it": "Sì, lui.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's David, Lisa's husband.",
+      "it": "È David, il marito di Lisa.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "He's a doctor, and he's very nice.",
+      "it": "Fa il medico ed è molto simpatico.",
+      "speaker": "B"
+    },
+    {
+      "en": "And the woman with the curly hair?",
+      "it": "E la donna con i capelli ricci?",
+      "speaker": "A"
+    },
+    {
+      "en": "That's Karen. She's Lisa's sister.",
+      "it": "È Karen. È la sorella di Lisa.",
+      "speaker": "B"
+    },
+    {
+      "en": "She's a little shy, but she's really funny.",
+      "it": "È un po' timida, ma è molto divertente.",
+      "speaker": "B"
+    },
+    {
+      "en": "What about the two kids in the kitchen?",
+      "it": "E i due bambini in cucina?",
+      "speaker": "A"
+    },
+    {
+      "en": "Those are Lisa's sons, Adam and Jake.",
+      "it": "Sono i figli di Lisa, Adam e Jake.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "They're always hungry!",
+      "it": "Hanno sempre fame!",
+      "speaker": "B"
+    },
+    {
+      "en": "Ha! Okay, let's go and say hello.",
+      "it": "Ah! Va bene, andiamo a salutare.",
+      "speaker": "A"
+    },
+    {
+      "en": "Come on, I'll introduce you to David first.",
+      "it": "Dai, prima ti presento a David.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "so many people",
+      "it": "così tante persone"
+    },
+    {
+      "en": "at this party",
+      "it": "a questa festa"
+    },
+    {
+      "en": "don't worry",
+      "it": "non preoccuparti"
+    },
+    {
+      "en": "I can introduce you",
+      "it": "posso presentarti"
+    },
+    {
+      "en": "by the window",
+      "it": "vicino alla finestra"
+    },
+    {
+      "en": "gray jacket",
+      "it": "giacca grigia"
+    },
+    {
+      "en": "Lisa's husband",
+      "it": "il marito di Lisa"
+    },
+    {
+      "en": "he's a doctor",
+      "it": "fa il medico"
+    },
+    {
+      "en": "very nice",
+      "it": "molto simpatico"
+    },
+    {
+      "en": "curly hair",
+      "it": "capelli ricci"
+    },
+    {
+      "en": "Lisa's sister",
+      "it": "la sorella di Lisa"
+    },
+    {
+      "en": "a little shy",
+      "it": "un po' timida"
+    },
+    {
+      "en": "really funny",
+      "it": "molto divertente"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "Lisa's sons",
+      "it": "i figli di Lisa"
+    },
+    {
+      "en": "they're always hungry",
+      "it": "hanno sempre fame"
+    },
+    {
+      "en": "let's go and say hello",
+      "it": "andiamo a salutare"
+    },
+    {
+      "en": "come on",
+      "it": "dai"
+    },
+    {
+      "en": "introduce you to",
+      "it": "presentarti a"
+    },
+    {
+      "en": "Grace",
+      "it": "Grace (nome)"
+    },
+    {
+      "en": "Tom",
+      "it": "Tom (nome)"
+    },
+    {
+      "en": "party",
+      "it": "festa"
+    },
+    {
+      "en": "Lisa",
+      "it": "Lisa (nome)"
+    },
+    {
+      "en": "worry",
+      "it": "preoccuparsi"
+    },
+    {
+      "en": "introduce",
+      "it": "presentare"
+    },
+    {
+      "en": "tall",
+      "it": "alto"
+    },
+    {
+      "en": "window",
+      "it": "finestra"
+    },
+    {
+      "en": "gray",
+      "it": "grigio"
+    },
+    {
+      "en": "jacket",
+      "it": "giacca"
+    },
+    {
+      "en": "David",
+      "it": "David (nome)"
+    },
+    {
+      "en": "Lisa's",
+      "it": "di Lisa"
+    },
+    {
+      "en": "husband",
+      "it": "marito"
+    },
+    {
+      "en": "doctor",
+      "it": "medico"
+    },
+    {
+      "en": "nice",
+      "it": "simpatico"
+    },
+    {
+      "en": "curly",
+      "it": "riccio"
+    },
+    {
+      "en": "hair",
+      "it": "capelli"
+    },
+    {
+      "en": "Karen",
+      "it": "Karen (nome)"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "shy",
+      "it": "timido"
+    },
+    {
+      "en": "funny",
+      "it": "divertente"
+    },
+    {
+      "en": "kids",
+      "it": "bambini"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "sons",
+      "it": "figli (maschi)"
+    },
+    {
+      "en": "Adam",
+      "it": "Adam (nome)"
+    },
+    {
+      "en": "Jake",
+      "it": "Jake (nome)"
+    },
+    {
+      "en": "hungry",
+      "it": "affamato"
+    },
+    {
+      "en": "ha",
+      "it": "ah"
+    },
+    {
+      "en": "say",
+      "it": "dire (say hello: salutare)"
+    },
+    {
+      "en": "hello",
+      "it": "ciao, salve"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "he's",
+      "it": "lui è, lui ha"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    }
+  ]
+}

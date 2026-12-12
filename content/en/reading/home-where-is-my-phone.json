@@ -1,0 +1,378 @@
+{
+  "id": "en.reading.home-where-is-my-phone",
+  "level": "A1",
+  "topic": "home",
+  "title": "Where Is My Phone?",
+  "titleIt": "Dov'è il mio telefono?",
+  "sentences": [
+    {
+      "en": "It is eight o'clock, and Anna is late for work.",
+      "it": "Sono le otto e Anna è in ritardo per il lavoro."
+    },
+    {
+      "en": "She has her bag and her keys, but she can't find her phone.",
+      "it": "Ha la borsa e le chiavi, ma non trova il telefono."
+    },
+    {
+      "en": "First, she looks in the kitchen.",
+      "it": "Prima guarda in cucina.",
+      "p": true
+    },
+    {
+      "en": "It isn't on the table, and it isn't next to the coffee machine.",
+      "it": "Non è sul tavolo e non è accanto alla macchina del caffè."
+    },
+    {
+      "en": "Then she looks in the living room.",
+      "it": "Poi guarda in soggiorno."
+    },
+    {
+      "en": "It isn't on the sofa or under the cushions.",
+      "it": "Non è sul divano né sotto i cuscini."
+    },
+    {
+      "en": "She goes upstairs to the bedroom.",
+      "it": "Sale in camera da letto.",
+      "p": true
+    },
+    {
+      "en": "It isn't on the bed, and it isn't in her jacket.",
+      "it": "Non è sul letto e non è nella sua giacca."
+    },
+    {
+      "en": "She looks in the bathroom, behind the towels.",
+      "it": "Guarda in bagno, dietro gli asciugamani."
+    },
+    {
+      "en": "Nothing!",
+      "it": "Niente!"
+    },
+    {
+      "en": "Anna is very stressed now.",
+      "it": "Ora Anna è molto stressata.",
+      "p": true
+    },
+    {
+      "en": "Then she hears a sound.",
+      "it": "Poi sente un suono."
+    },
+    {
+      "en": "Her phone is ringing... in her hand!",
+      "it": "Il suo telefono sta squillando... nella sua mano!"
+    },
+    {
+      "en": "It's her boss. \"Where are you?\" he asks.",
+      "it": "È il suo capo. «Dove sei?» chiede."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "eight o'clock",
+      "it": "le otto"
+    },
+    {
+      "en": "is late for work",
+      "it": "è in ritardo per il lavoro"
+    },
+    {
+      "en": "can't find",
+      "it": "non trova"
+    },
+    {
+      "en": "on the table",
+      "it": "sul tavolo"
+    },
+    {
+      "en": "next to",
+      "it": "accanto a"
+    },
+    {
+      "en": "coffee machine",
+      "it": "macchina del caffè"
+    },
+    {
+      "en": "living room",
+      "it": "soggiorno"
+    },
+    {
+      "en": "under the cushions",
+      "it": "sotto i cuscini"
+    },
+    {
+      "en": "goes upstairs to the bedroom",
+      "it": "sale in camera da letto"
+    },
+    {
+      "en": "on the bed",
+      "it": "sul letto"
+    },
+    {
+      "en": "behind the towels",
+      "it": "dietro gli asciugamani"
+    },
+    {
+      "en": "is very stressed",
+      "it": "è molto stressata"
+    },
+    {
+      "en": "hears a sound",
+      "it": "sente un suono"
+    },
+    {
+      "en": "is ringing",
+      "it": "sta squillando"
+    },
+    {
+      "en": "in her hand",
+      "it": "nella sua mano"
+    },
+    {
+      "en": "where are you",
+      "it": "dove sei"
+    },
+    {
+      "en": "o'clock",
+      "it": "in punto (ora)"
+    },
+    {
+      "en": "Anna",
+      "it": "Anna (nome)"
+    },
+    {
+      "en": "late",
+      "it": "in ritardo"
+    },
+    {
+      "en": "bag",
+      "it": "borsa"
+    },
+    {
+      "en": "keys",
+      "it": "chiavi"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "looks",
+      "it": "guarda"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "table",
+      "it": "tavolo"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "machine",
+      "it": "macchina"
+    },
+    {
+      "en": "living",
+      "it": "vivere (living room: soggiorno)"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "sofa",
+      "it": "divano"
+    },
+    {
+      "en": "cushions",
+      "it": "cuscini"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    },
+    {
+      "en": "upstairs",
+      "it": "di sopra"
+    },
+    {
+      "en": "bedroom",
+      "it": "camera da letto"
+    },
+    {
+      "en": "bed",
+      "it": "letto"
+    },
+    {
+      "en": "jacket",
+      "it": "giacca"
+    },
+    {
+      "en": "bathroom",
+      "it": "bagno"
+    },
+    {
+      "en": "towels",
+      "it": "asciugamani"
+    },
+    {
+      "en": "stressed",
+      "it": "stressato"
+    },
+    {
+      "en": "hears",
+      "it": "sente"
+    },
+    {
+      "en": "sound",
+      "it": "suono"
+    },
+    {
+      "en": "ringing",
+      "it": "squillando"
+    },
+    {
+      "en": "hand",
+      "it": "mano"
+    },
+    {
+      "en": "boss",
+      "it": "capo"
+    },
+    {
+      "en": "asks",
+      "it": "chiede"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    }
+  ]
+}

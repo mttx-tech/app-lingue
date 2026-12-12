@@ -1,0 +1,374 @@
+{
+  "id": "en.reading.home-my-bedroom",
+  "level": "A1",
+  "topic": "home",
+  "title": "My Bedroom",
+  "titleIt": "La mia camera",
+  "sentences": [
+    {
+      "en": "This is my bedroom.",
+      "it": "Questa è la mia camera."
+    },
+    {
+      "en": "It isn't very big, but it is bright and cozy.",
+      "it": "Non è molto grande, ma è luminosa e accogliente."
+    },
+    {
+      "en": "The walls are light green, and the floor is wood.",
+      "it": "Le pareti sono verde chiaro e il pavimento è di legno."
+    },
+    {
+      "en": "My bed is next to the window.",
+      "it": "Il mio letto è accanto alla finestra.",
+      "p": true
+    },
+    {
+      "en": "In the morning, the sun wakes me up.",
+      "it": "La mattina il sole mi sveglia."
+    },
+    {
+      "en": "Under the bed, there is a box with my old toys.",
+      "it": "Sotto il letto c'è una scatola con i miei vecchi giocattoli."
+    },
+    {
+      "en": "There is a desk in the corner.",
+      "it": "Nell'angolo c'è una scrivania.",
+      "p": true
+    },
+    {
+      "en": "On the desk, there is a lamp, my computer, and a photo of my family.",
+      "it": "Sulla scrivania ci sono una lampada, il mio computer e una foto della mia famiglia."
+    },
+    {
+      "en": "I do my homework there every afternoon.",
+      "it": "Ci faccio i compiti ogni pomeriggio."
+    },
+    {
+      "en": "Next to the door, there is a big closet for my clothes.",
+      "it": "Accanto alla porta c'è un grande armadio per i miei vestiti.",
+      "p": true
+    },
+    {
+      "en": "On the wall, there are posters of my favorite bands.",
+      "it": "Alla parete ci sono i poster dei miei gruppi preferiti."
+    },
+    {
+      "en": "My room is usually messy, but today it is clean.",
+      "it": "Di solito la mia camera è in disordine, ma oggi è pulita."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "bright and cozy",
+      "it": "luminosa e accogliente"
+    },
+    {
+      "en": "light green",
+      "it": "verde chiaro"
+    },
+    {
+      "en": "the floor is wood",
+      "it": "il pavimento è di legno"
+    },
+    {
+      "en": "next to the window",
+      "it": "accanto alla finestra"
+    },
+    {
+      "en": "in the morning",
+      "it": "la mattina"
+    },
+    {
+      "en": "wakes me up",
+      "it": "mi sveglia"
+    },
+    {
+      "en": "under the bed",
+      "it": "sotto il letto"
+    },
+    {
+      "en": "old toys",
+      "it": "vecchi giocattoli"
+    },
+    {
+      "en": "in the corner",
+      "it": "nell'angolo"
+    },
+    {
+      "en": "a photo of my family",
+      "it": "una foto della mia famiglia"
+    },
+    {
+      "en": "do my homework",
+      "it": "faccio i compiti"
+    },
+    {
+      "en": "every afternoon",
+      "it": "ogni pomeriggio"
+    },
+    {
+      "en": "next to the door",
+      "it": "accanto alla porta"
+    },
+    {
+      "en": "on the wall",
+      "it": "alla parete"
+    },
+    {
+      "en": "favorite bands",
+      "it": "gruppi preferiti"
+    },
+    {
+      "en": "is usually messy",
+      "it": "di solito è in disordine"
+    },
+    {
+      "en": "bedroom",
+      "it": "camera da letto"
+    },
+    {
+      "en": "bright",
+      "it": "luminoso"
+    },
+    {
+      "en": "cozy",
+      "it": "accogliente"
+    },
+    {
+      "en": "walls",
+      "it": "pareti"
+    },
+    {
+      "en": "light",
+      "it": "chiaro, luce"
+    },
+    {
+      "en": "green",
+      "it": "verde"
+    },
+    {
+      "en": "floor",
+      "it": "pavimento"
+    },
+    {
+      "en": "wood",
+      "it": "legno"
+    },
+    {
+      "en": "bed",
+      "it": "letto"
+    },
+    {
+      "en": "window",
+      "it": "finestra"
+    },
+    {
+      "en": "sun",
+      "it": "sole"
+    },
+    {
+      "en": "wakes",
+      "it": "sveglia"
+    },
+    {
+      "en": "box",
+      "it": "scatola"
+    },
+    {
+      "en": "toys",
+      "it": "giocattoli"
+    },
+    {
+      "en": "desk",
+      "it": "scrivania"
+    },
+    {
+      "en": "corner",
+      "it": "angolo"
+    },
+    {
+      "en": "lamp",
+      "it": "lampada"
+    },
+    {
+      "en": "computer",
+      "it": "computer"
+    },
+    {
+      "en": "photo",
+      "it": "foto"
+    },
+    {
+      "en": "homework",
+      "it": "compiti"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "closet",
+      "it": "armadio"
+    },
+    {
+      "en": "clothes",
+      "it": "vestiti"
+    },
+    {
+      "en": "wall",
+      "it": "parete, muro"
+    },
+    {
+      "en": "posters",
+      "it": "poster"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "bands",
+      "it": "gruppi musicali"
+    },
+    {
+      "en": "room",
+      "it": "camera, stanza"
+    },
+    {
+      "en": "messy",
+      "it": "in disordine"
+    },
+    {
+      "en": "clean",
+      "it": "pulito"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    }
+  ]
+}

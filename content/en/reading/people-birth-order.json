@@ -1,0 +1,946 @@
+{
+  "id": "en.reading.people-birth-order",
+  "level": "B2",
+  "topic": "people",
+  "title": "Does Birth Order Shape Personality?",
+  "titleIt": "L'ordine di nascita forma la personalità?",
+  "sentences": [
+    {
+      "en": "For over a century, psychologists have been fascinated by the idea that our position in the family affects who we become.",
+      "it": "Da oltre un secolo gli psicologi sono affascinati dall'idea che la nostra posizione in famiglia influenzi chi diventiamo."
+    },
+    {
+      "en": "According to popular belief, firstborns are responsible, ambitious leaders, while youngest children are charming, rebellious, and used to getting their own way.",
+      "it": "Secondo la credenza popolare i primogeniti sono leader responsabili e ambiziosi, mentre i più piccoli sono affascinanti, ribelli e abituati a ottenere ciò che vogliono."
+    },
+    {
+      "en": "Middle children, squeezed between the two, are supposedly diplomatic peacemakers who often feel overlooked.",
+      "it": "I figli di mezzo, schiacciati tra i due, sarebbero dei mediatori diplomatici che spesso si sentono trascurati."
+    },
+    {
+      "en": "These stereotypes are so widespread that many parents use them to explain their children's behavior.",
+      "it": "Questi stereotipi sono così diffusi che molti genitori li usano per spiegare il comportamento dei figli.",
+      "p": true
+    },
+    {
+      "en": "\"She's bossy because she's the oldest,\" they might say, or \"He gets away with everything because he's the baby.\"",
+      "it": "«È prepotente perché è la più grande», potrebbero dire, oppure «Gli lasciano passare tutto perché è il piccolo»."
+    },
+    {
+      "en": "There is certainly some logic behind them.",
+      "it": "C'è sicuramente una certa logica dietro."
+    },
+    {
+      "en": "Firstborns spend their early years as the sole focus of their parents' attention, and they are often asked to look after their younger siblings.",
+      "it": "I primogeniti passano i primi anni al centro dell'attenzione dei genitori e spesso viene chiesto loro di badare ai fratelli più piccoli."
+    },
+    {
+      "en": "However, recent research has cast serious doubt on these theories.",
+      "it": "Tuttavia, ricerche recenti hanno messo seriamente in dubbio queste teorie.",
+      "p": true
+    },
+    {
+      "en": "In one of the largest studies ever conducted, scientists analyzed data from more than twenty thousand people in three countries.",
+      "it": "In uno degli studi più ampi mai condotti, gli scienziati hanno analizzato i dati di oltre ventimila persone in tre paesi."
+    },
+    {
+      "en": "They found no meaningful link between birth order and personality traits such as extroversion, emotional stability, or imagination.",
+      "it": "Non hanno trovato alcun legame significativo tra l'ordine di nascita e tratti della personalità come l'estroversione, la stabilità emotiva o l'immaginazione."
+    },
+    {
+      "en": "The only consistent difference was a very slight advantage in intelligence test scores for older siblings.",
+      "it": "L'unica differenza costante era un vantaggio molto lieve nei punteggi dei test d'intelligenza per i fratelli maggiori."
+    },
+    {
+      "en": "So why do these beliefs persist?",
+      "it": "Allora perché queste credenze persistono?",
+      "p": true
+    },
+    {
+      "en": "Part of the explanation may be that we tend to notice examples that confirm our expectations and ignore those that don't.",
+      "it": "Parte della spiegazione potrebbe essere che tendiamo a notare gli esempi che confermano le nostre aspettative e a ignorare quelli che non lo fanno."
+    },
+    {
+      "en": "In the end, a child's personality is shaped by countless factors, from genetics to friendships to pure chance.",
+      "it": "Alla fine la personalità di un bambino è plasmata da innumerevoli fattori, dalla genetica alle amicizie al puro caso."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "birth order",
+      "it": "ordine di nascita"
+    },
+    {
+      "en": "for over a century",
+      "it": "da oltre un secolo"
+    },
+    {
+      "en": "have been fascinated by",
+      "it": "sono affascinati da"
+    },
+    {
+      "en": "our position in the family",
+      "it": "la nostra posizione in famiglia"
+    },
+    {
+      "en": "affects who we become",
+      "it": "influenza chi diventiamo"
+    },
+    {
+      "en": "according to popular belief",
+      "it": "secondo la credenza popolare"
+    },
+    {
+      "en": "responsible, ambitious leaders",
+      "it": "leader responsabili e ambiziosi"
+    },
+    {
+      "en": "youngest children",
+      "it": "i figli più piccoli"
+    },
+    {
+      "en": "used to getting their own way",
+      "it": "abituati a ottenere ciò che vogliono"
+    },
+    {
+      "en": "middle children",
+      "it": "figli di mezzo"
+    },
+    {
+      "en": "squeezed between the two",
+      "it": "schiacciati tra i due"
+    },
+    {
+      "en": "are supposedly",
+      "it": "sarebbero, presumibilmente sono"
+    },
+    {
+      "en": "diplomatic peacemakers",
+      "it": "mediatori diplomatici"
+    },
+    {
+      "en": "feel overlooked",
+      "it": "si sentono trascurati"
+    },
+    {
+      "en": "so widespread that",
+      "it": "così diffusi che"
+    },
+    {
+      "en": "to explain their children's behavior",
+      "it": "per spiegare il comportamento dei figli"
+    },
+    {
+      "en": "she's bossy",
+      "it": "è prepotente"
+    },
+    {
+      "en": "the oldest",
+      "it": "la più grande"
+    },
+    {
+      "en": "gets away with everything",
+      "it": "gli lasciano passare tutto"
+    },
+    {
+      "en": "the baby",
+      "it": "il piccolo di casa"
+    },
+    {
+      "en": "some logic behind them",
+      "it": "una certa logica dietro"
+    },
+    {
+      "en": "their early years",
+      "it": "i primi anni"
+    },
+    {
+      "en": "the sole focus of",
+      "it": "l'unico centro di"
+    },
+    {
+      "en": "their parents' attention",
+      "it": "l'attenzione dei genitori"
+    },
+    {
+      "en": "are often asked to",
+      "it": "spesso viene chiesto loro di"
+    },
+    {
+      "en": "look after",
+      "it": "badare a"
+    },
+    {
+      "en": "younger siblings",
+      "it": "fratelli più piccoli"
+    },
+    {
+      "en": "recent research",
+      "it": "ricerche recenti"
+    },
+    {
+      "en": "has cast serious doubt on",
+      "it": "ha messo seriamente in dubbio"
+    },
+    {
+      "en": "one of the largest studies ever conducted",
+      "it": "uno degli studi più ampi mai condotti"
+    },
+    {
+      "en": "analyzed data from",
+      "it": "hanno analizzato i dati di"
+    },
+    {
+      "en": "twenty thousand",
+      "it": "ventimila"
+    },
+    {
+      "en": "in three countries",
+      "it": "in tre paesi"
+    },
+    {
+      "en": "no meaningful link between",
+      "it": "nessun legame significativo tra"
+    },
+    {
+      "en": "personality traits",
+      "it": "tratti della personalità"
+    },
+    {
+      "en": "such as",
+      "it": "come"
+    },
+    {
+      "en": "emotional stability",
+      "it": "stabilità emotiva"
+    },
+    {
+      "en": "the only consistent difference",
+      "it": "l'unica differenza costante"
+    },
+    {
+      "en": "a very slight advantage",
+      "it": "un vantaggio molto lieve"
+    },
+    {
+      "en": "intelligence test scores",
+      "it": "punteggi dei test d'intelligenza"
+    },
+    {
+      "en": "older siblings",
+      "it": "fratelli maggiori"
+    },
+    {
+      "en": "why do these beliefs persist",
+      "it": "perché queste credenze persistono"
+    },
+    {
+      "en": "part of the explanation",
+      "it": "parte della spiegazione"
+    },
+    {
+      "en": "tend to notice",
+      "it": "tendiamo a notare"
+    },
+    {
+      "en": "confirm our expectations",
+      "it": "confermano le nostre aspettative"
+    },
+    {
+      "en": "those that don't",
+      "it": "quelli che non lo fanno"
+    },
+    {
+      "en": "in the end",
+      "it": "alla fine"
+    },
+    {
+      "en": "is shaped by",
+      "it": "è plasmata da"
+    },
+    {
+      "en": "countless factors",
+      "it": "innumerevoli fattori"
+    },
+    {
+      "en": "pure chance",
+      "it": "puro caso"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "psychologists",
+      "it": "psicologi"
+    },
+    {
+      "en": "fascinated",
+      "it": "affascinato"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "position",
+      "it": "posizione"
+    },
+    {
+      "en": "affects",
+      "it": "influenza"
+    },
+    {
+      "en": "become",
+      "it": "diventiamo"
+    },
+    {
+      "en": "according",
+      "it": "secondo (according to)"
+    },
+    {
+      "en": "popular",
+      "it": "popolare"
+    },
+    {
+      "en": "belief",
+      "it": "credenza"
+    },
+    {
+      "en": "firstborns",
+      "it": "primogeniti"
+    },
+    {
+      "en": "responsible",
+      "it": "responsabile"
+    },
+    {
+      "en": "ambitious",
+      "it": "ambizioso"
+    },
+    {
+      "en": "leaders",
+      "it": "leader, capi"
+    },
+    {
+      "en": "youngest",
+      "it": "il più giovane"
+    },
+    {
+      "en": "children",
+      "it": "figli, bambini"
+    },
+    {
+      "en": "charming",
+      "it": "affascinante"
+    },
+    {
+      "en": "rebellious",
+      "it": "ribelle"
+    },
+    {
+      "en": "used",
+      "it": "abituato"
+    },
+    {
+      "en": "getting",
+      "it": "ottenere"
+    },
+    {
+      "en": "middle",
+      "it": "di mezzo"
+    },
+    {
+      "en": "squeezed",
+      "it": "schiacciato"
+    },
+    {
+      "en": "supposedly",
+      "it": "presumibilmente"
+    },
+    {
+      "en": "diplomatic",
+      "it": "diplomatico"
+    },
+    {
+      "en": "peacemakers",
+      "it": "pacificatori, mediatori"
+    },
+    {
+      "en": "overlooked",
+      "it": "trascurato"
+    },
+    {
+      "en": "stereotypes",
+      "it": "stereotipi"
+    },
+    {
+      "en": "widespread",
+      "it": "diffuso"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "explain",
+      "it": "spiegare"
+    },
+    {
+      "en": "children's",
+      "it": "dei figli"
+    },
+    {
+      "en": "behavior",
+      "it": "comportamento"
+    },
+    {
+      "en": "bossy",
+      "it": "prepotente, autoritario"
+    },
+    {
+      "en": "oldest",
+      "it": "il più grande"
+    },
+    {
+      "en": "gets",
+      "it": "se la cava (gets away with: gli lasciano passare)"
+    },
+    {
+      "en": "baby",
+      "it": "piccolo, bambino"
+    },
+    {
+      "en": "certainly",
+      "it": "sicuramente"
+    },
+    {
+      "en": "logic",
+      "it": "logica"
+    },
+    {
+      "en": "spend",
+      "it": "passano"
+    },
+    {
+      "en": "early",
+      "it": "primo, iniziale"
+    },
+    {
+      "en": "sole",
+      "it": "unico"
+    },
+    {
+      "en": "focus",
+      "it": "centro, oggetto"
+    },
+    {
+      "en": "attention",
+      "it": "attenzione"
+    },
+    {
+      "en": "asked",
+      "it": "chiesto"
+    },
+    {
+      "en": "younger",
+      "it": "più piccolo"
+    },
+    {
+      "en": "siblings",
+      "it": "fratelli e sorelle"
+    },
+    {
+      "en": "research",
+      "it": "ricerca"
+    },
+    {
+      "en": "cast",
+      "it": "gettato (cast doubt: mettere in dubbio)"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "doubt",
+      "it": "dubbio"
+    },
+    {
+      "en": "theories",
+      "it": "teorie"
+    },
+    {
+      "en": "largest",
+      "it": "il più grande"
+    },
+    {
+      "en": "studies",
+      "it": "studi"
+    },
+    {
+      "en": "conducted",
+      "it": "condotto"
+    },
+    {
+      "en": "scientists",
+      "it": "scienziati"
+    },
+    {
+      "en": "analyzed",
+      "it": "analizzato"
+    },
+    {
+      "en": "data",
+      "it": "dati"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "countries",
+      "it": "paesi"
+    },
+    {
+      "en": "found",
+      "it": "trovato"
+    },
+    {
+      "en": "meaningful",
+      "it": "significativo"
+    },
+    {
+      "en": "link",
+      "it": "legame"
+    },
+    {
+      "en": "birth",
+      "it": "nascita"
+    },
+    {
+      "en": "order",
+      "it": "ordine"
+    },
+    {
+      "en": "personality",
+      "it": "personalità"
+    },
+    {
+      "en": "traits",
+      "it": "tratti"
+    },
+    {
+      "en": "extroversion",
+      "it": "estroversione"
+    },
+    {
+      "en": "emotional",
+      "it": "emotivo"
+    },
+    {
+      "en": "stability",
+      "it": "stabilità"
+    },
+    {
+      "en": "imagination",
+      "it": "immaginazione"
+    },
+    {
+      "en": "consistent",
+      "it": "costante"
+    },
+    {
+      "en": "difference",
+      "it": "differenza"
+    },
+    {
+      "en": "slight",
+      "it": "lieve"
+    },
+    {
+      "en": "advantage",
+      "it": "vantaggio"
+    },
+    {
+      "en": "intelligence",
+      "it": "intelligenza"
+    },
+    {
+      "en": "test",
+      "it": "test"
+    },
+    {
+      "en": "scores",
+      "it": "punteggi"
+    },
+    {
+      "en": "older",
+      "it": "maggiore, più grande"
+    },
+    {
+      "en": "beliefs",
+      "it": "credenze"
+    },
+    {
+      "en": "persist",
+      "it": "persistono"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "explanation",
+      "it": "spiegazione"
+    },
+    {
+      "en": "tend",
+      "it": "tendere"
+    },
+    {
+      "en": "notice",
+      "it": "notare"
+    },
+    {
+      "en": "examples",
+      "it": "esempi"
+    },
+    {
+      "en": "confirm",
+      "it": "confermano"
+    },
+    {
+      "en": "expectations",
+      "it": "aspettative"
+    },
+    {
+      "en": "ignore",
+      "it": "ignorare"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "child's",
+      "it": "di un bambino"
+    },
+    {
+      "en": "shaped",
+      "it": "plasmato"
+    },
+    {
+      "en": "countless",
+      "it": "innumerevole"
+    },
+    {
+      "en": "factors",
+      "it": "fattori"
+    },
+    {
+      "en": "genetics",
+      "it": "genetica"
+    },
+    {
+      "en": "friendships",
+      "it": "amicizie"
+    },
+    {
+      "en": "pure",
+      "it": "puro"
+    },
+    {
+      "en": "chance",
+      "it": "caso"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "he's",
+      "it": "lui è, lui ha"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "look",
+      "it": "guardare, sembrare"
+    },
+    {
+      "en": "feel",
+      "it": "sentire, sentirsi"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "recent",
+      "it": "recente"
+    }
+  ]
+}

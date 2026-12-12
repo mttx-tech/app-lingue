@@ -1,0 +1,862 @@
+{
+  "id": "en.reading.people-changing-family",
+  "level": "B2",
+  "topic": "people",
+  "title": "The Changing American Family",
+  "titleIt": "La famiglia americana che cambia",
+  "sentences": [
+    {
+      "en": "In the 1950s, the typical American family was often portrayed on television as a married couple with two or three children, a house in the suburbs, and a father who was the only breadwinner.",
+      "it": "Negli anni Cinquanta la tipica famiglia americana veniva spesso rappresentata in televisione come una coppia sposata con due o tre figli, una casa in periferia e un padre unico a portare a casa lo stipendio."
+    },
+    {
+      "en": "Even at the time, that image didn't reflect the reality of millions of households.",
+      "it": "Già allora quell'immagine non rispecchiava la realtà di milioni di famiglie."
+    },
+    {
+      "en": "Today, it seems even further from the truth.",
+      "it": "Oggi sembra ancora più lontana dalla verità."
+    },
+    {
+      "en": "According to recent surveys, fewer than one in five American households now consists of a married couple with children under eighteen.",
+      "it": "Secondo sondaggi recenti, oggi meno di una famiglia americana su cinque è composta da una coppia sposata con figli minorenni.",
+      "p": true
+    },
+    {
+      "en": "People are getting married later, if they get married at all, and divorce has become far more common than it was two generations ago.",
+      "it": "Le persone si sposano più tardi, se si sposano, e il divorzio è diventato molto più comune di due generazioni fa."
+    },
+    {
+      "en": "Single-parent families, blended families with stepchildren, and same-sex couples raising children are now a familiar part of the social landscape.",
+      "it": "Le famiglie con un solo genitore, le famiglie allargate con figliastri e le coppie dello stesso sesso che crescono figli sono ormai una parte familiare del panorama sociale."
+    },
+    {
+      "en": "At the same time, a growing number of adults live alone, by choice or by circumstance.",
+      "it": "Allo stesso tempo, un numero crescente di adulti vive da solo, per scelta o per necessità.",
+      "p": true
+    },
+    {
+      "en": "In some cities, one-person households have become the most common type of home.",
+      "it": "In alcune città le famiglie di una sola persona sono diventate il tipo di nucleo più diffuso."
+    },
+    {
+      "en": "Interestingly, multigenerational households are also on the rise, as rising housing costs push grandparents, parents, and adult children back under one roof.",
+      "it": "Curiosamente, sono in aumento anche le famiglie con più generazioni, dato che il costo crescente delle case spinge nonni, genitori e figli adulti a vivere di nuovo sotto lo stesso tetto."
+    },
+    {
+      "en": "Sociologists disagree about what these changes mean.",
+      "it": "I sociologi non sono d'accordo sul significato di questi cambiamenti.",
+      "p": true
+    },
+    {
+      "en": "Some argue that the decline of the traditional family has weakened communities and left children more vulnerable.",
+      "it": "Alcuni sostengono che il declino della famiglia tradizionale abbia indebolito le comunità e reso i bambini più vulnerabili."
+    },
+    {
+      "en": "Others insist that what matters is not the shape of a family, but the quality of the relationships within it.",
+      "it": "Altri insistono che ciò che conta non è la forma di una famiglia, ma la qualità dei rapporti al suo interno."
+    },
+    {
+      "en": "Whichever view you take, one thing is clear: there is no longer a single model of what an American family looks like.",
+      "it": "Qualunque sia la tua opinione, una cosa è chiara: non esiste più un unico modello di famiglia americana."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "in the 1950s",
+      "it": "negli anni Cinquanta"
+    },
+    {
+      "en": "the typical American family",
+      "it": "la tipica famiglia americana"
+    },
+    {
+      "en": "was often portrayed",
+      "it": "veniva spesso rappresentata"
+    },
+    {
+      "en": "on television",
+      "it": "in televisione"
+    },
+    {
+      "en": "a married couple",
+      "it": "una coppia sposata"
+    },
+    {
+      "en": "in the suburbs",
+      "it": "in periferia"
+    },
+    {
+      "en": "the only breadwinner",
+      "it": "l'unico a portare a casa lo stipendio"
+    },
+    {
+      "en": "at the time",
+      "it": "allora, a quell'epoca"
+    },
+    {
+      "en": "didn't reflect the reality of",
+      "it": "non rispecchiava la realtà di"
+    },
+    {
+      "en": "millions of households",
+      "it": "milioni di famiglie"
+    },
+    {
+      "en": "it seems even further from the truth",
+      "it": "sembra ancora più lontana dalla verità"
+    },
+    {
+      "en": "according to recent surveys",
+      "it": "secondo sondaggi recenti"
+    },
+    {
+      "en": "fewer than one in five",
+      "it": "meno di uno su cinque"
+    },
+    {
+      "en": "consists of",
+      "it": "è composto da"
+    },
+    {
+      "en": "children under eighteen",
+      "it": "figli minorenni"
+    },
+    {
+      "en": "are getting married later",
+      "it": "si sposano più tardi"
+    },
+    {
+      "en": "if they get married at all",
+      "it": "se si sposano"
+    },
+    {
+      "en": "far more common than",
+      "it": "molto più comune di"
+    },
+    {
+      "en": "two generations ago",
+      "it": "due generazioni fa"
+    },
+    {
+      "en": "single-parent families",
+      "it": "famiglie con un solo genitore"
+    },
+    {
+      "en": "blended families",
+      "it": "famiglie allargate (con figli di unioni precedenti)"
+    },
+    {
+      "en": "same-sex couples",
+      "it": "coppie dello stesso sesso"
+    },
+    {
+      "en": "raising children",
+      "it": "che crescono figli"
+    },
+    {
+      "en": "a familiar part of",
+      "it": "una parte familiare di"
+    },
+    {
+      "en": "the social landscape",
+      "it": "il panorama sociale"
+    },
+    {
+      "en": "at the same time",
+      "it": "allo stesso tempo"
+    },
+    {
+      "en": "a growing number of",
+      "it": "un numero crescente di"
+    },
+    {
+      "en": "by choice or by circumstance",
+      "it": "per scelta o per necessità"
+    },
+    {
+      "en": "one-person households",
+      "it": "famiglie di una sola persona"
+    },
+    {
+      "en": "the most common type of home",
+      "it": "il tipo di nucleo più diffuso"
+    },
+    {
+      "en": "multigenerational households",
+      "it": "famiglie con più generazioni"
+    },
+    {
+      "en": "are also on the rise",
+      "it": "sono anche in aumento"
+    },
+    {
+      "en": "rising housing costs",
+      "it": "il costo crescente delle case"
+    },
+    {
+      "en": "adult children",
+      "it": "figli adulti"
+    },
+    {
+      "en": "back under one roof",
+      "it": "di nuovo sotto lo stesso tetto"
+    },
+    {
+      "en": "disagree about",
+      "it": "non sono d'accordo su"
+    },
+    {
+      "en": "what these changes mean",
+      "it": "il significato di questi cambiamenti"
+    },
+    {
+      "en": "the decline of the traditional family",
+      "it": "il declino della famiglia tradizionale"
+    },
+    {
+      "en": "has weakened communities",
+      "it": "ha indebolito le comunità"
+    },
+    {
+      "en": "left children more vulnerable",
+      "it": "reso i bambini più vulnerabili"
+    },
+    {
+      "en": "what matters",
+      "it": "ciò che conta"
+    },
+    {
+      "en": "the shape of a family",
+      "it": "la forma di una famiglia"
+    },
+    {
+      "en": "the quality of the relationships",
+      "it": "la qualità dei rapporti"
+    },
+    {
+      "en": "within it",
+      "it": "al suo interno"
+    },
+    {
+      "en": "whichever view you take",
+      "it": "qualunque sia la tua opinione"
+    },
+    {
+      "en": "one thing is clear",
+      "it": "una cosa è chiara"
+    },
+    {
+      "en": "there is no longer",
+      "it": "non esiste più"
+    },
+    {
+      "en": "a single model",
+      "it": "un unico modello"
+    },
+    {
+      "en": "what an American family looks like",
+      "it": "com'è una famiglia americana"
+    },
+    {
+      "en": "1950s",
+      "it": "anni Cinquanta"
+    },
+    {
+      "en": "typical",
+      "it": "tipico"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "portrayed",
+      "it": "rappresentato"
+    },
+    {
+      "en": "television",
+      "it": "televisione"
+    },
+    {
+      "en": "married",
+      "it": "sposato"
+    },
+    {
+      "en": "couple",
+      "it": "coppia"
+    },
+    {
+      "en": "children",
+      "it": "figli"
+    },
+    {
+      "en": "suburbs",
+      "it": "periferia"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "breadwinner",
+      "it": "chi mantiene la famiglia"
+    },
+    {
+      "en": "image",
+      "it": "immagine"
+    },
+    {
+      "en": "reflect",
+      "it": "rispecchiare"
+    },
+    {
+      "en": "reality",
+      "it": "realtà"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "households",
+      "it": "famiglie, nuclei familiari"
+    },
+    {
+      "en": "seems",
+      "it": "sembra"
+    },
+    {
+      "en": "further",
+      "it": "più lontano"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "according",
+      "it": "secondo (according to)"
+    },
+    {
+      "en": "recent",
+      "it": "recente"
+    },
+    {
+      "en": "surveys",
+      "it": "sondaggi"
+    },
+    {
+      "en": "fewer",
+      "it": "meno"
+    },
+    {
+      "en": "consists",
+      "it": "consiste"
+    },
+    {
+      "en": "eighteen",
+      "it": "diciotto"
+    },
+    {
+      "en": "getting",
+      "it": "diventando (getting married: sposarsi)"
+    },
+    {
+      "en": "later",
+      "it": "più tardi"
+    },
+    {
+      "en": "divorce",
+      "it": "divorzio"
+    },
+    {
+      "en": "common",
+      "it": "comune"
+    },
+    {
+      "en": "generations",
+      "it": "generazioni"
+    },
+    {
+      "en": "single-parent",
+      "it": "con un solo genitore"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "blended",
+      "it": "allargato, misto"
+    },
+    {
+      "en": "stepchildren",
+      "it": "figliastri"
+    },
+    {
+      "en": "same-sex",
+      "it": "dello stesso sesso"
+    },
+    {
+      "en": "couples",
+      "it": "coppie"
+    },
+    {
+      "en": "raising",
+      "it": "crescere"
+    },
+    {
+      "en": "familiar",
+      "it": "familiare, noto"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "landscape",
+      "it": "panorama, paesaggio"
+    },
+    {
+      "en": "growing",
+      "it": "crescente"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "adults",
+      "it": "adulti"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    },
+    {
+      "en": "choice",
+      "it": "scelta"
+    },
+    {
+      "en": "circumstance",
+      "it": "circostanza, necessità"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "one-person",
+      "it": "di una persona"
+    },
+    {
+      "en": "type",
+      "it": "tipo"
+    },
+    {
+      "en": "interestingly",
+      "it": "curiosamente"
+    },
+    {
+      "en": "multigenerational",
+      "it": "con più generazioni"
+    },
+    {
+      "en": "rise",
+      "it": "aumento"
+    },
+    {
+      "en": "rising",
+      "it": "crescente"
+    },
+    {
+      "en": "housing",
+      "it": "case, alloggi"
+    },
+    {
+      "en": "costs",
+      "it": "costi"
+    },
+    {
+      "en": "push",
+      "it": "spingono"
+    },
+    {
+      "en": "grandparents",
+      "it": "nonni"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "adult",
+      "it": "adulto"
+    },
+    {
+      "en": "roof",
+      "it": "tetto"
+    },
+    {
+      "en": "sociologists",
+      "it": "sociologi"
+    },
+    {
+      "en": "disagree",
+      "it": "non sono d'accordo"
+    },
+    {
+      "en": "changes",
+      "it": "cambiamenti"
+    },
+    {
+      "en": "mean",
+      "it": "significano"
+    },
+    {
+      "en": "argue",
+      "it": "sostengono"
+    },
+    {
+      "en": "decline",
+      "it": "declino"
+    },
+    {
+      "en": "traditional",
+      "it": "tradizionale"
+    },
+    {
+      "en": "weakened",
+      "it": "indebolito"
+    },
+    {
+      "en": "communities",
+      "it": "comunità"
+    },
+    {
+      "en": "vulnerable",
+      "it": "vulnerabile"
+    },
+    {
+      "en": "insist",
+      "it": "insistono"
+    },
+    {
+      "en": "matters",
+      "it": "conta"
+    },
+    {
+      "en": "shape",
+      "it": "forma"
+    },
+    {
+      "en": "quality",
+      "it": "qualità"
+    },
+    {
+      "en": "relationships",
+      "it": "rapporti, relazioni"
+    },
+    {
+      "en": "whichever",
+      "it": "qualunque"
+    },
+    {
+      "en": "view",
+      "it": "opinione, punto di vista"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro"
+    },
+    {
+      "en": "longer",
+      "it": "più (no longer: non più)"
+    },
+    {
+      "en": "single",
+      "it": "unico, solo"
+    },
+    {
+      "en": "model",
+      "it": "modello"
+    },
+    {
+      "en": "looks",
+      "it": "sembra (looks like: com'è)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "within",
+      "it": "entro, nel giro di"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    },
+    {
+      "en": "left",
+      "it": "lasciò, partì, sinistra"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    }
+  ]
+}

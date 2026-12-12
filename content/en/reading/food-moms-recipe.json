@@ -1,0 +1,665 @@
+{
+  "id": "en.reading.food-moms-recipe",
+  "level": "A2",
+  "topic": "food",
+  "title": "Mom's Pancake Recipe",
+  "titleIt": "La ricetta dei pancake della mamma",
+  "speakers": {
+    "A": "Mom",
+    "B": "Ryan"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hi, Mom! Do you have a minute?",
+      "it": "Ciao, mamma! Hai un minuto?",
+      "speaker": "B"
+    },
+    {
+      "en": "Of course, honey. What's up?",
+      "it": "Certo, tesoro. Che succede?",
+      "speaker": "A"
+    },
+    {
+      "en": "My roommates want pancakes tomorrow morning.",
+      "it": "I miei coinquilini vogliono i pancake domattina.",
+      "speaker": "B"
+    },
+    {
+      "en": "Can you give me your recipe?",
+      "it": "Mi puoi dare la tua ricetta?",
+      "speaker": "B"
+    },
+    {
+      "en": "Sure! It's really easy.",
+      "it": "Certo! È facilissima.",
+      "speaker": "A"
+    },
+    {
+      "en": "Do you have a pen?",
+      "it": "Hai una penna?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, I'm ready.",
+      "it": "Sì, sono pronto.",
+      "speaker": "B"
+    },
+    {
+      "en": "First, you need one cup of flour, a spoon of sugar, and a little salt.",
+      "it": "Prima ti servono una tazza di farina, un cucchiaio di zucchero e un po' di sale.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Mix them in a big bowl.",
+      "it": "Mescolali in una ciotola grande.",
+      "speaker": "A"
+    },
+    {
+      "en": "What about baking powder?",
+      "it": "E il lievito?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, two teaspoons of baking powder.",
+      "it": "Sì, due cucchiaini di lievito.",
+      "speaker": "A"
+    },
+    {
+      "en": "Then add one egg, a cup of milk, and two spoons of melted butter.",
+      "it": "Poi aggiungi un uovo, una tazza di latte e due cucchiai di burro fuso.",
+      "speaker": "A"
+    },
+    {
+      "en": "Do I mix everything together?",
+      "it": "Mescolo tutto insieme?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, but don't mix it too much.",
+      "it": "Sì, ma non mescolare troppo.",
+      "speaker": "A"
+    },
+    {
+      "en": "A few small lumps are fine.",
+      "it": "Qualche grumo piccolo va bene.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay. And then?",
+      "it": "Va bene. E poi?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Heat a pan with a little oil.",
+      "it": "Scalda una padella con un filo d'olio.",
+      "speaker": "A"
+    },
+    {
+      "en": "Pour a small amount of batter into the pan.",
+      "it": "Versa un po' di pastella nella padella.",
+      "speaker": "A"
+    },
+    {
+      "en": "When you see bubbles on top, turn the pancake over.",
+      "it": "Quando vedi le bolle in superficie, gira il pancake.",
+      "speaker": "A"
+    },
+    {
+      "en": "How long does it take?",
+      "it": "Quanto ci vuole?",
+      "speaker": "B"
+    },
+    {
+      "en": "About two minutes on each side.",
+      "it": "Circa due minuti per lato.",
+      "speaker": "A"
+    },
+    {
+      "en": "That sounds easy. Thanks, Mom!",
+      "it": "Sembra facile. Grazie, mamma!",
+      "speaker": "B"
+    },
+    {
+      "en": "You're welcome. Send me a photo of your pancakes!",
+      "it": "Prego. Mandami una foto dei tuoi pancake!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "do you have a minute",
+      "it": "hai un minuto"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "what's up",
+      "it": "che succede"
+    },
+    {
+      "en": "tomorrow morning",
+      "it": "domattina"
+    },
+    {
+      "en": "give me your recipe",
+      "it": "dammi la tua ricetta"
+    },
+    {
+      "en": "it's really easy",
+      "it": "è facilissima"
+    },
+    {
+      "en": "I'm ready",
+      "it": "sono pronto"
+    },
+    {
+      "en": "one cup of flour",
+      "it": "una tazza di farina"
+    },
+    {
+      "en": "a spoon of sugar",
+      "it": "un cucchiaio di zucchero"
+    },
+    {
+      "en": "a little salt",
+      "it": "un po' di sale"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "baking powder",
+      "it": "lievito in polvere"
+    },
+    {
+      "en": "two teaspoons of",
+      "it": "due cucchiaini di"
+    },
+    {
+      "en": "melted butter",
+      "it": "burro fuso"
+    },
+    {
+      "en": "mix everything together",
+      "it": "mescolare tutto insieme"
+    },
+    {
+      "en": "too much",
+      "it": "troppo"
+    },
+    {
+      "en": "a few small lumps",
+      "it": "qualche grumo piccolo"
+    },
+    {
+      "en": "are fine",
+      "it": "vanno bene"
+    },
+    {
+      "en": "and then",
+      "it": "e poi"
+    },
+    {
+      "en": "a little oil",
+      "it": "un filo d'olio"
+    },
+    {
+      "en": "a small amount of batter",
+      "it": "un po' di pastella"
+    },
+    {
+      "en": "bubbles on top",
+      "it": "bolle in superficie"
+    },
+    {
+      "en": "turn the pancake over",
+      "it": "gira il pancake"
+    },
+    {
+      "en": "how long does it take",
+      "it": "quanto ci vuole"
+    },
+    {
+      "en": "on each side",
+      "it": "per lato"
+    },
+    {
+      "en": "that sounds easy",
+      "it": "sembra facile"
+    },
+    {
+      "en": "you're welcome",
+      "it": "prego"
+    },
+    {
+      "en": "send me a photo",
+      "it": "mandami una foto"
+    },
+    {
+      "en": "Mom",
+      "it": "mamma"
+    },
+    {
+      "en": "Ryan",
+      "it": "Ryan (nome)"
+    },
+    {
+      "en": "minute",
+      "it": "minuto"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "honey",
+      "it": "tesoro (affettuoso), miele"
+    },
+    {
+      "en": "what's",
+      "it": "che cosa è"
+    },
+    {
+      "en": "roommates",
+      "it": "coinquilini"
+    },
+    {
+      "en": "want",
+      "it": "vogliono"
+    },
+    {
+      "en": "pancakes",
+      "it": "pancake (frittelle dolci)"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "recipe",
+      "it": "ricetta"
+    },
+    {
+      "en": "easy",
+      "it": "facile"
+    },
+    {
+      "en": "pen",
+      "it": "penna"
+    },
+    {
+      "en": "ready",
+      "it": "pronto"
+    },
+    {
+      "en": "need",
+      "it": "ti serve, avere bisogno"
+    },
+    {
+      "en": "cup",
+      "it": "tazza"
+    },
+    {
+      "en": "flour",
+      "it": "farina"
+    },
+    {
+      "en": "spoon",
+      "it": "cucchiaio"
+    },
+    {
+      "en": "sugar",
+      "it": "zucchero"
+    },
+    {
+      "en": "salt",
+      "it": "sale"
+    },
+    {
+      "en": "mix",
+      "it": "mescolare"
+    },
+    {
+      "en": "bowl",
+      "it": "ciotola"
+    },
+    {
+      "en": "baking",
+      "it": "cottura al forno"
+    },
+    {
+      "en": "powder",
+      "it": "polvere"
+    },
+    {
+      "en": "teaspoons",
+      "it": "cucchiaini"
+    },
+    {
+      "en": "add",
+      "it": "aggiungi"
+    },
+    {
+      "en": "egg",
+      "it": "uovo"
+    },
+    {
+      "en": "milk",
+      "it": "latte"
+    },
+    {
+      "en": "spoons",
+      "it": "cucchiai"
+    },
+    {
+      "en": "melted",
+      "it": "fuso"
+    },
+    {
+      "en": "butter",
+      "it": "burro"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    },
+    {
+      "en": "lumps",
+      "it": "grumi"
+    },
+    {
+      "en": "fine",
+      "it": "bene"
+    },
+    {
+      "en": "heat",
+      "it": "scaldare"
+    },
+    {
+      "en": "pan",
+      "it": "padella"
+    },
+    {
+      "en": "oil",
+      "it": "olio"
+    },
+    {
+      "en": "pour",
+      "it": "versa"
+    },
+    {
+      "en": "amount",
+      "it": "quantità"
+    },
+    {
+      "en": "batter",
+      "it": "pastella"
+    },
+    {
+      "en": "see",
+      "it": "vedi"
+    },
+    {
+      "en": "bubbles",
+      "it": "bolle"
+    },
+    {
+      "en": "top",
+      "it": "sopra, superficie"
+    },
+    {
+      "en": "turn",
+      "it": "girare"
+    },
+    {
+      "en": "pancake",
+      "it": "pancake (frittella dolce)"
+    },
+    {
+      "en": "take",
+      "it": "metterci (tempo)"
+    },
+    {
+      "en": "side",
+      "it": "lato"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto (you're welcome: prego)"
+    },
+    {
+      "en": "send",
+      "it": "mandare"
+    },
+    {
+      "en": "photo",
+      "it": "foto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "tomorrow",
+      "it": "domani"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    }
+  ]
+}

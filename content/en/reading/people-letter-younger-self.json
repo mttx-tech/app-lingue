@@ -1,0 +1,819 @@
+{
+  "id": "en.reading.people-letter-younger-self",
+  "level": "B2",
+  "topic": "people",
+  "title": "A Letter to My Younger Self",
+  "titleIt": "Lettera a me stesso da giovane",
+  "sentences": [
+    {
+      "en": "Dear eighteen-year-old Michael,",
+      "it": "Caro Michael di diciotto anni,"
+    },
+    {
+      "en": "I know you're convinced that you've got life figured out, so you probably won't listen to a word I say.",
+      "it": "so che sei convinto di aver capito tutto della vita, quindi probabilmente non ascolterai una parola di quello che dico."
+    },
+    {
+      "en": "I'm writing anyway, because there are a few things I wish someone had told me at your age.",
+      "it": "Ti scrivo comunque, perché ci sono alcune cose che vorrei qualcuno mi avesse detto alla tua età."
+    },
+    {
+      "en": "First, call your grandfather more often.",
+      "it": "Primo, chiama il nonno più spesso.",
+      "p": true
+    },
+    {
+      "en": "Right now, you think he'll always be around, and you find his long stories about the war a little boring.",
+      "it": "In questo momento pensi che ci sarà sempre e trovi un po' noiose le sue lunghe storie sulla guerra."
+    },
+    {
+      "en": "Believe me, you'll give anything to hear one of those stories again.",
+      "it": "Credimi, daresti qualsiasi cosa per sentire di nuovo una di quelle storie."
+    },
+    {
+      "en": "Ask him questions, and write down his answers.",
+      "it": "Fagli delle domande e scrivi le sue risposte."
+    },
+    {
+      "en": "Second, stop worrying so much about what other people think of you.",
+      "it": "Secondo, smettila di preoccuparti così tanto di cosa pensano gli altri di te.",
+      "p": true
+    },
+    {
+      "en": "Half the kids you're trying to impress won't even remember your name in ten years.",
+      "it": "Metà dei ragazzi che stai cercando di impressionare tra dieci anni non ricorderanno nemmeno il tuo nome."
+    },
+    {
+      "en": "The friends who accept you as you are, like Danny, are the ones worth keeping.",
+      "it": "Gli amici che ti accettano come sei, come Danny, sono quelli che vale la pena tenersi."
+    },
+    {
+      "en": "Third, it's okay not to know what you want to do with your life.",
+      "it": "Terzo, va bene non sapere cosa vuoi fare della tua vita.",
+      "p": true
+    },
+    {
+      "en": "You're going to change your major twice and end up in a career you've never even heard of.",
+      "it": "Cambierai indirizzo di studi due volte e finirai a fare un lavoro di cui non hai mai nemmeno sentito parlare."
+    },
+    {
+      "en": "You'll make some terrible decisions along the way, but you'll learn more from them than from your successes.",
+      "it": "Lungo la strada prenderai delle decisioni terribili, ma imparerai di più da quelle che dai tuoi successi."
+    },
+    {
+      "en": "Finally, be kinder to Mom and Dad.",
+      "it": "Infine, sii più gentile con mamma e papà.",
+      "p": true
+    },
+    {
+      "en": "They're not perfect, but they're doing their best, and one day you'll understand how much they sacrificed for you.",
+      "it": "Non sono perfetti, ma stanno facendo del loro meglio, e un giorno capirai quanto hanno sacrificato per te."
+    },
+    {
+      "en": "With love and a little more wisdom, your forty-five-year-old self.",
+      "it": "Con affetto e un po' più di saggezza, il te stesso di quarantacinque anni."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "dear",
+      "it": "caro"
+    },
+    {
+      "en": "eighteen-year-old",
+      "it": "di diciotto anni"
+    },
+    {
+      "en": "you've got life figured out",
+      "it": "hai capito tutto della vita"
+    },
+    {
+      "en": "you probably won't listen to a word I say",
+      "it": "probabilmente non ascolterai una parola di quello che dico"
+    },
+    {
+      "en": "I'm writing anyway",
+      "it": "ti scrivo comunque"
+    },
+    {
+      "en": "I wish someone had told me",
+      "it": "vorrei che qualcuno mi avesse detto"
+    },
+    {
+      "en": "at your age",
+      "it": "alla tua età"
+    },
+    {
+      "en": "call your grandfather more often",
+      "it": "chiama il nonno più spesso"
+    },
+    {
+      "en": "right now",
+      "it": "in questo momento"
+    },
+    {
+      "en": "he'll always be around",
+      "it": "ci sarà sempre"
+    },
+    {
+      "en": "his long stories about the war",
+      "it": "le sue lunghe storie sulla guerra"
+    },
+    {
+      "en": "a little boring",
+      "it": "un po' noiose"
+    },
+    {
+      "en": "believe me",
+      "it": "credimi"
+    },
+    {
+      "en": "you'll give anything",
+      "it": "daresti qualsiasi cosa"
+    },
+    {
+      "en": "write down his answers",
+      "it": "scrivi le sue risposte"
+    },
+    {
+      "en": "stop worrying so much about",
+      "it": "smettila di preoccuparti così tanto di"
+    },
+    {
+      "en": "what other people think of you",
+      "it": "cosa pensano gli altri di te"
+    },
+    {
+      "en": "half the kids",
+      "it": "metà dei ragazzi"
+    },
+    {
+      "en": "you're trying to impress",
+      "it": "stai cercando di impressionare"
+    },
+    {
+      "en": "won't even remember your name",
+      "it": "non ricorderanno nemmeno il tuo nome"
+    },
+    {
+      "en": "in ten years",
+      "it": "tra dieci anni"
+    },
+    {
+      "en": "accept you as you are",
+      "it": "ti accettano come sei"
+    },
+    {
+      "en": "the ones worth keeping",
+      "it": "quelli che vale la pena tenersi"
+    },
+    {
+      "en": "it's okay not to know",
+      "it": "va bene non sapere"
+    },
+    {
+      "en": "what you want to do with your life",
+      "it": "cosa vuoi fare della tua vita"
+    },
+    {
+      "en": "change your major twice",
+      "it": "cambiare indirizzo di studi due volte"
+    },
+    {
+      "en": "end up in a career",
+      "it": "finire a fare un lavoro"
+    },
+    {
+      "en": "you've never even heard of",
+      "it": "di cui non hai mai nemmeno sentito parlare"
+    },
+    {
+      "en": "make some terrible decisions",
+      "it": "prendere delle decisioni terribili"
+    },
+    {
+      "en": "along the way",
+      "it": "lungo la strada"
+    },
+    {
+      "en": "learn more from them than from your successes",
+      "it": "imparare di più da quelle che dai tuoi successi"
+    },
+    {
+      "en": "be kinder to",
+      "it": "sii più gentile con"
+    },
+    {
+      "en": "Mom and Dad",
+      "it": "mamma e papà"
+    },
+    {
+      "en": "they're doing their best",
+      "it": "stanno facendo del loro meglio"
+    },
+    {
+      "en": "one day",
+      "it": "un giorno"
+    },
+    {
+      "en": "how much they sacrificed for you",
+      "it": "quanto hanno sacrificato per te"
+    },
+    {
+      "en": "with love",
+      "it": "con affetto"
+    },
+    {
+      "en": "a little more wisdom",
+      "it": "un po' più di saggezza"
+    },
+    {
+      "en": "your forty-five-year-old self",
+      "it": "il te stesso di quarantacinque anni"
+    },
+    {
+      "en": "self",
+      "it": "se stesso"
+    },
+    {
+      "en": "Michael",
+      "it": "Michael (nome)"
+    },
+    {
+      "en": "convinced",
+      "it": "convinto"
+    },
+    {
+      "en": "got",
+      "it": "ottenuto (you've got: hai)"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "figured",
+      "it": "capito (figure out: capire)"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "listen",
+      "it": "ascoltare"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "writing",
+      "it": "scrivendo"
+    },
+    {
+      "en": "anyway",
+      "it": "comunque"
+    },
+    {
+      "en": "wish",
+      "it": "vorrei"
+    },
+    {
+      "en": "told",
+      "it": "detto"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "grandfather",
+      "it": "nonno"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "right",
+      "it": "proprio (right now: in questo momento)"
+    },
+    {
+      "en": "he'll",
+      "it": "lui + futuro"
+    },
+    {
+      "en": "around",
+      "it": "nei paraggi, presente"
+    },
+    {
+      "en": "find",
+      "it": "trovi"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "stories",
+      "it": "storie"
+    },
+    {
+      "en": "war",
+      "it": "guerra"
+    },
+    {
+      "en": "boring",
+      "it": "noioso"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "hear",
+      "it": "sentire"
+    },
+    {
+      "en": "questions",
+      "it": "domande"
+    },
+    {
+      "en": "write",
+      "it": "scrivere"
+    },
+    {
+      "en": "answers",
+      "it": "risposte"
+    },
+    {
+      "en": "stop",
+      "it": "smettere"
+    },
+    {
+      "en": "worrying",
+      "it": "preoccuparsi"
+    },
+    {
+      "en": "kids",
+      "it": "ragazzi"
+    },
+    {
+      "en": "trying",
+      "it": "cercando"
+    },
+    {
+      "en": "impress",
+      "it": "impressionare, fare colpo su"
+    },
+    {
+      "en": "remember",
+      "it": "ricordare"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "accept",
+      "it": "accettano"
+    },
+    {
+      "en": "Danny",
+      "it": "Danny (nome)"
+    },
+    {
+      "en": "worth",
+      "it": "valere la pena"
+    },
+    {
+      "en": "keeping",
+      "it": "tenere"
+    },
+    {
+      "en": "want",
+      "it": "vuoi"
+    },
+    {
+      "en": "change",
+      "it": "cambiare"
+    },
+    {
+      "en": "major",
+      "it": "materia principale (all'università)"
+    },
+    {
+      "en": "twice",
+      "it": "due volte"
+    },
+    {
+      "en": "end",
+      "it": "finire (con up)"
+    },
+    {
+      "en": "career",
+      "it": "carriera, lavoro"
+    },
+    {
+      "en": "heard",
+      "it": "sentito"
+    },
+    {
+      "en": "terrible",
+      "it": "terribile"
+    },
+    {
+      "en": "decisions",
+      "it": "decisioni"
+    },
+    {
+      "en": "along",
+      "it": "lungo"
+    },
+    {
+      "en": "way",
+      "it": "strada"
+    },
+    {
+      "en": "learn",
+      "it": "imparare"
+    },
+    {
+      "en": "successes",
+      "it": "successi"
+    },
+    {
+      "en": "finally",
+      "it": "infine"
+    },
+    {
+      "en": "kinder",
+      "it": "più gentile"
+    },
+    {
+      "en": "Mom",
+      "it": "mamma"
+    },
+    {
+      "en": "Dad",
+      "it": "papà"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "doing",
+      "it": "facendo"
+    },
+    {
+      "en": "understand",
+      "it": "capire"
+    },
+    {
+      "en": "sacrificed",
+      "it": "sacrificato"
+    },
+    {
+      "en": "love",
+      "it": "amore, affetto"
+    },
+    {
+      "en": "wisdom",
+      "it": "saggezza"
+    },
+    {
+      "en": "forty-five-year-old",
+      "it": "di quarantacinque anni"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "won't",
+      "it": "non (al futuro)"
+    },
+    {
+      "en": "you'll",
+      "it": "tu + futuro"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "best",
+      "it": "il migliore, meglio"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "half",
+      "it": "mezzo, metà"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "think",
+      "it": "pensare, credere"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "ones",
+      "it": "quelli, quelle"
+    }
+  ]
+}

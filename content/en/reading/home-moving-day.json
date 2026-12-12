@@ -1,0 +1,562 @@
+{
+  "id": "en.reading.home-moving-day",
+  "level": "A2",
+  "topic": "home",
+  "title": "Moving Day",
+  "titleIt": "Il giorno del trasloco",
+  "sentences": [
+    {
+      "en": "Last Saturday, my wife and I moved into our new apartment.",
+      "it": "Sabato scorso io e mia moglie ci siamo trasferiti nel nostro nuovo appartamento."
+    },
+    {
+      "en": "We spent the whole week before putting our things into boxes.",
+      "it": "Abbiamo passato tutta la settimana prima a mettere le nostre cose negli scatoloni."
+    },
+    {
+      "en": "In the end, we had forty-three boxes, and most of them were full of books!",
+      "it": "Alla fine avevamo quarantatré scatoloni, e la maggior parte era piena di libri!"
+    },
+    {
+      "en": "We rented a truck, and two friends came to help us.",
+      "it": "Abbiamo noleggiato un furgone e sono venuti due amici ad aiutarci.",
+      "p": true
+    },
+    {
+      "en": "It started raining just when we were carrying the bed downstairs.",
+      "it": "Ha cominciato a piovere proprio mentre portavamo giù il letto."
+    },
+    {
+      "en": "Then we discovered that the sofa was too wide for the new front door.",
+      "it": "Poi abbiamo scoperto che il divano era troppo largo per la nuova porta d'ingresso."
+    },
+    {
+      "en": "We had to take the legs off and turn it on its side.",
+      "it": "Abbiamo dovuto smontare i piedini e girarlo di lato."
+    },
+    {
+      "en": "By six o'clock, everything was inside, but the apartment was a disaster.",
+      "it": "Alle sei era tutto dentro, ma l'appartamento era un disastro.",
+      "p": true
+    },
+    {
+      "en": "There were boxes everywhere, and we couldn't find anything.",
+      "it": "C'erano scatoloni dappertutto e non riuscivamo a trovare niente."
+    },
+    {
+      "en": "We were too tired to cook, so we ordered Chinese food and ate it on the floor.",
+      "it": "Eravamo troppo stanchi per cucinare, quindi abbiamo ordinato cibo cinese e l'abbiamo mangiato per terra."
+    },
+    {
+      "en": "It took us almost a month to unpack everything.",
+      "it": "Ci è voluto quasi un mese per disfare tutti gli scatoloni.",
+      "p": true
+    },
+    {
+      "en": "Now the apartment finally feels like home.",
+      "it": "Adesso l'appartamento finalmente sembra casa nostra."
+    },
+    {
+      "en": "But I never want to move again!",
+      "it": "Ma non voglio traslocare mai più!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "last Saturday",
+      "it": "sabato scorso"
+    },
+    {
+      "en": "moved into",
+      "it": "ci siamo trasferiti in"
+    },
+    {
+      "en": "the whole week before",
+      "it": "tutta la settimana prima"
+    },
+    {
+      "en": "putting our things into boxes",
+      "it": "mettere le nostre cose negli scatoloni"
+    },
+    {
+      "en": "in the end",
+      "it": "alla fine"
+    },
+    {
+      "en": "forty-three",
+      "it": "quarantatré"
+    },
+    {
+      "en": "most of them",
+      "it": "la maggior parte"
+    },
+    {
+      "en": "full of books",
+      "it": "pieni di libri"
+    },
+    {
+      "en": "rented a truck",
+      "it": "abbiamo noleggiato un furgone"
+    },
+    {
+      "en": "came to help us",
+      "it": "sono venuti ad aiutarci"
+    },
+    {
+      "en": "it started raining",
+      "it": "ha cominciato a piovere"
+    },
+    {
+      "en": "just when",
+      "it": "proprio mentre"
+    },
+    {
+      "en": "carrying the bed downstairs",
+      "it": "portavamo giù il letto"
+    },
+    {
+      "en": "too wide for",
+      "it": "troppo largo per"
+    },
+    {
+      "en": "front door",
+      "it": "porta d'ingresso"
+    },
+    {
+      "en": "had to",
+      "it": "abbiamo dovuto"
+    },
+    {
+      "en": "take the legs off",
+      "it": "smontare i piedini"
+    },
+    {
+      "en": "turn it on its side",
+      "it": "girarlo di lato"
+    },
+    {
+      "en": "by six o'clock",
+      "it": "alle sei"
+    },
+    {
+      "en": "was a disaster",
+      "it": "era un disastro"
+    },
+    {
+      "en": "couldn't find anything",
+      "it": "non riuscivamo a trovare niente"
+    },
+    {
+      "en": "too tired to cook",
+      "it": "troppo stanchi per cucinare"
+    },
+    {
+      "en": "Chinese food",
+      "it": "cibo cinese"
+    },
+    {
+      "en": "on the floor",
+      "it": "per terra"
+    },
+    {
+      "en": "it took us almost a month",
+      "it": "ci è voluto quasi un mese"
+    },
+    {
+      "en": "unpack everything",
+      "it": "disfare tutti gli scatoloni"
+    },
+    {
+      "en": "feels like home",
+      "it": "sembra casa nostra"
+    },
+    {
+      "en": "I never want to move again",
+      "it": "non voglio traslocare mai più"
+    },
+    {
+      "en": "wife",
+      "it": "moglie"
+    },
+    {
+      "en": "moved",
+      "it": "ci siamo trasferiti"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "spent",
+      "it": "passato"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "putting",
+      "it": "mettere"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "boxes",
+      "it": "scatoloni"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "rented",
+      "it": "noleggiato"
+    },
+    {
+      "en": "truck",
+      "it": "furgone, camion"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "came",
+      "it": "vennero"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "started",
+      "it": "cominciò"
+    },
+    {
+      "en": "raining",
+      "it": "piovere"
+    },
+    {
+      "en": "carrying",
+      "it": "portando"
+    },
+    {
+      "en": "bed",
+      "it": "letto"
+    },
+    {
+      "en": "downstairs",
+      "it": "giù, al piano di sotto"
+    },
+    {
+      "en": "discovered",
+      "it": "scoperto"
+    },
+    {
+      "en": "sofa",
+      "it": "divano"
+    },
+    {
+      "en": "wide",
+      "it": "largo"
+    },
+    {
+      "en": "front",
+      "it": "davanti"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "take",
+      "it": "togliere (con off)"
+    },
+    {
+      "en": "legs",
+      "it": "gambe, piedini"
+    },
+    {
+      "en": "turn",
+      "it": "girare"
+    },
+    {
+      "en": "side",
+      "it": "lato"
+    },
+    {
+      "en": "o'clock",
+      "it": "in punto (ora)"
+    },
+    {
+      "en": "inside",
+      "it": "dentro"
+    },
+    {
+      "en": "disaster",
+      "it": "disastro"
+    },
+    {
+      "en": "everywhere",
+      "it": "dappertutto"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "tired",
+      "it": "stanco"
+    },
+    {
+      "en": "cook",
+      "it": "cucinare"
+    },
+    {
+      "en": "ordered",
+      "it": "ordinato"
+    },
+    {
+      "en": "Chinese",
+      "it": "cinese"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "ate",
+      "it": "mangiato"
+    },
+    {
+      "en": "floor",
+      "it": "pavimento"
+    },
+    {
+      "en": "took",
+      "it": "ci volle"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "unpack",
+      "it": "disfare (le valigie, gli scatoloni)"
+    },
+    {
+      "en": "finally",
+      "it": "finalmente"
+    },
+    {
+      "en": "feels",
+      "it": "sembra"
+    },
+    {
+      "en": "move",
+      "it": "traslocare"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    }
+  ]
+}

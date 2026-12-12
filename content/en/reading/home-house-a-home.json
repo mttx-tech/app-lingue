@@ -1,0 +1,894 @@
+{
+  "id": "en.reading.home-house-a-home",
+  "level": "B2",
+  "topic": "home",
+  "title": "What Makes a House a Home?",
+  "titleIt": "Che cosa trasforma una casa in un focolare?",
+  "sentences": [
+    {
+      "en": "I've moved eleven times in the last fifteen years.",
+      "it": "Ho traslocato undici volte negli ultimi quindici anni."
+    },
+    {
+      "en": "I've lived in a college dorm, a shared flat in London, a studio above a bakery in Seattle, and now a small house in Austin, Texas.",
+      "it": "Ho vissuto in uno studentato, in un appartamento condiviso a Londra, in un monolocale sopra una panetteria a Seattle e ora in una casetta ad Austin, in Texas."
+    },
+    {
+      "en": "Some of those places felt like home almost immediately, while others never did, no matter how long I stayed.",
+      "it": "Alcuni di quei posti mi sono sembrati casa quasi subito, mentre altri non lo sono mai diventati, per quanto a lungo ci sia rimasto."
+    },
+    {
+      "en": "I've often wondered why.",
+      "it": "Mi sono chiesto spesso perché."
+    },
+    {
+      "en": "It certainly isn't about size or luxury.",
+      "it": "Di sicuro non è una questione di dimensioni o di lusso.",
+      "p": true
+    },
+    {
+      "en": "The apartment that felt least like home was by far the nicest: a modern place with a view of the river, which my company had rented for me.",
+      "it": "L'appartamento che mi è sembrato meno casa era di gran lunga il più bello: un alloggio moderno con vista sul fiume, che la mia azienda aveva affittato per me."
+    },
+    {
+      "en": "Everything was perfect, but nothing in it was mine.",
+      "it": "Era tutto perfetto, ma niente lì dentro era mio."
+    },
+    {
+      "en": "I felt like a guest in a hotel, careful not to leave any trace of myself.",
+      "it": "Mi sentivo un ospite in un albergo, attento a non lasciare nessuna traccia di me."
+    },
+    {
+      "en": "By contrast, the tiny studio above the bakery became home within a week.",
+      "it": "Al contrario, il minuscolo monolocale sopra la panetteria è diventato casa nel giro di una settimana.",
+      "p": true
+    },
+    {
+      "en": "Perhaps it was the smell of fresh bread every morning, or the fact that the owner, an elderly woman named Rosa, invited me for coffee on my first day.",
+      "it": "Forse era il profumo del pane fresco ogni mattina, o il fatto che la proprietaria, un'anziana signora di nome Rosa, mi avesse invitato a prendere un caffè il primo giorno."
+    },
+    {
+      "en": "I painted the walls a terrible orange color, hung my grandfather's old photos, and filled the windowsill with plants that I mostly forgot to water.",
+      "it": "Ho dipinto le pareti di un arancione orribile, ho appeso le vecchie foto di mio nonno e ho riempito il davanzale di piante che per lo più mi dimenticavo di innaffiare."
+    },
+    {
+      "en": "I've come to believe that a home isn't something you find; it's something you make.",
+      "it": "Mi sono convinto che una casa non sia qualcosa che si trova, ma qualcosa che si costruisce.",
+      "p": true
+    },
+    {
+      "en": "It's made of routines, objects that carry memories, and, above all, people: the friends who come for dinner, the neighbor who waves from across the street.",
+      "it": "È fatta di abitudini, di oggetti che portano con sé dei ricordi e, soprattutto, di persone: gli amici che vengono a cena, il vicino che ti saluta dall'altra parte della strada."
+    },
+    {
+      "en": "Wherever I end up living next, I know what I'll do first.",
+      "it": "Ovunque finirò a vivere la prossima volta, so cosa farò per prima cosa."
+    },
+    {
+      "en": "I'll hang those old photos, and I'll knock on my neighbors' doors to say hello.",
+      "it": "Appenderò quelle vecchie foto e busserò alle porte dei vicini per salutarli."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I've moved eleven times",
+      "it": "ho traslocato undici volte"
+    },
+    {
+      "en": "in the last fifteen years",
+      "it": "negli ultimi quindici anni"
+    },
+    {
+      "en": "college dorm",
+      "it": "studentato, residenza universitaria"
+    },
+    {
+      "en": "a shared flat",
+      "it": "un appartamento condiviso (flat: britannico per apartment)"
+    },
+    {
+      "en": "a studio above a bakery",
+      "it": "un monolocale sopra una panetteria"
+    },
+    {
+      "en": "felt like home",
+      "it": "mi sono sembrati casa"
+    },
+    {
+      "en": "almost immediately",
+      "it": "quasi subito"
+    },
+    {
+      "en": "others never did",
+      "it": "altri non lo sono mai diventati"
+    },
+    {
+      "en": "no matter how long I stayed",
+      "it": "per quanto a lungo ci sia rimasto"
+    },
+    {
+      "en": "I've often wondered why",
+      "it": "mi sono chiesto spesso perché"
+    },
+    {
+      "en": "it certainly isn't about",
+      "it": "di sicuro non è una questione di"
+    },
+    {
+      "en": "size or luxury",
+      "it": "dimensioni o lusso"
+    },
+    {
+      "en": "felt least like home",
+      "it": "mi è sembrato meno casa"
+    },
+    {
+      "en": "by far the nicest",
+      "it": "di gran lunga il più bello"
+    },
+    {
+      "en": "a view of the river",
+      "it": "vista sul fiume"
+    },
+    {
+      "en": "my company had rented for me",
+      "it": "la mia azienda aveva affittato per me"
+    },
+    {
+      "en": "nothing in it was mine",
+      "it": "niente lì dentro era mio"
+    },
+    {
+      "en": "a guest in a hotel",
+      "it": "un ospite in un albergo"
+    },
+    {
+      "en": "careful not to leave any trace of myself",
+      "it": "attento a non lasciare nessuna traccia di me"
+    },
+    {
+      "en": "by contrast",
+      "it": "al contrario"
+    },
+    {
+      "en": "became home within a week",
+      "it": "è diventato casa nel giro di una settimana"
+    },
+    {
+      "en": "the smell of fresh bread",
+      "it": "il profumo del pane fresco"
+    },
+    {
+      "en": "every morning",
+      "it": "ogni mattina"
+    },
+    {
+      "en": "the fact that",
+      "it": "il fatto che"
+    },
+    {
+      "en": "an elderly woman named Rosa",
+      "it": "un'anziana signora di nome Rosa"
+    },
+    {
+      "en": "invited me for coffee",
+      "it": "mi aveva invitato a prendere un caffè"
+    },
+    {
+      "en": "on my first day",
+      "it": "il primo giorno"
+    },
+    {
+      "en": "a terrible orange color",
+      "it": "un arancione orribile"
+    },
+    {
+      "en": "hung my grandfather's old photos",
+      "it": "ho appeso le vecchie foto di mio nonno"
+    },
+    {
+      "en": "filled the windowsill with plants",
+      "it": "ho riempito il davanzale di piante"
+    },
+    {
+      "en": "forgot to water",
+      "it": "mi dimenticavo di innaffiare"
+    },
+    {
+      "en": "I've come to believe",
+      "it": "mi sono convinto"
+    },
+    {
+      "en": "something you find",
+      "it": "qualcosa che si trova"
+    },
+    {
+      "en": "something you make",
+      "it": "qualcosa che si costruisce"
+    },
+    {
+      "en": "it's made of routines",
+      "it": "è fatta di abitudini"
+    },
+    {
+      "en": "objects that carry memories",
+      "it": "oggetti che portano con sé dei ricordi"
+    },
+    {
+      "en": "above all",
+      "it": "soprattutto"
+    },
+    {
+      "en": "come for dinner",
+      "it": "vengono a cena"
+    },
+    {
+      "en": "waves from across the street",
+      "it": "ti saluta dall'altra parte della strada"
+    },
+    {
+      "en": "wherever I end up living next",
+      "it": "ovunque finirò a vivere la prossima volta"
+    },
+    {
+      "en": "knock on my neighbors' doors",
+      "it": "busserò alle porte dei vicini"
+    },
+    {
+      "en": "to say hello",
+      "it": "per salutarli"
+    },
+    {
+      "en": "moved",
+      "it": "traslocato"
+    },
+    {
+      "en": "eleven",
+      "it": "undici"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "lived",
+      "it": "vissuto"
+    },
+    {
+      "en": "college",
+      "it": "università"
+    },
+    {
+      "en": "dorm",
+      "it": "studentato"
+    },
+    {
+      "en": "shared",
+      "it": "condiviso"
+    },
+    {
+      "en": "flat",
+      "it": "appartamento (britannico)"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "studio",
+      "it": "monolocale"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "bakery",
+      "it": "panetteria"
+    },
+    {
+      "en": "Seattle",
+      "it": "Seattle (città)"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "Austin",
+      "it": "Austin (città)"
+    },
+    {
+      "en": "Texas",
+      "it": "Texas (stato americano)"
+    },
+    {
+      "en": "places",
+      "it": "posti"
+    },
+    {
+      "en": "felt",
+      "it": "sembrava, mi sentivo"
+    },
+    {
+      "en": "immediately",
+      "it": "subito"
+    },
+    {
+      "en": "matter",
+      "it": "importare (no matter how: per quanto)"
+    },
+    {
+      "en": "long",
+      "it": "a lungo"
+    },
+    {
+      "en": "stayed",
+      "it": "rimasto"
+    },
+    {
+      "en": "wondered",
+      "it": "mi sono chiesto"
+    },
+    {
+      "en": "certainly",
+      "it": "di sicuro"
+    },
+    {
+      "en": "size",
+      "it": "dimensioni"
+    },
+    {
+      "en": "luxury",
+      "it": "lusso"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "least",
+      "it": "meno"
+    },
+    {
+      "en": "nicest",
+      "it": "il più bello"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "view",
+      "it": "vista"
+    },
+    {
+      "en": "river",
+      "it": "fiume"
+    },
+    {
+      "en": "company",
+      "it": "azienda"
+    },
+    {
+      "en": "rented",
+      "it": "affittato"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "mine",
+      "it": "mio"
+    },
+    {
+      "en": "guest",
+      "it": "ospite"
+    },
+    {
+      "en": "hotel",
+      "it": "albergo"
+    },
+    {
+      "en": "careful",
+      "it": "attento"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare"
+    },
+    {
+      "en": "trace",
+      "it": "traccia"
+    },
+    {
+      "en": "contrast",
+      "it": "contrasto"
+    },
+    {
+      "en": "tiny",
+      "it": "minuscolo"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "within",
+      "it": "entro, nel giro di"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "smell",
+      "it": "profumo"
+    },
+    {
+      "en": "fresh",
+      "it": "fresco"
+    },
+    {
+      "en": "bread",
+      "it": "pane"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "fact",
+      "it": "fatto"
+    },
+    {
+      "en": "owner",
+      "it": "proprietaria"
+    },
+    {
+      "en": "elderly",
+      "it": "anziano"
+    },
+    {
+      "en": "named",
+      "it": "di nome"
+    },
+    {
+      "en": "Rosa",
+      "it": "Rosa (nome)"
+    },
+    {
+      "en": "invited",
+      "it": "invitato"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "painted",
+      "it": "dipinto"
+    },
+    {
+      "en": "walls",
+      "it": "pareti"
+    },
+    {
+      "en": "terrible",
+      "it": "terribile, orribile"
+    },
+    {
+      "en": "orange",
+      "it": "arancione"
+    },
+    {
+      "en": "color",
+      "it": "colore"
+    },
+    {
+      "en": "hung",
+      "it": "appeso"
+    },
+    {
+      "en": "grandfather's",
+      "it": "di mio nonno"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "photos",
+      "it": "foto"
+    },
+    {
+      "en": "filled",
+      "it": "riempito"
+    },
+    {
+      "en": "windowsill",
+      "it": "davanzale"
+    },
+    {
+      "en": "plants",
+      "it": "piante"
+    },
+    {
+      "en": "mostly",
+      "it": "per lo più"
+    },
+    {
+      "en": "forgot",
+      "it": "dimenticavo"
+    },
+    {
+      "en": "water",
+      "it": "innaffiare"
+    },
+    {
+      "en": "come",
+      "it": "arrivato (come to believe: convincersi)"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "make",
+      "it": "costruire, fare"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "routines",
+      "it": "abitudini"
+    },
+    {
+      "en": "objects",
+      "it": "oggetti"
+    },
+    {
+      "en": "carry",
+      "it": "portano"
+    },
+    {
+      "en": "memories",
+      "it": "ricordi"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "neighbor",
+      "it": "vicino di casa"
+    },
+    {
+      "en": "waves",
+      "it": "saluta con la mano"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "wherever",
+      "it": "ovunque"
+    },
+    {
+      "en": "end",
+      "it": "finire (con up)"
+    },
+    {
+      "en": "living",
+      "it": "vivere"
+    },
+    {
+      "en": "next",
+      "it": "la prossima volta"
+    },
+    {
+      "en": "hang",
+      "it": "appendere"
+    },
+    {
+      "en": "knock",
+      "it": "bussare"
+    },
+    {
+      "en": "neighbors'",
+      "it": "dei vicini"
+    },
+    {
+      "en": "doors",
+      "it": "porte"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "hello",
+      "it": "ciao, salve"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "myself",
+      "it": "me stesso, io stesso"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "across",
+      "it": "attraverso, dall'altra parte"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "place",
+      "it": "posto, luogo"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    }
+  ]
+}

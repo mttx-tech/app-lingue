@@ -1,0 +1,835 @@
+{
+  "id": "en.reading.home-house-nobody-wanted",
+  "level": "B2",
+  "topic": "home",
+  "title": "The House Nobody Wanted",
+  "titleIt": "La casa che nessuno voleva",
+  "sentences": [
+    {
+      "en": "The house at the end of Willow Lane had been empty for six years when Sarah and her husband first saw it.",
+      "it": "La casa in fondo a Willow Lane era vuota da sei anni quando Sarah e suo marito la videro per la prima volta."
+    },
+    {
+      "en": "It was a large Victorian building with a tower, broken shutters, and a garden that had become a small jungle.",
+      "it": "Era un grande edificio vittoriano con una torretta, le persiane rotte e un giardino diventato una piccola giungla."
+    },
+    {
+      "en": "The price was suspiciously low.",
+      "it": "Il prezzo era sospettosamente basso."
+    },
+    {
+      "en": "When Sarah asked the agent why nobody had bought it, he hesitated before answering.",
+      "it": "Quando Sarah chiese all'agente perché nessuno l'avesse comprata, lui esitò prima di rispondere.",
+      "p": true
+    },
+    {
+      "en": "He explained that the previous owner, an old man called Mr. Harlow, had lived there alone for decades.",
+      "it": "Spiegò che il precedente proprietario, un anziano chiamato Harlow, ci aveva vissuto da solo per decenni."
+    },
+    {
+      "en": "He added, a little reluctantly, that some people in town believed the house was haunted.",
+      "it": "Aggiunse, un po' controvoglia, che alcune persone in città credevano che la casa fosse infestata dai fantasmi."
+    },
+    {
+      "en": "Sarah laughed and told him that she didn't believe in ghosts.",
+      "it": "Sarah rise e gli disse che lei non credeva ai fantasmi."
+    },
+    {
+      "en": "They moved in that autumn.",
+      "it": "Si trasferirono quell'autunno.",
+      "p": true
+    },
+    {
+      "en": "At first, everything seemed normal, apart from the usual noises of an old house.",
+      "it": "All'inizio tutto sembrava normale, a parte i soliti rumori di una casa vecchia."
+    },
+    {
+      "en": "Then, one night in November, Sarah woke up to the sound of piano music coming from downstairs.",
+      "it": "Poi, una notte di novembre, Sarah si svegliò al suono di un pianoforte che veniva dal piano di sotto."
+    },
+    {
+      "en": "They didn't own a piano.",
+      "it": "Loro non avevano un pianoforte."
+    },
+    {
+      "en": "The next morning, she asked their elderly neighbor whether Mr. Harlow had played any instruments.",
+      "it": "La mattina dopo chiese alla loro anziana vicina se Harlow suonasse qualche strumento.",
+      "p": true
+    },
+    {
+      "en": "The woman said that he had been a concert pianist before an accident ended his career.",
+      "it": "La donna disse che era stato un pianista da concerto prima che un incidente mettesse fine alla sua carriera."
+    },
+    {
+      "en": "She told Sarah that he used to play every night, always the same sad melody, until the day he died.",
+      "it": "Raccontò a Sarah che suonava tutte le sere, sempre la stessa melodia triste, fino al giorno in cui era morto."
+    },
+    {
+      "en": "Sarah never found a rational explanation for the music.",
+      "it": "Sarah non trovò mai una spiegazione razionale per quella musica.",
+      "p": true
+    },
+    {
+      "en": "Her husband insisted it was the wind, or perhaps the neighbors' radio.",
+      "it": "Suo marito insisteva che fosse il vento, o forse la radio dei vicini."
+    },
+    {
+      "en": "But years later, when her daughter started piano lessons, the first song she learned to play was the same sad melody.",
+      "it": "Ma anni dopo, quando sua figlia cominciò a prendere lezioni di pianoforte, la prima canzone che imparò a suonare fu proprio quella stessa melodia triste."
+    },
+    {
+      "en": "Nobody had ever taught it to her.",
+      "it": "Nessuno gliel'aveva mai insegnata."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "at the end of",
+      "it": "in fondo a"
+    },
+    {
+      "en": "Willow Lane",
+      "it": "Willow Lane (nome di strada)"
+    },
+    {
+      "en": "had been empty for six years",
+      "it": "era vuota da sei anni"
+    },
+    {
+      "en": "first saw it",
+      "it": "la videro per la prima volta"
+    },
+    {
+      "en": "a large Victorian building",
+      "it": "un grande edificio vittoriano"
+    },
+    {
+      "en": "broken shutters",
+      "it": "persiane rotte"
+    },
+    {
+      "en": "a small jungle",
+      "it": "una piccola giungla"
+    },
+    {
+      "en": "suspiciously low",
+      "it": "sospettosamente basso"
+    },
+    {
+      "en": "asked the agent why",
+      "it": "chiese all'agente perché"
+    },
+    {
+      "en": "nobody had bought it",
+      "it": "nessuno l'avesse comprata"
+    },
+    {
+      "en": "hesitated before answering",
+      "it": "esitò prima di rispondere"
+    },
+    {
+      "en": "the previous owner",
+      "it": "il precedente proprietario"
+    },
+    {
+      "en": "an old man called",
+      "it": "un anziano chiamato"
+    },
+    {
+      "en": "for decades",
+      "it": "per decenni"
+    },
+    {
+      "en": "a little reluctantly",
+      "it": "un po' controvoglia"
+    },
+    {
+      "en": "in town",
+      "it": "in città"
+    },
+    {
+      "en": "was haunted",
+      "it": "fosse infestata dai fantasmi"
+    },
+    {
+      "en": "told him that",
+      "it": "gli disse che"
+    },
+    {
+      "en": "believe in ghosts",
+      "it": "credere ai fantasmi"
+    },
+    {
+      "en": "moved in",
+      "it": "si trasferirono"
+    },
+    {
+      "en": "that autumn",
+      "it": "quell'autunno"
+    },
+    {
+      "en": "at first",
+      "it": "all'inizio"
+    },
+    {
+      "en": "apart from",
+      "it": "a parte"
+    },
+    {
+      "en": "the usual noises",
+      "it": "i soliti rumori"
+    },
+    {
+      "en": "one night in November",
+      "it": "una notte di novembre"
+    },
+    {
+      "en": "woke up to the sound of",
+      "it": "si svegliò al suono di"
+    },
+    {
+      "en": "piano music",
+      "it": "musica di pianoforte"
+    },
+    {
+      "en": "coming from downstairs",
+      "it": "che veniva dal piano di sotto"
+    },
+    {
+      "en": "the next morning",
+      "it": "la mattina dopo"
+    },
+    {
+      "en": "elderly neighbor",
+      "it": "anziana vicina"
+    },
+    {
+      "en": "played any instruments",
+      "it": "suonasse qualche strumento"
+    },
+    {
+      "en": "concert pianist",
+      "it": "pianista da concerto"
+    },
+    {
+      "en": "an accident ended his career",
+      "it": "un incidente mise fine alla sua carriera"
+    },
+    {
+      "en": "used to play every night",
+      "it": "suonava tutte le sere"
+    },
+    {
+      "en": "the same sad melody",
+      "it": "la stessa melodia triste"
+    },
+    {
+      "en": "until the day he died",
+      "it": "fino al giorno in cui era morto"
+    },
+    {
+      "en": "a rational explanation",
+      "it": "una spiegazione razionale"
+    },
+    {
+      "en": "the neighbors' radio",
+      "it": "la radio dei vicini"
+    },
+    {
+      "en": "years later",
+      "it": "anni dopo"
+    },
+    {
+      "en": "started piano lessons",
+      "it": "cominciò a prendere lezioni di pianoforte"
+    },
+    {
+      "en": "learned to play",
+      "it": "imparò a suonare"
+    },
+    {
+      "en": "nobody had ever taught it to her",
+      "it": "nessuno gliel'aveva mai insegnata"
+    },
+    {
+      "en": "end",
+      "it": "fondo, fine"
+    },
+    {
+      "en": "Willow",
+      "it": "salice (nome di strada)"
+    },
+    {
+      "en": "Lane",
+      "it": "viale, stradina"
+    },
+    {
+      "en": "empty",
+      "it": "vuoto"
+    },
+    {
+      "en": "Sarah",
+      "it": "Sarah (nome)"
+    },
+    {
+      "en": "husband",
+      "it": "marito"
+    },
+    {
+      "en": "saw",
+      "it": "videro"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "Victorian",
+      "it": "vittoriano"
+    },
+    {
+      "en": "building",
+      "it": "edificio"
+    },
+    {
+      "en": "tower",
+      "it": "torre, torretta"
+    },
+    {
+      "en": "broken",
+      "it": "rotto"
+    },
+    {
+      "en": "shutters",
+      "it": "persiane"
+    },
+    {
+      "en": "garden",
+      "it": "giardino"
+    },
+    {
+      "en": "become",
+      "it": "diventato"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "jungle",
+      "it": "giungla"
+    },
+    {
+      "en": "price",
+      "it": "prezzo"
+    },
+    {
+      "en": "suspiciously",
+      "it": "sospettosamente"
+    },
+    {
+      "en": "low",
+      "it": "basso"
+    },
+    {
+      "en": "asked",
+      "it": "chiese"
+    },
+    {
+      "en": "agent",
+      "it": "agente immobiliare"
+    },
+    {
+      "en": "bought",
+      "it": "comprato"
+    },
+    {
+      "en": "hesitated",
+      "it": "esitò"
+    },
+    {
+      "en": "answering",
+      "it": "rispondere"
+    },
+    {
+      "en": "explained",
+      "it": "spiegò"
+    },
+    {
+      "en": "previous",
+      "it": "precedente"
+    },
+    {
+      "en": "owner",
+      "it": "proprietario"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Harlow",
+      "it": "Harlow (cognome)"
+    },
+    {
+      "en": "lived",
+      "it": "vissuto"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "added",
+      "it": "aggiunse"
+    },
+    {
+      "en": "reluctantly",
+      "it": "controvoglia"
+    },
+    {
+      "en": "town",
+      "it": "città, paese"
+    },
+    {
+      "en": "believed",
+      "it": "credevano"
+    },
+    {
+      "en": "haunted",
+      "it": "infestato dai fantasmi"
+    },
+    {
+      "en": "laughed",
+      "it": "rise"
+    },
+    {
+      "en": "told",
+      "it": "disse, raccontò"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "ghosts",
+      "it": "fantasmi"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferirono"
+    },
+    {
+      "en": "autumn",
+      "it": "autunno"
+    },
+    {
+      "en": "seemed",
+      "it": "sembrava"
+    },
+    {
+      "en": "normal",
+      "it": "normale"
+    },
+    {
+      "en": "apart",
+      "it": "a parte (apart from)"
+    },
+    {
+      "en": "usual",
+      "it": "solito"
+    },
+    {
+      "en": "noises",
+      "it": "rumori"
+    },
+    {
+      "en": "November",
+      "it": "novembre"
+    },
+    {
+      "en": "woke",
+      "it": "si svegliò"
+    },
+    {
+      "en": "sound",
+      "it": "suono"
+    },
+    {
+      "en": "piano",
+      "it": "pianoforte"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "coming",
+      "it": "che veniva"
+    },
+    {
+      "en": "downstairs",
+      "it": "al piano di sotto"
+    },
+    {
+      "en": "own",
+      "it": "possedere"
+    },
+    {
+      "en": "next",
+      "it": "successivo"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "elderly",
+      "it": "anziano"
+    },
+    {
+      "en": "neighbor",
+      "it": "vicina, vicino di casa"
+    },
+    {
+      "en": "played",
+      "it": "suonava"
+    },
+    {
+      "en": "instruments",
+      "it": "strumenti"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "concert",
+      "it": "concerto"
+    },
+    {
+      "en": "pianist",
+      "it": "pianista"
+    },
+    {
+      "en": "accident",
+      "it": "incidente"
+    },
+    {
+      "en": "ended",
+      "it": "mise fine a"
+    },
+    {
+      "en": "career",
+      "it": "carriera"
+    },
+    {
+      "en": "used",
+      "it": "solevo (used to: abitudine passata)"
+    },
+    {
+      "en": "play",
+      "it": "suonare"
+    },
+    {
+      "en": "sad",
+      "it": "triste"
+    },
+    {
+      "en": "melody",
+      "it": "melodia"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "found",
+      "it": "trovò"
+    },
+    {
+      "en": "rational",
+      "it": "razionale"
+    },
+    {
+      "en": "explanation",
+      "it": "spiegazione"
+    },
+    {
+      "en": "insisted",
+      "it": "insisteva"
+    },
+    {
+      "en": "wind",
+      "it": "vento"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "neighbors'",
+      "it": "dei vicini"
+    },
+    {
+      "en": "radio",
+      "it": "radio"
+    },
+    {
+      "en": "daughter",
+      "it": "figlia"
+    },
+    {
+      "en": "started",
+      "it": "cominciò"
+    },
+    {
+      "en": "lessons",
+      "it": "lezioni"
+    },
+    {
+      "en": "song",
+      "it": "canzone"
+    },
+    {
+      "en": "learned",
+      "it": "imparò"
+    },
+    {
+      "en": "taught",
+      "it": "insegnato"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "said",
+      "it": "disse, ha detto"
+    }
+  ]
+}

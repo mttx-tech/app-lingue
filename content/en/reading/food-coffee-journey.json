@@ -1,0 +1,730 @@
+{
+  "id": "en.reading.food-coffee-journey",
+  "level": "B1",
+  "topic": "food",
+  "title": "From the Farm to Your Cup",
+  "titleIt": "Dalla piantagione alla tua tazza",
+  "sentences": [
+    {
+      "en": "Coffee is drunk by millions of people every morning, but few of them know how it is produced.",
+      "it": "Il caffè viene bevuto da milioni di persone ogni mattina, ma pochi di loro sanno come viene prodotto."
+    },
+    {
+      "en": "Most coffee is grown in countries near the equator, such as Brazil, Colombia, Vietnam, and Ethiopia.",
+      "it": "La maggior parte del caffè viene coltivata in paesi vicini all'equatore, come Brasile, Colombia, Vietnam ed Etiopia."
+    },
+    {
+      "en": "The plants need a warm climate, plenty of rain, and rich soil.",
+      "it": "Le piante hanno bisogno di un clima caldo, di molta pioggia e di un terreno fertile."
+    },
+    {
+      "en": "Coffee beans are actually the seeds of a red fruit called a coffee cherry.",
+      "it": "I chicchi di caffè sono in realtà i semi di un frutto rosso chiamato ciliegia del caffè.",
+      "p": true
+    },
+    {
+      "en": "On many farms, the cherries are still picked by hand, because they don't all ripen at the same time.",
+      "it": "In molte piantagioni le ciliegie vengono ancora raccolte a mano, perché non maturano tutte nello stesso momento."
+    },
+    {
+      "en": "After the harvest, the fruit is removed and the beans are dried in the sun for several days.",
+      "it": "Dopo il raccolto la polpa viene tolta e i chicchi vengono essiccati al sole per diversi giorni."
+    },
+    {
+      "en": "At this stage, the beans are green and have almost no smell.",
+      "it": "A questo punto i chicchi sono verdi e quasi senza profumo.",
+      "p": true
+    },
+    {
+      "en": "They are packed into large bags and shipped all over the world.",
+      "it": "Vengono messi in grandi sacchi e spediti in tutto il mondo."
+    },
+    {
+      "en": "The real magic happens when they are roasted.",
+      "it": "La vera magia avviene quando vengono tostati."
+    },
+    {
+      "en": "The heat turns them brown and creates the rich smell that we all love.",
+      "it": "Il calore li rende marroni e crea il profumo intenso che tutti amiamo."
+    },
+    {
+      "en": "Finally, the roasted beans are ground and mixed with hot water.",
+      "it": "Infine i chicchi tostati vengono macinati e mescolati con acqua calda.",
+      "p": true
+    },
+    {
+      "en": "So the next time you drink a cup of coffee, remember that it has traveled thousands of miles to reach you.",
+      "it": "Quindi, la prossima volta che bevi una tazza di caffè, ricorda che ha percorso migliaia di miglia per arrivare fino a te."
+    },
+    {
+      "en": "Many farmers, however, are paid very little for their work.",
+      "it": "Molti coltivatori però vengono pagati pochissimo per il loro lavoro."
+    },
+    {
+      "en": "That's why some people choose to buy fair trade coffee.",
+      "it": "Ecco perché alcune persone scelgono di comprare caffè del commercio equo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "is drunk by",
+      "it": "viene bevuto da"
+    },
+    {
+      "en": "millions of people",
+      "it": "milioni di persone"
+    },
+    {
+      "en": "every morning",
+      "it": "ogni mattina"
+    },
+    {
+      "en": "few of them",
+      "it": "pochi di loro"
+    },
+    {
+      "en": "how it is produced",
+      "it": "come viene prodotto"
+    },
+    {
+      "en": "most coffee",
+      "it": "la maggior parte del caffè"
+    },
+    {
+      "en": "is grown",
+      "it": "viene coltivato"
+    },
+    {
+      "en": "near the equator",
+      "it": "vicino all'equatore"
+    },
+    {
+      "en": "such as",
+      "it": "come, per esempio"
+    },
+    {
+      "en": "warm climate",
+      "it": "clima caldo"
+    },
+    {
+      "en": "plenty of rain",
+      "it": "molta pioggia"
+    },
+    {
+      "en": "rich soil",
+      "it": "terreno fertile"
+    },
+    {
+      "en": "coffee beans",
+      "it": "chicchi di caffè"
+    },
+    {
+      "en": "are actually",
+      "it": "sono in realtà"
+    },
+    {
+      "en": "coffee cherry",
+      "it": "ciliegia del caffè (il frutto)"
+    },
+    {
+      "en": "are still picked by hand",
+      "it": "vengono ancora raccolte a mano"
+    },
+    {
+      "en": "by hand",
+      "it": "a mano"
+    },
+    {
+      "en": "at the same time",
+      "it": "nello stesso momento"
+    },
+    {
+      "en": "the fruit is removed",
+      "it": "la polpa viene tolta"
+    },
+    {
+      "en": "are dried in the sun",
+      "it": "vengono essiccati al sole"
+    },
+    {
+      "en": "for several days",
+      "it": "per diversi giorni"
+    },
+    {
+      "en": "at this stage",
+      "it": "a questo punto"
+    },
+    {
+      "en": "have almost no smell",
+      "it": "sono quasi senza profumo"
+    },
+    {
+      "en": "are packed into",
+      "it": "vengono messi in"
+    },
+    {
+      "en": "all over the world",
+      "it": "in tutto il mondo"
+    },
+    {
+      "en": "the real magic happens",
+      "it": "la vera magia avviene"
+    },
+    {
+      "en": "are roasted",
+      "it": "vengono tostati"
+    },
+    {
+      "en": "turns them brown",
+      "it": "li rende marroni"
+    },
+    {
+      "en": "rich smell",
+      "it": "profumo intenso"
+    },
+    {
+      "en": "are ground",
+      "it": "vengono macinati"
+    },
+    {
+      "en": "the next time",
+      "it": "la prossima volta"
+    },
+    {
+      "en": "has traveled thousands of miles",
+      "it": "ha percorso migliaia di miglia"
+    },
+    {
+      "en": "to reach you",
+      "it": "per arrivare fino a te"
+    },
+    {
+      "en": "are paid very little",
+      "it": "vengono pagati pochissimo"
+    },
+    {
+      "en": "that's why",
+      "it": "ecco perché"
+    },
+    {
+      "en": "fair trade coffee",
+      "it": "caffè del commercio equo"
+    },
+    {
+      "en": "fair trade",
+      "it": "commercio equo e solidale"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "drunk",
+      "it": "bevuto"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "know",
+      "it": "sanno"
+    },
+    {
+      "en": "produced",
+      "it": "prodotto"
+    },
+    {
+      "en": "grown",
+      "it": "coltivato"
+    },
+    {
+      "en": "countries",
+      "it": "paesi"
+    },
+    {
+      "en": "equator",
+      "it": "equatore"
+    },
+    {
+      "en": "Brazil",
+      "it": "Brasile"
+    },
+    {
+      "en": "Colombia",
+      "it": "Colombia"
+    },
+    {
+      "en": "Vietnam",
+      "it": "Vietnam"
+    },
+    {
+      "en": "Ethiopia",
+      "it": "Etiopia"
+    },
+    {
+      "en": "plants",
+      "it": "piante"
+    },
+    {
+      "en": "need",
+      "it": "hanno bisogno di"
+    },
+    {
+      "en": "warm",
+      "it": "caldo"
+    },
+    {
+      "en": "climate",
+      "it": "clima"
+    },
+    {
+      "en": "plenty",
+      "it": "abbondanza (plenty of: molto)"
+    },
+    {
+      "en": "rain",
+      "it": "pioggia"
+    },
+    {
+      "en": "rich",
+      "it": "ricco, fertile, intenso"
+    },
+    {
+      "en": "soil",
+      "it": "terreno, suolo"
+    },
+    {
+      "en": "beans",
+      "it": "chicchi"
+    },
+    {
+      "en": "actually",
+      "it": "in realtà"
+    },
+    {
+      "en": "seeds",
+      "it": "semi"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "fruit",
+      "it": "frutto, polpa"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "cherry",
+      "it": "ciliegia"
+    },
+    {
+      "en": "farms",
+      "it": "piantagioni, fattorie"
+    },
+    {
+      "en": "cherries",
+      "it": "ciliegie"
+    },
+    {
+      "en": "picked",
+      "it": "raccolto"
+    },
+    {
+      "en": "hand",
+      "it": "mano"
+    },
+    {
+      "en": "ripen",
+      "it": "maturano"
+    },
+    {
+      "en": "harvest",
+      "it": "raccolto"
+    },
+    {
+      "en": "removed",
+      "it": "tolto"
+    },
+    {
+      "en": "dried",
+      "it": "essiccato"
+    },
+    {
+      "en": "sun",
+      "it": "sole"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "stage",
+      "it": "fase"
+    },
+    {
+      "en": "green",
+      "it": "verde"
+    },
+    {
+      "en": "smell",
+      "it": "odore, profumo"
+    },
+    {
+      "en": "packed",
+      "it": "imballato"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "bags",
+      "it": "sacchi"
+    },
+    {
+      "en": "shipped",
+      "it": "spedito"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "real",
+      "it": "vero"
+    },
+    {
+      "en": "magic",
+      "it": "magia"
+    },
+    {
+      "en": "happens",
+      "it": "avviene, succede"
+    },
+    {
+      "en": "roasted",
+      "it": "tostato"
+    },
+    {
+      "en": "heat",
+      "it": "calore"
+    },
+    {
+      "en": "turns",
+      "it": "rende, trasforma"
+    },
+    {
+      "en": "brown",
+      "it": "marrone"
+    },
+    {
+      "en": "creates",
+      "it": "crea"
+    },
+    {
+      "en": "love",
+      "it": "amiamo"
+    },
+    {
+      "en": "finally",
+      "it": "infine"
+    },
+    {
+      "en": "ground",
+      "it": "macinato"
+    },
+    {
+      "en": "mixed",
+      "it": "mescolato"
+    },
+    {
+      "en": "hot",
+      "it": "caldo"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "drink",
+      "it": "bevi"
+    },
+    {
+      "en": "cup",
+      "it": "tazza"
+    },
+    {
+      "en": "remember",
+      "it": "ricorda"
+    },
+    {
+      "en": "traveled",
+      "it": "viaggiato, percorso"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "miles",
+      "it": "miglia"
+    },
+    {
+      "en": "reach",
+      "it": "raggiungere"
+    },
+    {
+      "en": "farmers",
+      "it": "coltivatori, agricoltori"
+    },
+    {
+      "en": "paid",
+      "it": "pagato"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "choose",
+      "it": "scelgono"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "fair",
+      "it": "equo, giusto"
+    },
+    {
+      "en": "trade",
+      "it": "commercio"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    }
+  ]
+}

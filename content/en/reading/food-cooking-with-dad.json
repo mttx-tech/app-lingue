@@ -1,0 +1,474 @@
+{
+  "id": "en.reading.food-cooking-with-dad",
+  "level": "A2",
+  "topic": "food",
+  "title": "Cooking with Dad",
+  "titleIt": "Cucinare con papà",
+  "sentences": [
+    {
+      "en": "It's Sunday afternoon, and the kitchen is full of noise.",
+      "it": "È domenica pomeriggio e la cucina è piena di rumore."
+    },
+    {
+      "en": "Jack and his dad are making dinner together for the whole family.",
+      "it": "Jack e suo papà stanno preparando la cena insieme per tutta la famiglia."
+    },
+    {
+      "en": "They're cooking chicken soup, Grandpa's old recipe.",
+      "it": "Stanno cucinando la zuppa di pollo, la vecchia ricetta del nonno."
+    },
+    {
+      "en": "Dad is cutting the carrots and the celery into small pieces.",
+      "it": "Papà sta tagliando le carote e il sedano a pezzetti.",
+      "p": true
+    },
+    {
+      "en": "Jack is peeling the potatoes, slowly and carefully.",
+      "it": "Jack sta sbucciando le patate, piano e con attenzione."
+    },
+    {
+      "en": "A big pot of water is boiling on the stove.",
+      "it": "Una grande pentola d'acqua sta bollendo sul fornello."
+    },
+    {
+      "en": "The radio is playing old songs, and Dad is singing along.",
+      "it": "La radio sta trasmettendo vecchie canzoni e papà canta insieme."
+    },
+    {
+      "en": "Upstairs, Jack's sister is doing her homework.",
+      "it": "Al piano di sopra la sorella di Jack sta facendo i compiti.",
+      "p": true
+    },
+    {
+      "en": "Mom is working in the garden.",
+      "it": "La mamma sta lavorando in giardino."
+    },
+    {
+      "en": "The dog is sitting under the table and waiting for some food to fall on the floor.",
+      "it": "Il cane è seduto sotto il tavolo e aspetta che un po' di cibo cada per terra."
+    },
+    {
+      "en": "The soup needs two hours, so Jack and his dad are making bread too.",
+      "it": "La zuppa richiede due ore, quindi Jack e suo papà stanno facendo anche il pane.",
+      "p": true
+    },
+    {
+      "en": "Jack isn't a great cook yet, but he's learning fast.",
+      "it": "Jack non è ancora un grande cuoco, ma sta imparando in fretta."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Sunday afternoon",
+      "it": "domenica pomeriggio"
+    },
+    {
+      "en": "full of noise",
+      "it": "pieno di rumore"
+    },
+    {
+      "en": "are making dinner",
+      "it": "stanno preparando la cena"
+    },
+    {
+      "en": "the whole family",
+      "it": "tutta la famiglia"
+    },
+    {
+      "en": "chicken soup",
+      "it": "zuppa di pollo"
+    },
+    {
+      "en": "Grandpa's old recipe",
+      "it": "la vecchia ricetta del nonno"
+    },
+    {
+      "en": "into small pieces",
+      "it": "a pezzetti"
+    },
+    {
+      "en": "slowly and carefully",
+      "it": "piano e con attenzione"
+    },
+    {
+      "en": "a big pot of water",
+      "it": "una grande pentola d'acqua"
+    },
+    {
+      "en": "is boiling",
+      "it": "sta bollendo"
+    },
+    {
+      "en": "on the stove",
+      "it": "sul fornello"
+    },
+    {
+      "en": "singing along",
+      "it": "canta insieme (alla musica)"
+    },
+    {
+      "en": "doing her homework",
+      "it": "facendo i compiti"
+    },
+    {
+      "en": "in the garden",
+      "it": "in giardino"
+    },
+    {
+      "en": "waiting for",
+      "it": "aspettando"
+    },
+    {
+      "en": "to fall on the floor",
+      "it": "che cada per terra"
+    },
+    {
+      "en": "needs two hours",
+      "it": "richiede due ore"
+    },
+    {
+      "en": "a great cook",
+      "it": "un grande cuoco"
+    },
+    {
+      "en": "isn't a great cook yet",
+      "it": "non è ancora un grande cuoco"
+    },
+    {
+      "en": "learning fast",
+      "it": "imparando in fretta"
+    },
+    {
+      "en": "it's",
+      "it": "è"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "noise",
+      "it": "rumore"
+    },
+    {
+      "en": "Jack",
+      "it": "Jack (nome)"
+    },
+    {
+      "en": "dad",
+      "it": "papà"
+    },
+    {
+      "en": "making",
+      "it": "preparando, facendo"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    },
+    {
+      "en": "whole",
+      "it": "intero, tutto"
+    },
+    {
+      "en": "they're",
+      "it": "loro stanno"
+    },
+    {
+      "en": "cooking",
+      "it": "cucinando"
+    },
+    {
+      "en": "chicken",
+      "it": "pollo"
+    },
+    {
+      "en": "soup",
+      "it": "zuppa, minestra"
+    },
+    {
+      "en": "Grandpa's",
+      "it": "del nonno"
+    },
+    {
+      "en": "recipe",
+      "it": "ricetta"
+    },
+    {
+      "en": "cutting",
+      "it": "tagliando"
+    },
+    {
+      "en": "carrots",
+      "it": "carote"
+    },
+    {
+      "en": "celery",
+      "it": "sedano"
+    },
+    {
+      "en": "pieces",
+      "it": "pezzi"
+    },
+    {
+      "en": "peeling",
+      "it": "sbucciando"
+    },
+    {
+      "en": "potatoes",
+      "it": "patate"
+    },
+    {
+      "en": "slowly",
+      "it": "piano, lentamente"
+    },
+    {
+      "en": "carefully",
+      "it": "con attenzione"
+    },
+    {
+      "en": "pot",
+      "it": "pentola"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "boiling",
+      "it": "bollendo"
+    },
+    {
+      "en": "stove",
+      "it": "fornello, cucina (elettrodomestico)"
+    },
+    {
+      "en": "radio",
+      "it": "radio"
+    },
+    {
+      "en": "playing",
+      "it": "trasmettendo, suonando"
+    },
+    {
+      "en": "songs",
+      "it": "canzoni"
+    },
+    {
+      "en": "singing",
+      "it": "cantando"
+    },
+    {
+      "en": "upstairs",
+      "it": "al piano di sopra"
+    },
+    {
+      "en": "Jack's",
+      "it": "di Jack"
+    },
+    {
+      "en": "doing",
+      "it": "facendo"
+    },
+    {
+      "en": "homework",
+      "it": "compiti"
+    },
+    {
+      "en": "Mom",
+      "it": "mamma"
+    },
+    {
+      "en": "working",
+      "it": "lavorando"
+    },
+    {
+      "en": "garden",
+      "it": "giardino"
+    },
+    {
+      "en": "dog",
+      "it": "cane"
+    },
+    {
+      "en": "sitting",
+      "it": "seduto"
+    },
+    {
+      "en": "table",
+      "it": "tavolo"
+    },
+    {
+      "en": "waiting",
+      "it": "aspettando"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "fall",
+      "it": "cadere"
+    },
+    {
+      "en": "floor",
+      "it": "pavimento"
+    },
+    {
+      "en": "needs",
+      "it": "ha bisogno di, richiede"
+    },
+    {
+      "en": "bread",
+      "it": "pane"
+    },
+    {
+      "en": "cook",
+      "it": "cuoco"
+    },
+    {
+      "en": "he's",
+      "it": "lui sta"
+    },
+    {
+      "en": "learning",
+      "it": "imparando"
+    },
+    {
+      "en": "fast",
+      "it": "in fretta, veloce"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "along",
+      "it": "lungo"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "great",
+      "it": "ottimo, fantastico"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    }
+  ]
+}

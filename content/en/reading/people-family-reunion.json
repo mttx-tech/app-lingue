@@ -1,0 +1,594 @@
+{
+  "id": "en.reading.people-family-reunion",
+  "level": "A2",
+  "topic": "people",
+  "title": "The Family Reunion",
+  "titleIt": "La riunione di famiglia",
+  "sentences": [
+    {
+      "en": "Every five years, my mother's family has a big reunion.",
+      "it": "Ogni cinque anni la famiglia di mia madre fa una grande riunione."
+    },
+    {
+      "en": "This summer, it was at a lake in Minnesota.",
+      "it": "Quest'estate è stata a un lago in Minnesota."
+    },
+    {
+      "en": "More than sixty people came from all over the country.",
+      "it": "Sono venute più di sessanta persone da tutto il paese."
+    },
+    {
+      "en": "We rented some cabins near the water and stayed for three days.",
+      "it": "Abbiamo affittato alcune casette di legno vicino all'acqua e siamo rimasti tre giorni.",
+      "p": true
+    },
+    {
+      "en": "On the first evening, everyone wore a name tag, because many cousins didn't know each other.",
+      "it": "La prima sera tutti portavano un cartellino con il nome, perché molti cugini non si conoscevano."
+    },
+    {
+      "en": "I met relatives from Florida, Oregon, and even Canada.",
+      "it": "Ho conosciuto parenti della Florida, dell'Oregon e perfino del Canada."
+    },
+    {
+      "en": "During the day, the kids swam in the lake and played games.",
+      "it": "Di giorno i bambini nuotavano nel lago e facevano giochi.",
+      "p": true
+    },
+    {
+      "en": "The adults cooked burgers, told stories, and looked at old photo albums.",
+      "it": "Gli adulti cucinavano hamburger, raccontavano storie e guardavano vecchi album di foto."
+    },
+    {
+      "en": "My great-aunt Martha was the oldest person there.",
+      "it": "La mia prozia Martha era la persona più anziana presente."
+    },
+    {
+      "en": "She's ninety-three, but she was dancing until midnight!",
+      "it": "Ha novantatré anni, ma ha ballato fino a mezzanotte!"
+    },
+    {
+      "en": "On the last day, we took a giant group photo.",
+      "it": "L'ultimo giorno abbiamo fatto una gigantesca foto di gruppo.",
+      "p": true
+    },
+    {
+      "en": "It took almost half an hour, because someone was always looking the wrong way.",
+      "it": "Ci è voluta quasi mezz'ora, perché c'era sempre qualcuno che guardava dalla parte sbagliata."
+    },
+    {
+      "en": "Now that photo is on my grandmother's wall.",
+      "it": "Adesso quella foto è appesa al muro di mia nonna."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "every five years",
+      "it": "ogni cinque anni"
+    },
+    {
+      "en": "my mother's family",
+      "it": "la famiglia di mia madre"
+    },
+    {
+      "en": "has a big reunion",
+      "it": "fa una grande riunione"
+    },
+    {
+      "en": "this summer",
+      "it": "quest'estate"
+    },
+    {
+      "en": "more than sixty people",
+      "it": "più di sessanta persone"
+    },
+    {
+      "en": "from all over the country",
+      "it": "da tutto il paese"
+    },
+    {
+      "en": "rented some cabins",
+      "it": "abbiamo affittato alcune casette di legno"
+    },
+    {
+      "en": "near the water",
+      "it": "vicino all'acqua"
+    },
+    {
+      "en": "stayed for three days",
+      "it": "siamo rimasti tre giorni"
+    },
+    {
+      "en": "on the first evening",
+      "it": "la prima sera"
+    },
+    {
+      "en": "wore a name tag",
+      "it": "portavano un cartellino con il nome"
+    },
+    {
+      "en": "name tag",
+      "it": "cartellino con il nome"
+    },
+    {
+      "en": "didn't know each other",
+      "it": "non si conoscevano"
+    },
+    {
+      "en": "each other",
+      "it": "l'un l'altro"
+    },
+    {
+      "en": "during the day",
+      "it": "di giorno"
+    },
+    {
+      "en": "played games",
+      "it": "facevano giochi"
+    },
+    {
+      "en": "told stories",
+      "it": "raccontavano storie"
+    },
+    {
+      "en": "old photo albums",
+      "it": "vecchi album di foto"
+    },
+    {
+      "en": "my great-aunt Martha",
+      "it": "la mia prozia Martha"
+    },
+    {
+      "en": "the oldest person",
+      "it": "la persona più anziana"
+    },
+    {
+      "en": "ninety-three",
+      "it": "novantatré"
+    },
+    {
+      "en": "was dancing until midnight",
+      "it": "ha ballato fino a mezzanotte"
+    },
+    {
+      "en": "on the last day",
+      "it": "l'ultimo giorno"
+    },
+    {
+      "en": "took a giant group photo",
+      "it": "abbiamo fatto una gigantesca foto di gruppo"
+    },
+    {
+      "en": "it took almost half an hour",
+      "it": "ci è voluta quasi mezz'ora"
+    },
+    {
+      "en": "half an hour",
+      "it": "mezz'ora"
+    },
+    {
+      "en": "looking the wrong way",
+      "it": "guardava dalla parte sbagliata"
+    },
+    {
+      "en": "on my grandmother's wall",
+      "it": "appesa al muro di mia nonna"
+    },
+    {
+      "en": "mother's",
+      "it": "di mia madre"
+    },
+    {
+      "en": "reunion",
+      "it": "riunione (di famiglia)"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "lake",
+      "it": "lago"
+    },
+    {
+      "en": "Minnesota",
+      "it": "Minnesota (stato americano)"
+    },
+    {
+      "en": "sixty",
+      "it": "sessanta"
+    },
+    {
+      "en": "came",
+      "it": "sono venute"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "rented",
+      "it": "affittato"
+    },
+    {
+      "en": "cabins",
+      "it": "casette di legno, baite"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "stayed",
+      "it": "rimasti"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "wore",
+      "it": "portavano, indossavano"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "tag",
+      "it": "cartellino, etichetta"
+    },
+    {
+      "en": "cousins",
+      "it": "cugini"
+    },
+    {
+      "en": "met",
+      "it": "ho conosciuto"
+    },
+    {
+      "en": "relatives",
+      "it": "parenti"
+    },
+    {
+      "en": "Florida",
+      "it": "Florida (stato americano)"
+    },
+    {
+      "en": "Oregon",
+      "it": "Oregon (stato americano)"
+    },
+    {
+      "en": "Canada",
+      "it": "Canada"
+    },
+    {
+      "en": "kids",
+      "it": "bambini"
+    },
+    {
+      "en": "swam",
+      "it": "nuotavano"
+    },
+    {
+      "en": "played",
+      "it": "giocavano"
+    },
+    {
+      "en": "games",
+      "it": "giochi"
+    },
+    {
+      "en": "adults",
+      "it": "adulti"
+    },
+    {
+      "en": "cooked",
+      "it": "cucinavano"
+    },
+    {
+      "en": "burgers",
+      "it": "hamburger"
+    },
+    {
+      "en": "told",
+      "it": "raccontavano"
+    },
+    {
+      "en": "stories",
+      "it": "storie"
+    },
+    {
+      "en": "looked",
+      "it": "guardavano"
+    },
+    {
+      "en": "photo",
+      "it": "foto"
+    },
+    {
+      "en": "albums",
+      "it": "album"
+    },
+    {
+      "en": "great-aunt",
+      "it": "prozia"
+    },
+    {
+      "en": "Martha",
+      "it": "Martha (nome)"
+    },
+    {
+      "en": "oldest",
+      "it": "più anziano"
+    },
+    {
+      "en": "dancing",
+      "it": "ballando"
+    },
+    {
+      "en": "midnight",
+      "it": "mezzanotte"
+    },
+    {
+      "en": "took",
+      "it": "fatto (una foto), ci volle"
+    },
+    {
+      "en": "giant",
+      "it": "gigantesco"
+    },
+    {
+      "en": "group",
+      "it": "gruppo"
+    },
+    {
+      "en": "looking",
+      "it": "guardando"
+    },
+    {
+      "en": "wrong",
+      "it": "sbagliato"
+    },
+    {
+      "en": "grandmother's",
+      "it": "di mia nonna"
+    },
+    {
+      "en": "wall",
+      "it": "muro, parete"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "half",
+      "it": "mezzo, metà"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    }
+  ]
+}

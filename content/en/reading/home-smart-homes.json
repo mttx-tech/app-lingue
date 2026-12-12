@@ -1,0 +1,790 @@
+{
+  "id": "en.reading.home-smart-homes",
+  "level": "B1",
+  "topic": "home",
+  "title": "Is Your Home Smarter Than You?",
+  "titleIt": "La tua casa è più intelligente di te?",
+  "sentences": [
+    {
+      "en": "Ten years ago, the idea of talking to your house sounded like science fiction.",
+      "it": "Dieci anni fa l'idea di parlare con la propria casa sembrava fantascienza."
+    },
+    {
+      "en": "Today, millions of people ask a small speaker to turn on the lights, play music, or tell them the weather forecast.",
+      "it": "Oggi milioni di persone chiedono a un piccolo altoparlante di accendere le luci, mettere la musica o dire le previsioni del tempo."
+    },
+    {
+      "en": "Welcome to the age of the smart home.",
+      "it": "Benvenuti nell'era della casa intelligente."
+    },
+    {
+      "en": "A smart home is a house where devices are connected to the internet and can be controlled with a phone or by voice.",
+      "it": "Una casa intelligente è una casa in cui i dispositivi sono collegati a internet e si possono comandare con il telefono o con la voce.",
+      "p": true
+    },
+    {
+      "en": "Smart thermostats learn when you're usually home and adjust the temperature automatically.",
+      "it": "I termostati intelligenti imparano quando di solito sei in casa e regolano la temperatura da soli."
+    },
+    {
+      "en": "Security cameras send a video to your phone if someone rings the doorbell while you're away.",
+      "it": "Le telecamere di sicurezza mandano un video al telefono se qualcuno suona il campanello mentre sei fuori."
+    },
+    {
+      "en": "Some fridges can even tell you when you're running out of milk.",
+      "it": "Alcuni frigoriferi possono perfino dirti quando sta per finire il latte."
+    },
+    {
+      "en": "Supporters say that these devices make life easier and can help save energy.",
+      "it": "I sostenitori dicono che questi dispositivi semplificano la vita e possono aiutare a risparmiare energia.",
+      "p": true
+    },
+    {
+      "en": "For elderly people or people with disabilities, they can be especially useful.",
+      "it": "Per gli anziani o per le persone con disabilità possono essere particolarmente utili."
+    },
+    {
+      "en": "For example, someone who can't walk easily can open the front door without getting up.",
+      "it": "Per esempio, chi non riesce a camminare bene può aprire la porta d'ingresso senza alzarsi."
+    },
+    {
+      "en": "However, not everyone is convinced.",
+      "it": "Però non tutti sono convinti.",
+      "p": true
+    },
+    {
+      "en": "Many people worry about privacy, because these devices collect a lot of information about our daily lives.",
+      "it": "Molte persone si preoccupano per la privacy, perché questi dispositivi raccolgono molte informazioni sulla nostra vita quotidiana."
+    },
+    {
+      "en": "Others point out that when the internet stops working, a smart home can suddenly become very stupid.",
+      "it": "Altri fanno notare che, quando internet smette di funzionare, una casa intelligente può diventare all'improvviso molto stupida."
+    },
+    {
+      "en": "So before you buy a talking lamp, it might be worth asking yourself whether you really need one.",
+      "it": "Quindi, prima di comprare una lampada parlante, forse vale la pena chiederti se ne hai davvero bisogno."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "ten years ago",
+      "it": "dieci anni fa"
+    },
+    {
+      "en": "talking to your house",
+      "it": "parlare con la propria casa"
+    },
+    {
+      "en": "sounded like science fiction",
+      "it": "sembrava fantascienza"
+    },
+    {
+      "en": "science fiction",
+      "it": "fantascienza"
+    },
+    {
+      "en": "millions of people",
+      "it": "milioni di persone"
+    },
+    {
+      "en": "a small speaker",
+      "it": "un piccolo altoparlante"
+    },
+    {
+      "en": "turn on the lights",
+      "it": "accendere le luci"
+    },
+    {
+      "en": "play music",
+      "it": "mettere la musica"
+    },
+    {
+      "en": "weather forecast",
+      "it": "previsioni del tempo"
+    },
+    {
+      "en": "welcome to the age of",
+      "it": "benvenuti nell'era di"
+    },
+    {
+      "en": "the smart home",
+      "it": "la casa intelligente"
+    },
+    {
+      "en": "smart home",
+      "it": "casa intelligente"
+    },
+    {
+      "en": "are connected to the internet",
+      "it": "sono collegati a internet"
+    },
+    {
+      "en": "can be controlled",
+      "it": "si possono comandare"
+    },
+    {
+      "en": "with a phone or by voice",
+      "it": "con il telefono o con la voce"
+    },
+    {
+      "en": "smart thermostats",
+      "it": "termostati intelligenti"
+    },
+    {
+      "en": "you're usually home",
+      "it": "di solito sei in casa"
+    },
+    {
+      "en": "adjust the temperature automatically",
+      "it": "regolano la temperatura da soli"
+    },
+    {
+      "en": "security cameras",
+      "it": "telecamere di sicurezza"
+    },
+    {
+      "en": "rings the doorbell",
+      "it": "suona il campanello"
+    },
+    {
+      "en": "while you're away",
+      "it": "mentre sei fuori"
+    },
+    {
+      "en": "you're running out of milk",
+      "it": "sta per finire il latte"
+    },
+    {
+      "en": "running out of",
+      "it": "stare per finire"
+    },
+    {
+      "en": "supporters say",
+      "it": "i sostenitori dicono"
+    },
+    {
+      "en": "make life easier",
+      "it": "semplificano la vita"
+    },
+    {
+      "en": "help save energy",
+      "it": "aiutare a risparmiare energia"
+    },
+    {
+      "en": "elderly people",
+      "it": "anziani"
+    },
+    {
+      "en": "people with disabilities",
+      "it": "persone con disabilità"
+    },
+    {
+      "en": "especially useful",
+      "it": "particolarmente utili"
+    },
+    {
+      "en": "for example",
+      "it": "per esempio"
+    },
+    {
+      "en": "can't walk easily",
+      "it": "non riesce a camminare bene"
+    },
+    {
+      "en": "front door",
+      "it": "porta d'ingresso"
+    },
+    {
+      "en": "without getting up",
+      "it": "senza alzarsi"
+    },
+    {
+      "en": "not everyone is convinced",
+      "it": "non tutti sono convinti"
+    },
+    {
+      "en": "worry about privacy",
+      "it": "si preoccupano per la privacy"
+    },
+    {
+      "en": "collect a lot of information",
+      "it": "raccolgono molte informazioni"
+    },
+    {
+      "en": "our daily lives",
+      "it": "la nostra vita quotidiana"
+    },
+    {
+      "en": "point out that",
+      "it": "fanno notare che"
+    },
+    {
+      "en": "stops working",
+      "it": "smette di funzionare"
+    },
+    {
+      "en": "can suddenly become very stupid",
+      "it": "può diventare all'improvviso molto stupida"
+    },
+    {
+      "en": "a talking lamp",
+      "it": "una lampada parlante"
+    },
+    {
+      "en": "it might be worth asking yourself",
+      "it": "forse vale la pena chiederti"
+    },
+    {
+      "en": "whether you really need one",
+      "it": "se ne hai davvero bisogno"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "talking",
+      "it": "parlare"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "sounded",
+      "it": "sembrava"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "fiction",
+      "it": "narrativa"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "ask",
+      "it": "chiedono"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "speaker",
+      "it": "altoparlante, cassa"
+    },
+    {
+      "en": "turn",
+      "it": "girare (turn on: accendere)"
+    },
+    {
+      "en": "lights",
+      "it": "luci"
+    },
+    {
+      "en": "play",
+      "it": "suonare, mettere"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "tell",
+      "it": "dire"
+    },
+    {
+      "en": "weather",
+      "it": "tempo (meteo)"
+    },
+    {
+      "en": "forecast",
+      "it": "previsioni"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto"
+    },
+    {
+      "en": "age",
+      "it": "era, età"
+    },
+    {
+      "en": "smart",
+      "it": "intelligente"
+    },
+    {
+      "en": "devices",
+      "it": "dispositivi"
+    },
+    {
+      "en": "connected",
+      "it": "collegato"
+    },
+    {
+      "en": "internet",
+      "it": "internet"
+    },
+    {
+      "en": "controlled",
+      "it": "comandato"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "voice",
+      "it": "voce"
+    },
+    {
+      "en": "thermostats",
+      "it": "termostati"
+    },
+    {
+      "en": "learn",
+      "it": "imparano"
+    },
+    {
+      "en": "adjust",
+      "it": "regolano"
+    },
+    {
+      "en": "temperature",
+      "it": "temperatura"
+    },
+    {
+      "en": "automatically",
+      "it": "automaticamente"
+    },
+    {
+      "en": "security",
+      "it": "sicurezza"
+    },
+    {
+      "en": "cameras",
+      "it": "telecamere"
+    },
+    {
+      "en": "send",
+      "it": "mandano"
+    },
+    {
+      "en": "video",
+      "it": "video"
+    },
+    {
+      "en": "rings",
+      "it": "suona"
+    },
+    {
+      "en": "doorbell",
+      "it": "campanello"
+    },
+    {
+      "en": "fridges",
+      "it": "frigoriferi"
+    },
+    {
+      "en": "running",
+      "it": "finendo (running out)"
+    },
+    {
+      "en": "milk",
+      "it": "latte"
+    },
+    {
+      "en": "supporters",
+      "it": "sostenitori"
+    },
+    {
+      "en": "easier",
+      "it": "più facile"
+    },
+    {
+      "en": "save",
+      "it": "risparmiare"
+    },
+    {
+      "en": "energy",
+      "it": "energia"
+    },
+    {
+      "en": "elderly",
+      "it": "anziano"
+    },
+    {
+      "en": "disabilities",
+      "it": "disabilità"
+    },
+    {
+      "en": "especially",
+      "it": "particolarmente"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "example",
+      "it": "esempio"
+    },
+    {
+      "en": "walk",
+      "it": "camminare"
+    },
+    {
+      "en": "easily",
+      "it": "facilmente"
+    },
+    {
+      "en": "front",
+      "it": "davanti"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "getting",
+      "it": "alzarsi (getting up)"
+    },
+    {
+      "en": "convinced",
+      "it": "convinto"
+    },
+    {
+      "en": "worry",
+      "it": "si preoccupano"
+    },
+    {
+      "en": "privacy",
+      "it": "privacy, riservatezza"
+    },
+    {
+      "en": "collect",
+      "it": "raccolgono"
+    },
+    {
+      "en": "information",
+      "it": "informazioni"
+    },
+    {
+      "en": "daily",
+      "it": "quotidiano"
+    },
+    {
+      "en": "lives",
+      "it": "vite"
+    },
+    {
+      "en": "point",
+      "it": "fare notare (con out)"
+    },
+    {
+      "en": "stops",
+      "it": "smette"
+    },
+    {
+      "en": "working",
+      "it": "funzionare"
+    },
+    {
+      "en": "suddenly",
+      "it": "all'improvviso"
+    },
+    {
+      "en": "stupid",
+      "it": "stupido"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "lamp",
+      "it": "lampada"
+    },
+    {
+      "en": "worth",
+      "it": "valere la pena"
+    },
+    {
+      "en": "asking",
+      "it": "chiedere"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "yourself",
+      "it": "te stesso"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "help",
+      "it": "aiutare, aiuto"
+    },
+    {
+      "en": "open",
+      "it": "aprire, aperto"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    }
+  ]
+}

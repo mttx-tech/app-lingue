@@ -1,0 +1,466 @@
+{
+  "id": "en.reading.people-birthday-invitation",
+  "level": "A1",
+  "topic": "people",
+  "title": "A Birthday Invitation",
+  "titleIt": "Un invito di compleanno",
+  "speakers": {
+    "A": "Olivia",
+    "B": "Ryan"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hi, Ryan! Are you free on Saturday?",
+      "it": "Ciao, Ryan! Sei libero sabato?",
+      "speaker": "A"
+    },
+    {
+      "en": "I think so. Why?",
+      "it": "Credo di sì. Perché?",
+      "speaker": "B"
+    },
+    {
+      "en": "It's my birthday, and I'm having a party at my house.",
+      "it": "È il mio compleanno e faccio una festa a casa mia.",
+      "speaker": "A"
+    },
+    {
+      "en": "Oh, happy birthday! How old are you?",
+      "it": "Oh, buon compleanno! Quanti anni compi?",
+      "speaker": "B"
+    },
+    {
+      "en": "Twenty-one!",
+      "it": "Ventuno!",
+      "speaker": "A"
+    },
+    {
+      "en": "Great! What time is the party?",
+      "it": "Fantastico! A che ora è la festa?",
+      "speaker": "B"
+    },
+    {
+      "en": "It starts at seven.",
+      "it": "Comincia alle sette.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "There's pizza, music, and a big cake.",
+      "it": "Ci sono pizza, musica e una grande torta.",
+      "speaker": "A"
+    },
+    {
+      "en": "Can I bring my sister? She's visiting this week.",
+      "it": "Posso portare mia sorella? È qui in visita questa settimana.",
+      "speaker": "B"
+    },
+    {
+      "en": "Of course! The more, the merrier.",
+      "it": "Certo! Più siamo, meglio è.",
+      "speaker": "A"
+    },
+    {
+      "en": "What's your address?",
+      "it": "Qual è il tuo indirizzo?",
+      "speaker": "B"
+    },
+    {
+      "en": "Twelve Oak Street, apartment three.",
+      "it": "Oak Street dodici, appartamento tre.",
+      "speaker": "A"
+    },
+    {
+      "en": "Do you want a present?",
+      "it": "Vuoi un regalo?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "No, no presents, please.",
+      "it": "No, niente regali, per favore.",
+      "speaker": "A"
+    },
+    {
+      "en": "Just come and have fun!",
+      "it": "Venite e basta, e divertitevi!",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay, see you on Saturday!",
+      "it": "Va bene, ci vediamo sabato!",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "are you free",
+      "it": "sei libero"
+    },
+    {
+      "en": "on Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "I think so",
+      "it": "credo di sì"
+    },
+    {
+      "en": "it's my birthday",
+      "it": "è il mio compleanno"
+    },
+    {
+      "en": "I'm having a party",
+      "it": "faccio una festa"
+    },
+    {
+      "en": "at my house",
+      "it": "a casa mia"
+    },
+    {
+      "en": "happy birthday",
+      "it": "buon compleanno"
+    },
+    {
+      "en": "how old are you",
+      "it": "quanti anni compi"
+    },
+    {
+      "en": "what time",
+      "it": "a che ora"
+    },
+    {
+      "en": "it starts at seven",
+      "it": "comincia alle sette"
+    },
+    {
+      "en": "a big cake",
+      "it": "una grande torta"
+    },
+    {
+      "en": "can I bring",
+      "it": "posso portare"
+    },
+    {
+      "en": "she's visiting",
+      "it": "è qui in visita"
+    },
+    {
+      "en": "this week",
+      "it": "questa settimana"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "the more, the merrier",
+      "it": "più siamo, meglio è"
+    },
+    {
+      "en": "what's your address",
+      "it": "qual è il tuo indirizzo"
+    },
+    {
+      "en": "Oak Street",
+      "it": "Oak Street (nome di strada)"
+    },
+    {
+      "en": "no presents",
+      "it": "niente regali"
+    },
+    {
+      "en": "have fun",
+      "it": "divertirsi"
+    },
+    {
+      "en": "see you on Saturday",
+      "it": "ci vediamo sabato"
+    },
+    {
+      "en": "Olivia",
+      "it": "Olivia (nome)"
+    },
+    {
+      "en": "Ryan",
+      "it": "Ryan (nome)"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "birthday",
+      "it": "compleanno"
+    },
+    {
+      "en": "having",
+      "it": "avere, fare (una festa)"
+    },
+    {
+      "en": "party",
+      "it": "festa"
+    },
+    {
+      "en": "happy",
+      "it": "felice, buon"
+    },
+    {
+      "en": "old",
+      "it": "vecchio (how old: quanti anni)"
+    },
+    {
+      "en": "twenty-one",
+      "it": "ventuno"
+    },
+    {
+      "en": "great",
+      "it": "fantastico"
+    },
+    {
+      "en": "starts",
+      "it": "comincia"
+    },
+    {
+      "en": "pizza",
+      "it": "pizza"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "cake",
+      "it": "torta"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "visiting",
+      "it": "in visita"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "merrier",
+      "it": "più allegro"
+    },
+    {
+      "en": "address",
+      "it": "indirizzo"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "Oak",
+      "it": "quercia (nome di strada)"
+    },
+    {
+      "en": "Street",
+      "it": "strada"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "present",
+      "it": "regalo"
+    },
+    {
+      "en": "presents",
+      "it": "regali"
+    },
+    {
+      "en": "fun",
+      "it": "divertimento"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "think",
+      "it": "pensare, credere"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    }
+  ]
+}

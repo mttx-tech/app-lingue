@@ -1,0 +1,468 @@
+{
+  "id": "en.reading.home-where-are-the-keys",
+  "level": "A1",
+  "topic": "home",
+  "title": "Where Are the Keys?",
+  "titleIt": "Dove sono le chiavi?",
+  "speakers": {
+    "A": "Sarah",
+    "B": "Paul"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Sarah, have you got the car keys?",
+      "it": "Sarah, hai tu le chiavi della macchina?",
+      "speaker": "B"
+    },
+    {
+      "en": "No, I don't. You have them.",
+      "it": "No. Ce le hai tu.",
+      "speaker": "A"
+    },
+    {
+      "en": "I don't! I always put them on the table by the door.",
+      "it": "No! Le metto sempre sul tavolino vicino alla porta.",
+      "speaker": "B"
+    },
+    {
+      "en": "Well, they aren't there now.",
+      "it": "Beh, adesso non ci sono.",
+      "speaker": "A"
+    },
+    {
+      "en": "Oh no, we're late for the movie!",
+      "it": "Oh no, siamo in ritardo per il film!",
+      "speaker": "B"
+    },
+    {
+      "en": "Calm down. Let's look for them together.",
+      "it": "Calmati. Cerchiamole insieme.",
+      "speaker": "A"
+    },
+    {
+      "en": "Are they in your coat?",
+      "it": "Sono nel tuo cappotto?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "No, I checked.",
+      "it": "No, ho controllato.",
+      "speaker": "B"
+    },
+    {
+      "en": "What about the kitchen?",
+      "it": "E in cucina?",
+      "speaker": "A"
+    },
+    {
+      "en": "I don't think so.",
+      "it": "Non credo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Look, here's your bag on the chair.",
+      "it": "Guarda, ecco la tua borsa sulla sedia.",
+      "speaker": "A"
+    },
+    {
+      "en": "Are they in your bag?",
+      "it": "Sono nella tua borsa?",
+      "speaker": "A"
+    },
+    {
+      "en": "Let me see... no, only my wallet and my glasses.",
+      "it": "Fammi vedere... no, solo il portafoglio e gli occhiali.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Paul, what's that on the floor, under the sofa?",
+      "it": "Paul, cos'è quella cosa sul pavimento, sotto il divano?",
+      "speaker": "A"
+    },
+    {
+      "en": "The keys! How did they get there?",
+      "it": "Le chiavi! Come ci sono finite lì?",
+      "speaker": "B"
+    },
+    {
+      "en": "The dog, probably. He loves your keys.",
+      "it": "Il cane, probabilmente. Adora le tue chiavi.",
+      "speaker": "A"
+    },
+    {
+      "en": "Bad dog! Okay, let's go.",
+      "it": "Cane cattivo! Va bene, andiamo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Wait, where's my phone?",
+      "it": "Aspetta, dov'è il mio telefono?",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "have you got",
+      "it": "hai"
+    },
+    {
+      "en": "the car keys",
+      "it": "le chiavi della macchina"
+    },
+    {
+      "en": "by the door",
+      "it": "vicino alla porta"
+    },
+    {
+      "en": "we're late for the movie",
+      "it": "siamo in ritardo per il film"
+    },
+    {
+      "en": "calm down",
+      "it": "calmati"
+    },
+    {
+      "en": "let's look for them",
+      "it": "cerchiamole"
+    },
+    {
+      "en": "look for",
+      "it": "cercare"
+    },
+    {
+      "en": "I checked",
+      "it": "ho controllato"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "I don't think so",
+      "it": "non credo"
+    },
+    {
+      "en": "on the chair",
+      "it": "sulla sedia"
+    },
+    {
+      "en": "let me see",
+      "it": "fammi vedere"
+    },
+    {
+      "en": "on the floor",
+      "it": "sul pavimento"
+    },
+    {
+      "en": "under the sofa",
+      "it": "sotto il divano"
+    },
+    {
+      "en": "how did they get there",
+      "it": "come ci sono finite lì"
+    },
+    {
+      "en": "bad dog",
+      "it": "cane cattivo"
+    },
+    {
+      "en": "let's go",
+      "it": "andiamo"
+    },
+    {
+      "en": "where's my phone",
+      "it": "dov'è il mio telefono"
+    },
+    {
+      "en": "Sarah",
+      "it": "Sarah (nome)"
+    },
+    {
+      "en": "Paul",
+      "it": "Paul (nome)"
+    },
+    {
+      "en": "got",
+      "it": "preso (have you got: hai)"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "keys",
+      "it": "chiavi"
+    },
+    {
+      "en": "put",
+      "it": "metto"
+    },
+    {
+      "en": "table",
+      "it": "tavolino, tavolo"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "late",
+      "it": "in ritardo"
+    },
+    {
+      "en": "movie",
+      "it": "film"
+    },
+    {
+      "en": "calm",
+      "it": "calmo"
+    },
+    {
+      "en": "look",
+      "it": "cercare (con for), guardare"
+    },
+    {
+      "en": "coat",
+      "it": "cappotto"
+    },
+    {
+      "en": "checked",
+      "it": "controllato"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "think",
+      "it": "credo"
+    },
+    {
+      "en": "bag",
+      "it": "borsa"
+    },
+    {
+      "en": "chair",
+      "it": "sedia"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "wallet",
+      "it": "portafoglio"
+    },
+    {
+      "en": "glasses",
+      "it": "occhiali"
+    },
+    {
+      "en": "floor",
+      "it": "pavimento"
+    },
+    {
+      "en": "sofa",
+      "it": "divano"
+    },
+    {
+      "en": "dog",
+      "it": "cane"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "loves",
+      "it": "adora"
+    },
+    {
+      "en": "wait",
+      "it": "aspetta"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "where's",
+      "it": "dov'è"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "aren't",
+      "it": "non sono"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "bad",
+      "it": "cattivo, brutto"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    }
+  ]
+}

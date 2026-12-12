@@ -1,0 +1,618 @@
+{
+  "id": "en.reading.home-calling-the-landlord",
+  "level": "A2",
+  "topic": "home",
+  "title": "Calling the Landlord",
+  "titleIt": "Chiamare il padrone di casa",
+  "speakers": {
+    "A": "Emma",
+    "B": "Mr. Patel"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hello, this is Raj Patel.",
+      "it": "Pronto, sono Raj Patel.",
+      "speaker": "B"
+    },
+    {
+      "en": "Hi, Mr. Patel. It's Emma Clark from apartment 5B.",
+      "it": "Salve, signor Patel. Sono Emma Clark dell'appartamento 5B.",
+      "speaker": "A"
+    },
+    {
+      "en": "Oh, hello, Emma. How can I help you?",
+      "it": "Ah, salve, Emma. Come posso aiutarla?",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm sorry to call so late, but the heating isn't working.",
+      "it": "Mi scusi se chiamo così tardi, ma il riscaldamento non funziona.",
+      "speaker": "A"
+    },
+    {
+      "en": "The radiators are completely cold.",
+      "it": "I termosifoni sono completamente freddi.",
+      "speaker": "A"
+    },
+    {
+      "en": "Since when?",
+      "it": "Da quando?",
+      "speaker": "B"
+    },
+    {
+      "en": "Since this afternoon, I think.",
+      "it": "Da oggi pomeriggio, credo.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "When I came home from work, the apartment was freezing.",
+      "it": "Quando sono tornata dal lavoro, l'appartamento era gelido.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'm very sorry about that.",
+      "it": "Mi dispiace molto.",
+      "speaker": "B"
+    },
+    {
+      "en": "Did you check the thermostat?",
+      "it": "Ha controllato il termostato?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, I did. It's on twenty-two degrees, but nothing is happening.",
+      "it": "Sì. È su ventidue gradi, ma non succede niente.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay. It's probably a problem with the boiler.",
+      "it": "Va bene. Probabilmente è un problema della caldaia.",
+      "speaker": "B"
+    },
+    {
+      "en": "Can someone come and fix it tonight?",
+      "it": "Può venire qualcuno ad aggiustarlo stasera?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "I'm afraid it's too late tonight.",
+      "it": "Temo che stasera sia troppo tardi.",
+      "speaker": "B"
+    },
+    {
+      "en": "But I'll call the repairman first thing tomorrow morning.",
+      "it": "Ma chiamerò il tecnico domattina come prima cosa.",
+      "speaker": "B"
+    },
+    {
+      "en": "Okay, but it's really cold here.",
+      "it": "Va bene, ma fa davvero freddo qui.",
+      "speaker": "A"
+    },
+    {
+      "en": "I have an electric heater in the basement.",
+      "it": "Ho una stufetta elettrica in cantina.",
+      "speaker": "B"
+    },
+    {
+      "en": "I can bring it up in ten minutes.",
+      "it": "Posso portargliela su fra dieci minuti.",
+      "speaker": "B"
+    },
+    {
+      "en": "That would be great. Thank you so much!",
+      "it": "Sarebbe perfetto. Grazie mille!",
+      "speaker": "A"
+    },
+    {
+      "en": "No problem. And sorry again for the trouble.",
+      "it": "Nessun problema. E mi scusi ancora per il disagio.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "this is Raj Patel",
+      "it": "sono Raj Patel"
+    },
+    {
+      "en": "it's Emma Clark",
+      "it": "sono Emma Clark"
+    },
+    {
+      "en": "from apartment 5B",
+      "it": "dell'appartamento 5B"
+    },
+    {
+      "en": "how can I help you",
+      "it": "come posso aiutarla"
+    },
+    {
+      "en": "I'm sorry to call so late",
+      "it": "mi scusi se chiamo così tardi"
+    },
+    {
+      "en": "the heating isn't working",
+      "it": "il riscaldamento non funziona"
+    },
+    {
+      "en": "completely cold",
+      "it": "completamente freddi"
+    },
+    {
+      "en": "since when",
+      "it": "da quando"
+    },
+    {
+      "en": "since this afternoon",
+      "it": "da oggi pomeriggio"
+    },
+    {
+      "en": "came home from work",
+      "it": "sono tornata dal lavoro"
+    },
+    {
+      "en": "was freezing",
+      "it": "era gelido"
+    },
+    {
+      "en": "I'm very sorry about that",
+      "it": "mi dispiace molto"
+    },
+    {
+      "en": "did you check",
+      "it": "ha controllato"
+    },
+    {
+      "en": "twenty-two degrees",
+      "it": "ventidue gradi"
+    },
+    {
+      "en": "nothing is happening",
+      "it": "non succede niente"
+    },
+    {
+      "en": "a problem with the boiler",
+      "it": "un problema della caldaia"
+    },
+    {
+      "en": "come and fix it",
+      "it": "venire ad aggiustarlo"
+    },
+    {
+      "en": "I'm afraid",
+      "it": "temo"
+    },
+    {
+      "en": "too late tonight",
+      "it": "troppo tardi stasera"
+    },
+    {
+      "en": "first thing tomorrow morning",
+      "it": "domattina come prima cosa"
+    },
+    {
+      "en": "it's really cold here",
+      "it": "fa davvero freddo qui"
+    },
+    {
+      "en": "electric heater",
+      "it": "stufetta elettrica"
+    },
+    {
+      "en": "in the basement",
+      "it": "in cantina"
+    },
+    {
+      "en": "bring it up",
+      "it": "portarglielo su"
+    },
+    {
+      "en": "in ten minutes",
+      "it": "fra dieci minuti"
+    },
+    {
+      "en": "that would be great",
+      "it": "sarebbe perfetto"
+    },
+    {
+      "en": "thank you so much",
+      "it": "grazie mille"
+    },
+    {
+      "en": "no problem",
+      "it": "nessun problema"
+    },
+    {
+      "en": "sorry again for the trouble",
+      "it": "mi scusi ancora per il disagio"
+    },
+    {
+      "en": "Emma",
+      "it": "Emma (nome)"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Patel",
+      "it": "Patel (cognome)"
+    },
+    {
+      "en": "Raj",
+      "it": "Raj (nome)"
+    },
+    {
+      "en": "Clark",
+      "it": "Clark (cognome)"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "5B",
+      "it": "5B"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "late",
+      "it": "tardi"
+    },
+    {
+      "en": "heating",
+      "it": "riscaldamento"
+    },
+    {
+      "en": "working",
+      "it": "funzionando"
+    },
+    {
+      "en": "radiators",
+      "it": "termosifoni"
+    },
+    {
+      "en": "completely",
+      "it": "completamente"
+    },
+    {
+      "en": "cold",
+      "it": "freddo"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "think",
+      "it": "credo"
+    },
+    {
+      "en": "came",
+      "it": "tornai"
+    },
+    {
+      "en": "freezing",
+      "it": "gelido"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "thermostat",
+      "it": "termostato"
+    },
+    {
+      "en": "twenty-two",
+      "it": "ventidue"
+    },
+    {
+      "en": "degrees",
+      "it": "gradi"
+    },
+    {
+      "en": "happening",
+      "it": "succedendo"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "boiler",
+      "it": "caldaia"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "fix",
+      "it": "aggiustare"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "afraid",
+      "it": "temo"
+    },
+    {
+      "en": "repairman",
+      "it": "tecnico"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "tomorrow",
+      "it": "domani"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "really",
+      "it": "davvero"
+    },
+    {
+      "en": "electric",
+      "it": "elettrico"
+    },
+    {
+      "en": "heater",
+      "it": "stufa"
+    },
+    {
+      "en": "basement",
+      "it": "cantina, seminterrato"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "great",
+      "it": "perfetto, ottimo"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "trouble",
+      "it": "disturbo, disagio"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "hello",
+      "it": "ciao, salve"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    }
+  ]
+}

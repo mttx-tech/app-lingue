@@ -1,0 +1,654 @@
+{
+  "id": "en.reading.people-grandmothers-stories",
+  "level": "B1",
+  "topic": "people",
+  "title": "My Grandmother's Stories",
+  "titleIt": "I racconti di mia nonna",
+  "sentences": [
+    {
+      "en": "My grandmother, Ruth, grew up on a farm in Kansas in the 1950s.",
+      "it": "Mia nonna Ruth è cresciuta in una fattoria del Kansas negli anni Cinquanta."
+    },
+    {
+      "en": "When I was a kid, I used to sit on her porch and listen to her stories for hours.",
+      "it": "Da bambino mi sedevo sotto il suo portico e ascoltavo i suoi racconti per ore."
+    },
+    {
+      "en": "Her childhood was very different from mine.",
+      "it": "La sua infanzia era molto diversa dalla mia."
+    },
+    {
+      "en": "Her family didn't have a television, and they only got a telephone when she was twelve.",
+      "it": "La sua famiglia non aveva la televisione e ha avuto il telefono solo quando lei aveva dodici anni.",
+      "p": true
+    },
+    {
+      "en": "She used to get up at five every morning to milk the cows before school.",
+      "it": "Si alzava alle cinque ogni mattina per mungere le mucche prima della scuola."
+    },
+    {
+      "en": "The school had only one room, and children of all ages studied together with the same teacher.",
+      "it": "La scuola aveva una sola aula e i bambini di tutte le età studiavano insieme con la stessa maestra."
+    },
+    {
+      "en": "In winter, she and her brothers used to walk two miles through the snow to get there.",
+      "it": "D'inverno lei e i suoi fratelli facevano due miglia a piedi nella neve per arrivarci."
+    },
+    {
+      "en": "There wasn't much money, but she says they were never bored.",
+      "it": "Non c'erano molti soldi, ma lei dice che non si annoiavano mai.",
+      "p": true
+    },
+    {
+      "en": "On Saturday nights, the whole community used to meet in a barn to dance and play music.",
+      "it": "Il sabato sera tutta la comunità si ritrovava in un fienile a ballare e suonare."
+    },
+    {
+      "en": "That's where she met my grandfather, who played the fiddle.",
+      "it": "È lì che ha conosciuto mio nonno, che suonava il violino."
+    },
+    {
+      "en": "My grandmother is eighty-four now and lives in a retirement home in Denver.",
+      "it": "Mia nonna ora ha ottantaquattro anni e vive in una casa di riposo a Denver.",
+      "p": true
+    },
+    {
+      "en": "Last year, I started recording her stories on my phone.",
+      "it": "L'anno scorso ho cominciato a registrare i suoi racconti sul telefono."
+    },
+    {
+      "en": "I don't want them to be forgotten when she's gone.",
+      "it": "Non voglio che vengano dimenticati quando non ci sarà più."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "grew up on a farm",
+      "it": "è cresciuta in una fattoria"
+    },
+    {
+      "en": "in the 1950s",
+      "it": "negli anni Cinquanta"
+    },
+    {
+      "en": "when I was a kid",
+      "it": "da bambino"
+    },
+    {
+      "en": "I used to sit",
+      "it": "mi sedevo (di solito)"
+    },
+    {
+      "en": "on her porch",
+      "it": "sotto il suo portico"
+    },
+    {
+      "en": "listen to her stories",
+      "it": "ascoltavo i suoi racconti"
+    },
+    {
+      "en": "for hours",
+      "it": "per ore"
+    },
+    {
+      "en": "very different from mine",
+      "it": "molto diversa dalla mia"
+    },
+    {
+      "en": "only got a telephone",
+      "it": "ha avuto il telefono solo"
+    },
+    {
+      "en": "she used to get up",
+      "it": "si alzava (di solito)"
+    },
+    {
+      "en": "at five",
+      "it": "alle cinque"
+    },
+    {
+      "en": "milk the cows",
+      "it": "mungere le mucche"
+    },
+    {
+      "en": "only one room",
+      "it": "una sola aula"
+    },
+    {
+      "en": "of all ages",
+      "it": "di tutte le età"
+    },
+    {
+      "en": "the same teacher",
+      "it": "la stessa maestra"
+    },
+    {
+      "en": "in winter",
+      "it": "d'inverno"
+    },
+    {
+      "en": "used to walk",
+      "it": "facevano a piedi (di solito)"
+    },
+    {
+      "en": "two miles",
+      "it": "due miglia"
+    },
+    {
+      "en": "through the snow",
+      "it": "nella neve"
+    },
+    {
+      "en": "to get there",
+      "it": "per arrivarci"
+    },
+    {
+      "en": "there wasn't much money",
+      "it": "non c'erano molti soldi"
+    },
+    {
+      "en": "they were never bored",
+      "it": "non si annoiavano mai"
+    },
+    {
+      "en": "on Saturday nights",
+      "it": "il sabato sera"
+    },
+    {
+      "en": "the whole community",
+      "it": "tutta la comunità"
+    },
+    {
+      "en": "used to meet",
+      "it": "si ritrovava (di solito)"
+    },
+    {
+      "en": "play music",
+      "it": "suonare"
+    },
+    {
+      "en": "that's where",
+      "it": "è lì che"
+    },
+    {
+      "en": "played the fiddle",
+      "it": "suonava il violino (popolare)"
+    },
+    {
+      "en": "eighty-four",
+      "it": "ottantaquattro"
+    },
+    {
+      "en": "retirement home",
+      "it": "casa di riposo"
+    },
+    {
+      "en": "last year",
+      "it": "l'anno scorso"
+    },
+    {
+      "en": "started recording",
+      "it": "ho cominciato a registrare"
+    },
+    {
+      "en": "on my phone",
+      "it": "sul telefono"
+    },
+    {
+      "en": "I don't want them to be forgotten",
+      "it": "non voglio che vengano dimenticati"
+    },
+    {
+      "en": "when she's gone",
+      "it": "quando non ci sarà più"
+    },
+    {
+      "en": "grandmother",
+      "it": "nonna"
+    },
+    {
+      "en": "Ruth",
+      "it": "Ruth (nome)"
+    },
+    {
+      "en": "grew",
+      "it": "crebbe (grew up: è cresciuta)"
+    },
+    {
+      "en": "farm",
+      "it": "fattoria"
+    },
+    {
+      "en": "Kansas",
+      "it": "Kansas (stato americano)"
+    },
+    {
+      "en": "1950s",
+      "it": "anni Cinquanta"
+    },
+    {
+      "en": "kid",
+      "it": "bambino"
+    },
+    {
+      "en": "used",
+      "it": "solevo (used to: abitudine passata)"
+    },
+    {
+      "en": "sit",
+      "it": "sedersi"
+    },
+    {
+      "en": "porch",
+      "it": "portico, veranda"
+    },
+    {
+      "en": "listen",
+      "it": "ascoltare"
+    },
+    {
+      "en": "stories",
+      "it": "racconti, storie"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "childhood",
+      "it": "infanzia"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "mine",
+      "it": "la mia"
+    },
+    {
+      "en": "television",
+      "it": "televisione"
+    },
+    {
+      "en": "got",
+      "it": "ebbe, ottenne"
+    },
+    {
+      "en": "telephone",
+      "it": "telefono"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "get",
+      "it": "alzarsi (con up)"
+    },
+    {
+      "en": "milk",
+      "it": "mungere"
+    },
+    {
+      "en": "cows",
+      "it": "mucche"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "room",
+      "it": "aula, stanza"
+    },
+    {
+      "en": "children",
+      "it": "bambini"
+    },
+    {
+      "en": "ages",
+      "it": "età"
+    },
+    {
+      "en": "studied",
+      "it": "studiavano"
+    },
+    {
+      "en": "teacher",
+      "it": "maestra, insegnante"
+    },
+    {
+      "en": "winter",
+      "it": "inverno"
+    },
+    {
+      "en": "brothers",
+      "it": "fratelli"
+    },
+    {
+      "en": "walk",
+      "it": "camminare"
+    },
+    {
+      "en": "miles",
+      "it": "miglia"
+    },
+    {
+      "en": "snow",
+      "it": "neve"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "bored",
+      "it": "annoiato"
+    },
+    {
+      "en": "nights",
+      "it": "sere"
+    },
+    {
+      "en": "whole",
+      "it": "intero, tutto"
+    },
+    {
+      "en": "community",
+      "it": "comunità"
+    },
+    {
+      "en": "meet",
+      "it": "ritrovarsi"
+    },
+    {
+      "en": "barn",
+      "it": "fienile"
+    },
+    {
+      "en": "dance",
+      "it": "ballare"
+    },
+    {
+      "en": "play",
+      "it": "suonare"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "met",
+      "it": "conobbe"
+    },
+    {
+      "en": "grandfather",
+      "it": "nonno"
+    },
+    {
+      "en": "played",
+      "it": "suonava"
+    },
+    {
+      "en": "fiddle",
+      "it": "violino (nella musica popolare)"
+    },
+    {
+      "en": "lives",
+      "it": "vive"
+    },
+    {
+      "en": "retirement",
+      "it": "pensione"
+    },
+    {
+      "en": "Denver",
+      "it": "Denver (città)"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "started",
+      "it": "cominciato"
+    },
+    {
+      "en": "recording",
+      "it": "registrare"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "want",
+      "it": "voglio"
+    },
+    {
+      "en": "forgotten",
+      "it": "dimenticato"
+    },
+    {
+      "en": "gone",
+      "it": "andato via (she's gone: non ci sarà più)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "wasn't",
+      "it": "non era"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    }
+  ]
+}

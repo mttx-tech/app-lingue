@@ -1,0 +1,762 @@
+{
+  "id": "en.reading.people-online-friendships",
+  "level": "B1",
+  "topic": "people",
+  "title": "Can You Make Real Friends Online?",
+  "titleIt": "Si possono fare veri amici online?",
+  "sentences": [
+    {
+      "en": "Ten years ago, I joined an online forum for people who loved science fiction books.",
+      "it": "Dieci anni fa mi sono iscritto a un forum online per appassionati di libri di fantascienza."
+    },
+    {
+      "en": "I didn't expect to make friends there.",
+      "it": "Non mi aspettavo di farmi degli amici lì."
+    },
+    {
+      "en": "I just wanted to talk about my favorite authors.",
+      "it": "Volevo solo parlare dei miei autori preferiti."
+    },
+    {
+      "en": "However, after a few months, I started chatting regularly with a small group of members.",
+      "it": "Però dopo qualche mese ho cominciato a chattare regolarmente con un piccolo gruppo di iscritti.",
+      "p": true
+    },
+    {
+      "en": "One of them was Marco, a software engineer from Milan, and another was Kim, a teacher from Toronto.",
+      "it": "Uno di loro era Marco, un ingegnere informatico di Milano, e un'altra era Kim, un'insegnante di Toronto."
+    },
+    {
+      "en": "We discussed books at first, but soon we were talking about our jobs, our families, and our problems.",
+      "it": "All'inizio parlavamo di libri, ma presto abbiamo cominciato a parlare dei nostri lavori, delle nostre famiglie e dei nostri problemi."
+    },
+    {
+      "en": "Some people say that online friendships aren't real because you've never met the person face to face.",
+      "it": "Alcuni dicono che le amicizie online non sono vere perché non hai mai incontrato la persona di persona.",
+      "p": true
+    },
+    {
+      "en": "I disagree.",
+      "it": "Io non sono d'accordo."
+    },
+    {
+      "en": "When my father died, Kim called me every day for a week, even though we lived in different countries.",
+      "it": "Quando è morto mio padre, Kim mi ha chiamato ogni giorno per una settimana, anche se vivevamo in paesi diversi."
+    },
+    {
+      "en": "Marco helped me find my current job by recommending me to his company.",
+      "it": "Marco mi ha aiutato a trovare il mio lavoro attuale raccomandandomi alla sua azienda."
+    },
+    {
+      "en": "Of course, you need to be careful on the internet.",
+      "it": "Naturalmente su internet bisogna stare attenti.",
+      "p": true
+    },
+    {
+      "en": "Not everyone is who they say they are, and you should never share personal information too quickly.",
+      "it": "Non tutti sono chi dicono di essere e non dovresti mai condividere informazioni personali troppo in fretta."
+    },
+    {
+      "en": "But last summer, the three of us finally met in person in New York.",
+      "it": "Ma l'estate scorsa noi tre ci siamo finalmente incontrati di persona a New York."
+    },
+    {
+      "en": "It felt as if we had known each other all our lives.",
+      "it": "Sembrava che ci conoscessimo da sempre."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "ten years ago",
+      "it": "dieci anni fa"
+    },
+    {
+      "en": "joined an online forum",
+      "it": "mi sono iscritto a un forum online"
+    },
+    {
+      "en": "science fiction books",
+      "it": "libri di fantascienza"
+    },
+    {
+      "en": "science fiction",
+      "it": "fantascienza"
+    },
+    {
+      "en": "didn't expect to",
+      "it": "non mi aspettavo di"
+    },
+    {
+      "en": "make friends",
+      "it": "farsi degli amici"
+    },
+    {
+      "en": "my favorite authors",
+      "it": "i miei autori preferiti"
+    },
+    {
+      "en": "after a few months",
+      "it": "dopo qualche mese"
+    },
+    {
+      "en": "started chatting regularly",
+      "it": "ho cominciato a chattare regolarmente"
+    },
+    {
+      "en": "a small group of members",
+      "it": "un piccolo gruppo di iscritti"
+    },
+    {
+      "en": "one of them",
+      "it": "uno di loro"
+    },
+    {
+      "en": "software engineer",
+      "it": "ingegnere informatico"
+    },
+    {
+      "en": "at first",
+      "it": "all'inizio"
+    },
+    {
+      "en": "online friendships",
+      "it": "amicizie online"
+    },
+    {
+      "en": "you've never met",
+      "it": "non hai mai incontrato"
+    },
+    {
+      "en": "face to face",
+      "it": "di persona, faccia a faccia"
+    },
+    {
+      "en": "I disagree",
+      "it": "non sono d'accordo"
+    },
+    {
+      "en": "my father died",
+      "it": "è morto mio padre"
+    },
+    {
+      "en": "for a week",
+      "it": "per una settimana"
+    },
+    {
+      "en": "even though",
+      "it": "anche se"
+    },
+    {
+      "en": "in different countries",
+      "it": "in paesi diversi"
+    },
+    {
+      "en": "my current job",
+      "it": "il mio lavoro attuale"
+    },
+    {
+      "en": "by recommending me to",
+      "it": "raccomandandomi a"
+    },
+    {
+      "en": "of course",
+      "it": "naturalmente"
+    },
+    {
+      "en": "you need to be careful",
+      "it": "bisogna stare attenti"
+    },
+    {
+      "en": "on the internet",
+      "it": "su internet"
+    },
+    {
+      "en": "not everyone is who they say they are",
+      "it": "non tutti sono chi dicono di essere"
+    },
+    {
+      "en": "share personal information",
+      "it": "condividere informazioni personali"
+    },
+    {
+      "en": "too quickly",
+      "it": "troppo in fretta"
+    },
+    {
+      "en": "last summer",
+      "it": "l'estate scorsa"
+    },
+    {
+      "en": "the three of us",
+      "it": "noi tre"
+    },
+    {
+      "en": "met in person",
+      "it": "ci siamo incontrati di persona"
+    },
+    {
+      "en": "in person",
+      "it": "di persona"
+    },
+    {
+      "en": "New York",
+      "it": "New York (città)"
+    },
+    {
+      "en": "it felt as if",
+      "it": "sembrava che"
+    },
+    {
+      "en": "we had known each other all our lives",
+      "it": "ci conoscessimo da sempre"
+    },
+    {
+      "en": "joined",
+      "it": "iscritto"
+    },
+    {
+      "en": "online",
+      "it": "online, su internet"
+    },
+    {
+      "en": "forum",
+      "it": "forum"
+    },
+    {
+      "en": "loved",
+      "it": "amavano"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "fiction",
+      "it": "narrativa (science fiction: fantascienza)"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "expect",
+      "it": "aspettarsi"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "wanted",
+      "it": "volevo"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "authors",
+      "it": "autori"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "started",
+      "it": "cominciato"
+    },
+    {
+      "en": "chatting",
+      "it": "chattare"
+    },
+    {
+      "en": "regularly",
+      "it": "regolarmente"
+    },
+    {
+      "en": "group",
+      "it": "gruppo"
+    },
+    {
+      "en": "members",
+      "it": "iscritti, membri"
+    },
+    {
+      "en": "Marco",
+      "it": "Marco (nome)"
+    },
+    {
+      "en": "software",
+      "it": "software"
+    },
+    {
+      "en": "engineer",
+      "it": "ingegnere"
+    },
+    {
+      "en": "Milan",
+      "it": "Milano"
+    },
+    {
+      "en": "Kim",
+      "it": "Kim (nome)"
+    },
+    {
+      "en": "teacher",
+      "it": "insegnante"
+    },
+    {
+      "en": "Toronto",
+      "it": "Toronto (città)"
+    },
+    {
+      "en": "discussed",
+      "it": "discutevamo"
+    },
+    {
+      "en": "soon",
+      "it": "presto"
+    },
+    {
+      "en": "talking",
+      "it": "parlare"
+    },
+    {
+      "en": "jobs",
+      "it": "lavori"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "problems",
+      "it": "problemi"
+    },
+    {
+      "en": "friendships",
+      "it": "amicizie"
+    },
+    {
+      "en": "real",
+      "it": "vero"
+    },
+    {
+      "en": "met",
+      "it": "incontrato"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "face",
+      "it": "faccia"
+    },
+    {
+      "en": "disagree",
+      "it": "non sono d'accordo"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "died",
+      "it": "è morto"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "lived",
+      "it": "vivevamo"
+    },
+    {
+      "en": "countries",
+      "it": "paesi"
+    },
+    {
+      "en": "helped",
+      "it": "aiutato"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "current",
+      "it": "attuale"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "recommending",
+      "it": "raccomandare"
+    },
+    {
+      "en": "company",
+      "it": "azienda"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: naturalmente)"
+    },
+    {
+      "en": "careful",
+      "it": "attento"
+    },
+    {
+      "en": "internet",
+      "it": "internet"
+    },
+    {
+      "en": "share",
+      "it": "condividere"
+    },
+    {
+      "en": "personal",
+      "it": "personale"
+    },
+    {
+      "en": "information",
+      "it": "informazioni"
+    },
+    {
+      "en": "quickly",
+      "it": "in fretta"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "finally",
+      "it": "finalmente"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "felt",
+      "it": "sembrava"
+    },
+    {
+      "en": "known",
+      "it": "conosciuto"
+    },
+    {
+      "en": "lives",
+      "it": "vite"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "aren't",
+      "it": "non sono"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    }
+  ]
+}

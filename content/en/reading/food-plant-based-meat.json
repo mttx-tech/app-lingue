@@ -1,0 +1,930 @@
+{
+  "id": "en.reading.food-plant-based-meat",
+  "level": "B2",
+  "topic": "food",
+  "title": "The Rise of Plant-Based Meat",
+  "titleIt": "Il successo della carne vegetale",
+  "sentences": [
+    {
+      "en": "Ten years ago, a vegetarian burger was usually a dry, gray patty that nobody would have mistaken for real beef.",
+      "it": "Dieci anni fa un hamburger vegetariano era di solito un disco secco e grigiastro che nessuno avrebbe scambiato per vera carne di manzo."
+    },
+    {
+      "en": "Today, supermarkets in the United States sell plant-based burgers that look, cook, and even \"bleed\" like the real thing.",
+      "it": "Oggi i supermercati degli Stati Uniti vendono hamburger vegetali che sembrano veri, si cuociono come quelli veri e perfino «sanguinano» come quelli veri."
+    },
+    {
+      "en": "They are made mainly from pea or soy protein, coconut oil, and a long list of other ingredients.",
+      "it": "Sono fatti soprattutto di proteine di pisello o di soia, olio di cocco e una lunga lista di altri ingredienti."
+    },
+    {
+      "en": "Some brands even use a molecule called heme, which gives the meat its red color and metallic taste.",
+      "it": "Alcune marche usano perfino una molecola chiamata eme, che dà alla carne il suo colore rosso e il suo sapore metallico."
+    },
+    {
+      "en": "Supporters argue that these products could help reduce the environmental impact of farming.",
+      "it": "I sostenitori affermano che questi prodotti potrebbero aiutare a ridurre l'impatto ambientale dell'allevamento.",
+      "p": true
+    },
+    {
+      "en": "Raising cattle requires enormous amounts of land and water, and it produces a significant share of greenhouse gas emissions.",
+      "it": "Allevare bovini richiede enormi quantità di terreno e d'acqua e produce una parte significativa delle emissioni di gas serra."
+    },
+    {
+      "en": "If even a small percentage of meat eaters switched to plant-based alternatives, the benefits could be considerable.",
+      "it": "Se anche una piccola percentuale di chi mangia carne passasse alle alternative vegetali, i benefici potrebbero essere notevoli."
+    },
+    {
+      "en": "Critics, on the other hand, point out that many of these burgers are highly processed foods.",
+      "it": "I critici, d'altra parte, fanno notare che molti di questi hamburger sono cibi altamente lavorati.",
+      "p": true
+    },
+    {
+      "en": "They often contain as much salt and saturated fat as a beef burger, so they are not necessarily healthier.",
+      "it": "Spesso contengono tanto sale e tanti grassi saturi quanto un hamburger di manzo, quindi non sono per forza più sani."
+    },
+    {
+      "en": "Others simply say that a burger made in a factory will never replace a steak from a local farm.",
+      "it": "Altri dicono semplicemente che un hamburger fatto in fabbrica non sostituirà mai una bistecca di un allevamento locale."
+    },
+    {
+      "en": "After a few years of rapid growth, sales have recently slowed down.",
+      "it": "Dopo qualche anno di crescita rapida, di recente le vendite sono rallentate.",
+      "p": true
+    },
+    {
+      "en": "Many customers tried the products out of curiosity but didn't buy them again, often because of the high price.",
+      "it": "Molti clienti hanno provato i prodotti per curiosità ma non li hanno ricomprati, spesso a causa del prezzo alto."
+    },
+    {
+      "en": "Nevertheless, most experts agree that plant-based meat is here to stay.",
+      "it": "Ciononostante, la maggior parte degli esperti concorda che la carne vegetale sia qui per restare."
+    },
+    {
+      "en": "The real question is whether it will remain a niche product or become a normal part of the American diet.",
+      "it": "La vera domanda è se resterà un prodotto di nicchia o diventerà una parte normale della dieta americana."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "ten years ago",
+      "it": "dieci anni fa"
+    },
+    {
+      "en": "vegetarian burger",
+      "it": "hamburger vegetariano"
+    },
+    {
+      "en": "gray patty",
+      "it": "disco grigiastro (di carne macinata)"
+    },
+    {
+      "en": "nobody would have mistaken for",
+      "it": "nessuno avrebbe scambiato per"
+    },
+    {
+      "en": "real beef",
+      "it": "vera carne di manzo"
+    },
+    {
+      "en": "the United States",
+      "it": "gli Stati Uniti"
+    },
+    {
+      "en": "plant-based burgers",
+      "it": "hamburger vegetali"
+    },
+    {
+      "en": "the real thing",
+      "it": "la cosa vera, l'originale"
+    },
+    {
+      "en": "are made mainly from",
+      "it": "sono fatti soprattutto di"
+    },
+    {
+      "en": "pea or soy protein",
+      "it": "proteine di pisello o di soia"
+    },
+    {
+      "en": "coconut oil",
+      "it": "olio di cocco"
+    },
+    {
+      "en": "a long list of",
+      "it": "una lunga lista di"
+    },
+    {
+      "en": "called heme",
+      "it": "chiamata eme"
+    },
+    {
+      "en": "gives the meat its red color",
+      "it": "dà alla carne il suo colore rosso"
+    },
+    {
+      "en": "metallic taste",
+      "it": "sapore metallico"
+    },
+    {
+      "en": "supporters argue that",
+      "it": "i sostenitori affermano che"
+    },
+    {
+      "en": "could help reduce",
+      "it": "potrebbero aiutare a ridurre"
+    },
+    {
+      "en": "environmental impact",
+      "it": "impatto ambientale"
+    },
+    {
+      "en": "raising cattle",
+      "it": "allevare bovini"
+    },
+    {
+      "en": "enormous amounts of",
+      "it": "enormi quantità di"
+    },
+    {
+      "en": "a significant share of",
+      "it": "una parte significativa di"
+    },
+    {
+      "en": "greenhouse gas emissions",
+      "it": "emissioni di gas serra"
+    },
+    {
+      "en": "a small percentage of",
+      "it": "una piccola percentuale di"
+    },
+    {
+      "en": "meat eaters",
+      "it": "chi mangia carne"
+    },
+    {
+      "en": "switched to",
+      "it": "passasse a"
+    },
+    {
+      "en": "plant-based alternatives",
+      "it": "alternative vegetali"
+    },
+    {
+      "en": "could be considerable",
+      "it": "potrebbero essere notevoli"
+    },
+    {
+      "en": "on the other hand",
+      "it": "d'altra parte"
+    },
+    {
+      "en": "point out that",
+      "it": "fanno notare che"
+    },
+    {
+      "en": "highly processed foods",
+      "it": "cibi altamente lavorati"
+    },
+    {
+      "en": "as much salt",
+      "it": "tanto sale"
+    },
+    {
+      "en": "saturated fat",
+      "it": "grassi saturi"
+    },
+    {
+      "en": "not necessarily healthier",
+      "it": "non per forza più sani"
+    },
+    {
+      "en": "made in a factory",
+      "it": "fatto in fabbrica"
+    },
+    {
+      "en": "will never replace",
+      "it": "non sostituirà mai"
+    },
+    {
+      "en": "local farm",
+      "it": "allevamento locale, fattoria locale"
+    },
+    {
+      "en": "a few years of rapid growth",
+      "it": "qualche anno di crescita rapida"
+    },
+    {
+      "en": "have recently slowed down",
+      "it": "di recente sono rallentate"
+    },
+    {
+      "en": "slowed down",
+      "it": "rallentate"
+    },
+    {
+      "en": "out of curiosity",
+      "it": "per curiosità"
+    },
+    {
+      "en": "didn't buy them again",
+      "it": "non li hanno ricomprati"
+    },
+    {
+      "en": "because of",
+      "it": "a causa di"
+    },
+    {
+      "en": "the high price",
+      "it": "il prezzo alto"
+    },
+    {
+      "en": "most experts agree",
+      "it": "la maggior parte degli esperti concorda"
+    },
+    {
+      "en": "is here to stay",
+      "it": "è qui per restare"
+    },
+    {
+      "en": "the real question",
+      "it": "la vera domanda"
+    },
+    {
+      "en": "whether it will remain",
+      "it": "se resterà"
+    },
+    {
+      "en": "niche product",
+      "it": "prodotto di nicchia"
+    },
+    {
+      "en": "a normal part of",
+      "it": "una parte normale di"
+    },
+    {
+      "en": "American diet",
+      "it": "dieta americana"
+    },
+    {
+      "en": "plant-based",
+      "it": "vegetale, a base vegetale"
+    },
+    {
+      "en": "vegetarian",
+      "it": "vegetariano"
+    },
+    {
+      "en": "burger",
+      "it": "hamburger"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "dry",
+      "it": "secco"
+    },
+    {
+      "en": "gray",
+      "it": "grigio"
+    },
+    {
+      "en": "patty",
+      "it": "disco di carne macinata, polpetta schiacciata"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "mistaken",
+      "it": "scambiato"
+    },
+    {
+      "en": "real",
+      "it": "vero"
+    },
+    {
+      "en": "beef",
+      "it": "carne di manzo"
+    },
+    {
+      "en": "supermarkets",
+      "it": "supermercati"
+    },
+    {
+      "en": "United",
+      "it": "Uniti"
+    },
+    {
+      "en": "States",
+      "it": "Stati"
+    },
+    {
+      "en": "sell",
+      "it": "vendono"
+    },
+    {
+      "en": "burgers",
+      "it": "hamburger"
+    },
+    {
+      "en": "look",
+      "it": "sembrano, hanno l'aspetto"
+    },
+    {
+      "en": "cook",
+      "it": "si cuociono"
+    },
+    {
+      "en": "bleed",
+      "it": "sanguinano"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "mainly",
+      "it": "soprattutto"
+    },
+    {
+      "en": "pea",
+      "it": "pisello"
+    },
+    {
+      "en": "soy",
+      "it": "soia"
+    },
+    {
+      "en": "protein",
+      "it": "proteine"
+    },
+    {
+      "en": "coconut",
+      "it": "cocco"
+    },
+    {
+      "en": "oil",
+      "it": "olio"
+    },
+    {
+      "en": "list",
+      "it": "lista"
+    },
+    {
+      "en": "ingredients",
+      "it": "ingredienti"
+    },
+    {
+      "en": "brands",
+      "it": "marche"
+    },
+    {
+      "en": "use",
+      "it": "usano"
+    },
+    {
+      "en": "molecule",
+      "it": "molecola"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "heme",
+      "it": "eme (molecola del sangue)"
+    },
+    {
+      "en": "gives",
+      "it": "dà"
+    },
+    {
+      "en": "meat",
+      "it": "carne"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "color",
+      "it": "colore"
+    },
+    {
+      "en": "metallic",
+      "it": "metallico"
+    },
+    {
+      "en": "taste",
+      "it": "sapore"
+    },
+    {
+      "en": "supporters",
+      "it": "sostenitori"
+    },
+    {
+      "en": "argue",
+      "it": "sostengono, affermano"
+    },
+    {
+      "en": "products",
+      "it": "prodotti"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "reduce",
+      "it": "ridurre"
+    },
+    {
+      "en": "environmental",
+      "it": "ambientale"
+    },
+    {
+      "en": "impact",
+      "it": "impatto"
+    },
+    {
+      "en": "farming",
+      "it": "allevamento, agricoltura"
+    },
+    {
+      "en": "raising",
+      "it": "allevare"
+    },
+    {
+      "en": "cattle",
+      "it": "bovini"
+    },
+    {
+      "en": "requires",
+      "it": "richiede"
+    },
+    {
+      "en": "enormous",
+      "it": "enorme"
+    },
+    {
+      "en": "amounts",
+      "it": "quantità"
+    },
+    {
+      "en": "land",
+      "it": "terreno"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "produces",
+      "it": "produce"
+    },
+    {
+      "en": "significant",
+      "it": "significativo"
+    },
+    {
+      "en": "share",
+      "it": "parte, quota"
+    },
+    {
+      "en": "greenhouse",
+      "it": "serra"
+    },
+    {
+      "en": "gas",
+      "it": "gas"
+    },
+    {
+      "en": "emissions",
+      "it": "emissioni"
+    },
+    {
+      "en": "percentage",
+      "it": "percentuale"
+    },
+    {
+      "en": "eaters",
+      "it": "mangiatori (meat eaters: chi mangia carne)"
+    },
+    {
+      "en": "switched",
+      "it": "passasse"
+    },
+    {
+      "en": "alternatives",
+      "it": "alternative"
+    },
+    {
+      "en": "benefits",
+      "it": "benefici"
+    },
+    {
+      "en": "considerable",
+      "it": "notevole"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "hand",
+      "it": "mano (on the other hand: d'altra parte)"
+    },
+    {
+      "en": "point",
+      "it": "fare notare (con out)"
+    },
+    {
+      "en": "highly",
+      "it": "altamente"
+    },
+    {
+      "en": "processed",
+      "it": "lavorato"
+    },
+    {
+      "en": "foods",
+      "it": "cibi"
+    },
+    {
+      "en": "contain",
+      "it": "contengono"
+    },
+    {
+      "en": "salt",
+      "it": "sale"
+    },
+    {
+      "en": "saturated",
+      "it": "saturo"
+    },
+    {
+      "en": "fat",
+      "it": "grassi"
+    },
+    {
+      "en": "necessarily",
+      "it": "necessariamente"
+    },
+    {
+      "en": "healthier",
+      "it": "più sano"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "say",
+      "it": "dicono"
+    },
+    {
+      "en": "factory",
+      "it": "fabbrica"
+    },
+    {
+      "en": "replace",
+      "it": "sostituire"
+    },
+    {
+      "en": "steak",
+      "it": "bistecca"
+    },
+    {
+      "en": "local",
+      "it": "locale"
+    },
+    {
+      "en": "farm",
+      "it": "allevamento, fattoria"
+    },
+    {
+      "en": "rapid",
+      "it": "rapido"
+    },
+    {
+      "en": "growth",
+      "it": "crescita"
+    },
+    {
+      "en": "sales",
+      "it": "vendite"
+    },
+    {
+      "en": "recently",
+      "it": "di recente"
+    },
+    {
+      "en": "slowed",
+      "it": "rallentato"
+    },
+    {
+      "en": "customers",
+      "it": "clienti"
+    },
+    {
+      "en": "tried",
+      "it": "hanno provato"
+    },
+    {
+      "en": "curiosity",
+      "it": "curiosità"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "high",
+      "it": "alto"
+    },
+    {
+      "en": "price",
+      "it": "prezzo"
+    },
+    {
+      "en": "nevertheless",
+      "it": "ciononostante"
+    },
+    {
+      "en": "experts",
+      "it": "esperti"
+    },
+    {
+      "en": "agree",
+      "it": "concordano"
+    },
+    {
+      "en": "stay",
+      "it": "restare"
+    },
+    {
+      "en": "question",
+      "it": "domanda"
+    },
+    {
+      "en": "whether",
+      "it": "se"
+    },
+    {
+      "en": "remain",
+      "it": "restare"
+    },
+    {
+      "en": "niche",
+      "it": "nicchia"
+    },
+    {
+      "en": "product",
+      "it": "prodotto"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "normal",
+      "it": "normale"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "diet",
+      "it": "dieta, alimentazione"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    }
+  ]
+}

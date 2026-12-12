@@ -1,0 +1,546 @@
+{
+  "id": "en.reading.people-cousins-wedding",
+  "level": "A2",
+  "topic": "people",
+  "title": "My Cousin's Wedding",
+  "titleIt": "Il matrimonio di mio cugino",
+  "sentences": [
+    {
+      "en": "Last weekend, my cousin Daniel got married to his girlfriend, Sarah.",
+      "it": "Lo scorso fine settimana mio cugino Daniel si è sposato con la sua ragazza, Sarah."
+    },
+    {
+      "en": "The wedding was in a beautiful old barn in the countryside.",
+      "it": "Il matrimonio si è svolto in un bellissimo vecchio fienile in campagna."
+    },
+    {
+      "en": "There were white flowers and small lights everywhere.",
+      "it": "C'erano fiori bianchi e piccole luci dappertutto."
+    },
+    {
+      "en": "The ceremony started at four o'clock.",
+      "it": "La cerimonia è cominciata alle quattro.",
+      "p": true
+    },
+    {
+      "en": "Sarah wore a long white dress, and Daniel looked very nervous.",
+      "it": "Sarah indossava un lungo abito bianco e Daniel sembrava molto nervoso."
+    },
+    {
+      "en": "When they said \"I do,\" Daniel's mom started crying.",
+      "it": "Quando si sono detti «sì», la mamma di Daniel si è messa a piangere."
+    },
+    {
+      "en": "Even my uncle, who never cries, had tears in his eyes.",
+      "it": "Perfino mio zio, che non piange mai, aveva le lacrime agli occhi."
+    },
+    {
+      "en": "After the ceremony, we had dinner at long wooden tables.",
+      "it": "Dopo la cerimonia abbiamo cenato a lunghi tavoli di legno.",
+      "p": true
+    },
+    {
+      "en": "Daniel's best friend gave a funny speech about their college years.",
+      "it": "Il migliore amico di Daniel ha fatto un discorso divertente sui loro anni all'università."
+    },
+    {
+      "en": "Then the band started playing, and everyone danced.",
+      "it": "Poi il gruppo ha cominciato a suonare e tutti hanno ballato."
+    },
+    {
+      "en": "My grandparents danced better than the young people!",
+      "it": "I miei nonni ballavano meglio dei giovani!"
+    },
+    {
+      "en": "At the end of the night, Daniel and Sarah left in an old car with \"Just Married\" written on the back.",
+      "it": "Alla fine della serata Daniel e Sarah sono partiti con una vecchia macchina con la scritta «Appena sposati» sul retro.",
+      "p": true
+    },
+    {
+      "en": "They're going to spend their honeymoon in Hawaii.",
+      "it": "Passeranno la luna di miele alle Hawaii."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "last weekend",
+      "it": "lo scorso fine settimana"
+    },
+    {
+      "en": "got married to",
+      "it": "si è sposato con"
+    },
+    {
+      "en": "in the countryside",
+      "it": "in campagna"
+    },
+    {
+      "en": "white flowers",
+      "it": "fiori bianchi"
+    },
+    {
+      "en": "small lights",
+      "it": "piccole luci"
+    },
+    {
+      "en": "four o'clock",
+      "it": "le quattro"
+    },
+    {
+      "en": "wore a long white dress",
+      "it": "indossava un lungo abito bianco"
+    },
+    {
+      "en": "looked very nervous",
+      "it": "sembrava molto nervoso"
+    },
+    {
+      "en": "I do",
+      "it": "sì, lo voglio"
+    },
+    {
+      "en": "Daniel's mom",
+      "it": "la mamma di Daniel"
+    },
+    {
+      "en": "started crying",
+      "it": "si è messa a piangere"
+    },
+    {
+      "en": "had tears in his eyes",
+      "it": "aveva le lacrime agli occhi"
+    },
+    {
+      "en": "had dinner",
+      "it": "abbiamo cenato"
+    },
+    {
+      "en": "long wooden tables",
+      "it": "lunghi tavoli di legno"
+    },
+    {
+      "en": "best friend",
+      "it": "migliore amico"
+    },
+    {
+      "en": "gave a funny speech",
+      "it": "ha fatto un discorso divertente"
+    },
+    {
+      "en": "college years",
+      "it": "anni all'università"
+    },
+    {
+      "en": "started playing",
+      "it": "ha cominciato a suonare"
+    },
+    {
+      "en": "better than the young people",
+      "it": "meglio dei giovani"
+    },
+    {
+      "en": "at the end of the night",
+      "it": "alla fine della serata"
+    },
+    {
+      "en": "Just Married",
+      "it": "Appena sposati"
+    },
+    {
+      "en": "on the back",
+      "it": "sul retro"
+    },
+    {
+      "en": "they're going to spend",
+      "it": "passeranno"
+    },
+    {
+      "en": "their honeymoon",
+      "it": "la loro luna di miele"
+    },
+    {
+      "en": "in Hawaii",
+      "it": "alle Hawaii"
+    },
+    {
+      "en": "cousin",
+      "it": "cugino, cugina"
+    },
+    {
+      "en": "Daniel",
+      "it": "Daniel (nome)"
+    },
+    {
+      "en": "married",
+      "it": "sposato"
+    },
+    {
+      "en": "girlfriend",
+      "it": "ragazza, fidanzata"
+    },
+    {
+      "en": "Sarah",
+      "it": "Sarah (nome)"
+    },
+    {
+      "en": "wedding",
+      "it": "matrimonio"
+    },
+    {
+      "en": "beautiful",
+      "it": "bellissimo"
+    },
+    {
+      "en": "barn",
+      "it": "fienile"
+    },
+    {
+      "en": "countryside",
+      "it": "campagna"
+    },
+    {
+      "en": "white",
+      "it": "bianco"
+    },
+    {
+      "en": "flowers",
+      "it": "fiori"
+    },
+    {
+      "en": "lights",
+      "it": "luci"
+    },
+    {
+      "en": "everywhere",
+      "it": "dappertutto"
+    },
+    {
+      "en": "ceremony",
+      "it": "cerimonia"
+    },
+    {
+      "en": "started",
+      "it": "è cominciata"
+    },
+    {
+      "en": "o'clock",
+      "it": "in punto (ora)"
+    },
+    {
+      "en": "wore",
+      "it": "indossava"
+    },
+    {
+      "en": "dress",
+      "it": "abito, vestito"
+    },
+    {
+      "en": "looked",
+      "it": "sembrava"
+    },
+    {
+      "en": "nervous",
+      "it": "nervoso"
+    },
+    {
+      "en": "Daniel's",
+      "it": "di Daniel"
+    },
+    {
+      "en": "mom",
+      "it": "mamma"
+    },
+    {
+      "en": "crying",
+      "it": "piangere"
+    },
+    {
+      "en": "uncle",
+      "it": "zio"
+    },
+    {
+      "en": "cries",
+      "it": "piange"
+    },
+    {
+      "en": "tears",
+      "it": "lacrime"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "wooden",
+      "it": "di legno"
+    },
+    {
+      "en": "tables",
+      "it": "tavoli"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "friend",
+      "it": "amico"
+    },
+    {
+      "en": "gave",
+      "it": "ha fatto, ha dato"
+    },
+    {
+      "en": "funny",
+      "it": "divertente"
+    },
+    {
+      "en": "speech",
+      "it": "discorso"
+    },
+    {
+      "en": "college",
+      "it": "università"
+    },
+    {
+      "en": "band",
+      "it": "gruppo musicale"
+    },
+    {
+      "en": "playing",
+      "it": "suonare"
+    },
+    {
+      "en": "danced",
+      "it": "hanno ballato"
+    },
+    {
+      "en": "grandparents",
+      "it": "nonni"
+    },
+    {
+      "en": "better",
+      "it": "meglio"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "left",
+      "it": "sono partiti"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "back",
+      "it": "retro"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "spend",
+      "it": "passare"
+    },
+    {
+      "en": "honeymoon",
+      "it": "luna di miele"
+    },
+    {
+      "en": "Hawaii",
+      "it": "Hawaii"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "weekend",
+      "it": "fine settimana"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "got",
+      "it": "prese, ottenne, arrivò, diventò"
+    },
+    {
+      "en": "said",
+      "it": "disse, ha detto"
+    }
+  ]
+}

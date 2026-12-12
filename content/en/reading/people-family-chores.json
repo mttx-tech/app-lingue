@@ -1,0 +1,610 @@
+{
+  "id": "en.reading.people-family-chores",
+  "level": "A2",
+  "topic": "people",
+  "title": "Whose Turn Is It?",
+  "titleIt": "A chi tocca?",
+  "speakers": {
+    "A": "Lily",
+    "B": "Max"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Max, the kitchen is a mess. It's your turn to do the dishes.",
+      "it": "Max, la cucina è un disastro. Tocca a te lavare i piatti.",
+      "speaker": "A"
+    },
+    {
+      "en": "No, it isn't. I did them yesterday.",
+      "it": "No, non tocca a me. Li ho lavati ieri.",
+      "speaker": "B"
+    },
+    {
+      "en": "You didn't! I did them yesterday, and the day before.",
+      "it": "Non è vero! Li ho lavati io ieri e anche il giorno prima.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay, maybe you're right. But I took out the trash this morning.",
+      "it": "Va bene, forse hai ragione. Ma stamattina ho portato fuori la spazzatura.",
+      "speaker": "B"
+    },
+    {
+      "en": "That takes two minutes. The dishes take half an hour!",
+      "it": "Quello richiede due minuti. I piatti richiedono mezz'ora!",
+      "speaker": "A"
+    },
+    {
+      "en": "Fine, fine.",
+      "it": "Va bene, va bene.",
+      "speaker": "B"
+    },
+    {
+      "en": "But we need a better system.",
+      "it": "Però ci serve un sistema migliore.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Every week we have the same argument.",
+      "it": "Ogni settimana facciamo la stessa discussione.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's true. Mom is tired of hearing us.",
+      "it": "È vero. La mamma è stanca di sentirci.",
+      "speaker": "A"
+    },
+    {
+      "en": "Why don't we make a list and put it on the fridge?",
+      "it": "Perché non facciamo una lista e la attacchiamo al frigo?",
+      "speaker": "A"
+    },
+    {
+      "en": "Good idea.",
+      "it": "Buona idea.",
+      "speaker": "B"
+    },
+    {
+      "en": "You do the dishes on Monday, Wednesday, and Friday, and I do them on Tuesday, Thursday, and Saturday.",
+      "it": "Tu lavi i piatti lunedì, mercoledì e venerdì, e io martedì, giovedì e sabato.",
+      "speaker": "B"
+    },
+    {
+      "en": "And on Sunday?",
+      "it": "E la domenica?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "On Sunday, Dad does them.",
+      "it": "La domenica li lava papà.",
+      "speaker": "B"
+    },
+    {
+      "en": "Ha! He's going to love that.",
+      "it": "Ah! Gli piacerà moltissimo.",
+      "speaker": "A"
+    },
+    {
+      "en": "What about vacuuming and cleaning the bathroom?",
+      "it": "E passare l'aspirapolvere e pulire il bagno?",
+      "speaker": "A"
+    },
+    {
+      "en": "I hate cleaning the bathroom.",
+      "it": "Odio pulire il bagno.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'll vacuum the whole house if you clean the bathroom.",
+      "it": "Passo l'aspirapolvere in tutta la casa se tu pulisci il bagno.",
+      "speaker": "B"
+    },
+    {
+      "en": "Deal. But you're doing the dishes tonight!",
+      "it": "Affare fatto. Ma stasera i piatti li lavi tu!",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay, okay.",
+      "it": "Va bene, va bene.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "is a mess",
+      "it": "è un disastro"
+    },
+    {
+      "en": "it's your turn to",
+      "it": "tocca a te"
+    },
+    {
+      "en": "do the dishes",
+      "it": "lavare i piatti"
+    },
+    {
+      "en": "no, it isn't",
+      "it": "no, non tocca a me"
+    },
+    {
+      "en": "I did them",
+      "it": "li ho lavati"
+    },
+    {
+      "en": "the day before",
+      "it": "il giorno prima"
+    },
+    {
+      "en": "you're right",
+      "it": "hai ragione"
+    },
+    {
+      "en": "took out the trash",
+      "it": "ho portato fuori la spazzatura"
+    },
+    {
+      "en": "this morning",
+      "it": "stamattina"
+    },
+    {
+      "en": "that takes two minutes",
+      "it": "quello richiede due minuti"
+    },
+    {
+      "en": "half an hour",
+      "it": "mezz'ora"
+    },
+    {
+      "en": "a better system",
+      "it": "un sistema migliore"
+    },
+    {
+      "en": "every week",
+      "it": "ogni settimana"
+    },
+    {
+      "en": "the same argument",
+      "it": "la stessa discussione"
+    },
+    {
+      "en": "that's true",
+      "it": "è vero"
+    },
+    {
+      "en": "tired of hearing us",
+      "it": "stanca di sentirci"
+    },
+    {
+      "en": "why don't we",
+      "it": "perché non"
+    },
+    {
+      "en": "make a list",
+      "it": "fare una lista"
+    },
+    {
+      "en": "put it on the fridge",
+      "it": "attaccarla al frigo"
+    },
+    {
+      "en": "good idea",
+      "it": "buona idea"
+    },
+    {
+      "en": "on Sunday",
+      "it": "la domenica"
+    },
+    {
+      "en": "he's going to love that",
+      "it": "gli piacerà moltissimo"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "cleaning the bathroom",
+      "it": "pulire il bagno"
+    },
+    {
+      "en": "the whole house",
+      "it": "tutta la casa"
+    },
+    {
+      "en": "deal",
+      "it": "affare fatto"
+    },
+    {
+      "en": "you're doing the dishes tonight",
+      "it": "stasera i piatti li lavi tu"
+    },
+    {
+      "en": "Lily",
+      "it": "Lily (nome)"
+    },
+    {
+      "en": "Max",
+      "it": "Max (nome)"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "mess",
+      "it": "disordine, disastro"
+    },
+    {
+      "en": "turn",
+      "it": "turno"
+    },
+    {
+      "en": "dishes",
+      "it": "piatti"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "right",
+      "it": "ragione, giusto"
+    },
+    {
+      "en": "took",
+      "it": "portai (took out: portai fuori)"
+    },
+    {
+      "en": "trash",
+      "it": "spazzatura"
+    },
+    {
+      "en": "takes",
+      "it": "richiede"
+    },
+    {
+      "en": "fine",
+      "it": "va bene"
+    },
+    {
+      "en": "better",
+      "it": "migliore"
+    },
+    {
+      "en": "system",
+      "it": "sistema"
+    },
+    {
+      "en": "argument",
+      "it": "discussione, litigio"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "tired",
+      "it": "stanco"
+    },
+    {
+      "en": "hearing",
+      "it": "sentire"
+    },
+    {
+      "en": "list",
+      "it": "lista"
+    },
+    {
+      "en": "fridge",
+      "it": "frigo"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "Dad",
+      "it": "papà"
+    },
+    {
+      "en": "ha",
+      "it": "ah"
+    },
+    {
+      "en": "vacuuming",
+      "it": "passare l'aspirapolvere"
+    },
+    {
+      "en": "vacuum",
+      "it": "passare l'aspirapolvere"
+    },
+    {
+      "en": "cleaning",
+      "it": "pulire"
+    },
+    {
+      "en": "bathroom",
+      "it": "bagno"
+    },
+    {
+      "en": "hate",
+      "it": "odio"
+    },
+    {
+      "en": "clean",
+      "it": "pulisci"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "he's",
+      "it": "lui è, lui ha"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "doing",
+      "it": "facendo"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "yesterday",
+      "it": "ieri"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "half",
+      "it": "mezzo, metà"
+    },
+    {
+      "en": "Monday",
+      "it": "lunedì"
+    },
+    {
+      "en": "Tuesday",
+      "it": "martedì"
+    },
+    {
+      "en": "Wednesday",
+      "it": "mercoledì"
+    },
+    {
+      "en": "Thursday",
+      "it": "giovedì"
+    },
+    {
+      "en": "Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "mom",
+      "it": "mamma"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "put",
+      "it": "mettere, messo"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    }
+  ]
+}

@@ -1,0 +1,806 @@
+{
+  "id": "en.reading.home-tiny-house",
+  "level": "B1",
+  "topic": "home",
+  "title": "Life in a Tiny House",
+  "titleIt": "La vita in una casa minuscola",
+  "sentences": [
+    {
+      "en": "Two years ago, Jake and Mia sold most of their belongings and moved into a house that is smaller than many hotel rooms.",
+      "it": "Due anni fa Jake e Mia hanno venduto quasi tutto ciò che possedevano e si sono trasferiti in una casa più piccola di molte camere d'albergo."
+    },
+    {
+      "en": "Their tiny house measures just twenty square meters, and it sits on wheels, so they can move it wherever they want.",
+      "it": "La loro casa minuscola misura appena venti metri quadrati e poggia su ruote, quindi possono spostarla dove vogliono."
+    },
+    {
+      "en": "They're part of a growing movement of Americans who have decided that less is more.",
+      "it": "Fanno parte di un movimento crescente di americani che hanno deciso che meno è meglio."
+    },
+    {
+      "en": "Every inch of space is used cleverly.",
+      "it": "Ogni centimetro di spazio è usato in modo intelligente.",
+      "p": true
+    },
+    {
+      "en": "The stairs to the sleeping area double as drawers, and the dining table folds down from the wall.",
+      "it": "Le scale che portano alla zona notte fanno anche da cassetti e il tavolo da pranzo si apre ribaltandolo dalla parete."
+    },
+    {
+      "en": "There's a small kitchen with a two-burner stove, a bathroom with a compact shower, and a sofa that turns into a guest bed.",
+      "it": "C'è una piccola cucina con un fornello a due fuochi, un bagno con una doccia compatta e un divano che diventa un letto per gli ospiti."
+    },
+    {
+      "en": "The couple says that the biggest advantage is financial freedom.",
+      "it": "La coppia dice che il vantaggio più grande è la libertà economica.",
+      "p": true
+    },
+    {
+      "en": "Since they don't have a mortgage, they've been able to save money and work fewer hours.",
+      "it": "Siccome non hanno un mutuo, sono riusciti a risparmiare e a lavorare meno ore."
+    },
+    {
+      "en": "\"We used to spend every weekend cleaning and fixing our old house,\" says Mia.",
+      "it": "«Passavamo ogni fine settimana a pulire e aggiustare la nostra vecchia casa», racconta Mia."
+    },
+    {
+      "en": "\"Now we go hiking or visit friends instead.\"",
+      "it": "«Adesso invece andiamo a fare escursioni o a trovare gli amici.»"
+    },
+    {
+      "en": "Of course, tiny house living isn't for everyone.",
+      "it": "Naturalmente vivere in una casa minuscola non è per tutti.",
+      "p": true
+    },
+    {
+      "en": "There's almost no privacy, and you have to think carefully before buying anything new.",
+      "it": "Non c'è quasi privacy e bisogna pensarci bene prima di comprare qualcosa di nuovo."
+    },
+    {
+      "en": "In some towns, it's even illegal to live permanently in a house on wheels.",
+      "it": "In alcune città è perfino illegale vivere stabilmente in una casa su ruote."
+    },
+    {
+      "en": "But for Jake and Mia, the benefits are worth it.",
+      "it": "Ma per Jake e Mia ne vale la pena."
+    },
+    {
+      "en": "\"We have less stuff,\" Jake says, \"but a much richer life.\"",
+      "it": "«Abbiamo meno cose», dice Jake, «ma una vita molto più ricca.»"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "tiny house",
+      "it": "casa minuscola"
+    },
+    {
+      "en": "two years ago",
+      "it": "due anni fa"
+    },
+    {
+      "en": "sold most of their belongings",
+      "it": "hanno venduto quasi tutto ciò che possedevano"
+    },
+    {
+      "en": "moved into",
+      "it": "si sono trasferiti in"
+    },
+    {
+      "en": "smaller than many hotel rooms",
+      "it": "più piccola di molte camere d'albergo"
+    },
+    {
+      "en": "twenty square meters",
+      "it": "venti metri quadrati"
+    },
+    {
+      "en": "sits on wheels",
+      "it": "poggia su ruote"
+    },
+    {
+      "en": "wherever they want",
+      "it": "dove vogliono"
+    },
+    {
+      "en": "part of a growing movement",
+      "it": "parte di un movimento crescente"
+    },
+    {
+      "en": "have decided that",
+      "it": "hanno deciso che"
+    },
+    {
+      "en": "less is more",
+      "it": "meno è meglio"
+    },
+    {
+      "en": "every inch of space",
+      "it": "ogni centimetro di spazio"
+    },
+    {
+      "en": "is used cleverly",
+      "it": "è usato in modo intelligente"
+    },
+    {
+      "en": "the sleeping area",
+      "it": "la zona notte"
+    },
+    {
+      "en": "double as drawers",
+      "it": "fanno anche da cassetti"
+    },
+    {
+      "en": "dining table",
+      "it": "tavolo da pranzo"
+    },
+    {
+      "en": "folds down from the wall",
+      "it": "si apre ribaltandolo dalla parete"
+    },
+    {
+      "en": "two-burner stove",
+      "it": "fornello a due fuochi"
+    },
+    {
+      "en": "compact shower",
+      "it": "doccia compatta"
+    },
+    {
+      "en": "turns into a guest bed",
+      "it": "diventa un letto per gli ospiti"
+    },
+    {
+      "en": "the biggest advantage",
+      "it": "il vantaggio più grande"
+    },
+    {
+      "en": "financial freedom",
+      "it": "libertà economica"
+    },
+    {
+      "en": "they don't have a mortgage",
+      "it": "non hanno un mutuo"
+    },
+    {
+      "en": "they've been able to",
+      "it": "sono riusciti a"
+    },
+    {
+      "en": "save money",
+      "it": "risparmiare"
+    },
+    {
+      "en": "work fewer hours",
+      "it": "lavorare meno ore"
+    },
+    {
+      "en": "we used to spend",
+      "it": "passavamo"
+    },
+    {
+      "en": "cleaning and fixing",
+      "it": "a pulire e aggiustare"
+    },
+    {
+      "en": "go hiking",
+      "it": "fare escursioni"
+    },
+    {
+      "en": "visit friends",
+      "it": "andare a trovare gli amici"
+    },
+    {
+      "en": "of course",
+      "it": "naturalmente"
+    },
+    {
+      "en": "tiny house living",
+      "it": "vivere in una casa minuscola"
+    },
+    {
+      "en": "isn't for everyone",
+      "it": "non è per tutti"
+    },
+    {
+      "en": "almost no privacy",
+      "it": "quasi nessuna privacy"
+    },
+    {
+      "en": "think carefully",
+      "it": "pensarci bene"
+    },
+    {
+      "en": "anything new",
+      "it": "qualcosa di nuovo"
+    },
+    {
+      "en": "it's even illegal",
+      "it": "è perfino illegale"
+    },
+    {
+      "en": "live permanently",
+      "it": "vivere stabilmente"
+    },
+    {
+      "en": "the benefits are worth it",
+      "it": "ne vale la pena"
+    },
+    {
+      "en": "less stuff",
+      "it": "meno cose"
+    },
+    {
+      "en": "a much richer life",
+      "it": "una vita molto più ricca"
+    },
+    {
+      "en": "tiny",
+      "it": "minuscolo"
+    },
+    {
+      "en": "Jake",
+      "it": "Jake (nome)"
+    },
+    {
+      "en": "Mia",
+      "it": "Mia (nome)"
+    },
+    {
+      "en": "sold",
+      "it": "venduto"
+    },
+    {
+      "en": "belongings",
+      "it": "averi, cose possedute"
+    },
+    {
+      "en": "moved",
+      "it": "trasferiti"
+    },
+    {
+      "en": "smaller",
+      "it": "più piccolo"
+    },
+    {
+      "en": "hotel",
+      "it": "albergo"
+    },
+    {
+      "en": "rooms",
+      "it": "camere"
+    },
+    {
+      "en": "measures",
+      "it": "misura"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "square",
+      "it": "quadrato"
+    },
+    {
+      "en": "meters",
+      "it": "metri"
+    },
+    {
+      "en": "sits",
+      "it": "poggia"
+    },
+    {
+      "en": "wheels",
+      "it": "ruote"
+    },
+    {
+      "en": "move",
+      "it": "spostare"
+    },
+    {
+      "en": "wherever",
+      "it": "dovunque"
+    },
+    {
+      "en": "want",
+      "it": "vogliono"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "growing",
+      "it": "crescente"
+    },
+    {
+      "en": "movement",
+      "it": "movimento"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    },
+    {
+      "en": "decided",
+      "it": "deciso"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "inch",
+      "it": "pollice (circa 2.5 cm), centimetro"
+    },
+    {
+      "en": "space",
+      "it": "spazio"
+    },
+    {
+      "en": "used",
+      "it": "usato"
+    },
+    {
+      "en": "cleverly",
+      "it": "in modo intelligente"
+    },
+    {
+      "en": "stairs",
+      "it": "scale"
+    },
+    {
+      "en": "sleeping",
+      "it": "dormire"
+    },
+    {
+      "en": "area",
+      "it": "zona"
+    },
+    {
+      "en": "double",
+      "it": "fare anche da"
+    },
+    {
+      "en": "drawers",
+      "it": "cassetti"
+    },
+    {
+      "en": "dining",
+      "it": "pranzo"
+    },
+    {
+      "en": "table",
+      "it": "tavolo"
+    },
+    {
+      "en": "folds",
+      "it": "si ripiega"
+    },
+    {
+      "en": "wall",
+      "it": "parete"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "two-burner",
+      "it": "a due fuochi"
+    },
+    {
+      "en": "stove",
+      "it": "fornello"
+    },
+    {
+      "en": "bathroom",
+      "it": "bagno"
+    },
+    {
+      "en": "compact",
+      "it": "compatto"
+    },
+    {
+      "en": "shower",
+      "it": "doccia"
+    },
+    {
+      "en": "sofa",
+      "it": "divano"
+    },
+    {
+      "en": "turns",
+      "it": "diventa"
+    },
+    {
+      "en": "guest",
+      "it": "ospite"
+    },
+    {
+      "en": "bed",
+      "it": "letto"
+    },
+    {
+      "en": "couple",
+      "it": "coppia"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "biggest",
+      "it": "il più grande"
+    },
+    {
+      "en": "advantage",
+      "it": "vantaggio"
+    },
+    {
+      "en": "financial",
+      "it": "economico, finanziario"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "mortgage",
+      "it": "mutuo"
+    },
+    {
+      "en": "able",
+      "it": "capace (be able to: riuscire)"
+    },
+    {
+      "en": "save",
+      "it": "risparmiare"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "fewer",
+      "it": "meno"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "spend",
+      "it": "passare"
+    },
+    {
+      "en": "cleaning",
+      "it": "pulire"
+    },
+    {
+      "en": "fixing",
+      "it": "aggiustare"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "hiking",
+      "it": "escursioni"
+    },
+    {
+      "en": "visit",
+      "it": "andare a trovare"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: naturalmente)"
+    },
+    {
+      "en": "living",
+      "it": "vivere"
+    },
+    {
+      "en": "privacy",
+      "it": "privacy, intimità"
+    },
+    {
+      "en": "think",
+      "it": "pensare"
+    },
+    {
+      "en": "carefully",
+      "it": "con attenzione"
+    },
+    {
+      "en": "buying",
+      "it": "comprare"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "towns",
+      "it": "città, paesi"
+    },
+    {
+      "en": "illegal",
+      "it": "illegale"
+    },
+    {
+      "en": "permanently",
+      "it": "stabilmente"
+    },
+    {
+      "en": "benefits",
+      "it": "benefici"
+    },
+    {
+      "en": "worth",
+      "it": "valere la pena"
+    },
+    {
+      "en": "stuff",
+      "it": "cose, roba"
+    },
+    {
+      "en": "richer",
+      "it": "più ricco"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "they've",
+      "it": "loro hanno"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "weekend",
+      "it": "fine settimana"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    }
+  ]
+}

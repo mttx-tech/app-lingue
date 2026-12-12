@@ -1,0 +1,417 @@
+{
+  "id": "en.reading.people-day-with-grandpa",
+  "level": "A1",
+  "topic": "people",
+  "title": "A Day with Grandpa",
+  "titleIt": "Una giornata con il nonno",
+  "sentences": [
+    {
+      "en": "Every Sunday, I spend the day with my grandpa.",
+      "it": "Ogni domenica passo la giornata con mio nonno."
+    },
+    {
+      "en": "He lives on a farm near the lake, about an hour from our city.",
+      "it": "Vive in una fattoria vicino al lago, a circa un'ora dalla nostra città."
+    },
+    {
+      "en": "My dad drives me there in the morning.",
+      "it": "Mio papà mi accompagna in macchina la mattina."
+    },
+    {
+      "en": "First, Grandpa and I feed the chickens and the horses.",
+      "it": "Prima io e il nonno diamo da mangiare alle galline e ai cavalli.",
+      "p": true
+    },
+    {
+      "en": "Then we go fishing on the lake in his old boat.",
+      "it": "Poi andiamo a pescare sul lago con la sua vecchia barca."
+    },
+    {
+      "en": "Grandpa is very patient, and he tells me stories about his life.",
+      "it": "Il nonno è molto paziente e mi racconta storie della sua vita."
+    },
+    {
+      "en": "At lunch, we eat sandwiches on the porch.",
+      "it": "A pranzo mangiamo panini sotto il portico.",
+      "p": true
+    },
+    {
+      "en": "In the afternoon, we sometimes play cards or fix things in the barn.",
+      "it": "Il pomeriggio a volte giochiamo a carte o aggiustiamo cose nel fienile."
+    },
+    {
+      "en": "At six o'clock, my dad comes back to get me.",
+      "it": "Alle sei mio papà torna a prendermi."
+    },
+    {
+      "en": "I'm always a little sad when I leave.",
+      "it": "Sono sempre un po' triste quando vado via."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "spend the day",
+      "it": "passo la giornata"
+    },
+    {
+      "en": "lives on a farm",
+      "it": "vive in una fattoria"
+    },
+    {
+      "en": "near the lake",
+      "it": "vicino al lago"
+    },
+    {
+      "en": "about an hour from",
+      "it": "a circa un'ora da"
+    },
+    {
+      "en": "drives me there",
+      "it": "mi accompagna in macchina"
+    },
+    {
+      "en": "in the morning",
+      "it": "la mattina"
+    },
+    {
+      "en": "feed the chickens",
+      "it": "dare da mangiare alle galline"
+    },
+    {
+      "en": "go fishing",
+      "it": "andare a pescare"
+    },
+    {
+      "en": "old boat",
+      "it": "vecchia barca"
+    },
+    {
+      "en": "tells me stories",
+      "it": "mi racconta storie"
+    },
+    {
+      "en": "about his life",
+      "it": "della sua vita"
+    },
+    {
+      "en": "at lunch",
+      "it": "a pranzo"
+    },
+    {
+      "en": "on the porch",
+      "it": "sotto il portico"
+    },
+    {
+      "en": "in the afternoon",
+      "it": "il pomeriggio"
+    },
+    {
+      "en": "play cards",
+      "it": "giocare a carte"
+    },
+    {
+      "en": "fix things",
+      "it": "aggiustare cose"
+    },
+    {
+      "en": "in the barn",
+      "it": "nel fienile"
+    },
+    {
+      "en": "six o'clock",
+      "it": "le sei"
+    },
+    {
+      "en": "comes back to get me",
+      "it": "torna a prendermi"
+    },
+    {
+      "en": "a little sad",
+      "it": "un po' triste"
+    },
+    {
+      "en": "spend",
+      "it": "passo"
+    },
+    {
+      "en": "grandpa",
+      "it": "nonno"
+    },
+    {
+      "en": "farm",
+      "it": "fattoria"
+    },
+    {
+      "en": "lake",
+      "it": "lago"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "dad",
+      "it": "papà"
+    },
+    {
+      "en": "drives",
+      "it": "accompagna in macchina, guida"
+    },
+    {
+      "en": "feed",
+      "it": "dare da mangiare"
+    },
+    {
+      "en": "chickens",
+      "it": "galline"
+    },
+    {
+      "en": "horses",
+      "it": "cavalli"
+    },
+    {
+      "en": "fishing",
+      "it": "pescare"
+    },
+    {
+      "en": "boat",
+      "it": "barca"
+    },
+    {
+      "en": "patient",
+      "it": "paziente"
+    },
+    {
+      "en": "stories",
+      "it": "storie"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "lunch",
+      "it": "pranzo"
+    },
+    {
+      "en": "sandwiches",
+      "it": "panini"
+    },
+    {
+      "en": "porch",
+      "it": "portico, veranda"
+    },
+    {
+      "en": "play",
+      "it": "giocare"
+    },
+    {
+      "en": "cards",
+      "it": "carte"
+    },
+    {
+      "en": "fix",
+      "it": "aggiustare"
+    },
+    {
+      "en": "barn",
+      "it": "fienile, granaio"
+    },
+    {
+      "en": "o'clock",
+      "it": "in punto (ora)"
+    },
+    {
+      "en": "comes",
+      "it": "torna, viene"
+    },
+    {
+      "en": "sad",
+      "it": "triste"
+    },
+    {
+      "en": "leave",
+      "it": "vado via"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "tells",
+      "it": "dice, racconta"
+    },
+    {
+      "en": "lives",
+      "it": "vive, abita"
+    },
+    {
+      "en": "eat",
+      "it": "mangiare"
+    }
+  ]
+}

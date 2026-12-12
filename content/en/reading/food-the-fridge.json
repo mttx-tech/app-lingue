@@ -1,0 +1,297 @@
+{
+  "id": "en.reading.food-the-fridge",
+  "level": "A1",
+  "topic": "food",
+  "title": "What Is in the Fridge?",
+  "titleIt": "Che cosa c'è nel frigo?",
+  "sentences": [
+    {
+      "en": "Ben is a student, and he lives with two friends.",
+      "it": "Ben è uno studente e vive con due amici."
+    },
+    {
+      "en": "Their kitchen is small, but the fridge is big.",
+      "it": "La loro cucina è piccola, ma il frigo è grande."
+    },
+    {
+      "en": "Today Ben is hungry, so he opens the fridge.",
+      "it": "Oggi Ben ha fame, quindi apre il frigo."
+    },
+    {
+      "en": "There is some cheese, and there are three eggs.",
+      "it": "C'è un po' di formaggio e ci sono tre uova.",
+      "p": true
+    },
+    {
+      "en": "There is a bottle of milk, but it is almost empty.",
+      "it": "C'è una bottiglia di latte, ma è quasi vuota."
+    },
+    {
+      "en": "There are two tomatoes and an old carrot.",
+      "it": "Ci sono due pomodori e una vecchia carota."
+    },
+    {
+      "en": "There isn't any bread, and there isn't any meat.",
+      "it": "Non c'è pane e non c'è carne."
+    },
+    {
+      "en": "Ben can't make a sandwich without bread.",
+      "it": "Ben non può fare un panino senza pane.",
+      "p": true
+    },
+    {
+      "en": "He can make an omelet with the eggs, the cheese, and the tomatoes.",
+      "it": "Può fare una frittata con le uova, il formaggio e i pomodori."
+    },
+    {
+      "en": "After lunch, he writes a shopping list for the supermarket.",
+      "it": "Dopo pranzo scrive la lista della spesa per il supermercato."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "is hungry",
+      "it": "ha fame"
+    },
+    {
+      "en": "a bottle of",
+      "it": "una bottiglia di"
+    },
+    {
+      "en": "there is",
+      "it": "c'è"
+    },
+    {
+      "en": "there are",
+      "it": "ci sono"
+    },
+    {
+      "en": "there isn't any",
+      "it": "non c'è"
+    },
+    {
+      "en": "shopping list",
+      "it": "lista della spesa"
+    },
+    {
+      "en": "make a sandwich",
+      "it": "fare un panino"
+    },
+    {
+      "en": "Ben",
+      "it": "Ben (nome)"
+    },
+    {
+      "en": "student",
+      "it": "studente"
+    },
+    {
+      "en": "lives",
+      "it": "vive, abita"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "fridge",
+      "it": "frigo, frigorifero"
+    },
+    {
+      "en": "hungry",
+      "it": "affamato"
+    },
+    {
+      "en": "opens",
+      "it": "apre"
+    },
+    {
+      "en": "cheese",
+      "it": "formaggio"
+    },
+    {
+      "en": "eggs",
+      "it": "uova"
+    },
+    {
+      "en": "bottle",
+      "it": "bottiglia"
+    },
+    {
+      "en": "milk",
+      "it": "latte"
+    },
+    {
+      "en": "empty",
+      "it": "vuoto"
+    },
+    {
+      "en": "tomatoes",
+      "it": "pomodori"
+    },
+    {
+      "en": "carrot",
+      "it": "carota"
+    },
+    {
+      "en": "bread",
+      "it": "pane"
+    },
+    {
+      "en": "meat",
+      "it": "carne"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "sandwich",
+      "it": "panino"
+    },
+    {
+      "en": "omelet",
+      "it": "frittata, omelette"
+    },
+    {
+      "en": "lunch",
+      "it": "pranzo"
+    },
+    {
+      "en": "writes",
+      "it": "scrive"
+    },
+    {
+      "en": "shopping",
+      "it": "spesa, acquisti"
+    },
+    {
+      "en": "list",
+      "it": "lista"
+    },
+    {
+      "en": "supermarket",
+      "it": "supermercato"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    }
+  ]
+}

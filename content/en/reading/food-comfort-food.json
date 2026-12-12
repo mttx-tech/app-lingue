@@ -1,0 +1,870 @@
+{
+  "id": "en.reading.food-comfort-food",
+  "level": "B2",
+  "topic": "food",
+  "title": "Why We Crave Comfort Food",
+  "titleIt": "Perché desideriamo il cibo consolatorio",
+  "sentences": [
+    {
+      "en": "After a long, stressful day, few people reach for a plate of steamed broccoli.",
+      "it": "Dopo una giornata lunga e stressante, pochi allungano la mano verso un piatto di broccoli al vapore."
+    },
+    {
+      "en": "Instead, we tend to crave what Americans call comfort food: mac and cheese, fried chicken, warm cookies, or a bowl of ice cream.",
+      "it": "Tendiamo invece a desiderare quello che gli americani chiamano comfort food: maccheroni al formaggio, pollo fritto, biscotti caldi o una coppa di gelato."
+    },
+    {
+      "en": "But why do these particular foods make us feel better?",
+      "it": "Ma perché proprio questi cibi ci fanno sentire meglio?"
+    },
+    {
+      "en": "Part of the answer is biological.",
+      "it": "Parte della risposta è biologica.",
+      "p": true
+    },
+    {
+      "en": "Foods that are rich in sugar and fat trigger the release of dopamine, a chemical that makes the brain feel rewarded.",
+      "it": "I cibi ricchi di zuccheri e grassi provocano il rilascio di dopamina, una sostanza che dà al cervello una sensazione di ricompensa."
+    },
+    {
+      "en": "For our ancestors, who never knew when their next meal would come, this reaction was essential for survival.",
+      "it": "Per i nostri antenati, che non sapevano mai quando sarebbe arrivato il pasto successivo, questa reazione era essenziale per la sopravvivenza."
+    },
+    {
+      "en": "Nowadays, when food is available almost everywhere, the same mechanism can easily lead us to overeat.",
+      "it": "Oggi che il cibo è disponibile quasi ovunque, lo stesso meccanismo ci può portare facilmente a mangiare troppo."
+    },
+    {
+      "en": "However, researchers believe that the emotional side is just as important.",
+      "it": "Tuttavia, i ricercatori ritengono che il lato emotivo sia altrettanto importante.",
+      "p": true
+    },
+    {
+      "en": "Comfort foods are often linked to our childhood and to the people who cared for us.",
+      "it": "I cibi consolatori sono spesso legati alla nostra infanzia e alle persone che si prendevano cura di noi."
+    },
+    {
+      "en": "The smell of a particular soup can bring back memories of being sick at home and having our parents look after us.",
+      "it": "Il profumo di una certa minestra può riportare alla mente i ricordi di quando eravamo malati a casa e i nostri genitori si occupavano di noi."
+    },
+    {
+      "en": "In other words, we aren't just eating calories; we're looking for a feeling of safety.",
+      "it": "In altre parole, non stiamo solo mangiando calorie: cerchiamo una sensazione di sicurezza."
+    },
+    {
+      "en": "This also explains why comfort food differs so much from one culture to another.",
+      "it": "Questo spiega anche perché il cibo consolatorio cambi così tanto da una cultura all'altra.",
+      "p": true
+    },
+    {
+      "en": "For an American, it might be a grilled cheese sandwich, while for an Italian it is more likely to be a simple plate of pasta with butter and parmesan.",
+      "it": "Per un americano potrebbe essere un toast al formaggio, mentre per un italiano è più probabile che sia un semplice piatto di pasta al burro e parmigiano."
+    },
+    {
+      "en": "There's nothing wrong with enjoying these foods from time to time.",
+      "it": "Non c'è niente di male nel godersi questi cibi ogni tanto."
+    },
+    {
+      "en": "The problem begins only when eating becomes our main way of dealing with difficult emotions.",
+      "it": "Il problema comincia solo quando mangiare diventa il nostro modo principale di affrontare le emozioni difficili."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "crave",
+      "it": "desiderare intensamente"
+    },
+    {
+      "en": "comfort food",
+      "it": "cibo consolatorio (comfort food)"
+    },
+    {
+      "en": "a long, stressful day",
+      "it": "una giornata lunga e stressante"
+    },
+    {
+      "en": "reach for",
+      "it": "allungare la mano verso"
+    },
+    {
+      "en": "a plate of steamed broccoli",
+      "it": "un piatto di broccoli al vapore"
+    },
+    {
+      "en": "tend to",
+      "it": "tendere a"
+    },
+    {
+      "en": "what Americans call",
+      "it": "quello che gli americani chiamano"
+    },
+    {
+      "en": "mac and cheese",
+      "it": "maccheroni al formaggio"
+    },
+    {
+      "en": "fried chicken",
+      "it": "pollo fritto"
+    },
+    {
+      "en": "warm cookies",
+      "it": "biscotti caldi"
+    },
+    {
+      "en": "a bowl of ice cream",
+      "it": "una coppa di gelato"
+    },
+    {
+      "en": "make us feel better",
+      "it": "ci fanno sentire meglio"
+    },
+    {
+      "en": "part of the answer",
+      "it": "parte della risposta"
+    },
+    {
+      "en": "rich in sugar and fat",
+      "it": "ricchi di zuccheri e grassi"
+    },
+    {
+      "en": "trigger the release of",
+      "it": "provocano il rilascio di"
+    },
+    {
+      "en": "makes the brain feel rewarded",
+      "it": "dà al cervello una sensazione di ricompensa"
+    },
+    {
+      "en": "next meal",
+      "it": "pasto successivo"
+    },
+    {
+      "en": "essential for survival",
+      "it": "essenziale per la sopravvivenza"
+    },
+    {
+      "en": "available almost everywhere",
+      "it": "disponibile quasi ovunque"
+    },
+    {
+      "en": "lead us to overeat",
+      "it": "portarci a mangiare troppo"
+    },
+    {
+      "en": "researchers believe that",
+      "it": "i ricercatori ritengono che"
+    },
+    {
+      "en": "the emotional side",
+      "it": "il lato emotivo"
+    },
+    {
+      "en": "just as important",
+      "it": "altrettanto importante"
+    },
+    {
+      "en": "linked to",
+      "it": "legati a"
+    },
+    {
+      "en": "cared for us",
+      "it": "si prendevano cura di noi"
+    },
+    {
+      "en": "bring back memories of",
+      "it": "riportare alla mente i ricordi di"
+    },
+    {
+      "en": "being sick at home",
+      "it": "essere malati a casa"
+    },
+    {
+      "en": "look after us",
+      "it": "occuparsi di noi"
+    },
+    {
+      "en": "in other words",
+      "it": "in altre parole"
+    },
+    {
+      "en": "a feeling of safety",
+      "it": "una sensazione di sicurezza"
+    },
+    {
+      "en": "differs so much",
+      "it": "cambia così tanto"
+    },
+    {
+      "en": "from one culture to another",
+      "it": "da una cultura all'altra"
+    },
+    {
+      "en": "grilled cheese sandwich",
+      "it": "toast al formaggio"
+    },
+    {
+      "en": "more likely to be",
+      "it": "è più probabile che sia"
+    },
+    {
+      "en": "pasta with butter and parmesan",
+      "it": "pasta al burro e parmigiano"
+    },
+    {
+      "en": "there's nothing wrong with",
+      "it": "non c'è niente di male in"
+    },
+    {
+      "en": "from time to time",
+      "it": "ogni tanto"
+    },
+    {
+      "en": "main way of",
+      "it": "modo principale di"
+    },
+    {
+      "en": "dealing with",
+      "it": "affrontare"
+    },
+    {
+      "en": "difficult emotions",
+      "it": "emozioni difficili"
+    },
+    {
+      "en": "comfort",
+      "it": "conforto"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "stressful",
+      "it": "stressante"
+    },
+    {
+      "en": "reach",
+      "it": "allungare la mano"
+    },
+    {
+      "en": "plate",
+      "it": "piatto"
+    },
+    {
+      "en": "steamed",
+      "it": "al vapore"
+    },
+    {
+      "en": "broccoli",
+      "it": "broccoli"
+    },
+    {
+      "en": "tend",
+      "it": "tendere"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    },
+    {
+      "en": "call",
+      "it": "chiamano"
+    },
+    {
+      "en": "mac",
+      "it": "maccheroni"
+    },
+    {
+      "en": "cheese",
+      "it": "formaggio"
+    },
+    {
+      "en": "fried",
+      "it": "fritto"
+    },
+    {
+      "en": "chicken",
+      "it": "pollo"
+    },
+    {
+      "en": "warm",
+      "it": "caldo"
+    },
+    {
+      "en": "cookies",
+      "it": "biscotti"
+    },
+    {
+      "en": "bowl",
+      "it": "coppa, ciotola"
+    },
+    {
+      "en": "ice",
+      "it": "ghiaccio"
+    },
+    {
+      "en": "cream",
+      "it": "crema (ice cream: gelato)"
+    },
+    {
+      "en": "particular",
+      "it": "particolare, certo"
+    },
+    {
+      "en": "foods",
+      "it": "cibi"
+    },
+    {
+      "en": "make",
+      "it": "fanno"
+    },
+    {
+      "en": "feel",
+      "it": "sentirsi"
+    },
+    {
+      "en": "better",
+      "it": "meglio"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "answer",
+      "it": "risposta"
+    },
+    {
+      "en": "biological",
+      "it": "biologico"
+    },
+    {
+      "en": "rich",
+      "it": "ricco"
+    },
+    {
+      "en": "sugar",
+      "it": "zucchero"
+    },
+    {
+      "en": "fat",
+      "it": "grassi"
+    },
+    {
+      "en": "trigger",
+      "it": "provocare"
+    },
+    {
+      "en": "release",
+      "it": "rilascio"
+    },
+    {
+      "en": "dopamine",
+      "it": "dopamina"
+    },
+    {
+      "en": "chemical",
+      "it": "sostanza chimica"
+    },
+    {
+      "en": "makes",
+      "it": "fa"
+    },
+    {
+      "en": "brain",
+      "it": "cervello"
+    },
+    {
+      "en": "rewarded",
+      "it": "ricompensato"
+    },
+    {
+      "en": "ancestors",
+      "it": "antenati"
+    },
+    {
+      "en": "knew",
+      "it": "sapevano"
+    },
+    {
+      "en": "next",
+      "it": "successivo"
+    },
+    {
+      "en": "meal",
+      "it": "pasto"
+    },
+    {
+      "en": "come",
+      "it": "arrivare"
+    },
+    {
+      "en": "reaction",
+      "it": "reazione"
+    },
+    {
+      "en": "essential",
+      "it": "essenziale"
+    },
+    {
+      "en": "survival",
+      "it": "sopravvivenza"
+    },
+    {
+      "en": "nowadays",
+      "it": "oggigiorno"
+    },
+    {
+      "en": "available",
+      "it": "disponibile"
+    },
+    {
+      "en": "everywhere",
+      "it": "ovunque"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "mechanism",
+      "it": "meccanismo"
+    },
+    {
+      "en": "easily",
+      "it": "facilmente"
+    },
+    {
+      "en": "lead",
+      "it": "portare"
+    },
+    {
+      "en": "overeat",
+      "it": "mangiare troppo"
+    },
+    {
+      "en": "researchers",
+      "it": "ricercatori"
+    },
+    {
+      "en": "believe",
+      "it": "credono, ritengono"
+    },
+    {
+      "en": "emotional",
+      "it": "emotivo"
+    },
+    {
+      "en": "side",
+      "it": "lato"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "linked",
+      "it": "legato"
+    },
+    {
+      "en": "childhood",
+      "it": "infanzia"
+    },
+    {
+      "en": "cared",
+      "it": "si prendevano cura (con for)"
+    },
+    {
+      "en": "smell",
+      "it": "profumo, odore"
+    },
+    {
+      "en": "soup",
+      "it": "minestra, zuppa"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "memories",
+      "it": "ricordi"
+    },
+    {
+      "en": "sick",
+      "it": "malato"
+    },
+    {
+      "en": "having",
+      "it": "avere, far sì che"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "look",
+      "it": "occuparsi (con after), guardare"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "eating",
+      "it": "mangiando"
+    },
+    {
+      "en": "calories",
+      "it": "calorie"
+    },
+    {
+      "en": "looking",
+      "it": "cercando (con for)"
+    },
+    {
+      "en": "feeling",
+      "it": "sensazione"
+    },
+    {
+      "en": "safety",
+      "it": "sicurezza"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "differs",
+      "it": "differisce, cambia"
+    },
+    {
+      "en": "culture",
+      "it": "cultura"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "grilled",
+      "it": "grigliato, tostato"
+    },
+    {
+      "en": "sandwich",
+      "it": "panino"
+    },
+    {
+      "en": "Italian",
+      "it": "italiano"
+    },
+    {
+      "en": "likely",
+      "it": "probabile"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "pasta",
+      "it": "pasta"
+    },
+    {
+      "en": "butter",
+      "it": "burro"
+    },
+    {
+      "en": "parmesan",
+      "it": "parmigiano"
+    },
+    {
+      "en": "wrong",
+      "it": "male, sbagliato"
+    },
+    {
+      "en": "enjoying",
+      "it": "godersi"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "begins",
+      "it": "comincia"
+    },
+    {
+      "en": "becomes",
+      "it": "diventa"
+    },
+    {
+      "en": "main",
+      "it": "principale"
+    },
+    {
+      "en": "dealing",
+      "it": "affrontare (con with)"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "emotions",
+      "it": "emozioni"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "aren't",
+      "it": "non sono"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    }
+  ]
+}

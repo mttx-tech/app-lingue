@@ -3,9 +3,38 @@
 //
 // Frasi: «inglese | italiano». Una riga vuota apre un nuovo paragrafo; «A:» o «B:» indica chi parla.
 // Glossario: «inglese=italiano» separati da «;» (parole nel senso che hanno nel testo, ed espressioni).
+// Le parole comuni (articoli, pronomi, ausiliari...) sono in reading/common.mjs e si aggiungono da sole
+// ai testi che le contengono; il glossario del testo ha la precedenza. I testi per argomento sono in
+// reading/<argomento>.mjs.
 import { mkdirSync, writeFileSync } from 'node:fs';
+import COMMON, { MORE } from './reading/common.mjs';
+import food from './reading/food.mjs';
+import home from './reading/home.mjs';
+import people from './reading/people.mjs';
 
 const DIR = 'content/en/reading';
+
+const WORD = /[\p{L}\p{N}]+(?:['’.,:-][\p{L}\p{N}]+)*/gu;
+const parseGlossary = (glossary) => glossary.split(/[;\n]/).map((s) => s.trim()).filter(Boolean).map((s) => {
+  const [en, it] = s.split('=').map((x) => x.trim());
+  if (!en || !it) throw new Error(`voce di glossario senza traduzione: «${s}»`);
+  return { en, it };
+});
+// Stessa forma di confronto di src/engine/reader.ts (normalize).
+const key = (en) => (en.match(WORD) ?? []).join(' ').toLowerCase().replaceAll('’', "'");
+// Le parole di MORE già presenti in COMMON restano con la traduzione di COMMON.
+const common = parseGlossary(COMMON);
+{
+  const inCommon = new Set(common.map((g) => key(g.en)));
+  for (const g of parseGlossary(MORE)) if (!inCommon.has(key(g.en))) { common.push(g); inCommon.add(key(g.en)); }
+}
+{
+  const seen = new Set();
+  for (const g of common) {
+    if (seen.has(key(g.en))) throw new Error(`common.mjs: «${g.en}» ripetuto`);
+    seen.add(key(g.en));
+  }
+}
 
 function text({ slug, level, topic, title, titleIt, speakers, male, body, glossary }) {
   const sentences = [];
@@ -18,10 +47,17 @@ function text({ slug, level, topic, title, titleIt, speakers, male, body, glossa
     sentences.push({ en, it, ...(speaker && { speaker }), ...(paragraph && { p: true }) });
     paragraph = false;
   }
-  const entries = glossary.split(/[;\n]/).map((s) => s.trim()).filter(Boolean).map((s) => {
-    const [en, it] = s.split('=').map((x) => x.trim());
-    return { en, it };
-  });
+  // Se una voce è ripetuta vale la prima (di solito la più precisa).
+  const have = new Set();
+  const entries = parseGlossary(glossary).filter((g) => !have.has(key(g.en)) && have.add(key(g.en)));
+  const words = new Set(sentences.flatMap((s) => s.en.match(WORD) ?? []).map(key));
+  // Le voci che compaiono solo nel titolo (non toccabile) si scartano.
+  const all = ` ${sentences.map((s) => key(s.en)).join(" | ")} `;
+  for (let i = entries.length - 1; i >= 0; i--) {
+    const k = key(entries[i].en);
+    if (!all.includes(` ${k} `) && ` ${key(title)} `.includes(` ${k} `)) entries.splice(i, 1);
+  }
+  for (const g of common) if (words.has(key(g.en)) && !have.has(key(g.en))) entries.push(g);
   const data = { id: `en.reading.${slug}`, level, topic, title, titleIt, ...(speakers && { speakers, male }), sentences, glossary: entries };
   writeFileSync(`${DIR}/${slug}.json`, JSON.stringify(data, null, 2) + '\n');
 }
@@ -119,5 +155,7 @@ great=ottimo; I'm=io sono; looking=guardando; forward=avanti; already=già; over
 Emma=Emma (nome)
 `,
 });
+
+for (const spec of [...people, ...home, ...food]) text(spec);
 
 console.log(`Testi scritti in ${DIR}.`);

@@ -1,0 +1,861 @@
+{
+  "id": "en.reading.home-viewing-apartment",
+  "level": "B1",
+  "topic": "home",
+  "title": "Viewing an Apartment",
+  "titleIt": "Visitare un appartamento",
+  "speakers": {
+    "A": "Olivia",
+    "B": "Agent"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Good morning! You must be Olivia. I'm Greg from City Homes.",
+      "it": "Buongiorno! Lei dev'essere Olivia. Sono Greg di City Homes.",
+      "speaker": "B"
+    },
+    {
+      "en": "Nice to meet you. Thanks for showing me the apartment.",
+      "it": "Piacere. Grazie di mostrarmi l'appartamento.",
+      "speaker": "A"
+    },
+    {
+      "en": "My pleasure. As you can see, the building was renovated two years ago.",
+      "it": "Si figuri. Come vede, l'edificio è stato ristrutturato due anni fa.",
+      "speaker": "B"
+    },
+    {
+      "en": "Let's take the elevator. The apartment is on the sixth floor.",
+      "it": "Prendiamo l'ascensore. L'appartamento è al sesto piano.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oh, I like the entrance. It looks very clean.",
+      "it": "Oh, mi piace l'ingresso. Sembra molto pulito.",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, there's a cleaning service every day, and a doorman at night.",
+      "it": "Sì, c'è un servizio di pulizia tutti i giorni e un portiere di notte.",
+      "speaker": "B"
+    },
+    {
+      "en": "Here we are. Come in.",
+      "it": "Eccoci. Entri pure.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Wow, it's brighter than it looked in the photos.",
+      "it": "Wow, è più luminoso di come sembrava nelle foto.",
+      "speaker": "A"
+    },
+    {
+      "en": "The living room faces south, so you get sunlight all day.",
+      "it": "Il soggiorno è esposto a sud, quindi c'è luce tutto il giorno.",
+      "speaker": "B"
+    },
+    {
+      "en": "Is the kitchen new?",
+      "it": "La cucina è nuova?",
+      "speaker": "A"
+    },
+    {
+      "en": "Everything was replaced last year: the stove, the fridge, and the dishwasher.",
+      "it": "È stato sostituito tutto l'anno scorso: il fornello, il frigo e la lavastoviglie.",
+      "speaker": "B"
+    },
+    {
+      "en": "Great. And how big is the bedroom?",
+      "it": "Ottimo. E quanto è grande la camera da letto?",
+      "speaker": "A"
+    },
+    {
+      "en": "It's about twelve square meters, with a built-in closet.",
+      "it": "Circa dodici metri quadrati, con un armadio a muro.",
+      "speaker": "B"
+    },
+    {
+      "en": "I have a few questions. Are utilities included in the rent?",
+      "it": "Ho qualche domanda. Le utenze sono comprese nell'affitto?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Water and heating are included, but electricity and internet aren't.",
+      "it": "Acqua e riscaldamento sono compresi, ma elettricità e internet no.",
+      "speaker": "B"
+    },
+    {
+      "en": "Are pets allowed? I have a cat.",
+      "it": "Sono ammessi gli animali? Ho un gatto.",
+      "speaker": "A"
+    },
+    {
+      "en": "Cats are fine, but dogs aren't allowed in this building.",
+      "it": "I gatti vanno bene, ma i cani non sono ammessi in questo edificio.",
+      "speaker": "B"
+    },
+    {
+      "en": "How long is the lease?",
+      "it": "Quanto dura il contratto?",
+      "speaker": "A"
+    },
+    {
+      "en": "It's a one-year lease, and you'd need to pay a deposit equal to one month's rent.",
+      "it": "È un contratto di un anno e dovrebbe versare un deposito pari a un mese di affitto.",
+      "speaker": "B"
+    },
+    {
+      "en": "And when would it be available?",
+      "it": "E quando sarebbe disponibile?",
+      "speaker": "A"
+    },
+    {
+      "en": "From the first of March.",
+      "it": "Dal primo marzo.",
+      "speaker": "B"
+    },
+    {
+      "en": "But I should tell you that two other people are interested.",
+      "it": "Ma devo dirle che ci sono altre due persone interessate.",
+      "speaker": "B"
+    },
+    {
+      "en": "In that case, I'd like to apply today. What documents do you need?",
+      "it": "In tal caso vorrei fare domanda oggi. Di quali documenti ha bisogno?",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "good morning",
+      "it": "buongiorno"
+    },
+    {
+      "en": "you must be Olivia",
+      "it": "lei dev'essere Olivia"
+    },
+    {
+      "en": "City Homes",
+      "it": "City Homes (nome dell'agenzia)"
+    },
+    {
+      "en": "nice to meet you",
+      "it": "piacere"
+    },
+    {
+      "en": "thanks for showing me",
+      "it": "grazie di mostrarmi"
+    },
+    {
+      "en": "my pleasure",
+      "it": "si figuri"
+    },
+    {
+      "en": "as you can see",
+      "it": "come vede"
+    },
+    {
+      "en": "was renovated two years ago",
+      "it": "è stato ristrutturato due anni fa"
+    },
+    {
+      "en": "take the elevator",
+      "it": "prendere l'ascensore"
+    },
+    {
+      "en": "on the sixth floor",
+      "it": "al sesto piano"
+    },
+    {
+      "en": "cleaning service",
+      "it": "servizio di pulizia"
+    },
+    {
+      "en": "at night",
+      "it": "di notte"
+    },
+    {
+      "en": "here we are",
+      "it": "eccoci"
+    },
+    {
+      "en": "come in",
+      "it": "entri pure"
+    },
+    {
+      "en": "brighter than it looked",
+      "it": "più luminoso di come sembrava"
+    },
+    {
+      "en": "in the photos",
+      "it": "nelle foto"
+    },
+    {
+      "en": "living room",
+      "it": "soggiorno"
+    },
+    {
+      "en": "faces south",
+      "it": "è esposto a sud"
+    },
+    {
+      "en": "you get sunlight all day",
+      "it": "c'è luce tutto il giorno"
+    },
+    {
+      "en": "was replaced last year",
+      "it": "è stato sostituito l'anno scorso"
+    },
+    {
+      "en": "how big",
+      "it": "quanto grande"
+    },
+    {
+      "en": "twelve square meters",
+      "it": "dodici metri quadrati"
+    },
+    {
+      "en": "built-in closet",
+      "it": "armadio a muro"
+    },
+    {
+      "en": "a few questions",
+      "it": "qualche domanda"
+    },
+    {
+      "en": "are utilities included in the rent",
+      "it": "le utenze sono comprese nell'affitto"
+    },
+    {
+      "en": "are pets allowed",
+      "it": "sono ammessi gli animali"
+    },
+    {
+      "en": "how long is the lease",
+      "it": "quanto dura il contratto"
+    },
+    {
+      "en": "one-year lease",
+      "it": "contratto di un anno"
+    },
+    {
+      "en": "you'd need to pay a deposit",
+      "it": "dovrebbe versare un deposito"
+    },
+    {
+      "en": "equal to one month's rent",
+      "it": "pari a un mese di affitto"
+    },
+    {
+      "en": "would it be available",
+      "it": "sarebbe disponibile"
+    },
+    {
+      "en": "from the first of March",
+      "it": "dal primo marzo"
+    },
+    {
+      "en": "I should tell you",
+      "it": "devo dirle"
+    },
+    {
+      "en": "two other people are interested",
+      "it": "ci sono altre due persone interessate"
+    },
+    {
+      "en": "in that case",
+      "it": "in tal caso"
+    },
+    {
+      "en": "I'd like to apply",
+      "it": "vorrei fare domanda"
+    },
+    {
+      "en": "what documents do you need",
+      "it": "di quali documenti ha bisogno"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "Olivia",
+      "it": "Olivia (nome)"
+    },
+    {
+      "en": "Agent",
+      "it": "agente immobiliare"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "must",
+      "it": "deve (deduzione)"
+    },
+    {
+      "en": "Greg",
+      "it": "Greg (nome)"
+    },
+    {
+      "en": "City",
+      "it": "città"
+    },
+    {
+      "en": "Homes",
+      "it": "case"
+    },
+    {
+      "en": "nice",
+      "it": "piacevole"
+    },
+    {
+      "en": "meet",
+      "it": "conoscere"
+    },
+    {
+      "en": "showing",
+      "it": "mostrare"
+    },
+    {
+      "en": "pleasure",
+      "it": "piacere"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "building",
+      "it": "edificio"
+    },
+    {
+      "en": "renovated",
+      "it": "ristrutturato"
+    },
+    {
+      "en": "elevator",
+      "it": "ascensore"
+    },
+    {
+      "en": "sixth",
+      "it": "sesto"
+    },
+    {
+      "en": "floor",
+      "it": "piano"
+    },
+    {
+      "en": "entrance",
+      "it": "ingresso"
+    },
+    {
+      "en": "looks",
+      "it": "sembra"
+    },
+    {
+      "en": "clean",
+      "it": "pulito"
+    },
+    {
+      "en": "cleaning",
+      "it": "pulizia"
+    },
+    {
+      "en": "service",
+      "it": "servizio"
+    },
+    {
+      "en": "doorman",
+      "it": "portiere"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "come",
+      "it": "entri"
+    },
+    {
+      "en": "wow",
+      "it": "wow"
+    },
+    {
+      "en": "brighter",
+      "it": "più luminoso"
+    },
+    {
+      "en": "looked",
+      "it": "sembrava"
+    },
+    {
+      "en": "photos",
+      "it": "foto"
+    },
+    {
+      "en": "living",
+      "it": "vivere (living room: soggiorno)"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "faces",
+      "it": "è rivolto verso"
+    },
+    {
+      "en": "south",
+      "it": "sud"
+    },
+    {
+      "en": "sunlight",
+      "it": "luce del sole"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "replaced",
+      "it": "sostituito"
+    },
+    {
+      "en": "stove",
+      "it": "fornello"
+    },
+    {
+      "en": "fridge",
+      "it": "frigo"
+    },
+    {
+      "en": "dishwasher",
+      "it": "lavastoviglie"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "bedroom",
+      "it": "camera da letto"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "square",
+      "it": "quadrato"
+    },
+    {
+      "en": "meters",
+      "it": "metri"
+    },
+    {
+      "en": "built-in",
+      "it": "incassato, a muro"
+    },
+    {
+      "en": "closet",
+      "it": "armadio"
+    },
+    {
+      "en": "questions",
+      "it": "domande"
+    },
+    {
+      "en": "utilities",
+      "it": "utenze (acqua, luce, gas)"
+    },
+    {
+      "en": "included",
+      "it": "compreso"
+    },
+    {
+      "en": "rent",
+      "it": "affitto"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "heating",
+      "it": "riscaldamento"
+    },
+    {
+      "en": "electricity",
+      "it": "elettricità"
+    },
+    {
+      "en": "internet",
+      "it": "internet"
+    },
+    {
+      "en": "pets",
+      "it": "animali domestici"
+    },
+    {
+      "en": "allowed",
+      "it": "ammesso, permesso"
+    },
+    {
+      "en": "cat",
+      "it": "gatto"
+    },
+    {
+      "en": "cats",
+      "it": "gatti"
+    },
+    {
+      "en": "fine",
+      "it": "bene"
+    },
+    {
+      "en": "dogs",
+      "it": "cani"
+    },
+    {
+      "en": "lease",
+      "it": "contratto d'affitto"
+    },
+    {
+      "en": "one-year",
+      "it": "di un anno"
+    },
+    {
+      "en": "you'd",
+      "it": "lei + condizionale"
+    },
+    {
+      "en": "need",
+      "it": "dovere, avere bisogno"
+    },
+    {
+      "en": "pay",
+      "it": "pagare, versare"
+    },
+    {
+      "en": "deposit",
+      "it": "deposito cauzionale"
+    },
+    {
+      "en": "equal",
+      "it": "pari"
+    },
+    {
+      "en": "month's",
+      "it": "di un mese"
+    },
+    {
+      "en": "available",
+      "it": "disponibile"
+    },
+    {
+      "en": "March",
+      "it": "marzo"
+    },
+    {
+      "en": "tell",
+      "it": "dire"
+    },
+    {
+      "en": "interested",
+      "it": "interessato"
+    },
+    {
+      "en": "case",
+      "it": "caso"
+    },
+    {
+      "en": "apply",
+      "it": "fare domanda"
+    },
+    {
+      "en": "documents",
+      "it": "documenti"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "aren't",
+      "it": "non sono"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    }
+  ]
+}

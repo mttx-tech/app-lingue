@@ -1,0 +1,384 @@
+{
+  "id": "en.reading.food-at-the-cafe",
+  "level": "A1",
+  "topic": "food",
+  "title": "At the Café",
+  "titleIt": "Al bar",
+  "speakers": {
+    "A": "Barista",
+    "B": "Leo"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Good morning!",
+      "it": "Buongiorno!",
+      "speaker": "A"
+    },
+    {
+      "en": "What can I get you?",
+      "it": "Cosa le porto?",
+      "speaker": "A"
+    },
+    {
+      "en": "Hi! Can I have a coffee, please?",
+      "it": "Salve! Posso avere un caffè, per favore?",
+      "speaker": "B"
+    },
+    {
+      "en": "Sure. Small, medium, or large?",
+      "it": "Certo. Piccolo, medio o grande?",
+      "speaker": "A"
+    },
+    {
+      "en": "Medium, please.",
+      "it": "Medio, per favore.",
+      "speaker": "B"
+    },
+    {
+      "en": "With milk?",
+      "it": "Con il latte?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, a little milk, but no sugar.",
+      "it": "Sì, un po' di latte, ma niente zucchero.",
+      "speaker": "B"
+    },
+    {
+      "en": "Anything to eat?",
+      "it": "Qualcosa da mangiare?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "What muffins do you have today?",
+      "it": "Che muffin avete oggi?",
+      "speaker": "B"
+    },
+    {
+      "en": "We have blueberry and chocolate.",
+      "it": "Abbiamo ai mirtilli e al cioccolato.",
+      "speaker": "A"
+    },
+    {
+      "en": "A blueberry muffin, please.",
+      "it": "Un muffin ai mirtilli, per favore.",
+      "speaker": "B"
+    },
+    {
+      "en": "For here or to go?",
+      "it": "Da consumare qui o da portare via?",
+      "speaker": "A"
+    },
+    {
+      "en": "For here.",
+      "it": "Qui.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's six fifty.",
+      "it": "Sono sei e cinquanta.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Can I pay by card?",
+      "it": "Posso pagare con la carta?",
+      "speaker": "B"
+    },
+    {
+      "en": "Of course.",
+      "it": "Certo.",
+      "speaker": "A"
+    },
+    {
+      "en": "Your coffee is ready in two minutes.",
+      "it": "Il suo caffè è pronto fra due minuti.",
+      "speaker": "A"
+    },
+    {
+      "en": "Thank you!",
+      "it": "Grazie!",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "good morning",
+      "it": "buongiorno"
+    },
+    {
+      "en": "what can I get you",
+      "it": "cosa le porto, cosa prende"
+    },
+    {
+      "en": "can I have",
+      "it": "posso avere"
+    },
+    {
+      "en": "a little milk",
+      "it": "un po' di latte"
+    },
+    {
+      "en": "no sugar",
+      "it": "niente zucchero"
+    },
+    {
+      "en": "anything to eat",
+      "it": "qualcosa da mangiare"
+    },
+    {
+      "en": "for here or to go",
+      "it": "da consumare qui o da portare via"
+    },
+    {
+      "en": "for here",
+      "it": "da consumare qui"
+    },
+    {
+      "en": "to go",
+      "it": "da portare via"
+    },
+    {
+      "en": "six fifty",
+      "it": "sei e cinquanta (dollari)"
+    },
+    {
+      "en": "pay by card",
+      "it": "pagare con la carta"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "in two minutes",
+      "it": "fra due minuti"
+    },
+    {
+      "en": "thank you",
+      "it": "grazie"
+    },
+    {
+      "en": "Barista",
+      "it": "barista"
+    },
+    {
+      "en": "Leo",
+      "it": "Leo (nome)"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "get",
+      "it": "portare, prendere"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "medium",
+      "it": "medio"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "milk",
+      "it": "latte"
+    },
+    {
+      "en": "sugar",
+      "it": "zucchero"
+    },
+    {
+      "en": "eat",
+      "it": "mangiare"
+    },
+    {
+      "en": "muffins",
+      "it": "muffin (dolcetti)"
+    },
+    {
+      "en": "muffin",
+      "it": "muffin (dolcetto)"
+    },
+    {
+      "en": "blueberry",
+      "it": "mirtillo, ai mirtilli"
+    },
+    {
+      "en": "chocolate",
+      "it": "cioccolato, al cioccolato"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "fifty",
+      "it": "cinquanta"
+    },
+    {
+      "en": "pay",
+      "it": "pagare"
+    },
+    {
+      "en": "card",
+      "it": "carta (di credito)"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "ready",
+      "it": "pronto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    }
+  ]
+}

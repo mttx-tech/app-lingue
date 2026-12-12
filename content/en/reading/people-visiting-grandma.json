@@ -1,0 +1,608 @@
+{
+  "id": "en.reading.people-visiting-grandma",
+  "level": "A2",
+  "topic": "people",
+  "title": "Visiting Grandma",
+  "titleIt": "Andare a trovare la nonna",
+  "speakers": {
+    "A": "Mom",
+    "B": "Leo"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Leo, we're going to visit Grandma this weekend.",
+      "it": "Leo, questo fine settimana andiamo a trovare la nonna.",
+      "speaker": "A"
+    },
+    {
+      "en": "Again? We were there two weeks ago.",
+      "it": "Di nuovo? Ci siamo stati due settimane fa.",
+      "speaker": "B"
+    },
+    {
+      "en": "I know, but she isn't feeling very well, and she's alone.",
+      "it": "Lo so, ma non si sente molto bene ed è sola.",
+      "speaker": "A"
+    },
+    {
+      "en": "Oh. What's wrong with her?",
+      "it": "Oh. Che cos'ha?",
+      "speaker": "B"
+    },
+    {
+      "en": "She fell in the garden last week and hurt her leg.",
+      "it": "La settimana scorsa è caduta in giardino e si è fatta male a una gamba.",
+      "speaker": "A"
+    },
+    {
+      "en": "It's nothing serious, but she can't walk very well.",
+      "it": "Non è niente di grave, ma non riesce a camminare molto bene.",
+      "speaker": "A"
+    },
+    {
+      "en": "Poor Grandma. Okay, I'll come.",
+      "it": "Povera nonna. Va bene, vengo.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "What are we going to do there?",
+      "it": "Cosa faremo là?",
+      "speaker": "B"
+    },
+    {
+      "en": "We're going to clean her house and do her shopping.",
+      "it": "Le puliremo la casa e le faremo la spesa.",
+      "speaker": "A"
+    },
+    {
+      "en": "And your dad is going to fix the kitchen door.",
+      "it": "E tuo papà aggiusterà la porta della cucina.",
+      "speaker": "A"
+    },
+    {
+      "en": "Can I bring my video games?",
+      "it": "Posso portare i miei videogiochi?",
+      "speaker": "B"
+    },
+    {
+      "en": "Sure, but I want you to spend some time with her too.",
+      "it": "Certo, ma voglio che passi un po' di tempo anche con lei.",
+      "speaker": "A"
+    },
+    {
+      "en": "She always asks about you.",
+      "it": "Chiede sempre di te.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Okay. Maybe she can teach me that card game again.",
+      "it": "Va bene. Magari può insegnarmi di nuovo quel gioco di carte.",
+      "speaker": "B"
+    },
+    {
+      "en": "She'll love that.",
+      "it": "Ne sarà contentissima.",
+      "speaker": "A"
+    },
+    {
+      "en": "And she's going to make her famous apple pie for you.",
+      "it": "E preparerà per te la sua famosa torta di mele.",
+      "speaker": "A"
+    },
+    {
+      "en": "Really? Then I'm definitely coming!",
+      "it": "Davvero? Allora vengo di sicuro!",
+      "speaker": "B"
+    },
+    {
+      "en": "I knew you'd say that.",
+      "it": "Sapevo che l'avresti detto.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "we're going to visit Grandma",
+      "it": "andiamo a trovare la nonna"
+    },
+    {
+      "en": "this weekend",
+      "it": "questo fine settimana"
+    },
+    {
+      "en": "two weeks ago",
+      "it": "due settimane fa"
+    },
+    {
+      "en": "she isn't feeling very well",
+      "it": "non si sente molto bene"
+    },
+    {
+      "en": "what's wrong with her",
+      "it": "che cos'ha"
+    },
+    {
+      "en": "fell in the garden",
+      "it": "è caduta in giardino"
+    },
+    {
+      "en": "last week",
+      "it": "la settimana scorsa"
+    },
+    {
+      "en": "hurt her leg",
+      "it": "si è fatta male a una gamba"
+    },
+    {
+      "en": "it's nothing serious",
+      "it": "non è niente di grave"
+    },
+    {
+      "en": "can't walk very well",
+      "it": "non riesce a camminare molto bene"
+    },
+    {
+      "en": "poor Grandma",
+      "it": "povera nonna"
+    },
+    {
+      "en": "I'll come",
+      "it": "vengo"
+    },
+    {
+      "en": "what are we going to do",
+      "it": "cosa faremo"
+    },
+    {
+      "en": "clean her house",
+      "it": "pulirle la casa"
+    },
+    {
+      "en": "do her shopping",
+      "it": "farle la spesa"
+    },
+    {
+      "en": "is going to fix",
+      "it": "aggiusterà"
+    },
+    {
+      "en": "the kitchen door",
+      "it": "la porta della cucina"
+    },
+    {
+      "en": "video games",
+      "it": "videogiochi"
+    },
+    {
+      "en": "I want you to spend",
+      "it": "voglio che passi"
+    },
+    {
+      "en": "some time with her",
+      "it": "un po' di tempo con lei"
+    },
+    {
+      "en": "asks about you",
+      "it": "chiede di te"
+    },
+    {
+      "en": "teach me",
+      "it": "insegnarmi"
+    },
+    {
+      "en": "card game",
+      "it": "gioco di carte"
+    },
+    {
+      "en": "she'll love that",
+      "it": "ne sarà contentissima"
+    },
+    {
+      "en": "she's going to make",
+      "it": "preparerà"
+    },
+    {
+      "en": "famous apple pie",
+      "it": "famosa torta di mele"
+    },
+    {
+      "en": "I'm definitely coming",
+      "it": "vengo di sicuro"
+    },
+    {
+      "en": "I knew you'd say that",
+      "it": "sapevo che l'avresti detto"
+    },
+    {
+      "en": "Mom",
+      "it": "mamma"
+    },
+    {
+      "en": "Leo",
+      "it": "Leo (nome)"
+    },
+    {
+      "en": "Grandma",
+      "it": "nonna"
+    },
+    {
+      "en": "weekend",
+      "it": "fine settimana"
+    },
+    {
+      "en": "feeling",
+      "it": "sentendosi"
+    },
+    {
+      "en": "wrong",
+      "it": "che non va"
+    },
+    {
+      "en": "fell",
+      "it": "è caduta"
+    },
+    {
+      "en": "garden",
+      "it": "giardino"
+    },
+    {
+      "en": "hurt",
+      "it": "si è fatta male a"
+    },
+    {
+      "en": "leg",
+      "it": "gamba"
+    },
+    {
+      "en": "serious",
+      "it": "grave, serio"
+    },
+    {
+      "en": "walk",
+      "it": "camminare"
+    },
+    {
+      "en": "poor",
+      "it": "povero"
+    },
+    {
+      "en": "clean",
+      "it": "pulire"
+    },
+    {
+      "en": "shopping",
+      "it": "spesa"
+    },
+    {
+      "en": "dad",
+      "it": "papà"
+    },
+    {
+      "en": "fix",
+      "it": "aggiustare"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "video",
+      "it": "video"
+    },
+    {
+      "en": "games",
+      "it": "giochi"
+    },
+    {
+      "en": "spend",
+      "it": "passare"
+    },
+    {
+      "en": "teach",
+      "it": "insegnare"
+    },
+    {
+      "en": "card",
+      "it": "carta"
+    },
+    {
+      "en": "game",
+      "it": "gioco"
+    },
+    {
+      "en": "she'll",
+      "it": "lei + futuro"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "apple",
+      "it": "mela"
+    },
+    {
+      "en": "pie",
+      "it": "torta (ripiena)"
+    },
+    {
+      "en": "definitely",
+      "it": "di sicuro"
+    },
+    {
+      "en": "coming",
+      "it": "venendo"
+    },
+    {
+      "en": "you'd",
+      "it": "tu + condizionale"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "knew",
+      "it": "sapeva, conosceva"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "asks",
+      "it": "chiede"
+    },
+    {
+      "en": "visit",
+      "it": "visitare, andare a trovare"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

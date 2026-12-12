@@ -1,0 +1,931 @@
+{
+  "id": "en.reading.people-reconnecting",
+  "level": "B2",
+  "topic": "people",
+  "title": "Running into an Old Friend",
+  "titleIt": "Incontrare per caso un vecchio amico",
+  "speakers": {
+    "A": "Laura",
+    "B": "Ben"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Ben? Ben Walker? I can't believe it!",
+      "it": "Ben? Ben Walker? Non ci posso credere!",
+      "speaker": "A"
+    },
+    {
+      "en": "Laura! Wow, it must have been... what, fifteen years?",
+      "it": "Laura! Wow, saranno passati... quanto, quindici anni?",
+      "speaker": "B"
+    },
+    {
+      "en": "At least! The last time I saw you was at our graduation party.",
+      "it": "Almeno! L'ultima volta che ti ho visto è stato alla nostra festa di diploma.",
+      "speaker": "A"
+    },
+    {
+      "en": "You haven't changed a bit. What are you doing in Denver?",
+      "it": "Non sei cambiata per niente. Cosa ci fai a Denver?",
+      "speaker": "B"
+    },
+    {
+      "en": "I moved here five years ago for work. I'm an architect now.",
+      "it": "Mi sono trasferita qui cinque anni fa per lavoro. Adesso faccio l'architetta.",
+      "speaker": "A"
+    },
+    {
+      "en": "What about you? Last I heard, you were living in Europe.",
+      "it": "E tu? Per quel che sapevo, vivevi in Europa.",
+      "speaker": "A"
+    },
+    {
+      "en": "I was, for almost ten years. I taught English in Spain and then in Germany.",
+      "it": "Sì, per quasi dieci anni. Ho insegnato inglese in Spagna e poi in Germania.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "I came back last year when my mother got sick.",
+      "it": "Sono tornato l'anno scorso quando mia madre si è ammalata.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oh, I'm sorry to hear that. How is she now?",
+      "it": "Oh, mi dispiace saperlo. Come sta ora?",
+      "speaker": "A"
+    },
+    {
+      "en": "Much better, thanks. She's fully recovered.",
+      "it": "Molto meglio, grazie. Si è ripresa del tutto.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm so glad. You know, I always wondered what happened to you.",
+      "it": "Ne sono felice. Sai, mi sono sempre chiesta che fine avessi fatto.",
+      "speaker": "A"
+    },
+    {
+      "en": "You just disappeared after college.",
+      "it": "Dopo l'università sei semplicemente sparito.",
+      "speaker": "A"
+    },
+    {
+      "en": "I know, and I'm sorry about that.",
+      "it": "Lo so, e mi dispiace.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "To be honest, I was going through a difficult time back then, and I didn't want anyone to see it.",
+      "it": "A dire il vero, a quel tempo stavo passando un periodo difficile e non volevo che nessuno se ne accorgesse.",
+      "speaker": "B"
+    },
+    {
+      "en": "I should have reached out, but the longer I waited, the harder it got.",
+      "it": "Avrei dovuto farmi sentire, ma più aspettavo, più diventava difficile.",
+      "speaker": "B"
+    },
+    {
+      "en": "I understand. We were all a bit lost at that age.",
+      "it": "Capisco. Eravamo tutti un po' persi a quell'età.",
+      "speaker": "A"
+    },
+    {
+      "en": "Are you still in touch with anyone from our group?",
+      "it": "Sei ancora in contatto con qualcuno del nostro gruppo?",
+      "speaker": "A"
+    },
+    {
+      "en": "Not really. I heard Mark got married and has three kids, but that's about it.",
+      "it": "Non proprio. Ho sentito che Mark si è sposato e ha tre figli, ma niente di più.",
+      "speaker": "B"
+    },
+    {
+      "en": "Listen, I'm late for a meeting, but we have to catch up properly.",
+      "it": "Senti, sono in ritardo per una riunione, ma dobbiamo raccontarci tutto per bene.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Are you free for dinner sometime this week?",
+      "it": "Sei libero per una cena uno di questi giorni?",
+      "speaker": "A"
+    },
+    {
+      "en": "I'd love that. How about Thursday?",
+      "it": "Mi farebbe molto piacere. Che ne dici di giovedì?",
+      "speaker": "B"
+    },
+    {
+      "en": "Thursday's perfect. Give me your number.",
+      "it": "Giovedì è perfetto. Dammi il tuo numero.",
+      "speaker": "A"
+    },
+    {
+      "en": "Here. And this time, I promise I won't disappear.",
+      "it": "Ecco. E stavolta prometto che non sparirò.",
+      "speaker": "B"
+    },
+    {
+      "en": "You'd better not!",
+      "it": "Sarà meglio!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I can't believe it",
+      "it": "non ci posso credere"
+    },
+    {
+      "en": "it must have been",
+      "it": "saranno passati"
+    },
+    {
+      "en": "fifteen years",
+      "it": "quindici anni"
+    },
+    {
+      "en": "at least",
+      "it": "almeno"
+    },
+    {
+      "en": "the last time I saw you",
+      "it": "l'ultima volta che ti ho visto"
+    },
+    {
+      "en": "graduation party",
+      "it": "festa di diploma"
+    },
+    {
+      "en": "you haven't changed a bit",
+      "it": "non sei cambiata per niente"
+    },
+    {
+      "en": "what are you doing in Denver",
+      "it": "cosa ci fai a Denver"
+    },
+    {
+      "en": "moved here",
+      "it": "mi sono trasferita qui"
+    },
+    {
+      "en": "five years ago",
+      "it": "cinque anni fa"
+    },
+    {
+      "en": "for work",
+      "it": "per lavoro"
+    },
+    {
+      "en": "I'm an architect",
+      "it": "faccio l'architetta"
+    },
+    {
+      "en": "what about you",
+      "it": "e tu"
+    },
+    {
+      "en": "last I heard",
+      "it": "per quel che sapevo"
+    },
+    {
+      "en": "you were living in Europe",
+      "it": "vivevi in Europa"
+    },
+    {
+      "en": "I was",
+      "it": "sì (lo ero)"
+    },
+    {
+      "en": "for almost ten years",
+      "it": "per quasi dieci anni"
+    },
+    {
+      "en": "taught English",
+      "it": "ho insegnato inglese"
+    },
+    {
+      "en": "came back",
+      "it": "sono tornato"
+    },
+    {
+      "en": "last year",
+      "it": "l'anno scorso"
+    },
+    {
+      "en": "got sick",
+      "it": "si è ammalata"
+    },
+    {
+      "en": "I'm sorry to hear that",
+      "it": "mi dispiace saperlo"
+    },
+    {
+      "en": "how is she now",
+      "it": "come sta ora"
+    },
+    {
+      "en": "much better",
+      "it": "molto meglio"
+    },
+    {
+      "en": "fully recovered",
+      "it": "si è ripresa del tutto"
+    },
+    {
+      "en": "I'm so glad",
+      "it": "ne sono felice"
+    },
+    {
+      "en": "I always wondered",
+      "it": "mi sono sempre chiesta"
+    },
+    {
+      "en": "what happened to you",
+      "it": "che fine avessi fatto"
+    },
+    {
+      "en": "after college",
+      "it": "dopo l'università"
+    },
+    {
+      "en": "I'm sorry about that",
+      "it": "mi dispiace"
+    },
+    {
+      "en": "to be honest",
+      "it": "a dire il vero"
+    },
+    {
+      "en": "going through a difficult time",
+      "it": "passando un periodo difficile"
+    },
+    {
+      "en": "back then",
+      "it": "a quel tempo"
+    },
+    {
+      "en": "I didn't want anyone to see it",
+      "it": "non volevo che nessuno se ne accorgesse"
+    },
+    {
+      "en": "I should have reached out",
+      "it": "avrei dovuto farmi sentire"
+    },
+    {
+      "en": "the longer I waited, the harder it got",
+      "it": "più aspettavo, più diventava difficile"
+    },
+    {
+      "en": "a bit lost",
+      "it": "un po' persi"
+    },
+    {
+      "en": "at that age",
+      "it": "a quell'età"
+    },
+    {
+      "en": "still in touch with",
+      "it": "ancora in contatto con"
+    },
+    {
+      "en": "not really",
+      "it": "non proprio"
+    },
+    {
+      "en": "got married",
+      "it": "si è sposato"
+    },
+    {
+      "en": "that's about it",
+      "it": "niente di più"
+    },
+    {
+      "en": "I'm late for a meeting",
+      "it": "sono in ritardo per una riunione"
+    },
+    {
+      "en": "catch up properly",
+      "it": "raccontarsi tutto per bene"
+    },
+    {
+      "en": "are you free for dinner",
+      "it": "sei libero per cena"
+    },
+    {
+      "en": "sometime this week",
+      "it": "uno di questi giorni, in settimana"
+    },
+    {
+      "en": "I'd love that",
+      "it": "mi farebbe molto piacere"
+    },
+    {
+      "en": "how about Thursday",
+      "it": "che ne dici di giovedì"
+    },
+    {
+      "en": "give me your number",
+      "it": "dammi il tuo numero"
+    },
+    {
+      "en": "this time",
+      "it": "stavolta"
+    },
+    {
+      "en": "I promise",
+      "it": "prometto"
+    },
+    {
+      "en": "you'd better not",
+      "it": "sarà meglio di no"
+    },
+    {
+      "en": "Laura",
+      "it": "Laura (nome)"
+    },
+    {
+      "en": "Ben",
+      "it": "Ben (nome)"
+    },
+    {
+      "en": "Walker",
+      "it": "Walker (cognome)"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "wow",
+      "it": "wow"
+    },
+    {
+      "en": "must",
+      "it": "deve (deduzione)"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "least",
+      "it": "minimo (at least: almeno)"
+    },
+    {
+      "en": "saw",
+      "it": "vidi"
+    },
+    {
+      "en": "graduation",
+      "it": "diploma, laurea"
+    },
+    {
+      "en": "party",
+      "it": "festa"
+    },
+    {
+      "en": "changed",
+      "it": "cambiato"
+    },
+    {
+      "en": "bit",
+      "it": "pochino (not a bit: per niente)"
+    },
+    {
+      "en": "doing",
+      "it": "facendo"
+    },
+    {
+      "en": "Denver",
+      "it": "Denver (città)"
+    },
+    {
+      "en": "moved",
+      "it": "trasferita"
+    },
+    {
+      "en": "architect",
+      "it": "architetto, architetta"
+    },
+    {
+      "en": "heard",
+      "it": "sentito"
+    },
+    {
+      "en": "living",
+      "it": "vivendo"
+    },
+    {
+      "en": "Europe",
+      "it": "Europa"
+    },
+    {
+      "en": "taught",
+      "it": "insegnai"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "Spain",
+      "it": "Spagna"
+    },
+    {
+      "en": "Germany",
+      "it": "Germania"
+    },
+    {
+      "en": "came",
+      "it": "tornai"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    },
+    {
+      "en": "got",
+      "it": "diventò (got sick: si ammalò)"
+    },
+    {
+      "en": "sick",
+      "it": "malato"
+    },
+    {
+      "en": "hear",
+      "it": "sentire"
+    },
+    {
+      "en": "recovered",
+      "it": "guarito, ripreso"
+    },
+    {
+      "en": "fully",
+      "it": "completamente"
+    },
+    {
+      "en": "glad",
+      "it": "contento"
+    },
+    {
+      "en": "wondered",
+      "it": "mi sono chiesta"
+    },
+    {
+      "en": "happened",
+      "it": "successo"
+    },
+    {
+      "en": "disappeared",
+      "it": "sparito"
+    },
+    {
+      "en": "college",
+      "it": "università"
+    },
+    {
+      "en": "honest",
+      "it": "sincero"
+    },
+    {
+      "en": "going",
+      "it": "passando (going through: attraversare)"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "anyone",
+      "it": "nessuno (nelle negazioni)"
+    },
+    {
+      "en": "reached",
+      "it": "raggiunto (reach out: farsi sentire)"
+    },
+    {
+      "en": "longer",
+      "it": "più a lungo"
+    },
+    {
+      "en": "waited",
+      "it": "aspettavo"
+    },
+    {
+      "en": "harder",
+      "it": "più difficile"
+    },
+    {
+      "en": "lost",
+      "it": "perso"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "touch",
+      "it": "contatto"
+    },
+    {
+      "en": "group",
+      "it": "gruppo"
+    },
+    {
+      "en": "Mark",
+      "it": "Mark (nome)"
+    },
+    {
+      "en": "married",
+      "it": "sposato"
+    },
+    {
+      "en": "kids",
+      "it": "figli"
+    },
+    {
+      "en": "listen",
+      "it": "senti"
+    },
+    {
+      "en": "late",
+      "it": "in ritardo"
+    },
+    {
+      "en": "meeting",
+      "it": "riunione"
+    },
+    {
+      "en": "catch",
+      "it": "raccontarsi (con up)"
+    },
+    {
+      "en": "properly",
+      "it": "per bene"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "sometime",
+      "it": "prima o poi, uno di questi giorni"
+    },
+    {
+      "en": "Thursday",
+      "it": "giovedì"
+    },
+    {
+      "en": "Thursday's",
+      "it": "giovedì è"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "promise",
+      "it": "prometto"
+    },
+    {
+      "en": "disappear",
+      "it": "sparire"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "haven't",
+      "it": "non ho, non hanno"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "won't",
+      "it": "non (al futuro)"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "you'd",
+      "it": "tu + condizionale"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "sorry",
+      "it": "scusa, mi dispiace"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "understand",
+      "it": "capire"
+    }
+  ]
+}

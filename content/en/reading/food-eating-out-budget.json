@@ -1,0 +1,718 @@
+{
+  "id": "en.reading.food-eating-out-budget",
+  "level": "B1",
+  "topic": "food",
+  "title": "Eating Out on a Budget",
+  "titleIt": "Mangiare fuori spendendo poco",
+  "sentences": [
+    {
+      "en": "Eating out in the United States can be surprisingly expensive.",
+      "it": "Mangiare fuori negli Stati Uniti può essere sorprendentemente caro."
+    },
+    {
+      "en": "The price on the menu is never the final price, because tax and tip are added at the end.",
+      "it": "Il prezzo sul menù non è mai quello finale, perché tasse e mancia si aggiungono alla fine."
+    },
+    {
+      "en": "If you're a student or you're traveling, here are a few tips that might help you save money.",
+      "it": "Se sei uno studente o sei in viaggio, ecco qualche consiglio che potrebbe aiutarti a risparmiare."
+    },
+    {
+      "en": "First of all, you should go out for lunch rather than dinner.",
+      "it": "Prima di tutto, dovresti uscire a pranzo piuttosto che a cena.",
+      "p": true
+    },
+    {
+      "en": "Many restaurants offer lunch specials, which are often the same dishes at a lower price.",
+      "it": "Molti ristoranti offrono menù del pranzo, che spesso sono gli stessi piatti a un prezzo più basso."
+    },
+    {
+      "en": "You should also look out for happy hour, when drinks and appetizers are cheaper.",
+      "it": "Dovresti anche fare attenzione all'happy hour, quando bevande e stuzzichini costano meno."
+    },
+    {
+      "en": "Second, don't order drinks you don't need.",
+      "it": "Secondo, non ordinare bevande che non ti servono.",
+      "p": true
+    },
+    {
+      "en": "In most restaurants, tap water is free, while a soda can cost three or four dollars.",
+      "it": "Nella maggior parte dei ristoranti l'acqua del rubinetto è gratuita, mentre una bibita può costare tre o quattro dollari."
+    },
+    {
+      "en": "Portions are usually huge, so you could share a main course with a friend.",
+      "it": "Le porzioni di solito sono enormi, quindi potresti dividere un secondo piatto con un amico."
+    },
+    {
+      "en": "If you can't finish your meal, it's completely normal to ask for a box and take the leftovers home.",
+      "it": "Se non riesci a finire il tuo pasto, è del tutto normale chiedere un contenitore e portare a casa gli avanzi."
+    },
+    {
+      "en": "Finally, try the places where local people eat.",
+      "it": "Infine, prova i posti dove mangia la gente del posto.",
+      "p": true
+    },
+    {
+      "en": "Diners, food trucks, and small family restaurants are often better and cheaper than the places near tourist attractions.",
+      "it": "Le tavole calde, i furgoni del cibo e i piccoli ristoranti a gestione familiare sono spesso migliori e più economici dei locali vicino alle attrazioni turistiche."
+    },
+    {
+      "en": "You shouldn't skip the tip, though.",
+      "it": "Però non dovresti saltare la mancia."
+    },
+    {
+      "en": "Servers depend on tips, and fifteen to twenty percent is expected.",
+      "it": "I camerieri vivono di mance, e ci si aspetta dal quindici al venti per cento."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "eating out",
+      "it": "mangiare fuori"
+    },
+    {
+      "en": "the United States",
+      "it": "gli Stati Uniti"
+    },
+    {
+      "en": "United States",
+      "it": "Stati Uniti"
+    },
+    {
+      "en": "can be surprisingly expensive",
+      "it": "può essere sorprendentemente caro"
+    },
+    {
+      "en": "the final price",
+      "it": "il prezzo finale"
+    },
+    {
+      "en": "tax and tip",
+      "it": "tasse e mancia"
+    },
+    {
+      "en": "are added at the end",
+      "it": "si aggiungono alla fine"
+    },
+    {
+      "en": "you're traveling",
+      "it": "sei in viaggio"
+    },
+    {
+      "en": "here are",
+      "it": "ecco"
+    },
+    {
+      "en": "a few tips",
+      "it": "qualche consiglio"
+    },
+    {
+      "en": "might help you",
+      "it": "potrebbe aiutarti"
+    },
+    {
+      "en": "save money",
+      "it": "risparmiare"
+    },
+    {
+      "en": "first of all",
+      "it": "prima di tutto"
+    },
+    {
+      "en": "you should",
+      "it": "dovresti"
+    },
+    {
+      "en": "go out for lunch",
+      "it": "uscire a pranzo"
+    },
+    {
+      "en": "rather than",
+      "it": "piuttosto che"
+    },
+    {
+      "en": "lunch specials",
+      "it": "menù del pranzo (offerte)"
+    },
+    {
+      "en": "at a lower price",
+      "it": "a un prezzo più basso"
+    },
+    {
+      "en": "look out for",
+      "it": "fare attenzione a, cercare"
+    },
+    {
+      "en": "happy hour",
+      "it": "happy hour (ora con prezzi scontati)"
+    },
+    {
+      "en": "you don't need",
+      "it": "che non ti servono"
+    },
+    {
+      "en": "in most restaurants",
+      "it": "nella maggior parte dei ristoranti"
+    },
+    {
+      "en": "tap water",
+      "it": "acqua del rubinetto"
+    },
+    {
+      "en": "main course",
+      "it": "secondo piatto, piatto principale"
+    },
+    {
+      "en": "can't finish",
+      "it": "non riesci a finire"
+    },
+    {
+      "en": "ask for a box",
+      "it": "chiedere un contenitore (per portare via)"
+    },
+    {
+      "en": "take the leftovers home",
+      "it": "portare a casa gli avanzi"
+    },
+    {
+      "en": "local people",
+      "it": "gente del posto"
+    },
+    {
+      "en": "family restaurants",
+      "it": "ristoranti a gestione familiare"
+    },
+    {
+      "en": "tourist attractions",
+      "it": "attrazioni turistiche"
+    },
+    {
+      "en": "you shouldn't skip the tip",
+      "it": "non dovresti saltare la mancia"
+    },
+    {
+      "en": "depend on",
+      "it": "dipendono da, vivono di"
+    },
+    {
+      "en": "fifteen to twenty percent",
+      "it": "dal quindici al venti per cento"
+    },
+    {
+      "en": "is expected",
+      "it": "ci si aspetta"
+    },
+    {
+      "en": "eating",
+      "it": "mangiare"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "United",
+      "it": "Uniti"
+    },
+    {
+      "en": "States",
+      "it": "Stati"
+    },
+    {
+      "en": "surprisingly",
+      "it": "sorprendentemente"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "price",
+      "it": "prezzo"
+    },
+    {
+      "en": "menu",
+      "it": "menù"
+    },
+    {
+      "en": "final",
+      "it": "finale"
+    },
+    {
+      "en": "tax",
+      "it": "tasse"
+    },
+    {
+      "en": "tip",
+      "it": "mancia"
+    },
+    {
+      "en": "added",
+      "it": "aggiunto"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "student",
+      "it": "studente"
+    },
+    {
+      "en": "traveling",
+      "it": "viaggiando"
+    },
+    {
+      "en": "tips",
+      "it": "consigli, mance"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "save",
+      "it": "risparmiare"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "lunch",
+      "it": "pranzo"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "offer",
+      "it": "offrono"
+    },
+    {
+      "en": "specials",
+      "it": "offerte, piatti speciali"
+    },
+    {
+      "en": "dishes",
+      "it": "piatti"
+    },
+    {
+      "en": "lower",
+      "it": "più basso"
+    },
+    {
+      "en": "look",
+      "it": "guardare (look out for: fare attenzione a)"
+    },
+    {
+      "en": "happy",
+      "it": "felice"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "drinks",
+      "it": "bevande"
+    },
+    {
+      "en": "appetizers",
+      "it": "stuzzichini, antipasti"
+    },
+    {
+      "en": "cheaper",
+      "it": "più economico"
+    },
+    {
+      "en": "order",
+      "it": "ordinare"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "tap",
+      "it": "rubinetto"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "free",
+      "it": "gratuito"
+    },
+    {
+      "en": "soda",
+      "it": "bibita gassata"
+    },
+    {
+      "en": "cost",
+      "it": "costare"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "portions",
+      "it": "porzioni"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "huge",
+      "it": "enorme"
+    },
+    {
+      "en": "share",
+      "it": "dividere, condividere"
+    },
+    {
+      "en": "main",
+      "it": "principale"
+    },
+    {
+      "en": "course",
+      "it": "portata, piatto"
+    },
+    {
+      "en": "finish",
+      "it": "finire"
+    },
+    {
+      "en": "meal",
+      "it": "pasto"
+    },
+    {
+      "en": "completely",
+      "it": "del tutto"
+    },
+    {
+      "en": "normal",
+      "it": "normale"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "box",
+      "it": "contenitore, scatola"
+    },
+    {
+      "en": "take",
+      "it": "portare"
+    },
+    {
+      "en": "leftovers",
+      "it": "avanzi"
+    },
+    {
+      "en": "finally",
+      "it": "infine"
+    },
+    {
+      "en": "try",
+      "it": "prova"
+    },
+    {
+      "en": "places",
+      "it": "posti, locali"
+    },
+    {
+      "en": "local",
+      "it": "del posto, locale"
+    },
+    {
+      "en": "eat",
+      "it": "mangiano"
+    },
+    {
+      "en": "diners",
+      "it": "tavole calde (locali economici)"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "trucks",
+      "it": "furgoni"
+    },
+    {
+      "en": "family",
+      "it": "famiglia, familiare"
+    },
+    {
+      "en": "tourist",
+      "it": "turistico"
+    },
+    {
+      "en": "attractions",
+      "it": "attrazioni"
+    },
+    {
+      "en": "skip",
+      "it": "saltare"
+    },
+    {
+      "en": "though",
+      "it": "però"
+    },
+    {
+      "en": "servers",
+      "it": "camerieri"
+    },
+    {
+      "en": "depend",
+      "it": "dipendono"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "percent",
+      "it": "per cento"
+    },
+    {
+      "en": "expected",
+      "it": "previsto, atteso"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "shouldn't",
+      "it": "non dovrebbe"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "friend",
+      "it": "amico, amica"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    }
+  ]
+}

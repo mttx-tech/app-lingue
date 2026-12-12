@@ -1,0 +1,860 @@
+{
+  "id": "en.reading.home-furnishing-budget",
+  "level": "B1",
+  "topic": "home",
+  "title": "Furnishing on a Budget",
+  "titleIt": "Arredare con pochi soldi",
+  "speakers": {
+    "A": "Lena",
+    "B": "Tyler"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "So, this is our new place! What do you think?",
+      "it": "Allora, questa è la nostra nuova casa! Che ne pensi?",
+      "speaker": "A"
+    },
+    {
+      "en": "It's great, but it's completely empty.",
+      "it": "È fantastica, ma è completamente vuota.",
+      "speaker": "B"
+    },
+    {
+      "en": "We don't even have a bed.",
+      "it": "Non abbiamo nemmeno un letto.",
+      "speaker": "B"
+    },
+    {
+      "en": "I know. And we've only got about a thousand dollars left after paying the deposit.",
+      "it": "Lo so. E ci sono rimasti solo un migliaio di dollari dopo aver pagato il deposito.",
+      "speaker": "A"
+    },
+    {
+      "en": "A thousand dollars won't go very far.",
+      "it": "Con mille dollari non si va molto lontano.",
+      "speaker": "B"
+    },
+    {
+      "en": "A new sofa alone can cost that much.",
+      "it": "Solo un divano nuovo può costare tanto.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's why I don't want to buy everything new.",
+      "it": "Per questo non voglio comprare tutto nuovo.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "We could look for secondhand furniture online.",
+      "it": "Potremmo cercare mobili usati online.",
+      "speaker": "A"
+    },
+    {
+      "en": "People often sell nice things really cheaply when they move.",
+      "it": "Spesso la gente vende cose belle a pochissimo quando trasloca.",
+      "speaker": "A"
+    },
+    {
+      "en": "Good idea. My cousin got a dining table and four chairs for fifty dollars last month.",
+      "it": "Buona idea. Il mese scorso mio cugino ha preso un tavolo da pranzo e quattro sedie per cinquanta dollari.",
+      "speaker": "B"
+    },
+    {
+      "en": "Exactly. And there are thrift stores in this neighborhood too.",
+      "it": "Esatto. E ci sono anche negozi dell'usato in questo quartiere.",
+      "speaker": "A"
+    },
+    {
+      "en": "But what about the bed? I don't want a used mattress.",
+      "it": "E il letto? Non voglio un materasso usato.",
+      "speaker": "B"
+    },
+    {
+      "en": "Me neither. Let's spend more on the mattress, because we use it every night.",
+      "it": "Nemmeno io. Spendiamo di più per il materasso, perché lo usiamo ogni notte.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "For the rest, we can be creative.",
+      "it": "Per il resto possiamo essere creativi.",
+      "speaker": "A"
+    },
+    {
+      "en": "My parents have some furniture in their garage that they never use.",
+      "it": "I miei genitori hanno dei mobili in garage che non usano mai.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm sure they'd be happy to give us a bookcase and a desk.",
+      "it": "Sono sicuro che sarebbero felici di darci una libreria e una scrivania.",
+      "speaker": "B"
+    },
+    {
+      "en": "Perfect. And I can paint them to match the walls.",
+      "it": "Perfetto. E io posso dipingerli in modo che si abbinino alle pareti.",
+      "speaker": "A"
+    },
+    {
+      "en": "What about lamps and curtains?",
+      "it": "E le lampade e le tende?",
+      "speaker": "B"
+    },
+    {
+      "en": "Those we can find at the discount store.",
+      "it": "Quelle le troviamo al discount.",
+      "speaker": "A"
+    },
+    {
+      "en": "And I've seen some great ideas online for making shelves out of old wooden boxes.",
+      "it": "E ho visto online delle ottime idee per fare mensole con vecchie cassette di legno.",
+      "speaker": "A"
+    },
+    {
+      "en": "You've really thought about this, haven't you?",
+      "it": "Ci hai pensato davvero, eh?",
+      "speaker": "B"
+    },
+    {
+      "en": "I've been planning it since we signed the lease!",
+      "it": "Ci penso da quando abbiamo firmato il contratto!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "our new place",
+      "it": "la nostra nuova casa"
+    },
+    {
+      "en": "what do you think",
+      "it": "che ne pensi"
+    },
+    {
+      "en": "completely empty",
+      "it": "completamente vuota"
+    },
+    {
+      "en": "we don't even have a bed",
+      "it": "non abbiamo nemmeno un letto"
+    },
+    {
+      "en": "we've only got about a thousand dollars left",
+      "it": "ci sono rimasti solo un migliaio di dollari"
+    },
+    {
+      "en": "paying the deposit",
+      "it": "pagato il deposito"
+    },
+    {
+      "en": "won't go very far",
+      "it": "non si va molto lontano"
+    },
+    {
+      "en": "a new sofa alone",
+      "it": "solo un divano nuovo"
+    },
+    {
+      "en": "can cost that much",
+      "it": "può costare tanto"
+    },
+    {
+      "en": "that's why",
+      "it": "per questo"
+    },
+    {
+      "en": "secondhand furniture",
+      "it": "mobili usati"
+    },
+    {
+      "en": "really cheaply",
+      "it": "a pochissimo"
+    },
+    {
+      "en": "when they move",
+      "it": "quando traslocano"
+    },
+    {
+      "en": "good idea",
+      "it": "buona idea"
+    },
+    {
+      "en": "dining table",
+      "it": "tavolo da pranzo"
+    },
+    {
+      "en": "for fifty dollars",
+      "it": "per cinquanta dollari"
+    },
+    {
+      "en": "last month",
+      "it": "il mese scorso"
+    },
+    {
+      "en": "thrift stores",
+      "it": "negozi dell'usato"
+    },
+    {
+      "en": "in this neighborhood",
+      "it": "in questo quartiere"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "used mattress",
+      "it": "materasso usato"
+    },
+    {
+      "en": "me neither",
+      "it": "nemmeno io"
+    },
+    {
+      "en": "spend more on",
+      "it": "spendere di più per"
+    },
+    {
+      "en": "every night",
+      "it": "ogni notte"
+    },
+    {
+      "en": "for the rest",
+      "it": "per il resto"
+    },
+    {
+      "en": "be creative",
+      "it": "essere creativi"
+    },
+    {
+      "en": "I'm sure",
+      "it": "sono sicuro"
+    },
+    {
+      "en": "they'd be happy to",
+      "it": "sarebbero felici di"
+    },
+    {
+      "en": "to match the walls",
+      "it": "in modo che si abbinino alle pareti"
+    },
+    {
+      "en": "discount store",
+      "it": "discount (negozio a prezzi bassi)"
+    },
+    {
+      "en": "making shelves out of",
+      "it": "fare mensole con"
+    },
+    {
+      "en": "old wooden boxes",
+      "it": "vecchie cassette di legno"
+    },
+    {
+      "en": "you've really thought about this",
+      "it": "ci hai pensato davvero"
+    },
+    {
+      "en": "haven't you",
+      "it": "eh, vero"
+    },
+    {
+      "en": "I've been planning it since",
+      "it": "ci penso da quando"
+    },
+    {
+      "en": "signed the lease",
+      "it": "firmato il contratto"
+    },
+    {
+      "en": "Lena",
+      "it": "Lena (nome)"
+    },
+    {
+      "en": "Tyler",
+      "it": "Tyler (nome)"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "place",
+      "it": "casa, posto"
+    },
+    {
+      "en": "think",
+      "it": "pensi"
+    },
+    {
+      "en": "great",
+      "it": "fantastico"
+    },
+    {
+      "en": "completely",
+      "it": "completamente"
+    },
+    {
+      "en": "empty",
+      "it": "vuoto"
+    },
+    {
+      "en": "bed",
+      "it": "letto"
+    },
+    {
+      "en": "got",
+      "it": "avere (we've got: abbiamo)"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "left",
+      "it": "rimasto"
+    },
+    {
+      "en": "paying",
+      "it": "pagare"
+    },
+    {
+      "en": "deposit",
+      "it": "deposito"
+    },
+    {
+      "en": "sofa",
+      "it": "divano"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    },
+    {
+      "en": "cost",
+      "it": "costare"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "secondhand",
+      "it": "usato"
+    },
+    {
+      "en": "furniture",
+      "it": "mobili"
+    },
+    {
+      "en": "online",
+      "it": "online"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "sell",
+      "it": "vendono"
+    },
+    {
+      "en": "nice",
+      "it": "bello"
+    },
+    {
+      "en": "cheaply",
+      "it": "a buon prezzo"
+    },
+    {
+      "en": "move",
+      "it": "traslocano"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "cousin",
+      "it": "cugino"
+    },
+    {
+      "en": "dining",
+      "it": "pranzo"
+    },
+    {
+      "en": "table",
+      "it": "tavolo"
+    },
+    {
+      "en": "chairs",
+      "it": "sedie"
+    },
+    {
+      "en": "fifty",
+      "it": "cinquanta"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "exactly",
+      "it": "esatto"
+    },
+    {
+      "en": "thrift",
+      "it": "risparmio (thrift store: negozio dell'usato)"
+    },
+    {
+      "en": "stores",
+      "it": "negozi"
+    },
+    {
+      "en": "neighborhood",
+      "it": "quartiere"
+    },
+    {
+      "en": "used",
+      "it": "usato"
+    },
+    {
+      "en": "mattress",
+      "it": "materasso"
+    },
+    {
+      "en": "neither",
+      "it": "nemmeno"
+    },
+    {
+      "en": "spend",
+      "it": "spendere"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "rest",
+      "it": "resto"
+    },
+    {
+      "en": "creative",
+      "it": "creativo"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "garage",
+      "it": "garage"
+    },
+    {
+      "en": "sure",
+      "it": "sicuro"
+    },
+    {
+      "en": "they'd",
+      "it": "loro + condizionale"
+    },
+    {
+      "en": "happy",
+      "it": "felice"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "bookcase",
+      "it": "libreria (mobile)"
+    },
+    {
+      "en": "desk",
+      "it": "scrivania"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "paint",
+      "it": "dipingere"
+    },
+    {
+      "en": "match",
+      "it": "abbinarsi a"
+    },
+    {
+      "en": "walls",
+      "it": "pareti"
+    },
+    {
+      "en": "lamps",
+      "it": "lampade"
+    },
+    {
+      "en": "curtains",
+      "it": "tende"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "discount",
+      "it": "sconto"
+    },
+    {
+      "en": "store",
+      "it": "negozio"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "making",
+      "it": "fare"
+    },
+    {
+      "en": "shelves",
+      "it": "mensole"
+    },
+    {
+      "en": "wooden",
+      "it": "di legno"
+    },
+    {
+      "en": "boxes",
+      "it": "cassette, scatole"
+    },
+    {
+      "en": "thought",
+      "it": "pensato"
+    },
+    {
+      "en": "planning",
+      "it": "organizzando"
+    },
+    {
+      "en": "signed",
+      "it": "firmato"
+    },
+    {
+      "en": "lease",
+      "it": "contratto d'affitto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "we've",
+      "it": "noi abbiamo"
+    },
+    {
+      "en": "haven't",
+      "it": "non ho, non hanno"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "won't",
+      "it": "non (al futuro)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "look",
+      "it": "guardare, sembrare"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    }
+  ]
+}

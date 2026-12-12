@@ -1,0 +1,638 @@
+{
+  "id": "en.reading.home-lights-on",
+  "level": "A2",
+  "topic": "home",
+  "title": "Who Left the Lights On?",
+  "titleIt": "Chi ha lasciato le luci accese?",
+  "speakers": {
+    "A": "Mom",
+    "B": "Josh"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Josh, come here, please. Look at this electricity bill!",
+      "it": "Josh, vieni qui, per favore. Guarda questa bolletta della luce!",
+      "speaker": "A"
+    },
+    {
+      "en": "Wow, that's a lot of money.",
+      "it": "Wow, sono un sacco di soldi.",
+      "speaker": "B"
+    },
+    {
+      "en": "It's almost twice as much as last month.",
+      "it": "È quasi il doppio del mese scorso.",
+      "speaker": "A"
+    },
+    {
+      "en": "Somebody in this house is wasting a lot of energy.",
+      "it": "Qualcuno in questa casa sta sprecando un sacco di energia.",
+      "speaker": "A"
+    },
+    {
+      "en": "Don't look at me!",
+      "it": "Non guardare me!",
+      "speaker": "B"
+    },
+    {
+      "en": "Really? This morning, the lights in your bedroom were on, and you were at school.",
+      "it": "Davvero? Stamattina le luci in camera tua erano accese e tu eri a scuola.",
+      "speaker": "A"
+    },
+    {
+      "en": "Oh. Maybe I forgot to turn them off.",
+      "it": "Oh. Forse mi sono dimenticato di spegnerle.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "And your computer was on all night again.",
+      "it": "E il tuo computer è rimasto acceso di nuovo tutta la notte.",
+      "speaker": "A"
+    },
+    {
+      "en": "I was downloading a game.",
+      "it": "Stavo scaricando un gioco.",
+      "speaker": "B"
+    },
+    {
+      "en": "And yesterday you took a forty-minute shower.",
+      "it": "E ieri hai fatto una doccia di quaranta minuti.",
+      "speaker": "A"
+    },
+    {
+      "en": "It wasn't forty minutes! It was maybe twenty-five.",
+      "it": "Non erano quaranta minuti! Forse venticinque.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's still too long, Josh.",
+      "it": "È comunque troppo, Josh.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay, okay. You're right.",
+      "it": "Va bene, va bene. Hai ragione.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "What do you want me to do?",
+      "it": "Cosa vuoi che faccia?",
+      "speaker": "B"
+    },
+    {
+      "en": "Turn off the lights when you leave a room.",
+      "it": "Spegni le luci quando esci da una stanza.",
+      "speaker": "A"
+    },
+    {
+      "en": "Turn off your computer at night, and take shorter showers.",
+      "it": "Spegni il computer di notte e fai docce più brevi.",
+      "speaker": "A"
+    },
+    {
+      "en": "Fine. But what about Dad?",
+      "it": "Va bene. E papà?",
+      "speaker": "B"
+    },
+    {
+      "en": "He watches TV in the living room every night and falls asleep on the sofa.",
+      "it": "Guarda la televisione in soggiorno ogni sera e si addormenta sul divano.",
+      "speaker": "B"
+    },
+    {
+      "en": "The TV is on until two in the morning!",
+      "it": "La televisione resta accesa fino alle due di notte!",
+      "speaker": "B"
+    },
+    {
+      "en": "Hmm. That's true. I think I need to talk to your father too.",
+      "it": "Mmm. È vero. Credo di dover parlare anche con tuo padre.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "come here",
+      "it": "vieni qui"
+    },
+    {
+      "en": "electricity bill",
+      "it": "bolletta della luce"
+    },
+    {
+      "en": "a lot of money",
+      "it": "un sacco di soldi"
+    },
+    {
+      "en": "almost twice as much as",
+      "it": "quasi il doppio di"
+    },
+    {
+      "en": "last month",
+      "it": "il mese scorso"
+    },
+    {
+      "en": "is wasting a lot of energy",
+      "it": "sta sprecando un sacco di energia"
+    },
+    {
+      "en": "don't look at me",
+      "it": "non guardare me"
+    },
+    {
+      "en": "this morning",
+      "it": "stamattina"
+    },
+    {
+      "en": "were on",
+      "it": "erano accese"
+    },
+    {
+      "en": "at school",
+      "it": "a scuola"
+    },
+    {
+      "en": "forgot to turn them off",
+      "it": "mi sono dimenticato di spegnerle"
+    },
+    {
+      "en": "was on all night",
+      "it": "è rimasto acceso tutta la notte"
+    },
+    {
+      "en": "downloading a game",
+      "it": "scaricando un gioco"
+    },
+    {
+      "en": "took a forty-minute shower",
+      "it": "hai fatto una doccia di quaranta minuti"
+    },
+    {
+      "en": "still too long",
+      "it": "comunque troppo"
+    },
+    {
+      "en": "you're right",
+      "it": "hai ragione"
+    },
+    {
+      "en": "what do you want me to do",
+      "it": "cosa vuoi che faccia"
+    },
+    {
+      "en": "turn off the lights",
+      "it": "spegni le luci"
+    },
+    {
+      "en": "leave a room",
+      "it": "esci da una stanza"
+    },
+    {
+      "en": "at night",
+      "it": "di notte"
+    },
+    {
+      "en": "take shorter showers",
+      "it": "fai docce più brevi"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "watches TV",
+      "it": "guarda la televisione"
+    },
+    {
+      "en": "living room",
+      "it": "soggiorno"
+    },
+    {
+      "en": "falls asleep",
+      "it": "si addormenta"
+    },
+    {
+      "en": "on the sofa",
+      "it": "sul divano"
+    },
+    {
+      "en": "until two in the morning",
+      "it": "fino alle due di notte"
+    },
+    {
+      "en": "that's true",
+      "it": "è vero"
+    },
+    {
+      "en": "I need to talk to",
+      "it": "devo parlare con"
+    },
+    {
+      "en": "Mom",
+      "it": "mamma"
+    },
+    {
+      "en": "Josh",
+      "it": "Josh (nome)"
+    },
+    {
+      "en": "come",
+      "it": "vieni"
+    },
+    {
+      "en": "look",
+      "it": "guardare"
+    },
+    {
+      "en": "electricity",
+      "it": "elettricità"
+    },
+    {
+      "en": "bill",
+      "it": "bolletta"
+    },
+    {
+      "en": "wow",
+      "it": "wow"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "twice",
+      "it": "due volte (twice as much: il doppio)"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "somebody",
+      "it": "qualcuno"
+    },
+    {
+      "en": "wasting",
+      "it": "sprecando"
+    },
+    {
+      "en": "energy",
+      "it": "energia"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "lights",
+      "it": "luci"
+    },
+    {
+      "en": "bedroom",
+      "it": "camera da letto"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "forgot",
+      "it": "dimenticai"
+    },
+    {
+      "en": "turn",
+      "it": "girare (turn off: spegnere)"
+    },
+    {
+      "en": "computer",
+      "it": "computer"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "downloading",
+      "it": "scaricando"
+    },
+    {
+      "en": "game",
+      "it": "gioco"
+    },
+    {
+      "en": "yesterday",
+      "it": "ieri"
+    },
+    {
+      "en": "took",
+      "it": "fatto"
+    },
+    {
+      "en": "forty-minute",
+      "it": "di quaranta minuti"
+    },
+    {
+      "en": "shower",
+      "it": "doccia"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "twenty-five",
+      "it": "venticinque"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "right",
+      "it": "ragione"
+    },
+    {
+      "en": "want",
+      "it": "vuoi"
+    },
+    {
+      "en": "leave",
+      "it": "uscire da, lasciare"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "shorter",
+      "it": "più breve"
+    },
+    {
+      "en": "showers",
+      "it": "docce"
+    },
+    {
+      "en": "fine",
+      "it": "va bene"
+    },
+    {
+      "en": "Dad",
+      "it": "papà"
+    },
+    {
+      "en": "watches",
+      "it": "guarda"
+    },
+    {
+      "en": "TV",
+      "it": "televisione"
+    },
+    {
+      "en": "living",
+      "it": "vivere (living room: soggiorno)"
+    },
+    {
+      "en": "falls",
+      "it": "cade (falls asleep: si addormenta)"
+    },
+    {
+      "en": "asleep",
+      "it": "addormentato"
+    },
+    {
+      "en": "sofa",
+      "it": "divano"
+    },
+    {
+      "en": "hmm",
+      "it": "mmm"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "think",
+      "it": "credo"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno, dovere"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "wasn't",
+      "it": "non era"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    }
+  ]
+}

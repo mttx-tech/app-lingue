@@ -1,0 +1,538 @@
+{
+  "id": "en.reading.home-broken-washing-machine",
+  "level": "A2",
+  "topic": "home",
+  "title": "The Broken Washing Machine",
+  "titleIt": "La lavatrice rotta",
+  "sentences": [
+    {
+      "en": "On Monday morning, Tom was getting ready for work when he heard a strange noise from the bathroom.",
+      "it": "Lunedì mattina Tom si stava preparando per andare al lavoro quando sentì uno strano rumore dal bagno."
+    },
+    {
+      "en": "It was the washing machine.",
+      "it": "Era la lavatrice."
+    },
+    {
+      "en": "When he opened the bathroom door, there was water all over the floor!",
+      "it": "Quando aprì la porta del bagno, c'era acqua dappertutto sul pavimento!"
+    },
+    {
+      "en": "Tom quickly turned off the machine and the water.",
+      "it": "Tom spense subito la lavatrice e l'acqua.",
+      "p": true
+    },
+    {
+      "en": "Then he took all the towels from the closet and started drying the floor.",
+      "it": "Poi prese tutti gli asciugamani dall'armadio e cominciò ad asciugare il pavimento."
+    },
+    {
+      "en": "It took him almost an hour.",
+      "it": "Ci mise quasi un'ora."
+    },
+    {
+      "en": "He was late for work, and his clothes were still wet and dirty inside the machine.",
+      "it": "Arrivò in ritardo al lavoro e i suoi vestiti erano ancora bagnati e sporchi dentro la lavatrice."
+    },
+    {
+      "en": "In the afternoon, he called a repairman.",
+      "it": "Il pomeriggio chiamò un tecnico.",
+      "p": true
+    },
+    {
+      "en": "The man came the next day and looked at the machine for a few minutes.",
+      "it": "L'uomo venne il giorno dopo e guardò la lavatrice per qualche minuto."
+    },
+    {
+      "en": "\"The pipe is broken,\" he said. \"I can fix it, but this machine is very old.",
+      "it": "«Il tubo è rotto», disse. «Posso aggiustarlo, ma questa lavatrice è molto vecchia."
+    },
+    {
+      "en": "It's probably cheaper to buy a new one.\"",
+      "it": "Probabilmente conviene comprarne una nuova.»"
+    },
+    {
+      "en": "So Tom went to the store and bought a new washing machine.",
+      "it": "Così Tom andò al negozio e comprò una lavatrice nuova.",
+      "p": true
+    },
+    {
+      "en": "It was more expensive than he wanted, but it uses less water and electricity.",
+      "it": "Era più cara di quanto volesse, ma consuma meno acqua ed elettricità."
+    },
+    {
+      "en": "And, most importantly, it's very quiet!",
+      "it": "E, cosa più importante, è molto silenziosa!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "washing machine",
+      "it": "lavatrice"
+    },
+    {
+      "en": "on Monday morning",
+      "it": "lunedì mattina"
+    },
+    {
+      "en": "was getting ready for work",
+      "it": "si stava preparando per andare al lavoro"
+    },
+    {
+      "en": "heard a strange noise",
+      "it": "sentì uno strano rumore"
+    },
+    {
+      "en": "the bathroom door",
+      "it": "la porta del bagno"
+    },
+    {
+      "en": "all over the floor",
+      "it": "dappertutto sul pavimento"
+    },
+    {
+      "en": "quickly turned off",
+      "it": "spense subito"
+    },
+    {
+      "en": "started drying the floor",
+      "it": "cominciò ad asciugare il pavimento"
+    },
+    {
+      "en": "it took him almost an hour",
+      "it": "ci mise quasi un'ora"
+    },
+    {
+      "en": "was late for work",
+      "it": "arrivò in ritardo al lavoro"
+    },
+    {
+      "en": "still wet and dirty",
+      "it": "ancora bagnati e sporchi"
+    },
+    {
+      "en": "in the afternoon",
+      "it": "il pomeriggio"
+    },
+    {
+      "en": "called a repairman",
+      "it": "chiamò un tecnico"
+    },
+    {
+      "en": "the next day",
+      "it": "il giorno dopo"
+    },
+    {
+      "en": "for a few minutes",
+      "it": "per qualche minuto"
+    },
+    {
+      "en": "the pipe is broken",
+      "it": "il tubo è rotto"
+    },
+    {
+      "en": "I can fix it",
+      "it": "posso aggiustarlo"
+    },
+    {
+      "en": "it's probably cheaper",
+      "it": "probabilmente conviene"
+    },
+    {
+      "en": "a new one",
+      "it": "una nuova"
+    },
+    {
+      "en": "went to the store",
+      "it": "andò al negozio"
+    },
+    {
+      "en": "more expensive than he wanted",
+      "it": "più cara di quanto volesse"
+    },
+    {
+      "en": "uses less water and electricity",
+      "it": "consuma meno acqua ed elettricità"
+    },
+    {
+      "en": "most importantly",
+      "it": "cosa più importante"
+    },
+    {
+      "en": "broken",
+      "it": "rotto"
+    },
+    {
+      "en": "washing",
+      "it": "lavare"
+    },
+    {
+      "en": "machine",
+      "it": "macchina, lavatrice"
+    },
+    {
+      "en": "Monday",
+      "it": "lunedì"
+    },
+    {
+      "en": "Tom",
+      "it": "Tom (nome)"
+    },
+    {
+      "en": "getting",
+      "it": "preparandosi (getting ready)"
+    },
+    {
+      "en": "ready",
+      "it": "pronto"
+    },
+    {
+      "en": "heard",
+      "it": "sentì"
+    },
+    {
+      "en": "strange",
+      "it": "strano"
+    },
+    {
+      "en": "noise",
+      "it": "rumore"
+    },
+    {
+      "en": "bathroom",
+      "it": "bagno"
+    },
+    {
+      "en": "opened",
+      "it": "aprì"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "floor",
+      "it": "pavimento"
+    },
+    {
+      "en": "quickly",
+      "it": "subito, in fretta"
+    },
+    {
+      "en": "turned",
+      "it": "girò (turned off: spense)"
+    },
+    {
+      "en": "took",
+      "it": "prese"
+    },
+    {
+      "en": "towels",
+      "it": "asciugamani"
+    },
+    {
+      "en": "closet",
+      "it": "armadio"
+    },
+    {
+      "en": "started",
+      "it": "cominciò"
+    },
+    {
+      "en": "drying",
+      "it": "asciugare"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "late",
+      "it": "in ritardo"
+    },
+    {
+      "en": "clothes",
+      "it": "vestiti"
+    },
+    {
+      "en": "wet",
+      "it": "bagnato"
+    },
+    {
+      "en": "dirty",
+      "it": "sporco"
+    },
+    {
+      "en": "inside",
+      "it": "dentro"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "called",
+      "it": "chiamò"
+    },
+    {
+      "en": "repairman",
+      "it": "tecnico, riparatore"
+    },
+    {
+      "en": "came",
+      "it": "venne"
+    },
+    {
+      "en": "next",
+      "it": "successivo"
+    },
+    {
+      "en": "looked",
+      "it": "guardò"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "pipe",
+      "it": "tubo"
+    },
+    {
+      "en": "fix",
+      "it": "aggiustare"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "cheaper",
+      "it": "più economico"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "went",
+      "it": "andò"
+    },
+    {
+      "en": "store",
+      "it": "negozio"
+    },
+    {
+      "en": "bought",
+      "it": "comprò"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva"
+    },
+    {
+      "en": "uses",
+      "it": "consuma, usa"
+    },
+    {
+      "en": "electricity",
+      "it": "elettricità"
+    },
+    {
+      "en": "importantly",
+      "it": "importante"
+    },
+    {
+      "en": "quiet",
+      "it": "silenzioso"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "said",
+      "it": "disse, ha detto"
+    }
+  ]
+}

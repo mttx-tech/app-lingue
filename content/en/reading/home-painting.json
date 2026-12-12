@@ -1,0 +1,688 @@
+{
+  "id": "en.reading.home-painting",
+  "level": "A2",
+  "topic": "home",
+  "title": "Painting the Living Room",
+  "titleIt": "Dipingere il soggiorno",
+  "speakers": {
+    "A": "Jenny",
+    "B": "Mike"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Mike, I'm tired of these white walls. Let's paint the living room!",
+      "it": "Mike, sono stufa di queste pareti bianche. Dipingiamo il soggiorno!",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay, but what color do you want?",
+      "it": "Va bene, ma che colore vuoi?",
+      "speaker": "B"
+    },
+    {
+      "en": "I was thinking of a dark green. It's very fashionable now.",
+      "it": "Pensavo a un verde scuro. Adesso va molto di moda.",
+      "speaker": "A"
+    },
+    {
+      "en": "Dark green? Isn't that a bit too dark? The room is already small.",
+      "it": "Verde scuro? Non è un po' troppo scuro? La stanza è già piccola.",
+      "speaker": "B"
+    },
+    {
+      "en": "Maybe you're right. What about light blue?",
+      "it": "Forse hai ragione. E l'azzurro?",
+      "speaker": "A"
+    },
+    {
+      "en": "I like that. It's calm and bright.",
+      "it": "Mi piace. È rilassante e luminoso.",
+      "speaker": "B"
+    },
+    {
+      "en": "Great. Let's go to the hardware store tomorrow and buy the paint.",
+      "it": "Perfetto. Andiamo domani al negozio di ferramenta a comprare la vernice.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "How much paint do we need?",
+      "it": "Quanta vernice ci serve?",
+      "speaker": "B"
+    },
+    {
+      "en": "The man at the store can tell us.",
+      "it": "Ce lo può dire il signore del negozio.",
+      "speaker": "A"
+    },
+    {
+      "en": "We also need brushes, rollers, and some tape.",
+      "it": "Ci servono anche pennelli, rulli e del nastro adesivo.",
+      "speaker": "A"
+    },
+    {
+      "en": "And we have to move all the furniture first.",
+      "it": "E prima dobbiamo spostare tutti i mobili.",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, and cover the floor with old sheets.",
+      "it": "Sì, e coprire il pavimento con delle vecchie lenzuola.",
+      "speaker": "A"
+    },
+    {
+      "en": "How long is it going to take?",
+      "it": "Quanto tempo ci vorrà?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "If we start early on Saturday, we can finish by the evening.",
+      "it": "Se cominciamo presto sabato, possiamo finire entro sera.",
+      "speaker": "A"
+    },
+    {
+      "en": "Should we ask your brother to help us?",
+      "it": "Chiediamo a tuo fratello di aiutarci?",
+      "speaker": "B"
+    },
+    {
+      "en": "Good idea. He painted his apartment last year, and it looks great.",
+      "it": "Buona idea. L'anno scorso ha dipinto il suo appartamento ed è venuto benissimo.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'll call him tonight and offer him pizza and beer.",
+      "it": "Lo chiamo stasera e gli offro pizza e birra.",
+      "speaker": "B"
+    },
+    {
+      "en": "That always works!",
+      "it": "Funziona sempre!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I'm tired of",
+      "it": "sono stufa di"
+    },
+    {
+      "en": "white walls",
+      "it": "pareti bianche"
+    },
+    {
+      "en": "let's paint",
+      "it": "dipingiamo"
+    },
+    {
+      "en": "living room",
+      "it": "soggiorno"
+    },
+    {
+      "en": "what color do you want",
+      "it": "che colore vuoi"
+    },
+    {
+      "en": "I was thinking of",
+      "it": "pensavo a"
+    },
+    {
+      "en": "dark green",
+      "it": "verde scuro"
+    },
+    {
+      "en": "very fashionable",
+      "it": "molto di moda"
+    },
+    {
+      "en": "a bit too dark",
+      "it": "un po' troppo scuro"
+    },
+    {
+      "en": "you're right",
+      "it": "hai ragione"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "light blue",
+      "it": "azzurro"
+    },
+    {
+      "en": "calm and bright",
+      "it": "rilassante e luminoso"
+    },
+    {
+      "en": "hardware store",
+      "it": "negozio di ferramenta"
+    },
+    {
+      "en": "buy the paint",
+      "it": "comprare la vernice"
+    },
+    {
+      "en": "how much paint",
+      "it": "quanta vernice"
+    },
+    {
+      "en": "the man at the store",
+      "it": "il signore del negozio"
+    },
+    {
+      "en": "can tell us",
+      "it": "ce lo può dire"
+    },
+    {
+      "en": "move all the furniture",
+      "it": "spostare tutti i mobili"
+    },
+    {
+      "en": "cover the floor",
+      "it": "coprire il pavimento"
+    },
+    {
+      "en": "old sheets",
+      "it": "vecchie lenzuola"
+    },
+    {
+      "en": "how long is it going to take",
+      "it": "quanto tempo ci vorrà"
+    },
+    {
+      "en": "start early",
+      "it": "cominciare presto"
+    },
+    {
+      "en": "on Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "finish by the evening",
+      "it": "finire entro sera"
+    },
+    {
+      "en": "ask your brother to help us",
+      "it": "chiedere a tuo fratello di aiutarci"
+    },
+    {
+      "en": "good idea",
+      "it": "buona idea"
+    },
+    {
+      "en": "last year",
+      "it": "l'anno scorso"
+    },
+    {
+      "en": "it looks great",
+      "it": "è venuto benissimo"
+    },
+    {
+      "en": "offer him pizza and beer",
+      "it": "offrirgli pizza e birra"
+    },
+    {
+      "en": "that always works",
+      "it": "funziona sempre"
+    },
+    {
+      "en": "Jenny",
+      "it": "Jenny (nome)"
+    },
+    {
+      "en": "Mike",
+      "it": "Mike (nome)"
+    },
+    {
+      "en": "tired",
+      "it": "stanco, stufo"
+    },
+    {
+      "en": "white",
+      "it": "bianco"
+    },
+    {
+      "en": "walls",
+      "it": "pareti"
+    },
+    {
+      "en": "paint",
+      "it": "dipingere, vernice"
+    },
+    {
+      "en": "living",
+      "it": "vivere (living room: soggiorno)"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "color",
+      "it": "colore"
+    },
+    {
+      "en": "want",
+      "it": "vuoi"
+    },
+    {
+      "en": "thinking",
+      "it": "pensando"
+    },
+    {
+      "en": "dark",
+      "it": "scuro"
+    },
+    {
+      "en": "green",
+      "it": "verde"
+    },
+    {
+      "en": "fashionable",
+      "it": "di moda"
+    },
+    {
+      "en": "bit",
+      "it": "pochino (a bit: un po')"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "right",
+      "it": "ragione"
+    },
+    {
+      "en": "light",
+      "it": "chiaro"
+    },
+    {
+      "en": "blue",
+      "it": "blu, azzurro"
+    },
+    {
+      "en": "calm",
+      "it": "calmo, rilassante"
+    },
+    {
+      "en": "bright",
+      "it": "luminoso"
+    },
+    {
+      "en": "great",
+      "it": "perfetto"
+    },
+    {
+      "en": "hardware",
+      "it": "ferramenta"
+    },
+    {
+      "en": "store",
+      "it": "negozio"
+    },
+    {
+      "en": "tomorrow",
+      "it": "domani"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "need",
+      "it": "servire"
+    },
+    {
+      "en": "tell",
+      "it": "dire"
+    },
+    {
+      "en": "brushes",
+      "it": "pennelli"
+    },
+    {
+      "en": "rollers",
+      "it": "rulli"
+    },
+    {
+      "en": "tape",
+      "it": "nastro adesivo"
+    },
+    {
+      "en": "move",
+      "it": "spostare"
+    },
+    {
+      "en": "furniture",
+      "it": "mobili"
+    },
+    {
+      "en": "cover",
+      "it": "coprire"
+    },
+    {
+      "en": "floor",
+      "it": "pavimento"
+    },
+    {
+      "en": "sheets",
+      "it": "lenzuola"
+    },
+    {
+      "en": "long",
+      "it": "a lungo (how long: quanto tempo)"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "take",
+      "it": "volerci (tempo)"
+    },
+    {
+      "en": "start",
+      "it": "cominciare"
+    },
+    {
+      "en": "early",
+      "it": "presto"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "finish",
+      "it": "finire"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "painted",
+      "it": "dipinto"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "looks",
+      "it": "sembra (looks great: è venuto benissimo)"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "offer",
+      "it": "offrire"
+    },
+    {
+      "en": "pizza",
+      "it": "pizza"
+    },
+    {
+      "en": "beer",
+      "it": "birra"
+    },
+    {
+      "en": "works",
+      "it": "funziona"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    }
+  ]
+}

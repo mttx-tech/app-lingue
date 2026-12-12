@@ -1,0 +1,655 @@
+{
+  "id": "en.reading.food-booking-a-table",
+  "level": "A2",
+  "topic": "food",
+  "title": "Booking a Table",
+  "titleIt": "Prenotare un tavolo",
+  "speakers": {
+    "A": "Host",
+    "B": "Mr. Davis"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Good afternoon, The Green Garden.",
+      "it": "Buon pomeriggio, The Green Garden.",
+      "speaker": "A"
+    },
+    {
+      "en": "How can I help you?",
+      "it": "Come posso aiutarla?",
+      "speaker": "A"
+    },
+    {
+      "en": "Hi, I'd like to book a table for Saturday evening, please.",
+      "it": "Salve, vorrei prenotare un tavolo per sabato sera, per favore.",
+      "speaker": "B"
+    },
+    {
+      "en": "Of course. For how many people?",
+      "it": "Certo. Per quante persone?",
+      "speaker": "A"
+    },
+    {
+      "en": "For six.",
+      "it": "Per sei.",
+      "speaker": "B"
+    },
+    {
+      "en": "It's my wife's birthday.",
+      "it": "È il compleanno di mia moglie.",
+      "speaker": "B"
+    },
+    {
+      "en": "How nice! What time would you like?",
+      "it": "Che bello! A che ora le andrebbe?",
+      "speaker": "A"
+    },
+    {
+      "en": "Around eight, if possible.",
+      "it": "Verso le otto, se possibile.",
+      "speaker": "B"
+    },
+    {
+      "en": "Let me check.",
+      "it": "Controllo.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "I'm sorry, we're full at eight.",
+      "it": "Mi dispiace, alle otto siamo al completo.",
+      "speaker": "A"
+    },
+    {
+      "en": "We have a table at seven or at nine thirty.",
+      "it": "Abbiamo un tavolo alle sette o alle nove e mezza.",
+      "speaker": "A"
+    },
+    {
+      "en": "Nine thirty is a bit late for us.",
+      "it": "Le nove e mezza sono un po' tardi per noi.",
+      "speaker": "B"
+    },
+    {
+      "en": "We'll take seven.",
+      "it": "Prendiamo le sette.",
+      "speaker": "B"
+    },
+    {
+      "en": "Perfect. Can I have your name, please?",
+      "it": "Perfetto. Posso avere il suo nome, per favore?",
+      "speaker": "A"
+    },
+    {
+      "en": "Davis. D-A-V-I-S.",
+      "it": "Davis. D-A-V-I-S.",
+      "speaker": "B"
+    },
+    {
+      "en": "And a phone number?",
+      "it": "E un numero di telefono?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "It's five five five, two oh three, eight one six four.",
+      "it": "È cinque cinque cinque, due zero tre, otto uno sei quattro.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oh, and could we have a table outside, on the terrace?",
+      "it": "Ah, e potremmo avere un tavolo fuori, sulla terrazza?",
+      "speaker": "B"
+    },
+    {
+      "en": "I'll write it down, but I can't promise.",
+      "it": "Lo segno, ma non posso prometterlo.",
+      "speaker": "A"
+    },
+    {
+      "en": "It depends on the weather.",
+      "it": "Dipende dal tempo.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's fine.",
+      "it": "Va bene.",
+      "speaker": "B"
+    },
+    {
+      "en": "Also, could you prepare a small cake with a candle?",
+      "it": "Inoltre, potreste preparare una piccola torta con una candelina?",
+      "speaker": "B"
+    },
+    {
+      "en": "No problem, we can do that.",
+      "it": "Nessun problema, possiamo farlo.",
+      "speaker": "A"
+    },
+    {
+      "en": "So, a table for six on Saturday at seven.",
+      "it": "Allora, un tavolo per sei sabato alle sette.",
+      "speaker": "A"
+    },
+    {
+      "en": "Great, thank you very much.",
+      "it": "Ottimo, grazie mille.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "good afternoon",
+      "it": "buon pomeriggio"
+    },
+    {
+      "en": "how can I help you",
+      "it": "come posso aiutarla"
+    },
+    {
+      "en": "I'd like to",
+      "it": "vorrei"
+    },
+    {
+      "en": "book a table",
+      "it": "prenotare un tavolo"
+    },
+    {
+      "en": "Saturday evening",
+      "it": "sabato sera"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "how many people",
+      "it": "quante persone"
+    },
+    {
+      "en": "my wife's birthday",
+      "it": "il compleanno di mia moglie"
+    },
+    {
+      "en": "how nice",
+      "it": "che bello"
+    },
+    {
+      "en": "what time would you like",
+      "it": "a che ora le andrebbe"
+    },
+    {
+      "en": "if possible",
+      "it": "se possibile"
+    },
+    {
+      "en": "let me check",
+      "it": "controllo, mi faccia controllare"
+    },
+    {
+      "en": "we're full",
+      "it": "siamo al completo"
+    },
+    {
+      "en": "nine thirty",
+      "it": "le nove e mezza"
+    },
+    {
+      "en": "a bit late",
+      "it": "un po' tardi"
+    },
+    {
+      "en": "we'll take seven",
+      "it": "prendiamo le sette"
+    },
+    {
+      "en": "can I have your name",
+      "it": "posso avere il suo nome"
+    },
+    {
+      "en": "phone number",
+      "it": "numero di telefono"
+    },
+    {
+      "en": "oh",
+      "it": "zero (nei numeri), ah"
+    },
+    {
+      "en": "could we have",
+      "it": "potremmo avere"
+    },
+    {
+      "en": "on the terrace",
+      "it": "sulla terrazza"
+    },
+    {
+      "en": "write it down",
+      "it": "segnarlo, scriverlo"
+    },
+    {
+      "en": "it depends on",
+      "it": "dipende da"
+    },
+    {
+      "en": "that's fine",
+      "it": "va bene"
+    },
+    {
+      "en": "no problem",
+      "it": "nessun problema"
+    },
+    {
+      "en": "thank you very much",
+      "it": "grazie mille"
+    },
+    {
+      "en": "Host",
+      "it": "addetta all'accoglienza"
+    },
+    {
+      "en": "Davis",
+      "it": "Davis (cognome)"
+    },
+    {
+      "en": "Green",
+      "it": "Green (nome del locale), verde"
+    },
+    {
+      "en": "Garden",
+      "it": "Garden (nome del locale), giardino"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "like",
+      "it": "volere (would like: vorrei)"
+    },
+    {
+      "en": "book",
+      "it": "prenotare"
+    },
+    {
+      "en": "table",
+      "it": "tavolo"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "wife's",
+      "it": "di mia moglie"
+    },
+    {
+      "en": "birthday",
+      "it": "compleanno"
+    },
+    {
+      "en": "time",
+      "it": "ora"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "let",
+      "it": "lasciare (let me: mi lasci)"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "full",
+      "it": "pieno, al completo"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "bit",
+      "it": "pochino (a bit: un po')"
+    },
+    {
+      "en": "late",
+      "it": "tardi"
+    },
+    {
+      "en": "take",
+      "it": "prendere"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "D-A-V-I-S",
+      "it": "D-A-V-I-S (lettera per lettera)"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "outside",
+      "it": "fuori"
+    },
+    {
+      "en": "terrace",
+      "it": "terrazza"
+    },
+    {
+      "en": "write",
+      "it": "scrivere"
+    },
+    {
+      "en": "promise",
+      "it": "promettere"
+    },
+    {
+      "en": "depends",
+      "it": "dipende"
+    },
+    {
+      "en": "weather",
+      "it": "tempo (meteo)"
+    },
+    {
+      "en": "fine",
+      "it": "bene"
+    },
+    {
+      "en": "prepare",
+      "it": "preparare"
+    },
+    {
+      "en": "cake",
+      "it": "torta"
+    },
+    {
+      "en": "candle",
+      "it": "candelina"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "we'll",
+      "it": "noi + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "around",
+      "it": "intorno, circa"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare"
+    },
+    {
+      "en": "sorry",
+      "it": "scusa, mi dispiace"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "nice",
+      "it": "bello, carino, gentile"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "nine",
+      "it": "nove"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    }
+  ]
+}

@@ -1,0 +1,858 @@
+{
+  "id": "en.reading.food-sourdough",
+  "level": "B2",
+  "topic": "food",
+  "title": "The Secret of Sourdough",
+  "titleIt": "Il segreto del pane a lievitazione naturale",
+  "sentences": [
+    {
+      "en": "When the pandemic forced millions of people to stay at home, many of them took up an unexpected hobby: baking sourdough bread.",
+      "it": "Quando la pandemia costrinse milioni di persone a restare a casa, molte di loro si dedicarono a un hobby inaspettato: fare il pane con il lievito madre."
+    },
+    {
+      "en": "Within a few weeks, flour had disappeared from supermarket shelves, and social media was full of photos of golden loaves.",
+      "it": "Nel giro di qualche settimana la farina era sparita dagli scaffali dei supermercati e i social erano pieni di foto di pagnotte dorate."
+    },
+    {
+      "en": "I was one of those people, and I'm still baking today.",
+      "it": "Io ero una di quelle persone, e faccio il pane ancora oggi."
+    },
+    {
+      "en": "Unlike ordinary bread, sourdough isn't made with commercial yeast.",
+      "it": "A differenza del pane comune, il pane a lievitazione naturale non si fa con il lievito di birra industriale.",
+      "p": true
+    },
+    {
+      "en": "Instead, it relies on a \"starter,\" a mixture of flour and water that contains wild yeast and bacteria.",
+      "it": "Si basa invece su un «lievito madre», un impasto di farina e acqua che contiene lieviti selvatici e batteri."
+    },
+    {
+      "en": "You have to feed the starter with fresh flour and water every day, almost as if it were a pet.",
+      "it": "Bisogna nutrire il lievito madre con farina e acqua fresche ogni giorno, quasi come se fosse un animale domestico."
+    },
+    {
+      "en": "Mine is now three years old, and my kids have even given it a name: Bob.",
+      "it": "Il mio ha ormai tre anni e i miei figli gli hanno perfino dato un nome: Bob."
+    },
+    {
+      "en": "The process requires patience rather than skill.",
+      "it": "Il procedimento richiede pazienza più che abilità.",
+      "p": true
+    },
+    {
+      "en": "The dough has to rise slowly for at least twelve hours, which is what gives the bread its slightly sour taste and its chewy texture.",
+      "it": "L'impasto deve lievitare lentamente per almeno dodici ore, ed è questo che dà al pane il suo sapore leggermente acido e la sua consistenza elastica."
+    },
+    {
+      "en": "My first loaves were a disaster: flat, dense, and so hard that you could have used them as doorstops.",
+      "it": "Le mie prime pagnotte furono un disastro: piatte, compatte e così dure che avresti potuto usarle come fermaporta."
+    },
+    {
+      "en": "It took me months to understand how temperature and humidity affect the dough.",
+      "it": "Mi ci sono voluti mesi per capire come la temperatura e l'umidità influiscano sull'impasto."
+    },
+    {
+      "en": "Nowadays, I bake two loaves every weekend, and I usually give one away to a neighbor.",
+      "it": "Oggi preparo due pagnotte ogni fine settimana, e di solito ne regalo una a un vicino.",
+      "p": true
+    },
+    {
+      "en": "There's something deeply satisfying about turning three simple ingredients into something so delicious.",
+      "it": "C'è qualcosa di profondamente appagante nel trasformare tre semplici ingredienti in qualcosa di così buono."
+    },
+    {
+      "en": "And the smell of fresh bread coming out of the oven on a Sunday morning is worth all the effort.",
+      "it": "E il profumo del pane fresco che esce dal forno la domenica mattina vale tutta la fatica."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "sourdough",
+      "it": "pane a lievitazione naturale (con lievito madre)"
+    },
+    {
+      "en": "the pandemic forced",
+      "it": "la pandemia costrinse"
+    },
+    {
+      "en": "millions of people",
+      "it": "milioni di persone"
+    },
+    {
+      "en": "stay at home",
+      "it": "restare a casa"
+    },
+    {
+      "en": "many of them",
+      "it": "molte di loro"
+    },
+    {
+      "en": "took up",
+      "it": "si dedicarono a"
+    },
+    {
+      "en": "an unexpected hobby",
+      "it": "un hobby inaspettato"
+    },
+    {
+      "en": "baking sourdough bread",
+      "it": "fare il pane con il lievito madre"
+    },
+    {
+      "en": "within a few weeks",
+      "it": "nel giro di qualche settimana"
+    },
+    {
+      "en": "had disappeared from",
+      "it": "era sparita da"
+    },
+    {
+      "en": "supermarket shelves",
+      "it": "scaffali dei supermercati"
+    },
+    {
+      "en": "social media",
+      "it": "i social"
+    },
+    {
+      "en": "was full of",
+      "it": "era pieno di"
+    },
+    {
+      "en": "golden loaves",
+      "it": "pagnotte dorate"
+    },
+    {
+      "en": "one of those people",
+      "it": "una di quelle persone"
+    },
+    {
+      "en": "I'm still baking",
+      "it": "faccio il pane ancora"
+    },
+    {
+      "en": "unlike ordinary bread",
+      "it": "a differenza del pane comune"
+    },
+    {
+      "en": "commercial yeast",
+      "it": "lievito industriale (di birra)"
+    },
+    {
+      "en": "relies on",
+      "it": "si basa su"
+    },
+    {
+      "en": "a mixture of",
+      "it": "un impasto di, una miscela di"
+    },
+    {
+      "en": "wild yeast and bacteria",
+      "it": "lieviti selvatici e batteri"
+    },
+    {
+      "en": "feed the starter",
+      "it": "nutrire il lievito madre"
+    },
+    {
+      "en": "as if it were a pet",
+      "it": "come se fosse un animale domestico"
+    },
+    {
+      "en": "three years old",
+      "it": "tre anni (di età)"
+    },
+    {
+      "en": "have even given it a name",
+      "it": "gli hanno perfino dato un nome"
+    },
+    {
+      "en": "requires patience",
+      "it": "richiede pazienza"
+    },
+    {
+      "en": "rather than skill",
+      "it": "più che abilità"
+    },
+    {
+      "en": "has to rise slowly",
+      "it": "deve lievitare lentamente"
+    },
+    {
+      "en": "at least twelve hours",
+      "it": "almeno dodici ore"
+    },
+    {
+      "en": "which is what gives",
+      "it": "ed è questo che dà"
+    },
+    {
+      "en": "slightly sour taste",
+      "it": "sapore leggermente acido"
+    },
+    {
+      "en": "chewy texture",
+      "it": "consistenza elastica"
+    },
+    {
+      "en": "flat, dense",
+      "it": "piatte, compatte"
+    },
+    {
+      "en": "so hard that",
+      "it": "così dure che"
+    },
+    {
+      "en": "you could have used them as doorstops",
+      "it": "avresti potuto usarle come fermaporta"
+    },
+    {
+      "en": "it took me months to understand",
+      "it": "mi ci sono voluti mesi per capire"
+    },
+    {
+      "en": "temperature and humidity",
+      "it": "temperatura e umidità"
+    },
+    {
+      "en": "affect the dough",
+      "it": "influiscono sull'impasto"
+    },
+    {
+      "en": "every weekend",
+      "it": "ogni fine settimana"
+    },
+    {
+      "en": "give one away",
+      "it": "ne regalo una"
+    },
+    {
+      "en": "deeply satisfying",
+      "it": "profondamente appagante"
+    },
+    {
+      "en": "turning three simple ingredients into",
+      "it": "trasformare tre semplici ingredienti in"
+    },
+    {
+      "en": "fresh bread",
+      "it": "pane fresco"
+    },
+    {
+      "en": "coming out of the oven",
+      "it": "che esce dal forno"
+    },
+    {
+      "en": "on a Sunday morning",
+      "it": "la domenica mattina"
+    },
+    {
+      "en": "is worth all the effort",
+      "it": "vale tutta la fatica"
+    },
+    {
+      "en": "pandemic",
+      "it": "pandemia"
+    },
+    {
+      "en": "forced",
+      "it": "costrinse"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "stay",
+      "it": "restare"
+    },
+    {
+      "en": "took",
+      "it": "presero (took up: si dedicarono a)"
+    },
+    {
+      "en": "unexpected",
+      "it": "inaspettato"
+    },
+    {
+      "en": "hobby",
+      "it": "hobby"
+    },
+    {
+      "en": "baking",
+      "it": "fare il pane, cuocere al forno"
+    },
+    {
+      "en": "bread",
+      "it": "pane"
+    },
+    {
+      "en": "within",
+      "it": "entro, nel giro di"
+    },
+    {
+      "en": "flour",
+      "it": "farina"
+    },
+    {
+      "en": "disappeared",
+      "it": "sparita"
+    },
+    {
+      "en": "supermarket",
+      "it": "supermercato"
+    },
+    {
+      "en": "shelves",
+      "it": "scaffali"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "media",
+      "it": "media (social media: i social)"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "photos",
+      "it": "foto"
+    },
+    {
+      "en": "golden",
+      "it": "dorato"
+    },
+    {
+      "en": "loaves",
+      "it": "pagnotte"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "unlike",
+      "it": "a differenza di"
+    },
+    {
+      "en": "ordinary",
+      "it": "comune"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "commercial",
+      "it": "industriale, commerciale"
+    },
+    {
+      "en": "yeast",
+      "it": "lievito"
+    },
+    {
+      "en": "relies",
+      "it": "si basa"
+    },
+    {
+      "en": "starter",
+      "it": "lievito madre"
+    },
+    {
+      "en": "mixture",
+      "it": "impasto, miscela"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "contains",
+      "it": "contiene"
+    },
+    {
+      "en": "wild",
+      "it": "selvatico"
+    },
+    {
+      "en": "bacteria",
+      "it": "batteri"
+    },
+    {
+      "en": "feed",
+      "it": "nutrire"
+    },
+    {
+      "en": "fresh",
+      "it": "fresco"
+    },
+    {
+      "en": "pet",
+      "it": "animale domestico"
+    },
+    {
+      "en": "kids",
+      "it": "figli, bambini"
+    },
+    {
+      "en": "given",
+      "it": "dato"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Bob",
+      "it": "Bob (nome)"
+    },
+    {
+      "en": "process",
+      "it": "procedimento"
+    },
+    {
+      "en": "requires",
+      "it": "richiede"
+    },
+    {
+      "en": "patience",
+      "it": "pazienza"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "skill",
+      "it": "abilità"
+    },
+    {
+      "en": "dough",
+      "it": "impasto"
+    },
+    {
+      "en": "rise",
+      "it": "lievitare"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "least",
+      "it": "minimo (at least: almeno)"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "gives",
+      "it": "dà"
+    },
+    {
+      "en": "slightly",
+      "it": "leggermente"
+    },
+    {
+      "en": "sour",
+      "it": "acido"
+    },
+    {
+      "en": "taste",
+      "it": "sapore"
+    },
+    {
+      "en": "chewy",
+      "it": "elastico, gommoso"
+    },
+    {
+      "en": "texture",
+      "it": "consistenza"
+    },
+    {
+      "en": "disaster",
+      "it": "disastro"
+    },
+    {
+      "en": "flat",
+      "it": "piatto"
+    },
+    {
+      "en": "dense",
+      "it": "compatto, denso"
+    },
+    {
+      "en": "hard",
+      "it": "duro"
+    },
+    {
+      "en": "used",
+      "it": "usato"
+    },
+    {
+      "en": "doorstops",
+      "it": "fermaporta"
+    },
+    {
+      "en": "understand",
+      "it": "capire"
+    },
+    {
+      "en": "temperature",
+      "it": "temperatura"
+    },
+    {
+      "en": "humidity",
+      "it": "umidità"
+    },
+    {
+      "en": "affect",
+      "it": "influiscono su"
+    },
+    {
+      "en": "nowadays",
+      "it": "oggigiorno"
+    },
+    {
+      "en": "bake",
+      "it": "preparo (al forno)"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "neighbor",
+      "it": "vicino di casa"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "satisfying",
+      "it": "appagante"
+    },
+    {
+      "en": "turning",
+      "it": "trasformare"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "ingredients",
+      "it": "ingredienti"
+    },
+    {
+      "en": "delicious",
+      "it": "buonissimo, delizioso"
+    },
+    {
+      "en": "smell",
+      "it": "profumo"
+    },
+    {
+      "en": "coming",
+      "it": "che esce"
+    },
+    {
+      "en": "oven",
+      "it": "forno"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "worth",
+      "it": "valere"
+    },
+    {
+      "en": "effort",
+      "it": "fatica, sforzo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "mine",
+      "it": "il mio, la mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "weekend",
+      "it": "fine settimana"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    }
+  ]
+}

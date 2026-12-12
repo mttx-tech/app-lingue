@@ -1,0 +1,860 @@
+{
+  "id": "en.reading.home-roommate-problems",
+  "level": "B1",
+  "topic": "home",
+  "title": "Roommate Problems",
+  "titleIt": "Problemi tra coinquilini",
+  "speakers": {
+    "A": "Chloe",
+    "B": "Evan"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Evan, do you have a minute? I'd like to talk about something.",
+      "it": "Evan, hai un minuto? Vorrei parlarti di una cosa.",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure. Is everything okay?",
+      "it": "Certo. Va tutto bene?",
+      "speaker": "B"
+    },
+    {
+      "en": "Well, it's about the kitchen.",
+      "it": "Beh, si tratta della cucina.",
+      "speaker": "A"
+    },
+    {
+      "en": "You've left your dirty dishes in the sink for three days.",
+      "it": "Hai lasciato i tuoi piatti sporchi nel lavandino per tre giorni.",
+      "speaker": "A"
+    },
+    {
+      "en": "Oh, sorry. I've been really busy with exams this week.",
+      "it": "Oh, scusa. Questa settimana sono stato davvero impegnato con gli esami.",
+      "speaker": "B"
+    },
+    {
+      "en": "I understand, but it's starting to smell, and I can't cook.",
+      "it": "Capisco, ma comincia a puzzare e non riesco a cucinare.",
+      "speaker": "A"
+    },
+    {
+      "en": "You're right. I'll wash them tonight, I promise.",
+      "it": "Hai ragione. Li lavo stasera, te lo prometto.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Thanks. There's something else, though.",
+      "it": "Grazie. Però c'è un'altra cosa.",
+      "speaker": "A"
+    },
+    {
+      "en": "Your friends were here until two in the morning on Tuesday.",
+      "it": "Martedì i tuoi amici sono stati qui fino alle due di notte.",
+      "speaker": "A"
+    },
+    {
+      "en": "I had an important presentation the next day, and I couldn't sleep.",
+      "it": "Il giorno dopo avevo una presentazione importante e non sono riuscita a dormire.",
+      "speaker": "A"
+    },
+    {
+      "en": "I didn't realize we were so loud. Why didn't you say something?",
+      "it": "Non mi ero reso conto che fossimo così rumorosi. Perché non hai detto niente?",
+      "speaker": "B"
+    },
+    {
+      "en": "I didn't want to seem rude in front of your friends.",
+      "it": "Non volevo sembrare maleducata davanti ai tuoi amici.",
+      "speaker": "A"
+    },
+    {
+      "en": "Next time, just knock on my door. I really won't mind.",
+      "it": "La prossima volta bussa e basta alla mia porta. Davvero non mi darà fastidio.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "And on weeknights, I'll ask them to leave by eleven.",
+      "it": "E nei giorni feriali gli chiederò di andare via entro le undici.",
+      "speaker": "B"
+    },
+    {
+      "en": "That would be great.",
+      "it": "Sarebbe perfetto.",
+      "speaker": "A"
+    },
+    {
+      "en": "Maybe we should also make a cleaning schedule, so we both know what to do.",
+      "it": "Forse dovremmo anche fare un calendario delle pulizie, così sappiamo tutti e due cosa fare.",
+      "speaker": "A"
+    },
+    {
+      "en": "Good idea. Actually, can I mention something too?",
+      "it": "Buona idea. A proposito, posso dirti anch'io una cosa?",
+      "speaker": "B"
+    },
+    {
+      "en": "Of course.",
+      "it": "Certo.",
+      "speaker": "A"
+    },
+    {
+      "en": "You sometimes use my shampoo without asking.",
+      "it": "A volte usi il mio shampoo senza chiedere.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oh no! I thought it was the one we shared. I'm so sorry.",
+      "it": "Oh no! Pensavo fosse quello in comune. Scusami tanto.",
+      "speaker": "A"
+    },
+    {
+      "en": "No problem. I'm glad we talked about all this.",
+      "it": "Nessun problema. Sono contento che abbiamo parlato di tutto questo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Me too. It's much better than being angry in silence.",
+      "it": "Anch'io. È molto meglio che restare arrabbiati in silenzio.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "do you have a minute",
+      "it": "hai un minuto"
+    },
+    {
+      "en": "I'd like to talk about something",
+      "it": "vorrei parlarti di una cosa"
+    },
+    {
+      "en": "is everything okay",
+      "it": "va tutto bene"
+    },
+    {
+      "en": "it's about the kitchen",
+      "it": "si tratta della cucina"
+    },
+    {
+      "en": "dirty dishes",
+      "it": "piatti sporchi"
+    },
+    {
+      "en": "in the sink",
+      "it": "nel lavandino"
+    },
+    {
+      "en": "for three days",
+      "it": "per tre giorni"
+    },
+    {
+      "en": "I've been really busy with exams",
+      "it": "sono stato davvero impegnato con gli esami"
+    },
+    {
+      "en": "this week",
+      "it": "questa settimana"
+    },
+    {
+      "en": "starting to smell",
+      "it": "comincia a puzzare"
+    },
+    {
+      "en": "you're right",
+      "it": "hai ragione"
+    },
+    {
+      "en": "I'll wash them tonight",
+      "it": "li lavo stasera"
+    },
+    {
+      "en": "I promise",
+      "it": "te lo prometto"
+    },
+    {
+      "en": "something else",
+      "it": "un'altra cosa"
+    },
+    {
+      "en": "until two in the morning",
+      "it": "fino alle due di notte"
+    },
+    {
+      "en": "on Tuesday",
+      "it": "martedì"
+    },
+    {
+      "en": "an important presentation",
+      "it": "una presentazione importante"
+    },
+    {
+      "en": "the next day",
+      "it": "il giorno dopo"
+    },
+    {
+      "en": "I didn't realize",
+      "it": "non mi ero reso conto"
+    },
+    {
+      "en": "seem rude",
+      "it": "sembrare maleducata"
+    },
+    {
+      "en": "in front of",
+      "it": "davanti a"
+    },
+    {
+      "en": "next time",
+      "it": "la prossima volta"
+    },
+    {
+      "en": "knock on my door",
+      "it": "bussa alla mia porta"
+    },
+    {
+      "en": "I really won't mind",
+      "it": "davvero non mi darà fastidio"
+    },
+    {
+      "en": "on weeknights",
+      "it": "nei giorni feriali (di sera)"
+    },
+    {
+      "en": "leave by eleven",
+      "it": "andare via entro le undici"
+    },
+    {
+      "en": "that would be great",
+      "it": "sarebbe perfetto"
+    },
+    {
+      "en": "cleaning schedule",
+      "it": "calendario delle pulizie"
+    },
+    {
+      "en": "what to do",
+      "it": "cosa fare"
+    },
+    {
+      "en": "good idea",
+      "it": "buona idea"
+    },
+    {
+      "en": "can I mention something too",
+      "it": "posso dirti anch'io una cosa"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "without asking",
+      "it": "senza chiedere"
+    },
+    {
+      "en": "the one we shared",
+      "it": "quello in comune"
+    },
+    {
+      "en": "I'm so sorry",
+      "it": "scusami tanto"
+    },
+    {
+      "en": "no problem",
+      "it": "nessun problema"
+    },
+    {
+      "en": "I'm glad",
+      "it": "sono contento"
+    },
+    {
+      "en": "me too",
+      "it": "anch'io"
+    },
+    {
+      "en": "much better than",
+      "it": "molto meglio che"
+    },
+    {
+      "en": "being angry in silence",
+      "it": "restare arrabbiati in silenzio"
+    },
+    {
+      "en": "Chloe",
+      "it": "Chloe (nome)"
+    },
+    {
+      "en": "Evan",
+      "it": "Evan (nome)"
+    },
+    {
+      "en": "minute",
+      "it": "minuto"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "left",
+      "it": "lasciato"
+    },
+    {
+      "en": "dirty",
+      "it": "sporco"
+    },
+    {
+      "en": "dishes",
+      "it": "piatti"
+    },
+    {
+      "en": "sink",
+      "it": "lavandino"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "busy",
+      "it": "impegnato"
+    },
+    {
+      "en": "exams",
+      "it": "esami"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "understand",
+      "it": "capisco"
+    },
+    {
+      "en": "starting",
+      "it": "cominciando"
+    },
+    {
+      "en": "smell",
+      "it": "puzzare"
+    },
+    {
+      "en": "cook",
+      "it": "cucinare"
+    },
+    {
+      "en": "right",
+      "it": "ragione"
+    },
+    {
+      "en": "wash",
+      "it": "lavare"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "promise",
+      "it": "prometto"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "Tuesday",
+      "it": "martedì"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "presentation",
+      "it": "presentazione"
+    },
+    {
+      "en": "next",
+      "it": "successivo"
+    },
+    {
+      "en": "sleep",
+      "it": "dormire"
+    },
+    {
+      "en": "realize",
+      "it": "rendersi conto"
+    },
+    {
+      "en": "loud",
+      "it": "rumoroso"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "seem",
+      "it": "sembrare"
+    },
+    {
+      "en": "rude",
+      "it": "maleducato"
+    },
+    {
+      "en": "front",
+      "it": "davanti"
+    },
+    {
+      "en": "time",
+      "it": "volta"
+    },
+    {
+      "en": "knock",
+      "it": "bussare"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "mind",
+      "it": "dispiacere, dare fastidio"
+    },
+    {
+      "en": "weeknights",
+      "it": "sere dei giorni feriali"
+    },
+    {
+      "en": "leave",
+      "it": "andare via"
+    },
+    {
+      "en": "eleven",
+      "it": "undici"
+    },
+    {
+      "en": "great",
+      "it": "perfetto"
+    },
+    {
+      "en": "cleaning",
+      "it": "pulizie"
+    },
+    {
+      "en": "schedule",
+      "it": "calendario"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "actually",
+      "it": "a proposito, in realtà"
+    },
+    {
+      "en": "mention",
+      "it": "dire, accennare"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "use",
+      "it": "usi"
+    },
+    {
+      "en": "shampoo",
+      "it": "shampoo"
+    },
+    {
+      "en": "asking",
+      "it": "chiedere"
+    },
+    {
+      "en": "thought",
+      "it": "pensavo"
+    },
+    {
+      "en": "shared",
+      "it": "condiviso"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "glad",
+      "it": "contento"
+    },
+    {
+      "en": "talked",
+      "it": "parlato"
+    },
+    {
+      "en": "better",
+      "it": "meglio"
+    },
+    {
+      "en": "angry",
+      "it": "arrabbiato"
+    },
+    {
+      "en": "silence",
+      "it": "silenzio"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "won't",
+      "it": "non (al futuro)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "sorry",
+      "it": "scusa, mi dispiace"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    }
+  ]
+}

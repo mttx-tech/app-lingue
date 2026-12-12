@@ -1,0 +1,722 @@
+{
+  "id": "en.reading.home-working-from-home",
+  "level": "B1",
+  "topic": "home",
+  "title": "Working from Home",
+  "titleIt": "Lavorare da casa",
+  "sentences": [
+    {
+      "en": "I've been working from home for almost three years now.",
+      "it": "Lavoro da casa ormai da quasi tre anni."
+    },
+    {
+      "en": "At first, it felt like a dream: no more traffic, no more crowded trains, and no more boring meetings in cold conference rooms.",
+      "it": "All'inizio sembrava un sogno: niente più traffico, niente più treni affollati e niente più riunioni noiose in sale riunioni fredde."
+    },
+    {
+      "en": "I could work in my pajamas and have lunch in my own kitchen.",
+      "it": "Potevo lavorare in pigiama e pranzare nella mia cucina."
+    },
+    {
+      "en": "However, it hasn't always been easy.",
+      "it": "Però non è sempre stato facile.",
+      "p": true
+    },
+    {
+      "en": "In the beginning, I worked at the kitchen table, and by the end of the day my back hurt.",
+      "it": "All'inizio lavoravo al tavolo della cucina e a fine giornata avevo mal di schiena."
+    },
+    {
+      "en": "I also found it hard to stop working.",
+      "it": "Facevo anche fatica a smettere di lavorare."
+    },
+    {
+      "en": "When your office is in your home, it's very tempting to answer one more email at ten o'clock at night.",
+      "it": "Quando l'ufficio è in casa, è molto allettante rispondere a un'altra e-mail alle dieci di sera."
+    },
+    {
+      "en": "Over time, I've made some changes that have helped a lot.",
+      "it": "Col tempo ho fatto alcuni cambiamenti che mi hanno aiutato molto.",
+      "p": true
+    },
+    {
+      "en": "I've turned the small spare room into a proper office, with a comfortable chair and a desk by the window.",
+      "it": "Ho trasformato la stanzetta in più in un vero ufficio, con una sedia comoda e una scrivania vicino alla finestra."
+    },
+    {
+      "en": "I've also set clear working hours, and when I close the office door at six, the working day is over.",
+      "it": "Ho anche fissato orari di lavoro precisi, e quando chiudo la porta dell'ufficio alle sei la giornata lavorativa è finita."
+    },
+    {
+      "en": "The thing I've missed most is my colleagues.",
+      "it": "La cosa che mi è mancata di più sono i colleghi.",
+      "p": true
+    },
+    {
+      "en": "Video calls are useful, but they're not the same as chatting at the coffee machine.",
+      "it": "Le videochiamate sono utili, ma non sono la stessa cosa delle chiacchiere davanti alla macchinetta del caffè."
+    },
+    {
+      "en": "That's why I've started going to the office once a week.",
+      "it": "Per questo ho cominciato ad andare in ufficio una volta alla settimana."
+    },
+    {
+      "en": "For me, this mix is perfect, and I don't think I could go back to the office full-time.",
+      "it": "Per me questo equilibrio è perfetto e non credo che potrei tornare in ufficio a tempo pieno."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "working from home",
+      "it": "lavorare da casa"
+    },
+    {
+      "en": "I've been working from home for almost three years",
+      "it": "lavoro da casa da quasi tre anni"
+    },
+    {
+      "en": "at first",
+      "it": "all'inizio"
+    },
+    {
+      "en": "it felt like a dream",
+      "it": "sembrava un sogno"
+    },
+    {
+      "en": "no more traffic",
+      "it": "niente più traffico"
+    },
+    {
+      "en": "crowded trains",
+      "it": "treni affollati"
+    },
+    {
+      "en": "boring meetings",
+      "it": "riunioni noiose"
+    },
+    {
+      "en": "conference rooms",
+      "it": "sale riunioni"
+    },
+    {
+      "en": "in my pajamas",
+      "it": "in pigiama"
+    },
+    {
+      "en": "have lunch",
+      "it": "pranzare"
+    },
+    {
+      "en": "my own kitchen",
+      "it": "la mia cucina"
+    },
+    {
+      "en": "it hasn't always been easy",
+      "it": "non è sempre stato facile"
+    },
+    {
+      "en": "in the beginning",
+      "it": "all'inizio"
+    },
+    {
+      "en": "the kitchen table",
+      "it": "il tavolo della cucina"
+    },
+    {
+      "en": "by the end of the day",
+      "it": "a fine giornata"
+    },
+    {
+      "en": "my back hurt",
+      "it": "avevo mal di schiena"
+    },
+    {
+      "en": "I also found it hard to",
+      "it": "facevo anche fatica a"
+    },
+    {
+      "en": "stop working",
+      "it": "smettere di lavorare"
+    },
+    {
+      "en": "very tempting",
+      "it": "molto allettante"
+    },
+    {
+      "en": "one more email",
+      "it": "un'altra e-mail"
+    },
+    {
+      "en": "ten o'clock at night",
+      "it": "le dieci di sera"
+    },
+    {
+      "en": "over time",
+      "it": "col tempo"
+    },
+    {
+      "en": "I've made some changes",
+      "it": "ho fatto alcuni cambiamenti"
+    },
+    {
+      "en": "have helped a lot",
+      "it": "mi hanno aiutato molto"
+    },
+    {
+      "en": "I've turned",
+      "it": "ho trasformato"
+    },
+    {
+      "en": "spare room",
+      "it": "stanza in più"
+    },
+    {
+      "en": "into a proper office",
+      "it": "in un vero ufficio"
+    },
+    {
+      "en": "a comfortable chair",
+      "it": "una sedia comoda"
+    },
+    {
+      "en": "by the window",
+      "it": "vicino alla finestra"
+    },
+    {
+      "en": "set clear working hours",
+      "it": "fissato orari di lavoro precisi"
+    },
+    {
+      "en": "the working day is over",
+      "it": "la giornata lavorativa è finita"
+    },
+    {
+      "en": "the thing I've missed most",
+      "it": "la cosa che mi è mancata di più"
+    },
+    {
+      "en": "video calls",
+      "it": "videochiamate"
+    },
+    {
+      "en": "not the same as",
+      "it": "non sono la stessa cosa di"
+    },
+    {
+      "en": "chatting at the coffee machine",
+      "it": "chiacchierare davanti alla macchinetta del caffè"
+    },
+    {
+      "en": "that's why",
+      "it": "per questo"
+    },
+    {
+      "en": "once a week",
+      "it": "una volta alla settimana"
+    },
+    {
+      "en": "go back to the office",
+      "it": "tornare in ufficio"
+    },
+    {
+      "en": "full-time",
+      "it": "a tempo pieno"
+    },
+    {
+      "en": "working",
+      "it": "lavorare"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "felt",
+      "it": "sembrava"
+    },
+    {
+      "en": "dream",
+      "it": "sogno"
+    },
+    {
+      "en": "traffic",
+      "it": "traffico"
+    },
+    {
+      "en": "crowded",
+      "it": "affollato"
+    },
+    {
+      "en": "trains",
+      "it": "treni"
+    },
+    {
+      "en": "boring",
+      "it": "noioso"
+    },
+    {
+      "en": "meetings",
+      "it": "riunioni"
+    },
+    {
+      "en": "cold",
+      "it": "freddo"
+    },
+    {
+      "en": "conference",
+      "it": "conferenza, riunione"
+    },
+    {
+      "en": "rooms",
+      "it": "sale, stanze"
+    },
+    {
+      "en": "pajamas",
+      "it": "pigiama"
+    },
+    {
+      "en": "lunch",
+      "it": "pranzo"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "easy",
+      "it": "facile"
+    },
+    {
+      "en": "beginning",
+      "it": "inizio"
+    },
+    {
+      "en": "worked",
+      "it": "lavoravo"
+    },
+    {
+      "en": "table",
+      "it": "tavolo"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "back",
+      "it": "schiena"
+    },
+    {
+      "en": "hurt",
+      "it": "faceva male"
+    },
+    {
+      "en": "found",
+      "it": "trovavo"
+    },
+    {
+      "en": "hard",
+      "it": "difficile"
+    },
+    {
+      "en": "stop",
+      "it": "smettere"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "tempting",
+      "it": "allettante"
+    },
+    {
+      "en": "answer",
+      "it": "rispondere"
+    },
+    {
+      "en": "email",
+      "it": "e-mail"
+    },
+    {
+      "en": "o'clock",
+      "it": "in punto (ora)"
+    },
+    {
+      "en": "night",
+      "it": "sera, notte"
+    },
+    {
+      "en": "changes",
+      "it": "cambiamenti"
+    },
+    {
+      "en": "helped",
+      "it": "aiutato"
+    },
+    {
+      "en": "turned",
+      "it": "trasformato"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "spare",
+      "it": "in più, libero"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "proper",
+      "it": "vero, adatto"
+    },
+    {
+      "en": "comfortable",
+      "it": "comodo"
+    },
+    {
+      "en": "chair",
+      "it": "sedia"
+    },
+    {
+      "en": "desk",
+      "it": "scrivania"
+    },
+    {
+      "en": "window",
+      "it": "finestra"
+    },
+    {
+      "en": "set",
+      "it": "fissato"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro, preciso"
+    },
+    {
+      "en": "hours",
+      "it": "orari, ore"
+    },
+    {
+      "en": "close",
+      "it": "chiudo"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "over",
+      "it": "finito"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "missed",
+      "it": "mancato"
+    },
+    {
+      "en": "colleagues",
+      "it": "colleghi"
+    },
+    {
+      "en": "video",
+      "it": "video"
+    },
+    {
+      "en": "calls",
+      "it": "chiamate"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "chatting",
+      "it": "chiacchierare"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "machine",
+      "it": "macchinetta"
+    },
+    {
+      "en": "started",
+      "it": "cominciato"
+    },
+    {
+      "en": "going",
+      "it": "andare"
+    },
+    {
+      "en": "mix",
+      "it": "equilibrio, combinazione"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "think",
+      "it": "credo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "hasn't",
+      "it": "non ha"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    }
+  ]
+}

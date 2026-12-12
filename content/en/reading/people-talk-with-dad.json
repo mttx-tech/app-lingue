@@ -1,0 +1,953 @@
+{
+  "id": "en.reading.people-talk-with-dad",
+  "level": "B2",
+  "topic": "people",
+  "title": "A Difficult Conversation",
+  "titleIt": "Una conversazione difficile",
+  "speakers": {
+    "A": "Emily",
+    "B": "Dad"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Dad, have you got a minute? There's something I need to tell you.",
+      "it": "Papà, hai un minuto? Devo dirti una cosa.",
+      "speaker": "A"
+    },
+    {
+      "en": "Of course, sweetheart. What's on your mind?",
+      "it": "Certo, tesoro. Cosa ti passa per la testa?",
+      "speaker": "B"
+    },
+    {
+      "en": "I've decided to leave law school.",
+      "it": "Ho deciso di lasciare la facoltà di giurisprudenza.",
+      "speaker": "A"
+    },
+    {
+      "en": "You've what? But you're halfway through your second year!",
+      "it": "Hai fatto cosa? Ma sei a metà del secondo anno!",
+      "speaker": "B"
+    },
+    {
+      "en": "I know. I've been thinking about it for months.",
+      "it": "Lo so. Ci penso da mesi.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'm just not cut out to be a lawyer. I'm miserable, Dad.",
+      "it": "Semplicemente non sono fatta per fare l'avvocato. Sono infelice, papà.",
+      "speaker": "A"
+    },
+    {
+      "en": "Everyone finds law school hard at first.",
+      "it": "Tutti trovano difficile la facoltà di legge all'inizio.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "If you'd just give it a little more time, I'm sure it would get easier.",
+      "it": "Se le dessi solo un po' più di tempo, sono sicuro che diventerebbe più facile.",
+      "speaker": "B"
+    },
+    {
+      "en": "It isn't about being hard. My grades are actually fine.",
+      "it": "Non è una questione di difficoltà. In realtà i miei voti vanno bene.",
+      "speaker": "A"
+    },
+    {
+      "en": "It's that I don't care about any of it.",
+      "it": "È che non mi interessa niente di tutto questo.",
+      "speaker": "A"
+    },
+    {
+      "en": "I only applied because you and Mom always said it would be a secure career.",
+      "it": "Mi sono iscritta solo perché tu e la mamma dicevate sempre che sarebbe stata una carriera sicura.",
+      "speaker": "A"
+    },
+    {
+      "en": "We just wanted what was best for you.",
+      "it": "Volevamo solo il meglio per te.",
+      "speaker": "B"
+    },
+    {
+      "en": "I know you did, and I'm grateful.",
+      "it": "Lo so, e te ne sono grata.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "But I want to become a teacher. I've wanted that since high school.",
+      "it": "Ma voglio diventare insegnante. Lo voglio dal liceo.",
+      "speaker": "A"
+    },
+    {
+      "en": "A teacher? Emily, teachers earn a fraction of what lawyers make.",
+      "it": "Un'insegnante? Emily, gli insegnanti guadagnano una frazione di quello che guadagnano gli avvocati.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm aware of that. But I'd rather earn less and enjoy my work than be rich and unhappy.",
+      "it": "Lo so bene. Ma preferisco guadagnare meno e amare il mio lavoro piuttosto che essere ricca e infelice.",
+      "speaker": "A"
+    },
+    {
+      "en": "You always told me that you regretted not following your dream of being a musician.",
+      "it": "Mi hai sempre detto che ti pentivi di non aver seguito il tuo sogno di fare il musicista.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's... true. I did say that.",
+      "it": "È... vero. L'ho detto davvero.",
+      "speaker": "B"
+    },
+    {
+      "en": "What about the loans you've already taken out?",
+      "it": "E i prestiti che hai già preso?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "I've worked it all out.",
+      "it": "Ho già fatto tutti i calcoli.",
+      "speaker": "A"
+    },
+    {
+      "en": "If I transfer to the education program next fall, I'll only lose one semester.",
+      "it": "Se il prossimo autunno passo al corso di scienze della formazione, perdo solo un semestre.",
+      "speaker": "A"
+    },
+    {
+      "en": "And I'll keep working at the café to pay off some of the debt.",
+      "it": "E continuerò a lavorare al bar per ripagare parte del debito.",
+      "speaker": "A"
+    },
+    {
+      "en": "It sounds like you've really thought this through.",
+      "it": "Sembra che tu ci abbia davvero riflettuto bene.",
+      "speaker": "B"
+    },
+    {
+      "en": "I won't pretend I'm not disappointed, but it's your life, not mine.",
+      "it": "Non fingerò di non essere deluso, ma è la tua vita, non la mia.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you, Dad. That means a lot to me.",
+      "it": "Grazie, papà. Significa molto per me.",
+      "speaker": "A"
+    },
+    {
+      "en": "Just promise me one thing: be a great teacher.",
+      "it": "Promettimi solo una cosa: diventa un'ottima insegnante.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "have you got a minute",
+      "it": "hai un minuto"
+    },
+    {
+      "en": "there's something I need to tell you",
+      "it": "devo dirti una cosa"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "what's on your mind",
+      "it": "cosa ti passa per la testa"
+    },
+    {
+      "en": "I've decided to leave law school",
+      "it": "ho deciso di lasciare la facoltà di giurisprudenza"
+    },
+    {
+      "en": "law school",
+      "it": "facoltà di giurisprudenza"
+    },
+    {
+      "en": "you've what",
+      "it": "hai fatto cosa"
+    },
+    {
+      "en": "halfway through your second year",
+      "it": "a metà del secondo anno"
+    },
+    {
+      "en": "I've been thinking about it for months",
+      "it": "ci penso da mesi"
+    },
+    {
+      "en": "I'm just not cut out to be a lawyer",
+      "it": "semplicemente non sono fatta per fare l'avvocato"
+    },
+    {
+      "en": "finds law school hard",
+      "it": "trova difficile la facoltà di legge"
+    },
+    {
+      "en": "at first",
+      "it": "all'inizio"
+    },
+    {
+      "en": "if you'd just give it a little more time",
+      "it": "se le dessi solo un po' più di tempo"
+    },
+    {
+      "en": "I'm sure",
+      "it": "sono sicuro"
+    },
+    {
+      "en": "it would get easier",
+      "it": "diventerebbe più facile"
+    },
+    {
+      "en": "it isn't about being hard",
+      "it": "non è una questione di difficoltà"
+    },
+    {
+      "en": "my grades are actually fine",
+      "it": "in realtà i miei voti vanno bene"
+    },
+    {
+      "en": "I don't care about any of it",
+      "it": "non mi interessa niente di tutto questo"
+    },
+    {
+      "en": "I only applied because",
+      "it": "mi sono iscritta solo perché"
+    },
+    {
+      "en": "a secure career",
+      "it": "una carriera sicura"
+    },
+    {
+      "en": "what was best for you",
+      "it": "il meglio per te"
+    },
+    {
+      "en": "I know you did",
+      "it": "lo so"
+    },
+    {
+      "en": "become a teacher",
+      "it": "diventare insegnante"
+    },
+    {
+      "en": "since high school",
+      "it": "dal liceo"
+    },
+    {
+      "en": "earn a fraction of what lawyers make",
+      "it": "guadagnano una frazione di quello che guadagnano gli avvocati"
+    },
+    {
+      "en": "I'm aware of that",
+      "it": "lo so bene"
+    },
+    {
+      "en": "I'd rather earn less",
+      "it": "preferisco guadagnare meno"
+    },
+    {
+      "en": "enjoy my work",
+      "it": "amare il mio lavoro"
+    },
+    {
+      "en": "you regretted not following your dream",
+      "it": "ti pentivi di non aver seguito il tuo sogno"
+    },
+    {
+      "en": "being a musician",
+      "it": "fare il musicista"
+    },
+    {
+      "en": "I did say that",
+      "it": "l'ho detto davvero"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "the loans you've already taken out",
+      "it": "i prestiti che hai già preso"
+    },
+    {
+      "en": "I've worked it all out",
+      "it": "ho già fatto tutti i calcoli"
+    },
+    {
+      "en": "transfer to the education program",
+      "it": "passare al corso di scienze della formazione"
+    },
+    {
+      "en": "next fall",
+      "it": "il prossimo autunno"
+    },
+    {
+      "en": "lose one semester",
+      "it": "perdere un semestre"
+    },
+    {
+      "en": "keep working at the café",
+      "it": "continuare a lavorare al bar"
+    },
+    {
+      "en": "pay off some of the debt",
+      "it": "ripagare parte del debito"
+    },
+    {
+      "en": "it sounds like",
+      "it": "sembra che"
+    },
+    {
+      "en": "you've really thought this through",
+      "it": "ci hai davvero riflettuto bene"
+    },
+    {
+      "en": "I won't pretend",
+      "it": "non fingerò"
+    },
+    {
+      "en": "it's your life, not mine",
+      "it": "è la tua vita, non la mia"
+    },
+    {
+      "en": "that means a lot to me",
+      "it": "significa molto per me"
+    },
+    {
+      "en": "promise me one thing",
+      "it": "promettimi una cosa"
+    },
+    {
+      "en": "Emily",
+      "it": "Emily (nome)"
+    },
+    {
+      "en": "Dad",
+      "it": "papà"
+    },
+    {
+      "en": "got",
+      "it": "hai (have you got: hai)"
+    },
+    {
+      "en": "minute",
+      "it": "minuto"
+    },
+    {
+      "en": "tell",
+      "it": "dire"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "sweetheart",
+      "it": "tesoro"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "decided",
+      "it": "deciso"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare"
+    },
+    {
+      "en": "law",
+      "it": "legge"
+    },
+    {
+      "en": "school",
+      "it": "facoltà, scuola"
+    },
+    {
+      "en": "halfway",
+      "it": "a metà"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "thinking",
+      "it": "pensando"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "cut",
+      "it": "tagliato (cut out for: portato per)"
+    },
+    {
+      "en": "lawyer",
+      "it": "avvocato"
+    },
+    {
+      "en": "miserable",
+      "it": "infelice"
+    },
+    {
+      "en": "finds",
+      "it": "trova"
+    },
+    {
+      "en": "hard",
+      "it": "difficile"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "sure",
+      "it": "sicuro"
+    },
+    {
+      "en": "easier",
+      "it": "più facile"
+    },
+    {
+      "en": "grades",
+      "it": "voti"
+    },
+    {
+      "en": "actually",
+      "it": "in realtà"
+    },
+    {
+      "en": "fine",
+      "it": "bene"
+    },
+    {
+      "en": "care",
+      "it": "importare"
+    },
+    {
+      "en": "applied",
+      "it": "mi sono iscritta, ho fatto domanda"
+    },
+    {
+      "en": "Mom",
+      "it": "mamma"
+    },
+    {
+      "en": "said",
+      "it": "detto"
+    },
+    {
+      "en": "secure",
+      "it": "sicuro"
+    },
+    {
+      "en": "career",
+      "it": "carriera"
+    },
+    {
+      "en": "wanted",
+      "it": "volevamo"
+    },
+    {
+      "en": "best",
+      "it": "meglio"
+    },
+    {
+      "en": "grateful",
+      "it": "grato"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "teacher",
+      "it": "insegnante"
+    },
+    {
+      "en": "high",
+      "it": "alto (high school: liceo)"
+    },
+    {
+      "en": "teachers",
+      "it": "insegnanti"
+    },
+    {
+      "en": "earn",
+      "it": "guadagnare"
+    },
+    {
+      "en": "fraction",
+      "it": "frazione"
+    },
+    {
+      "en": "lawyers",
+      "it": "avvocati"
+    },
+    {
+      "en": "make",
+      "it": "guadagnano"
+    },
+    {
+      "en": "aware",
+      "it": "consapevole"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto (I'd rather: preferisco)"
+    },
+    {
+      "en": "enjoy",
+      "it": "amare, apprezzare"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "rich",
+      "it": "ricco"
+    },
+    {
+      "en": "unhappy",
+      "it": "infelice"
+    },
+    {
+      "en": "told",
+      "it": "detto"
+    },
+    {
+      "en": "regretted",
+      "it": "ti pentivi"
+    },
+    {
+      "en": "following",
+      "it": "seguire"
+    },
+    {
+      "en": "dream",
+      "it": "sogno"
+    },
+    {
+      "en": "being",
+      "it": "essere"
+    },
+    {
+      "en": "musician",
+      "it": "musicista"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "loans",
+      "it": "prestiti"
+    },
+    {
+      "en": "taken",
+      "it": "preso"
+    },
+    {
+      "en": "worked",
+      "it": "calcolato (worked out: risolto)"
+    },
+    {
+      "en": "transfer",
+      "it": "trasferirsi"
+    },
+    {
+      "en": "education",
+      "it": "formazione, istruzione"
+    },
+    {
+      "en": "program",
+      "it": "corso, programma"
+    },
+    {
+      "en": "fall",
+      "it": "autunno"
+    },
+    {
+      "en": "lose",
+      "it": "perdere"
+    },
+    {
+      "en": "semester",
+      "it": "semestre"
+    },
+    {
+      "en": "keep",
+      "it": "continuare"
+    },
+    {
+      "en": "working",
+      "it": "lavorare"
+    },
+    {
+      "en": "café",
+      "it": "bar"
+    },
+    {
+      "en": "pay",
+      "it": "ripagare (con off)"
+    },
+    {
+      "en": "debt",
+      "it": "debito"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "thought",
+      "it": "riflettuto (thought through)"
+    },
+    {
+      "en": "pretend",
+      "it": "fingere"
+    },
+    {
+      "en": "disappointed",
+      "it": "deluso"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "mine",
+      "it": "mia"
+    },
+    {
+      "en": "means",
+      "it": "significa"
+    },
+    {
+      "en": "promise",
+      "it": "prometti"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "won't",
+      "it": "non (al futuro)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "you'd",
+      "it": "tu + condizionale"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    }
+  ]
+}

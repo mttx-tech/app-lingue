@@ -1,0 +1,406 @@
+{
+  "id": "en.reading.people-my-neighbor",
+  "level": "A1",
+  "topic": "people",
+  "title": "My Neighbor",
+  "titleIt": "La mia vicina",
+  "sentences": [
+    {
+      "en": "Mrs. Lopez is my neighbor.",
+      "it": "La signora Lopez è la mia vicina."
+    },
+    {
+      "en": "She lives in the apartment across the hall.",
+      "it": "Vive nell'appartamento di fronte al mio."
+    },
+    {
+      "en": "She is seventy-five years old, and she lives alone.",
+      "it": "Ha settantacinque anni e vive da sola."
+    },
+    {
+      "en": "Mrs. Lopez is from Mexico, but she speaks English very well.",
+      "it": "La signora Lopez viene dal Messico, ma parla molto bene l'inglese.",
+      "p": true
+    },
+    {
+      "en": "She was a teacher for forty years.",
+      "it": "Ha fatto l'insegnante per quarant'anni."
+    },
+    {
+      "en": "Now she is retired.",
+      "it": "Adesso è in pensione."
+    },
+    {
+      "en": "Every morning, she walks in the park with her little dog, Coco.",
+      "it": "Ogni mattina cammina nel parco con il suo cagnolino, Coco.",
+      "p": true
+    },
+    {
+      "en": "In the afternoon, she reads books or works in her garden on the balcony.",
+      "it": "Il pomeriggio legge libri o cura il suo giardino sul balcone."
+    },
+    {
+      "en": "She has tomatoes, flowers, and lots of herbs.",
+      "it": "Ha pomodori, fiori e tante erbe aromatiche."
+    },
+    {
+      "en": "Sometimes I help her with her shopping bags.",
+      "it": "A volte la aiuto con le borse della spesa.",
+      "p": true
+    },
+    {
+      "en": "She always says thank you and gives me a cookie.",
+      "it": "Mi dice sempre grazie e mi dà un biscotto."
+    },
+    {
+      "en": "I really like Mrs. Lopez.",
+      "it": "Mi piace molto la signora Lopez."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Mrs. Lopez",
+      "it": "la signora Lopez"
+    },
+    {
+      "en": "across the hall",
+      "it": "di fronte (sullo stesso pianerottolo)"
+    },
+    {
+      "en": "seventy-five years old",
+      "it": "settantacinque anni (di età)"
+    },
+    {
+      "en": "lives alone",
+      "it": "vive da sola"
+    },
+    {
+      "en": "is from Mexico",
+      "it": "viene dal Messico"
+    },
+    {
+      "en": "speaks English very well",
+      "it": "parla molto bene l'inglese"
+    },
+    {
+      "en": "was a teacher for forty years",
+      "it": "ha fatto l'insegnante per quarant'anni"
+    },
+    {
+      "en": "is retired",
+      "it": "è in pensione"
+    },
+    {
+      "en": "every morning",
+      "it": "ogni mattina"
+    },
+    {
+      "en": "little dog",
+      "it": "cagnolino"
+    },
+    {
+      "en": "in the afternoon",
+      "it": "il pomeriggio"
+    },
+    {
+      "en": "works in her garden",
+      "it": "cura il suo giardino"
+    },
+    {
+      "en": "on the balcony",
+      "it": "sul balcone"
+    },
+    {
+      "en": "lots of herbs",
+      "it": "tante erbe aromatiche"
+    },
+    {
+      "en": "shopping bags",
+      "it": "borse della spesa"
+    },
+    {
+      "en": "says thank you",
+      "it": "dice grazie"
+    },
+    {
+      "en": "gives me a cookie",
+      "it": "mi dà un biscotto"
+    },
+    {
+      "en": "I really like",
+      "it": "mi piace molto"
+    },
+    {
+      "en": "Mrs",
+      "it": "signora"
+    },
+    {
+      "en": "Lopez",
+      "it": "Lopez (cognome)"
+    },
+    {
+      "en": "neighbor",
+      "it": "vicina, vicino di casa"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "hall",
+      "it": "corridoio, pianerottolo"
+    },
+    {
+      "en": "seventy-five",
+      "it": "settantacinque"
+    },
+    {
+      "en": "old",
+      "it": "vecchio (years old: di età)"
+    },
+    {
+      "en": "Mexico",
+      "it": "Messico"
+    },
+    {
+      "en": "speaks",
+      "it": "parla"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "teacher",
+      "it": "insegnante"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "retired",
+      "it": "in pensione"
+    },
+    {
+      "en": "walks",
+      "it": "cammina"
+    },
+    {
+      "en": "park",
+      "it": "parco"
+    },
+    {
+      "en": "dog",
+      "it": "cane"
+    },
+    {
+      "en": "Coco",
+      "it": "Coco (nome)"
+    },
+    {
+      "en": "reads",
+      "it": "legge"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "garden",
+      "it": "giardino"
+    },
+    {
+      "en": "balcony",
+      "it": "balcone"
+    },
+    {
+      "en": "tomatoes",
+      "it": "pomodori"
+    },
+    {
+      "en": "flowers",
+      "it": "fiori"
+    },
+    {
+      "en": "lots",
+      "it": "tanti"
+    },
+    {
+      "en": "herbs",
+      "it": "erbe aromatiche"
+    },
+    {
+      "en": "shopping",
+      "it": "spesa"
+    },
+    {
+      "en": "bags",
+      "it": "borse"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "cookie",
+      "it": "biscotto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "across",
+      "it": "attraverso, dall'altra parte"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "lives",
+      "it": "vive, abita"
+    },
+    {
+      "en": "gives",
+      "it": "dà"
+    },
+    {
+      "en": "help",
+      "it": "aiutare, aiuto"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

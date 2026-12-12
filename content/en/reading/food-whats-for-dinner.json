@@ -1,0 +1,356 @@
+{
+  "id": "en.reading.food-whats-for-dinner",
+  "level": "A1",
+  "topic": "food",
+  "title": "What's for Dinner?",
+  "titleIt": "Cosa c'è per cena?",
+  "speakers": {
+    "A": "Lily",
+    "B": "Dad"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Dad, I'm hungry.",
+      "it": "Papà, ho fame.",
+      "speaker": "A"
+    },
+    {
+      "en": "What's for dinner?",
+      "it": "Cosa c'è per cena?",
+      "speaker": "A"
+    },
+    {
+      "en": "Fish and rice.",
+      "it": "Pesce e riso.",
+      "speaker": "B"
+    },
+    {
+      "en": "Fish again?",
+      "it": "Ancora pesce?",
+      "speaker": "A"
+    },
+    {
+      "en": "I don't like fish.",
+      "it": "Il pesce non mi piace.",
+      "speaker": "A"
+    },
+    {
+      "en": "You like fish sticks!",
+      "it": "Ti piacciono i bastoncini di pesce!",
+      "speaker": "B"
+    },
+    {
+      "en": "That's different.",
+      "it": "È diverso.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay, what do you want?",
+      "it": "Va bene, cosa vuoi?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Pizza!",
+      "it": "La pizza!",
+      "speaker": "A"
+    },
+    {
+      "en": "We have pizza every Friday, and today is Tuesday.",
+      "it": "Mangiamo la pizza ogni venerdì, e oggi è martedì.",
+      "speaker": "B"
+    },
+    {
+      "en": "Can we have pasta, then?",
+      "it": "Allora possiamo mangiare la pasta?",
+      "speaker": "A"
+    },
+    {
+      "en": "Hmm, there's pasta in the cupboard.",
+      "it": "Mmm, c'è della pasta nella credenza.",
+      "speaker": "B"
+    },
+    {
+      "en": "Pasta with fish?",
+      "it": "Pasta con il pesce?",
+      "speaker": "B"
+    },
+    {
+      "en": "Pasta with cheese, please!",
+      "it": "Pasta al formaggio, per favore!",
+      "speaker": "A"
+    },
+    {
+      "en": "All right, pasta with cheese for you and fish for me.",
+      "it": "Va bene, pasta al formaggio per te e pesce per me.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Thanks, Dad!",
+      "it": "Grazie, papà!",
+      "speaker": "A"
+    },
+    {
+      "en": "Can I help?",
+      "it": "Posso aiutare?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, you can wash the tomatoes for the salad.",
+      "it": "Sì, puoi lavare i pomodori per l'insalata.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I'm hungry",
+      "it": "ho fame"
+    },
+    {
+      "en": "what's for dinner",
+      "it": "cosa c'è per cena"
+    },
+    {
+      "en": "I don't like fish",
+      "it": "il pesce non mi piace"
+    },
+    {
+      "en": "fish sticks",
+      "it": "bastoncini di pesce"
+    },
+    {
+      "en": "that's different",
+      "it": "è diverso"
+    },
+    {
+      "en": "what do you want",
+      "it": "cosa vuoi"
+    },
+    {
+      "en": "we have pizza",
+      "it": "mangiamo la pizza"
+    },
+    {
+      "en": "every Friday",
+      "it": "ogni venerdì"
+    },
+    {
+      "en": "can we have pasta",
+      "it": "possiamo mangiare la pasta"
+    },
+    {
+      "en": "pasta with cheese",
+      "it": "pasta al formaggio"
+    },
+    {
+      "en": "all right",
+      "it": "va bene"
+    },
+    {
+      "en": "can I help",
+      "it": "posso aiutare"
+    },
+    {
+      "en": "Lily",
+      "it": "Lily (nome)"
+    },
+    {
+      "en": "Dad",
+      "it": "papà"
+    },
+    {
+      "en": "hungry",
+      "it": "affamato"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "fish",
+      "it": "pesce"
+    },
+    {
+      "en": "rice",
+      "it": "riso"
+    },
+    {
+      "en": "sticks",
+      "it": "bastoncini"
+    },
+    {
+      "en": "want",
+      "it": "vuoi, volere"
+    },
+    {
+      "en": "pizza",
+      "it": "pizza"
+    },
+    {
+      "en": "have",
+      "it": "mangiare, avere"
+    },
+    {
+      "en": "pasta",
+      "it": "pasta"
+    },
+    {
+      "en": "hmm",
+      "it": "mmm"
+    },
+    {
+      "en": "cupboard",
+      "it": "credenza, armadietto"
+    },
+    {
+      "en": "cheese",
+      "it": "formaggio"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "wash",
+      "it": "lavare"
+    },
+    {
+      "en": "tomatoes",
+      "it": "pomodori"
+    },
+    {
+      "en": "salad",
+      "it": "insalata"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "Tuesday",
+      "it": "martedì"
+    },
+    {
+      "en": "Friday",
+      "it": "venerdì"
+    }
+  ]
+}

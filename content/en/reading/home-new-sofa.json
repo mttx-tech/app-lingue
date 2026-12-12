@@ -1,0 +1,484 @@
+{
+  "id": "en.reading.home-new-sofa",
+  "level": "A1",
+  "topic": "home",
+  "title": "A New Sofa",
+  "titleIt": "Un divano nuovo",
+  "speakers": {
+    "A": "Customer",
+    "B": "Salesman"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Good afternoon. Can I help you?",
+      "it": "Buon pomeriggio. Posso aiutarla?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, please. I'm looking for a sofa for my living room.",
+      "it": "Sì, grazie. Cerco un divano per il mio soggiorno.",
+      "speaker": "A"
+    },
+    {
+      "en": "Of course. How big is your living room?",
+      "it": "Certo. Quanto è grande il suo soggiorno?",
+      "speaker": "B"
+    },
+    {
+      "en": "It's quite small.",
+      "it": "È piuttosto piccolo.",
+      "speaker": "A"
+    },
+    {
+      "en": "Then I can show you this one. It's small, but very comfortable.",
+      "it": "Allora posso mostrarle questo. È piccolo, ma molto comodo.",
+      "speaker": "B"
+    },
+    {
+      "en": "It's nice, but I don't like the color.",
+      "it": "È carino, ma non mi piace il colore.",
+      "speaker": "A"
+    },
+    {
+      "en": "We have it in gray, blue, and green.",
+      "it": "Lo abbiamo grigio, blu e verde.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Blue is perfect!",
+      "it": "Il blu è perfetto!",
+      "speaker": "A"
+    },
+    {
+      "en": "Can I sit on it?",
+      "it": "Posso sedermi?",
+      "speaker": "A"
+    },
+    {
+      "en": "Of course.",
+      "it": "Certo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oh, it's really soft.",
+      "it": "Oh, è davvero morbido.",
+      "speaker": "A"
+    },
+    {
+      "en": "How much is it?",
+      "it": "Quanto costa?",
+      "speaker": "A"
+    },
+    {
+      "en": "It's six hundred dollars.",
+      "it": "Seicento dollari.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Hmm, that's a lot.",
+      "it": "Mmm, è tanto.",
+      "speaker": "A"
+    },
+    {
+      "en": "This week, there's a discount. It's only five hundred.",
+      "it": "Questa settimana c'è uno sconto. Costa solo cinquecento.",
+      "speaker": "B"
+    },
+    {
+      "en": "Okay, I'll take it! Can you deliver it?",
+      "it": "Va bene, lo prendo! Potete consegnarlo?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, on Saturday morning.",
+      "it": "Sì, sabato mattina.",
+      "speaker": "B"
+    },
+    {
+      "en": "Great, thank you!",
+      "it": "Ottimo, grazie!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "good afternoon",
+      "it": "buon pomeriggio"
+    },
+    {
+      "en": "can I help you",
+      "it": "posso aiutarla"
+    },
+    {
+      "en": "I'm looking for",
+      "it": "cerco"
+    },
+    {
+      "en": "living room",
+      "it": "soggiorno"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "how big is",
+      "it": "quanto è grande"
+    },
+    {
+      "en": "quite small",
+      "it": "piuttosto piccolo"
+    },
+    {
+      "en": "this one",
+      "it": "questo"
+    },
+    {
+      "en": "very comfortable",
+      "it": "molto comodo"
+    },
+    {
+      "en": "I don't like the color",
+      "it": "non mi piace il colore"
+    },
+    {
+      "en": "can I sit on it",
+      "it": "posso sedermi"
+    },
+    {
+      "en": "really soft",
+      "it": "davvero morbido"
+    },
+    {
+      "en": "how much is it",
+      "it": "quanto costa"
+    },
+    {
+      "en": "six hundred dollars",
+      "it": "seicento dollari"
+    },
+    {
+      "en": "that's a lot",
+      "it": "è tanto"
+    },
+    {
+      "en": "this week",
+      "it": "questa settimana"
+    },
+    {
+      "en": "there's a discount",
+      "it": "c'è uno sconto"
+    },
+    {
+      "en": "five hundred",
+      "it": "cinquecento"
+    },
+    {
+      "en": "I'll take it",
+      "it": "lo prendo"
+    },
+    {
+      "en": "deliver it",
+      "it": "consegnarlo"
+    },
+    {
+      "en": "on Saturday morning",
+      "it": "sabato mattina"
+    },
+    {
+      "en": "Customer",
+      "it": "cliente"
+    },
+    {
+      "en": "Salesman",
+      "it": "commesso"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "looking",
+      "it": "cercando (con for)"
+    },
+    {
+      "en": "sofa",
+      "it": "divano"
+    },
+    {
+      "en": "living",
+      "it": "vivere (living room: soggiorno)"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "quite",
+      "it": "piuttosto"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "show",
+      "it": "mostrare"
+    },
+    {
+      "en": "comfortable",
+      "it": "comodo"
+    },
+    {
+      "en": "nice",
+      "it": "carino"
+    },
+    {
+      "en": "color",
+      "it": "colore"
+    },
+    {
+      "en": "gray",
+      "it": "grigio"
+    },
+    {
+      "en": "blue",
+      "it": "blu"
+    },
+    {
+      "en": "green",
+      "it": "verde"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "sit",
+      "it": "sedersi"
+    },
+    {
+      "en": "soft",
+      "it": "morbido"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "hmm",
+      "it": "mmm"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "discount",
+      "it": "sconto"
+    },
+    {
+      "en": "take",
+      "it": "prendere"
+    },
+    {
+      "en": "deliver",
+      "it": "consegnare"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    }
+  ]
+}

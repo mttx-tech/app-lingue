@@ -1,0 +1,690 @@
+{
+  "id": "en.reading.food-learning-to-cook",
+  "level": "B1",
+  "topic": "food",
+  "title": "Learning to Cook",
+  "titleIt": "Imparare a cucinare",
+  "sentences": [
+    {
+      "en": "When I was at college, I used to live on frozen pizza and instant noodles.",
+      "it": "Quando ero all'università, vivevo di pizza surgelata e noodles istantanei."
+    },
+    {
+      "en": "I didn't use to cook at all, and I didn't even own a frying pan.",
+      "it": "Non cucinavo affatto e non avevo nemmeno una padella."
+    },
+    {
+      "en": "My idea of a home-cooked meal was a sandwich with cheese and ham.",
+      "it": "La mia idea di pasto fatto in casa era un panino con formaggio e prosciutto."
+    },
+    {
+      "en": "Everything changed when I moved in with my girlfriend, Hana.",
+      "it": "Tutto è cambiato quando sono andato a vivere con la mia ragazza, Hana.",
+      "p": true
+    },
+    {
+      "en": "She grew up in Japan, where her grandmother taught her to cook when she was a child.",
+      "it": "È cresciuta in Giappone, dove sua nonna le ha insegnato a cucinare quando era bambina."
+    },
+    {
+      "en": "The first time she saw me boil pasta for twenty-five minutes, she couldn't stop laughing.",
+      "it": "La prima volta che mi ha visto bollire la pasta per venticinque minuti, non riusciva a smettere di ridere."
+    },
+    {
+      "en": "Since then, I've learned a lot.",
+      "it": "Da allora ho imparato molto.",
+      "p": true
+    },
+    {
+      "en": "I've learned how to use a knife properly, how to cook rice without burning it, and how to make a simple tomato sauce.",
+      "it": "Ho imparato a usare un coltello come si deve, a cuocere il riso senza bruciarlo e a fare un semplice sugo di pomodoro."
+    },
+    {
+      "en": "I've also discovered that cooking is much easier when you prepare all the ingredients before you start.",
+      "it": "Ho anche scoperto che cucinare è molto più facile quando prepari tutti gli ingredienti prima di cominciare."
+    },
+    {
+      "en": "Of course, I've made plenty of mistakes.",
+      "it": "Naturalmente ho fatto un sacco di errori.",
+      "p": true
+    },
+    {
+      "en": "Once I used salt instead of sugar in a cake, and another time I set off the smoke alarm while I was frying fish.",
+      "it": "Una volta ho usato il sale invece dello zucchero in una torta, e un'altra volta ho fatto scattare l'allarme antifumo mentre friggevo il pesce."
+    },
+    {
+      "en": "But I've never enjoyed food as much as I do now.",
+      "it": "Ma non mi sono mai goduto il cibo quanto adesso."
+    },
+    {
+      "en": "Now I cook dinner at least four times a week, and Hana says my curry is almost as good as hers.",
+      "it": "Ora preparo la cena almeno quattro volte alla settimana, e Hana dice che il mio curry è buono quasi quanto il suo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "at college",
+      "it": "all'università"
+    },
+    {
+      "en": "I used to live on",
+      "it": "vivevo di"
+    },
+    {
+      "en": "frozen pizza",
+      "it": "pizza surgelata"
+    },
+    {
+      "en": "instant noodles",
+      "it": "noodles istantanei"
+    },
+    {
+      "en": "didn't use to cook at all",
+      "it": "non cucinavo affatto"
+    },
+    {
+      "en": "at all",
+      "it": "affatto"
+    },
+    {
+      "en": "didn't even own",
+      "it": "non avevo nemmeno"
+    },
+    {
+      "en": "frying pan",
+      "it": "padella"
+    },
+    {
+      "en": "home-cooked meal",
+      "it": "pasto fatto in casa"
+    },
+    {
+      "en": "cheese and ham",
+      "it": "formaggio e prosciutto"
+    },
+    {
+      "en": "moved in with",
+      "it": "sono andato a vivere con"
+    },
+    {
+      "en": "my girlfriend",
+      "it": "la mia ragazza"
+    },
+    {
+      "en": "grew up",
+      "it": "è cresciuta"
+    },
+    {
+      "en": "taught her to cook",
+      "it": "le ha insegnato a cucinare"
+    },
+    {
+      "en": "when she was a child",
+      "it": "quando era bambina"
+    },
+    {
+      "en": "the first time",
+      "it": "la prima volta"
+    },
+    {
+      "en": "couldn't stop laughing",
+      "it": "non riusciva a smettere di ridere"
+    },
+    {
+      "en": "since then",
+      "it": "da allora"
+    },
+    {
+      "en": "I've learned a lot",
+      "it": "ho imparato molto"
+    },
+    {
+      "en": "how to use",
+      "it": "a usare, come usare"
+    },
+    {
+      "en": "properly",
+      "it": "come si deve"
+    },
+    {
+      "en": "without burning it",
+      "it": "senza bruciarlo"
+    },
+    {
+      "en": "tomato sauce",
+      "it": "sugo di pomodoro"
+    },
+    {
+      "en": "I've also discovered",
+      "it": "ho anche scoperto"
+    },
+    {
+      "en": "much easier",
+      "it": "molto più facile"
+    },
+    {
+      "en": "of course",
+      "it": "naturalmente"
+    },
+    {
+      "en": "I've made plenty of mistakes",
+      "it": "ho fatto un sacco di errori"
+    },
+    {
+      "en": "plenty of",
+      "it": "un sacco di"
+    },
+    {
+      "en": "instead of",
+      "it": "invece di"
+    },
+    {
+      "en": "another time",
+      "it": "un'altra volta"
+    },
+    {
+      "en": "set off the smoke alarm",
+      "it": "ho fatto scattare l'allarme antifumo"
+    },
+    {
+      "en": "smoke alarm",
+      "it": "allarme antifumo"
+    },
+    {
+      "en": "was frying fish",
+      "it": "friggevo il pesce"
+    },
+    {
+      "en": "I've never enjoyed food as much as",
+      "it": "non mi sono mai goduto il cibo quanto"
+    },
+    {
+      "en": "at least four times a week",
+      "it": "almeno quattro volte alla settimana"
+    },
+    {
+      "en": "almost as good as hers",
+      "it": "buono quasi quanto il suo"
+    },
+    {
+      "en": "college",
+      "it": "università"
+    },
+    {
+      "en": "used",
+      "it": "solevo (used to: abitudine passata), usato"
+    },
+    {
+      "en": "live",
+      "it": "vivere"
+    },
+    {
+      "en": "frozen",
+      "it": "surgelato"
+    },
+    {
+      "en": "pizza",
+      "it": "pizza"
+    },
+    {
+      "en": "instant",
+      "it": "istantaneo"
+    },
+    {
+      "en": "noodles",
+      "it": "noodles, spaghetti orientali"
+    },
+    {
+      "en": "use",
+      "it": "usare (didn't use to: non solevo)"
+    },
+    {
+      "en": "cook",
+      "it": "cucinare"
+    },
+    {
+      "en": "own",
+      "it": "possedere"
+    },
+    {
+      "en": "frying",
+      "it": "friggere"
+    },
+    {
+      "en": "pan",
+      "it": "padella"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "home-cooked",
+      "it": "fatto in casa"
+    },
+    {
+      "en": "meal",
+      "it": "pasto"
+    },
+    {
+      "en": "sandwich",
+      "it": "panino"
+    },
+    {
+      "en": "cheese",
+      "it": "formaggio"
+    },
+    {
+      "en": "ham",
+      "it": "prosciutto cotto"
+    },
+    {
+      "en": "changed",
+      "it": "è cambiato"
+    },
+    {
+      "en": "moved",
+      "it": "mi sono trasferito"
+    },
+    {
+      "en": "girlfriend",
+      "it": "ragazza, fidanzata"
+    },
+    {
+      "en": "Hana",
+      "it": "Hana (nome)"
+    },
+    {
+      "en": "grew",
+      "it": "cresciuta"
+    },
+    {
+      "en": "Japan",
+      "it": "Giappone"
+    },
+    {
+      "en": "grandmother",
+      "it": "nonna"
+    },
+    {
+      "en": "taught",
+      "it": "ha insegnato"
+    },
+    {
+      "en": "child",
+      "it": "bambina, bambino"
+    },
+    {
+      "en": "saw",
+      "it": "ha visto"
+    },
+    {
+      "en": "boil",
+      "it": "bollire"
+    },
+    {
+      "en": "pasta",
+      "it": "pasta"
+    },
+    {
+      "en": "twenty-five",
+      "it": "venticinque"
+    },
+    {
+      "en": "stop",
+      "it": "smettere"
+    },
+    {
+      "en": "laughing",
+      "it": "ridere"
+    },
+    {
+      "en": "learned",
+      "it": "imparato"
+    },
+    {
+      "en": "knife",
+      "it": "coltello"
+    },
+    {
+      "en": "rice",
+      "it": "riso"
+    },
+    {
+      "en": "burning",
+      "it": "bruciare"
+    },
+    {
+      "en": "make",
+      "it": "fare"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "tomato",
+      "it": "pomodoro"
+    },
+    {
+      "en": "sauce",
+      "it": "sugo"
+    },
+    {
+      "en": "discovered",
+      "it": "scoperto"
+    },
+    {
+      "en": "cooking",
+      "it": "cucinare"
+    },
+    {
+      "en": "easier",
+      "it": "più facile"
+    },
+    {
+      "en": "prepare",
+      "it": "prepari"
+    },
+    {
+      "en": "ingredients",
+      "it": "ingredienti"
+    },
+    {
+      "en": "start",
+      "it": "cominci"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: naturalmente)"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "plenty",
+      "it": "un sacco"
+    },
+    {
+      "en": "mistakes",
+      "it": "errori"
+    },
+    {
+      "en": "salt",
+      "it": "sale"
+    },
+    {
+      "en": "sugar",
+      "it": "zucchero"
+    },
+    {
+      "en": "cake",
+      "it": "torta"
+    },
+    {
+      "en": "set",
+      "it": "fatto scattare (con off)"
+    },
+    {
+      "en": "smoke",
+      "it": "fumo"
+    },
+    {
+      "en": "alarm",
+      "it": "allarme"
+    },
+    {
+      "en": "fish",
+      "it": "pesce"
+    },
+    {
+      "en": "enjoyed",
+      "it": "goduto, apprezzato"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "least",
+      "it": "minimo (at least: almeno)"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "curry",
+      "it": "curry"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "hers",
+      "it": "il suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    }
+  ]
+}

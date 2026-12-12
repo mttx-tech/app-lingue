@@ -1,0 +1,687 @@
+{
+  "id": "en.reading.people-misunderstanding",
+  "level": "B1",
+  "topic": "people",
+  "title": "A Misunderstanding",
+  "titleIt": "Un malinteso",
+  "speakers": {
+    "A": "Jess",
+    "B": "Mike"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Jess, can we talk? You've been ignoring my messages all week.",
+      "it": "Jess, possiamo parlare? È tutta la settimana che ignori i miei messaggi.",
+      "speaker": "B"
+    },
+    {
+      "en": "I haven't been ignoring you. I've just been busy.",
+      "it": "Non ti ho ignorato. Sono solo stata impegnata.",
+      "speaker": "A"
+    },
+    {
+      "en": "Come on, I know you. Something's wrong.",
+      "it": "Dai, ti conosco. C'è qualcosa che non va.",
+      "speaker": "B"
+    },
+    {
+      "en": "Did I do something to upset you?",
+      "it": "Ho fatto qualcosa che ti ha dato fastidio?",
+      "speaker": "B"
+    },
+    {
+      "en": "Well... since you ask, yes.",
+      "it": "Beh... visto che me lo chiedi, sì.",
+      "speaker": "A"
+    },
+    {
+      "en": "I was hurt that you didn't come to my birthday dinner on Friday.",
+      "it": "Mi ha ferito che tu non sia venuto alla mia cena di compleanno venerdì.",
+      "speaker": "A"
+    },
+    {
+      "en": "Your birthday dinner? But I thought it was next Friday!",
+      "it": "La tua cena di compleanno? Ma pensavo fosse venerdì prossimo!",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Next Friday? I sent everyone the invitation two weeks ago.",
+      "it": "Venerdì prossimo? Ho mandato l'invito a tutti due settimane fa.",
+      "speaker": "A"
+    },
+    {
+      "en": "I know, but I must have read the date wrong.",
+      "it": "Lo so, ma devo aver letto male la data.",
+      "speaker": "B"
+    },
+    {
+      "en": "I even bought you a present. It's at my apartment.",
+      "it": "Ti ho perfino comprato un regalo. È a casa mia.",
+      "speaker": "B"
+    },
+    {
+      "en": "Really? I thought you just didn't care.",
+      "it": "Davvero? Pensavo che semplicemente non ti importasse.",
+      "speaker": "A"
+    },
+    {
+      "en": "Everyone was asking where you were, and I didn't know what to say.",
+      "it": "Tutti chiedevano dov'eri e io non sapevo cosa dire.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'm so sorry, Jess. I feel terrible.",
+      "it": "Mi dispiace tantissimo, Jess. Mi sento malissimo.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "You're one of my best friends. Of course I care.",
+      "it": "Sei una delle mie migliori amiche. Certo che mi importa.",
+      "speaker": "B"
+    },
+    {
+      "en": "I should have called you instead of getting angry.",
+      "it": "Avrei dovuto chiamarti invece di arrabbiarmi.",
+      "speaker": "A"
+    },
+    {
+      "en": "I guess I just assumed the worst.",
+      "it": "Credo di aver semplicemente pensato al peggio.",
+      "speaker": "A"
+    },
+    {
+      "en": "Let me make it up to you.",
+      "it": "Lascia che mi faccia perdonare.",
+      "speaker": "B"
+    },
+    {
+      "en": "How about dinner this Saturday? My treat.",
+      "it": "Che ne dici di una cena questo sabato? Offro io.",
+      "speaker": "B"
+    },
+    {
+      "en": "Okay, that sounds nice.",
+      "it": "Va bene, mi sembra una bella idea.",
+      "speaker": "A"
+    },
+    {
+      "en": "And this time, I'll check the date three times!",
+      "it": "E stavolta controllerò la data tre volte!",
+      "speaker": "B"
+    },
+    {
+      "en": "You'd better!",
+      "it": "Sarà meglio!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "can we talk",
+      "it": "possiamo parlare"
+    },
+    {
+      "en": "you've been ignoring my messages all week",
+      "it": "è tutta la settimana che ignori i miei messaggi"
+    },
+    {
+      "en": "I've just been busy",
+      "it": "sono solo stata impegnata"
+    },
+    {
+      "en": "come on",
+      "it": "dai"
+    },
+    {
+      "en": "something's wrong",
+      "it": "c'è qualcosa che non va"
+    },
+    {
+      "en": "to upset you",
+      "it": "darti fastidio, ferirti"
+    },
+    {
+      "en": "since you ask",
+      "it": "visto che me lo chiedi"
+    },
+    {
+      "en": "I was hurt that",
+      "it": "mi ha ferito che"
+    },
+    {
+      "en": "birthday dinner",
+      "it": "cena di compleanno"
+    },
+    {
+      "en": "on Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "next Friday",
+      "it": "venerdì prossimo"
+    },
+    {
+      "en": "sent everyone the invitation",
+      "it": "ho mandato l'invito a tutti"
+    },
+    {
+      "en": "two weeks ago",
+      "it": "due settimane fa"
+    },
+    {
+      "en": "I must have read the date wrong",
+      "it": "devo aver letto male la data"
+    },
+    {
+      "en": "bought you a present",
+      "it": "ti ho comprato un regalo"
+    },
+    {
+      "en": "you just didn't care",
+      "it": "semplicemente non ti importava"
+    },
+    {
+      "en": "where you were",
+      "it": "dov'eri"
+    },
+    {
+      "en": "what to say",
+      "it": "cosa dire"
+    },
+    {
+      "en": "I'm so sorry",
+      "it": "mi dispiace tantissimo"
+    },
+    {
+      "en": "I feel terrible",
+      "it": "mi sento malissimo"
+    },
+    {
+      "en": "one of my best friends",
+      "it": "una delle mie migliori amiche"
+    },
+    {
+      "en": "of course I care",
+      "it": "certo che mi importa"
+    },
+    {
+      "en": "I should have called you",
+      "it": "avrei dovuto chiamarti"
+    },
+    {
+      "en": "instead of getting angry",
+      "it": "invece di arrabbiarmi"
+    },
+    {
+      "en": "I guess",
+      "it": "credo"
+    },
+    {
+      "en": "assumed the worst",
+      "it": "ho pensato al peggio"
+    },
+    {
+      "en": "make it up to you",
+      "it": "farmi perdonare"
+    },
+    {
+      "en": "how about",
+      "it": "che ne dici di"
+    },
+    {
+      "en": "my treat",
+      "it": "offro io"
+    },
+    {
+      "en": "that sounds nice",
+      "it": "mi sembra una bella idea"
+    },
+    {
+      "en": "this time",
+      "it": "stavolta"
+    },
+    {
+      "en": "three times",
+      "it": "tre volte"
+    },
+    {
+      "en": "you'd better",
+      "it": "sarà meglio"
+    },
+    {
+      "en": "Jess",
+      "it": "Jess (nome)"
+    },
+    {
+      "en": "Mike",
+      "it": "Mike (nome)"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "ignoring",
+      "it": "ignorando"
+    },
+    {
+      "en": "messages",
+      "it": "messaggi"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "busy",
+      "it": "impegnato"
+    },
+    {
+      "en": "wrong",
+      "it": "che non va"
+    },
+    {
+      "en": "upset",
+      "it": "turbare, dare fastidio"
+    },
+    {
+      "en": "ask",
+      "it": "chiedi"
+    },
+    {
+      "en": "hurt",
+      "it": "ferito"
+    },
+    {
+      "en": "birthday",
+      "it": "compleanno"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "thought",
+      "it": "pensavo"
+    },
+    {
+      "en": "sent",
+      "it": "mandato"
+    },
+    {
+      "en": "invitation",
+      "it": "invito"
+    },
+    {
+      "en": "must",
+      "it": "devo (deduzione)"
+    },
+    {
+      "en": "read",
+      "it": "letto"
+    },
+    {
+      "en": "date",
+      "it": "data"
+    },
+    {
+      "en": "bought",
+      "it": "comprato"
+    },
+    {
+      "en": "present",
+      "it": "regalo"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "care",
+      "it": "importare"
+    },
+    {
+      "en": "asking",
+      "it": "chiedendo"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "feel",
+      "it": "mi sento"
+    },
+    {
+      "en": "terrible",
+      "it": "terribile"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "getting",
+      "it": "diventare"
+    },
+    {
+      "en": "angry",
+      "it": "arrabbiato"
+    },
+    {
+      "en": "guess",
+      "it": "credo, immagino"
+    },
+    {
+      "en": "assumed",
+      "it": "supposto"
+    },
+    {
+      "en": "worst",
+      "it": "peggio"
+    },
+    {
+      "en": "let",
+      "it": "lasciare"
+    },
+    {
+      "en": "make",
+      "it": "fare (make it up: farsi perdonare)"
+    },
+    {
+      "en": "treat",
+      "it": "offerta, regalo"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "nice",
+      "it": "bello"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "you'd",
+      "it": "tu + condizionale (you'd better: faresti meglio)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "haven't",
+      "it": "non ho, non hanno"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "sorry",
+      "it": "scusa, mi dispiace"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "something's",
+      "it": "qualcosa è"
+    }
+  ]
+}

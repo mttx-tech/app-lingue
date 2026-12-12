@@ -1,0 +1,678 @@
+{
+  "id": "en.reading.food-first-thanksgiving",
+  "level": "B1",
+  "topic": "food",
+  "title": "My First Thanksgiving",
+  "titleIt": "Il mio primo Thanksgiving",
+  "sentences": [
+    {
+      "en": "I've been living in Boston for three months now, and last Thursday I celebrated my first Thanksgiving.",
+      "it": "Vivo a Boston da tre mesi e giovedì scorso ho festeggiato il mio primo Thanksgiving."
+    },
+    {
+      "en": "My classmate Ashley invited me to spend the holiday with her family in Vermont.",
+      "it": "La mia compagna di corso Ashley mi ha invitata a passare la festa con la sua famiglia nel Vermont."
+    },
+    {
+      "en": "I had seen Thanksgiving dinners in movies, but I had never been to one.",
+      "it": "Avevo visto cene del Ringraziamento nei film, ma non ci ero mai stata."
+    },
+    {
+      "en": "When we arrived, the house smelled of cinnamon and roast meat.",
+      "it": "Quando siamo arrivate, la casa profumava di cannella e di carne arrosto.",
+      "p": true
+    },
+    {
+      "en": "Ashley's mom had been cooking since six in the morning.",
+      "it": "La mamma di Ashley cucinava dalle sei di mattina."
+    },
+    {
+      "en": "The turkey was enormous, and it took almost five hours to roast.",
+      "it": "Il tacchino era enorme e ci sono volute quasi cinque ore per arrostirlo."
+    },
+    {
+      "en": "There were so many dishes on the table that I didn't know where to start.",
+      "it": "Sulla tavola c'erano così tanti piatti che non sapevo da dove cominciare.",
+      "p": true
+    },
+    {
+      "en": "Besides the turkey, there was stuffing, mashed potatoes, gravy, green beans, and sweet potatoes with marshmallows on top.",
+      "it": "Oltre al tacchino c'erano il ripieno, il purè di patate, il sugo d'arrosto, i fagiolini e le patate dolci con i marshmallow sopra."
+    },
+    {
+      "en": "I wasn't sure about the marshmallows, but they were surprisingly good.",
+      "it": "Non ero convinta dei marshmallow, ma erano sorprendentemente buoni."
+    },
+    {
+      "en": "The only thing I didn't like was the cranberry sauce, which was too sweet for me.",
+      "it": "L'unica cosa che non mi è piaciuta è stata la salsa di mirtilli rossi, che per me era troppo dolce."
+    },
+    {
+      "en": "Before we started eating, everyone said what they were thankful for.",
+      "it": "Prima di cominciare a mangiare, ognuno ha detto per che cosa era grato.",
+      "p": true
+    },
+    {
+      "en": "When it was my turn, I said I was thankful for my new friends.",
+      "it": "Quando è toccato a me, ho detto che ero grata per i miei nuovi amici."
+    },
+    {
+      "en": "After dinner, we were so full that we could hardly move, but we still had pumpkin pie.",
+      "it": "Dopo cena eravamo così sazi che riuscivamo a malapena a muoverci, ma abbiamo mangiato lo stesso la torta di zucca."
+    },
+    {
+      "en": "It's been a week, and I'm still eating the leftovers Ashley's mom gave me!",
+      "it": "È passata una settimana e sto ancora mangiando gli avanzi che mi ha dato la mamma di Ashley!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I've been living in Boston for three months",
+      "it": "vivo a Boston da tre mesi"
+    },
+    {
+      "en": "last Thursday",
+      "it": "giovedì scorso"
+    },
+    {
+      "en": "my classmate Ashley",
+      "it": "la mia compagna di corso Ashley"
+    },
+    {
+      "en": "invited me to",
+      "it": "mi ha invitata a"
+    },
+    {
+      "en": "spend the holiday",
+      "it": "passare la festa"
+    },
+    {
+      "en": "had seen",
+      "it": "avevo visto"
+    },
+    {
+      "en": "Thanksgiving dinners",
+      "it": "cene del Ringraziamento"
+    },
+    {
+      "en": "in movies",
+      "it": "nei film"
+    },
+    {
+      "en": "had never been to one",
+      "it": "non ci ero mai stata"
+    },
+    {
+      "en": "smelled of",
+      "it": "profumava di"
+    },
+    {
+      "en": "roast meat",
+      "it": "carne arrosto"
+    },
+    {
+      "en": "had been cooking since",
+      "it": "cucinava da"
+    },
+    {
+      "en": "six in the morning",
+      "it": "le sei di mattina"
+    },
+    {
+      "en": "it took almost five hours",
+      "it": "ci sono volute quasi cinque ore"
+    },
+    {
+      "en": "so many dishes",
+      "it": "così tanti piatti"
+    },
+    {
+      "en": "didn't know where to start",
+      "it": "non sapevo da dove cominciare"
+    },
+    {
+      "en": "mashed potatoes",
+      "it": "purè di patate"
+    },
+    {
+      "en": "green beans",
+      "it": "fagiolini"
+    },
+    {
+      "en": "sweet potatoes",
+      "it": "patate dolci"
+    },
+    {
+      "en": "on top",
+      "it": "sopra"
+    },
+    {
+      "en": "wasn't sure about",
+      "it": "non ero convinta di"
+    },
+    {
+      "en": "the only thing",
+      "it": "l'unica cosa"
+    },
+    {
+      "en": "cranberry sauce",
+      "it": "salsa di mirtilli rossi"
+    },
+    {
+      "en": "too sweet for me",
+      "it": "troppo dolce per me"
+    },
+    {
+      "en": "started eating",
+      "it": "cominciato a mangiare"
+    },
+    {
+      "en": "were thankful for",
+      "it": "erano grati per"
+    },
+    {
+      "en": "was thankful for",
+      "it": "ero grata per"
+    },
+    {
+      "en": "when it was my turn",
+      "it": "quando è toccato a me"
+    },
+    {
+      "en": "so full that",
+      "it": "così sazi che"
+    },
+    {
+      "en": "could hardly move",
+      "it": "riuscivamo a malapena a muoverci"
+    },
+    {
+      "en": "pumpkin pie",
+      "it": "torta di zucca"
+    },
+    {
+      "en": "it's been a week",
+      "it": "è passata una settimana"
+    },
+    {
+      "en": "I'm still eating",
+      "it": "sto ancora mangiando"
+    },
+    {
+      "en": "living",
+      "it": "vivendo"
+    },
+    {
+      "en": "Boston",
+      "it": "Boston (città)"
+    },
+    {
+      "en": "celebrated",
+      "it": "ho festeggiato"
+    },
+    {
+      "en": "Thanksgiving",
+      "it": "Thanksgiving (festa del Ringraziamento)"
+    },
+    {
+      "en": "classmate",
+      "it": "compagna di corso"
+    },
+    {
+      "en": "Ashley",
+      "it": "Ashley (nome)"
+    },
+    {
+      "en": "invited",
+      "it": "ha invitato"
+    },
+    {
+      "en": "spend",
+      "it": "passare (il tempo)"
+    },
+    {
+      "en": "holiday",
+      "it": "festa, vacanza"
+    },
+    {
+      "en": "Vermont",
+      "it": "Vermont (stato americano)"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "dinners",
+      "it": "cene"
+    },
+    {
+      "en": "movies",
+      "it": "film"
+    },
+    {
+      "en": "arrived",
+      "it": "siamo arrivate"
+    },
+    {
+      "en": "smelled",
+      "it": "profumava"
+    },
+    {
+      "en": "cinnamon",
+      "it": "cannella"
+    },
+    {
+      "en": "roast",
+      "it": "arrosto, arrostire"
+    },
+    {
+      "en": "meat",
+      "it": "carne"
+    },
+    {
+      "en": "Ashley's",
+      "it": "di Ashley"
+    },
+    {
+      "en": "cooking",
+      "it": "cucinando"
+    },
+    {
+      "en": "turkey",
+      "it": "tacchino"
+    },
+    {
+      "en": "enormous",
+      "it": "enorme"
+    },
+    {
+      "en": "took",
+      "it": "ci volle"
+    },
+    {
+      "en": "dishes",
+      "it": "piatti"
+    },
+    {
+      "en": "table",
+      "it": "tavola"
+    },
+    {
+      "en": "know",
+      "it": "sapere"
+    },
+    {
+      "en": "start",
+      "it": "cominciare"
+    },
+    {
+      "en": "besides",
+      "it": "oltre a"
+    },
+    {
+      "en": "stuffing",
+      "it": "ripieno"
+    },
+    {
+      "en": "mashed",
+      "it": "schiacciato"
+    },
+    {
+      "en": "potatoes",
+      "it": "patate"
+    },
+    {
+      "en": "gravy",
+      "it": "sugo d'arrosto"
+    },
+    {
+      "en": "green",
+      "it": "verde"
+    },
+    {
+      "en": "beans",
+      "it": "fagioli"
+    },
+    {
+      "en": "sweet",
+      "it": "dolce"
+    },
+    {
+      "en": "marshmallows",
+      "it": "marshmallow (dolcetti morbidi)"
+    },
+    {
+      "en": "top",
+      "it": "sopra"
+    },
+    {
+      "en": "sure",
+      "it": "sicuro, convinto"
+    },
+    {
+      "en": "surprisingly",
+      "it": "sorprendentemente"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "like",
+      "it": "piacere"
+    },
+    {
+      "en": "cranberry",
+      "it": "mirtillo rosso"
+    },
+    {
+      "en": "sauce",
+      "it": "salsa"
+    },
+    {
+      "en": "started",
+      "it": "cominciato"
+    },
+    {
+      "en": "eating",
+      "it": "mangiare"
+    },
+    {
+      "en": "everyone",
+      "it": "ognuno, tutti"
+    },
+    {
+      "en": "said",
+      "it": "ha detto"
+    },
+    {
+      "en": "thankful",
+      "it": "grato"
+    },
+    {
+      "en": "turn",
+      "it": "turno"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "full",
+      "it": "sazio"
+    },
+    {
+      "en": "hardly",
+      "it": "a malapena"
+    },
+    {
+      "en": "move",
+      "it": "muoversi"
+    },
+    {
+      "en": "had",
+      "it": "abbiamo mangiato, avevamo"
+    },
+    {
+      "en": "pumpkin",
+      "it": "zucca"
+    },
+    {
+      "en": "pie",
+      "it": "torta (ripiena)"
+    },
+    {
+      "en": "leftovers",
+      "it": "avanzi"
+    },
+    {
+      "en": "gave",
+      "it": "ha dato"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "wasn't",
+      "it": "non era"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "Thursday",
+      "it": "giovedì"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "mom",
+      "it": "mamma"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    }
+  ]
+}

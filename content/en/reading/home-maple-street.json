@@ -1,0 +1,390 @@
+{
+  "id": "en.reading.home-maple-street",
+  "level": "A1",
+  "topic": "home",
+  "title": "The House on Maple Street",
+  "titleIt": "La casa di Maple Street",
+  "sentences": [
+    {
+      "en": "The Millers live in a white house on Maple Street.",
+      "it": "I Miller vivono in una casa bianca su Maple Street."
+    },
+    {
+      "en": "It is a typical American house, with two floors and a big yard.",
+      "it": "È una tipica casa americana, con due piani e un grande giardino."
+    },
+    {
+      "en": "In front of the house, there is a garage and an old tree.",
+      "it": "Davanti alla casa ci sono un garage e un vecchio albero."
+    },
+    {
+      "en": "On the first floor, there is a large kitchen, a dining room, and a living room.",
+      "it": "Al pianterreno ci sono una grande cucina, una sala da pranzo e un soggiorno.",
+      "p": true
+    },
+    {
+      "en": "The living room has a fireplace.",
+      "it": "Il soggiorno ha un camino."
+    },
+    {
+      "en": "In winter, the family sits in front of the fire every evening.",
+      "it": "D'inverno la famiglia si siede davanti al fuoco ogni sera."
+    },
+    {
+      "en": "Upstairs, there are three bedrooms and two bathrooms.",
+      "it": "Al piano di sopra ci sono tre camere da letto e due bagni.",
+      "p": true
+    },
+    {
+      "en": "The parents have the biggest bedroom.",
+      "it": "I genitori hanno la camera più grande."
+    },
+    {
+      "en": "The two children have their own rooms.",
+      "it": "I due figli hanno ciascuno la propria stanza."
+    },
+    {
+      "en": "Behind the house, there is a small garden with flowers and vegetables.",
+      "it": "Dietro la casa c'è un piccolo orto con fiori e verdure.",
+      "p": true
+    },
+    {
+      "en": "Mr. Miller loves working in the garden on weekends.",
+      "it": "Al signor Miller piace molto lavorare in giardino nel fine settimana."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the Millers",
+      "it": "i Miller (la famiglia)"
+    },
+    {
+      "en": "Maple Street",
+      "it": "Maple Street (nome di strada)"
+    },
+    {
+      "en": "typical American house",
+      "it": "tipica casa americana"
+    },
+    {
+      "en": "two floors",
+      "it": "due piani"
+    },
+    {
+      "en": "a big yard",
+      "it": "un grande giardino"
+    },
+    {
+      "en": "in front of",
+      "it": "davanti a"
+    },
+    {
+      "en": "on the first floor",
+      "it": "al pianterreno (negli Stati Uniti il primo piano è quello a terra)"
+    },
+    {
+      "en": "dining room",
+      "it": "sala da pranzo"
+    },
+    {
+      "en": "living room",
+      "it": "soggiorno"
+    },
+    {
+      "en": "in winter",
+      "it": "d'inverno"
+    },
+    {
+      "en": "in front of the fire",
+      "it": "davanti al fuoco"
+    },
+    {
+      "en": "every evening",
+      "it": "ogni sera"
+    },
+    {
+      "en": "the biggest bedroom",
+      "it": "la camera più grande"
+    },
+    {
+      "en": "their own rooms",
+      "it": "ciascuno la propria stanza"
+    },
+    {
+      "en": "behind the house",
+      "it": "dietro la casa"
+    },
+    {
+      "en": "Mr. Miller",
+      "it": "il signor Miller"
+    },
+    {
+      "en": "working in the garden",
+      "it": "lavorare in giardino"
+    },
+    {
+      "en": "on weekends",
+      "it": "nel fine settimana"
+    },
+    {
+      "en": "Millers",
+      "it": "Miller (la famiglia)"
+    },
+    {
+      "en": "white",
+      "it": "bianco"
+    },
+    {
+      "en": "Maple",
+      "it": "acero (nome di strada)"
+    },
+    {
+      "en": "Street",
+      "it": "strada"
+    },
+    {
+      "en": "typical",
+      "it": "tipico"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "floors",
+      "it": "piani"
+    },
+    {
+      "en": "yard",
+      "it": "giardino, cortile"
+    },
+    {
+      "en": "front",
+      "it": "davanti"
+    },
+    {
+      "en": "garage",
+      "it": "garage"
+    },
+    {
+      "en": "tree",
+      "it": "albero"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "floor",
+      "it": "piano"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "dining",
+      "it": "pranzo"
+    },
+    {
+      "en": "room",
+      "it": "stanza, sala"
+    },
+    {
+      "en": "living",
+      "it": "vivere (living room: soggiorno)"
+    },
+    {
+      "en": "fireplace",
+      "it": "camino"
+    },
+    {
+      "en": "winter",
+      "it": "inverno"
+    },
+    {
+      "en": "sits",
+      "it": "si siede"
+    },
+    {
+      "en": "fire",
+      "it": "fuoco"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "upstairs",
+      "it": "al piano di sopra"
+    },
+    {
+      "en": "bedrooms",
+      "it": "camere da letto"
+    },
+    {
+      "en": "bathrooms",
+      "it": "bagni"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "biggest",
+      "it": "più grande"
+    },
+    {
+      "en": "bedroom",
+      "it": "camera da letto"
+    },
+    {
+      "en": "children",
+      "it": "figli"
+    },
+    {
+      "en": "rooms",
+      "it": "stanze"
+    },
+    {
+      "en": "garden",
+      "it": "orto, giardino"
+    },
+    {
+      "en": "flowers",
+      "it": "fiori"
+    },
+    {
+      "en": "vegetables",
+      "it": "verdure"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Miller",
+      "it": "Miller (cognome)"
+    },
+    {
+      "en": "working",
+      "it": "lavorare"
+    },
+    {
+      "en": "weekends",
+      "it": "fine settimana"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "loves",
+      "it": "ama, adora"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    }
+  ]
+}

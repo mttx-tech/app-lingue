@@ -1,0 +1,392 @@
+{
+  "id": "en.reading.food-at-the-market",
+  "level": "A1",
+  "topic": "food",
+  "title": "At the Market",
+  "titleIt": "Al mercato",
+  "speakers": {
+    "A": "Anna",
+    "B": "Seller"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Good morning!",
+      "it": "Buongiorno!",
+      "speaker": "B"
+    },
+    {
+      "en": "Fresh fruit and vegetables!",
+      "it": "Frutta e verdura fresca!",
+      "speaker": "B"
+    },
+    {
+      "en": "Hello! How much are the strawberries?",
+      "it": "Salve! Quanto costano le fragole?",
+      "speaker": "A"
+    },
+    {
+      "en": "Four dollars a box.",
+      "it": "Quattro dollari a cestino.",
+      "speaker": "B"
+    },
+    {
+      "en": "They look very nice.",
+      "it": "Sembrano molto belle.",
+      "speaker": "A"
+    },
+    {
+      "en": "Two boxes, please.",
+      "it": "Due cestini, per favore.",
+      "speaker": "A"
+    },
+    {
+      "en": "Here you are.",
+      "it": "Ecco a lei.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Anything else?",
+      "it": "Altro?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, I need some onions and a lemon.",
+      "it": "Sì, mi servono delle cipolle e un limone.",
+      "speaker": "A"
+    },
+    {
+      "en": "The onions are a dollar a pound.",
+      "it": "Le cipolle costano un dollaro alla libbra.",
+      "speaker": "B"
+    },
+    {
+      "en": "One pound is fine.",
+      "it": "Una libbra va bene.",
+      "speaker": "A"
+    },
+    {
+      "en": "And the lemons are fifty cents each.",
+      "it": "E i limoni costano cinquanta centesimi l'uno.",
+      "speaker": "B"
+    },
+    {
+      "en": "How much is that?",
+      "it": "Quanto fa?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "That's nine fifty.",
+      "it": "Sono nove e cinquanta.",
+      "speaker": "B"
+    },
+    {
+      "en": "Here's ten dollars.",
+      "it": "Ecco dieci dollari.",
+      "speaker": "A"
+    },
+    {
+      "en": "And here's your change.",
+      "it": "Ed ecco il suo resto.",
+      "speaker": "B"
+    },
+    {
+      "en": "Have a nice day!",
+      "it": "Buona giornata!",
+      "speaker": "B"
+    },
+    {
+      "en": "You too!",
+      "it": "Anche a lei!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "good morning",
+      "it": "buongiorno"
+    },
+    {
+      "en": "fresh fruit and vegetables",
+      "it": "frutta e verdura fresca"
+    },
+    {
+      "en": "how much are",
+      "it": "quanto costano"
+    },
+    {
+      "en": "four dollars a box",
+      "it": "quattro dollari a cestino"
+    },
+    {
+      "en": "they look",
+      "it": "sembrano"
+    },
+    {
+      "en": "look very nice",
+      "it": "sembrano molto belle"
+    },
+    {
+      "en": "here you are",
+      "it": "ecco a lei"
+    },
+    {
+      "en": "anything else",
+      "it": "altro, nient'altro"
+    },
+    {
+      "en": "I need",
+      "it": "mi serve, ho bisogno di"
+    },
+    {
+      "en": "a dollar a pound",
+      "it": "un dollaro alla libbra"
+    },
+    {
+      "en": "is fine",
+      "it": "va bene"
+    },
+    {
+      "en": "fifty cents each",
+      "it": "cinquanta centesimi l'uno"
+    },
+    {
+      "en": "how much is that",
+      "it": "quanto fa"
+    },
+    {
+      "en": "nine fifty",
+      "it": "nove e cinquanta (dollari)"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "your change",
+      "it": "il suo resto"
+    },
+    {
+      "en": "have a nice day",
+      "it": "buona giornata"
+    },
+    {
+      "en": "you too",
+      "it": "anche a lei"
+    },
+    {
+      "en": "Anna",
+      "it": "Anna (nome)"
+    },
+    {
+      "en": "Seller",
+      "it": "venditore"
+    },
+    {
+      "en": "fresh",
+      "it": "fresco"
+    },
+    {
+      "en": "fruit",
+      "it": "frutta"
+    },
+    {
+      "en": "vegetables",
+      "it": "verdure"
+    },
+    {
+      "en": "strawberries",
+      "it": "fragole"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "box",
+      "it": "cestino, scatola"
+    },
+    {
+      "en": "boxes",
+      "it": "cestini, scatole"
+    },
+    {
+      "en": "look",
+      "it": "sembrano, guardare"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "need",
+      "it": "mi serve, avere bisogno"
+    },
+    {
+      "en": "onions",
+      "it": "cipolle"
+    },
+    {
+      "en": "lemon",
+      "it": "limone"
+    },
+    {
+      "en": "dollar",
+      "it": "dollaro"
+    },
+    {
+      "en": "pound",
+      "it": "libbra (circa 450 grammi)"
+    },
+    {
+      "en": "fine",
+      "it": "bene"
+    },
+    {
+      "en": "lemons",
+      "it": "limoni"
+    },
+    {
+      "en": "cents",
+      "it": "centesimi"
+    },
+    {
+      "en": "change",
+      "it": "resto"
+    },
+    {
+      "en": "have",
+      "it": "avere, passare (have a nice day: buona giornata)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "hello",
+      "it": "ciao, salve"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "nice",
+      "it": "bello, carino, gentile"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "nine",
+      "it": "nove"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "fifty",
+      "it": "cinquanta"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    }
+  ]
+}

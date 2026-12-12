@@ -1,0 +1,818 @@
+{
+  "id": "en.reading.food-disastrous-dinner",
+  "level": "B2",
+  "topic": "food",
+  "title": "A Disastrous Dinner",
+  "titleIt": "Una cena disastrosa",
+  "sentences": [
+    {
+      "en": "Last spring, I decided to impress my girlfriend's parents by cooking them a proper Italian dinner.",
+      "it": "La primavera scorsa decisi di fare colpo sui genitori della mia ragazza preparando loro una vera cena italiana."
+    },
+    {
+      "en": "I had met them only once, and I wanted to prove that I was more than just the guy who worked in IT.",
+      "it": "Li avevo visti una sola volta e volevo dimostrare di essere qualcosa di più del ragazzo che lavorava in informatica."
+    },
+    {
+      "en": "Looking back, I should have chosen something simpler.",
+      "it": "Ripensandoci, avrei dovuto scegliere qualcosa di più semplice."
+    },
+    {
+      "en": "I planned a three-course meal: a seafood risotto, followed by veal in a lemon sauce, and homemade tiramisu.",
+      "it": "Avevo programmato un menù di tre portate: un risotto ai frutti di mare, seguito da vitello al limone e da un tiramisù fatto in casa.",
+      "p": true
+    },
+    {
+      "en": "I had never made risotto before, but how hard could it be?",
+      "it": "Non avevo mai fatto il risotto, ma quanto poteva essere difficile?"
+    },
+    {
+      "en": "As it turned out, very hard.",
+      "it": "Come si scoprì, molto."
+    },
+    {
+      "en": "Because I had been chatting with the guests instead of stirring, the rice stuck to the bottom of the pan and burned.",
+      "it": "Siccome avevo chiacchierato con gli ospiti invece di mescolare, il riso si attaccò al fondo della pentola e si bruciò.",
+      "p": true
+    },
+    {
+      "en": "While I was trying to save it, I forgot about the veal, which turned as hard as leather.",
+      "it": "Mentre cercavo di salvarlo, mi dimenticai del vitello, che diventò duro come il cuoio."
+    },
+    {
+      "en": "To make matters worse, my girlfriend's mother politely mentioned that she was allergic to shellfish.",
+      "it": "Come se non bastasse, la madre della mia ragazza mi fece notare educatamente di essere allergica ai crostacei."
+    },
+    {
+      "en": "If I had asked about allergies beforehand, I would have avoided at least that disaster.",
+      "it": "Se mi fossi informato prima sulle allergie, avrei evitato almeno quel disastro."
+    },
+    {
+      "en": "In the end, we ordered Chinese food and ate it straight from the boxes.",
+      "it": "Alla fine ordinammo cibo cinese e lo mangiammo direttamente dalle scatole.",
+      "p": true
+    },
+    {
+      "en": "Surprisingly, it turned into one of the most enjoyable evenings I can remember.",
+      "it": "Sorprendentemente, si trasformò in una delle serate più piacevoli che io ricordi."
+    },
+    {
+      "en": "Her father laughed so hard that he nearly fell off his chair, and he told embarrassing stories about his own cooking failures.",
+      "it": "Suo padre rise così tanto che per poco non cadde dalla sedia, e raccontò storie imbarazzanti sui suoi fallimenti in cucina."
+    },
+    {
+      "en": "The tiramisu, at least, was a success.",
+      "it": "Il tiramisù, almeno, fu un successo."
+    },
+    {
+      "en": "Had the dinner gone perfectly, I doubt we would have connected so quickly.",
+      "it": "Se la cena fosse andata alla perfezione, dubito che avremmo legato così in fretta."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "last spring",
+      "it": "la primavera scorsa"
+    },
+    {
+      "en": "impress my girlfriend's parents",
+      "it": "fare colpo sui genitori della mia ragazza"
+    },
+    {
+      "en": "by cooking them",
+      "it": "preparando loro"
+    },
+    {
+      "en": "a proper Italian dinner",
+      "it": "una vera cena italiana"
+    },
+    {
+      "en": "had met them only once",
+      "it": "li avevo visti una sola volta"
+    },
+    {
+      "en": "prove that",
+      "it": "dimostrare che"
+    },
+    {
+      "en": "more than just",
+      "it": "qualcosa di più di"
+    },
+    {
+      "en": "the guy who worked in IT",
+      "it": "il ragazzo che lavorava in informatica"
+    },
+    {
+      "en": "looking back",
+      "it": "ripensandoci"
+    },
+    {
+      "en": "I should have chosen",
+      "it": "avrei dovuto scegliere"
+    },
+    {
+      "en": "something simpler",
+      "it": "qualcosa di più semplice"
+    },
+    {
+      "en": "three-course meal",
+      "it": "menù di tre portate"
+    },
+    {
+      "en": "seafood risotto",
+      "it": "risotto ai frutti di mare"
+    },
+    {
+      "en": "followed by",
+      "it": "seguito da"
+    },
+    {
+      "en": "veal in a lemon sauce",
+      "it": "vitello al limone"
+    },
+    {
+      "en": "homemade tiramisu",
+      "it": "tiramisù fatto in casa"
+    },
+    {
+      "en": "had never made",
+      "it": "non avevo mai fatto"
+    },
+    {
+      "en": "how hard could it be",
+      "it": "quanto poteva essere difficile"
+    },
+    {
+      "en": "as it turned out",
+      "it": "come si scoprì"
+    },
+    {
+      "en": "had been chatting with",
+      "it": "avevo chiacchierato con"
+    },
+    {
+      "en": "instead of stirring",
+      "it": "invece di mescolare"
+    },
+    {
+      "en": "stuck to the bottom of the pan",
+      "it": "si attaccò al fondo della pentola"
+    },
+    {
+      "en": "was trying to save it",
+      "it": "cercavo di salvarlo"
+    },
+    {
+      "en": "forgot about",
+      "it": "mi dimenticai di"
+    },
+    {
+      "en": "as hard as leather",
+      "it": "duro come il cuoio"
+    },
+    {
+      "en": "to make matters worse",
+      "it": "come se non bastasse"
+    },
+    {
+      "en": "politely mentioned",
+      "it": "fece notare educatamente"
+    },
+    {
+      "en": "allergic to shellfish",
+      "it": "allergica ai crostacei"
+    },
+    {
+      "en": "if I had asked about allergies beforehand",
+      "it": "se mi fossi informato prima sulle allergie"
+    },
+    {
+      "en": "I would have avoided",
+      "it": "avrei evitato"
+    },
+    {
+      "en": "at least",
+      "it": "almeno"
+    },
+    {
+      "en": "in the end",
+      "it": "alla fine"
+    },
+    {
+      "en": "Chinese food",
+      "it": "cibo cinese"
+    },
+    {
+      "en": "straight from the boxes",
+      "it": "direttamente dalle scatole"
+    },
+    {
+      "en": "turned into",
+      "it": "si trasformò in"
+    },
+    {
+      "en": "one of the most enjoyable evenings",
+      "it": "una delle serate più piacevoli"
+    },
+    {
+      "en": "I can remember",
+      "it": "che io ricordi"
+    },
+    {
+      "en": "laughed so hard that",
+      "it": "rise così tanto che"
+    },
+    {
+      "en": "nearly fell off his chair",
+      "it": "per poco non cadde dalla sedia"
+    },
+    {
+      "en": "embarrassing stories",
+      "it": "storie imbarazzanti"
+    },
+    {
+      "en": "his own cooking failures",
+      "it": "i suoi fallimenti in cucina"
+    },
+    {
+      "en": "was a success",
+      "it": "fu un successo"
+    },
+    {
+      "en": "had the dinner gone perfectly",
+      "it": "se la cena fosse andata alla perfezione"
+    },
+    {
+      "en": "I doubt",
+      "it": "dubito"
+    },
+    {
+      "en": "we would have connected",
+      "it": "avremmo legato"
+    },
+    {
+      "en": "so quickly",
+      "it": "così in fretta"
+    },
+    {
+      "en": "spring",
+      "it": "primavera"
+    },
+    {
+      "en": "decided",
+      "it": "decisi"
+    },
+    {
+      "en": "impress",
+      "it": "fare colpo su"
+    },
+    {
+      "en": "girlfriend's",
+      "it": "della mia ragazza"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "cooking",
+      "it": "cucinare, preparare"
+    },
+    {
+      "en": "proper",
+      "it": "vero, come si deve"
+    },
+    {
+      "en": "Italian",
+      "it": "italiano"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "met",
+      "it": "conosciuto, visto"
+    },
+    {
+      "en": "wanted",
+      "it": "volevo"
+    },
+    {
+      "en": "prove",
+      "it": "dimostrare"
+    },
+    {
+      "en": "guy",
+      "it": "ragazzo, tizio"
+    },
+    {
+      "en": "worked",
+      "it": "lavorava"
+    },
+    {
+      "en": "IT",
+      "it": "informatica"
+    },
+    {
+      "en": "looking",
+      "it": "guardando"
+    },
+    {
+      "en": "chosen",
+      "it": "scelto"
+    },
+    {
+      "en": "simpler",
+      "it": "più semplice"
+    },
+    {
+      "en": "planned",
+      "it": "programmai"
+    },
+    {
+      "en": "three-course",
+      "it": "di tre portate"
+    },
+    {
+      "en": "meal",
+      "it": "pasto"
+    },
+    {
+      "en": "seafood",
+      "it": "frutti di mare"
+    },
+    {
+      "en": "risotto",
+      "it": "risotto"
+    },
+    {
+      "en": "followed",
+      "it": "seguito"
+    },
+    {
+      "en": "veal",
+      "it": "vitello"
+    },
+    {
+      "en": "lemon",
+      "it": "limone"
+    },
+    {
+      "en": "sauce",
+      "it": "salsa"
+    },
+    {
+      "en": "homemade",
+      "it": "fatto in casa"
+    },
+    {
+      "en": "tiramisu",
+      "it": "tiramisù"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "hard",
+      "it": "difficile, duro"
+    },
+    {
+      "en": "turned",
+      "it": "si rivelò, diventò"
+    },
+    {
+      "en": "chatting",
+      "it": "chiacchierare"
+    },
+    {
+      "en": "guests",
+      "it": "ospiti"
+    },
+    {
+      "en": "stirring",
+      "it": "mescolare"
+    },
+    {
+      "en": "rice",
+      "it": "riso"
+    },
+    {
+      "en": "stuck",
+      "it": "si attaccò"
+    },
+    {
+      "en": "bottom",
+      "it": "fondo"
+    },
+    {
+      "en": "pan",
+      "it": "pentola, padella"
+    },
+    {
+      "en": "burned",
+      "it": "si bruciò"
+    },
+    {
+      "en": "trying",
+      "it": "cercando"
+    },
+    {
+      "en": "save",
+      "it": "salvare"
+    },
+    {
+      "en": "forgot",
+      "it": "dimenticai"
+    },
+    {
+      "en": "leather",
+      "it": "cuoio"
+    },
+    {
+      "en": "matters",
+      "it": "cose, faccende"
+    },
+    {
+      "en": "make",
+      "it": "rendere, fare"
+    },
+    {
+      "en": "worse",
+      "it": "peggio"
+    },
+    {
+      "en": "politely",
+      "it": "educatamente"
+    },
+    {
+      "en": "mentioned",
+      "it": "disse, accennò"
+    },
+    {
+      "en": "allergic",
+      "it": "allergico"
+    },
+    {
+      "en": "shellfish",
+      "it": "crostacei, frutti di mare"
+    },
+    {
+      "en": "asked",
+      "it": "chiesto"
+    },
+    {
+      "en": "allergies",
+      "it": "allergie"
+    },
+    {
+      "en": "beforehand",
+      "it": "prima, in anticipo"
+    },
+    {
+      "en": "avoided",
+      "it": "evitato"
+    },
+    {
+      "en": "disaster",
+      "it": "disastro"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "ordered",
+      "it": "ordinammo"
+    },
+    {
+      "en": "Chinese",
+      "it": "cinese"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "ate",
+      "it": "mangiammo"
+    },
+    {
+      "en": "straight",
+      "it": "direttamente"
+    },
+    {
+      "en": "boxes",
+      "it": "scatole, vaschette"
+    },
+    {
+      "en": "surprisingly",
+      "it": "sorprendentemente"
+    },
+    {
+      "en": "enjoyable",
+      "it": "piacevole"
+    },
+    {
+      "en": "evenings",
+      "it": "serate"
+    },
+    {
+      "en": "remember",
+      "it": "ricordare"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "laughed",
+      "it": "rise"
+    },
+    {
+      "en": "nearly",
+      "it": "quasi, per poco"
+    },
+    {
+      "en": "fell",
+      "it": "cadde"
+    },
+    {
+      "en": "chair",
+      "it": "sedia"
+    },
+    {
+      "en": "told",
+      "it": "raccontò"
+    },
+    {
+      "en": "embarrassing",
+      "it": "imbarazzante"
+    },
+    {
+      "en": "stories",
+      "it": "storie"
+    },
+    {
+      "en": "failures",
+      "it": "fallimenti"
+    },
+    {
+      "en": "success",
+      "it": "successo"
+    },
+    {
+      "en": "gone",
+      "it": "andato"
+    },
+    {
+      "en": "perfectly",
+      "it": "alla perfezione"
+    },
+    {
+      "en": "doubt",
+      "it": "dubito"
+    },
+    {
+      "en": "connected",
+      "it": "legato, entrati in sintonia"
+    },
+    {
+      "en": "quickly",
+      "it": "in fretta"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "least",
+      "it": "il meno"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    }
+  ]
+}

@@ -1,0 +1,868 @@
+{
+  "id": "en.reading.home-leak",
+  "level": "B1",
+  "topic": "home",
+  "title": "A Leak in the Bathroom",
+  "titleIt": "Una perdita in bagno",
+  "speakers": {
+    "A": "Rachel",
+    "B": "Plumber"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hi, I'm Dave, the plumber. You called about a leak?",
+      "it": "Salve, sono Dave, l'idraulico. Ha chiamato per una perdita?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, thank you for coming so quickly. It's in the bathroom.",
+      "it": "Sì, grazie di essere venuto così presto. È in bagno.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay, let's take a look. When did you first notice it?",
+      "it": "Va bene, diamo un'occhiata. Quando se n'è accorta la prima volta?",
+      "speaker": "B"
+    },
+    {
+      "en": "Last night. I saw some water on the floor under the sink.",
+      "it": "Ieri sera. Ho visto dell'acqua sul pavimento sotto il lavandino.",
+      "speaker": "A"
+    },
+    {
+      "en": "I thought my son had spilled something, so I cleaned it up.",
+      "it": "Pensavo che mio figlio avesse rovesciato qualcosa, quindi ho pulito.",
+      "speaker": "A"
+    },
+    {
+      "en": "But this morning there was even more water.",
+      "it": "Ma stamattina c'era ancora più acqua.",
+      "speaker": "A"
+    },
+    {
+      "en": "Have you turned off the water?",
+      "it": "Ha chiuso l'acqua?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "I turned off the small valve under the sink, but it's still dripping.",
+      "it": "Ho chiuso la piccola valvola sotto il lavandino, ma gocciola ancora.",
+      "speaker": "A"
+    },
+    {
+      "en": "I see the problem. This pipe is cracked, and the valve is very old.",
+      "it": "Vedo il problema. Questo tubo è incrinato e la valvola è molto vecchia.",
+      "speaker": "B"
+    },
+    {
+      "en": "It probably hasn't been replaced since the house was built.",
+      "it": "Probabilmente non è stata sostituita da quando è stata costruita la casa.",
+      "speaker": "B"
+    },
+    {
+      "en": "Is it serious?",
+      "it": "È grave?",
+      "speaker": "A"
+    },
+    {
+      "en": "Not too serious, but you were right to call.",
+      "it": "Non troppo, ma ha fatto bene a chiamare.",
+      "speaker": "B"
+    },
+    {
+      "en": "If you had waited a few more days, the water could have damaged the floor.",
+      "it": "Se avesse aspettato ancora qualche giorno, l'acqua avrebbe potuto danneggiare il pavimento.",
+      "speaker": "B"
+    },
+    {
+      "en": "Can you fix it today?",
+      "it": "Può aggiustarlo oggi?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Yes, I have the parts in my van. It should take about an hour.",
+      "it": "Sì, ho i pezzi nel furgone. Dovrebbe volerci circa un'ora.",
+      "speaker": "B"
+    },
+    {
+      "en": "How much will it cost?",
+      "it": "Quanto costerà?",
+      "speaker": "A"
+    },
+    {
+      "en": "The new pipe and valve cost about forty dollars, plus one hour of labor at ninety.",
+      "it": "Il tubo e la valvola nuovi costano circa quaranta dollari, più un'ora di manodopera a novanta.",
+      "speaker": "B"
+    },
+    {
+      "en": "So around one hundred and thirty in total.",
+      "it": "Quindi circa centotrenta in tutto.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's fine. Please go ahead.",
+      "it": "Va bene. Proceda pure.",
+      "speaker": "A"
+    },
+    {
+      "en": "While I'm here, would you like me to check the other pipes too?",
+      "it": "Già che ci sono, vuole che controlli anche gli altri tubi?",
+      "speaker": "B"
+    },
+    {
+      "en": "If this one is so old, the others might have the same problem.",
+      "it": "Se questo è così vecchio, gli altri potrebbero avere lo stesso problema.",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, that's a good idea. I'd rather fix everything now than have another flood next month.",
+      "it": "Sì, buona idea. Preferisco sistemare tutto ora piuttosto che avere un altro allagamento il mese prossimo.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I'm Dave, the plumber",
+      "it": "sono Dave, l'idraulico"
+    },
+    {
+      "en": "you called about a leak",
+      "it": "ha chiamato per una perdita"
+    },
+    {
+      "en": "thank you for coming so quickly",
+      "it": "grazie di essere venuto così presto"
+    },
+    {
+      "en": "let's take a look",
+      "it": "diamo un'occhiata"
+    },
+    {
+      "en": "when did you first notice it",
+      "it": "quando se n'è accorta la prima volta"
+    },
+    {
+      "en": "last night",
+      "it": "ieri sera"
+    },
+    {
+      "en": "on the floor",
+      "it": "sul pavimento"
+    },
+    {
+      "en": "under the sink",
+      "it": "sotto il lavandino"
+    },
+    {
+      "en": "had spilled something",
+      "it": "avesse rovesciato qualcosa"
+    },
+    {
+      "en": "cleaned it up",
+      "it": "ho pulito"
+    },
+    {
+      "en": "this morning",
+      "it": "stamattina"
+    },
+    {
+      "en": "even more water",
+      "it": "ancora più acqua"
+    },
+    {
+      "en": "have you turned off the water",
+      "it": "ha chiuso l'acqua"
+    },
+    {
+      "en": "turned off the small valve",
+      "it": "ho chiuso la piccola valvola"
+    },
+    {
+      "en": "it's still dripping",
+      "it": "gocciola ancora"
+    },
+    {
+      "en": "I see the problem",
+      "it": "vedo il problema"
+    },
+    {
+      "en": "this pipe is cracked",
+      "it": "questo tubo è incrinato"
+    },
+    {
+      "en": "hasn't been replaced since",
+      "it": "non è stata sostituita da quando"
+    },
+    {
+      "en": "the house was built",
+      "it": "è stata costruita la casa"
+    },
+    {
+      "en": "is it serious",
+      "it": "è grave"
+    },
+    {
+      "en": "not too serious",
+      "it": "non troppo"
+    },
+    {
+      "en": "you were right to call",
+      "it": "ha fatto bene a chiamare"
+    },
+    {
+      "en": "if you had waited",
+      "it": "se avesse aspettato"
+    },
+    {
+      "en": "a few more days",
+      "it": "ancora qualche giorno"
+    },
+    {
+      "en": "could have damaged the floor",
+      "it": "avrebbe potuto danneggiare il pavimento"
+    },
+    {
+      "en": "can you fix it today",
+      "it": "può aggiustarlo oggi"
+    },
+    {
+      "en": "the parts in my van",
+      "it": "i pezzi nel furgone"
+    },
+    {
+      "en": "it should take about an hour",
+      "it": "dovrebbe volerci circa un'ora"
+    },
+    {
+      "en": "how much will it cost",
+      "it": "quanto costerà"
+    },
+    {
+      "en": "forty dollars",
+      "it": "quaranta dollari"
+    },
+    {
+      "en": "one hour of labor",
+      "it": "un'ora di manodopera"
+    },
+    {
+      "en": "at ninety",
+      "it": "a novanta"
+    },
+    {
+      "en": "one hundred and thirty",
+      "it": "centotrenta"
+    },
+    {
+      "en": "in total",
+      "it": "in tutto"
+    },
+    {
+      "en": "that's fine",
+      "it": "va bene"
+    },
+    {
+      "en": "please go ahead",
+      "it": "proceda pure"
+    },
+    {
+      "en": "while I'm here",
+      "it": "già che ci sono"
+    },
+    {
+      "en": "would you like me to check",
+      "it": "vuole che controlli"
+    },
+    {
+      "en": "the other pipes too",
+      "it": "anche gli altri tubi"
+    },
+    {
+      "en": "the same problem",
+      "it": "lo stesso problema"
+    },
+    {
+      "en": "that's a good idea",
+      "it": "buona idea"
+    },
+    {
+      "en": "I'd rather fix everything now",
+      "it": "preferisco sistemare tutto ora"
+    },
+    {
+      "en": "another flood",
+      "it": "un altro allagamento"
+    },
+    {
+      "en": "next month",
+      "it": "il mese prossimo"
+    },
+    {
+      "en": "leak",
+      "it": "perdita"
+    },
+    {
+      "en": "bathroom",
+      "it": "bagno"
+    },
+    {
+      "en": "Rachel",
+      "it": "Rachel (nome)"
+    },
+    {
+      "en": "Plumber",
+      "it": "idraulico"
+    },
+    {
+      "en": "Dave",
+      "it": "Dave (nome)"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "coming",
+      "it": "venire"
+    },
+    {
+      "en": "quickly",
+      "it": "presto, in fretta"
+    },
+    {
+      "en": "take",
+      "it": "dare (un'occhiata), volerci"
+    },
+    {
+      "en": "look",
+      "it": "occhiata"
+    },
+    {
+      "en": "notice",
+      "it": "accorgersi"
+    },
+    {
+      "en": "night",
+      "it": "sera, notte"
+    },
+    {
+      "en": "saw",
+      "it": "vidi"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "floor",
+      "it": "pavimento"
+    },
+    {
+      "en": "sink",
+      "it": "lavandino"
+    },
+    {
+      "en": "thought",
+      "it": "pensavo"
+    },
+    {
+      "en": "son",
+      "it": "figlio"
+    },
+    {
+      "en": "spilled",
+      "it": "rovesciato"
+    },
+    {
+      "en": "cleaned",
+      "it": "pulito"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "turned",
+      "it": "girato (turned off: chiuso)"
+    },
+    {
+      "en": "valve",
+      "it": "valvola"
+    },
+    {
+      "en": "dripping",
+      "it": "gocciolando"
+    },
+    {
+      "en": "see",
+      "it": "vedo"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "pipe",
+      "it": "tubo"
+    },
+    {
+      "en": "cracked",
+      "it": "incrinato"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "replaced",
+      "it": "sostituito"
+    },
+    {
+      "en": "built",
+      "it": "costruito"
+    },
+    {
+      "en": "serious",
+      "it": "grave"
+    },
+    {
+      "en": "right",
+      "it": "giusto"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "waited",
+      "it": "aspettato"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "damaged",
+      "it": "danneggiato"
+    },
+    {
+      "en": "fix",
+      "it": "aggiustare"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "parts",
+      "it": "pezzi"
+    },
+    {
+      "en": "van",
+      "it": "furgone"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "cost",
+      "it": "costare"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "plus",
+      "it": "più"
+    },
+    {
+      "en": "labor",
+      "it": "manodopera"
+    },
+    {
+      "en": "ninety",
+      "it": "novanta"
+    },
+    {
+      "en": "around",
+      "it": "circa"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "total",
+      "it": "totale"
+    },
+    {
+      "en": "fine",
+      "it": "bene"
+    },
+    {
+      "en": "go",
+      "it": "procedere (go ahead)"
+    },
+    {
+      "en": "ahead",
+      "it": "avanti"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "pipes",
+      "it": "tubi"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "might",
+      "it": "potrebbero"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto (I'd rather: preferisco)"
+    },
+    {
+      "en": "flood",
+      "it": "allagamento"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "hasn't",
+      "it": "non ha"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    }
+  ]
+}

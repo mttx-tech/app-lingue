@@ -1,0 +1,1010 @@
+{
+  "id": "en.reading.food-serious-allergy",
+  "level": "B2",
+  "topic": "food",
+  "title": "A Serious Allergy",
+  "titleIt": "Un'allergia grave",
+  "speakers": {
+    "A": "Sophie",
+    "B": "Server"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Good evening. Are you ready to order, or would you like a few more minutes?",
+      "it": "Buonasera. Siete pronti per ordinare o vi servono ancora alcuni minuti?",
+      "speaker": "B"
+    },
+    {
+      "en": "I think we're ready, but before we order, I need to let you know something important.",
+      "it": "Credo che siamo pronti, ma prima di ordinare devo dirle una cosa importante.",
+      "speaker": "A"
+    },
+    {
+      "en": "I have a severe peanut allergy.",
+      "it": "Ho una grave allergia alle arachidi.",
+      "speaker": "A"
+    },
+    {
+      "en": "Even a tiny amount could send me to the hospital.",
+      "it": "Anche una quantità minima potrebbe mandarmi in ospedale.",
+      "speaker": "A"
+    },
+    {
+      "en": "Thank you for telling me. We take allergies very seriously here.",
+      "it": "Grazie di avermelo detto. Qui prendiamo le allergie molto sul serio.",
+      "speaker": "B"
+    },
+    {
+      "en": "Is it only peanuts, or tree nuts as well, like almonds and walnuts?",
+      "it": "Sono solo le arachidi o anche la frutta a guscio, come mandorle e noci?",
+      "speaker": "B"
+    },
+    {
+      "en": "Just peanuts, but I'd rather avoid all nuts to be on the safe side.",
+      "it": "Solo le arachidi, ma preferirei evitare tutta la frutta secca per stare sul sicuro.",
+      "speaker": "A"
+    },
+    {
+      "en": "I was thinking of having the Thai chicken curry.",
+      "it": "Pensavo di prendere il curry di pollo thailandese.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "I'm afraid that dish is made with peanut sauce, so I wouldn't recommend it.",
+      "it": "Temo che quel piatto sia fatto con la salsa di arachidi, quindi non glielo consiglierei.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oh, I'm glad I asked. What about the grilled salmon?",
+      "it": "Oh, meno male che ho chiesto. E il salmone alla griglia?",
+      "speaker": "A"
+    },
+    {
+      "en": "The salmon itself should be fine, but let me double-check with the chef.",
+      "it": "Il salmone di per sé dovrebbe andare bene, ma lasci che controlli con lo chef.",
+      "speaker": "B"
+    },
+    {
+      "en": "Sometimes the sauces contain ingredients that aren't listed on the menu.",
+      "it": "A volte le salse contengono ingredienti che non sono indicati sul menù.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'll also need to ask whether it's cooked on the same grill as the satay skewers.",
+      "it": "Dovrò anche chiedere se viene cotto sulla stessa griglia degli spiedini satay.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you, I really appreciate that.",
+      "it": "Grazie, lo apprezzo davvero.",
+      "speaker": "A"
+    },
+    {
+      "en": "I've spoken to the chef.",
+      "it": "Ho parlato con lo chef.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "He said the salmon is safe, but he suggested replacing the pesto with a lemon butter sauce.",
+      "it": "Ha detto che il salmone è sicuro, ma ha suggerito di sostituire il pesto con una salsa al burro e limone.",
+      "speaker": "B"
+    },
+    {
+      "en": "Our pesto is made with pine nuts, and it's prepared in the same area as the peanut dishes.",
+      "it": "Il nostro pesto è fatto con i pinoli e viene preparato nella stessa zona dei piatti con le arachidi.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's perfect. I'll have the salmon with the lemon sauce, then.",
+      "it": "Perfetto. Allora prendo il salmone con la salsa al limone.",
+      "speaker": "A"
+    },
+    {
+      "en": "He's going to cook it in a separate pan and use clean utensils, just in case.",
+      "it": "Lo cucinerà in una padella a parte e userà utensili puliti, per sicurezza.",
+      "speaker": "B"
+    },
+    {
+      "en": "You've been incredibly helpful.",
+      "it": "È stato incredibilmente disponibile.",
+      "speaker": "A"
+    },
+    {
+      "en": "Some restaurants just tell me they can't guarantee anything and leave it at that.",
+      "it": "Alcuni ristoranti mi dicono soltanto che non possono garantire nulla e la chiudono lì.",
+      "speaker": "A"
+    },
+    {
+      "en": "We'd rather take a few extra minutes than put a guest at risk.",
+      "it": "Preferiamo impiegare qualche minuto in più piuttosto che mettere a rischio un ospite.",
+      "speaker": "B"
+    },
+    {
+      "en": "Just so you know, all our desserts today contain nuts, except for the lemon sorbet.",
+      "it": "Così lo sa, tutti i nostri dolci oggi contengono frutta secca, tranne il sorbetto al limone.",
+      "speaker": "B"
+    },
+    {
+      "en": "Then I'll know what to order later. Thank you again.",
+      "it": "Allora so già cosa ordinare dopo. Grazie ancora.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "good evening",
+      "it": "buonasera"
+    },
+    {
+      "en": "ready to order",
+      "it": "pronti per ordinare"
+    },
+    {
+      "en": "would you like a few more minutes",
+      "it": "vi servono ancora alcuni minuti"
+    },
+    {
+      "en": "I need to let you know",
+      "it": "devo dirle"
+    },
+    {
+      "en": "severe peanut allergy",
+      "it": "grave allergia alle arachidi"
+    },
+    {
+      "en": "a tiny amount",
+      "it": "una quantità minima"
+    },
+    {
+      "en": "send me to the hospital",
+      "it": "mandarmi in ospedale"
+    },
+    {
+      "en": "thank you for telling me",
+      "it": "grazie di avermelo detto"
+    },
+    {
+      "en": "we take allergies very seriously",
+      "it": "prendiamo le allergie molto sul serio"
+    },
+    {
+      "en": "tree nuts",
+      "it": "frutta a guscio"
+    },
+    {
+      "en": "as well",
+      "it": "anche"
+    },
+    {
+      "en": "I'd rather avoid",
+      "it": "preferirei evitare"
+    },
+    {
+      "en": "to be on the safe side",
+      "it": "per stare sul sicuro"
+    },
+    {
+      "en": "I was thinking of having",
+      "it": "pensavo di prendere"
+    },
+    {
+      "en": "Thai chicken curry",
+      "it": "curry di pollo thailandese"
+    },
+    {
+      "en": "I'm afraid",
+      "it": "temo"
+    },
+    {
+      "en": "is made with",
+      "it": "è fatto con"
+    },
+    {
+      "en": "peanut sauce",
+      "it": "salsa di arachidi"
+    },
+    {
+      "en": "I wouldn't recommend it",
+      "it": "non glielo consiglierei"
+    },
+    {
+      "en": "I'm glad I asked",
+      "it": "meno male che ho chiesto"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "grilled salmon",
+      "it": "salmone alla griglia"
+    },
+    {
+      "en": "the salmon itself",
+      "it": "il salmone di per sé"
+    },
+    {
+      "en": "should be fine",
+      "it": "dovrebbe andare bene"
+    },
+    {
+      "en": "let me double-check with",
+      "it": "lasci che controlli con"
+    },
+    {
+      "en": "aren't listed on the menu",
+      "it": "non sono indicati sul menù"
+    },
+    {
+      "en": "I'll also need to ask whether",
+      "it": "dovrò anche chiedere se"
+    },
+    {
+      "en": "on the same grill as",
+      "it": "sulla stessa griglia di"
+    },
+    {
+      "en": "satay skewers",
+      "it": "spiedini satay (con salsa di arachidi)"
+    },
+    {
+      "en": "I really appreciate that",
+      "it": "lo apprezzo davvero"
+    },
+    {
+      "en": "I've spoken to",
+      "it": "ho parlato con"
+    },
+    {
+      "en": "suggested replacing",
+      "it": "ha suggerito di sostituire"
+    },
+    {
+      "en": "lemon butter sauce",
+      "it": "salsa al burro e limone"
+    },
+    {
+      "en": "pine nuts",
+      "it": "pinoli"
+    },
+    {
+      "en": "in the same area as",
+      "it": "nella stessa zona di"
+    },
+    {
+      "en": "I'll have",
+      "it": "prendo"
+    },
+    {
+      "en": "going to cook",
+      "it": "cucinerà"
+    },
+    {
+      "en": "separate pan",
+      "it": "padella a parte"
+    },
+    {
+      "en": "clean utensils",
+      "it": "utensili puliti"
+    },
+    {
+      "en": "just in case",
+      "it": "per sicurezza"
+    },
+    {
+      "en": "you've been incredibly helpful",
+      "it": "è stato incredibilmente disponibile"
+    },
+    {
+      "en": "can't guarantee anything",
+      "it": "non possono garantire nulla"
+    },
+    {
+      "en": "leave it at that",
+      "it": "la chiudono lì"
+    },
+    {
+      "en": "we'd rather",
+      "it": "preferiamo"
+    },
+    {
+      "en": "take a few extra minutes",
+      "it": "impiegare qualche minuto in più"
+    },
+    {
+      "en": "put a guest at risk",
+      "it": "mettere a rischio un ospite"
+    },
+    {
+      "en": "just so you know",
+      "it": "così lo sa"
+    },
+    {
+      "en": "except for",
+      "it": "tranne"
+    },
+    {
+      "en": "lemon sorbet",
+      "it": "sorbetto al limone"
+    },
+    {
+      "en": "what to order",
+      "it": "cosa ordinare"
+    },
+    {
+      "en": "thank you again",
+      "it": "grazie ancora"
+    },
+    {
+      "en": "Sophie",
+      "it": "Sophie (nome)"
+    },
+    {
+      "en": "Server",
+      "it": "cameriere"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "ready",
+      "it": "pronto"
+    },
+    {
+      "en": "order",
+      "it": "ordinare"
+    },
+    {
+      "en": "like",
+      "it": "volere (would like)"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "think",
+      "it": "credo"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "severe",
+      "it": "grave"
+    },
+    {
+      "en": "peanut",
+      "it": "arachide"
+    },
+    {
+      "en": "allergy",
+      "it": "allergia"
+    },
+    {
+      "en": "tiny",
+      "it": "minuscolo"
+    },
+    {
+      "en": "amount",
+      "it": "quantità"
+    },
+    {
+      "en": "send",
+      "it": "mandare"
+    },
+    {
+      "en": "hospital",
+      "it": "ospedale"
+    },
+    {
+      "en": "telling",
+      "it": "dire"
+    },
+    {
+      "en": "take",
+      "it": "prendere"
+    },
+    {
+      "en": "allergies",
+      "it": "allergie"
+    },
+    {
+      "en": "seriously",
+      "it": "sul serio"
+    },
+    {
+      "en": "peanuts",
+      "it": "arachidi"
+    },
+    {
+      "en": "tree",
+      "it": "albero"
+    },
+    {
+      "en": "nuts",
+      "it": "frutta secca, noci"
+    },
+    {
+      "en": "almonds",
+      "it": "mandorle"
+    },
+    {
+      "en": "walnuts",
+      "it": "noci"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto (I'd rather: preferirei)"
+    },
+    {
+      "en": "avoid",
+      "it": "evitare"
+    },
+    {
+      "en": "safe",
+      "it": "sicuro"
+    },
+    {
+      "en": "side",
+      "it": "lato"
+    },
+    {
+      "en": "thinking",
+      "it": "pensando"
+    },
+    {
+      "en": "having",
+      "it": "prendere, mangiare"
+    },
+    {
+      "en": "Thai",
+      "it": "thailandese"
+    },
+    {
+      "en": "chicken",
+      "it": "pollo"
+    },
+    {
+      "en": "curry",
+      "it": "curry"
+    },
+    {
+      "en": "afraid",
+      "it": "temo"
+    },
+    {
+      "en": "dish",
+      "it": "piatto"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "sauce",
+      "it": "salsa"
+    },
+    {
+      "en": "recommend",
+      "it": "consigliare"
+    },
+    {
+      "en": "glad",
+      "it": "contento"
+    },
+    {
+      "en": "asked",
+      "it": "chiesto"
+    },
+    {
+      "en": "grilled",
+      "it": "alla griglia"
+    },
+    {
+      "en": "salmon",
+      "it": "salmone"
+    },
+    {
+      "en": "fine",
+      "it": "bene"
+    },
+    {
+      "en": "double-check",
+      "it": "ricontrollare"
+    },
+    {
+      "en": "chef",
+      "it": "chef"
+    },
+    {
+      "en": "sauces",
+      "it": "salse"
+    },
+    {
+      "en": "contain",
+      "it": "contengono"
+    },
+    {
+      "en": "ingredients",
+      "it": "ingredienti"
+    },
+    {
+      "en": "listed",
+      "it": "indicato, elencato"
+    },
+    {
+      "en": "menu",
+      "it": "menù"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "cooked",
+      "it": "cotto"
+    },
+    {
+      "en": "grill",
+      "it": "griglia"
+    },
+    {
+      "en": "satay",
+      "it": "satay (salsa di arachidi)"
+    },
+    {
+      "en": "skewers",
+      "it": "spiedini"
+    },
+    {
+      "en": "appreciate",
+      "it": "apprezzo"
+    },
+    {
+      "en": "spoken",
+      "it": "parlato"
+    },
+    {
+      "en": "said",
+      "it": "ha detto"
+    },
+    {
+      "en": "suggested",
+      "it": "ha suggerito"
+    },
+    {
+      "en": "replacing",
+      "it": "sostituire"
+    },
+    {
+      "en": "pesto",
+      "it": "pesto"
+    },
+    {
+      "en": "lemon",
+      "it": "limone"
+    },
+    {
+      "en": "butter",
+      "it": "burro"
+    },
+    {
+      "en": "pine",
+      "it": "pino"
+    },
+    {
+      "en": "prepared",
+      "it": "preparato"
+    },
+    {
+      "en": "area",
+      "it": "zona"
+    },
+    {
+      "en": "dishes",
+      "it": "piatti"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "cook",
+      "it": "cucinare"
+    },
+    {
+      "en": "separate",
+      "it": "separato"
+    },
+    {
+      "en": "pan",
+      "it": "padella"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "clean",
+      "it": "pulito"
+    },
+    {
+      "en": "utensils",
+      "it": "utensili"
+    },
+    {
+      "en": "case",
+      "it": "caso"
+    },
+    {
+      "en": "incredibly",
+      "it": "incredibilmente"
+    },
+    {
+      "en": "helpful",
+      "it": "disponibile, utile"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "tell",
+      "it": "dicono"
+    },
+    {
+      "en": "guarantee",
+      "it": "garantire"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare"
+    },
+    {
+      "en": "extra",
+      "it": "in più"
+    },
+    {
+      "en": "put",
+      "it": "mettere"
+    },
+    {
+      "en": "guest",
+      "it": "ospite"
+    },
+    {
+      "en": "risk",
+      "it": "rischio"
+    },
+    {
+      "en": "desserts",
+      "it": "dolci"
+    },
+    {
+      "en": "except",
+      "it": "tranne"
+    },
+    {
+      "en": "sorbet",
+      "it": "sorbetto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "he's",
+      "it": "lui è, lui ha"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "aren't",
+      "it": "non sono"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "wouldn't",
+      "it": "non (al condizionale)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "we'd",
+      "it": "noi + condizionale"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    }
+  ]
+}

@@ -1,0 +1,754 @@
+{
+  "id": "en.reading.food-food-trucks",
+  "level": "B1",
+  "topic": "food",
+  "title": "Lunch on Wheels",
+  "titleIt": "Il pranzo su quattro ruote",
+  "sentences": [
+    {
+      "en": "If you walk through any big American city at lunchtime, you will probably see a line of food trucks.",
+      "it": "Se cammini per una qualsiasi grande città americana all'ora di pranzo, probabilmente vedrai una fila di furgoni del cibo."
+    },
+    {
+      "en": "These are vans that have been turned into small kitchens on wheels.",
+      "it": "Sono furgoni trasformati in piccole cucine su ruote."
+    },
+    {
+      "en": "In the past, they mostly sold hot dogs and cheap sandwiches to construction workers.",
+      "it": "In passato vendevano soprattutto hot dog e panini economici agli operai dei cantieri."
+    },
+    {
+      "en": "Today, however, they offer almost every kind of food you can imagine.",
+      "it": "Oggi però offrono quasi ogni tipo di cibo immaginabile."
+    },
+    {
+      "en": "On a single street, you might find Korean tacos, Indian curry, Greek salads, and fresh lobster rolls.",
+      "it": "In una sola strada potresti trovare tacos coreani, curry indiano, insalate greche e panini all'aragosta freschi.",
+      "p": true
+    },
+    {
+      "en": "Many trucks have become so popular that people wait in line for half an hour.",
+      "it": "Molti furgoni sono diventati così famosi che la gente fa la fila per mezz'ora."
+    },
+    {
+      "en": "They post their location on social media every morning, and their fans follow them around the city.",
+      "it": "Ogni mattina pubblicano sui social dove si trovano e i loro fan li seguono per la città."
+    },
+    {
+      "en": "Why are food trucks so successful?",
+      "it": "Perché i furgoni del cibo hanno così tanto successo?",
+      "p": true
+    },
+    {
+      "en": "For customers, the food is usually fast, tasty, and cheaper than in a restaurant.",
+      "it": "Per i clienti il cibo di solito è veloce, gustoso e più economico che al ristorante."
+    },
+    {
+      "en": "For cooks, a truck is a good way to start a business without spending a fortune.",
+      "it": "Per i cuochi un furgone è un buon modo di avviare un'attività senza spendere una fortuna."
+    },
+    {
+      "en": "Renting a restaurant in a big city can cost thousands of dollars a month.",
+      "it": "Affittare un ristorante in una grande città può costare migliaia di dollari al mese."
+    },
+    {
+      "en": "Of course, the job isn't easy.",
+      "it": "Naturalmente il lavoro non è facile.",
+      "p": true
+    },
+    {
+      "en": "The kitchens are tiny and very hot in summer, and the cooks have to follow strict rules about where they can park.",
+      "it": "Le cucine sono minuscole e caldissime d'estate, e i cuochi devono rispettare regole severe su dove possono parcheggiare."
+    },
+    {
+      "en": "Still, several chefs who started with a truck have later opened their own successful restaurants.",
+      "it": "Comunque, diversi chef che hanno cominciato con un furgone hanno poi aperto ristoranti propri di successo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "walk through",
+      "it": "camminare per"
+    },
+    {
+      "en": "at lunchtime",
+      "it": "all'ora di pranzo"
+    },
+    {
+      "en": "you will probably see",
+      "it": "probabilmente vedrai"
+    },
+    {
+      "en": "a line of",
+      "it": "una fila di"
+    },
+    {
+      "en": "food trucks",
+      "it": "furgoni del cibo (cucine ambulanti)"
+    },
+    {
+      "en": "have been turned into",
+      "it": "sono stati trasformati in"
+    },
+    {
+      "en": "on wheels",
+      "it": "su ruote"
+    },
+    {
+      "en": "in the past",
+      "it": "in passato"
+    },
+    {
+      "en": "hot dogs",
+      "it": "hot dog (panini con würstel)"
+    },
+    {
+      "en": "construction workers",
+      "it": "operai dei cantieri"
+    },
+    {
+      "en": "every kind of food",
+      "it": "ogni tipo di cibo"
+    },
+    {
+      "en": "you can imagine",
+      "it": "che puoi immaginare"
+    },
+    {
+      "en": "on a single street",
+      "it": "in una sola strada"
+    },
+    {
+      "en": "you might find",
+      "it": "potresti trovare"
+    },
+    {
+      "en": "Korean tacos",
+      "it": "tacos coreani"
+    },
+    {
+      "en": "Indian curry",
+      "it": "curry indiano"
+    },
+    {
+      "en": "Greek salads",
+      "it": "insalate greche"
+    },
+    {
+      "en": "lobster rolls",
+      "it": "panini all'aragosta"
+    },
+    {
+      "en": "have become so popular that",
+      "it": "sono diventati così famosi che"
+    },
+    {
+      "en": "wait in line",
+      "it": "fare la fila"
+    },
+    {
+      "en": "for half an hour",
+      "it": "per mezz'ora"
+    },
+    {
+      "en": "half an hour",
+      "it": "mezz'ora"
+    },
+    {
+      "en": "post their location",
+      "it": "pubblicano dove si trovano"
+    },
+    {
+      "en": "on social media",
+      "it": "sui social"
+    },
+    {
+      "en": "follow them around",
+      "it": "li seguono in giro"
+    },
+    {
+      "en": "so successful",
+      "it": "così di successo"
+    },
+    {
+      "en": "than in a restaurant",
+      "it": "che al ristorante"
+    },
+    {
+      "en": "a good way to",
+      "it": "un buon modo di"
+    },
+    {
+      "en": "start a business",
+      "it": "avviare un'attività"
+    },
+    {
+      "en": "spending a fortune",
+      "it": "spendere una fortuna"
+    },
+    {
+      "en": "thousands of dollars",
+      "it": "migliaia di dollari"
+    },
+    {
+      "en": "a month",
+      "it": "al mese"
+    },
+    {
+      "en": "of course",
+      "it": "naturalmente"
+    },
+    {
+      "en": "isn't easy",
+      "it": "non è facile"
+    },
+    {
+      "en": "in summer",
+      "it": "d'estate"
+    },
+    {
+      "en": "have to",
+      "it": "devono"
+    },
+    {
+      "en": "strict rules",
+      "it": "regole severe"
+    },
+    {
+      "en": "who started with",
+      "it": "che hanno cominciato con"
+    },
+    {
+      "en": "have later opened",
+      "it": "hanno poi aperto"
+    },
+    {
+      "en": "their own",
+      "it": "propri"
+    },
+    {
+      "en": "walk",
+      "it": "camminare"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "lunchtime",
+      "it": "ora di pranzo"
+    },
+    {
+      "en": "will",
+      "it": "futuro"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "line",
+      "it": "fila"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "trucks",
+      "it": "furgoni, camion"
+    },
+    {
+      "en": "vans",
+      "it": "furgoni"
+    },
+    {
+      "en": "turned",
+      "it": "trasformati"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "kitchens",
+      "it": "cucine"
+    },
+    {
+      "en": "wheels",
+      "it": "ruote"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "mostly",
+      "it": "soprattutto"
+    },
+    {
+      "en": "sold",
+      "it": "vendevano"
+    },
+    {
+      "en": "hot",
+      "it": "caldo"
+    },
+    {
+      "en": "dogs",
+      "it": "cani (hot dogs: panini con würstel)"
+    },
+    {
+      "en": "cheap",
+      "it": "economico"
+    },
+    {
+      "en": "sandwiches",
+      "it": "panini"
+    },
+    {
+      "en": "construction",
+      "it": "costruzione, edilizia"
+    },
+    {
+      "en": "workers",
+      "it": "lavoratori, operai"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "offer",
+      "it": "offrono"
+    },
+    {
+      "en": "kind",
+      "it": "tipo"
+    },
+    {
+      "en": "imagine",
+      "it": "immaginare"
+    },
+    {
+      "en": "single",
+      "it": "solo, singolo"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "Korean",
+      "it": "coreano"
+    },
+    {
+      "en": "tacos",
+      "it": "tacos (piatto messicano)"
+    },
+    {
+      "en": "Indian",
+      "it": "indiano"
+    },
+    {
+      "en": "curry",
+      "it": "curry"
+    },
+    {
+      "en": "Greek",
+      "it": "greco"
+    },
+    {
+      "en": "salads",
+      "it": "insalate"
+    },
+    {
+      "en": "fresh",
+      "it": "fresco"
+    },
+    {
+      "en": "lobster",
+      "it": "aragosta"
+    },
+    {
+      "en": "rolls",
+      "it": "panini"
+    },
+    {
+      "en": "become",
+      "it": "diventati"
+    },
+    {
+      "en": "popular",
+      "it": "famoso, popolare"
+    },
+    {
+      "en": "wait",
+      "it": "aspettare"
+    },
+    {
+      "en": "post",
+      "it": "pubblicare"
+    },
+    {
+      "en": "location",
+      "it": "posizione, luogo"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "media",
+      "it": "media (social media: social network)"
+    },
+    {
+      "en": "fans",
+      "it": "fan, appassionati"
+    },
+    {
+      "en": "follow",
+      "it": "seguire"
+    },
+    {
+      "en": "successful",
+      "it": "di successo"
+    },
+    {
+      "en": "customers",
+      "it": "clienti"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "fast",
+      "it": "veloce"
+    },
+    {
+      "en": "tasty",
+      "it": "gustoso"
+    },
+    {
+      "en": "cheaper",
+      "it": "più economico"
+    },
+    {
+      "en": "restaurant",
+      "it": "ristorante"
+    },
+    {
+      "en": "cooks",
+      "it": "cuochi"
+    },
+    {
+      "en": "truck",
+      "it": "furgone, camion"
+    },
+    {
+      "en": "good",
+      "it": "buono"
+    },
+    {
+      "en": "start",
+      "it": "avviare, cominciare"
+    },
+    {
+      "en": "business",
+      "it": "attività, impresa"
+    },
+    {
+      "en": "spending",
+      "it": "spendere"
+    },
+    {
+      "en": "fortune",
+      "it": "fortuna (somma enorme)"
+    },
+    {
+      "en": "renting",
+      "it": "affittare"
+    },
+    {
+      "en": "cost",
+      "it": "costare"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: naturalmente)"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "easy",
+      "it": "facile"
+    },
+    {
+      "en": "tiny",
+      "it": "minuscolo"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "strict",
+      "it": "severo"
+    },
+    {
+      "en": "rules",
+      "it": "regole"
+    },
+    {
+      "en": "park",
+      "it": "parcheggiare"
+    },
+    {
+      "en": "several",
+      "it": "diversi, parecchi"
+    },
+    {
+      "en": "chefs",
+      "it": "chef, cuochi"
+    },
+    {
+      "en": "started",
+      "it": "hanno cominciato"
+    },
+    {
+      "en": "later",
+      "it": "poi, in seguito"
+    },
+    {
+      "en": "opened",
+      "it": "aperto"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "around",
+      "it": "intorno, circa"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "half",
+      "it": "mezzo, metà"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    }
+  ]
+}

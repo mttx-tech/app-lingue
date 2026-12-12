@@ -1,0 +1,650 @@
+{
+  "id": "en.reading.home-renting-a-room",
+  "level": "A2",
+  "topic": "home",
+  "title": "A Room for Rent",
+  "titleIt": "Una stanza in affitto",
+  "speakers": {
+    "A": "Hannah",
+    "B": "Marco"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hi, are you Marco? I saw your ad for the room.",
+      "it": "Ciao, sei Marco? Ho visto il tuo annuncio per la stanza.",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes! You must be Hannah. Come in.",
+      "it": "Sì! Tu devi essere Hannah. Entra.",
+      "speaker": "B"
+    },
+    {
+      "en": "So, this is the living room. We share it.",
+      "it": "Allora, questo è il soggiorno. Lo condividiamo.",
+      "speaker": "B"
+    },
+    {
+      "en": "It's really nice. How many people live here?",
+      "it": "È davvero bello. Quante persone vivono qui?",
+      "speaker": "A"
+    },
+    {
+      "en": "Three, me and two girls, Lucy and Kim.",
+      "it": "Tre: io e due ragazze, Lucy e Kim.",
+      "speaker": "B"
+    },
+    {
+      "en": "Lucy is a nurse, and Kim is studying art.",
+      "it": "Lucy fa l'infermiera e Kim studia arte.",
+      "speaker": "B"
+    },
+    {
+      "en": "Can I see the room?",
+      "it": "Posso vedere la stanza?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Of course. It's just down the hall, on the left.",
+      "it": "Certo. È in fondo al corridoio, a sinistra.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oh, it's bigger than I expected.",
+      "it": "Oh, è più grande di quanto mi aspettassi.",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, and it gets a lot of sun in the morning.",
+      "it": "Sì, e la mattina prende molto sole.",
+      "speaker": "B"
+    },
+    {
+      "en": "The bed and the desk stay, but you can bring your own furniture too.",
+      "it": "Il letto e la scrivania restano, ma puoi portare anche i tuoi mobili.",
+      "speaker": "B"
+    },
+    {
+      "en": "Great. Is there a bathroom just for this room?",
+      "it": "Ottimo. C'è un bagno solo per questa stanza?",
+      "speaker": "A"
+    },
+    {
+      "en": "No, we share one bathroom.",
+      "it": "No, abbiamo un bagno in comune.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "But we have a schedule in the morning, so it works well.",
+      "it": "Ma la mattina abbiamo dei turni, quindi funziona bene.",
+      "speaker": "B"
+    },
+    {
+      "en": "How much is the rent?",
+      "it": "Quant'è l'affitto?",
+      "speaker": "A"
+    },
+    {
+      "en": "It's eight hundred a month, including bills and internet.",
+      "it": "Ottocento al mese, bollette e internet compresi.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's not bad. When is it available?",
+      "it": "Non è male. Quando è disponibile?",
+      "speaker": "A"
+    },
+    {
+      "en": "From the first of next month.",
+      "it": "Dal primo del mese prossimo.",
+      "speaker": "B"
+    },
+    {
+      "en": "I really like it. Can I think about it and call you tomorrow?",
+      "it": "Mi piace davvero. Posso pensarci e chiamarti domani?",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure, but don't wait too long. Three other people are coming to see it this week.",
+      "it": "Certo, ma non aspettare troppo. Altre tre persone vengono a vederla questa settimana.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I saw your ad",
+      "it": "ho visto il tuo annuncio"
+    },
+    {
+      "en": "you must be Hannah",
+      "it": "tu devi essere Hannah"
+    },
+    {
+      "en": "come in",
+      "it": "entra"
+    },
+    {
+      "en": "living room",
+      "it": "soggiorno"
+    },
+    {
+      "en": "we share it",
+      "it": "lo condividiamo"
+    },
+    {
+      "en": "how many people",
+      "it": "quante persone"
+    },
+    {
+      "en": "down the hall",
+      "it": "in fondo al corridoio"
+    },
+    {
+      "en": "on the left",
+      "it": "a sinistra"
+    },
+    {
+      "en": "bigger than I expected",
+      "it": "più grande di quanto mi aspettassi"
+    },
+    {
+      "en": "gets a lot of sun",
+      "it": "prende molto sole"
+    },
+    {
+      "en": "in the morning",
+      "it": "la mattina"
+    },
+    {
+      "en": "your own furniture",
+      "it": "i tuoi mobili"
+    },
+    {
+      "en": "just for this room",
+      "it": "solo per questa stanza"
+    },
+    {
+      "en": "we share one bathroom",
+      "it": "abbiamo un bagno in comune"
+    },
+    {
+      "en": "it works well",
+      "it": "funziona bene"
+    },
+    {
+      "en": "how much is the rent",
+      "it": "quant'è l'affitto"
+    },
+    {
+      "en": "eight hundred a month",
+      "it": "ottocento al mese"
+    },
+    {
+      "en": "including bills and internet",
+      "it": "bollette e internet compresi"
+    },
+    {
+      "en": "that's not bad",
+      "it": "non è male"
+    },
+    {
+      "en": "when is it available",
+      "it": "quando è disponibile"
+    },
+    {
+      "en": "from the first of next month",
+      "it": "dal primo del mese prossimo"
+    },
+    {
+      "en": "think about it",
+      "it": "pensarci"
+    },
+    {
+      "en": "call you tomorrow",
+      "it": "chiamarti domani"
+    },
+    {
+      "en": "don't wait too long",
+      "it": "non aspettare troppo"
+    },
+    {
+      "en": "three other people",
+      "it": "altre tre persone"
+    },
+    {
+      "en": "are coming to see it",
+      "it": "vengono a vederla"
+    },
+    {
+      "en": "this week",
+      "it": "questa settimana"
+    },
+    {
+      "en": "Hannah",
+      "it": "Hannah (nome)"
+    },
+    {
+      "en": "Marco",
+      "it": "Marco (nome)"
+    },
+    {
+      "en": "saw",
+      "it": "visto"
+    },
+    {
+      "en": "ad",
+      "it": "annuncio"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "must",
+      "it": "devi (deduzione)"
+    },
+    {
+      "en": "come",
+      "it": "entra, vieni"
+    },
+    {
+      "en": "living",
+      "it": "vivere (living room: soggiorno)"
+    },
+    {
+      "en": "share",
+      "it": "condividere"
+    },
+    {
+      "en": "nice",
+      "it": "bello"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "girls",
+      "it": "ragazze"
+    },
+    {
+      "en": "Lucy",
+      "it": "Lucy (nome)"
+    },
+    {
+      "en": "Kim",
+      "it": "Kim (nome)"
+    },
+    {
+      "en": "nurse",
+      "it": "infermiera"
+    },
+    {
+      "en": "studying",
+      "it": "studiando"
+    },
+    {
+      "en": "art",
+      "it": "arte"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "hall",
+      "it": "corridoio"
+    },
+    {
+      "en": "left",
+      "it": "sinistra"
+    },
+    {
+      "en": "bigger",
+      "it": "più grande"
+    },
+    {
+      "en": "expected",
+      "it": "mi aspettavo"
+    },
+    {
+      "en": "gets",
+      "it": "prende"
+    },
+    {
+      "en": "sun",
+      "it": "sole"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "bed",
+      "it": "letto"
+    },
+    {
+      "en": "desk",
+      "it": "scrivania"
+    },
+    {
+      "en": "stay",
+      "it": "restano"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "furniture",
+      "it": "mobili"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "bathroom",
+      "it": "bagno"
+    },
+    {
+      "en": "schedule",
+      "it": "turni, programma"
+    },
+    {
+      "en": "works",
+      "it": "funziona"
+    },
+    {
+      "en": "rent",
+      "it": "affitto"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "including",
+      "it": "compreso"
+    },
+    {
+      "en": "bills",
+      "it": "bollette"
+    },
+    {
+      "en": "internet",
+      "it": "internet"
+    },
+    {
+      "en": "bad",
+      "it": "male"
+    },
+    {
+      "en": "available",
+      "it": "disponibile"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "next",
+      "it": "prossimo"
+    },
+    {
+      "en": "think",
+      "it": "pensare"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "tomorrow",
+      "it": "domani"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "wait",
+      "it": "aspettare"
+    },
+    {
+      "en": "long",
+      "it": "a lungo"
+    },
+    {
+      "en": "coming",
+      "it": "venendo"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "id": "en.reading.food-favorite-food",
+  "level": "A1",
+  "topic": "food",
+  "title": "Favorite Food",
+  "titleIt": "Il cibo preferito",
+  "speakers": {
+    "A": "Mia",
+    "B": "Sam"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Sam, what's your favorite food?",
+      "it": "Sam, qual è il tuo cibo preferito?",
+      "speaker": "A"
+    },
+    {
+      "en": "Mexican food, I think.",
+      "it": "Il cibo messicano, credo.",
+      "speaker": "B"
+    },
+    {
+      "en": "I love tacos with beans and spicy sauce.",
+      "it": "Adoro i tacos con fagioli e salsa piccante.",
+      "speaker": "B"
+    },
+    {
+      "en": "Really? I can't eat spicy food.",
+      "it": "Davvero? Io non riesco a mangiare cibo piccante.",
+      "speaker": "A"
+    },
+    {
+      "en": "What about you?",
+      "it": "E tu?",
+      "speaker": "B"
+    },
+    {
+      "en": "I love sushi.",
+      "it": "Io adoro il sushi.",
+      "speaker": "A"
+    },
+    {
+      "en": "Sushi? Raw fish?",
+      "it": "Il sushi? Pesce crudo?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Yes, it's delicious!",
+      "it": "Sì, è buonissimo!",
+      "speaker": "A"
+    },
+    {
+      "en": "There's a good sushi restaurant near my office.",
+      "it": "C'è un buon ristorante di sushi vicino al mio ufficio.",
+      "speaker": "A"
+    },
+    {
+      "en": "I don't like raw fish, but I like rice.",
+      "it": "Non mi piace il pesce crudo, ma mi piace il riso.",
+      "speaker": "B"
+    },
+    {
+      "en": "They have rolls with cooked shrimp and avocado too.",
+      "it": "Hanno anche rotoli con gamberi cotti e avocado.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay, that sounds good.",
+      "it": "Va bene, sembra buono.",
+      "speaker": "B"
+    },
+    {
+      "en": "Do you want to go there on Friday?",
+      "it": "Vuoi andarci venerdì?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Sure!",
+      "it": "Certo!",
+      "speaker": "B"
+    },
+    {
+      "en": "And next week, we can go to my favorite Mexican place.",
+      "it": "E la settimana prossima possiamo andare nel mio locale messicano preferito.",
+      "speaker": "B"
+    },
+    {
+      "en": "With no spicy sauce for me!",
+      "it": "Senza salsa piccante per me!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "what's your favorite food",
+      "it": "qual è il tuo cibo preferito"
+    },
+    {
+      "en": "Mexican food",
+      "it": "cibo messicano"
+    },
+    {
+      "en": "I think",
+      "it": "credo, penso"
+    },
+    {
+      "en": "spicy sauce",
+      "it": "salsa piccante"
+    },
+    {
+      "en": "spicy food",
+      "it": "cibo piccante"
+    },
+    {
+      "en": "can't eat",
+      "it": "non riesco a mangiare"
+    },
+    {
+      "en": "what about you",
+      "it": "e tu"
+    },
+    {
+      "en": "raw fish",
+      "it": "pesce crudo"
+    },
+    {
+      "en": "it's delicious",
+      "it": "è buonissimo"
+    },
+    {
+      "en": "sushi restaurant",
+      "it": "ristorante di sushi"
+    },
+    {
+      "en": "cooked shrimp",
+      "it": "gamberi cotti"
+    },
+    {
+      "en": "that sounds good",
+      "it": "sembra buono, mi piace l'idea"
+    },
+    {
+      "en": "go there",
+      "it": "andarci"
+    },
+    {
+      "en": "on Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "next week",
+      "it": "la settimana prossima"
+    },
+    {
+      "en": "favorite Mexican place",
+      "it": "locale messicano preferito"
+    },
+    {
+      "en": "no spicy sauce",
+      "it": "niente salsa piccante"
+    },
+    {
+      "en": "Mia",
+      "it": "Mia (nome)"
+    },
+    {
+      "en": "Sam",
+      "it": "Sam (nome)"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "Mexican",
+      "it": "messicano"
+    },
+    {
+      "en": "think",
+      "it": "penso, credo"
+    },
+    {
+      "en": "love",
+      "it": "adoro"
+    },
+    {
+      "en": "tacos",
+      "it": "tacos (piatto messicano)"
+    },
+    {
+      "en": "beans",
+      "it": "fagioli"
+    },
+    {
+      "en": "spicy",
+      "it": "piccante"
+    },
+    {
+      "en": "sauce",
+      "it": "salsa"
+    },
+    {
+      "en": "eat",
+      "it": "mangiare"
+    },
+    {
+      "en": "sushi",
+      "it": "sushi"
+    },
+    {
+      "en": "raw",
+      "it": "crudo"
+    },
+    {
+      "en": "fish",
+      "it": "pesce"
+    },
+    {
+      "en": "delicious",
+      "it": "buonissimo, delizioso"
+    },
+    {
+      "en": "restaurant",
+      "it": "ristorante"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "rice",
+      "it": "riso"
+    },
+    {
+      "en": "rolls",
+      "it": "rotoli, involtini"
+    },
+    {
+      "en": "cooked",
+      "it": "cotto"
+    },
+    {
+      "en": "shrimp",
+      "it": "gamberi"
+    },
+    {
+      "en": "avocado",
+      "it": "avocado"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra (a sentirlo)"
+    },
+    {
+      "en": "want",
+      "it": "vuoi, volere"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "place",
+      "it": "posto, luogo"
+    }
+  ]
+}

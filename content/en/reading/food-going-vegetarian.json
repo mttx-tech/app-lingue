@@ -1,0 +1,910 @@
+{
+  "id": "en.reading.food-going-vegetarian",
+  "level": "B1",
+  "topic": "food",
+  "title": "Going Vegetarian",
+  "titleIt": "Diventare vegetariana",
+  "speakers": {
+    "A": "Zoe",
+    "B": "Marcus"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "You haven't touched your burger. Is something wrong with it?",
+      "it": "Non hai toccato il tuo hamburger. Ha qualcosa che non va?",
+      "speaker": "B"
+    },
+    {
+      "en": "Actually, it's a veggie burger.",
+      "it": "In realtà è un hamburger vegetariano.",
+      "speaker": "A"
+    },
+    {
+      "en": "I stopped eating meat about two months ago.",
+      "it": "Ho smesso di mangiare carne circa due mesi fa.",
+      "speaker": "A"
+    },
+    {
+      "en": "Really? I had no idea!",
+      "it": "Davvero? Non ne avevo idea!",
+      "speaker": "B"
+    },
+    {
+      "en": "Why did you decide to do that?",
+      "it": "Perché hai deciso di farlo?",
+      "speaker": "B"
+    },
+    {
+      "en": "Partly for health reasons, and partly for the environment.",
+      "it": "In parte per motivi di salute e in parte per l'ambiente.",
+      "speaker": "A"
+    },
+    {
+      "en": "I watched a documentary about how much water and land are used to produce beef.",
+      "it": "Ho visto un documentario su quanta acqua e quanto terreno si usano per produrre la carne di manzo.",
+      "speaker": "A"
+    },
+    {
+      "en": "After that, I couldn't look at a steak the same way.",
+      "it": "Dopo quello non riuscivo più a guardare una bistecca allo stesso modo.",
+      "speaker": "A"
+    },
+    {
+      "en": "I get it, but isn't it hard?",
+      "it": "Ti capisco, ma non è difficile?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "I don't think I could live without bacon.",
+      "it": "Non credo che potrei vivere senza bacon.",
+      "speaker": "B"
+    },
+    {
+      "en": "The first few weeks were tough, I have to admit.",
+      "it": "Le prime settimane sono state dure, lo ammetto.",
+      "speaker": "A"
+    },
+    {
+      "en": "I really missed chicken.",
+      "it": "Mi mancava davvero il pollo.",
+      "speaker": "A"
+    },
+    {
+      "en": "But now I've found lots of recipes that I love, with beans, lentils, and tofu.",
+      "it": "Ma ora ho trovato tante ricette che adoro, con fagioli, lenticchie e tofu.",
+      "speaker": "A"
+    },
+    {
+      "en": "What about protein? Don't you need meat for that?",
+      "it": "E le proteine? Non ti serve la carne per quelle?",
+      "speaker": "B"
+    },
+    {
+      "en": "Not really. You can get protein from eggs, cheese, nuts, and beans.",
+      "it": "Non proprio. Le proteine si possono prendere da uova, formaggio, frutta secca e fagioli.",
+      "speaker": "A"
+    },
+    {
+      "en": "My doctor checked my blood tests last week, and everything was fine.",
+      "it": "Il mio medico ha controllato le mie analisi del sangue la settimana scorsa ed era tutto a posto.",
+      "speaker": "A"
+    },
+    {
+      "en": "Have you noticed any difference?",
+      "it": "Hai notato qualche differenza?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Yes, actually. I have more energy, and I've lost a little weight.",
+      "it": "Sì, in effetti. Ho più energia e sono un po' dimagrita.",
+      "speaker": "A"
+    },
+    {
+      "en": "I also spend less on groceries, because meat is expensive.",
+      "it": "Spendo anche meno per la spesa, perché la carne è cara.",
+      "speaker": "A"
+    },
+    {
+      "en": "Maybe I should try eating less meat too.",
+      "it": "Forse dovrei provare anche io a mangiare meno carne.",
+      "speaker": "B"
+    },
+    {
+      "en": "Not giving it up completely, just cutting down.",
+      "it": "Non smettere del tutto, solo ridurla.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's a great place to start.",
+      "it": "È un ottimo punto da cui partire.",
+      "speaker": "A"
+    },
+    {
+      "en": "Why don't you come over for dinner on Friday? I'll make my famous lentil soup.",
+      "it": "Perché non vieni a cena da me venerdì? Preparo la mia famosa zuppa di lenticchie.",
+      "speaker": "A"
+    },
+    {
+      "en": "Deal! But if I'm still hungry, I'm stopping for a burger on the way home.",
+      "it": "Affare fatto! Ma se ho ancora fame, mi fermo a prendere un hamburger tornando a casa.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "you haven't touched",
+      "it": "non hai toccato"
+    },
+    {
+      "en": "is something wrong with it",
+      "it": "ha qualcosa che non va"
+    },
+    {
+      "en": "veggie burger",
+      "it": "hamburger vegetariano"
+    },
+    {
+      "en": "I stopped eating meat",
+      "it": "ho smesso di mangiare carne"
+    },
+    {
+      "en": "about two months ago",
+      "it": "circa due mesi fa"
+    },
+    {
+      "en": "I had no idea",
+      "it": "non ne avevo idea"
+    },
+    {
+      "en": "why did you decide",
+      "it": "perché hai deciso"
+    },
+    {
+      "en": "partly for health reasons",
+      "it": "in parte per motivi di salute"
+    },
+    {
+      "en": "for the environment",
+      "it": "per l'ambiente"
+    },
+    {
+      "en": "I watched a documentary",
+      "it": "ho visto un documentario"
+    },
+    {
+      "en": "how much water",
+      "it": "quanta acqua"
+    },
+    {
+      "en": "are used to produce",
+      "it": "si usano per produrre"
+    },
+    {
+      "en": "after that",
+      "it": "dopo quello"
+    },
+    {
+      "en": "the same way",
+      "it": "allo stesso modo"
+    },
+    {
+      "en": "I get it",
+      "it": "ti capisco"
+    },
+    {
+      "en": "isn't it hard",
+      "it": "non è difficile"
+    },
+    {
+      "en": "I don't think I could",
+      "it": "non credo che potrei"
+    },
+    {
+      "en": "the first few weeks",
+      "it": "le prime settimane"
+    },
+    {
+      "en": "I have to admit",
+      "it": "lo ammetto"
+    },
+    {
+      "en": "I really missed",
+      "it": "mi mancava davvero"
+    },
+    {
+      "en": "lots of",
+      "it": "tanti, molti"
+    },
+    {
+      "en": "what about protein",
+      "it": "e le proteine"
+    },
+    {
+      "en": "not really",
+      "it": "non proprio"
+    },
+    {
+      "en": "you can get protein from",
+      "it": "si possono prendere le proteine da"
+    },
+    {
+      "en": "blood tests",
+      "it": "analisi del sangue"
+    },
+    {
+      "en": "last week",
+      "it": "la settimana scorsa"
+    },
+    {
+      "en": "everything was fine",
+      "it": "era tutto a posto"
+    },
+    {
+      "en": "have you noticed",
+      "it": "hai notato"
+    },
+    {
+      "en": "any difference",
+      "it": "qualche differenza"
+    },
+    {
+      "en": "I've lost a little weight",
+      "it": "sono un po' dimagrita"
+    },
+    {
+      "en": "spend less on groceries",
+      "it": "spendo meno per la spesa"
+    },
+    {
+      "en": "I should try",
+      "it": "dovrei provare"
+    },
+    {
+      "en": "giving it up",
+      "it": "smettere, rinunciarci"
+    },
+    {
+      "en": "cutting down",
+      "it": "ridurre"
+    },
+    {
+      "en": "a great place to start",
+      "it": "un ottimo punto da cui partire"
+    },
+    {
+      "en": "why don't you come over",
+      "it": "perché non vieni da me"
+    },
+    {
+      "en": "come over",
+      "it": "venire a trovare"
+    },
+    {
+      "en": "for dinner",
+      "it": "a cena"
+    },
+    {
+      "en": "on Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "lentil soup",
+      "it": "zuppa di lenticchie"
+    },
+    {
+      "en": "deal",
+      "it": "affare fatto"
+    },
+    {
+      "en": "on the way home",
+      "it": "tornando a casa"
+    },
+    {
+      "en": "Zoe",
+      "it": "Zoe (nome)"
+    },
+    {
+      "en": "Marcus",
+      "it": "Marcus (nome)"
+    },
+    {
+      "en": "touched",
+      "it": "toccato"
+    },
+    {
+      "en": "burger",
+      "it": "hamburger"
+    },
+    {
+      "en": "wrong",
+      "it": "che non va, sbagliato"
+    },
+    {
+      "en": "actually",
+      "it": "in realtà, in effetti"
+    },
+    {
+      "en": "veggie",
+      "it": "vegetariano"
+    },
+    {
+      "en": "stopped",
+      "it": "ho smesso"
+    },
+    {
+      "en": "eating",
+      "it": "mangiare"
+    },
+    {
+      "en": "meat",
+      "it": "carne"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "decide",
+      "it": "decidere"
+    },
+    {
+      "en": "partly",
+      "it": "in parte"
+    },
+    {
+      "en": "health",
+      "it": "salute"
+    },
+    {
+      "en": "reasons",
+      "it": "motivi"
+    },
+    {
+      "en": "environment",
+      "it": "ambiente"
+    },
+    {
+      "en": "watched",
+      "it": "ho guardato"
+    },
+    {
+      "en": "documentary",
+      "it": "documentario"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "land",
+      "it": "terreno"
+    },
+    {
+      "en": "used",
+      "it": "usato"
+    },
+    {
+      "en": "produce",
+      "it": "produrre"
+    },
+    {
+      "en": "beef",
+      "it": "carne di manzo"
+    },
+    {
+      "en": "look",
+      "it": "guardare"
+    },
+    {
+      "en": "steak",
+      "it": "bistecca"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "get",
+      "it": "capire, prendere, ottenere"
+    },
+    {
+      "en": "hard",
+      "it": "difficile"
+    },
+    {
+      "en": "think",
+      "it": "credo, penso"
+    },
+    {
+      "en": "live",
+      "it": "vivere"
+    },
+    {
+      "en": "bacon",
+      "it": "bacon, pancetta"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "tough",
+      "it": "duro"
+    },
+    {
+      "en": "admit",
+      "it": "ammettere"
+    },
+    {
+      "en": "missed",
+      "it": "mi mancava"
+    },
+    {
+      "en": "chicken",
+      "it": "pollo"
+    },
+    {
+      "en": "found",
+      "it": "trovato"
+    },
+    {
+      "en": "lots",
+      "it": "tanti"
+    },
+    {
+      "en": "recipes",
+      "it": "ricette"
+    },
+    {
+      "en": "love",
+      "it": "adoro"
+    },
+    {
+      "en": "beans",
+      "it": "fagioli"
+    },
+    {
+      "en": "lentils",
+      "it": "lenticchie"
+    },
+    {
+      "en": "tofu",
+      "it": "tofu"
+    },
+    {
+      "en": "protein",
+      "it": "proteine"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "eggs",
+      "it": "uova"
+    },
+    {
+      "en": "cheese",
+      "it": "formaggio"
+    },
+    {
+      "en": "nuts",
+      "it": "frutta secca, noci"
+    },
+    {
+      "en": "doctor",
+      "it": "medico"
+    },
+    {
+      "en": "checked",
+      "it": "controllato"
+    },
+    {
+      "en": "blood",
+      "it": "sangue"
+    },
+    {
+      "en": "tests",
+      "it": "analisi, esami"
+    },
+    {
+      "en": "fine",
+      "it": "a posto, bene"
+    },
+    {
+      "en": "noticed",
+      "it": "notato"
+    },
+    {
+      "en": "difference",
+      "it": "differenza"
+    },
+    {
+      "en": "energy",
+      "it": "energia"
+    },
+    {
+      "en": "lost",
+      "it": "perso"
+    },
+    {
+      "en": "weight",
+      "it": "peso"
+    },
+    {
+      "en": "spend",
+      "it": "spendo"
+    },
+    {
+      "en": "groceries",
+      "it": "spesa (alimentari)"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "try",
+      "it": "provare"
+    },
+    {
+      "en": "giving",
+      "it": "dare (giving up: rinunciare)"
+    },
+    {
+      "en": "completely",
+      "it": "del tutto"
+    },
+    {
+      "en": "cutting",
+      "it": "tagliare (cutting down: ridurre)"
+    },
+    {
+      "en": "place",
+      "it": "punto, posto"
+    },
+    {
+      "en": "start",
+      "it": "cominciare"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "make",
+      "it": "preparare"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "lentil",
+      "it": "lenticchia"
+    },
+    {
+      "en": "soup",
+      "it": "zuppa"
+    },
+    {
+      "en": "hungry",
+      "it": "affamato"
+    },
+    {
+      "en": "stopping",
+      "it": "fermarsi"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "haven't",
+      "it": "non ho, non hanno"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "great",
+      "it": "ottimo, fantastico"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    }
+  ]
+}

@@ -1,0 +1,751 @@
+{
+  "id": "en.reading.people-surprise-party",
+  "level": "B1",
+  "topic": "people",
+  "title": "The Surprise Party",
+  "titleIt": "La festa a sorpresa",
+  "speakers": {
+    "A": "Kate",
+    "B": "Sam"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Sam, Mom and Dad's fortieth wedding anniversary is in three weeks.",
+      "it": "Sam, tra tre settimane è il quarantesimo anniversario di matrimonio di mamma e papà.",
+      "speaker": "A"
+    },
+    {
+      "en": "We should do something special for them.",
+      "it": "Dovremmo fare qualcosa di speciale per loro.",
+      "speaker": "A"
+    },
+    {
+      "en": "I was thinking the same thing. What about a surprise party?",
+      "it": "Pensavo la stessa cosa. Che ne dici di una festa a sorpresa?",
+      "speaker": "B"
+    },
+    {
+      "en": "I love that idea! But where could we have it?",
+      "it": "Adoro l'idea! Ma dove potremmo farla?",
+      "speaker": "A"
+    },
+    {
+      "en": "Uncle Bill has a big backyard. I'm sure he'd let us use it.",
+      "it": "Lo zio Bill ha un grande giardino dietro casa. Sono sicuro che ce lo lascerebbe usare.",
+      "speaker": "B"
+    },
+    {
+      "en": "Perfect. How many people should we invite?",
+      "it": "Perfetto. Quante persone dovremmo invitare?",
+      "speaker": "A"
+    },
+    {
+      "en": "All the family, of course, and their closest friends.",
+      "it": "Tutta la famiglia, ovviamente, e i loro amici più stretti.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Maybe fifty people?",
+      "it": "Forse cinquanta persone?",
+      "speaker": "B"
+    },
+    {
+      "en": "That's a lot. How will we keep it a secret?",
+      "it": "Sono tante. Come faremo a mantenere il segreto?",
+      "speaker": "A"
+    },
+    {
+      "en": "You know Aunt Susan can never keep her mouth shut.",
+      "it": "Lo sai che zia Susan non riesce mai a tenere la bocca chiusa.",
+      "speaker": "A"
+    },
+    {
+      "en": "We'll invite her at the last minute!",
+      "it": "La inviteremo all'ultimo minuto!",
+      "speaker": "B"
+    },
+    {
+      "en": "And we'll make a group chat without Mom and Dad.",
+      "it": "E faremo una chat di gruppo senza mamma e papà.",
+      "speaker": "B"
+    },
+    {
+      "en": "How will we get them to the house without them suspecting anything?",
+      "it": "Come li porteremo alla casa senza che sospettino niente?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "I'll tell them Uncle Bill has invited us for a barbecue.",
+      "it": "Gli dirò che lo zio Bill ci ha invitati a un barbecue.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's normal, so they won't be suspicious.",
+      "it": "È una cosa normale, quindi non sospetteranno.",
+      "speaker": "B"
+    },
+    {
+      "en": "Great. I'll take care of the cake.",
+      "it": "Ottimo. Io mi occupo della torta.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'll ask the bakery to make a copy of their wedding cake from 1985.",
+      "it": "Chiederò alla pasticceria di fare una copia della loro torta nuziale del 1985.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's a brilliant idea.",
+      "it": "È un'idea geniale.",
+      "speaker": "B"
+    },
+    {
+      "en": "I could also make a slideshow with old photos from their wedding.",
+      "it": "Potrei anche fare una presentazione con le vecchie foto del loro matrimonio.",
+      "speaker": "B"
+    },
+    {
+      "en": "Mom is going to cry so much.",
+      "it": "La mamma piangerà tantissimo.",
+      "speaker": "A"
+    },
+    {
+      "en": "Probably. And Dad will pretend he isn't crying!",
+      "it": "Probabilmente. E papà farà finta di non piangere!",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "surprise party",
+      "it": "festa a sorpresa"
+    },
+    {
+      "en": "Mom and Dad's fortieth wedding anniversary",
+      "it": "il quarantesimo anniversario di matrimonio di mamma e papà"
+    },
+    {
+      "en": "wedding anniversary",
+      "it": "anniversario di matrimonio"
+    },
+    {
+      "en": "in three weeks",
+      "it": "tra tre settimane"
+    },
+    {
+      "en": "something special",
+      "it": "qualcosa di speciale"
+    },
+    {
+      "en": "the same thing",
+      "it": "la stessa cosa"
+    },
+    {
+      "en": "what about",
+      "it": "che ne dici di"
+    },
+    {
+      "en": "where could we have it",
+      "it": "dove potremmo farla"
+    },
+    {
+      "en": "Uncle Bill",
+      "it": "lo zio Bill"
+    },
+    {
+      "en": "big backyard",
+      "it": "grande giardino dietro casa"
+    },
+    {
+      "en": "I'm sure",
+      "it": "sono sicuro"
+    },
+    {
+      "en": "he'd let us use it",
+      "it": "ce lo lascerebbe usare"
+    },
+    {
+      "en": "how many people",
+      "it": "quante persone"
+    },
+    {
+      "en": "of course",
+      "it": "ovviamente"
+    },
+    {
+      "en": "their closest friends",
+      "it": "i loro amici più stretti"
+    },
+    {
+      "en": "that's a lot",
+      "it": "sono tante"
+    },
+    {
+      "en": "keep it a secret",
+      "it": "mantenere il segreto"
+    },
+    {
+      "en": "Aunt Susan",
+      "it": "zia Susan"
+    },
+    {
+      "en": "keep her mouth shut",
+      "it": "tenere la bocca chiusa"
+    },
+    {
+      "en": "at the last minute",
+      "it": "all'ultimo minuto"
+    },
+    {
+      "en": "group chat",
+      "it": "chat di gruppo"
+    },
+    {
+      "en": "get them to the house",
+      "it": "portarli alla casa"
+    },
+    {
+      "en": "without them suspecting anything",
+      "it": "senza che sospettino niente"
+    },
+    {
+      "en": "has invited us for a barbecue",
+      "it": "ci ha invitati a un barbecue"
+    },
+    {
+      "en": "they won't be suspicious",
+      "it": "non sospetteranno"
+    },
+    {
+      "en": "I'll take care of",
+      "it": "mi occupo di"
+    },
+    {
+      "en": "wedding cake",
+      "it": "torta nuziale"
+    },
+    {
+      "en": "from 1985",
+      "it": "del 1985"
+    },
+    {
+      "en": "a brilliant idea",
+      "it": "un'idea geniale"
+    },
+    {
+      "en": "make a slideshow",
+      "it": "fare una presentazione (di foto)"
+    },
+    {
+      "en": "old photos",
+      "it": "vecchie foto"
+    },
+    {
+      "en": "is going to cry so much",
+      "it": "piangerà tantissimo"
+    },
+    {
+      "en": "will pretend he isn't crying",
+      "it": "farà finta di non piangere"
+    },
+    {
+      "en": "Kate",
+      "it": "Kate (nome)"
+    },
+    {
+      "en": "Sam",
+      "it": "Sam (nome)"
+    },
+    {
+      "en": "Mom",
+      "it": "mamma"
+    },
+    {
+      "en": "Dad's",
+      "it": "di papà"
+    },
+    {
+      "en": "Dad",
+      "it": "papà"
+    },
+    {
+      "en": "fortieth",
+      "it": "quarantesimo"
+    },
+    {
+      "en": "wedding",
+      "it": "matrimonio"
+    },
+    {
+      "en": "anniversary",
+      "it": "anniversario"
+    },
+    {
+      "en": "special",
+      "it": "speciale"
+    },
+    {
+      "en": "thinking",
+      "it": "pensando"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "surprise",
+      "it": "sorpresa"
+    },
+    {
+      "en": "party",
+      "it": "festa"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "uncle",
+      "it": "zio"
+    },
+    {
+      "en": "Bill",
+      "it": "Bill (nome)"
+    },
+    {
+      "en": "backyard",
+      "it": "giardino dietro casa, cortile"
+    },
+    {
+      "en": "sure",
+      "it": "sicuro"
+    },
+    {
+      "en": "he'd",
+      "it": "lui + condizionale"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "invite",
+      "it": "invitare"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: ovviamente)"
+    },
+    {
+      "en": "closest",
+      "it": "più stretto"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "fifty",
+      "it": "cinquanta"
+    },
+    {
+      "en": "keep",
+      "it": "mantenere, tenere"
+    },
+    {
+      "en": "secret",
+      "it": "segreto"
+    },
+    {
+      "en": "aunt",
+      "it": "zia"
+    },
+    {
+      "en": "Susan",
+      "it": "Susan (nome)"
+    },
+    {
+      "en": "mouth",
+      "it": "bocca"
+    },
+    {
+      "en": "shut",
+      "it": "chiuso"
+    },
+    {
+      "en": "last",
+      "it": "ultimo"
+    },
+    {
+      "en": "minute",
+      "it": "minuto"
+    },
+    {
+      "en": "group",
+      "it": "gruppo"
+    },
+    {
+      "en": "chat",
+      "it": "chat"
+    },
+    {
+      "en": "suspecting",
+      "it": "sospettare"
+    },
+    {
+      "en": "invited",
+      "it": "invitato"
+    },
+    {
+      "en": "barbecue",
+      "it": "barbecue, grigliata"
+    },
+    {
+      "en": "normal",
+      "it": "normale"
+    },
+    {
+      "en": "suspicious",
+      "it": "sospettoso"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "care",
+      "it": "cura (take care of: occuparsi di)"
+    },
+    {
+      "en": "cake",
+      "it": "torta"
+    },
+    {
+      "en": "bakery",
+      "it": "pasticceria, panetteria"
+    },
+    {
+      "en": "copy",
+      "it": "copia"
+    },
+    {
+      "en": "1985",
+      "it": "1985"
+    },
+    {
+      "en": "brilliant",
+      "it": "geniale"
+    },
+    {
+      "en": "slideshow",
+      "it": "presentazione di foto"
+    },
+    {
+      "en": "photos",
+      "it": "foto"
+    },
+    {
+      "en": "cry",
+      "it": "piangere"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "pretend",
+      "it": "fare finta"
+    },
+    {
+      "en": "crying",
+      "it": "piangendo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "won't",
+      "it": "non (al futuro)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "we'll",
+      "it": "noi + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    },
+    {
+      "en": "tell",
+      "it": "dire, raccontare"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    }
+  ]
+}

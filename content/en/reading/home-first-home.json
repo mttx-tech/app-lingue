@@ -1,0 +1,954 @@
+{
+  "id": "en.reading.home-first-home",
+  "level": "B2",
+  "topic": "home",
+  "title": "Buying Our First Home",
+  "titleIt": "Comprare la nostra prima casa",
+  "speakers": {
+    "A": "Anna",
+    "B": "David"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "David, the bank called. We've been approved for the mortgage!",
+      "it": "David, ha chiamato la banca. Ci hanno approvato il mutuo!",
+      "speaker": "A"
+    },
+    {
+      "en": "Really? That's fantastic! How much can we borrow?",
+      "it": "Davvero? È fantastico! Quanto possiamo farci prestare?",
+      "speaker": "B"
+    },
+    {
+      "en": "Up to three hundred and fifty thousand, at a fixed rate for thirty years.",
+      "it": "Fino a trecentocinquantamila, a tasso fisso per trent'anni.",
+      "speaker": "A"
+    },
+    {
+      "en": "Thirty years... We'll be sixty-five by the time we've paid it off.",
+      "it": "Trent'anni... Avremo sessantacinque anni quando l'avremo estinto.",
+      "speaker": "B"
+    },
+    {
+      "en": "Don't think about that now! Let's focus on finding the right place.",
+      "it": "Non pensarci adesso! Concentriamoci sul trovare la casa giusta.",
+      "speaker": "A"
+    },
+    {
+      "en": "I've made a list of the things we absolutely need.",
+      "it": "Ho fatto una lista delle cose di cui abbiamo assolutamente bisogno.",
+      "speaker": "A"
+    },
+    {
+      "en": "Go ahead. I'm listening.",
+      "it": "Vai. Ti ascolto.",
+      "speaker": "B"
+    },
+    {
+      "en": "At least three bedrooms, because we're planning to have kids.",
+      "it": "Almeno tre camere da letto, perché pensiamo di avere figli.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "A garden, if possible, and it should be close to a good school.",
+      "it": "Un giardino, se possibile, e dovrebbe essere vicino a una buona scuola.",
+      "speaker": "A"
+    },
+    {
+      "en": "And for me, it can't be more than forty minutes from the office.",
+      "it": "E per me non può essere a più di quaranta minuti dall'ufficio.",
+      "speaker": "B"
+    },
+    {
+      "en": "I don't want to spend my whole life in traffic.",
+      "it": "Non voglio passare tutta la vita nel traffico.",
+      "speaker": "B"
+    },
+    {
+      "en": "That might be difficult with our budget.",
+      "it": "Potrebbe essere difficile con il nostro budget.",
+      "speaker": "A"
+    },
+    {
+      "en": "Houses close to the city with gardens are way more expensive.",
+      "it": "Le case vicino alla città con giardino sono molto più care.",
+      "speaker": "A"
+    },
+    {
+      "en": "Then maybe we should consider a house that needs some work.",
+      "it": "Allora forse dovremmo prendere in considerazione una casa che ha bisogno di qualche lavoro.",
+      "speaker": "B"
+    },
+    {
+      "en": "You mean a fixer-upper? I'm not sure.",
+      "it": "Intendi una casa da ristrutturare? Non sono sicura.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "My sister bought one, and the repairs cost twice what they expected.",
+      "it": "Mia sorella ne ha comprata una e le riparazioni sono costate il doppio del previsto.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's true, but we'd have more space for less money.",
+      "it": "È vero, ma avremmo più spazio per meno soldi.",
+      "speaker": "B"
+    },
+    {
+      "en": "And we could do the painting and simple jobs ourselves.",
+      "it": "E potremmo fare noi la tinteggiatura e i lavori semplici.",
+      "speaker": "B"
+    },
+    {
+      "en": "Okay, but only if we get a professional inspection first.",
+      "it": "Va bene, ma solo se prima facciamo fare un'ispezione da un professionista.",
+      "speaker": "A"
+    },
+    {
+      "en": "I don't want any surprises with the roof or the foundations.",
+      "it": "Non voglio sorprese con il tetto o le fondamenta.",
+      "speaker": "A"
+    },
+    {
+      "en": "Agreed. I'll contact a real estate agent tomorrow.",
+      "it": "D'accordo. Domani contatto un agente immobiliare.",
+      "speaker": "B"
+    },
+    {
+      "en": "I can't believe it. A year from now, we might be living in our own house.",
+      "it": "Non ci posso credere. Tra un anno potremmo vivere in una casa tutta nostra.",
+      "speaker": "A"
+    },
+    {
+      "en": "With a mortgage, a garden to look after, and a roof that leaks!",
+      "it": "Con un mutuo, un giardino da curare e un tetto che perde!",
+      "speaker": "B"
+    },
+    {
+      "en": "Stop it! It's going to be wonderful.",
+      "it": "Smettila! Sarà meraviglioso.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the bank called",
+      "it": "ha chiamato la banca"
+    },
+    {
+      "en": "we've been approved for the mortgage",
+      "it": "ci hanno approvato il mutuo"
+    },
+    {
+      "en": "how much can we borrow",
+      "it": "quanto possiamo farci prestare"
+    },
+    {
+      "en": "up to",
+      "it": "fino a"
+    },
+    {
+      "en": "three hundred and fifty thousand",
+      "it": "trecentocinquantamila"
+    },
+    {
+      "en": "at a fixed rate",
+      "it": "a tasso fisso"
+    },
+    {
+      "en": "for thirty years",
+      "it": "per trent'anni"
+    },
+    {
+      "en": "we'll be sixty-five",
+      "it": "avremo sessantacinque anni"
+    },
+    {
+      "en": "by the time we've paid it off",
+      "it": "quando l'avremo estinto"
+    },
+    {
+      "en": "don't think about that now",
+      "it": "non pensarci adesso"
+    },
+    {
+      "en": "let's focus on",
+      "it": "concentriamoci su"
+    },
+    {
+      "en": "finding the right place",
+      "it": "trovare la casa giusta"
+    },
+    {
+      "en": "I've made a list of",
+      "it": "ho fatto una lista di"
+    },
+    {
+      "en": "we absolutely need",
+      "it": "di cui abbiamo assolutamente bisogno"
+    },
+    {
+      "en": "go ahead",
+      "it": "vai"
+    },
+    {
+      "en": "at least three bedrooms",
+      "it": "almeno tre camere da letto"
+    },
+    {
+      "en": "we're planning to have kids",
+      "it": "pensiamo di avere figli"
+    },
+    {
+      "en": "if possible",
+      "it": "se possibile"
+    },
+    {
+      "en": "close to a good school",
+      "it": "vicino a una buona scuola"
+    },
+    {
+      "en": "more than forty minutes from the office",
+      "it": "a più di quaranta minuti dall'ufficio"
+    },
+    {
+      "en": "spend my whole life in traffic",
+      "it": "passare tutta la vita nel traffico"
+    },
+    {
+      "en": "way more expensive",
+      "it": "molto più care"
+    },
+    {
+      "en": "needs some work",
+      "it": "ha bisogno di qualche lavoro"
+    },
+    {
+      "en": "you mean",
+      "it": "intendi"
+    },
+    {
+      "en": "fixer-upper",
+      "it": "casa da ristrutturare"
+    },
+    {
+      "en": "cost twice what they expected",
+      "it": "sono costate il doppio del previsto"
+    },
+    {
+      "en": "that's true",
+      "it": "è vero"
+    },
+    {
+      "en": "for less money",
+      "it": "per meno soldi"
+    },
+    {
+      "en": "simple jobs",
+      "it": "lavori semplici"
+    },
+    {
+      "en": "a professional inspection",
+      "it": "un'ispezione da un professionista"
+    },
+    {
+      "en": "any surprises",
+      "it": "sorprese"
+    },
+    {
+      "en": "the roof or the foundations",
+      "it": "il tetto o le fondamenta"
+    },
+    {
+      "en": "agreed",
+      "it": "d'accordo"
+    },
+    {
+      "en": "real estate agent",
+      "it": "agente immobiliare"
+    },
+    {
+      "en": "I can't believe it",
+      "it": "non ci posso credere"
+    },
+    {
+      "en": "a year from now",
+      "it": "tra un anno"
+    },
+    {
+      "en": "we might be living",
+      "it": "potremmo vivere"
+    },
+    {
+      "en": "our own house",
+      "it": "una casa tutta nostra"
+    },
+    {
+      "en": "to look after",
+      "it": "da curare"
+    },
+    {
+      "en": "a roof that leaks",
+      "it": "un tetto che perde"
+    },
+    {
+      "en": "stop it",
+      "it": "smettila"
+    },
+    {
+      "en": "it's going to be wonderful",
+      "it": "sarà meraviglioso"
+    },
+    {
+      "en": "Anna",
+      "it": "Anna (nome)"
+    },
+    {
+      "en": "David",
+      "it": "David (nome)"
+    },
+    {
+      "en": "bank",
+      "it": "banca"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "approved",
+      "it": "approvato"
+    },
+    {
+      "en": "mortgage",
+      "it": "mutuo"
+    },
+    {
+      "en": "fantastic",
+      "it": "fantastico"
+    },
+    {
+      "en": "borrow",
+      "it": "prendere in prestito"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "fifty",
+      "it": "cinquanta"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "fixed",
+      "it": "fisso"
+    },
+    {
+      "en": "rate",
+      "it": "tasso"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "sixty-five",
+      "it": "sessantacinque"
+    },
+    {
+      "en": "paid",
+      "it": "pagato (paid off: estinto)"
+    },
+    {
+      "en": "think",
+      "it": "pensare"
+    },
+    {
+      "en": "focus",
+      "it": "concentrarsi"
+    },
+    {
+      "en": "finding",
+      "it": "trovare"
+    },
+    {
+      "en": "right",
+      "it": "giusto"
+    },
+    {
+      "en": "place",
+      "it": "casa, posto"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "list",
+      "it": "lista"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "absolutely",
+      "it": "assolutamente"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "listening",
+      "it": "ascoltando"
+    },
+    {
+      "en": "least",
+      "it": "minimo (at least: almeno)"
+    },
+    {
+      "en": "bedrooms",
+      "it": "camere da letto"
+    },
+    {
+      "en": "planning",
+      "it": "pensando, progettando"
+    },
+    {
+      "en": "kids",
+      "it": "figli"
+    },
+    {
+      "en": "garden",
+      "it": "giardino"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "close",
+      "it": "vicino"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "spend",
+      "it": "passare"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "traffic",
+      "it": "traffico"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "budget",
+      "it": "budget"
+    },
+    {
+      "en": "houses",
+      "it": "case"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "gardens",
+      "it": "giardini"
+    },
+    {
+      "en": "way",
+      "it": "molto (way more: molto più)"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "consider",
+      "it": "considerare"
+    },
+    {
+      "en": "needs",
+      "it": "ha bisogno di"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "mean",
+      "it": "intendi"
+    },
+    {
+      "en": "sure",
+      "it": "sicuro"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "bought",
+      "it": "comprato"
+    },
+    {
+      "en": "repairs",
+      "it": "riparazioni"
+    },
+    {
+      "en": "cost",
+      "it": "costato"
+    },
+    {
+      "en": "twice",
+      "it": "il doppio"
+    },
+    {
+      "en": "expected",
+      "it": "previsto"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "we'd",
+      "it": "noi + condizionale"
+    },
+    {
+      "en": "space",
+      "it": "spazio"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "painting",
+      "it": "tinteggiatura"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "jobs",
+      "it": "lavori"
+    },
+    {
+      "en": "ourselves",
+      "it": "noi stessi"
+    },
+    {
+      "en": "get",
+      "it": "fare fare, ottenere"
+    },
+    {
+      "en": "professional",
+      "it": "professionale"
+    },
+    {
+      "en": "inspection",
+      "it": "ispezione"
+    },
+    {
+      "en": "surprises",
+      "it": "sorprese"
+    },
+    {
+      "en": "roof",
+      "it": "tetto"
+    },
+    {
+      "en": "foundations",
+      "it": "fondamenta"
+    },
+    {
+      "en": "contact",
+      "it": "contattare"
+    },
+    {
+      "en": "real",
+      "it": "vero (real estate: immobiliare)"
+    },
+    {
+      "en": "estate",
+      "it": "proprietà"
+    },
+    {
+      "en": "agent",
+      "it": "agente"
+    },
+    {
+      "en": "tomorrow",
+      "it": "domani"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "living",
+      "it": "vivendo"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "look",
+      "it": "occuparsi (con after)"
+    },
+    {
+      "en": "leaks",
+      "it": "perde"
+    },
+    {
+      "en": "stop",
+      "it": "smettere"
+    },
+    {
+      "en": "wonderful",
+      "it": "meraviglioso"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "we've",
+      "it": "noi abbiamo"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "we'll",
+      "it": "noi + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "ahead",
+      "it": "avanti"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    }
+  ]
+}

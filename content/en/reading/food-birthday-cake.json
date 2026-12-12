@@ -1,0 +1,574 @@
+{
+  "id": "en.reading.food-birthday-cake",
+  "level": "A2",
+  "topic": "food",
+  "title": "The Birthday Cake",
+  "titleIt": "La torta di compleanno",
+  "sentences": [
+    {
+      "en": "Last Saturday was my sister Emily's birthday.",
+      "it": "Sabato scorso era il compleanno di mia sorella Emily."
+    },
+    {
+      "en": "She turned sixteen, and I decided to make her a chocolate cake.",
+      "it": "Compiva sedici anni e io decisi di prepararle una torta al cioccolato."
+    },
+    {
+      "en": "I found a recipe online and bought all the ingredients on Friday.",
+      "it": "Trovai una ricetta su internet e comprai tutti gli ingredienti venerdì."
+    },
+    {
+      "en": "On Saturday morning, I got up early and started to bake.",
+      "it": "Sabato mattina mi alzai presto e cominciai a cucinare.",
+      "p": true
+    },
+    {
+      "en": "I mixed the flour, the sugar, the eggs, and the melted chocolate in a big bowl.",
+      "it": "Mescolai la farina, lo zucchero, le uova e il cioccolato fuso in una ciotola grande."
+    },
+    {
+      "en": "Then I put the cake in the oven for forty minutes.",
+      "it": "Poi misi la torta in forno per quaranta minuti."
+    },
+    {
+      "en": "While I was waiting, I washed the dishes and cleaned the kitchen.",
+      "it": "Mentre aspettavo, lavai i piatti e pulii la cucina."
+    },
+    {
+      "en": "Unfortunately, I forgot to set a timer.",
+      "it": "Purtroppo dimenticai di impostare un timer.",
+      "p": true
+    },
+    {
+      "en": "When I opened the oven, the top of the cake was almost black.",
+      "it": "Quando aprii il forno, la parte di sopra della torta era quasi nera."
+    },
+    {
+      "en": "I didn't know what to do, so I called my mom.",
+      "it": "Non sapevo cosa fare, quindi chiamai mia mamma."
+    },
+    {
+      "en": "She told me to cut off the top and cover the cake with cream and strawberries.",
+      "it": "Mi disse di tagliare via la parte di sopra e di coprire la torta con panna e fragole."
+    },
+    {
+      "en": "In the evening, Emily blew out the candles and tried the first piece.",
+      "it": "La sera Emily spense le candeline e assaggiò la prima fetta.",
+      "p": true
+    },
+    {
+      "en": "\"This is the best cake I've ever had!\" she said.",
+      "it": "«È la torta più buona che abbia mai mangiato!» disse."
+    },
+    {
+      "en": "I smiled and never told her the truth.",
+      "it": "Sorrisi e non le dissi mai la verità."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "last Saturday",
+      "it": "sabato scorso"
+    },
+    {
+      "en": "my sister Emily's birthday",
+      "it": "il compleanno di mia sorella Emily"
+    },
+    {
+      "en": "turned sixteen",
+      "it": "compiva sedici anni"
+    },
+    {
+      "en": "make her a chocolate cake",
+      "it": "prepararle una torta al cioccolato"
+    },
+    {
+      "en": "chocolate cake",
+      "it": "torta al cioccolato"
+    },
+    {
+      "en": "found a recipe online",
+      "it": "trovai una ricetta su internet"
+    },
+    {
+      "en": "on Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "Saturday morning",
+      "it": "sabato mattina"
+    },
+    {
+      "en": "got up early",
+      "it": "mi alzai presto"
+    },
+    {
+      "en": "got up",
+      "it": "mi alzai"
+    },
+    {
+      "en": "started to bake",
+      "it": "cominciai a cucinare (al forno)"
+    },
+    {
+      "en": "melted chocolate",
+      "it": "cioccolato fuso"
+    },
+    {
+      "en": "put the cake in the oven",
+      "it": "misi la torta in forno"
+    },
+    {
+      "en": "for forty minutes",
+      "it": "per quaranta minuti"
+    },
+    {
+      "en": "was waiting",
+      "it": "aspettavo"
+    },
+    {
+      "en": "washed the dishes",
+      "it": "lavai i piatti"
+    },
+    {
+      "en": "forgot to set a timer",
+      "it": "dimenticai di impostare un timer"
+    },
+    {
+      "en": "the top of the cake",
+      "it": "la parte di sopra della torta"
+    },
+    {
+      "en": "didn't know",
+      "it": "non sapevo"
+    },
+    {
+      "en": "what to do",
+      "it": "cosa fare"
+    },
+    {
+      "en": "called my mom",
+      "it": "chiamai mia mamma"
+    },
+    {
+      "en": "told me to",
+      "it": "mi disse di"
+    },
+    {
+      "en": "cut off",
+      "it": "tagliare via"
+    },
+    {
+      "en": "in the evening",
+      "it": "la sera"
+    },
+    {
+      "en": "blew out the candles",
+      "it": "spense le candeline"
+    },
+    {
+      "en": "blew out",
+      "it": "spense (soffiando)"
+    },
+    {
+      "en": "the first piece",
+      "it": "la prima fetta"
+    },
+    {
+      "en": "I've ever had",
+      "it": "che abbia mai mangiato"
+    },
+    {
+      "en": "told her the truth",
+      "it": "le dissi la verità"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "Emily's",
+      "it": "di Emily"
+    },
+    {
+      "en": "Emily",
+      "it": "Emily (nome)"
+    },
+    {
+      "en": "birthday",
+      "it": "compleanno"
+    },
+    {
+      "en": "turned",
+      "it": "compì (anni)"
+    },
+    {
+      "en": "sixteen",
+      "it": "sedici"
+    },
+    {
+      "en": "decided",
+      "it": "decisi"
+    },
+    {
+      "en": "make",
+      "it": "preparare, fare"
+    },
+    {
+      "en": "chocolate",
+      "it": "cioccolato"
+    },
+    {
+      "en": "cake",
+      "it": "torta"
+    },
+    {
+      "en": "found",
+      "it": "trovai"
+    },
+    {
+      "en": "recipe",
+      "it": "ricetta"
+    },
+    {
+      "en": "online",
+      "it": "su internet"
+    },
+    {
+      "en": "bought",
+      "it": "comprai"
+    },
+    {
+      "en": "ingredients",
+      "it": "ingredienti"
+    },
+    {
+      "en": "got",
+      "it": "mi alzai (con up), ottenni"
+    },
+    {
+      "en": "early",
+      "it": "presto"
+    },
+    {
+      "en": "started",
+      "it": "cominciai"
+    },
+    {
+      "en": "bake",
+      "it": "cuocere al forno"
+    },
+    {
+      "en": "mixed",
+      "it": "mescolai"
+    },
+    {
+      "en": "flour",
+      "it": "farina"
+    },
+    {
+      "en": "sugar",
+      "it": "zucchero"
+    },
+    {
+      "en": "eggs",
+      "it": "uova"
+    },
+    {
+      "en": "melted",
+      "it": "fuso"
+    },
+    {
+      "en": "bowl",
+      "it": "ciotola"
+    },
+    {
+      "en": "put",
+      "it": "misi"
+    },
+    {
+      "en": "oven",
+      "it": "forno"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "waiting",
+      "it": "aspettando"
+    },
+    {
+      "en": "washed",
+      "it": "lavai"
+    },
+    {
+      "en": "dishes",
+      "it": "piatti, stoviglie"
+    },
+    {
+      "en": "cleaned",
+      "it": "pulii"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "unfortunately",
+      "it": "purtroppo"
+    },
+    {
+      "en": "forgot",
+      "it": "dimenticai"
+    },
+    {
+      "en": "set",
+      "it": "impostare"
+    },
+    {
+      "en": "timer",
+      "it": "timer, contaminuti"
+    },
+    {
+      "en": "opened",
+      "it": "aprii"
+    },
+    {
+      "en": "top",
+      "it": "parte di sopra"
+    },
+    {
+      "en": "black",
+      "it": "nero"
+    },
+    {
+      "en": "know",
+      "it": "sapere"
+    },
+    {
+      "en": "called",
+      "it": "chiamai"
+    },
+    {
+      "en": "told",
+      "it": "disse (a qualcuno)"
+    },
+    {
+      "en": "cut",
+      "it": "tagliare"
+    },
+    {
+      "en": "cover",
+      "it": "coprire"
+    },
+    {
+      "en": "cream",
+      "it": "panna"
+    },
+    {
+      "en": "strawberries",
+      "it": "fragole"
+    },
+    {
+      "en": "blew",
+      "it": "soffiò"
+    },
+    {
+      "en": "candles",
+      "it": "candeline"
+    },
+    {
+      "en": "tried",
+      "it": "assaggiò, provò"
+    },
+    {
+      "en": "piece",
+      "it": "fetta, pezzo"
+    },
+    {
+      "en": "said",
+      "it": "disse"
+    },
+    {
+      "en": "smiled",
+      "it": "sorrisi"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "best",
+      "it": "il migliore, meglio"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "mom",
+      "it": "mamma"
+    }
+  ]
+}

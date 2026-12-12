@@ -1,0 +1,594 @@
+{
+  "id": "en.reading.people-at-the-airport",
+  "level": "A2",
+  "topic": "people",
+  "title": "Waiting at the Airport",
+  "titleIt": "In attesa all'aeroporto",
+  "speakers": {
+    "A": "Hannah",
+    "B": "Dad"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hannah, I'm at the airport, but your aunt Julia isn't here yet.",
+      "it": "Hannah, sono all'aeroporto, ma tua zia Julia non è ancora arrivata.",
+      "speaker": "B"
+    },
+    {
+      "en": "Her plane landed ten minutes ago.",
+      "it": "Il suo aereo è atterrato dieci minuti fa.",
+      "speaker": "A"
+    },
+    {
+      "en": "She's probably waiting for her suitcase.",
+      "it": "Probabilmente sta aspettando la valigia.",
+      "speaker": "A"
+    },
+    {
+      "en": "The problem is, I've never met her.",
+      "it": "Il problema è che non l'ho mai vista.",
+      "speaker": "B"
+    },
+    {
+      "en": "What does she look like?",
+      "it": "Com'è fisicamente?",
+      "speaker": "B"
+    },
+    {
+      "en": "She's about forty, and she's quite short.",
+      "it": "Ha circa quarant'anni ed è piuttosto bassa.",
+      "speaker": "A"
+    },
+    {
+      "en": "She has curly brown hair and glasses.",
+      "it": "Ha i capelli castani ricci e gli occhiali.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Okay. What is she wearing?",
+      "it": "Va bene. Cosa indossa?",
+      "speaker": "B"
+    },
+    {
+      "en": "She sent me a photo this morning.",
+      "it": "Mi ha mandato una foto stamattina.",
+      "speaker": "A"
+    },
+    {
+      "en": "She's wearing a long green coat and white sneakers.",
+      "it": "Indossa un cappotto verde lungo e scarpe da ginnastica bianche.",
+      "speaker": "A"
+    },
+    {
+      "en": "Hmm, I can see a woman in a green coat, but she's very tall.",
+      "it": "Mmm, vedo una donna con un cappotto verde, ma è molto alta.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's not her. Julia is shorter than me.",
+      "it": "Non è lei. Julia è più bassa di me.",
+      "speaker": "A"
+    },
+    {
+      "en": "Oh, and she's carrying a big red suitcase.",
+      "it": "Ah, e ha una grande valigia rossa.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Wait, I think I see her.",
+      "it": "Aspetta, credo di vederla.",
+      "speaker": "B"
+    },
+    {
+      "en": "There's a woman with glasses and a red suitcase.",
+      "it": "C'è una donna con gli occhiali e una valigia rossa.",
+      "speaker": "B"
+    },
+    {
+      "en": "She's looking at her phone.",
+      "it": "Sta guardando il telefono.",
+      "speaker": "B"
+    },
+    {
+      "en": "That must be her! Call her name!",
+      "it": "Dev'essere lei! Chiamala per nome!",
+      "speaker": "A"
+    },
+    {
+      "en": "Julia? Julia! Over here!",
+      "it": "Julia? Julia! Sono qui!",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, she's waving! Okay, I've got her.",
+      "it": "Sì, mi saluta con la mano! Va bene, l'ho trovata.",
+      "speaker": "B"
+    },
+    {
+      "en": "We'll be home in forty minutes.",
+      "it": "Saremo a casa fra quaranta minuti.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "at the airport",
+      "it": "all'aeroporto"
+    },
+    {
+      "en": "your aunt Julia",
+      "it": "tua zia Julia"
+    },
+    {
+      "en": "isn't here yet",
+      "it": "non è ancora arrivata"
+    },
+    {
+      "en": "her plane landed",
+      "it": "il suo aereo è atterrato"
+    },
+    {
+      "en": "ten minutes ago",
+      "it": "dieci minuti fa"
+    },
+    {
+      "en": "waiting for her suitcase",
+      "it": "aspettando la valigia"
+    },
+    {
+      "en": "I've never met her",
+      "it": "non l'ho mai vista"
+    },
+    {
+      "en": "what does she look like",
+      "it": "com'è fisicamente"
+    },
+    {
+      "en": "she's about forty",
+      "it": "ha circa quarant'anni"
+    },
+    {
+      "en": "quite short",
+      "it": "piuttosto bassa"
+    },
+    {
+      "en": "curly brown hair",
+      "it": "capelli castani ricci"
+    },
+    {
+      "en": "what is she wearing",
+      "it": "cosa indossa"
+    },
+    {
+      "en": "sent me a photo",
+      "it": "mi ha mandato una foto"
+    },
+    {
+      "en": "this morning",
+      "it": "stamattina"
+    },
+    {
+      "en": "long green coat",
+      "it": "cappotto verde lungo"
+    },
+    {
+      "en": "white sneakers",
+      "it": "scarpe da ginnastica bianche"
+    },
+    {
+      "en": "I can see",
+      "it": "vedo"
+    },
+    {
+      "en": "that's not her",
+      "it": "non è lei"
+    },
+    {
+      "en": "shorter than me",
+      "it": "più bassa di me"
+    },
+    {
+      "en": "carrying a big red suitcase",
+      "it": "ha una grande valigia rossa"
+    },
+    {
+      "en": "I think I see her",
+      "it": "credo di vederla"
+    },
+    {
+      "en": "looking at her phone",
+      "it": "guardando il telefono"
+    },
+    {
+      "en": "that must be her",
+      "it": "dev'essere lei"
+    },
+    {
+      "en": "call her name",
+      "it": "chiamala per nome"
+    },
+    {
+      "en": "over here",
+      "it": "qui, da questa parte"
+    },
+    {
+      "en": "she's waving",
+      "it": "mi saluta con la mano"
+    },
+    {
+      "en": "I've got her",
+      "it": "l'ho trovata"
+    },
+    {
+      "en": "we'll be home",
+      "it": "saremo a casa"
+    },
+    {
+      "en": "in forty minutes",
+      "it": "fra quaranta minuti"
+    },
+    {
+      "en": "Hannah",
+      "it": "Hannah (nome)"
+    },
+    {
+      "en": "Dad",
+      "it": "papà"
+    },
+    {
+      "en": "airport",
+      "it": "aeroporto"
+    },
+    {
+      "en": "aunt",
+      "it": "zia"
+    },
+    {
+      "en": "Julia",
+      "it": "Julia (nome)"
+    },
+    {
+      "en": "plane",
+      "it": "aereo"
+    },
+    {
+      "en": "landed",
+      "it": "atterrato"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "waiting",
+      "it": "aspettando"
+    },
+    {
+      "en": "suitcase",
+      "it": "valigia"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "met",
+      "it": "conosciuto, visto"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "quite",
+      "it": "piuttosto"
+    },
+    {
+      "en": "short",
+      "it": "basso"
+    },
+    {
+      "en": "curly",
+      "it": "riccio"
+    },
+    {
+      "en": "brown",
+      "it": "castano"
+    },
+    {
+      "en": "hair",
+      "it": "capelli"
+    },
+    {
+      "en": "glasses",
+      "it": "occhiali"
+    },
+    {
+      "en": "wearing",
+      "it": "indossando"
+    },
+    {
+      "en": "sent",
+      "it": "mandato"
+    },
+    {
+      "en": "photo",
+      "it": "foto"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "green",
+      "it": "verde"
+    },
+    {
+      "en": "coat",
+      "it": "cappotto"
+    },
+    {
+      "en": "white",
+      "it": "bianco"
+    },
+    {
+      "en": "sneakers",
+      "it": "scarpe da ginnastica"
+    },
+    {
+      "en": "hmm",
+      "it": "mmm"
+    },
+    {
+      "en": "tall",
+      "it": "alto"
+    },
+    {
+      "en": "shorter",
+      "it": "più basso"
+    },
+    {
+      "en": "carrying",
+      "it": "portando"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "wait",
+      "it": "aspetta"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "must",
+      "it": "deve (deduzione)"
+    },
+    {
+      "en": "call",
+      "it": "chiama"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "waving",
+      "it": "salutando con la mano"
+    },
+    {
+      "en": "got",
+      "it": "preso (I've got her: l'ho trovata)"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "we'll",
+      "it": "noi + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "think",
+      "it": "pensare, credere"
+    },
+    {
+      "en": "look",
+      "it": "guardare, sembrare"
+    },
+    {
+      "en": "looking",
+      "it": "guardando, cercando (looking for)"
+    }
+  ]
+}

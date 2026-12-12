@@ -1,0 +1,434 @@
+{
+  "id": "en.reading.home-our-kitchen",
+  "level": "A1",
+  "topic": "home",
+  "title": "The Heart of the House",
+  "titleIt": "Il cuore della casa",
+  "sentences": [
+    {
+      "en": "In our house, the kitchen is the most important room.",
+      "it": "Nella nostra casa la cucina è la stanza più importante."
+    },
+    {
+      "en": "It is big and sunny, with yellow walls and a red door.",
+      "it": "È grande e soleggiata, con le pareti gialle e una porta rossa."
+    },
+    {
+      "en": "In the middle, there is a long wooden table with eight chairs.",
+      "it": "In mezzo c'è un lungo tavolo di legno con otto sedie."
+    },
+    {
+      "en": "We eat all our meals there.",
+      "it": "Lì consumiamo tutti i pasti.",
+      "p": true
+    },
+    {
+      "en": "In the morning, my parents drink coffee and read the news at the table.",
+      "it": "La mattina i miei genitori bevono il caffè e leggono le notizie a tavola."
+    },
+    {
+      "en": "After school, my sister and I do our homework there.",
+      "it": "Dopo la scuola io e mia sorella facciamo i compiti lì."
+    },
+    {
+      "en": "In the evening, my dad cooks, and we all talk about our day.",
+      "it": "La sera mio papà cucina e tutti parliamo della nostra giornata."
+    },
+    {
+      "en": "There is a big window over the sink.",
+      "it": "C'è una grande finestra sopra il lavandino.",
+      "p": true
+    },
+    {
+      "en": "From there, you can see the garden and the birds.",
+      "it": "Da lì si vedono il giardino e gli uccellini."
+    },
+    {
+      "en": "Our cat sleeps on the chair near the window all day.",
+      "it": "Il nostro gatto dorme tutto il giorno sulla sedia vicino alla finestra."
+    },
+    {
+      "en": "Our kitchen isn't new or modern, but it is always warm and full of people.",
+      "it": "La nostra cucina non è nuova né moderna, ma è sempre calda e piena di gente.",
+      "p": true
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the most important room",
+      "it": "la stanza più importante"
+    },
+    {
+      "en": "big and sunny",
+      "it": "grande e soleggiata"
+    },
+    {
+      "en": "yellow walls",
+      "it": "pareti gialle"
+    },
+    {
+      "en": "red door",
+      "it": "porta rossa"
+    },
+    {
+      "en": "in the middle",
+      "it": "in mezzo"
+    },
+    {
+      "en": "long wooden table",
+      "it": "lungo tavolo di legno"
+    },
+    {
+      "en": "eight chairs",
+      "it": "otto sedie"
+    },
+    {
+      "en": "eat all our meals",
+      "it": "consumiamo tutti i pasti"
+    },
+    {
+      "en": "in the morning",
+      "it": "la mattina"
+    },
+    {
+      "en": "read the news",
+      "it": "leggono le notizie"
+    },
+    {
+      "en": "at the table",
+      "it": "a tavola"
+    },
+    {
+      "en": "after school",
+      "it": "dopo la scuola"
+    },
+    {
+      "en": "do our homework",
+      "it": "facciamo i compiti"
+    },
+    {
+      "en": "in the evening",
+      "it": "la sera"
+    },
+    {
+      "en": "talk about our day",
+      "it": "parliamo della nostra giornata"
+    },
+    {
+      "en": "over the sink",
+      "it": "sopra il lavandino"
+    },
+    {
+      "en": "you can see",
+      "it": "si vedono"
+    },
+    {
+      "en": "all day",
+      "it": "tutto il giorno"
+    },
+    {
+      "en": "new or modern",
+      "it": "nuova né moderna"
+    },
+    {
+      "en": "full of people",
+      "it": "piena di gente"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "sunny",
+      "it": "soleggiato"
+    },
+    {
+      "en": "yellow",
+      "it": "giallo"
+    },
+    {
+      "en": "walls",
+      "it": "pareti"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "middle",
+      "it": "mezzo"
+    },
+    {
+      "en": "wooden",
+      "it": "di legno"
+    },
+    {
+      "en": "table",
+      "it": "tavolo"
+    },
+    {
+      "en": "chairs",
+      "it": "sedie"
+    },
+    {
+      "en": "eat",
+      "it": "mangiamo"
+    },
+    {
+      "en": "meals",
+      "it": "pasti"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "drink",
+      "it": "bevono"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "read",
+      "it": "leggono"
+    },
+    {
+      "en": "news",
+      "it": "notizie"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "homework",
+      "it": "compiti"
+    },
+    {
+      "en": "dad",
+      "it": "papà"
+    },
+    {
+      "en": "cooks",
+      "it": "cucina"
+    },
+    {
+      "en": "talk",
+      "it": "parliamo"
+    },
+    {
+      "en": "window",
+      "it": "finestra"
+    },
+    {
+      "en": "sink",
+      "it": "lavandino"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "garden",
+      "it": "giardino"
+    },
+    {
+      "en": "birds",
+      "it": "uccelli"
+    },
+    {
+      "en": "cat",
+      "it": "gatto"
+    },
+    {
+      "en": "sleeps",
+      "it": "dorme"
+    },
+    {
+      "en": "chair",
+      "it": "sedia"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "warm",
+      "it": "caldo"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    }
+  ]
+}

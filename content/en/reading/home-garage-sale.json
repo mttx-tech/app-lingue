@@ -1,0 +1,755 @@
+{
+  "id": "en.reading.home-garage-sale",
+  "level": "B1",
+  "topic": "home",
+  "title": "The Garage Sale",
+  "titleIt": "Il mercatino in garage",
+  "sentences": [
+    {
+      "en": "Garage sales are an American tradition.",
+      "it": "I mercatini in garage sono una tradizione americana."
+    },
+    {
+      "en": "On spring and summer weekends, families put their old things on tables in front of their houses and sell them to neighbors and strangers.",
+      "it": "Nei fine settimana di primavera e d'estate le famiglie mettono le loro cose vecchie su dei tavoli davanti a casa e le vendono a vicini e sconosciuti."
+    },
+    {
+      "en": "Last Saturday, we had our first one.",
+      "it": "Sabato scorso abbiamo fatto il nostro primo."
+    },
+    {
+      "en": "We had been planning it for weeks.",
+      "it": "Lo stavamo organizzando da settimane.",
+      "p": true
+    },
+    {
+      "en": "Our basement was so full of things we didn't use that we couldn't walk through it anymore.",
+      "it": "La nostra cantina era così piena di cose che non usavamo che non riuscivamo più ad attraversarla."
+    },
+    {
+      "en": "There were old toys that our kids had outgrown, a bicycle nobody rode, and three coffee makers that someone had given us as presents.",
+      "it": "C'erano vecchi giocattoli ormai troppo piccoli per i nostri figli, una bicicletta che nessuno usava e tre macchine del caffè che qualcuno ci aveva regalato."
+    },
+    {
+      "en": "We put signs on the street corners and posted an ad online.",
+      "it": "Abbiamo messo dei cartelli agli angoli delle strade e pubblicato un annuncio online.",
+      "p": true
+    },
+    {
+      "en": "The sale was supposed to start at eight, but the first customers arrived at seven.",
+      "it": "Il mercatino doveva cominciare alle otto, ma i primi clienti sono arrivati alle sette."
+    },
+    {
+      "en": "Some of them were professional buyers who were looking for antiques to sell in their shops.",
+      "it": "Alcuni erano compratori professionisti che cercavano oggetti d'antiquariato da rivendere nei loro negozi."
+    },
+    {
+      "en": "Everything was cheap: most things cost between one and ten dollars.",
+      "it": "Era tutto economico: quasi tutto costava tra uno e dieci dollari.",
+      "p": true
+    },
+    {
+      "en": "People loved to negotiate, even over a fifty-cent book.",
+      "it": "La gente adorava contrattare, perfino per un libro da cinquanta centesimi."
+    },
+    {
+      "en": "Our son sold lemonade, and he made more money than we did!",
+      "it": "Nostro figlio vendeva limonata e ha guadagnato più di noi!"
+    },
+    {
+      "en": "By three o'clock, most of our things were gone, and we had earned almost four hundred dollars.",
+      "it": "Alle tre quasi tutte le nostre cose erano sparite e avevamo guadagnato quasi quattrocento dollari.",
+      "p": true
+    },
+    {
+      "en": "The best part was seeing our basement empty again.",
+      "it": "La parte migliore è stata vedere di nuovo la cantina vuota."
+    },
+    {
+      "en": "My husband promised that we wouldn't fill it up again.",
+      "it": "Mio marito ha promesso che non l'avremmo più riempita."
+    },
+    {
+      "en": "I'll believe it when I see it!",
+      "it": "Ci crederò quando lo vedrò!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "garage sales",
+      "it": "mercatini in garage"
+    },
+    {
+      "en": "an American tradition",
+      "it": "una tradizione americana"
+    },
+    {
+      "en": "on spring and summer weekends",
+      "it": "nei fine settimana di primavera e d'estate"
+    },
+    {
+      "en": "their old things",
+      "it": "le loro cose vecchie"
+    },
+    {
+      "en": "in front of their houses",
+      "it": "davanti a casa"
+    },
+    {
+      "en": "neighbors and strangers",
+      "it": "vicini e sconosciuti"
+    },
+    {
+      "en": "last Saturday",
+      "it": "sabato scorso"
+    },
+    {
+      "en": "our first one",
+      "it": "il nostro primo"
+    },
+    {
+      "en": "we had been planning it for weeks",
+      "it": "lo stavamo organizzando da settimane"
+    },
+    {
+      "en": "so full of things",
+      "it": "così piena di cose"
+    },
+    {
+      "en": "we couldn't walk through it anymore",
+      "it": "non riuscivamo più ad attraversarla"
+    },
+    {
+      "en": "our kids had outgrown",
+      "it": "ormai troppo piccoli per i nostri figli"
+    },
+    {
+      "en": "a bicycle nobody rode",
+      "it": "una bicicletta che nessuno usava"
+    },
+    {
+      "en": "coffee makers",
+      "it": "macchine del caffè"
+    },
+    {
+      "en": "had given us as presents",
+      "it": "ci aveva regalato"
+    },
+    {
+      "en": "put signs",
+      "it": "messo dei cartelli"
+    },
+    {
+      "en": "on the street corners",
+      "it": "agli angoli delle strade"
+    },
+    {
+      "en": "posted an ad online",
+      "it": "pubblicato un annuncio online"
+    },
+    {
+      "en": "was supposed to start",
+      "it": "doveva cominciare"
+    },
+    {
+      "en": "professional buyers",
+      "it": "compratori professionisti"
+    },
+    {
+      "en": "were looking for antiques",
+      "it": "cercavano oggetti d'antiquariato"
+    },
+    {
+      "en": "most things cost",
+      "it": "quasi tutto costava"
+    },
+    {
+      "en": "between one and ten dollars",
+      "it": "tra uno e dieci dollari"
+    },
+    {
+      "en": "loved to negotiate",
+      "it": "adorava contrattare"
+    },
+    {
+      "en": "fifty-cent book",
+      "it": "libro da cinquanta centesimi"
+    },
+    {
+      "en": "sold lemonade",
+      "it": "vendeva limonata"
+    },
+    {
+      "en": "made more money than we did",
+      "it": "ha guadagnato più di noi"
+    },
+    {
+      "en": "by three o'clock",
+      "it": "alle tre"
+    },
+    {
+      "en": "most of our things were gone",
+      "it": "quasi tutte le nostre cose erano sparite"
+    },
+    {
+      "en": "had earned almost four hundred dollars",
+      "it": "avevamo guadagnato quasi quattrocento dollari"
+    },
+    {
+      "en": "the best part",
+      "it": "la parte migliore"
+    },
+    {
+      "en": "empty again",
+      "it": "di nuovo vuota"
+    },
+    {
+      "en": "we wouldn't fill it up again",
+      "it": "non l'avremmo più riempita"
+    },
+    {
+      "en": "I'll believe it when I see it",
+      "it": "ci crederò quando lo vedrò"
+    },
+    {
+      "en": "garage",
+      "it": "garage"
+    },
+    {
+      "en": "sale",
+      "it": "vendita, mercatino"
+    },
+    {
+      "en": "sales",
+      "it": "vendite"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "tradition",
+      "it": "tradizione"
+    },
+    {
+      "en": "spring",
+      "it": "primavera"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "weekends",
+      "it": "fine settimana"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "put",
+      "it": "mettono"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "tables",
+      "it": "tavoli"
+    },
+    {
+      "en": "front",
+      "it": "davanti"
+    },
+    {
+      "en": "houses",
+      "it": "case"
+    },
+    {
+      "en": "sell",
+      "it": "vendono"
+    },
+    {
+      "en": "neighbors",
+      "it": "vicini"
+    },
+    {
+      "en": "strangers",
+      "it": "sconosciuti"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "planning",
+      "it": "organizzando"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "basement",
+      "it": "cantina, seminterrato"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "walk",
+      "it": "camminare"
+    },
+    {
+      "en": "anymore",
+      "it": "più (non più)"
+    },
+    {
+      "en": "toys",
+      "it": "giocattoli"
+    },
+    {
+      "en": "kids",
+      "it": "figli, bambini"
+    },
+    {
+      "en": "outgrown",
+      "it": "diventati troppo grandi per"
+    },
+    {
+      "en": "bicycle",
+      "it": "bicicletta"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "rode",
+      "it": "usava (in bici)"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "makers",
+      "it": "macchine"
+    },
+    {
+      "en": "given",
+      "it": "dato"
+    },
+    {
+      "en": "presents",
+      "it": "regali"
+    },
+    {
+      "en": "signs",
+      "it": "cartelli"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "corners",
+      "it": "angoli"
+    },
+    {
+      "en": "posted",
+      "it": "pubblicato"
+    },
+    {
+      "en": "ad",
+      "it": "annuncio"
+    },
+    {
+      "en": "online",
+      "it": "online"
+    },
+    {
+      "en": "supposed",
+      "it": "previsto (be supposed to: dovere)"
+    },
+    {
+      "en": "start",
+      "it": "cominciare"
+    },
+    {
+      "en": "customers",
+      "it": "clienti"
+    },
+    {
+      "en": "arrived",
+      "it": "arrivati"
+    },
+    {
+      "en": "professional",
+      "it": "professionista"
+    },
+    {
+      "en": "buyers",
+      "it": "compratori"
+    },
+    {
+      "en": "looking",
+      "it": "cercando (con for)"
+    },
+    {
+      "en": "antiques",
+      "it": "oggetti d'antiquariato"
+    },
+    {
+      "en": "shops",
+      "it": "negozi"
+    },
+    {
+      "en": "cheap",
+      "it": "economico"
+    },
+    {
+      "en": "cost",
+      "it": "costava"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "loved",
+      "it": "adoravano"
+    },
+    {
+      "en": "negotiate",
+      "it": "contrattare"
+    },
+    {
+      "en": "fifty-cent",
+      "it": "da cinquanta centesimi"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "son",
+      "it": "figlio"
+    },
+    {
+      "en": "sold",
+      "it": "vendeva"
+    },
+    {
+      "en": "lemonade",
+      "it": "limonata"
+    },
+    {
+      "en": "made",
+      "it": "guadagnato"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "o'clock",
+      "it": "in punto (ora)"
+    },
+    {
+      "en": "gone",
+      "it": "sparito, andato"
+    },
+    {
+      "en": "earned",
+      "it": "guadagnato"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "seeing",
+      "it": "vedere"
+    },
+    {
+      "en": "empty",
+      "it": "vuoto"
+    },
+    {
+      "en": "husband",
+      "it": "marito"
+    },
+    {
+      "en": "promised",
+      "it": "promesso"
+    },
+    {
+      "en": "fill",
+      "it": "riempire"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "wouldn't",
+      "it": "non (al condizionale)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    }
+  ]
+}

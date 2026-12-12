@@ -1,0 +1,514 @@
+{
+  "id": "en.reading.food-new-restaurant",
+  "level": "A2",
+  "topic": "food",
+  "title": "The New Restaurant",
+  "titleIt": "Il nuovo ristorante",
+  "sentences": [
+    {
+      "en": "A new Italian restaurant opened on Main Street two weeks ago.",
+      "it": "Un nuovo ristorante italiano ha aperto su Main Street due settimane fa."
+    },
+    {
+      "en": "It's called Nonna Rosa, and the owner comes from Naples.",
+      "it": "Si chiama Nonna Rosa e il proprietario viene da Napoli."
+    },
+    {
+      "en": "Last night, my husband and I went there for dinner.",
+      "it": "Ieri sera io e mio marito ci siamo andati a cena."
+    },
+    {
+      "en": "The restaurant was warm and cozy, with old photos of Italy on the walls.",
+      "it": "Il ristorante era caldo e accogliente, con vecchie foto dell'Italia alle pareti.",
+      "p": true
+    },
+    {
+      "en": "The waiter was very kind and gave us a table near the kitchen.",
+      "it": "Il cameriere era molto gentile e ci diede un tavolo vicino alla cucina."
+    },
+    {
+      "en": "For an appetizer, we shared a plate of fried zucchini.",
+      "it": "Come antipasto dividemmo un piatto di zucchine fritte."
+    },
+    {
+      "en": "They were light and crispy.",
+      "it": "Erano leggere e croccanti."
+    },
+    {
+      "en": "Then I ordered spaghetti with clams, and my husband ordered lasagna.",
+      "it": "Poi io ordinai spaghetti alle vongole e mio marito ordinò le lasagne.",
+      "p": true
+    },
+    {
+      "en": "My spaghetti were perfect, but the lasagna was a bit too salty.",
+      "it": "I miei spaghetti erano perfetti, ma le lasagne erano un po' troppo salate."
+    },
+    {
+      "en": "For dessert, we had tiramisu, and it was amazing.",
+      "it": "Come dolce prendemmo il tiramisù, ed era fantastico."
+    },
+    {
+      "en": "The meal was more expensive than in other places in town.",
+      "it": "La cena era più cara che in altri locali della città.",
+      "p": true
+    },
+    {
+      "en": "Still, we're going to go back next month.",
+      "it": "Comunque ci torneremo il mese prossimo."
+    },
+    {
+      "en": "I want to try the pizza!",
+      "it": "Voglio provare la pizza!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Italian restaurant",
+      "it": "ristorante italiano"
+    },
+    {
+      "en": "opened on Main Street",
+      "it": "ha aperto su Main Street"
+    },
+    {
+      "en": "two weeks ago",
+      "it": "due settimane fa"
+    },
+    {
+      "en": "it's called",
+      "it": "si chiama"
+    },
+    {
+      "en": "comes from",
+      "it": "viene da"
+    },
+    {
+      "en": "last night",
+      "it": "ieri sera"
+    },
+    {
+      "en": "went there for dinner",
+      "it": "ci siamo andati a cena"
+    },
+    {
+      "en": "warm and cozy",
+      "it": "caldo e accogliente"
+    },
+    {
+      "en": "on the walls",
+      "it": "alle pareti"
+    },
+    {
+      "en": "gave us a table",
+      "it": "ci diede un tavolo"
+    },
+    {
+      "en": "for an appetizer",
+      "it": "come antipasto"
+    },
+    {
+      "en": "a plate of",
+      "it": "un piatto di"
+    },
+    {
+      "en": "fried zucchini",
+      "it": "zucchine fritte"
+    },
+    {
+      "en": "spaghetti with clams",
+      "it": "spaghetti alle vongole"
+    },
+    {
+      "en": "a bit too salty",
+      "it": "un po' troppo salato"
+    },
+    {
+      "en": "for dessert",
+      "it": "come dolce"
+    },
+    {
+      "en": "more expensive than",
+      "it": "più caro di"
+    },
+    {
+      "en": "in town",
+      "it": "in città"
+    },
+    {
+      "en": "we're going to go back",
+      "it": "ci torneremo"
+    },
+    {
+      "en": "next month",
+      "it": "il mese prossimo"
+    },
+    {
+      "en": "Italian",
+      "it": "italiano"
+    },
+    {
+      "en": "restaurant",
+      "it": "ristorante"
+    },
+    {
+      "en": "opened",
+      "it": "ha aperto"
+    },
+    {
+      "en": "Main",
+      "it": "Main (nome di strada)"
+    },
+    {
+      "en": "Street",
+      "it": "strada"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "Nonna",
+      "it": "Nonna (nome del locale)"
+    },
+    {
+      "en": "Rosa",
+      "it": "Rosa (nome)"
+    },
+    {
+      "en": "owner",
+      "it": "proprietario"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "Naples",
+      "it": "Napoli"
+    },
+    {
+      "en": "husband",
+      "it": "marito"
+    },
+    {
+      "en": "went",
+      "it": "andammo"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "warm",
+      "it": "caldo"
+    },
+    {
+      "en": "cozy",
+      "it": "accogliente"
+    },
+    {
+      "en": "photos",
+      "it": "foto"
+    },
+    {
+      "en": "Italy",
+      "it": "Italia"
+    },
+    {
+      "en": "walls",
+      "it": "pareti"
+    },
+    {
+      "en": "waiter",
+      "it": "cameriere"
+    },
+    {
+      "en": "kind",
+      "it": "gentile"
+    },
+    {
+      "en": "gave",
+      "it": "diede"
+    },
+    {
+      "en": "table",
+      "it": "tavolo"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "appetizer",
+      "it": "antipasto"
+    },
+    {
+      "en": "shared",
+      "it": "dividemmo, condividemmo"
+    },
+    {
+      "en": "plate",
+      "it": "piatto"
+    },
+    {
+      "en": "fried",
+      "it": "fritto"
+    },
+    {
+      "en": "zucchini",
+      "it": "zucchine"
+    },
+    {
+      "en": "light",
+      "it": "leggero"
+    },
+    {
+      "en": "crispy",
+      "it": "croccante"
+    },
+    {
+      "en": "ordered",
+      "it": "ordinai, ordinò"
+    },
+    {
+      "en": "spaghetti",
+      "it": "spaghetti"
+    },
+    {
+      "en": "clams",
+      "it": "vongole"
+    },
+    {
+      "en": "lasagna",
+      "it": "lasagne"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "bit",
+      "it": "pochino (a bit: un po')"
+    },
+    {
+      "en": "salty",
+      "it": "salato"
+    },
+    {
+      "en": "dessert",
+      "it": "dolce, dessert"
+    },
+    {
+      "en": "tiramisu",
+      "it": "tiramisù"
+    },
+    {
+      "en": "amazing",
+      "it": "fantastico, eccezionale"
+    },
+    {
+      "en": "meal",
+      "it": "pasto, cena"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "places",
+      "it": "posti, locali"
+    },
+    {
+      "en": "town",
+      "it": "città"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "want",
+      "it": "voglio"
+    },
+    {
+      "en": "try",
+      "it": "provare"
+    },
+    {
+      "en": "pizza",
+      "it": "pizza"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    }
+  ]
+}

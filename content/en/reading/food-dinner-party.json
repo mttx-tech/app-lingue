@@ -1,0 +1,857 @@
+{
+  "id": "en.reading.food-dinner-party",
+  "level": "B1",
+  "topic": "food",
+  "title": "Planning a Dinner Party",
+  "titleIt": "Organizzare una cena",
+  "speakers": {
+    "A": "Grace",
+    "B": "Owen"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "So, how many people have said yes to Saturday?",
+      "it": "Allora, quante persone hanno detto di sì per sabato?",
+      "speaker": "A"
+    },
+    {
+      "en": "Eight, including us.",
+      "it": "Otto, noi compresi.",
+      "speaker": "B"
+    },
+    {
+      "en": "Your sister might come too, but she isn't sure yet.",
+      "it": "Forse viene anche tua sorella, ma non è ancora sicura.",
+      "speaker": "B"
+    },
+    {
+      "en": "Okay, let's plan for nine, just in case.",
+      "it": "Va bene, organizziamoci per nove, per sicurezza.",
+      "speaker": "A"
+    },
+    {
+      "en": "Now, what are we going to cook?",
+      "it": "Adesso, cosa cuciniamo?",
+      "speaker": "A"
+    },
+    {
+      "en": "How about lasagna? It's easy to make for a big group.",
+      "it": "Che ne dici delle lasagne? È facile farle per un gruppo numeroso.",
+      "speaker": "B"
+    },
+    {
+      "en": "Good idea, but remember that Nadia doesn't eat meat.",
+      "it": "Buona idea, ma ricorda che Nadia non mangia carne.",
+      "speaker": "A"
+    },
+    {
+      "en": "Then we could make two trays, one with meat and one with vegetables.",
+      "it": "Allora potremmo fare due teglie, una con la carne e una con le verdure.",
+      "speaker": "B"
+    },
+    {
+      "en": "Perfect. And Tom is allergic to nuts, so we have to be careful with the dessert.",
+      "it": "Perfetto. E Tom è allergico alla frutta secca, quindi dobbiamo stare attenti con il dolce.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "If we make a fruit salad, we won't have to worry about that.",
+      "it": "Se facciamo una macedonia, non dovremo preoccuparci di quello.",
+      "speaker": "B"
+    },
+    {
+      "en": "Hmm, a fruit salad is a bit boring for a party.",
+      "it": "Mmm, una macedonia è un po' noiosa per una festa.",
+      "speaker": "A"
+    },
+    {
+      "en": "What about a chocolate cake without nuts?",
+      "it": "Che ne dici di una torta al cioccolato senza frutta secca?",
+      "speaker": "A"
+    },
+    {
+      "en": "Sounds great. If you bake the cake, I'll make the salad and the garlic bread.",
+      "it": "Mi sembra ottimo. Se tu prepari la torta, io faccio l'insalata e il pane all'aglio.",
+      "speaker": "B"
+    },
+    {
+      "en": "Deal. What about drinks?",
+      "it": "Affare fatto. E da bere?",
+      "speaker": "A"
+    },
+    {
+      "en": "People usually bring a bottle of wine, but we should buy some sparkling water and juice.",
+      "it": "Di solito la gente porta una bottiglia di vino, ma dovremmo comprare un po' d'acqua frizzante e dei succhi.",
+      "speaker": "B"
+    },
+    {
+      "en": "Do we have enough chairs for nine people?",
+      "it": "Abbiamo abbastanza sedie per nove persone?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "No, we only have six.",
+      "it": "No, ne abbiamo solo sei.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'll ask our neighbor if we can borrow some of hers.",
+      "it": "Chiederò alla nostra vicina se possiamo prendere in prestito un po' delle sue.",
+      "speaker": "B"
+    },
+    {
+      "en": "Good. And if the weather's nice, we can have drinks on the balcony first.",
+      "it": "Bene. E se il tempo è bello, possiamo prima bere qualcosa sul balcone.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'll make a shopping list tonight.",
+      "it": "Stasera faccio la lista della spesa.",
+      "speaker": "B"
+    },
+    {
+      "en": "If we go to the store on Friday afternoon, we'll avoid the crowds.",
+      "it": "Se andiamo al negozio venerdì pomeriggio, eviteremo la folla.",
+      "speaker": "B"
+    },
+    {
+      "en": "Great. I'm getting excited about this!",
+      "it": "Ottimo. Mi sto entusiasmando!",
+      "speaker": "A"
+    },
+    {
+      "en": "Me too. As long as nothing burns, it'll be a perfect evening.",
+      "it": "Anch'io. Basta che non si bruci niente, e sarà una serata perfetta.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "how many people",
+      "it": "quante persone"
+    },
+    {
+      "en": "have said yes to",
+      "it": "hanno detto di sì per"
+    },
+    {
+      "en": "including us",
+      "it": "noi compresi"
+    },
+    {
+      "en": "might come too",
+      "it": "forse viene anche"
+    },
+    {
+      "en": "isn't sure yet",
+      "it": "non è ancora sicura"
+    },
+    {
+      "en": "let's plan for nine",
+      "it": "organizziamoci per nove"
+    },
+    {
+      "en": "just in case",
+      "it": "per sicurezza"
+    },
+    {
+      "en": "what are we going to cook",
+      "it": "cosa cuciniamo"
+    },
+    {
+      "en": "how about",
+      "it": "che ne dici di"
+    },
+    {
+      "en": "easy to make",
+      "it": "facile da fare"
+    },
+    {
+      "en": "a big group",
+      "it": "un gruppo numeroso"
+    },
+    {
+      "en": "good idea",
+      "it": "buona idea"
+    },
+    {
+      "en": "doesn't eat meat",
+      "it": "non mangia carne"
+    },
+    {
+      "en": "we could make",
+      "it": "potremmo fare"
+    },
+    {
+      "en": "is allergic to nuts",
+      "it": "è allergico alla frutta secca"
+    },
+    {
+      "en": "have to be careful",
+      "it": "dobbiamo stare attenti"
+    },
+    {
+      "en": "fruit salad",
+      "it": "macedonia"
+    },
+    {
+      "en": "we won't have to worry about that",
+      "it": "non dovremo preoccuparci di quello"
+    },
+    {
+      "en": "a bit boring",
+      "it": "un po' noioso"
+    },
+    {
+      "en": "what about",
+      "it": "che ne dici di, e (per quanto riguarda)"
+    },
+    {
+      "en": "chocolate cake",
+      "it": "torta al cioccolato"
+    },
+    {
+      "en": "sounds great",
+      "it": "mi sembra ottimo"
+    },
+    {
+      "en": "bake the cake",
+      "it": "preparare la torta (al forno)"
+    },
+    {
+      "en": "garlic bread",
+      "it": "pane all'aglio"
+    },
+    {
+      "en": "deal",
+      "it": "affare fatto"
+    },
+    {
+      "en": "a bottle of wine",
+      "it": "una bottiglia di vino"
+    },
+    {
+      "en": "sparkling water",
+      "it": "acqua frizzante"
+    },
+    {
+      "en": "enough chairs",
+      "it": "abbastanza sedie"
+    },
+    {
+      "en": "I'll ask our neighbor",
+      "it": "chiederò alla nostra vicina"
+    },
+    {
+      "en": "borrow some of hers",
+      "it": "prendere in prestito un po' delle sue"
+    },
+    {
+      "en": "the weather's nice",
+      "it": "il tempo è bello"
+    },
+    {
+      "en": "have drinks",
+      "it": "bere qualcosa"
+    },
+    {
+      "en": "on the balcony",
+      "it": "sul balcone"
+    },
+    {
+      "en": "shopping list",
+      "it": "lista della spesa"
+    },
+    {
+      "en": "Friday afternoon",
+      "it": "venerdì pomeriggio"
+    },
+    {
+      "en": "we'll avoid the crowds",
+      "it": "eviteremo la folla"
+    },
+    {
+      "en": "I'm getting excited about this",
+      "it": "mi sto entusiasmando"
+    },
+    {
+      "en": "me too",
+      "it": "anch'io"
+    },
+    {
+      "en": "as long as",
+      "it": "basta che, purché"
+    },
+    {
+      "en": "nothing burns",
+      "it": "non si brucia niente"
+    },
+    {
+      "en": "it'll be a perfect evening",
+      "it": "sarà una serata perfetta"
+    },
+    {
+      "en": "Grace",
+      "it": "Grace (nome)"
+    },
+    {
+      "en": "Owen",
+      "it": "Owen (nome)"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "said",
+      "it": "detto"
+    },
+    {
+      "en": "including",
+      "it": "compreso"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "sure",
+      "it": "sicuro"
+    },
+    {
+      "en": "plan",
+      "it": "organizzarsi, pianificare"
+    },
+    {
+      "en": "case",
+      "it": "caso"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "cook",
+      "it": "cucinare"
+    },
+    {
+      "en": "lasagna",
+      "it": "lasagne"
+    },
+    {
+      "en": "easy",
+      "it": "facile"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "big",
+      "it": "grande, numeroso"
+    },
+    {
+      "en": "group",
+      "it": "gruppo"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "remember",
+      "it": "ricorda"
+    },
+    {
+      "en": "Nadia",
+      "it": "Nadia (nome)"
+    },
+    {
+      "en": "eat",
+      "it": "mangia"
+    },
+    {
+      "en": "meat",
+      "it": "carne"
+    },
+    {
+      "en": "trays",
+      "it": "teglie"
+    },
+    {
+      "en": "vegetables",
+      "it": "verdure"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "Tom",
+      "it": "Tom (nome)"
+    },
+    {
+      "en": "allergic",
+      "it": "allergico"
+    },
+    {
+      "en": "nuts",
+      "it": "frutta secca, noci"
+    },
+    {
+      "en": "careful",
+      "it": "attento"
+    },
+    {
+      "en": "dessert",
+      "it": "dolce"
+    },
+    {
+      "en": "fruit",
+      "it": "frutta"
+    },
+    {
+      "en": "salad",
+      "it": "insalata"
+    },
+    {
+      "en": "worry",
+      "it": "preoccuparsi"
+    },
+    {
+      "en": "hmm",
+      "it": "mmm"
+    },
+    {
+      "en": "bit",
+      "it": "pochino (a bit: un po')"
+    },
+    {
+      "en": "boring",
+      "it": "noioso"
+    },
+    {
+      "en": "party",
+      "it": "festa"
+    },
+    {
+      "en": "chocolate",
+      "it": "cioccolato"
+    },
+    {
+      "en": "cake",
+      "it": "torta"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "bake",
+      "it": "cuocere al forno"
+    },
+    {
+      "en": "garlic",
+      "it": "aglio"
+    },
+    {
+      "en": "bread",
+      "it": "pane"
+    },
+    {
+      "en": "drinks",
+      "it": "bevande, da bere"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "bring",
+      "it": "portano"
+    },
+    {
+      "en": "bottle",
+      "it": "bottiglia"
+    },
+    {
+      "en": "wine",
+      "it": "vino"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "sparkling",
+      "it": "frizzante"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "juice",
+      "it": "succo"
+    },
+    {
+      "en": "chairs",
+      "it": "sedie"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "neighbor",
+      "it": "vicina, vicino di casa"
+    },
+    {
+      "en": "borrow",
+      "it": "prendere in prestito"
+    },
+    {
+      "en": "weather's",
+      "it": "il tempo è"
+    },
+    {
+      "en": "nice",
+      "it": "bello"
+    },
+    {
+      "en": "balcony",
+      "it": "balcone"
+    },
+    {
+      "en": "shopping",
+      "it": "spesa"
+    },
+    {
+      "en": "list",
+      "it": "lista"
+    },
+    {
+      "en": "store",
+      "it": "negozio"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "avoid",
+      "it": "evitare"
+    },
+    {
+      "en": "crowds",
+      "it": "folla"
+    },
+    {
+      "en": "getting",
+      "it": "diventando"
+    },
+    {
+      "en": "excited",
+      "it": "entusiasta, emozionato"
+    },
+    {
+      "en": "burns",
+      "it": "brucia"
+    },
+    {
+      "en": "evening",
+      "it": "serata"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "hers",
+      "it": "il suo (di lei)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "doesn't",
+      "it": "non (lui, lei)"
+    },
+    {
+      "en": "won't",
+      "it": "non (al futuro)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "it'll",
+      "it": "futuro (soggetto neutro)"
+    },
+    {
+      "en": "we'll",
+      "it": "noi + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "great",
+      "it": "ottimo, fantastico"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "nine",
+      "it": "nove"
+    },
+    {
+      "en": "Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    }
+  ]
+}

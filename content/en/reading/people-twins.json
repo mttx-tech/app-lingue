@@ -1,0 +1,346 @@
+{
+  "id": "en.reading.people-twins",
+  "level": "A1",
+  "topic": "people",
+  "title": "The Twins",
+  "titleIt": "I gemelli",
+  "sentences": [
+    {
+      "en": "Liam and Lucas are twins.",
+      "it": "Liam e Lucas sono gemelli."
+    },
+    {
+      "en": "They are eight years old.",
+      "it": "Hanno otto anni."
+    },
+    {
+      "en": "They look the same: they both have short brown hair and blue eyes.",
+      "it": "Sono identici: hanno tutti e due i capelli castani corti e gli occhi azzurri."
+    },
+    {
+      "en": "But they are very different!",
+      "it": "Ma sono molto diversi!"
+    },
+    {
+      "en": "Liam is quiet.",
+      "it": "Liam è tranquillo.",
+      "p": true
+    },
+    {
+      "en": "He likes books, puzzles, and science.",
+      "it": "Gli piacciono i libri, i puzzle e le scienze."
+    },
+    {
+      "en": "He gets up early, and his room is always clean.",
+      "it": "Si alza presto e la sua stanza è sempre pulita."
+    },
+    {
+      "en": "Lucas is noisy and very active.",
+      "it": "Lucas è chiassoso e molto vivace.",
+      "p": true
+    },
+    {
+      "en": "He loves soccer, and he can't sit still.",
+      "it": "Adora il calcio e non riesce a stare fermo."
+    },
+    {
+      "en": "He gets up late, and his room is always a mess.",
+      "it": "Si alza tardi e la sua stanza è sempre in disordine."
+    },
+    {
+      "en": "At school, their teacher can't tell them apart.",
+      "it": "A scuola la loro maestra non riesce a distinguerli.",
+      "p": true
+    },
+    {
+      "en": "So Liam wears a blue T-shirt, and Lucas wears a green one.",
+      "it": "Così Liam indossa una maglietta blu e Lucas una verde."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "eight years old",
+      "it": "otto anni (di età)"
+    },
+    {
+      "en": "look the same",
+      "it": "sono identici"
+    },
+    {
+      "en": "short brown hair",
+      "it": "capelli castani corti"
+    },
+    {
+      "en": "blue eyes",
+      "it": "occhi azzurri"
+    },
+    {
+      "en": "very different",
+      "it": "molto diversi"
+    },
+    {
+      "en": "gets up early",
+      "it": "si alza presto"
+    },
+    {
+      "en": "gets up late",
+      "it": "si alza tardi"
+    },
+    {
+      "en": "is always clean",
+      "it": "è sempre pulita"
+    },
+    {
+      "en": "can't sit still",
+      "it": "non riesce a stare fermo"
+    },
+    {
+      "en": "is always a mess",
+      "it": "è sempre in disordine"
+    },
+    {
+      "en": "can't tell them apart",
+      "it": "non riesce a distinguerli"
+    },
+    {
+      "en": "blue T-shirt",
+      "it": "maglietta blu"
+    },
+    {
+      "en": "a green one",
+      "it": "una verde"
+    },
+    {
+      "en": "Liam",
+      "it": "Liam (nome)"
+    },
+    {
+      "en": "Lucas",
+      "it": "Lucas (nome)"
+    },
+    {
+      "en": "twins",
+      "it": "gemelli"
+    },
+    {
+      "en": "old",
+      "it": "vecchio (years old: di età)"
+    },
+    {
+      "en": "short",
+      "it": "corto"
+    },
+    {
+      "en": "brown",
+      "it": "castano, marrone"
+    },
+    {
+      "en": "hair",
+      "it": "capelli"
+    },
+    {
+      "en": "blue",
+      "it": "azzurro, blu"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "quiet",
+      "it": "tranquillo"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "puzzles",
+      "it": "puzzle, rompicapi"
+    },
+    {
+      "en": "science",
+      "it": "scienze"
+    },
+    {
+      "en": "early",
+      "it": "presto"
+    },
+    {
+      "en": "room",
+      "it": "stanza, camera"
+    },
+    {
+      "en": "clean",
+      "it": "pulito"
+    },
+    {
+      "en": "noisy",
+      "it": "chiassoso"
+    },
+    {
+      "en": "active",
+      "it": "vivace, attivo"
+    },
+    {
+      "en": "soccer",
+      "it": "calcio"
+    },
+    {
+      "en": "sit",
+      "it": "stare seduto"
+    },
+    {
+      "en": "still",
+      "it": "fermo"
+    },
+    {
+      "en": "late",
+      "it": "tardi"
+    },
+    {
+      "en": "mess",
+      "it": "disordine"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "teacher",
+      "it": "maestra, insegnante"
+    },
+    {
+      "en": "tell",
+      "it": "distinguere (con apart)"
+    },
+    {
+      "en": "apart",
+      "it": "separatamente"
+    },
+    {
+      "en": "wears",
+      "it": "indossa"
+    },
+    {
+      "en": "T-shirt",
+      "it": "maglietta"
+    },
+    {
+      "en": "green",
+      "it": "verde"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "gets",
+      "it": "prende, ottiene, arriva"
+    },
+    {
+      "en": "likes",
+      "it": "gli piace, le piace"
+    },
+    {
+      "en": "loves",
+      "it": "ama, adora"
+    },
+    {
+      "en": "look",
+      "it": "guardare, sembrare"
+    }
+  ]
+}

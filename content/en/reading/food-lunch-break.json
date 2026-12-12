@@ -1,0 +1,478 @@
+{
+  "id": "en.reading.food-lunch-break",
+  "level": "A2",
+  "topic": "food",
+  "title": "Lunch Break",
+  "titleIt": "La pausa pranzo",
+  "sentences": [
+    {
+      "en": "Daniel works in a big office downtown.",
+      "it": "Daniel lavora in un grande ufficio in centro."
+    },
+    {
+      "en": "He has a lunch break from twelve thirty to one thirty.",
+      "it": "Ha la pausa pranzo dalle dodici e mezza all'una e mezza."
+    },
+    {
+      "en": "There are three places where he usually eats.",
+      "it": "Ci sono tre posti dove di solito mangia."
+    },
+    {
+      "en": "The first is the company cafeteria.",
+      "it": "Il primo è la mensa aziendale.",
+      "p": true
+    },
+    {
+      "en": "It's the cheapest option, but the food isn't very good.",
+      "it": "È l'opzione più economica, ma il cibo non è molto buono."
+    },
+    {
+      "en": "The pasta is often too soft, and the salads are boring.",
+      "it": "La pasta è spesso troppo cotta e le insalate sono noiose."
+    },
+    {
+      "en": "The second is a sandwich shop across the street.",
+      "it": "Il secondo è una paninoteca dall'altra parte della strada.",
+      "p": true
+    },
+    {
+      "en": "The sandwiches are bigger and tastier than the food in the cafeteria.",
+      "it": "I panini sono più grandi e più gustosi del cibo della mensa."
+    },
+    {
+      "en": "However, it's always crowded, and Daniel often waits for twenty minutes.",
+      "it": "Però è sempre affollata e Daniel spesso aspetta venti minuti."
+    },
+    {
+      "en": "The third option is a homemade lunch.",
+      "it": "La terza opzione è un pranzo fatto in casa.",
+      "p": true
+    },
+    {
+      "en": "It's healthier and cheaper than the other two, but it takes time.",
+      "it": "È più sano e più economico degli altri due, ma richiede tempo."
+    },
+    {
+      "en": "This month, Daniel is trying to save money.",
+      "it": "Questo mese Daniel sta cercando di risparmiare."
+    },
+    {
+      "en": "So every evening he is cooking a little more and putting it in a box for the next day.",
+      "it": "Così ogni sera cucina un po' di più e lo mette in un contenitore per il giorno dopo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "lunch break",
+      "it": "pausa pranzo"
+    },
+    {
+      "en": "big office downtown",
+      "it": "grande ufficio in centro"
+    },
+    {
+      "en": "twelve thirty",
+      "it": "le dodici e mezza"
+    },
+    {
+      "en": "one thirty",
+      "it": "l'una e mezza"
+    },
+    {
+      "en": "company cafeteria",
+      "it": "mensa aziendale"
+    },
+    {
+      "en": "the cheapest option",
+      "it": "l'opzione più economica"
+    },
+    {
+      "en": "too soft",
+      "it": "troppo molle, troppo cotta"
+    },
+    {
+      "en": "sandwich shop",
+      "it": "paninoteca"
+    },
+    {
+      "en": "across the street",
+      "it": "dall'altra parte della strada"
+    },
+    {
+      "en": "bigger and tastier than",
+      "it": "più grandi e più gustosi di"
+    },
+    {
+      "en": "waits for twenty minutes",
+      "it": "aspetta venti minuti"
+    },
+    {
+      "en": "homemade lunch",
+      "it": "pranzo fatto in casa"
+    },
+    {
+      "en": "healthier and cheaper than",
+      "it": "più sano e più economico di"
+    },
+    {
+      "en": "the other two",
+      "it": "gli altri due"
+    },
+    {
+      "en": "it takes time",
+      "it": "richiede tempo"
+    },
+    {
+      "en": "is trying to",
+      "it": "sta cercando di"
+    },
+    {
+      "en": "save money",
+      "it": "risparmiare"
+    },
+    {
+      "en": "a little more",
+      "it": "un po' di più"
+    },
+    {
+      "en": "is cooking",
+      "it": "cucina (in questo periodo)"
+    },
+    {
+      "en": "for the next day",
+      "it": "per il giorno dopo"
+    },
+    {
+      "en": "Daniel",
+      "it": "Daniel (nome)"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "downtown",
+      "it": "in centro"
+    },
+    {
+      "en": "lunch",
+      "it": "pranzo"
+    },
+    {
+      "en": "break",
+      "it": "pausa"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "places",
+      "it": "posti"
+    },
+    {
+      "en": "eats",
+      "it": "mangia"
+    },
+    {
+      "en": "company",
+      "it": "azienda, aziendale"
+    },
+    {
+      "en": "cafeteria",
+      "it": "mensa"
+    },
+    {
+      "en": "it's",
+      "it": "è"
+    },
+    {
+      "en": "cheapest",
+      "it": "più economico"
+    },
+    {
+      "en": "option",
+      "it": "opzione"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "pasta",
+      "it": "pasta"
+    },
+    {
+      "en": "soft",
+      "it": "morbido, molle"
+    },
+    {
+      "en": "salads",
+      "it": "insalate"
+    },
+    {
+      "en": "boring",
+      "it": "noioso"
+    },
+    {
+      "en": "sandwich",
+      "it": "panino"
+    },
+    {
+      "en": "shop",
+      "it": "negozio"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "sandwiches",
+      "it": "panini"
+    },
+    {
+      "en": "bigger",
+      "it": "più grande"
+    },
+    {
+      "en": "tastier",
+      "it": "più gustoso"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "crowded",
+      "it": "affollato"
+    },
+    {
+      "en": "waits",
+      "it": "aspetta"
+    },
+    {
+      "en": "homemade",
+      "it": "fatto in casa"
+    },
+    {
+      "en": "healthier",
+      "it": "più sano"
+    },
+    {
+      "en": "cheaper",
+      "it": "più economico"
+    },
+    {
+      "en": "takes",
+      "it": "richiede, prende"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "trying",
+      "it": "cercando"
+    },
+    {
+      "en": "save",
+      "it": "risparmiare"
+    },
+    {
+      "en": "cooking",
+      "it": "cucinando"
+    },
+    {
+      "en": "putting",
+      "it": "mettendo"
+    },
+    {
+      "en": "box",
+      "it": "contenitore, scatola"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "across",
+      "it": "attraverso, dall'altra parte"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    }
+  ]
+}

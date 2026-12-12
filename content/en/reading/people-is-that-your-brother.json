@@ -1,0 +1,462 @@
+{
+  "id": "en.reading.people-is-that-your-brother",
+  "level": "A1",
+  "topic": "people",
+  "title": "Is That Your Brother?",
+  "titleIt": "È tuo fratello?",
+  "speakers": {
+    "A": "Sofia",
+    "B": "Ben"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Ben, who's that in the photo on your phone?",
+      "it": "Ben, chi è quello nella foto sul tuo telefono?",
+      "speaker": "A"
+    },
+    {
+      "en": "That's my brother, Tyler.",
+      "it": "È mio fratello Tyler.",
+      "speaker": "B"
+    },
+    {
+      "en": "Really? He doesn't look like you.",
+      "it": "Davvero? Non ti assomiglia.",
+      "speaker": "A"
+    },
+    {
+      "en": "I know. He has blond hair, and I have dark hair.",
+      "it": "Lo so. Lui ha i capelli biondi e io scuri.",
+      "speaker": "B"
+    },
+    {
+      "en": "Is he older or younger than you?",
+      "it": "È più grande o più piccolo di te?",
+      "speaker": "A"
+    },
+    {
+      "en": "He's older. He's twenty-two.",
+      "it": "È più grande. Ha ventidue anni.",
+      "speaker": "B"
+    },
+    {
+      "en": "What does he do?",
+      "it": "Che lavoro fa?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "He's a student. He studies engineering in Texas.",
+      "it": "È uno studente. Studia ingegneria in Texas.",
+      "speaker": "B"
+    },
+    {
+      "en": "And who is the girl next to him?",
+      "it": "E chi è la ragazza accanto a lui?",
+      "speaker": "A"
+    },
+    {
+      "en": "That's his girlfriend, Maria.",
+      "it": "È la sua ragazza, Maria.",
+      "speaker": "B"
+    },
+    {
+      "en": "She's from Brazil.",
+      "it": "Viene dal Brasile.",
+      "speaker": "B"
+    },
+    {
+      "en": "She's very pretty.",
+      "it": "È molto carina.",
+      "speaker": "A"
+    },
+    {
+      "en": "Do you see your brother often?",
+      "it": "Vedi spesso tuo fratello?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Not very often. Only at Christmas and in the summer.",
+      "it": "Non molto spesso. Solo a Natale e d'estate.",
+      "speaker": "B"
+    },
+    {
+      "en": "Do you miss him?",
+      "it": "Ti manca?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, a lot. But we talk on the phone every Sunday.",
+      "it": "Sì, molto. Ma parliamo al telefono ogni domenica.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "who's that",
+      "it": "chi è quello"
+    },
+    {
+      "en": "in the photo",
+      "it": "nella foto"
+    },
+    {
+      "en": "on your phone",
+      "it": "sul tuo telefono"
+    },
+    {
+      "en": "he doesn't look like you",
+      "it": "non ti assomiglia"
+    },
+    {
+      "en": "blond hair",
+      "it": "capelli biondi"
+    },
+    {
+      "en": "dark hair",
+      "it": "capelli scuri"
+    },
+    {
+      "en": "older or younger than you",
+      "it": "più grande o più piccolo di te"
+    },
+    {
+      "en": "what does he do",
+      "it": "che lavoro fa"
+    },
+    {
+      "en": "studies engineering",
+      "it": "studia ingegneria"
+    },
+    {
+      "en": "next to him",
+      "it": "accanto a lui"
+    },
+    {
+      "en": "his girlfriend",
+      "it": "la sua ragazza"
+    },
+    {
+      "en": "from Brazil",
+      "it": "dal Brasile"
+    },
+    {
+      "en": "very pretty",
+      "it": "molto carina"
+    },
+    {
+      "en": "not very often",
+      "it": "non molto spesso"
+    },
+    {
+      "en": "at Christmas",
+      "it": "a Natale"
+    },
+    {
+      "en": "in the summer",
+      "it": "d'estate"
+    },
+    {
+      "en": "do you miss him",
+      "it": "ti manca"
+    },
+    {
+      "en": "a lot",
+      "it": "molto"
+    },
+    {
+      "en": "talk on the phone",
+      "it": "parlare al telefono"
+    },
+    {
+      "en": "every Sunday",
+      "it": "ogni domenica"
+    },
+    {
+      "en": "Sofia",
+      "it": "Sofia (nome)"
+    },
+    {
+      "en": "Ben",
+      "it": "Ben (nome)"
+    },
+    {
+      "en": "photo",
+      "it": "foto"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "Tyler",
+      "it": "Tyler (nome)"
+    },
+    {
+      "en": "look",
+      "it": "assomigliare (con like)"
+    },
+    {
+      "en": "blond",
+      "it": "biondo"
+    },
+    {
+      "en": "hair",
+      "it": "capelli"
+    },
+    {
+      "en": "dark",
+      "it": "scuro"
+    },
+    {
+      "en": "older",
+      "it": "più grande"
+    },
+    {
+      "en": "younger",
+      "it": "più piccolo"
+    },
+    {
+      "en": "twenty-two",
+      "it": "ventidue"
+    },
+    {
+      "en": "student",
+      "it": "studente"
+    },
+    {
+      "en": "studies",
+      "it": "studia"
+    },
+    {
+      "en": "engineering",
+      "it": "ingegneria"
+    },
+    {
+      "en": "Texas",
+      "it": "Texas (stato americano)"
+    },
+    {
+      "en": "girl",
+      "it": "ragazza"
+    },
+    {
+      "en": "girlfriend",
+      "it": "ragazza, fidanzata"
+    },
+    {
+      "en": "Maria",
+      "it": "Maria (nome)"
+    },
+    {
+      "en": "Brazil",
+      "it": "Brasile"
+    },
+    {
+      "en": "pretty",
+      "it": "carino"
+    },
+    {
+      "en": "see",
+      "it": "vedi"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "Christmas",
+      "it": "Natale"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "miss",
+      "it": "sentire la mancanza di"
+    },
+    {
+      "en": "talk",
+      "it": "parliamo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "he's",
+      "it": "lui è, lui ha"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "who's",
+      "it": "chi è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "doesn't",
+      "it": "non (lui, lei)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    }
+  ]
+}

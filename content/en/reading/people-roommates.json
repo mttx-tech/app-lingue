@@ -1,0 +1,742 @@
+{
+  "id": "en.reading.people-roommates",
+  "level": "B1",
+  "topic": "people",
+  "title": "Living with Roommates",
+  "titleIt": "Vivere con i coinquilini",
+  "sentences": [
+    {
+      "en": "For the past two years, I've shared an apartment in Seattle with three other people.",
+      "it": "Negli ultimi due anni ho diviso un appartamento a Seattle con altre tre persone."
+    },
+    {
+      "en": "I found them through a website, so at first we were complete strangers.",
+      "it": "Li ho trovati tramite un sito, quindi all'inizio eravamo perfetti sconosciuti."
+    },
+    {
+      "en": "Now, they're some of my closest friends.",
+      "it": "Ora sono tra i miei amici più stretti."
+    },
+    {
+      "en": "Priya is a nurse who works night shifts, so we rarely see her during the week.",
+      "it": "Priya è un'infermiera che fa i turni di notte, quindi in settimana la vediamo raramente.",
+      "p": true
+    },
+    {
+      "en": "Tom is a musician who practices the guitar for hours every evening.",
+      "it": "Tom è un musicista che si esercita con la chitarra per ore ogni sera."
+    },
+    {
+      "en": "Elena, who is studying law, is the most organized person I've ever met.",
+      "it": "Elena, che studia giurisprudenza, è la persona più organizzata che io abbia mai conosciuto."
+    },
+    {
+      "en": "She's the one who created our cleaning schedule.",
+      "it": "È lei che ha creato i nostri turni per le pulizie."
+    },
+    {
+      "en": "Living with roommates has taught me a lot about patience.",
+      "it": "Vivere con dei coinquilini mi ha insegnato molto sulla pazienza.",
+      "p": true
+    },
+    {
+      "en": "You have to accept that other people have different habits.",
+      "it": "Devi accettare che gli altri abbiano abitudini diverse."
+    },
+    {
+      "en": "Tom leaves dirty socks in the living room, and I sometimes forget to buy toilet paper when it's my turn.",
+      "it": "Tom lascia i calzini sporchi in soggiorno e io a volte mi dimentico di comprare la carta igienica quando tocca a me."
+    },
+    {
+      "en": "We've had a few arguments, but we always talk things through at our monthly house meeting.",
+      "it": "Abbiamo avuto qualche discussione, ma ne parliamo sempre a fondo alla nostra riunione mensile di casa."
+    },
+    {
+      "en": "There are also many advantages.",
+      "it": "Ci sono anche molti vantaggi.",
+      "p": true
+    },
+    {
+      "en": "The rent is much cheaper, and there's always someone to talk to when you've had a bad day.",
+      "it": "L'affitto è molto più economico e c'è sempre qualcuno con cui parlare quando hai avuto una brutta giornata."
+    },
+    {
+      "en": "On Sunday evenings, we cook dinner together and watch a movie.",
+      "it": "La domenica sera prepariamo la cena insieme e guardiamo un film."
+    },
+    {
+      "en": "It feels like having a second family.",
+      "it": "È come avere una seconda famiglia."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "for the past two years",
+      "it": "negli ultimi due anni"
+    },
+    {
+      "en": "I've shared an apartment",
+      "it": "ho diviso un appartamento"
+    },
+    {
+      "en": "three other people",
+      "it": "altre tre persone"
+    },
+    {
+      "en": "through a website",
+      "it": "tramite un sito"
+    },
+    {
+      "en": "at first",
+      "it": "all'inizio"
+    },
+    {
+      "en": "complete strangers",
+      "it": "perfetti sconosciuti"
+    },
+    {
+      "en": "some of my closest friends",
+      "it": "tra i miei amici più stretti"
+    },
+    {
+      "en": "works night shifts",
+      "it": "fa i turni di notte"
+    },
+    {
+      "en": "during the week",
+      "it": "in settimana"
+    },
+    {
+      "en": "who practices the guitar",
+      "it": "che si esercita con la chitarra"
+    },
+    {
+      "en": "for hours",
+      "it": "per ore"
+    },
+    {
+      "en": "every evening",
+      "it": "ogni sera"
+    },
+    {
+      "en": "is studying law",
+      "it": "studia giurisprudenza"
+    },
+    {
+      "en": "the most organized person I've ever met",
+      "it": "la persona più organizzata che io abbia mai conosciuto"
+    },
+    {
+      "en": "she's the one who",
+      "it": "è lei che"
+    },
+    {
+      "en": "cleaning schedule",
+      "it": "turni per le pulizie"
+    },
+    {
+      "en": "has taught me a lot about",
+      "it": "mi ha insegnato molto su"
+    },
+    {
+      "en": "you have to accept",
+      "it": "devi accettare"
+    },
+    {
+      "en": "different habits",
+      "it": "abitudini diverse"
+    },
+    {
+      "en": "dirty socks",
+      "it": "calzini sporchi"
+    },
+    {
+      "en": "in the living room",
+      "it": "in soggiorno"
+    },
+    {
+      "en": "toilet paper",
+      "it": "carta igienica"
+    },
+    {
+      "en": "it's my turn",
+      "it": "tocca a me"
+    },
+    {
+      "en": "a few arguments",
+      "it": "qualche discussione"
+    },
+    {
+      "en": "talk things through",
+      "it": "parlarne a fondo"
+    },
+    {
+      "en": "monthly house meeting",
+      "it": "riunione mensile di casa"
+    },
+    {
+      "en": "someone to talk to",
+      "it": "qualcuno con cui parlare"
+    },
+    {
+      "en": "you've had a bad day",
+      "it": "hai avuto una brutta giornata"
+    },
+    {
+      "en": "on Sunday evenings",
+      "it": "la domenica sera"
+    },
+    {
+      "en": "cook dinner",
+      "it": "preparare la cena"
+    },
+    {
+      "en": "watch a movie",
+      "it": "guardare un film"
+    },
+    {
+      "en": "it feels like",
+      "it": "è come"
+    },
+    {
+      "en": "a second family",
+      "it": "una seconda famiglia"
+    },
+    {
+      "en": "roommates",
+      "it": "coinquilini"
+    },
+    {
+      "en": "past",
+      "it": "ultimo, passato"
+    },
+    {
+      "en": "shared",
+      "it": "diviso, condiviso"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "Seattle",
+      "it": "Seattle (città)"
+    },
+    {
+      "en": "found",
+      "it": "trovato"
+    },
+    {
+      "en": "website",
+      "it": "sito internet"
+    },
+    {
+      "en": "complete",
+      "it": "completo, perfetto"
+    },
+    {
+      "en": "strangers",
+      "it": "sconosciuti"
+    },
+    {
+      "en": "closest",
+      "it": "più stretto, più vicino"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "Priya",
+      "it": "Priya (nome)"
+    },
+    {
+      "en": "nurse",
+      "it": "infermiera"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "shifts",
+      "it": "turni"
+    },
+    {
+      "en": "rarely",
+      "it": "raramente"
+    },
+    {
+      "en": "Tom",
+      "it": "Tom (nome)"
+    },
+    {
+      "en": "musician",
+      "it": "musicista"
+    },
+    {
+      "en": "practices",
+      "it": "si esercita"
+    },
+    {
+      "en": "guitar",
+      "it": "chitarra"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "Elena",
+      "it": "Elena (nome)"
+    },
+    {
+      "en": "studying",
+      "it": "studiando"
+    },
+    {
+      "en": "law",
+      "it": "giurisprudenza, legge"
+    },
+    {
+      "en": "organized",
+      "it": "organizzato"
+    },
+    {
+      "en": "met",
+      "it": "conosciuto"
+    },
+    {
+      "en": "created",
+      "it": "creato"
+    },
+    {
+      "en": "cleaning",
+      "it": "pulizie"
+    },
+    {
+      "en": "schedule",
+      "it": "programma, turni"
+    },
+    {
+      "en": "living",
+      "it": "vivere"
+    },
+    {
+      "en": "taught",
+      "it": "insegnato"
+    },
+    {
+      "en": "patience",
+      "it": "pazienza"
+    },
+    {
+      "en": "accept",
+      "it": "accettare"
+    },
+    {
+      "en": "habits",
+      "it": "abitudini"
+    },
+    {
+      "en": "leaves",
+      "it": "lascia"
+    },
+    {
+      "en": "dirty",
+      "it": "sporco"
+    },
+    {
+      "en": "socks",
+      "it": "calzini"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "forget",
+      "it": "dimenticare"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "toilet",
+      "it": "gabinetto"
+    },
+    {
+      "en": "paper",
+      "it": "carta"
+    },
+    {
+      "en": "turn",
+      "it": "turno"
+    },
+    {
+      "en": "arguments",
+      "it": "discussioni"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "monthly",
+      "it": "mensile"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "meeting",
+      "it": "riunione"
+    },
+    {
+      "en": "advantages",
+      "it": "vantaggi"
+    },
+    {
+      "en": "rent",
+      "it": "affitto"
+    },
+    {
+      "en": "cheaper",
+      "it": "più economico"
+    },
+    {
+      "en": "bad",
+      "it": "brutto"
+    },
+    {
+      "en": "evenings",
+      "it": "sere"
+    },
+    {
+      "en": "cook",
+      "it": "cucinare"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "watch",
+      "it": "guardare"
+    },
+    {
+      "en": "movie",
+      "it": "film"
+    },
+    {
+      "en": "feels",
+      "it": "sembra"
+    },
+    {
+      "en": "having",
+      "it": "avere"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "we've",
+      "it": "noi abbiamo"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    }
+  ]
+}

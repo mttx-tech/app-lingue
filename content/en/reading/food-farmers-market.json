@@ -1,0 +1,806 @@
+{
+  "id": "en.reading.food-farmers-market",
+  "level": "B1",
+  "topic": "food",
+  "title": "The Farmers' Market",
+  "titleIt": "Il mercato dei contadini",
+  "sentences": [
+    {
+      "en": "Every Saturday morning, the parking lot behind our town hall turns into a farmers' market.",
+      "it": "Ogni sabato mattina il parcheggio dietro al municipio si trasforma in un mercato dei contadini."
+    },
+    {
+      "en": "It's a place where local farmers sell the food that they grow or make themselves.",
+      "it": "È un posto dove i contadini della zona vendono il cibo che coltivano o producono loro stessi."
+    },
+    {
+      "en": "I've been going there for years, and it has become my favorite part of the week.",
+      "it": "Ci vado da anni ed è diventato il mio momento preferito della settimana."
+    },
+    {
+      "en": "The first stand I always visit belongs to Mr. Carter, an old man whose family has grown apples for over a century.",
+      "it": "La prima bancarella che visito sempre è quella del signor Carter, un anziano la cui famiglia coltiva mele da più di un secolo.",
+      "p": true
+    },
+    {
+      "en": "He has at least ten different kinds, and he always lets me taste them before I buy.",
+      "it": "Ne ha almeno dieci varietà diverse e me le fa sempre assaggiare prima che io compri."
+    },
+    {
+      "en": "Next to him there's a young couple who sell goat cheese and fresh eggs.",
+      "it": "Accanto a lui c'è una giovane coppia che vende formaggio di capra e uova fresche."
+    },
+    {
+      "en": "Their chickens, which live outside all day, produce eggs with very bright yellow yolks.",
+      "it": "Le loro galline, che vivono all'aperto tutto il giorno, fanno uova con il tuorlo di un giallo molto acceso."
+    },
+    {
+      "en": "Shopping at the market is not always cheaper than going to the supermarket.",
+      "it": "Fare la spesa al mercato non è sempre più economico che andare al supermercato.",
+      "p": true
+    },
+    {
+      "en": "However, the fruit and vegetables are picked the day before, so they last longer and taste much better.",
+      "it": "Però la frutta e la verdura sono raccolte il giorno prima, quindi durano di più e hanno un sapore molto migliore."
+    },
+    {
+      "en": "I also like the fact that the money goes directly to the people who did the work.",
+      "it": "Mi piace anche il fatto che i soldi vadano direttamente alle persone che hanno fatto il lavoro."
+    },
+    {
+      "en": "But what I love most about the market is the atmosphere.",
+      "it": "Ma quello che amo di più del mercato è l'atmosfera.",
+      "p": true
+    },
+    {
+      "en": "There's usually someone playing music, and children run between the stands with ice cream on their faces.",
+      "it": "Di solito c'è qualcuno che suona e i bambini corrono tra le bancarelle con il gelato sulla faccia."
+    },
+    {
+      "en": "You meet your neighbors, you chat with the farmers, and you learn where your food comes from.",
+      "it": "Incontri i vicini, chiacchieri con i contadini e scopri da dove viene il tuo cibo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Saturday morning",
+      "it": "sabato mattina"
+    },
+    {
+      "en": "parking lot",
+      "it": "parcheggio"
+    },
+    {
+      "en": "town hall",
+      "it": "municipio"
+    },
+    {
+      "en": "turns into",
+      "it": "si trasforma in"
+    },
+    {
+      "en": "farmers' market",
+      "it": "mercato dei contadini"
+    },
+    {
+      "en": "local farmers",
+      "it": "contadini della zona"
+    },
+    {
+      "en": "that they grow or make themselves",
+      "it": "che coltivano o producono loro stessi"
+    },
+    {
+      "en": "I've been going there for years",
+      "it": "ci vado da anni"
+    },
+    {
+      "en": "has become",
+      "it": "è diventato"
+    },
+    {
+      "en": "my favorite part of the week",
+      "it": "il mio momento preferito della settimana"
+    },
+    {
+      "en": "belongs to",
+      "it": "appartiene a"
+    },
+    {
+      "en": "Mr. Carter",
+      "it": "il signor Carter"
+    },
+    {
+      "en": "whose family",
+      "it": "la cui famiglia"
+    },
+    {
+      "en": "has grown apples",
+      "it": "coltiva mele"
+    },
+    {
+      "en": "for over a century",
+      "it": "da più di un secolo"
+    },
+    {
+      "en": "at least",
+      "it": "almeno"
+    },
+    {
+      "en": "ten different kinds",
+      "it": "dieci varietà diverse"
+    },
+    {
+      "en": "lets me taste them",
+      "it": "me le fa assaggiare"
+    },
+    {
+      "en": "next to",
+      "it": "accanto a"
+    },
+    {
+      "en": "young couple",
+      "it": "giovane coppia"
+    },
+    {
+      "en": "goat cheese",
+      "it": "formaggio di capra"
+    },
+    {
+      "en": "fresh eggs",
+      "it": "uova fresche"
+    },
+    {
+      "en": "live outside",
+      "it": "vivono all'aperto"
+    },
+    {
+      "en": "all day",
+      "it": "tutto il giorno"
+    },
+    {
+      "en": "bright yellow yolks",
+      "it": "tuorli di un giallo acceso"
+    },
+    {
+      "en": "cheaper than",
+      "it": "più economico di"
+    },
+    {
+      "en": "are picked the day before",
+      "it": "sono raccolte il giorno prima"
+    },
+    {
+      "en": "last longer",
+      "it": "durano di più"
+    },
+    {
+      "en": "taste much better",
+      "it": "hanno un sapore molto migliore"
+    },
+    {
+      "en": "the fact that",
+      "it": "il fatto che"
+    },
+    {
+      "en": "goes directly to",
+      "it": "va direttamente a"
+    },
+    {
+      "en": "the people who did the work",
+      "it": "le persone che hanno fatto il lavoro"
+    },
+    {
+      "en": "what I love most",
+      "it": "quello che amo di più"
+    },
+    {
+      "en": "playing music",
+      "it": "che suona"
+    },
+    {
+      "en": "ice cream",
+      "it": "gelato"
+    },
+    {
+      "en": "on their faces",
+      "it": "sulla faccia"
+    },
+    {
+      "en": "you meet your neighbors",
+      "it": "incontri i vicini"
+    },
+    {
+      "en": "chat with",
+      "it": "chiacchierare con"
+    },
+    {
+      "en": "where your food comes from",
+      "it": "da dove viene il tuo cibo"
+    },
+    {
+      "en": "parking",
+      "it": "parcheggio"
+    },
+    {
+      "en": "lot",
+      "it": "area, terreno (parking lot: parcheggio)"
+    },
+    {
+      "en": "town",
+      "it": "città, paese"
+    },
+    {
+      "en": "hall",
+      "it": "sala (town hall: municipio)"
+    },
+    {
+      "en": "turns",
+      "it": "si trasforma"
+    },
+    {
+      "en": "farmers'",
+      "it": "dei contadini"
+    },
+    {
+      "en": "market",
+      "it": "mercato"
+    },
+    {
+      "en": "local",
+      "it": "del posto"
+    },
+    {
+      "en": "sell",
+      "it": "vendono"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "grow",
+      "it": "coltivano"
+    },
+    {
+      "en": "make",
+      "it": "producono"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "become",
+      "it": "diventato"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "stand",
+      "it": "bancarella"
+    },
+    {
+      "en": "visit",
+      "it": "visito"
+    },
+    {
+      "en": "belongs",
+      "it": "appartiene"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Carter",
+      "it": "Carter (cognome)"
+    },
+    {
+      "en": "grown",
+      "it": "coltivato"
+    },
+    {
+      "en": "apples",
+      "it": "mele"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "least",
+      "it": "minimo (at least: almeno)"
+    },
+    {
+      "en": "kinds",
+      "it": "tipi, varietà"
+    },
+    {
+      "en": "lets",
+      "it": "lascia"
+    },
+    {
+      "en": "taste",
+      "it": "assaggiare, avere un sapore"
+    },
+    {
+      "en": "buy",
+      "it": "compro"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "couple",
+      "it": "coppia"
+    },
+    {
+      "en": "goat",
+      "it": "capra"
+    },
+    {
+      "en": "cheese",
+      "it": "formaggio"
+    },
+    {
+      "en": "fresh",
+      "it": "fresco"
+    },
+    {
+      "en": "eggs",
+      "it": "uova"
+    },
+    {
+      "en": "chickens",
+      "it": "galline"
+    },
+    {
+      "en": "live",
+      "it": "vivono"
+    },
+    {
+      "en": "outside",
+      "it": "all'aperto, fuori"
+    },
+    {
+      "en": "produce",
+      "it": "producono"
+    },
+    {
+      "en": "bright",
+      "it": "acceso, brillante"
+    },
+    {
+      "en": "yellow",
+      "it": "giallo"
+    },
+    {
+      "en": "yolks",
+      "it": "tuorli"
+    },
+    {
+      "en": "shopping",
+      "it": "fare la spesa"
+    },
+    {
+      "en": "cheaper",
+      "it": "più economico"
+    },
+    {
+      "en": "supermarket",
+      "it": "supermercato"
+    },
+    {
+      "en": "fruit",
+      "it": "frutta"
+    },
+    {
+      "en": "vegetables",
+      "it": "verdure"
+    },
+    {
+      "en": "picked",
+      "it": "raccolto"
+    },
+    {
+      "en": "last",
+      "it": "durano"
+    },
+    {
+      "en": "longer",
+      "it": "più a lungo"
+    },
+    {
+      "en": "fact",
+      "it": "fatto"
+    },
+    {
+      "en": "directly",
+      "it": "direttamente"
+    },
+    {
+      "en": "love",
+      "it": "amo"
+    },
+    {
+      "en": "atmosphere",
+      "it": "atmosfera"
+    },
+    {
+      "en": "playing",
+      "it": "suonando"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "run",
+      "it": "corrono"
+    },
+    {
+      "en": "stands",
+      "it": "bancarelle"
+    },
+    {
+      "en": "ice",
+      "it": "ghiaccio"
+    },
+    {
+      "en": "cream",
+      "it": "crema (ice cream: gelato)"
+    },
+    {
+      "en": "faces",
+      "it": "facce"
+    },
+    {
+      "en": "meet",
+      "it": "incontri"
+    },
+    {
+      "en": "neighbors",
+      "it": "vicini di casa"
+    },
+    {
+      "en": "chat",
+      "it": "chiacchierare"
+    },
+    {
+      "en": "learn",
+      "it": "impari, scopri"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "themselves",
+      "it": "se stessi (loro)"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "whose",
+      "it": "di chi, il cui"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "children",
+      "it": "bambini, figli"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    },
+    {
+      "en": "place",
+      "it": "posto, luogo"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    }
+  ]
+}

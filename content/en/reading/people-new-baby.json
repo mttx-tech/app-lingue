@@ -1,0 +1,662 @@
+{
+  "id": "en.reading.people-new-baby",
+  "level": "A2",
+  "topic": "people",
+  "title": "The New Baby",
+  "titleIt": "Il nuovo arrivato",
+  "speakers": {
+    "A": "Nina",
+    "B": "Carlos"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Carlos! Congratulations! I heard the news!",
+      "it": "Carlos! Congratulazioni! Ho saputo la notizia!",
+      "speaker": "A"
+    },
+    {
+      "en": "Thanks, Nina! Yes, our son was born on Tuesday morning.",
+      "it": "Grazie, Nina! Sì, nostro figlio è nato martedì mattina.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's wonderful! What's his name?",
+      "it": "È meraviglioso! Come si chiama?",
+      "speaker": "A"
+    },
+    {
+      "en": "His name is Mateo, like my grandfather.",
+      "it": "Si chiama Mateo, come mio nonno.",
+      "speaker": "B"
+    },
+    {
+      "en": "What a beautiful name. How is your wife?",
+      "it": "Che bel nome. Come sta tua moglie?",
+      "speaker": "A"
+    },
+    {
+      "en": "She's tired, but she's doing well.",
+      "it": "È stanca, ma sta bene.",
+      "speaker": "B"
+    },
+    {
+      "en": "They came home from the hospital yesterday.",
+      "it": "Sono tornati a casa dall'ospedale ieri.",
+      "speaker": "B"
+    },
+    {
+      "en": "Do you have any photos?",
+      "it": "Hai qualche foto?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Of course! I have about five hundred on my phone.",
+      "it": "Certo! Ne ho circa cinquecento sul telefono.",
+      "speaker": "B"
+    },
+    {
+      "en": "Look, this is him on his first day.",
+      "it": "Guarda, questo è lui il primo giorno.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oh, he's so small! And he has so much hair!",
+      "it": "Oh, è così piccolo! E ha così tanti capelli!",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, everybody says he looks like me.",
+      "it": "Sì, tutti dicono che mi somiglia.",
+      "speaker": "B"
+    },
+    {
+      "en": "He has your nose, I think.",
+      "it": "Ha il tuo naso, credo.",
+      "speaker": "A"
+    },
+    {
+      "en": "Are you sleeping at all?",
+      "it": "Riesci a dormire un po'?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Not much. He wakes up every two or three hours.",
+      "it": "Non molto. Si sveglia ogni due o tre ore.",
+      "speaker": "B"
+    },
+    {
+      "en": "Last night, I slept for only four hours.",
+      "it": "Stanotte ho dormito solo quattro ore.",
+      "speaker": "B"
+    },
+    {
+      "en": "Welcome to the world of parents!",
+      "it": "Benvenuto nel mondo dei genitori!",
+      "speaker": "A"
+    },
+    {
+      "en": "If you need help, just call me.",
+      "it": "Se ti serve aiuto, chiamami e basta.",
+      "speaker": "A"
+    },
+    {
+      "en": "I can bring you dinner one evening.",
+      "it": "Posso portarvi la cena una sera.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's really kind of you. Thank you!",
+      "it": "È davvero gentile da parte tua. Grazie!",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I heard the news",
+      "it": "ho saputo la notizia"
+    },
+    {
+      "en": "our son was born",
+      "it": "nostro figlio è nato"
+    },
+    {
+      "en": "Tuesday morning",
+      "it": "martedì mattina"
+    },
+    {
+      "en": "that's wonderful",
+      "it": "è meraviglioso"
+    },
+    {
+      "en": "what's his name",
+      "it": "come si chiama"
+    },
+    {
+      "en": "his name is",
+      "it": "si chiama"
+    },
+    {
+      "en": "like my grandfather",
+      "it": "come mio nonno"
+    },
+    {
+      "en": "what a beautiful name",
+      "it": "che bel nome"
+    },
+    {
+      "en": "how is your wife",
+      "it": "come sta tua moglie"
+    },
+    {
+      "en": "she's doing well",
+      "it": "sta bene"
+    },
+    {
+      "en": "came home from the hospital",
+      "it": "sono tornati a casa dall'ospedale"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "five hundred",
+      "it": "cinquecento"
+    },
+    {
+      "en": "on my phone",
+      "it": "sul telefono"
+    },
+    {
+      "en": "on his first day",
+      "it": "il primo giorno"
+    },
+    {
+      "en": "so much hair",
+      "it": "così tanti capelli"
+    },
+    {
+      "en": "he looks like me",
+      "it": "mi somiglia"
+    },
+    {
+      "en": "are you sleeping at all",
+      "it": "riesci a dormire un po'"
+    },
+    {
+      "en": "not much",
+      "it": "non molto"
+    },
+    {
+      "en": "wakes up",
+      "it": "si sveglia"
+    },
+    {
+      "en": "every two or three hours",
+      "it": "ogni due o tre ore"
+    },
+    {
+      "en": "last night",
+      "it": "stanotte, ieri notte"
+    },
+    {
+      "en": "welcome to the world of parents",
+      "it": "benvenuto nel mondo dei genitori"
+    },
+    {
+      "en": "if you need help",
+      "it": "se ti serve aiuto"
+    },
+    {
+      "en": "just call me",
+      "it": "chiamami e basta"
+    },
+    {
+      "en": "one evening",
+      "it": "una sera"
+    },
+    {
+      "en": "that's really kind of you",
+      "it": "è davvero gentile da parte tua"
+    },
+    {
+      "en": "Nina",
+      "it": "Nina (nome)"
+    },
+    {
+      "en": "Carlos",
+      "it": "Carlos (nome)"
+    },
+    {
+      "en": "congratulations",
+      "it": "congratulazioni"
+    },
+    {
+      "en": "heard",
+      "it": "sentito, saputo"
+    },
+    {
+      "en": "news",
+      "it": "notizia"
+    },
+    {
+      "en": "son",
+      "it": "figlio"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "wonderful",
+      "it": "meraviglioso"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Mateo",
+      "it": "Mateo (nome)"
+    },
+    {
+      "en": "grandfather",
+      "it": "nonno"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "wife",
+      "it": "moglie"
+    },
+    {
+      "en": "tired",
+      "it": "stanco"
+    },
+    {
+      "en": "doing",
+      "it": "stando (doing well: sta bene)"
+    },
+    {
+      "en": "came",
+      "it": "sono tornati"
+    },
+    {
+      "en": "hospital",
+      "it": "ospedale"
+    },
+    {
+      "en": "photos",
+      "it": "foto"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "look",
+      "it": "guarda"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "hair",
+      "it": "capelli"
+    },
+    {
+      "en": "everybody",
+      "it": "tutti"
+    },
+    {
+      "en": "looks",
+      "it": "somiglia (con like)"
+    },
+    {
+      "en": "nose",
+      "it": "naso"
+    },
+    {
+      "en": "sleeping",
+      "it": "dormendo"
+    },
+    {
+      "en": "wakes",
+      "it": "si sveglia"
+    },
+    {
+      "en": "slept",
+      "it": "ho dormito"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "help",
+      "it": "aiuto"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "kind",
+      "it": "gentile"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "he's",
+      "it": "lui è, lui ha"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "yesterday",
+      "it": "ieri"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "Tuesday",
+      "it": "martedì"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "think",
+      "it": "pensare, credere"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    }
+  ]
+}

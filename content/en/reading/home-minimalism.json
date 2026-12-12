@@ -1,0 +1,970 @@
+{
+  "id": "en.reading.home-minimalism",
+  "level": "B2",
+  "topic": "home",
+  "title": "Living with Less",
+  "titleIt": "Vivere con meno",
+  "sentences": [
+    {
+      "en": "The average American home contains around three hundred thousand objects, according to one widely quoted estimate.",
+      "it": "Secondo una stima citata spesso, la casa americana media contiene circa trecentomila oggetti."
+    },
+    {
+      "en": "Whether or not that number is accurate, most of us own far more than we need.",
+      "it": "Che il numero sia esatto o no, quasi tutti possediamo molto più di quanto ci serva."
+    },
+    {
+      "en": "Our closets are full of clothes we never wear, our drawers are full of cables we can't identify, and our garages are often so crowded that there's no room for the car.",
+      "it": "I nostri armadi sono pieni di vestiti che non mettiamo mai, i cassetti pieni di cavi che non sappiamo riconoscere e i garage spesso così ingombri che non c'è posto per la macchina."
+    },
+    {
+      "en": "In response, a growing number of people have embraced minimalism, a lifestyle based on owning fewer things.",
+      "it": "In risposta, un numero crescente di persone ha abbracciato il minimalismo, uno stile di vita basato sul possedere meno cose.",
+      "p": true
+    },
+    {
+      "en": "The idea became particularly popular thanks to the Japanese organizing consultant Marie Kondo.",
+      "it": "L'idea è diventata particolarmente popolare grazie alla consulente giapponese dell'ordine Marie Kondo."
+    },
+    {
+      "en": "Her method is simple: hold each object in your hands and ask yourself whether it \"sparks joy.\"",
+      "it": "Il suo metodo è semplice: tenere ogni oggetto tra le mani e chiedersi se «suscita gioia»."
+    },
+    {
+      "en": "If it doesn't, you thank it and let it go.",
+      "it": "Se non lo fa, lo si ringrazia e lo si lascia andare."
+    },
+    {
+      "en": "Supporters claim that decluttering has benefits that go well beyond a tidy home.",
+      "it": "I sostenitori affermano che fare ordine abbia benefici che vanno ben oltre una casa in ordine.",
+      "p": true
+    },
+    {
+      "en": "They say it reduces stress, saves time spent cleaning and searching for things, and helps people spend money more consciously.",
+      "it": "Dicono che riduce lo stress, fa risparmiare il tempo passato a pulire e a cercare le cose e aiuta a spendere i soldi in modo più consapevole."
+    },
+    {
+      "en": "Some even describe it as liberating, as if they had been carrying a heavy weight without realizing it.",
+      "it": "Alcuni lo descrivono perfino come liberatorio, come se avessero portato un peso enorme senza rendersene conto."
+    },
+    {
+      "en": "Critics, however, argue that minimalism can easily become another form of consumerism.",
+      "it": "I critici, però, sostengono che il minimalismo possa facilmente diventare un'altra forma di consumismo.",
+      "p": true
+    },
+    {
+      "en": "Many people throw away perfectly good items, only to buy expensive \"minimalist\" replacements in neutral colors.",
+      "it": "Molte persone buttano via oggetti in perfetto stato solo per comprare costosi sostituti «minimalisti» in colori neutri."
+    },
+    {
+      "en": "Others point out that getting rid of possessions is a luxury: for families on a tight budget, keeping things just in case is often a practical necessity.",
+      "it": "Altri fanno notare che liberarsi delle proprie cose è un lusso: per le famiglie con un budget ridotto, tenere le cose per ogni evenienza è spesso una necessità pratica."
+    },
+    {
+      "en": "Perhaps the real lesson is not to own as little as possible, but to think more carefully before we bring something new into our homes.",
+      "it": "Forse la vera lezione non è possedere il meno possibile, ma pensarci più attentamente prima di portare in casa qualcosa di nuovo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the average American home",
+      "it": "la casa americana media"
+    },
+    {
+      "en": "three hundred thousand objects",
+      "it": "trecentomila oggetti"
+    },
+    {
+      "en": "according to",
+      "it": "secondo"
+    },
+    {
+      "en": "widely quoted estimate",
+      "it": "stima citata spesso"
+    },
+    {
+      "en": "whether or not",
+      "it": "che... o no"
+    },
+    {
+      "en": "far more than we need",
+      "it": "molto più di quanto ci serva"
+    },
+    {
+      "en": "clothes we never wear",
+      "it": "vestiti che non mettiamo mai"
+    },
+    {
+      "en": "cables we can't identify",
+      "it": "cavi che non sappiamo riconoscere"
+    },
+    {
+      "en": "there's no room for the car",
+      "it": "non c'è posto per la macchina"
+    },
+    {
+      "en": "in response",
+      "it": "in risposta"
+    },
+    {
+      "en": "a growing number of people",
+      "it": "un numero crescente di persone"
+    },
+    {
+      "en": "have embraced minimalism",
+      "it": "hanno abbracciato il minimalismo"
+    },
+    {
+      "en": "a lifestyle based on",
+      "it": "uno stile di vita basato su"
+    },
+    {
+      "en": "owning fewer things",
+      "it": "possedere meno cose"
+    },
+    {
+      "en": "particularly popular",
+      "it": "particolarmente popolare"
+    },
+    {
+      "en": "thanks to",
+      "it": "grazie a"
+    },
+    {
+      "en": "organizing consultant",
+      "it": "consulente dell'ordine"
+    },
+    {
+      "en": "Marie Kondo",
+      "it": "Marie Kondo (consulente giapponese)"
+    },
+    {
+      "en": "hold each object in your hands",
+      "it": "tenere ogni oggetto tra le mani"
+    },
+    {
+      "en": "ask yourself whether",
+      "it": "chiedersi se"
+    },
+    {
+      "en": "sparks joy",
+      "it": "suscita gioia"
+    },
+    {
+      "en": "let it go",
+      "it": "lasciarlo andare"
+    },
+    {
+      "en": "supporters claim that",
+      "it": "i sostenitori affermano che"
+    },
+    {
+      "en": "decluttering",
+      "it": "fare ordine (eliminando il superfluo)"
+    },
+    {
+      "en": "go well beyond",
+      "it": "vanno ben oltre"
+    },
+    {
+      "en": "a tidy home",
+      "it": "una casa in ordine"
+    },
+    {
+      "en": "reduces stress",
+      "it": "riduce lo stress"
+    },
+    {
+      "en": "saves time",
+      "it": "fa risparmiare tempo"
+    },
+    {
+      "en": "searching for things",
+      "it": "cercare le cose"
+    },
+    {
+      "en": "spend money more consciously",
+      "it": "spendere i soldi in modo più consapevole"
+    },
+    {
+      "en": "as if they had been carrying a heavy weight",
+      "it": "come se avessero portato un peso enorme"
+    },
+    {
+      "en": "without realizing it",
+      "it": "senza rendersene conto"
+    },
+    {
+      "en": "critics, however, argue that",
+      "it": "i critici, però, sostengono che"
+    },
+    {
+      "en": "another form of consumerism",
+      "it": "un'altra forma di consumismo"
+    },
+    {
+      "en": "throw away perfectly good items",
+      "it": "buttano via oggetti in perfetto stato"
+    },
+    {
+      "en": "only to buy",
+      "it": "solo per comprare"
+    },
+    {
+      "en": "neutral colors",
+      "it": "colori neutri"
+    },
+    {
+      "en": "point out that",
+      "it": "fanno notare che"
+    },
+    {
+      "en": "getting rid of possessions",
+      "it": "liberarsi delle proprie cose"
+    },
+    {
+      "en": "on a tight budget",
+      "it": "con un budget ridotto"
+    },
+    {
+      "en": "just in case",
+      "it": "per ogni evenienza"
+    },
+    {
+      "en": "a practical necessity",
+      "it": "una necessità pratica"
+    },
+    {
+      "en": "the real lesson",
+      "it": "la vera lezione"
+    },
+    {
+      "en": "as little as possible",
+      "it": "il meno possibile"
+    },
+    {
+      "en": "think more carefully",
+      "it": "pensarci più attentamente"
+    },
+    {
+      "en": "bring something new into our homes",
+      "it": "portare in casa qualcosa di nuovo"
+    },
+    {
+      "en": "average",
+      "it": "medio"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "contains",
+      "it": "contiene"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "objects",
+      "it": "oggetti"
+    },
+    {
+      "en": "according",
+      "it": "secondo (according to)"
+    },
+    {
+      "en": "widely",
+      "it": "ampiamente"
+    },
+    {
+      "en": "quoted",
+      "it": "citato"
+    },
+    {
+      "en": "estimate",
+      "it": "stima"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "accurate",
+      "it": "esatto, preciso"
+    },
+    {
+      "en": "own",
+      "it": "possediamo"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "closets",
+      "it": "armadi"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "clothes",
+      "it": "vestiti"
+    },
+    {
+      "en": "wear",
+      "it": "indossare"
+    },
+    {
+      "en": "drawers",
+      "it": "cassetti"
+    },
+    {
+      "en": "cables",
+      "it": "cavi"
+    },
+    {
+      "en": "identify",
+      "it": "riconoscere, identificare"
+    },
+    {
+      "en": "garages",
+      "it": "garage"
+    },
+    {
+      "en": "crowded",
+      "it": "ingombro, affollato"
+    },
+    {
+      "en": "room",
+      "it": "spazio, posto"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "response",
+      "it": "risposta"
+    },
+    {
+      "en": "growing",
+      "it": "crescente"
+    },
+    {
+      "en": "embraced",
+      "it": "abbracciato"
+    },
+    {
+      "en": "minimalism",
+      "it": "minimalismo"
+    },
+    {
+      "en": "lifestyle",
+      "it": "stile di vita"
+    },
+    {
+      "en": "based",
+      "it": "basato"
+    },
+    {
+      "en": "owning",
+      "it": "possedere"
+    },
+    {
+      "en": "fewer",
+      "it": "meno"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "particularly",
+      "it": "particolarmente"
+    },
+    {
+      "en": "popular",
+      "it": "popolare"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie (thanks to: grazie a)"
+    },
+    {
+      "en": "Japanese",
+      "it": "giapponese"
+    },
+    {
+      "en": "organizing",
+      "it": "organizzare, ordine"
+    },
+    {
+      "en": "consultant",
+      "it": "consulente"
+    },
+    {
+      "en": "Marie",
+      "it": "Marie (nome)"
+    },
+    {
+      "en": "Kondo",
+      "it": "Kondo (cognome)"
+    },
+    {
+      "en": "method",
+      "it": "metodo"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "hold",
+      "it": "tenere"
+    },
+    {
+      "en": "object",
+      "it": "oggetto"
+    },
+    {
+      "en": "hands",
+      "it": "mani"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "sparks",
+      "it": "accende, suscita"
+    },
+    {
+      "en": "joy",
+      "it": "gioia"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare"
+    },
+    {
+      "en": "supporters",
+      "it": "sostenitori"
+    },
+    {
+      "en": "claim",
+      "it": "affermano"
+    },
+    {
+      "en": "benefits",
+      "it": "benefici"
+    },
+    {
+      "en": "tidy",
+      "it": "in ordine"
+    },
+    {
+      "en": "reduces",
+      "it": "riduce"
+    },
+    {
+      "en": "stress",
+      "it": "stress"
+    },
+    {
+      "en": "saves",
+      "it": "fa risparmiare"
+    },
+    {
+      "en": "spent",
+      "it": "passato"
+    },
+    {
+      "en": "cleaning",
+      "it": "pulire"
+    },
+    {
+      "en": "searching",
+      "it": "cercare"
+    },
+    {
+      "en": "helps",
+      "it": "aiuta"
+    },
+    {
+      "en": "spend",
+      "it": "spendere"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "consciously",
+      "it": "consapevolmente"
+    },
+    {
+      "en": "describe",
+      "it": "descrivono"
+    },
+    {
+      "en": "liberating",
+      "it": "liberatorio"
+    },
+    {
+      "en": "carrying",
+      "it": "portare"
+    },
+    {
+      "en": "heavy",
+      "it": "pesante"
+    },
+    {
+      "en": "weight",
+      "it": "peso"
+    },
+    {
+      "en": "realizing",
+      "it": "rendersi conto"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "argue",
+      "it": "sostengono"
+    },
+    {
+      "en": "easily",
+      "it": "facilmente"
+    },
+    {
+      "en": "form",
+      "it": "forma"
+    },
+    {
+      "en": "consumerism",
+      "it": "consumismo"
+    },
+    {
+      "en": "throw",
+      "it": "buttare"
+    },
+    {
+      "en": "perfectly",
+      "it": "perfettamente"
+    },
+    {
+      "en": "items",
+      "it": "oggetti"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "expensive",
+      "it": "costoso"
+    },
+    {
+      "en": "minimalist",
+      "it": "minimalista"
+    },
+    {
+      "en": "replacements",
+      "it": "sostituti"
+    },
+    {
+      "en": "neutral",
+      "it": "neutro"
+    },
+    {
+      "en": "colors",
+      "it": "colori"
+    },
+    {
+      "en": "getting",
+      "it": "liberarsi (getting rid of)"
+    },
+    {
+      "en": "rid",
+      "it": "libero (get rid of: liberarsi di)"
+    },
+    {
+      "en": "possessions",
+      "it": "averi, cose possedute"
+    },
+    {
+      "en": "luxury",
+      "it": "lusso"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "tight",
+      "it": "stretto, ridotto"
+    },
+    {
+      "en": "budget",
+      "it": "budget"
+    },
+    {
+      "en": "keeping",
+      "it": "tenere"
+    },
+    {
+      "en": "case",
+      "it": "caso"
+    },
+    {
+      "en": "practical",
+      "it": "pratico"
+    },
+    {
+      "en": "necessity",
+      "it": "necessità"
+    },
+    {
+      "en": "real",
+      "it": "vero"
+    },
+    {
+      "en": "lesson",
+      "it": "lezione"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "think",
+      "it": "pensare"
+    },
+    {
+      "en": "carefully",
+      "it": "attentamente"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "homes",
+      "it": "case"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "yourself",
+      "it": "te stesso"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "doesn't",
+      "it": "non (lui, lei)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "around",
+      "it": "intorno, circa"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "beyond",
+      "it": "oltre"
+    },
+    {
+      "en": "point",
+      "it": "punto"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    }
+  ]
+}

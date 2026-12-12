@@ -1,0 +1,1120 @@
+{
+  "id": "en.reading.food-trial-shift",
+  "level": "B2",
+  "topic": "food",
+  "title": "The Job Interview",
+  "titleIt": "Il colloquio di lavoro",
+  "speakers": {
+    "A": "Chef Rivera",
+    "B": "Daniel"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Thanks for coming in, Daniel. Have a seat.",
+      "it": "Grazie di essere venuto, Daniel. Si accomodi.",
+      "speaker": "A"
+    },
+    {
+      "en": "I've had a look at your résumé.",
+      "it": "Ho dato un'occhiata al suo curriculum.",
+      "speaker": "A"
+    },
+    {
+      "en": "You've worked in two restaurants already, haven't you?",
+      "it": "Ha già lavorato in due ristoranti, vero?",
+      "speaker": "A"
+    },
+    {
+      "en": "That's right.",
+      "it": "Esatto.",
+      "speaker": "B"
+    },
+    {
+      "en": "I spent two years as a line cook at a diner, and then a year at a seafood restaurant in Portland.",
+      "it": "Ho passato due anni come cuoco di linea in una tavola calda e poi un anno in un ristorante di pesce a Portland.",
+      "speaker": "B"
+    },
+    {
+      "en": "And why did you leave the last one?",
+      "it": "E perché ha lasciato l'ultimo?",
+      "speaker": "A"
+    },
+    {
+      "en": "Honestly, I felt I'd stopped learning.",
+      "it": "Sinceramente, sentivo di aver smesso di imparare.",
+      "speaker": "B"
+    },
+    {
+      "en": "The menu hadn't changed in years, and I wanted to work somewhere more creative.",
+      "it": "Il menù non cambiava da anni e volevo lavorare in un posto più creativo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Well, creative is one word for it.",
+      "it": "Beh, creativo è un modo di dirlo.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Our menu changes every two weeks, so you'd need to adapt quickly.",
+      "it": "Il nostro menù cambia ogni due settimane, quindi dovrebbe adattarsi in fretta.",
+      "speaker": "A"
+    },
+    {
+      "en": "How do you handle pressure?",
+      "it": "Come gestisce la pressione?",
+      "speaker": "A"
+    },
+    {
+      "en": "On Saturday nights, we serve over two hundred covers.",
+      "it": "Il sabato sera serviamo più di duecento coperti.",
+      "speaker": "A"
+    },
+    {
+      "en": "I actually work better under pressure.",
+      "it": "In realtà lavoro meglio sotto pressione.",
+      "speaker": "B"
+    },
+    {
+      "en": "At the diner, I was often alone on the grill during the breakfast rush.",
+      "it": "Alla tavola calda ero spesso da solo alla griglia durante la ressa della colazione.",
+      "speaker": "B"
+    },
+    {
+      "en": "I learned to stay calm and keep my station organized.",
+      "it": "Ho imparato a restare calmo e a tenere in ordine la mia postazione.",
+      "speaker": "B"
+    },
+    {
+      "en": "Good. Tell me about a time you made a mistake in the kitchen.",
+      "it": "Bene. Mi parli di una volta in cui ha commesso un errore in cucina.",
+      "speaker": "A"
+    },
+    {
+      "en": "Once, I misread a ticket and sent out a dish with peanuts to a customer with a nut allergy.",
+      "it": "Una volta ho letto male una comanda e ho mandato in sala un piatto con le arachidi a un cliente allergico alla frutta secca.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Fortunately, the server noticed before the customer started eating.",
+      "it": "Per fortuna il cameriere se n'è accorto prima che il cliente cominciasse a mangiare.",
+      "speaker": "B"
+    },
+    {
+      "en": "Since then, I always double-check every ticket for allergies, however busy we are.",
+      "it": "Da allora controllo sempre due volte ogni comanda per le allergie, per quanto siamo impegnati.",
+      "speaker": "B"
+    },
+    {
+      "en": "I appreciate your honesty. Mistakes happen, but that's exactly the right lesson to learn.",
+      "it": "Apprezzo la sua sincerità. Gli errori capitano, ma è proprio la lezione giusta da imparare.",
+      "speaker": "A"
+    },
+    {
+      "en": "What would you say is your biggest weakness?",
+      "it": "Quale direbbe che è il suo punto debole più grande?",
+      "speaker": "A"
+    },
+    {
+      "en": "I'm not very experienced with pastry.",
+      "it": "Non ho molta esperienza in pasticceria.",
+      "speaker": "B"
+    },
+    {
+      "en": "But I'm eager to learn, and I've been taking an evening course.",
+      "it": "Ma ho molta voglia di imparare e sto seguendo un corso serale.",
+      "speaker": "B"
+    },
+    {
+      "en": "All right. Here's what I'd suggest.",
+      "it": "Va bene. Ecco cosa le proporrei.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Come in on Thursday for a trial shift, so we can see how you work with the team.",
+      "it": "Venga giovedì per un turno di prova, così vediamo come lavora con la squadra.",
+      "speaker": "A"
+    },
+    {
+      "en": "If it goes well, we'll talk about a contract.",
+      "it": "Se va bene, parleremo di un contratto.",
+      "speaker": "A"
+    },
+    {
+      "en": "That sounds great. What time should I be here?",
+      "it": "Mi sembra ottimo. A che ora devo essere qui?",
+      "speaker": "B"
+    },
+    {
+      "en": "Three o'clock. Bring your own knives and non-slip shoes.",
+      "it": "Alle tre. Porti i suoi coltelli e delle scarpe antiscivolo.",
+      "speaker": "A"
+    },
+    {
+      "en": "I will. Thank you for the opportunity, Chef.",
+      "it": "Lo farò. Grazie per l'opportunità, chef.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "thanks for coming in",
+      "it": "grazie di essere venuto"
+    },
+    {
+      "en": "have a seat",
+      "it": "si accomodi"
+    },
+    {
+      "en": "I've had a look at",
+      "it": "ho dato un'occhiata a"
+    },
+    {
+      "en": "you've worked in",
+      "it": "ha lavorato in"
+    },
+    {
+      "en": "haven't you",
+      "it": "vero"
+    },
+    {
+      "en": "that's right",
+      "it": "esatto"
+    },
+    {
+      "en": "I spent two years as",
+      "it": "ho passato due anni come"
+    },
+    {
+      "en": "line cook",
+      "it": "cuoco di linea (addetto a una postazione)"
+    },
+    {
+      "en": "seafood restaurant",
+      "it": "ristorante di pesce"
+    },
+    {
+      "en": "why did you leave",
+      "it": "perché ha lasciato"
+    },
+    {
+      "en": "the last one",
+      "it": "l'ultimo"
+    },
+    {
+      "en": "I felt I'd stopped learning",
+      "it": "sentivo di aver smesso di imparare"
+    },
+    {
+      "en": "hadn't changed in years",
+      "it": "non cambiava da anni"
+    },
+    {
+      "en": "is one word for it",
+      "it": "è un modo di dirlo"
+    },
+    {
+      "en": "every two weeks",
+      "it": "ogni due settimane"
+    },
+    {
+      "en": "you'd need to adapt",
+      "it": "dovrebbe adattarsi"
+    },
+    {
+      "en": "how do you handle pressure",
+      "it": "come gestisce la pressione"
+    },
+    {
+      "en": "on Saturday nights",
+      "it": "il sabato sera"
+    },
+    {
+      "en": "over two hundred covers",
+      "it": "più di duecento coperti"
+    },
+    {
+      "en": "under pressure",
+      "it": "sotto pressione"
+    },
+    {
+      "en": "on the grill",
+      "it": "alla griglia"
+    },
+    {
+      "en": "the breakfast rush",
+      "it": "la ressa della colazione"
+    },
+    {
+      "en": "stay calm",
+      "it": "restare calmo"
+    },
+    {
+      "en": "keep my station organized",
+      "it": "tenere in ordine la mia postazione"
+    },
+    {
+      "en": "tell me about a time",
+      "it": "mi parli di una volta in cui"
+    },
+    {
+      "en": "made a mistake",
+      "it": "ho commesso un errore"
+    },
+    {
+      "en": "misread a ticket",
+      "it": "ho letto male una comanda"
+    },
+    {
+      "en": "sent out a dish",
+      "it": "ho mandato in sala un piatto"
+    },
+    {
+      "en": "with a nut allergy",
+      "it": "allergico alla frutta secca"
+    },
+    {
+      "en": "started eating",
+      "it": "cominciasse a mangiare"
+    },
+    {
+      "en": "since then",
+      "it": "da allora"
+    },
+    {
+      "en": "double-check",
+      "it": "controllare due volte"
+    },
+    {
+      "en": "however busy we are",
+      "it": "per quanto siamo impegnati"
+    },
+    {
+      "en": "I appreciate your honesty",
+      "it": "apprezzo la sua sincerità"
+    },
+    {
+      "en": "mistakes happen",
+      "it": "gli errori capitano"
+    },
+    {
+      "en": "the right lesson to learn",
+      "it": "la lezione giusta da imparare"
+    },
+    {
+      "en": "what would you say",
+      "it": "cosa direbbe"
+    },
+    {
+      "en": "biggest weakness",
+      "it": "punto debole più grande"
+    },
+    {
+      "en": "not very experienced with",
+      "it": "non ho molta esperienza in"
+    },
+    {
+      "en": "I'm eager to learn",
+      "it": "ho molta voglia di imparare"
+    },
+    {
+      "en": "I've been taking an evening course",
+      "it": "sto seguendo un corso serale"
+    },
+    {
+      "en": "all right",
+      "it": "va bene"
+    },
+    {
+      "en": "here's what I'd suggest",
+      "it": "ecco cosa le proporrei"
+    },
+    {
+      "en": "come in",
+      "it": "venga"
+    },
+    {
+      "en": "trial shift",
+      "it": "turno di prova"
+    },
+    {
+      "en": "with the team",
+      "it": "con la squadra"
+    },
+    {
+      "en": "if it goes well",
+      "it": "se va bene"
+    },
+    {
+      "en": "talk about a contract",
+      "it": "parlare di un contratto"
+    },
+    {
+      "en": "that sounds great",
+      "it": "mi sembra ottimo"
+    },
+    {
+      "en": "what time",
+      "it": "a che ora"
+    },
+    {
+      "en": "three o'clock",
+      "it": "le tre"
+    },
+    {
+      "en": "bring your own knives",
+      "it": "porti i suoi coltelli"
+    },
+    {
+      "en": "non-slip shoes",
+      "it": "scarpe antiscivolo"
+    },
+    {
+      "en": "thank you for the opportunity",
+      "it": "grazie per l'opportunità"
+    },
+    {
+      "en": "Chef",
+      "it": "chef"
+    },
+    {
+      "en": "Daniel",
+      "it": "Daniel (nome)"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "coming",
+      "it": "venire"
+    },
+    {
+      "en": "seat",
+      "it": "posto a sedere"
+    },
+    {
+      "en": "look",
+      "it": "occhiata"
+    },
+    {
+      "en": "résumé",
+      "it": "curriculum"
+    },
+    {
+      "en": "worked",
+      "it": "lavorato"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "right",
+      "it": "giusto, esatto"
+    },
+    {
+      "en": "spent",
+      "it": "passato"
+    },
+    {
+      "en": "line",
+      "it": "linea"
+    },
+    {
+      "en": "cook",
+      "it": "cuoco"
+    },
+    {
+      "en": "diner",
+      "it": "tavola calda"
+    },
+    {
+      "en": "seafood",
+      "it": "pesce, frutti di mare"
+    },
+    {
+      "en": "restaurant",
+      "it": "ristorante"
+    },
+    {
+      "en": "Portland",
+      "it": "Portland (città)"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare"
+    },
+    {
+      "en": "honestly",
+      "it": "sinceramente"
+    },
+    {
+      "en": "felt",
+      "it": "sentivo"
+    },
+    {
+      "en": "I'd",
+      "it": "io avevo"
+    },
+    {
+      "en": "stopped",
+      "it": "smesso"
+    },
+    {
+      "en": "learning",
+      "it": "imparare"
+    },
+    {
+      "en": "menu",
+      "it": "menù"
+    },
+    {
+      "en": "changed",
+      "it": "cambiato"
+    },
+    {
+      "en": "wanted",
+      "it": "volevo"
+    },
+    {
+      "en": "work",
+      "it": "lavorare"
+    },
+    {
+      "en": "somewhere",
+      "it": "da qualche parte, in un posto"
+    },
+    {
+      "en": "creative",
+      "it": "creativo"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "changes",
+      "it": "cambia"
+    },
+    {
+      "en": "you'd",
+      "it": "lei + condizionale"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "adapt",
+      "it": "adattarsi"
+    },
+    {
+      "en": "quickly",
+      "it": "in fretta"
+    },
+    {
+      "en": "handle",
+      "it": "gestire"
+    },
+    {
+      "en": "pressure",
+      "it": "pressione"
+    },
+    {
+      "en": "nights",
+      "it": "sere, notti"
+    },
+    {
+      "en": "serve",
+      "it": "serviamo"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "covers",
+      "it": "coperti"
+    },
+    {
+      "en": "actually",
+      "it": "in realtà"
+    },
+    {
+      "en": "better",
+      "it": "meglio"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    },
+    {
+      "en": "grill",
+      "it": "griglia"
+    },
+    {
+      "en": "breakfast",
+      "it": "colazione"
+    },
+    {
+      "en": "rush",
+      "it": "ressa, ora di punta"
+    },
+    {
+      "en": "learned",
+      "it": "imparato"
+    },
+    {
+      "en": "stay",
+      "it": "restare"
+    },
+    {
+      "en": "calm",
+      "it": "calmo"
+    },
+    {
+      "en": "keep",
+      "it": "tenere"
+    },
+    {
+      "en": "station",
+      "it": "postazione"
+    },
+    {
+      "en": "organized",
+      "it": "in ordine"
+    },
+    {
+      "en": "tell",
+      "it": "dire, raccontare"
+    },
+    {
+      "en": "made",
+      "it": "commesso, fatto"
+    },
+    {
+      "en": "mistake",
+      "it": "errore"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "misread",
+      "it": "letto male"
+    },
+    {
+      "en": "ticket",
+      "it": "comanda"
+    },
+    {
+      "en": "sent",
+      "it": "mandato"
+    },
+    {
+      "en": "dish",
+      "it": "piatto"
+    },
+    {
+      "en": "peanuts",
+      "it": "arachidi"
+    },
+    {
+      "en": "customer",
+      "it": "cliente"
+    },
+    {
+      "en": "nut",
+      "it": "frutta secca, noce"
+    },
+    {
+      "en": "allergy",
+      "it": "allergia"
+    },
+    {
+      "en": "fortunately",
+      "it": "per fortuna"
+    },
+    {
+      "en": "server",
+      "it": "cameriere"
+    },
+    {
+      "en": "noticed",
+      "it": "si è accorto"
+    },
+    {
+      "en": "started",
+      "it": "cominciato"
+    },
+    {
+      "en": "eating",
+      "it": "mangiare"
+    },
+    {
+      "en": "allergies",
+      "it": "allergie"
+    },
+    {
+      "en": "busy",
+      "it": "impegnato, pieno di lavoro"
+    },
+    {
+      "en": "appreciate",
+      "it": "apprezzo"
+    },
+    {
+      "en": "honesty",
+      "it": "sincerità, onestà"
+    },
+    {
+      "en": "mistakes",
+      "it": "errori"
+    },
+    {
+      "en": "happen",
+      "it": "capitano"
+    },
+    {
+      "en": "exactly",
+      "it": "esattamente"
+    },
+    {
+      "en": "lesson",
+      "it": "lezione"
+    },
+    {
+      "en": "learn",
+      "it": "imparare"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "biggest",
+      "it": "più grande"
+    },
+    {
+      "en": "weakness",
+      "it": "punto debole"
+    },
+    {
+      "en": "experienced",
+      "it": "esperto"
+    },
+    {
+      "en": "pastry",
+      "it": "pasticceria"
+    },
+    {
+      "en": "eager",
+      "it": "desideroso"
+    },
+    {
+      "en": "taking",
+      "it": "seguendo (un corso)"
+    },
+    {
+      "en": "evening",
+      "it": "serale, sera"
+    },
+    {
+      "en": "course",
+      "it": "corso"
+    },
+    {
+      "en": "suggest",
+      "it": "proporre, suggerire"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "trial",
+      "it": "prova"
+    },
+    {
+      "en": "shift",
+      "it": "turno"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "team",
+      "it": "squadra"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "contract",
+      "it": "contratto"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "o'clock",
+      "it": "in punto (ora)"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "knives",
+      "it": "coltelli"
+    },
+    {
+      "en": "non-slip",
+      "it": "antiscivolo"
+    },
+    {
+      "en": "shoes",
+      "it": "scarpe"
+    },
+    {
+      "en": "opportunity",
+      "it": "opportunità"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "haven't",
+      "it": "non ho, non hanno"
+    },
+    {
+      "en": "hadn't",
+      "it": "non aveva"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "we'll",
+      "it": "noi + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "Thursday",
+      "it": "giovedì"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    }
+  ]
+}

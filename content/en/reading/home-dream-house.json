@@ -1,0 +1,562 @@
+{
+  "id": "en.reading.home-dream-house",
+  "level": "A2",
+  "topic": "home",
+  "title": "My Dream House",
+  "titleIt": "La casa dei miei sogni",
+  "sentences": [
+    {
+      "en": "Right now, I live in a tiny studio apartment in the city.",
+      "it": "In questo momento vivo in un minuscolo monolocale in città."
+    },
+    {
+      "en": "It's cheaper than a bigger apartment, and it's close to everything.",
+      "it": "È più economico di un appartamento più grande ed è vicino a tutto."
+    },
+    {
+      "en": "But one day, I want to live in a very different place.",
+      "it": "Ma un giorno voglio vivere in un posto molto diverso."
+    },
+    {
+      "en": "My dream house is in the mountains, near a lake.",
+      "it": "La casa dei miei sogni è in montagna, vicino a un lago.",
+      "p": true
+    },
+    {
+      "en": "It's made of wood and stone, and it has a big porch where I can sit and read.",
+      "it": "È fatta di legno e pietra e ha un grande portico dove posso sedermi a leggere."
+    },
+    {
+      "en": "It isn't the biggest house in the world, but it's much bigger than my studio!",
+      "it": "Non è la casa più grande del mondo, ma è molto più grande del mio monolocale!"
+    },
+    {
+      "en": "Inside, there's a large living room with a fireplace and huge windows.",
+      "it": "Dentro c'è un grande soggiorno con un camino e finestre enormi.",
+      "p": true
+    },
+    {
+      "en": "From the sofa, I can see the mountains and the lake.",
+      "it": "Dal divano posso vedere le montagne e il lago."
+    },
+    {
+      "en": "The kitchen is the most important room, because I love cooking for friends.",
+      "it": "La cucina è la stanza più importante, perché adoro cucinare per gli amici."
+    },
+    {
+      "en": "Upstairs, there are three bedrooms, so my family can visit me.",
+      "it": "Al piano di sopra ci sono tre camere da letto, così la mia famiglia può venirmi a trovare."
+    },
+    {
+      "en": "Of course, life in the mountains is quieter but also more difficult than life in the city.",
+      "it": "Certo, la vita in montagna è più tranquilla ma anche più difficile della vita in città.",
+      "p": true
+    },
+    {
+      "en": "The nearest supermarket is probably thirty minutes away, and the winters are colder.",
+      "it": "Il supermercato più vicino è probabilmente a trenta minuti e gli inverni sono più freddi."
+    },
+    {
+      "en": "But I don't care.",
+      "it": "Ma non m'importa."
+    },
+    {
+      "en": "For me, peace and nature are more important than shops and restaurants.",
+      "it": "Per me la pace e la natura sono più importanti dei negozi e dei ristoranti."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "dream house",
+      "it": "casa dei sogni"
+    },
+    {
+      "en": "right now",
+      "it": "in questo momento"
+    },
+    {
+      "en": "tiny studio apartment",
+      "it": "minuscolo monolocale"
+    },
+    {
+      "en": "studio apartment",
+      "it": "monolocale"
+    },
+    {
+      "en": "cheaper than a bigger apartment",
+      "it": "più economico di un appartamento più grande"
+    },
+    {
+      "en": "close to everything",
+      "it": "vicino a tutto"
+    },
+    {
+      "en": "one day",
+      "it": "un giorno"
+    },
+    {
+      "en": "a very different place",
+      "it": "un posto molto diverso"
+    },
+    {
+      "en": "in the mountains",
+      "it": "in montagna"
+    },
+    {
+      "en": "near a lake",
+      "it": "vicino a un lago"
+    },
+    {
+      "en": "made of wood and stone",
+      "it": "fatta di legno e pietra"
+    },
+    {
+      "en": "the biggest house in the world",
+      "it": "la casa più grande del mondo"
+    },
+    {
+      "en": "much bigger than",
+      "it": "molto più grande di"
+    },
+    {
+      "en": "living room",
+      "it": "soggiorno"
+    },
+    {
+      "en": "huge windows",
+      "it": "finestre enormi"
+    },
+    {
+      "en": "the most important room",
+      "it": "la stanza più importante"
+    },
+    {
+      "en": "I love cooking for friends",
+      "it": "adoro cucinare per gli amici"
+    },
+    {
+      "en": "can visit me",
+      "it": "può venirmi a trovare"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "quieter but also more difficult than",
+      "it": "più tranquilla ma anche più difficile di"
+    },
+    {
+      "en": "the nearest supermarket",
+      "it": "il supermercato più vicino"
+    },
+    {
+      "en": "thirty minutes away",
+      "it": "a trenta minuti"
+    },
+    {
+      "en": "I don't care",
+      "it": "non m'importa"
+    },
+    {
+      "en": "peace and nature",
+      "it": "la pace e la natura"
+    },
+    {
+      "en": "more important than",
+      "it": "più importanti di"
+    },
+    {
+      "en": "dream",
+      "it": "sogno"
+    },
+    {
+      "en": "right",
+      "it": "proprio (right now: in questo momento)"
+    },
+    {
+      "en": "tiny",
+      "it": "minuscolo"
+    },
+    {
+      "en": "studio",
+      "it": "monolocale"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "cheaper",
+      "it": "più economico"
+    },
+    {
+      "en": "bigger",
+      "it": "più grande"
+    },
+    {
+      "en": "close",
+      "it": "vicino"
+    },
+    {
+      "en": "place",
+      "it": "posto"
+    },
+    {
+      "en": "mountains",
+      "it": "montagne"
+    },
+    {
+      "en": "lake",
+      "it": "lago"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "wood",
+      "it": "legno"
+    },
+    {
+      "en": "stone",
+      "it": "pietra"
+    },
+    {
+      "en": "porch",
+      "it": "portico, veranda"
+    },
+    {
+      "en": "sit",
+      "it": "sedersi"
+    },
+    {
+      "en": "read",
+      "it": "leggere"
+    },
+    {
+      "en": "biggest",
+      "it": "il più grande"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "inside",
+      "it": "dentro"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "living",
+      "it": "vivere (living room: soggiorno)"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "fireplace",
+      "it": "camino"
+    },
+    {
+      "en": "huge",
+      "it": "enorme"
+    },
+    {
+      "en": "windows",
+      "it": "finestre"
+    },
+    {
+      "en": "sofa",
+      "it": "divano"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "cooking",
+      "it": "cucinare"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "upstairs",
+      "it": "al piano di sopra"
+    },
+    {
+      "en": "bedrooms",
+      "it": "camere da letto"
+    },
+    {
+      "en": "visit",
+      "it": "andare a trovare"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "quieter",
+      "it": "più tranquillo"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "nearest",
+      "it": "il più vicino"
+    },
+    {
+      "en": "supermarket",
+      "it": "supermercato"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "winters",
+      "it": "inverni"
+    },
+    {
+      "en": "colder",
+      "it": "più freddo"
+    },
+    {
+      "en": "care",
+      "it": "importare"
+    },
+    {
+      "en": "peace",
+      "it": "pace"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "shops",
+      "it": "negozi"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    }
+  ]
+}

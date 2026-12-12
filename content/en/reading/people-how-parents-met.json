@@ -1,0 +1,562 @@
+{
+  "id": "en.reading.people-how-parents-met",
+  "level": "A2",
+  "topic": "people",
+  "title": "How My Parents Met",
+  "titleIt": "Come si sono conosciuti i miei genitori",
+  "sentences": [
+    {
+      "en": "My parents met thirty years ago on a train from New York to Washington.",
+      "it": "I miei genitori si sono conosciuti trent'anni fa su un treno da New York a Washington."
+    },
+    {
+      "en": "My mom was a university student, and she was going home for the holidays.",
+      "it": "Mia mamma era una studentessa universitaria e stava tornando a casa per le vacanze."
+    },
+    {
+      "en": "My dad was traveling for work.",
+      "it": "Mio papà era in viaggio per lavoro."
+    },
+    {
+      "en": "The train was very crowded, and there was only one free seat, next to my mom.",
+      "it": "Il treno era molto affollato e c'era un solo posto libero, accanto a mia mamma.",
+      "p": true
+    },
+    {
+      "en": "My dad sat down and opened his newspaper.",
+      "it": "Mio papà si sedette e aprì il giornale."
+    },
+    {
+      "en": "After a few minutes, the train suddenly stopped, and his coffee fell all over my mom's book.",
+      "it": "Dopo qualche minuto il treno si fermò all'improvviso e il suo caffè finì tutto sul libro di mia mamma."
+    },
+    {
+      "en": "He was very embarrassed and apologized again and again.",
+      "it": "Lui era molto imbarazzato e si scusò mille volte.",
+      "p": true
+    },
+    {
+      "en": "To say sorry, he bought her a hot chocolate in the café car.",
+      "it": "Per scusarsi, le offrì una cioccolata calda nel vagone bar."
+    },
+    {
+      "en": "They started talking, and they didn't stop for the whole trip.",
+      "it": "Cominciarono a parlare e non smisero per tutto il viaggio."
+    },
+    {
+      "en": "Before she got off the train, he asked for her phone number.",
+      "it": "Prima che lei scendesse dal treno, lui le chiese il numero di telefono."
+    },
+    {
+      "en": "Two years later, they got married.",
+      "it": "Due anni dopo si sposarono.",
+      "p": true
+    },
+    {
+      "en": "My mom still has that book with the coffee stain.",
+      "it": "Mia mamma ha ancora quel libro con la macchia di caffè."
+    },
+    {
+      "en": "She says it's her favorite book, but she never finished reading it!",
+      "it": "Dice che è il suo libro preferito, ma non l'ha mai finito di leggere!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "my parents met",
+      "it": "i miei genitori si sono conosciuti"
+    },
+    {
+      "en": "thirty years ago",
+      "it": "trent'anni fa"
+    },
+    {
+      "en": "New York",
+      "it": "New York (città)"
+    },
+    {
+      "en": "university student",
+      "it": "studentessa universitaria"
+    },
+    {
+      "en": "was going home",
+      "it": "stava tornando a casa"
+    },
+    {
+      "en": "for the holidays",
+      "it": "per le vacanze"
+    },
+    {
+      "en": "was traveling for work",
+      "it": "era in viaggio per lavoro"
+    },
+    {
+      "en": "very crowded",
+      "it": "molto affollato"
+    },
+    {
+      "en": "only one free seat",
+      "it": "un solo posto libero"
+    },
+    {
+      "en": "next to",
+      "it": "accanto a"
+    },
+    {
+      "en": "sat down",
+      "it": "si sedette"
+    },
+    {
+      "en": "after a few minutes",
+      "it": "dopo qualche minuto"
+    },
+    {
+      "en": "suddenly stopped",
+      "it": "si fermò all'improvviso"
+    },
+    {
+      "en": "fell all over",
+      "it": "finì tutto su"
+    },
+    {
+      "en": "was very embarrassed",
+      "it": "era molto imbarazzato"
+    },
+    {
+      "en": "apologized again and again",
+      "it": "si scusò mille volte"
+    },
+    {
+      "en": "to say sorry",
+      "it": "per scusarsi"
+    },
+    {
+      "en": "bought her a hot chocolate",
+      "it": "le offrì una cioccolata calda"
+    },
+    {
+      "en": "hot chocolate",
+      "it": "cioccolata calda"
+    },
+    {
+      "en": "café car",
+      "it": "vagone bar"
+    },
+    {
+      "en": "started talking",
+      "it": "cominciarono a parlare"
+    },
+    {
+      "en": "for the whole trip",
+      "it": "per tutto il viaggio"
+    },
+    {
+      "en": "got off the train",
+      "it": "scese dal treno"
+    },
+    {
+      "en": "asked for her phone number",
+      "it": "le chiese il numero di telefono"
+    },
+    {
+      "en": "phone number",
+      "it": "numero di telefono"
+    },
+    {
+      "en": "two years later",
+      "it": "due anni dopo"
+    },
+    {
+      "en": "got married",
+      "it": "si sposarono"
+    },
+    {
+      "en": "coffee stain",
+      "it": "macchia di caffè"
+    },
+    {
+      "en": "her favorite book",
+      "it": "il suo libro preferito"
+    },
+    {
+      "en": "never finished reading it",
+      "it": "non l'ha mai finito di leggere"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "met",
+      "it": "si conobbero"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "train",
+      "it": "treno"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "Washington",
+      "it": "Washington (città)"
+    },
+    {
+      "en": "mom",
+      "it": "mamma"
+    },
+    {
+      "en": "university",
+      "it": "università"
+    },
+    {
+      "en": "student",
+      "it": "studentessa, studente"
+    },
+    {
+      "en": "holidays",
+      "it": "vacanze"
+    },
+    {
+      "en": "dad",
+      "it": "papà"
+    },
+    {
+      "en": "traveling",
+      "it": "viaggiando"
+    },
+    {
+      "en": "crowded",
+      "it": "affollato"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "seat",
+      "it": "posto a sedere"
+    },
+    {
+      "en": "sat",
+      "it": "si sedette"
+    },
+    {
+      "en": "opened",
+      "it": "aprì"
+    },
+    {
+      "en": "newspaper",
+      "it": "giornale"
+    },
+    {
+      "en": "suddenly",
+      "it": "all'improvviso"
+    },
+    {
+      "en": "stopped",
+      "it": "si fermò"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "fell",
+      "it": "cadde"
+    },
+    {
+      "en": "mom's",
+      "it": "di mia mamma"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "embarrassed",
+      "it": "imbarazzato"
+    },
+    {
+      "en": "apologized",
+      "it": "si scusò"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "bought",
+      "it": "comprò, offrì"
+    },
+    {
+      "en": "hot",
+      "it": "caldo"
+    },
+    {
+      "en": "chocolate",
+      "it": "cioccolata"
+    },
+    {
+      "en": "café",
+      "it": "bar"
+    },
+    {
+      "en": "car",
+      "it": "vagone, macchina"
+    },
+    {
+      "en": "started",
+      "it": "cominciarono"
+    },
+    {
+      "en": "talking",
+      "it": "parlare"
+    },
+    {
+      "en": "stop",
+      "it": "smettere"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    },
+    {
+      "en": "got",
+      "it": "scese (con off), diventò"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "married",
+      "it": "sposato"
+    },
+    {
+      "en": "stain",
+      "it": "macchia"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "finished",
+      "it": "finito"
+    },
+    {
+      "en": "reading",
+      "it": "leggere"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "asked",
+      "it": "chiese, chiesto"
+    }
+  ]
+}

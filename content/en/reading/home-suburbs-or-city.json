@@ -1,0 +1,826 @@
+{
+  "id": "en.reading.home-suburbs-or-city",
+  "level": "B2",
+  "topic": "home",
+  "title": "The Suburbs or the City?",
+  "titleIt": "Periferia o città?",
+  "sentences": [
+    {
+      "en": "When our second child was born, my husband and I faced a decision that many American couples eventually have to make: should we stay in the city or move to the suburbs?",
+      "it": "Quando è nato il nostro secondo figlio, io e mio marito ci siamo trovati davanti a una decisione che molte coppie americane prima o poi devono prendere: restare in città o trasferirsi in periferia?"
+    },
+    {
+      "en": "We had lived in a two-bedroom apartment in downtown Chicago for eight years, and we loved it.",
+      "it": "Vivevamo da otto anni in un appartamento con due camere da letto nel centro di Chicago, e ci piaceva moltissimo."
+    },
+    {
+      "en": "We could walk to restaurants, museums, and parks, and neither of us needed a car to get to work.",
+      "it": "Potevamo andare a piedi ai ristoranti, ai musei e ai parchi, e nessuno dei due aveva bisogno della macchina per andare al lavoro."
+    },
+    {
+      "en": "However, with two small kids, the apartment suddenly felt tiny.",
+      "it": "Però, con due bambini piccoli, l'appartamento all'improvviso sembrava minuscolo.",
+      "p": true
+    },
+    {
+      "en": "Our neighbors complained about the noise, and the nearest playground was always crowded.",
+      "it": "I vicini si lamentavano del rumore e il parco giochi più vicino era sempre affollato."
+    },
+    {
+      "en": "For the same price as our apartment, we could buy a four-bedroom house with a backyard in a suburb thirty miles away.",
+      "it": "Allo stesso prezzo del nostro appartamento, potevamo comprare una casa con quattro camere e un giardino in una cittadina di periferia a trenta miglia di distanza."
+    },
+    {
+      "en": "The schools there were also among the best in the state.",
+      "it": "Anche le scuole lì erano tra le migliori dello stato."
+    },
+    {
+      "en": "In the end, we decided to move, and for the most part, we don't regret it.",
+      "it": "Alla fine abbiamo deciso di trasferirci e, nel complesso, non ce ne pentiamo.",
+      "p": true
+    },
+    {
+      "en": "The kids have space to play, and we've made friends with other families on our street.",
+      "it": "I bambini hanno spazio per giocare e abbiamo fatto amicizia con altre famiglie della nostra via."
+    },
+    {
+      "en": "Having a garden has turned my husband into an enthusiastic, if not very talented, vegetable grower.",
+      "it": "Avere un giardino ha trasformato mio marito in un ortolano entusiasta, anche se non molto dotato."
+    },
+    {
+      "en": "Nevertheless, there are things I miss.",
+      "it": "Ciononostante ci sono cose che mi mancano.",
+      "p": true
+    },
+    {
+      "en": "Everything here requires a car, even buying a carton of milk.",
+      "it": "Qui per qualsiasi cosa serve la macchina, perfino per comprare un cartone di latte."
+    },
+    {
+      "en": "I now spend almost two hours a day commuting, and our social life has become much quieter.",
+      "it": "Ora passo quasi due ore al giorno sui mezzi per andare al lavoro e la nostra vita sociale è diventata molto più tranquilla."
+    },
+    {
+      "en": "If I'm honest, I sometimes feel that we traded excitement for comfort.",
+      "it": "Se devo essere sincera, a volte ho la sensazione di aver scambiato l'entusiasmo con la comodità."
+    },
+    {
+      "en": "Perhaps, when the kids leave home, we'll move back to the city.",
+      "it": "Forse, quando i ragazzi se ne andranno di casa, torneremo in città."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the suburbs",
+      "it": "la periferia (zone residenziali fuori città)"
+    },
+    {
+      "en": "our second child",
+      "it": "il nostro secondo figlio"
+    },
+    {
+      "en": "faced a decision",
+      "it": "ci siamo trovati davanti a una decisione"
+    },
+    {
+      "en": "eventually have to make",
+      "it": "prima o poi devono prendere"
+    },
+    {
+      "en": "move to the suburbs",
+      "it": "trasferirsi in periferia"
+    },
+    {
+      "en": "two-bedroom apartment",
+      "it": "appartamento con due camere da letto"
+    },
+    {
+      "en": "downtown Chicago",
+      "it": "il centro di Chicago"
+    },
+    {
+      "en": "for eight years",
+      "it": "da otto anni"
+    },
+    {
+      "en": "walk to restaurants",
+      "it": "andare a piedi ai ristoranti"
+    },
+    {
+      "en": "neither of us",
+      "it": "nessuno dei due"
+    },
+    {
+      "en": "to get to work",
+      "it": "per andare al lavoro"
+    },
+    {
+      "en": "two small kids",
+      "it": "due bambini piccoli"
+    },
+    {
+      "en": "suddenly felt tiny",
+      "it": "all'improvviso sembrava minuscolo"
+    },
+    {
+      "en": "complained about the noise",
+      "it": "si lamentavano del rumore"
+    },
+    {
+      "en": "the nearest playground",
+      "it": "il parco giochi più vicino"
+    },
+    {
+      "en": "for the same price as",
+      "it": "allo stesso prezzo di"
+    },
+    {
+      "en": "four-bedroom house",
+      "it": "casa con quattro camere da letto"
+    },
+    {
+      "en": "with a backyard",
+      "it": "con un giardino"
+    },
+    {
+      "en": "thirty miles away",
+      "it": "a trenta miglia di distanza"
+    },
+    {
+      "en": "among the best in the state",
+      "it": "tra le migliori dello stato"
+    },
+    {
+      "en": "in the end",
+      "it": "alla fine"
+    },
+    {
+      "en": "for the most part",
+      "it": "nel complesso"
+    },
+    {
+      "en": "we don't regret it",
+      "it": "non ce ne pentiamo"
+    },
+    {
+      "en": "space to play",
+      "it": "spazio per giocare"
+    },
+    {
+      "en": "we've made friends with",
+      "it": "abbiamo fatto amicizia con"
+    },
+    {
+      "en": "on our street",
+      "it": "della nostra via"
+    },
+    {
+      "en": "has turned my husband into",
+      "it": "ha trasformato mio marito in"
+    },
+    {
+      "en": "if not very talented",
+      "it": "anche se non molto dotato"
+    },
+    {
+      "en": "vegetable grower",
+      "it": "ortolano"
+    },
+    {
+      "en": "there are things I miss",
+      "it": "ci sono cose che mi mancano"
+    },
+    {
+      "en": "requires a car",
+      "it": "serve la macchina"
+    },
+    {
+      "en": "a carton of milk",
+      "it": "un cartone di latte"
+    },
+    {
+      "en": "two hours a day",
+      "it": "due ore al giorno"
+    },
+    {
+      "en": "our social life",
+      "it": "la nostra vita sociale"
+    },
+    {
+      "en": "much quieter",
+      "it": "molto più tranquilla"
+    },
+    {
+      "en": "if I'm honest",
+      "it": "se devo essere sincera"
+    },
+    {
+      "en": "traded excitement for comfort",
+      "it": "scambiato l'entusiasmo con la comodità"
+    },
+    {
+      "en": "leave home",
+      "it": "se ne andranno di casa"
+    },
+    {
+      "en": "move back to the city",
+      "it": "tornare in città"
+    },
+    {
+      "en": "suburbs",
+      "it": "periferia"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "child",
+      "it": "figlio"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "husband",
+      "it": "marito"
+    },
+    {
+      "en": "faced",
+      "it": "affrontato"
+    },
+    {
+      "en": "decision",
+      "it": "decisione"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "couples",
+      "it": "coppie"
+    },
+    {
+      "en": "eventually",
+      "it": "prima o poi"
+    },
+    {
+      "en": "make",
+      "it": "prendere (una decisione)"
+    },
+    {
+      "en": "stay",
+      "it": "restare"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "move",
+      "it": "trasferirsi"
+    },
+    {
+      "en": "lived",
+      "it": "vissuto"
+    },
+    {
+      "en": "two-bedroom",
+      "it": "con due camere da letto"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "downtown",
+      "it": "centro città"
+    },
+    {
+      "en": "Chicago",
+      "it": "Chicago (città)"
+    },
+    {
+      "en": "loved",
+      "it": "amavamo"
+    },
+    {
+      "en": "walk",
+      "it": "andare a piedi"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "museums",
+      "it": "musei"
+    },
+    {
+      "en": "parks",
+      "it": "parchi"
+    },
+    {
+      "en": "needed",
+      "it": "aveva bisogno"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "kids",
+      "it": "bambini, ragazzi"
+    },
+    {
+      "en": "suddenly",
+      "it": "all'improvviso"
+    },
+    {
+      "en": "felt",
+      "it": "sembrava"
+    },
+    {
+      "en": "tiny",
+      "it": "minuscolo"
+    },
+    {
+      "en": "neighbors",
+      "it": "vicini"
+    },
+    {
+      "en": "complained",
+      "it": "si lamentavano"
+    },
+    {
+      "en": "noise",
+      "it": "rumore"
+    },
+    {
+      "en": "nearest",
+      "it": "il più vicino"
+    },
+    {
+      "en": "playground",
+      "it": "parco giochi"
+    },
+    {
+      "en": "crowded",
+      "it": "affollato"
+    },
+    {
+      "en": "price",
+      "it": "prezzo"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "four-bedroom",
+      "it": "con quattro camere da letto"
+    },
+    {
+      "en": "backyard",
+      "it": "giardino dietro casa"
+    },
+    {
+      "en": "suburb",
+      "it": "cittadina di periferia"
+    },
+    {
+      "en": "miles",
+      "it": "miglia"
+    },
+    {
+      "en": "schools",
+      "it": "scuole"
+    },
+    {
+      "en": "among",
+      "it": "tra"
+    },
+    {
+      "en": "state",
+      "it": "stato"
+    },
+    {
+      "en": "decided",
+      "it": "deciso"
+    },
+    {
+      "en": "regret",
+      "it": "pentirsi"
+    },
+    {
+      "en": "space",
+      "it": "spazio"
+    },
+    {
+      "en": "play",
+      "it": "giocare"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "street",
+      "it": "via, strada"
+    },
+    {
+      "en": "having",
+      "it": "avere"
+    },
+    {
+      "en": "garden",
+      "it": "giardino"
+    },
+    {
+      "en": "turned",
+      "it": "trasformato"
+    },
+    {
+      "en": "enthusiastic",
+      "it": "entusiasta"
+    },
+    {
+      "en": "talented",
+      "it": "dotato, bravo"
+    },
+    {
+      "en": "vegetable",
+      "it": "ortaggio"
+    },
+    {
+      "en": "grower",
+      "it": "coltivatore"
+    },
+    {
+      "en": "nevertheless",
+      "it": "ciononostante"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "miss",
+      "it": "mi mancano"
+    },
+    {
+      "en": "requires",
+      "it": "richiede"
+    },
+    {
+      "en": "buying",
+      "it": "comprare"
+    },
+    {
+      "en": "carton",
+      "it": "cartone"
+    },
+    {
+      "en": "milk",
+      "it": "latte"
+    },
+    {
+      "en": "spend",
+      "it": "passare"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "commuting",
+      "it": "fare il pendolare"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "quieter",
+      "it": "più tranquillo"
+    },
+    {
+      "en": "honest",
+      "it": "sincero"
+    },
+    {
+      "en": "feel",
+      "it": "sentire, avere la sensazione"
+    },
+    {
+      "en": "traded",
+      "it": "scambiato"
+    },
+    {
+      "en": "excitement",
+      "it": "entusiasmo, emozione"
+    },
+    {
+      "en": "comfort",
+      "it": "comodità"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "we've",
+      "it": "noi abbiamo"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "we'll",
+      "it": "noi + futuro"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "neither",
+      "it": "nessuno dei due, nemmeno"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "best",
+      "it": "il migliore, meglio"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare, partire"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    }
+  ]
+}

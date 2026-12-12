@@ -1,0 +1,488 @@
+{
+  "id": "en.reading.home-welcome",
+  "level": "A1",
+  "topic": "home",
+  "title": "Welcome to My Home",
+  "titleIt": "Benvenuta a casa mia",
+  "speakers": {
+    "A": "Maya",
+    "B": "Daniel"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hi, Maya! Come in, come in.",
+      "it": "Ciao, Maya! Entra, entra.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thanks! Wow, what a beautiful house!",
+      "it": "Grazie! Wow, che bella casa!",
+      "speaker": "A"
+    },
+    {
+      "en": "Thank you. Let me show you around.",
+      "it": "Grazie. Ti faccio fare un giro.",
+      "speaker": "B"
+    },
+    {
+      "en": "This is the living room.",
+      "it": "Questo è il soggiorno.",
+      "speaker": "B"
+    },
+    {
+      "en": "I love the big windows. It's so bright!",
+      "it": "Adoro le finestre grandi. È così luminoso!",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, the sun comes in all afternoon.",
+      "it": "Sì, il sole entra per tutto il pomeriggio.",
+      "speaker": "B"
+    },
+    {
+      "en": "Here's the kitchen. It's new.",
+      "it": "Ecco la cucina. È nuova.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "It's beautiful. Do you cook a lot?",
+      "it": "È bellissima. Cucini molto?",
+      "speaker": "A"
+    },
+    {
+      "en": "Not really. I usually order pizza!",
+      "it": "Non proprio. Di solito ordino la pizza!",
+      "speaker": "B"
+    },
+    {
+      "en": "Come upstairs. There are two bedrooms.",
+      "it": "Vieni di sopra. Ci sono due camere da letto.",
+      "speaker": "B"
+    },
+    {
+      "en": "This is my bedroom, and that's the guest room.",
+      "it": "Questa è la mia camera e quella è la camera degli ospiti.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oh, it's so cozy.",
+      "it": "Oh, è così accogliente.",
+      "speaker": "A"
+    },
+    {
+      "en": "And this is my favorite place: the balcony.",
+      "it": "E questo è il mio posto preferito: il balcone.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Wow, what a view! You can see the whole city.",
+      "it": "Wow, che vista! Si vede tutta la città.",
+      "speaker": "A"
+    },
+    {
+      "en": "I have breakfast here every morning.",
+      "it": "Faccio colazione qui ogni mattina.",
+      "speaker": "B"
+    },
+    {
+      "en": "You're so lucky.",
+      "it": "Sei proprio fortunato.",
+      "speaker": "A"
+    },
+    {
+      "en": "Do you want a coffee?",
+      "it": "Vuoi un caffè?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, please. On the balcony!",
+      "it": "Sì, grazie. Sul balcone!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "come in",
+      "it": "entra"
+    },
+    {
+      "en": "what a beautiful house",
+      "it": "che bella casa"
+    },
+    {
+      "en": "let me show you around",
+      "it": "ti faccio fare un giro"
+    },
+    {
+      "en": "living room",
+      "it": "soggiorno"
+    },
+    {
+      "en": "the big windows",
+      "it": "le finestre grandi"
+    },
+    {
+      "en": "the sun comes in",
+      "it": "il sole entra"
+    },
+    {
+      "en": "all afternoon",
+      "it": "per tutto il pomeriggio"
+    },
+    {
+      "en": "do you cook a lot",
+      "it": "cucini molto"
+    },
+    {
+      "en": "not really",
+      "it": "non proprio"
+    },
+    {
+      "en": "order pizza",
+      "it": "ordino la pizza"
+    },
+    {
+      "en": "come upstairs",
+      "it": "vieni di sopra"
+    },
+    {
+      "en": "guest room",
+      "it": "camera degli ospiti"
+    },
+    {
+      "en": "so cozy",
+      "it": "così accogliente"
+    },
+    {
+      "en": "my favorite place",
+      "it": "il mio posto preferito"
+    },
+    {
+      "en": "what a view",
+      "it": "che vista"
+    },
+    {
+      "en": "you can see the whole city",
+      "it": "si vede tutta la città"
+    },
+    {
+      "en": "have breakfast",
+      "it": "fare colazione"
+    },
+    {
+      "en": "every morning",
+      "it": "ogni mattina"
+    },
+    {
+      "en": "you're so lucky",
+      "it": "sei proprio fortunato"
+    },
+    {
+      "en": "Maya",
+      "it": "Maya (nome)"
+    },
+    {
+      "en": "Daniel",
+      "it": "Daniel (nome)"
+    },
+    {
+      "en": "come",
+      "it": "entra, vieni"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "wow",
+      "it": "wow"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "show",
+      "it": "mostrare"
+    },
+    {
+      "en": "around",
+      "it": "in giro"
+    },
+    {
+      "en": "living",
+      "it": "vivere (living room: soggiorno)"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "love",
+      "it": "adoro"
+    },
+    {
+      "en": "windows",
+      "it": "finestre"
+    },
+    {
+      "en": "bright",
+      "it": "luminoso"
+    },
+    {
+      "en": "sun",
+      "it": "sole"
+    },
+    {
+      "en": "comes",
+      "it": "entra"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "cook",
+      "it": "cucinare"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "order",
+      "it": "ordinare"
+    },
+    {
+      "en": "pizza",
+      "it": "pizza"
+    },
+    {
+      "en": "upstairs",
+      "it": "di sopra"
+    },
+    {
+      "en": "bedrooms",
+      "it": "camere da letto"
+    },
+    {
+      "en": "bedroom",
+      "it": "camera da letto"
+    },
+    {
+      "en": "guest",
+      "it": "ospite"
+    },
+    {
+      "en": "cozy",
+      "it": "accogliente"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "place",
+      "it": "posto"
+    },
+    {
+      "en": "balcony",
+      "it": "balcone"
+    },
+    {
+      "en": "view",
+      "it": "vista"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "breakfast",
+      "it": "colazione"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "lucky",
+      "it": "fortunato"
+    },
+    {
+      "en": "want",
+      "it": "vuoi"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    }
+  ]
+}

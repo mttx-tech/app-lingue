@@ -1,0 +1,341 @@
+{
+  "id": "en.reading.people-my-family",
+  "level": "A1",
+  "topic": "people",
+  "title": "My Family",
+  "titleIt": "La mia famiglia",
+  "sentences": [
+    {
+      "en": "Hi, my name is Jacob, and I'm ten years old.",
+      "it": "Ciao, mi chiamo Jacob e ho dieci anni."
+    },
+    {
+      "en": "I live in a small town in Ohio with my family.",
+      "it": "Vivo in una piccola città dell'Ohio con la mia famiglia."
+    },
+    {
+      "en": "There are five people in my family.",
+      "it": "Nella mia famiglia siamo in cinque."
+    },
+    {
+      "en": "My dad's name is Michael.",
+      "it": "Mio papà si chiama Michael.",
+      "p": true
+    },
+    {
+      "en": "He is a bus driver, and he is very funny.",
+      "it": "Fa l'autista di autobus ed è molto divertente."
+    },
+    {
+      "en": "My mom's name is Laura.",
+      "it": "Mia mamma si chiama Laura."
+    },
+    {
+      "en": "She is a nurse, and she works at the hospital.",
+      "it": "Fa l'infermiera e lavora all'ospedale."
+    },
+    {
+      "en": "I have an older sister and a younger brother.",
+      "it": "Ho una sorella più grande e un fratello più piccolo.",
+      "p": true
+    },
+    {
+      "en": "My sister, Chloe, is fifteen, and she loves music.",
+      "it": "Mia sorella Chloe ha quindici anni e adora la musica."
+    },
+    {
+      "en": "My brother, Noah, is only four.",
+      "it": "Mio fratello Noah ha solo quattro anni."
+    },
+    {
+      "en": "He is cute, but he is very loud!",
+      "it": "È carino, ma è molto rumoroso!"
+    },
+    {
+      "en": "We also have a cat. Her name is Pepper.",
+      "it": "Abbiamo anche una gatta. Si chiama Pepper."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "my name is",
+      "it": "mi chiamo"
+    },
+    {
+      "en": "ten years old",
+      "it": "dieci anni (di età)"
+    },
+    {
+      "en": "in a small town",
+      "it": "in una piccola città"
+    },
+    {
+      "en": "there are five people in my family",
+      "it": "nella mia famiglia siamo in cinque"
+    },
+    {
+      "en": "my dad's name is",
+      "it": "mio papà si chiama"
+    },
+    {
+      "en": "bus driver",
+      "it": "autista di autobus"
+    },
+    {
+      "en": "my mom's name is",
+      "it": "mia mamma si chiama"
+    },
+    {
+      "en": "at the hospital",
+      "it": "all'ospedale"
+    },
+    {
+      "en": "older sister",
+      "it": "sorella più grande"
+    },
+    {
+      "en": "younger brother",
+      "it": "fratello più piccolo"
+    },
+    {
+      "en": "her name is",
+      "it": "si chiama"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Jacob",
+      "it": "Jacob (nome)"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "old",
+      "it": "vecchio (years old: di età)"
+    },
+    {
+      "en": "live",
+      "it": "vivo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "town",
+      "it": "città, paese"
+    },
+    {
+      "en": "Ohio",
+      "it": "Ohio (stato americano)"
+    },
+    {
+      "en": "dad's",
+      "it": "di mio papà"
+    },
+    {
+      "en": "Michael",
+      "it": "Michael (nome)"
+    },
+    {
+      "en": "bus",
+      "it": "autobus"
+    },
+    {
+      "en": "driver",
+      "it": "autista"
+    },
+    {
+      "en": "funny",
+      "it": "divertente"
+    },
+    {
+      "en": "mom's",
+      "it": "di mia mamma"
+    },
+    {
+      "en": "Laura",
+      "it": "Laura (nome)"
+    },
+    {
+      "en": "nurse",
+      "it": "infermiera"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "hospital",
+      "it": "ospedale"
+    },
+    {
+      "en": "older",
+      "it": "più grande"
+    },
+    {
+      "en": "younger",
+      "it": "più piccolo"
+    },
+    {
+      "en": "Chloe",
+      "it": "Chloe (nome)"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "loves",
+      "it": "adora"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "Noah",
+      "it": "Noah (nome)"
+    },
+    {
+      "en": "cute",
+      "it": "carino"
+    },
+    {
+      "en": "loud",
+      "it": "rumoroso"
+    },
+    {
+      "en": "cat",
+      "it": "gatto, gatta"
+    },
+    {
+      "en": "Pepper",
+      "it": "Pepper (nome)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    }
+  ]
+}

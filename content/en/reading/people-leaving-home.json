@@ -1,0 +1,530 @@
+{
+  "id": "en.reading.people-leaving-home",
+  "level": "A2",
+  "topic": "people",
+  "title": "Leaving Home",
+  "titleIt": "Andare via di casa",
+  "sentences": [
+    {
+      "en": "Last September, I left my small town in Iowa and moved to Chicago for college.",
+      "it": "Lo scorso settembre ho lasciato la mia cittadina in Iowa e mi sono trasferito a Chicago per l'università."
+    },
+    {
+      "en": "It was the first time I lived away from my family.",
+      "it": "Era la prima volta che vivevo lontano dalla mia famiglia."
+    },
+    {
+      "en": "On the last night, my mom cooked my favorite dinner, and my little sister cried.",
+      "it": "L'ultima sera mia mamma cucinò la mia cena preferita e la mia sorellina pianse."
+    },
+    {
+      "en": "The first weeks were difficult.",
+      "it": "Le prime settimane furono difficili.",
+      "p": true
+    },
+    {
+      "en": "I didn't know anyone, and the city was much bigger and louder than my town.",
+      "it": "Non conoscevo nessuno e la città era molto più grande e rumorosa della mia cittadina."
+    },
+    {
+      "en": "I missed my mom's cooking, and I missed my dog.",
+      "it": "Mi mancava la cucina di mia mamma e mi mancava il mio cane."
+    },
+    {
+      "en": "I called home every evening.",
+      "it": "Telefonavo a casa ogni sera."
+    },
+    {
+      "en": "Slowly, things got better.",
+      "it": "Pian piano le cose migliorarono.",
+      "p": true
+    },
+    {
+      "en": "I joined the university soccer team and made some good friends.",
+      "it": "Entrai nella squadra di calcio dell'università e mi feci dei buoni amici."
+    },
+    {
+      "en": "I also learned to do my own laundry and cook simple meals.",
+      "it": "Imparai anche a fare il bucato da solo e a cucinare piatti semplici."
+    },
+    {
+      "en": "Now I call my family only twice a week.",
+      "it": "Adesso chiamo la mia famiglia solo due volte alla settimana.",
+      "p": true
+    },
+    {
+      "en": "I still miss them, but I'm happier and more independent than before.",
+      "it": "Mi mancano ancora, ma sono più felice e più indipendente di prima."
+    },
+    {
+      "en": "When I go home for Christmas, I'm going to cook dinner for my mom.",
+      "it": "Quando tornerò a casa per Natale, preparerò io la cena per mia mamma."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "last September",
+      "it": "lo scorso settembre"
+    },
+    {
+      "en": "left my small town",
+      "it": "ho lasciato la mia cittadina"
+    },
+    {
+      "en": "moved to Chicago",
+      "it": "mi sono trasferito a Chicago"
+    },
+    {
+      "en": "for college",
+      "it": "per l'università"
+    },
+    {
+      "en": "the first time",
+      "it": "la prima volta"
+    },
+    {
+      "en": "lived away from",
+      "it": "vivevo lontano da"
+    },
+    {
+      "en": "on the last night",
+      "it": "l'ultima sera"
+    },
+    {
+      "en": "my little sister",
+      "it": "la mia sorellina"
+    },
+    {
+      "en": "the first weeks",
+      "it": "le prime settimane"
+    },
+    {
+      "en": "didn't know anyone",
+      "it": "non conoscevo nessuno"
+    },
+    {
+      "en": "much bigger and louder than",
+      "it": "molto più grande e rumorosa di"
+    },
+    {
+      "en": "I missed",
+      "it": "mi mancava"
+    },
+    {
+      "en": "my mom's cooking",
+      "it": "la cucina di mia mamma"
+    },
+    {
+      "en": "called home",
+      "it": "telefonavo a casa"
+    },
+    {
+      "en": "every evening",
+      "it": "ogni sera"
+    },
+    {
+      "en": "things got better",
+      "it": "le cose migliorarono"
+    },
+    {
+      "en": "joined the university soccer team",
+      "it": "entrai nella squadra di calcio dell'università"
+    },
+    {
+      "en": "made some good friends",
+      "it": "mi feci dei buoni amici"
+    },
+    {
+      "en": "do my own laundry",
+      "it": "fare il bucato da solo"
+    },
+    {
+      "en": "simple meals",
+      "it": "piatti semplici"
+    },
+    {
+      "en": "twice a week",
+      "it": "due volte alla settimana"
+    },
+    {
+      "en": "I still miss them",
+      "it": "mi mancano ancora"
+    },
+    {
+      "en": "more independent than before",
+      "it": "più indipendente di prima"
+    },
+    {
+      "en": "go home for Christmas",
+      "it": "tornare a casa per Natale"
+    },
+    {
+      "en": "I'm going to cook dinner",
+      "it": "preparerò la cena"
+    },
+    {
+      "en": "September",
+      "it": "settembre"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "town",
+      "it": "cittadina, paese"
+    },
+    {
+      "en": "Iowa",
+      "it": "Iowa (stato americano)"
+    },
+    {
+      "en": "Chicago",
+      "it": "Chicago (città)"
+    },
+    {
+      "en": "college",
+      "it": "università"
+    },
+    {
+      "en": "lived",
+      "it": "vivevo"
+    },
+    {
+      "en": "mom",
+      "it": "mamma"
+    },
+    {
+      "en": "cooked",
+      "it": "cucinò"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "cried",
+      "it": "pianse"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "anyone",
+      "it": "nessuno (nelle negazioni)"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "bigger",
+      "it": "più grande"
+    },
+    {
+      "en": "louder",
+      "it": "più rumoroso"
+    },
+    {
+      "en": "missed",
+      "it": "mi mancava"
+    },
+    {
+      "en": "mom's",
+      "it": "di mia mamma"
+    },
+    {
+      "en": "cooking",
+      "it": "cucina, cucinare"
+    },
+    {
+      "en": "dog",
+      "it": "cane"
+    },
+    {
+      "en": "called",
+      "it": "telefonavo"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "slowly",
+      "it": "pian piano, lentamente"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "got",
+      "it": "diventarono"
+    },
+    {
+      "en": "better",
+      "it": "migliori"
+    },
+    {
+      "en": "joined",
+      "it": "entrai in"
+    },
+    {
+      "en": "university",
+      "it": "università"
+    },
+    {
+      "en": "soccer",
+      "it": "calcio"
+    },
+    {
+      "en": "team",
+      "it": "squadra"
+    },
+    {
+      "en": "made",
+      "it": "feci"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "learned",
+      "it": "imparai"
+    },
+    {
+      "en": "laundry",
+      "it": "bucato"
+    },
+    {
+      "en": "cook",
+      "it": "cucinare"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "meals",
+      "it": "pasti, piatti"
+    },
+    {
+      "en": "call",
+      "it": "chiamo"
+    },
+    {
+      "en": "twice",
+      "it": "due volte"
+    },
+    {
+      "en": "miss",
+      "it": "sentire la mancanza di"
+    },
+    {
+      "en": "happier",
+      "it": "più felice"
+    },
+    {
+      "en": "independent",
+      "it": "indipendente"
+    },
+    {
+      "en": "Christmas",
+      "it": "Natale"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "left",
+      "it": "lasciò, partì, sinistra"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferì"
+    }
+  ]
+}

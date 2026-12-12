@@ -1,0 +1,818 @@
+{
+  "id": "en.reading.home-renovating-farmhouse",
+  "level": "B2",
+  "topic": "home",
+  "title": "Renovating an Old Farmhouse",
+  "titleIt": "Ristrutturare una vecchia fattoria",
+  "sentences": [
+    {
+      "en": "When we bought the old farmhouse in Vermont, our friends thought we had lost our minds.",
+      "it": "Quando abbiamo comprato la vecchia fattoria nel Vermont, i nostri amici pensavano che fossimo impazziti."
+    },
+    {
+      "en": "The roof was leaking, the windows didn't close properly, and there was no heating on the second floor.",
+      "it": "Il tetto perdeva, le finestre non si chiudevano bene e al primo piano non c'era riscaldamento."
+    },
+    {
+      "en": "The real estate agent, who seemed eager to get rid of it, described it as \"a property with great potential.\"",
+      "it": "L'agente immobiliare, che sembrava ansioso di liberarsene, l'aveva descritta come «un immobile con un grande potenziale»."
+    },
+    {
+      "en": "We knew from the start that we couldn't do everything ourselves.",
+      "it": "Sapevamo fin dall'inizio che non potevamo fare tutto da soli.",
+      "p": true
+    },
+    {
+      "en": "First, we had the roof replaced, which cost almost a third of our budget.",
+      "it": "Prima abbiamo fatto rifare il tetto, che è costato quasi un terzo del nostro budget."
+    },
+    {
+      "en": "Then we had the electrical system checked by a professional, who told us that the wiring was so old it was a fire hazard.",
+      "it": "Poi abbiamo fatto controllare l'impianto elettrico da un professionista, che ci ha detto che i cavi erano così vecchi da essere a rischio d'incendio."
+    },
+    {
+      "en": "We had the whole house rewired, and new windows installed before the first winter.",
+      "it": "Abbiamo fatto rifare tutto l'impianto elettrico e montare finestre nuove prima del primo inverno."
+    },
+    {
+      "en": "The rest we did ourselves, mostly on weekends.",
+      "it": "Il resto l'abbiamo fatto da soli, soprattutto nei fine settimana.",
+      "p": true
+    },
+    {
+      "en": "We stripped old wallpaper, sanded the original wooden floors, and painted every room.",
+      "it": "Abbiamo tolto la vecchia carta da parati, levigato i pavimenti di legno originali e dipinto ogni stanza."
+    },
+    {
+      "en": "Watching online tutorials, my wife learned to install kitchen cabinets, while I discovered a talent for tiling.",
+      "it": "Guardando video tutorial online, mia moglie ha imparato a montare i mobili della cucina, mentre io ho scoperto di avere talento per posare le piastrelle."
+    },
+    {
+      "en": "Not everything went smoothly.",
+      "it": "Non tutto è filato liscio."
+    },
+    {
+      "en": "At one point, I accidentally knocked a hole in a wall and found a nest of mice inside.",
+      "it": "A un certo punto ho fatto un buco in un muro per sbaglio e ci ho trovato dentro un nido di topi."
+    },
+    {
+      "en": "It took us almost three years, and it cost far more than we had planned.",
+      "it": "Ci sono voluti quasi tre anni ed è costato molto più di quanto avessimo previsto.",
+      "p": true
+    },
+    {
+      "en": "But today, the farmhouse is warm, bright, and full of character.",
+      "it": "Ma oggi la fattoria è calda, luminosa e piena di carattere."
+    },
+    {
+      "en": "Every time I walk across those wooden floors, I remember the dust, the blisters, and the arguments, and I'm proud of what we built together.",
+      "it": "Ogni volta che cammino su quei pavimenti di legno, ricordo la polvere, le vesciche e i litigi, e sono orgoglioso di quello che abbiamo costruito insieme."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "old farmhouse",
+      "it": "vecchia fattoria (casa colonica)"
+    },
+    {
+      "en": "had lost our minds",
+      "it": "fossimo impazziti"
+    },
+    {
+      "en": "the roof was leaking",
+      "it": "il tetto perdeva"
+    },
+    {
+      "en": "didn't close properly",
+      "it": "non si chiudevano bene"
+    },
+    {
+      "en": "on the second floor",
+      "it": "al primo piano (negli Stati Uniti si conta da terra)"
+    },
+    {
+      "en": "real estate agent",
+      "it": "agente immobiliare"
+    },
+    {
+      "en": "seemed eager to get rid of it",
+      "it": "sembrava ansioso di liberarsene"
+    },
+    {
+      "en": "a property with great potential",
+      "it": "un immobile con un grande potenziale"
+    },
+    {
+      "en": "from the start",
+      "it": "fin dall'inizio"
+    },
+    {
+      "en": "do everything ourselves",
+      "it": "fare tutto da soli"
+    },
+    {
+      "en": "we had the roof replaced",
+      "it": "abbiamo fatto rifare il tetto"
+    },
+    {
+      "en": "a third of our budget",
+      "it": "un terzo del nostro budget"
+    },
+    {
+      "en": "we had the electrical system checked",
+      "it": "abbiamo fatto controllare l'impianto elettrico"
+    },
+    {
+      "en": "electrical system",
+      "it": "impianto elettrico"
+    },
+    {
+      "en": "the wiring",
+      "it": "i cavi elettrici, l'impianto"
+    },
+    {
+      "en": "a fire hazard",
+      "it": "un rischio d'incendio"
+    },
+    {
+      "en": "had the whole house rewired",
+      "it": "abbiamo fatto rifare tutto l'impianto elettrico"
+    },
+    {
+      "en": "new windows installed",
+      "it": "montare finestre nuove"
+    },
+    {
+      "en": "the first winter",
+      "it": "il primo inverno"
+    },
+    {
+      "en": "the rest we did ourselves",
+      "it": "il resto l'abbiamo fatto da soli"
+    },
+    {
+      "en": "on weekends",
+      "it": "nei fine settimana"
+    },
+    {
+      "en": "stripped old wallpaper",
+      "it": "abbiamo tolto la vecchia carta da parati"
+    },
+    {
+      "en": "sanded the original wooden floors",
+      "it": "levigato i pavimenti di legno originali"
+    },
+    {
+      "en": "online tutorials",
+      "it": "video tutorial online"
+    },
+    {
+      "en": "install kitchen cabinets",
+      "it": "montare i mobili della cucina"
+    },
+    {
+      "en": "a talent for tiling",
+      "it": "talento per posare le piastrelle"
+    },
+    {
+      "en": "went smoothly",
+      "it": "è filato liscio"
+    },
+    {
+      "en": "at one point",
+      "it": "a un certo punto"
+    },
+    {
+      "en": "knocked a hole in a wall",
+      "it": "ho fatto un buco in un muro"
+    },
+    {
+      "en": "a nest of mice",
+      "it": "un nido di topi"
+    },
+    {
+      "en": "it took us almost three years",
+      "it": "ci sono voluti quasi tre anni"
+    },
+    {
+      "en": "far more than we had planned",
+      "it": "molto più di quanto avessimo previsto"
+    },
+    {
+      "en": "full of character",
+      "it": "piena di carattere"
+    },
+    {
+      "en": "every time",
+      "it": "ogni volta che"
+    },
+    {
+      "en": "walk across",
+      "it": "camminare su"
+    },
+    {
+      "en": "I'm proud of",
+      "it": "sono orgoglioso di"
+    },
+    {
+      "en": "what we built together",
+      "it": "quello che abbiamo costruito insieme"
+    },
+    {
+      "en": "farmhouse",
+      "it": "fattoria, casa colonica"
+    },
+    {
+      "en": "bought",
+      "it": "comprato"
+    },
+    {
+      "en": "Vermont",
+      "it": "Vermont (stato americano)"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "thought",
+      "it": "pensavano"
+    },
+    {
+      "en": "lost",
+      "it": "perso"
+    },
+    {
+      "en": "minds",
+      "it": "menti"
+    },
+    {
+      "en": "roof",
+      "it": "tetto"
+    },
+    {
+      "en": "leaking",
+      "it": "perdeva (acqua)"
+    },
+    {
+      "en": "windows",
+      "it": "finestre"
+    },
+    {
+      "en": "close",
+      "it": "chiudersi"
+    },
+    {
+      "en": "properly",
+      "it": "bene, come si deve"
+    },
+    {
+      "en": "heating",
+      "it": "riscaldamento"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "floor",
+      "it": "piano, pavimento"
+    },
+    {
+      "en": "real",
+      "it": "vero (real estate: immobiliare)"
+    },
+    {
+      "en": "estate",
+      "it": "proprietà"
+    },
+    {
+      "en": "agent",
+      "it": "agente"
+    },
+    {
+      "en": "seemed",
+      "it": "sembrava"
+    },
+    {
+      "en": "eager",
+      "it": "ansioso, desideroso"
+    },
+    {
+      "en": "rid",
+      "it": "liberato (get rid of: liberarsi di)"
+    },
+    {
+      "en": "described",
+      "it": "descritto"
+    },
+    {
+      "en": "property",
+      "it": "immobile, proprietà"
+    },
+    {
+      "en": "great",
+      "it": "grande"
+    },
+    {
+      "en": "potential",
+      "it": "potenziale"
+    },
+    {
+      "en": "knew",
+      "it": "sapevamo"
+    },
+    {
+      "en": "start",
+      "it": "inizio"
+    },
+    {
+      "en": "ourselves",
+      "it": "noi stessi, da soli"
+    },
+    {
+      "en": "replaced",
+      "it": "sostituito, rifatto"
+    },
+    {
+      "en": "cost",
+      "it": "costato"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "budget",
+      "it": "budget"
+    },
+    {
+      "en": "electrical",
+      "it": "elettrico"
+    },
+    {
+      "en": "system",
+      "it": "impianto, sistema"
+    },
+    {
+      "en": "checked",
+      "it": "controllato"
+    },
+    {
+      "en": "professional",
+      "it": "professionista"
+    },
+    {
+      "en": "told",
+      "it": "detto"
+    },
+    {
+      "en": "wiring",
+      "it": "cavi elettrici"
+    },
+    {
+      "en": "fire",
+      "it": "incendio, fuoco"
+    },
+    {
+      "en": "hazard",
+      "it": "pericolo, rischio"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "rewired",
+      "it": "rifatto l'impianto elettrico"
+    },
+    {
+      "en": "installed",
+      "it": "installato, montato"
+    },
+    {
+      "en": "winter",
+      "it": "inverno"
+    },
+    {
+      "en": "rest",
+      "it": "resto"
+    },
+    {
+      "en": "mostly",
+      "it": "soprattutto"
+    },
+    {
+      "en": "weekends",
+      "it": "fine settimana"
+    },
+    {
+      "en": "stripped",
+      "it": "tolto"
+    },
+    {
+      "en": "wallpaper",
+      "it": "carta da parati"
+    },
+    {
+      "en": "sanded",
+      "it": "levigato"
+    },
+    {
+      "en": "original",
+      "it": "originale"
+    },
+    {
+      "en": "wooden",
+      "it": "di legno"
+    },
+    {
+      "en": "floors",
+      "it": "pavimenti"
+    },
+    {
+      "en": "painted",
+      "it": "dipinto"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "watching",
+      "it": "guardando"
+    },
+    {
+      "en": "online",
+      "it": "online"
+    },
+    {
+      "en": "tutorials",
+      "it": "tutorial, video guida"
+    },
+    {
+      "en": "wife",
+      "it": "moglie"
+    },
+    {
+      "en": "learned",
+      "it": "imparato"
+    },
+    {
+      "en": "install",
+      "it": "montare"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "cabinets",
+      "it": "mobili, pensili"
+    },
+    {
+      "en": "discovered",
+      "it": "scoperto"
+    },
+    {
+      "en": "talent",
+      "it": "talento"
+    },
+    {
+      "en": "tiling",
+      "it": "posare piastrelle"
+    },
+    {
+      "en": "smoothly",
+      "it": "liscio, senza problemi"
+    },
+    {
+      "en": "point",
+      "it": "momento"
+    },
+    {
+      "en": "accidentally",
+      "it": "per sbaglio"
+    },
+    {
+      "en": "knocked",
+      "it": "colpito, fatto (un buco)"
+    },
+    {
+      "en": "hole",
+      "it": "buco"
+    },
+    {
+      "en": "wall",
+      "it": "muro"
+    },
+    {
+      "en": "found",
+      "it": "trovato"
+    },
+    {
+      "en": "nest",
+      "it": "nido"
+    },
+    {
+      "en": "mice",
+      "it": "topi"
+    },
+    {
+      "en": "inside",
+      "it": "dentro"
+    },
+    {
+      "en": "took",
+      "it": "ci vollero"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "planned",
+      "it": "previsto"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "warm",
+      "it": "caldo"
+    },
+    {
+      "en": "bright",
+      "it": "luminoso"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "character",
+      "it": "carattere"
+    },
+    {
+      "en": "walk",
+      "it": "cammino"
+    },
+    {
+      "en": "remember",
+      "it": "ricordo"
+    },
+    {
+      "en": "dust",
+      "it": "polvere"
+    },
+    {
+      "en": "blisters",
+      "it": "vesciche"
+    },
+    {
+      "en": "arguments",
+      "it": "litigi"
+    },
+    {
+      "en": "proud",
+      "it": "orgoglioso"
+    },
+    {
+      "en": "built",
+      "it": "costruito"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "across",
+      "it": "attraverso, dall'altra parte"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "went",
+      "it": "andò, sono andato"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    }
+  ]
+}

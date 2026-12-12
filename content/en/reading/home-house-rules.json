@@ -1,0 +1,571 @@
+{
+  "id": "en.reading.home-house-rules",
+  "level": "A2",
+  "topic": "home",
+  "title": "House Rules",
+  "titleIt": "Le regole della casa",
+  "sentences": [
+    {
+      "en": "Welcome to Maple House!",
+      "it": "Benvenuti a Maple House!"
+    },
+    {
+      "en": "We are six students who share this house, and we want everyone to be happy here.",
+      "it": "Siamo sei studenti che condividono questa casa e vogliamo che tutti stiano bene qui."
+    },
+    {
+      "en": "Please read these rules carefully.",
+      "it": "Per favore, leggete attentamente queste regole."
+    },
+    {
+      "en": "First, the kitchen.",
+      "it": "Primo, la cucina.",
+      "p": true
+    },
+    {
+      "en": "Always wash your dishes right after you use them.",
+      "it": "Lavate sempre i piatti subito dopo averli usati."
+    },
+    {
+      "en": "Don't leave them in the sink until the next day!",
+      "it": "Non lasciateli nel lavandino fino al giorno dopo!"
+    },
+    {
+      "en": "Write your name on your food in the fridge, and don't eat other people's food.",
+      "it": "Scrivete il vostro nome sul vostro cibo in frigo e non mangiate il cibo degli altri."
+    },
+    {
+      "en": "Second, noise.",
+      "it": "Secondo, il rumore.",
+      "p": true
+    },
+    {
+      "en": "After ten o'clock at night, please keep the music low.",
+      "it": "Dopo le dieci di sera, per favore, tenete la musica bassa."
+    },
+    {
+      "en": "Some of us get up early for work or classes.",
+      "it": "Alcuni di noi si alzano presto per il lavoro o le lezioni."
+    },
+    {
+      "en": "Third, cleaning.",
+      "it": "Terzo, le pulizie.",
+      "p": true
+    },
+    {
+      "en": "There is a cleaning schedule on the fridge, and everyone has a different job each week.",
+      "it": "Sul frigo c'è il calendario delle pulizie e ognuno ha un compito diverso ogni settimana."
+    },
+    {
+      "en": "The trash goes out on Tuesday and Friday nights.",
+      "it": "La spazzatura si porta fuori il martedì e il venerdì sera."
+    },
+    {
+      "en": "Finally, guests are welcome, but please tell the others first.",
+      "it": "Infine, gli ospiti sono benvenuti, ma per favore avvisate prima gli altri.",
+      "p": true
+    },
+    {
+      "en": "Guests can't stay for more than three nights.",
+      "it": "Gli ospiti non possono restare più di tre notti."
+    },
+    {
+      "en": "Thank you, and enjoy living here!",
+      "it": "Grazie, e buona permanenza!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Maple House",
+      "it": "Maple House (nome della casa)"
+    },
+    {
+      "en": "who share this house",
+      "it": "che condividono questa casa"
+    },
+    {
+      "en": "we want everyone to be happy",
+      "it": "vogliamo che tutti stiano bene"
+    },
+    {
+      "en": "read these rules carefully",
+      "it": "leggete attentamente queste regole"
+    },
+    {
+      "en": "wash your dishes",
+      "it": "lavate i piatti"
+    },
+    {
+      "en": "right after you use them",
+      "it": "subito dopo averli usati"
+    },
+    {
+      "en": "in the sink",
+      "it": "nel lavandino"
+    },
+    {
+      "en": "until the next day",
+      "it": "fino al giorno dopo"
+    },
+    {
+      "en": "write your name on",
+      "it": "scrivete il vostro nome su"
+    },
+    {
+      "en": "in the fridge",
+      "it": "in frigo"
+    },
+    {
+      "en": "other people's food",
+      "it": "il cibo degli altri"
+    },
+    {
+      "en": "after ten o'clock at night",
+      "it": "dopo le dieci di sera"
+    },
+    {
+      "en": "keep the music low",
+      "it": "tenete la musica bassa"
+    },
+    {
+      "en": "some of us",
+      "it": "alcuni di noi"
+    },
+    {
+      "en": "get up early",
+      "it": "si alzano presto"
+    },
+    {
+      "en": "work or classes",
+      "it": "lavoro o lezioni"
+    },
+    {
+      "en": "cleaning schedule",
+      "it": "calendario delle pulizie"
+    },
+    {
+      "en": "each week",
+      "it": "ogni settimana"
+    },
+    {
+      "en": "the trash goes out",
+      "it": "la spazzatura si porta fuori"
+    },
+    {
+      "en": "on Tuesday and Friday nights",
+      "it": "il martedì e il venerdì sera"
+    },
+    {
+      "en": "guests are welcome",
+      "it": "gli ospiti sono benvenuti"
+    },
+    {
+      "en": "tell the others first",
+      "it": "avvisate prima gli altri"
+    },
+    {
+      "en": "for more than three nights",
+      "it": "più di tre notti"
+    },
+    {
+      "en": "thank you",
+      "it": "grazie"
+    },
+    {
+      "en": "enjoy living here",
+      "it": "buona permanenza"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto"
+    },
+    {
+      "en": "Maple",
+      "it": "acero (nome della casa)"
+    },
+    {
+      "en": "House",
+      "it": "casa"
+    },
+    {
+      "en": "students",
+      "it": "studenti"
+    },
+    {
+      "en": "share",
+      "it": "condividono"
+    },
+    {
+      "en": "happy",
+      "it": "felice, contento"
+    },
+    {
+      "en": "read",
+      "it": "leggete"
+    },
+    {
+      "en": "rules",
+      "it": "regole"
+    },
+    {
+      "en": "carefully",
+      "it": "attentamente"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "wash",
+      "it": "lavare"
+    },
+    {
+      "en": "dishes",
+      "it": "piatti"
+    },
+    {
+      "en": "right",
+      "it": "subito"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare"
+    },
+    {
+      "en": "sink",
+      "it": "lavandino"
+    },
+    {
+      "en": "next",
+      "it": "successivo"
+    },
+    {
+      "en": "write",
+      "it": "scrivere"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "fridge",
+      "it": "frigo"
+    },
+    {
+      "en": "eat",
+      "it": "mangiare"
+    },
+    {
+      "en": "people's",
+      "it": "delle persone"
+    },
+    {
+      "en": "noise",
+      "it": "rumore"
+    },
+    {
+      "en": "o'clock",
+      "it": "in punto (ora)"
+    },
+    {
+      "en": "night",
+      "it": "sera, notte"
+    },
+    {
+      "en": "keep",
+      "it": "tenere"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "low",
+      "it": "basso"
+    },
+    {
+      "en": "get",
+      "it": "alzarsi (con up)"
+    },
+    {
+      "en": "early",
+      "it": "presto"
+    },
+    {
+      "en": "classes",
+      "it": "lezioni"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "cleaning",
+      "it": "pulizie"
+    },
+    {
+      "en": "schedule",
+      "it": "calendario, programma"
+    },
+    {
+      "en": "job",
+      "it": "compito"
+    },
+    {
+      "en": "trash",
+      "it": "spazzatura"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    },
+    {
+      "en": "nights",
+      "it": "sere, notti"
+    },
+    {
+      "en": "finally",
+      "it": "infine"
+    },
+    {
+      "en": "guests",
+      "it": "ospiti"
+    },
+    {
+      "en": "tell",
+      "it": "dire, avvisare"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "stay",
+      "it": "restare"
+    },
+    {
+      "en": "enjoy",
+      "it": "godersi"
+    },
+    {
+      "en": "living",
+      "it": "vivere"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "Tuesday",
+      "it": "martedì"
+    },
+    {
+      "en": "Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    }
+  ]
+}

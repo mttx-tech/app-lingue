@@ -1,0 +1,345 @@
+{
+  "id": "en.reading.food-my-breakfast",
+  "level": "A1",
+  "topic": "food",
+  "title": "My Breakfast",
+  "titleIt": "La mia colazione",
+  "sentences": [
+    {
+      "en": "My name is Sara, and I live in Chicago.",
+      "it": "Mi chiamo Sara e vivo a Chicago."
+    },
+    {
+      "en": "I get up at seven o'clock every morning.",
+      "it": "Mi alzo alle sette ogni mattina."
+    },
+    {
+      "en": "Breakfast is my favorite meal of the day.",
+      "it": "La colazione è il mio pasto preferito della giornata."
+    },
+    {
+      "en": "On weekdays, I have a cup of coffee and a bowl of cereal with milk.",
+      "it": "Nei giorni feriali prendo una tazza di caffè e una ciotola di cereali con il latte.",
+      "p": true
+    },
+    {
+      "en": "I also eat a banana or an apple.",
+      "it": "Mangio anche una banana o una mela."
+    },
+    {
+      "en": "I don't have much time, so my breakfast is quick.",
+      "it": "Non ho molto tempo, quindi la mia colazione è veloce."
+    },
+    {
+      "en": "On Sundays, my breakfast is different.",
+      "it": "La domenica la mia colazione è diversa.",
+      "p": true
+    },
+    {
+      "en": "My husband makes pancakes with butter and honey.",
+      "it": "Mio marito prepara i pancake con burro e miele."
+    },
+    {
+      "en": "We drink orange juice and read the news together.",
+      "it": "Beviamo succo d'arancia e leggiamo le notizie insieme."
+    },
+    {
+      "en": "Sunday breakfast is slow, and I love it.",
+      "it": "La colazione della domenica è lenta, e la adoro."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "my name is",
+      "it": "mi chiamo"
+    },
+    {
+      "en": "get up",
+      "it": "alzarsi"
+    },
+    {
+      "en": "seven o'clock",
+      "it": "le sette"
+    },
+    {
+      "en": "every morning",
+      "it": "ogni mattina"
+    },
+    {
+      "en": "favorite meal",
+      "it": "pasto preferito"
+    },
+    {
+      "en": "of the day",
+      "it": "della giornata"
+    },
+    {
+      "en": "on weekdays",
+      "it": "nei giorni feriali"
+    },
+    {
+      "en": "have a cup of coffee",
+      "it": "prendere una tazza di caffè"
+    },
+    {
+      "en": "a cup of",
+      "it": "una tazza di"
+    },
+    {
+      "en": "a bowl of",
+      "it": "una ciotola di"
+    },
+    {
+      "en": "orange juice",
+      "it": "succo d'arancia"
+    },
+    {
+      "en": "read the news",
+      "it": "leggere le notizie"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Sara",
+      "it": "Sara (nome)"
+    },
+    {
+      "en": "live",
+      "it": "vivo, abitare"
+    },
+    {
+      "en": "Chicago",
+      "it": "Chicago (città)"
+    },
+    {
+      "en": "get",
+      "it": "alzarsi (con up), prendere"
+    },
+    {
+      "en": "o'clock",
+      "it": "in punto (ora)"
+    },
+    {
+      "en": "breakfast",
+      "it": "colazione"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "meal",
+      "it": "pasto"
+    },
+    {
+      "en": "weekdays",
+      "it": "giorni feriali"
+    },
+    {
+      "en": "cup",
+      "it": "tazza"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "bowl",
+      "it": "ciotola"
+    },
+    {
+      "en": "cereal",
+      "it": "cereali"
+    },
+    {
+      "en": "milk",
+      "it": "latte"
+    },
+    {
+      "en": "eat",
+      "it": "mangio, mangiare"
+    },
+    {
+      "en": "banana",
+      "it": "banana"
+    },
+    {
+      "en": "apple",
+      "it": "mela"
+    },
+    {
+      "en": "quick",
+      "it": "veloce"
+    },
+    {
+      "en": "Sundays",
+      "it": "domeniche (on Sundays: la domenica)"
+    },
+    {
+      "en": "makes",
+      "it": "prepara, fa"
+    },
+    {
+      "en": "pancakes",
+      "it": "pancake (frittelle dolci)"
+    },
+    {
+      "en": "butter",
+      "it": "burro"
+    },
+    {
+      "en": "honey",
+      "it": "miele"
+    },
+    {
+      "en": "drink",
+      "it": "beviamo, bere"
+    },
+    {
+      "en": "orange",
+      "it": "arancia"
+    },
+    {
+      "en": "juice",
+      "it": "succo"
+    },
+    {
+      "en": "read",
+      "it": "leggiamo, leggere"
+    },
+    {
+      "en": "news",
+      "it": "notizie"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    },
+    {
+      "en": "slow",
+      "it": "lento"
+    },
+    {
+      "en": "love",
+      "it": "adoro, amare"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "husband",
+      "it": "marito"
+    }
+  ]
+}

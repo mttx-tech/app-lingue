@@ -1,0 +1,601 @@
+{
+  "id": "en.reading.food-pizza-night",
+  "level": "A2",
+  "topic": "food",
+  "title": "Pizza Night",
+  "titleIt": "Serata pizza",
+  "speakers": {
+    "A": "Megan",
+    "B": "Ethan"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "I'm too tired to cook tonight.",
+      "it": "Stasera sono troppo stanca per cucinare.",
+      "speaker": "A"
+    },
+    {
+      "en": "Why don't we order a pizza?",
+      "it": "Perché non ordiniamo una pizza?",
+      "speaker": "A"
+    },
+    {
+      "en": "Good idea. I'm starving!",
+      "it": "Buona idea. Sto morendo di fame!",
+      "speaker": "B"
+    },
+    {
+      "en": "Let's use the app. It's faster than calling.",
+      "it": "Usiamo l'app. È più veloce che telefonare.",
+      "speaker": "B"
+    },
+    {
+      "en": "Okay. Tony's or Pizza Palace?",
+      "it": "Va bene. Da Tony's o Pizza Palace?",
+      "speaker": "A"
+    },
+    {
+      "en": "Tony's. Their pizza is thinner and tastier.",
+      "it": "Tony's. La loro pizza è più sottile e più gustosa.",
+      "speaker": "B"
+    },
+    {
+      "en": "Pizza Palace is cheaper, but the crust is too thick.",
+      "it": "Pizza Palace costa meno, ma la base è troppo spessa.",
+      "speaker": "B"
+    },
+    {
+      "en": "All right, Tony's.",
+      "it": "Va bene, Tony's.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "What toppings do you want?",
+      "it": "Che condimenti vuoi?",
+      "speaker": "A"
+    },
+    {
+      "en": "Pepperoni and mushrooms.",
+      "it": "Salame piccante e funghi.",
+      "speaker": "B"
+    },
+    {
+      "en": "You always want pepperoni!",
+      "it": "Vuoi sempre il salame piccante!",
+      "speaker": "A"
+    },
+    {
+      "en": "I'd like something different this time, like ham and pineapple.",
+      "it": "Stavolta vorrei qualcosa di diverso, tipo prosciutto e ananas.",
+      "speaker": "A"
+    },
+    {
+      "en": "Pineapple on pizza? No way!",
+      "it": "Ananas sulla pizza? Neanche per sogno!",
+      "speaker": "B"
+    },
+    {
+      "en": "Then let's get a large pizza, half and half.",
+      "it": "Allora prendiamo una pizza grande, metà e metà.",
+      "speaker": "A"
+    },
+    {
+      "en": "Perfect.",
+      "it": "Perfetto.",
+      "speaker": "B"
+    },
+    {
+      "en": "Should we get some chicken wings too?",
+      "it": "Prendiamo anche delle alette di pollo?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Sure, and a bottle of soda.",
+      "it": "Certo, e una bottiglia di bibita.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay, I'm ordering now.",
+      "it": "Va bene, ordino adesso.",
+      "speaker": "B"
+    },
+    {
+      "en": "The app says the delivery will take forty-five minutes.",
+      "it": "L'app dice che la consegna ci metterà quarantacinque minuti.",
+      "speaker": "B"
+    },
+    {
+      "en": "Forty-five minutes? That's a long time!",
+      "it": "Quarantacinque minuti? È tanto tempo!",
+      "speaker": "A"
+    },
+    {
+      "en": "It's Friday night. Everybody is ordering pizza.",
+      "it": "È venerdì sera. Tutti ordinano la pizza.",
+      "speaker": "B"
+    },
+    {
+      "en": "Then let's watch a movie while we wait.",
+      "it": "Allora guardiamo un film mentre aspettiamo.",
+      "speaker": "A"
+    },
+    {
+      "en": "Good plan. You choose the movie, and I'll set the table.",
+      "it": "Buon piano. Tu scegli il film e io apparecchio la tavola.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "too tired to cook",
+      "it": "troppo stanca per cucinare"
+    },
+    {
+      "en": "why don't we",
+      "it": "perché non"
+    },
+    {
+      "en": "order a pizza",
+      "it": "ordinare una pizza"
+    },
+    {
+      "en": "good idea",
+      "it": "buona idea"
+    },
+    {
+      "en": "I'm starving",
+      "it": "sto morendo di fame"
+    },
+    {
+      "en": "let's use the app",
+      "it": "usiamo l'app"
+    },
+    {
+      "en": "faster than calling",
+      "it": "più veloce che telefonare"
+    },
+    {
+      "en": "thinner and tastier",
+      "it": "più sottile e più gustosa"
+    },
+    {
+      "en": "the crust is too thick",
+      "it": "la base è troppo spessa"
+    },
+    {
+      "en": "all right",
+      "it": "va bene"
+    },
+    {
+      "en": "this time",
+      "it": "stavolta, questa volta"
+    },
+    {
+      "en": "ham and pineapple",
+      "it": "prosciutto e ananas"
+    },
+    {
+      "en": "no way",
+      "it": "neanche per sogno"
+    },
+    {
+      "en": "half and half",
+      "it": "metà e metà"
+    },
+    {
+      "en": "chicken wings",
+      "it": "alette di pollo"
+    },
+    {
+      "en": "a bottle of soda",
+      "it": "una bottiglia di bibita"
+    },
+    {
+      "en": "will take",
+      "it": "ci metterà"
+    },
+    {
+      "en": "forty-five minutes",
+      "it": "quarantacinque minuti"
+    },
+    {
+      "en": "a long time",
+      "it": "tanto tempo"
+    },
+    {
+      "en": "Friday night",
+      "it": "venerdì sera"
+    },
+    {
+      "en": "watch a movie",
+      "it": "guardare un film"
+    },
+    {
+      "en": "good plan",
+      "it": "buon piano"
+    },
+    {
+      "en": "set the table",
+      "it": "apparecchiare la tavola"
+    },
+    {
+      "en": "Megan",
+      "it": "Megan (nome)"
+    },
+    {
+      "en": "Ethan",
+      "it": "Ethan (nome)"
+    },
+    {
+      "en": "tired",
+      "it": "stanco"
+    },
+    {
+      "en": "cook",
+      "it": "cucinare"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "order",
+      "it": "ordinare"
+    },
+    {
+      "en": "pizza",
+      "it": "pizza"
+    },
+    {
+      "en": "good",
+      "it": "buono"
+    },
+    {
+      "en": "starving",
+      "it": "affamatissimo"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "app",
+      "it": "app, applicazione"
+    },
+    {
+      "en": "faster",
+      "it": "più veloce"
+    },
+    {
+      "en": "calling",
+      "it": "telefonare"
+    },
+    {
+      "en": "Tony's",
+      "it": "Tony's (nome della pizzeria)"
+    },
+    {
+      "en": "Palace",
+      "it": "Palace (nome della pizzeria), palazzo"
+    },
+    {
+      "en": "thinner",
+      "it": "più sottile"
+    },
+    {
+      "en": "tastier",
+      "it": "più gustoso"
+    },
+    {
+      "en": "cheaper",
+      "it": "più economico"
+    },
+    {
+      "en": "crust",
+      "it": "base, crosta"
+    },
+    {
+      "en": "thick",
+      "it": "spesso"
+    },
+    {
+      "en": "toppings",
+      "it": "condimenti (della pizza)"
+    },
+    {
+      "en": "want",
+      "it": "vuoi, volere"
+    },
+    {
+      "en": "pepperoni",
+      "it": "salame piccante (all'americana)"
+    },
+    {
+      "en": "mushrooms",
+      "it": "funghi"
+    },
+    {
+      "en": "like",
+      "it": "come, tipo, piacere"
+    },
+    {
+      "en": "ham",
+      "it": "prosciutto cotto"
+    },
+    {
+      "en": "pineapple",
+      "it": "ananas"
+    },
+    {
+      "en": "way",
+      "it": "modo (no way: neanche per sogno)"
+    },
+    {
+      "en": "get",
+      "it": "prendere"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "chicken",
+      "it": "pollo"
+    },
+    {
+      "en": "wings",
+      "it": "ali, alette"
+    },
+    {
+      "en": "bottle",
+      "it": "bottiglia"
+    },
+    {
+      "en": "soda",
+      "it": "bibita gassata"
+    },
+    {
+      "en": "ordering",
+      "it": "ordinando"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "delivery",
+      "it": "consegna"
+    },
+    {
+      "en": "take",
+      "it": "metterci (tempo)"
+    },
+    {
+      "en": "forty-five",
+      "it": "quarantacinque"
+    },
+    {
+      "en": "watch",
+      "it": "guardare"
+    },
+    {
+      "en": "movie",
+      "it": "film"
+    },
+    {
+      "en": "wait",
+      "it": "aspettare"
+    },
+    {
+      "en": "plan",
+      "it": "piano"
+    },
+    {
+      "en": "choose",
+      "it": "scegli"
+    },
+    {
+      "en": "set",
+      "it": "apparecchiare (con the table)"
+    },
+    {
+      "en": "table",
+      "it": "tavola"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everybody",
+      "it": "tutti"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "half",
+      "it": "mezzo, metà"
+    },
+    {
+      "en": "Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    }
+  ]
+}

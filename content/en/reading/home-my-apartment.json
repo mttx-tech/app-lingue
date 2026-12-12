@@ -1,0 +1,318 @@
+{
+  "id": "en.reading.home-my-apartment",
+  "level": "A1",
+  "topic": "home",
+  "title": "My Apartment",
+  "titleIt": "Il mio appartamento",
+  "sentences": [
+    {
+      "en": "I live in a small apartment in Brooklyn, New York.",
+      "it": "Vivo in un piccolo appartamento a Brooklyn, New York."
+    },
+    {
+      "en": "It is on the fourth floor, and there is no elevator.",
+      "it": "È al quarto piano e non c'è l'ascensore."
+    },
+    {
+      "en": "My apartment has a living room, a bedroom, a kitchen, and a bathroom.",
+      "it": "Il mio appartamento ha un soggiorno, una camera da letto, una cucina e un bagno."
+    },
+    {
+      "en": "The living room is my favorite room.",
+      "it": "Il soggiorno è la mia stanza preferita.",
+      "p": true
+    },
+    {
+      "en": "There is a blue sofa, a TV, and a lot of plants.",
+      "it": "C'è un divano blu, una televisione e tante piante."
+    },
+    {
+      "en": "The big window looks out on a park.",
+      "it": "La grande finestra dà su un parco."
+    },
+    {
+      "en": "The kitchen is very small.",
+      "it": "La cucina è molto piccola.",
+      "p": true
+    },
+    {
+      "en": "There is a fridge, a stove, and a little table for two people.",
+      "it": "C'è un frigo, un fornello e un tavolino per due persone."
+    },
+    {
+      "en": "The bathroom is old, but it is clean.",
+      "it": "Il bagno è vecchio, ma è pulito."
+    },
+    {
+      "en": "My apartment isn't big, and the rent is expensive.",
+      "it": "Il mio appartamento non è grande e l'affitto è caro.",
+      "p": true
+    },
+    {
+      "en": "But it is warm and quiet, and I love it.",
+      "it": "Ma è caldo e tranquillo, e lo adoro."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "New York",
+      "it": "New York (città)"
+    },
+    {
+      "en": "on the fourth floor",
+      "it": "al quarto piano"
+    },
+    {
+      "en": "there is no elevator",
+      "it": "non c'è l'ascensore"
+    },
+    {
+      "en": "living room",
+      "it": "soggiorno"
+    },
+    {
+      "en": "my favorite room",
+      "it": "la mia stanza preferita"
+    },
+    {
+      "en": "a lot of plants",
+      "it": "tante piante"
+    },
+    {
+      "en": "looks out on",
+      "it": "dà su"
+    },
+    {
+      "en": "for two people",
+      "it": "per due persone"
+    },
+    {
+      "en": "the rent is expensive",
+      "it": "l'affitto è caro"
+    },
+    {
+      "en": "warm and quiet",
+      "it": "caldo e tranquillo"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "Brooklyn",
+      "it": "Brooklyn (quartiere di New York)"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "fourth",
+      "it": "quarto"
+    },
+    {
+      "en": "floor",
+      "it": "piano"
+    },
+    {
+      "en": "elevator",
+      "it": "ascensore"
+    },
+    {
+      "en": "living",
+      "it": "vivere (living room: soggiorno)"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "bedroom",
+      "it": "camera da letto"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "bathroom",
+      "it": "bagno"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "blue",
+      "it": "blu"
+    },
+    {
+      "en": "sofa",
+      "it": "divano"
+    },
+    {
+      "en": "TV",
+      "it": "televisione"
+    },
+    {
+      "en": "plants",
+      "it": "piante"
+    },
+    {
+      "en": "window",
+      "it": "finestra"
+    },
+    {
+      "en": "looks",
+      "it": "dà (con out on)"
+    },
+    {
+      "en": "park",
+      "it": "parco"
+    },
+    {
+      "en": "fridge",
+      "it": "frigo"
+    },
+    {
+      "en": "stove",
+      "it": "fornello, cucina (elettrodomestico)"
+    },
+    {
+      "en": "table",
+      "it": "tavolo"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "clean",
+      "it": "pulito"
+    },
+    {
+      "en": "rent",
+      "it": "affitto"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "warm",
+      "it": "caldo, accogliente"
+    },
+    {
+      "en": "quiet",
+      "it": "tranquillo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    }
+  ]
+}

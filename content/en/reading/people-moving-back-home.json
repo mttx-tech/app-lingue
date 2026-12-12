@@ -1,0 +1,827 @@
+{
+  "id": "en.reading.people-moving-back-home",
+  "level": "B1",
+  "topic": "people",
+  "title": "Should I Move Back Home?",
+  "titleIt": "Dovrei tornare a vivere a casa?",
+  "speakers": {
+    "A": "Amy",
+    "B": "Ryan"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Amy, I need some advice.",
+      "it": "Amy, mi serve un consiglio.",
+      "speaker": "B"
+    },
+    {
+      "en": "My rent is going up again next month, and I can't really afford it.",
+      "it": "Il mio affitto aumenta di nuovo il mese prossimo e non posso davvero permettermelo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oh no. How much is it going up?",
+      "it": "Oh no. Di quanto aumenta?",
+      "speaker": "A"
+    },
+    {
+      "en": "Two hundred dollars. That's almost half of what I save every month.",
+      "it": "Duecento dollari. È quasi la metà di quello che risparmio ogni mese.",
+      "speaker": "B"
+    },
+    {
+      "en": "My parents have offered to let me move back in with them for a while.",
+      "it": "I miei genitori si sono offerti di farmi tornare a vivere con loro per un po'.",
+      "speaker": "B"
+    },
+    {
+      "en": "That sounds like a good solution. Why do you look so worried?",
+      "it": "Mi sembra una buona soluzione. Perché sembri così preoccupato?",
+      "speaker": "A"
+    },
+    {
+      "en": "Because I'm twenty-nine! I haven't lived with my parents for ten years.",
+      "it": "Perché ho ventinove anni! Non vivo con i miei genitori da dieci anni.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "I'm afraid it'll feel like I'm going backwards.",
+      "it": "Ho paura che mi sembrerà di tornare indietro.",
+      "speaker": "B"
+    },
+    {
+      "en": "I understand, but lots of people do it these days.",
+      "it": "Capisco, ma un sacco di gente lo fa di questi tempi.",
+      "speaker": "A"
+    },
+    {
+      "en": "If you stayed with them for a year, how much could you save?",
+      "it": "Se restassi da loro per un anno, quanto potresti risparmiare?",
+      "speaker": "A"
+    },
+    {
+      "en": "Probably enough for a down payment on a small apartment.",
+      "it": "Probabilmente abbastanza per l'anticipo di un piccolo appartamento.",
+      "speaker": "B"
+    },
+    {
+      "en": "Then I'd definitely do it, if I were you.",
+      "it": "Allora io lo farei di sicuro, se fossi in te.",
+      "speaker": "A"
+    },
+    {
+      "en": "But what about my independence?",
+      "it": "Ma la mia indipendenza?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "My mom will want to know where I'm going every time I leave the house.",
+      "it": "Mia mamma vorrà sapere dove vado ogni volta che esco di casa.",
+      "speaker": "B"
+    },
+    {
+      "en": "So talk to them first and set some rules.",
+      "it": "Allora parla prima con loro e stabilite delle regole.",
+      "speaker": "A"
+    },
+    {
+      "en": "You could offer to pay a little rent and help with the housework.",
+      "it": "Potresti offrirti di pagare un piccolo affitto e di aiutare nelle faccende di casa.",
+      "speaker": "A"
+    },
+    {
+      "en": "That way, it feels more like an arrangement between adults.",
+      "it": "Così sembra più un accordo tra adulti.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's a good point. And my dad could use some help in the garden.",
+      "it": "Hai ragione. E a mio papà farebbe comodo un aiuto in giardino.",
+      "speaker": "B"
+    },
+    {
+      "en": "Exactly. And it's only temporary.",
+      "it": "Esatto. Ed è solo temporaneo.",
+      "speaker": "A"
+    },
+    {
+      "en": "You're right. I'll call them tonight.",
+      "it": "Hai ragione. Stasera li chiamo.",
+      "speaker": "B"
+    },
+    {
+      "en": "But if my mom starts making my bed, I'm moving out!",
+      "it": "Ma se mia mamma comincia a rifarmi il letto, me ne vado!",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I need some advice",
+      "it": "mi serve un consiglio"
+    },
+    {
+      "en": "is going up",
+      "it": "aumenta"
+    },
+    {
+      "en": "next month",
+      "it": "il mese prossimo"
+    },
+    {
+      "en": "I can't really afford it",
+      "it": "non posso davvero permettermelo"
+    },
+    {
+      "en": "how much is it going up",
+      "it": "di quanto aumenta"
+    },
+    {
+      "en": "two hundred dollars",
+      "it": "duecento dollari"
+    },
+    {
+      "en": "half of what I save",
+      "it": "la metà di quello che risparmio"
+    },
+    {
+      "en": "every month",
+      "it": "ogni mese"
+    },
+    {
+      "en": "have offered to let me",
+      "it": "si sono offerti di farmi"
+    },
+    {
+      "en": "move back in with them",
+      "it": "tornare a vivere con loro"
+    },
+    {
+      "en": "for a while",
+      "it": "per un po'"
+    },
+    {
+      "en": "that sounds like a good solution",
+      "it": "mi sembra una buona soluzione"
+    },
+    {
+      "en": "look so worried",
+      "it": "sembri così preoccupato"
+    },
+    {
+      "en": "I'm twenty-nine",
+      "it": "ho ventinove anni"
+    },
+    {
+      "en": "I haven't lived with my parents for ten years",
+      "it": "non vivo con i miei genitori da dieci anni"
+    },
+    {
+      "en": "I'm afraid",
+      "it": "ho paura"
+    },
+    {
+      "en": "it'll feel like",
+      "it": "mi sembrerà di"
+    },
+    {
+      "en": "going backwards",
+      "it": "tornare indietro"
+    },
+    {
+      "en": "lots of people",
+      "it": "un sacco di gente"
+    },
+    {
+      "en": "these days",
+      "it": "di questi tempi"
+    },
+    {
+      "en": "if you stayed with them",
+      "it": "se restassi da loro"
+    },
+    {
+      "en": "for a year",
+      "it": "per un anno"
+    },
+    {
+      "en": "how much could you save",
+      "it": "quanto potresti risparmiare"
+    },
+    {
+      "en": "down payment",
+      "it": "anticipo (per comprare casa)"
+    },
+    {
+      "en": "I'd definitely do it",
+      "it": "lo farei di sicuro"
+    },
+    {
+      "en": "if I were you",
+      "it": "se fossi in te"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "every time",
+      "it": "ogni volta che"
+    },
+    {
+      "en": "leave the house",
+      "it": "uscire di casa"
+    },
+    {
+      "en": "set some rules",
+      "it": "stabilire delle regole"
+    },
+    {
+      "en": "offer to pay",
+      "it": "offrirsi di pagare"
+    },
+    {
+      "en": "help with the housework",
+      "it": "aiutare nelle faccende di casa"
+    },
+    {
+      "en": "that way",
+      "it": "così"
+    },
+    {
+      "en": "an arrangement between adults",
+      "it": "un accordo tra adulti"
+    },
+    {
+      "en": "that's a good point",
+      "it": "hai ragione, buona osservazione"
+    },
+    {
+      "en": "could use some help",
+      "it": "farebbe comodo un aiuto"
+    },
+    {
+      "en": "in the garden",
+      "it": "in giardino"
+    },
+    {
+      "en": "only temporary",
+      "it": "solo temporaneo"
+    },
+    {
+      "en": "you're right",
+      "it": "hai ragione"
+    },
+    {
+      "en": "making my bed",
+      "it": "rifarmi il letto"
+    },
+    {
+      "en": "I'm moving out",
+      "it": "me ne vado (di casa)"
+    },
+    {
+      "en": "Amy",
+      "it": "Amy (nome)"
+    },
+    {
+      "en": "Ryan",
+      "it": "Ryan (nome)"
+    },
+    {
+      "en": "advice",
+      "it": "consiglio"
+    },
+    {
+      "en": "rent",
+      "it": "affitto"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "afford",
+      "it": "permettersi"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "save",
+      "it": "risparmiare"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "offered",
+      "it": "offerto"
+    },
+    {
+      "en": "move",
+      "it": "trasferirsi"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "solution",
+      "it": "soluzione"
+    },
+    {
+      "en": "worried",
+      "it": "preoccupato"
+    },
+    {
+      "en": "twenty-nine",
+      "it": "ventinove"
+    },
+    {
+      "en": "lived",
+      "it": "vissuto"
+    },
+    {
+      "en": "afraid",
+      "it": "spaventato"
+    },
+    {
+      "en": "it'll",
+      "it": "futuro (soggetto neutro)"
+    },
+    {
+      "en": "feel",
+      "it": "sembrare"
+    },
+    {
+      "en": "backwards",
+      "it": "all'indietro"
+    },
+    {
+      "en": "understand",
+      "it": "capisco"
+    },
+    {
+      "en": "lots",
+      "it": "un sacco"
+    },
+    {
+      "en": "stayed",
+      "it": "restassi"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "down",
+      "it": "giù (down payment: anticipo)"
+    },
+    {
+      "en": "payment",
+      "it": "pagamento"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "definitely",
+      "it": "di sicuro"
+    },
+    {
+      "en": "independence",
+      "it": "indipendenza"
+    },
+    {
+      "en": "mom",
+      "it": "mamma"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare, uscire da"
+    },
+    {
+      "en": "talk",
+      "it": "parla"
+    },
+    {
+      "en": "set",
+      "it": "stabilire"
+    },
+    {
+      "en": "rules",
+      "it": "regole"
+    },
+    {
+      "en": "offer",
+      "it": "offrire"
+    },
+    {
+      "en": "pay",
+      "it": "pagare"
+    },
+    {
+      "en": "help",
+      "it": "aiuto, aiutare"
+    },
+    {
+      "en": "housework",
+      "it": "faccende di casa"
+    },
+    {
+      "en": "arrangement",
+      "it": "accordo"
+    },
+    {
+      "en": "adults",
+      "it": "adulti"
+    },
+    {
+      "en": "point",
+      "it": "osservazione, punto"
+    },
+    {
+      "en": "dad",
+      "it": "papà"
+    },
+    {
+      "en": "garden",
+      "it": "giardino"
+    },
+    {
+      "en": "exactly",
+      "it": "esatto"
+    },
+    {
+      "en": "temporary",
+      "it": "temporaneo"
+    },
+    {
+      "en": "right",
+      "it": "ragione"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "starts",
+      "it": "comincia"
+    },
+    {
+      "en": "making",
+      "it": "fare (making my bed: rifarmi il letto)"
+    },
+    {
+      "en": "bed",
+      "it": "letto"
+    },
+    {
+      "en": "moving",
+      "it": "trasferirsi (moving out: andarsene)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "haven't",
+      "it": "non ho, non hanno"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "half",
+      "it": "mezzo, metà"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    },
+    {
+      "en": "look",
+      "it": "guardare, sembrare"
+    },
+    {
+      "en": "feels",
+      "it": "si sente"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    }
+  ]
+}

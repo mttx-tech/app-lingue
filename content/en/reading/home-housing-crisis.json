@@ -1,0 +1,910 @@
+{
+  "id": "en.reading.home-housing-crisis",
+  "level": "B2",
+  "topic": "home",
+  "title": "Priced Out",
+  "titleIt": "Esclusi dal mercato",
+  "sentences": [
+    {
+      "en": "For previous generations of Americans, owning a home was considered a normal step in adult life, almost as natural as getting a job or starting a family.",
+      "it": "Per le generazioni precedenti di americani, possedere una casa era considerato una tappa normale della vita adulta, naturale quasi quanto trovare un lavoro o metter su famiglia."
+    },
+    {
+      "en": "For many young people today, it has become an unrealistic dream.",
+      "it": "Per molti giovani di oggi è diventato un sogno irrealizzabile."
+    },
+    {
+      "en": "In cities such as San Francisco, Boston, and New York, the average home now costs more than ten times the average annual salary.",
+      "it": "In città come San Francisco, Boston e New York, la casa media costa ormai più di dieci volte lo stipendio medio annuale."
+    },
+    {
+      "en": "Economists point to several causes.",
+      "it": "Gli economisti indicano diverse cause.",
+      "p": true
+    },
+    {
+      "en": "The most fundamental one is simple: not enough homes have been built to keep up with demand.",
+      "it": "La più fondamentale è semplice: non sono state costruite abbastanza case per stare al passo con la domanda."
+    },
+    {
+      "en": "Strict zoning laws in many cities allow only single-family houses on most of the land, which makes it difficult to build apartment buildings.",
+      "it": "Le severe norme urbanistiche di molte città permettono solo case unifamiliari sulla maggior parte dei terreni, il che rende difficile costruire condomini."
+    },
+    {
+      "en": "At the same time, construction costs have risen sharply, and investors have bought up thousands of homes to rent them out.",
+      "it": "Allo stesso tempo i costi di costruzione sono aumentati molto e gli investitori hanno comprato migliaia di case per affittarle."
+    },
+    {
+      "en": "The consequences are felt far beyond the housing market.",
+      "it": "Le conseguenze si sentono ben oltre il mercato immobiliare.",
+      "p": true
+    },
+    {
+      "en": "Teachers, nurses, and firefighters often can't afford to live in the communities they serve, so they face long commutes.",
+      "it": "Insegnanti, infermieri e vigili del fuoco spesso non possono permettersi di vivere nelle comunità in cui lavorano, quindi affrontano lunghi tragitti."
+    },
+    {
+      "en": "Young adults delay marriage and children, partly because they can't find a place big enough to raise a family.",
+      "it": "I giovani adulti rimandano il matrimonio e i figli, in parte perché non trovano una casa abbastanza grande per crescere una famiglia."
+    },
+    {
+      "en": "Meanwhile, homelessness has reached record levels in several states.",
+      "it": "Nel frattempo il numero dei senzatetto ha raggiunto livelli record in diversi stati."
+    },
+    {
+      "en": "There is no easy solution, but some cities have begun to experiment.",
+      "it": "Non esiste una soluzione facile, ma alcune città hanno cominciato a sperimentare.",
+      "p": true
+    },
+    {
+      "en": "Minneapolis, for example, eliminated single-family zoning, allowing small apartment buildings in every neighborhood.",
+      "it": "Minneapolis, per esempio, ha abolito le zone riservate alle case unifamiliari, permettendo piccoli condomini in ogni quartiere."
+    },
+    {
+      "en": "Early results suggest that rents there have grown more slowly than in comparable cities.",
+      "it": "I primi risultati suggeriscono che lì gli affitti sono cresciuti più lentamente che in città simili."
+    },
+    {
+      "en": "Whether such reforms will be enough remains to be seen.",
+      "it": "Resta da vedere se riforme del genere basteranno."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "for previous generations of Americans",
+      "it": "per le generazioni precedenti di americani"
+    },
+    {
+      "en": "owning a home",
+      "it": "possedere una casa"
+    },
+    {
+      "en": "was considered",
+      "it": "era considerato"
+    },
+    {
+      "en": "a normal step in adult life",
+      "it": "una tappa normale della vita adulta"
+    },
+    {
+      "en": "almost as natural as",
+      "it": "naturale quasi quanto"
+    },
+    {
+      "en": "getting a job",
+      "it": "trovare un lavoro"
+    },
+    {
+      "en": "starting a family",
+      "it": "metter su famiglia"
+    },
+    {
+      "en": "has become an unrealistic dream",
+      "it": "è diventato un sogno irrealizzabile"
+    },
+    {
+      "en": "such as",
+      "it": "come"
+    },
+    {
+      "en": "San Francisco",
+      "it": "San Francisco (città)"
+    },
+    {
+      "en": "New York",
+      "it": "New York (città)"
+    },
+    {
+      "en": "the average home",
+      "it": "la casa media"
+    },
+    {
+      "en": "more than ten times",
+      "it": "più di dieci volte"
+    },
+    {
+      "en": "the average annual salary",
+      "it": "lo stipendio medio annuale"
+    },
+    {
+      "en": "point to several causes",
+      "it": "indicano diverse cause"
+    },
+    {
+      "en": "the most fundamental one",
+      "it": "la più fondamentale"
+    },
+    {
+      "en": "not enough homes have been built",
+      "it": "non sono state costruite abbastanza case"
+    },
+    {
+      "en": "keep up with demand",
+      "it": "stare al passo con la domanda"
+    },
+    {
+      "en": "strict zoning laws",
+      "it": "severe norme urbanistiche"
+    },
+    {
+      "en": "single-family houses",
+      "it": "case unifamiliari"
+    },
+    {
+      "en": "most of the land",
+      "it": "la maggior parte dei terreni"
+    },
+    {
+      "en": "which makes it difficult to",
+      "it": "il che rende difficile"
+    },
+    {
+      "en": "apartment buildings",
+      "it": "condomini"
+    },
+    {
+      "en": "at the same time",
+      "it": "allo stesso tempo"
+    },
+    {
+      "en": "construction costs",
+      "it": "costi di costruzione"
+    },
+    {
+      "en": "have risen sharply",
+      "it": "sono aumentati molto"
+    },
+    {
+      "en": "have bought up thousands of homes",
+      "it": "hanno comprato migliaia di case"
+    },
+    {
+      "en": "rent them out",
+      "it": "affittarle"
+    },
+    {
+      "en": "are felt far beyond",
+      "it": "si sentono ben oltre"
+    },
+    {
+      "en": "the housing market",
+      "it": "il mercato immobiliare"
+    },
+    {
+      "en": "can't afford to live",
+      "it": "non possono permettersi di vivere"
+    },
+    {
+      "en": "the communities they serve",
+      "it": "le comunità in cui lavorano"
+    },
+    {
+      "en": "face long commutes",
+      "it": "affrontano lunghi tragitti casa-lavoro"
+    },
+    {
+      "en": "delay marriage and children",
+      "it": "rimandano il matrimonio e i figli"
+    },
+    {
+      "en": "big enough to raise a family",
+      "it": "abbastanza grande per crescere una famiglia"
+    },
+    {
+      "en": "has reached record levels",
+      "it": "ha raggiunto livelli record"
+    },
+    {
+      "en": "there is no easy solution",
+      "it": "non esiste una soluzione facile"
+    },
+    {
+      "en": "have begun to experiment",
+      "it": "hanno cominciato a sperimentare"
+    },
+    {
+      "en": "for example",
+      "it": "per esempio"
+    },
+    {
+      "en": "eliminated single-family zoning",
+      "it": "ha abolito le zone riservate alle case unifamiliari"
+    },
+    {
+      "en": "early results",
+      "it": "i primi risultati"
+    },
+    {
+      "en": "have grown more slowly than",
+      "it": "sono cresciuti più lentamente che"
+    },
+    {
+      "en": "comparable cities",
+      "it": "città simili"
+    },
+    {
+      "en": "whether such reforms will be enough",
+      "it": "se riforme del genere basteranno"
+    },
+    {
+      "en": "remains to be seen",
+      "it": "resta da vedere"
+    },
+    {
+      "en": "previous",
+      "it": "precedente"
+    },
+    {
+      "en": "generations",
+      "it": "generazioni"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    },
+    {
+      "en": "owning",
+      "it": "possedere"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "normal",
+      "it": "normale"
+    },
+    {
+      "en": "step",
+      "it": "passo, tappa"
+    },
+    {
+      "en": "adult",
+      "it": "adulto"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "natural",
+      "it": "naturale"
+    },
+    {
+      "en": "getting",
+      "it": "trovare, ottenere"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "starting",
+      "it": "cominciare"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "become",
+      "it": "diventato"
+    },
+    {
+      "en": "unrealistic",
+      "it": "irrealistico"
+    },
+    {
+      "en": "dream",
+      "it": "sogno"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "San",
+      "it": "San (in San Francisco)"
+    },
+    {
+      "en": "Francisco",
+      "it": "Francisco (in San Francisco)"
+    },
+    {
+      "en": "Boston",
+      "it": "Boston (città)"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "average",
+      "it": "medio"
+    },
+    {
+      "en": "costs",
+      "it": "costa, costi"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "annual",
+      "it": "annuale"
+    },
+    {
+      "en": "salary",
+      "it": "stipendio"
+    },
+    {
+      "en": "economists",
+      "it": "economisti"
+    },
+    {
+      "en": "point",
+      "it": "indicano"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "causes",
+      "it": "cause"
+    },
+    {
+      "en": "fundamental",
+      "it": "fondamentale"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "homes",
+      "it": "case"
+    },
+    {
+      "en": "built",
+      "it": "costruito"
+    },
+    {
+      "en": "keep",
+      "it": "stare (al passo, con up)"
+    },
+    {
+      "en": "demand",
+      "it": "domanda"
+    },
+    {
+      "en": "strict",
+      "it": "severo"
+    },
+    {
+      "en": "zoning",
+      "it": "urbanistica, zonizzazione"
+    },
+    {
+      "en": "laws",
+      "it": "leggi, norme"
+    },
+    {
+      "en": "allow",
+      "it": "permettono"
+    },
+    {
+      "en": "single-family",
+      "it": "unifamiliare"
+    },
+    {
+      "en": "houses",
+      "it": "case"
+    },
+    {
+      "en": "land",
+      "it": "terreno"
+    },
+    {
+      "en": "makes",
+      "it": "rende"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "build",
+      "it": "costruire"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "buildings",
+      "it": "edifici"
+    },
+    {
+      "en": "construction",
+      "it": "costruzione"
+    },
+    {
+      "en": "risen",
+      "it": "aumentato"
+    },
+    {
+      "en": "sharply",
+      "it": "molto, bruscamente"
+    },
+    {
+      "en": "investors",
+      "it": "investitori"
+    },
+    {
+      "en": "bought",
+      "it": "comprato"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "rent",
+      "it": "affittare"
+    },
+    {
+      "en": "consequences",
+      "it": "conseguenze"
+    },
+    {
+      "en": "felt",
+      "it": "sentito"
+    },
+    {
+      "en": "far",
+      "it": "ben (far beyond: ben oltre)"
+    },
+    {
+      "en": "beyond",
+      "it": "oltre"
+    },
+    {
+      "en": "housing",
+      "it": "immobiliare, alloggi"
+    },
+    {
+      "en": "market",
+      "it": "mercato"
+    },
+    {
+      "en": "teachers",
+      "it": "insegnanti"
+    },
+    {
+      "en": "nurses",
+      "it": "infermieri"
+    },
+    {
+      "en": "firefighters",
+      "it": "vigili del fuoco"
+    },
+    {
+      "en": "afford",
+      "it": "permettersi"
+    },
+    {
+      "en": "live",
+      "it": "vivere"
+    },
+    {
+      "en": "communities",
+      "it": "comunità"
+    },
+    {
+      "en": "serve",
+      "it": "servono"
+    },
+    {
+      "en": "face",
+      "it": "affrontano"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "commutes",
+      "it": "tragitti casa-lavoro"
+    },
+    {
+      "en": "adults",
+      "it": "adulti"
+    },
+    {
+      "en": "delay",
+      "it": "rimandano"
+    },
+    {
+      "en": "marriage",
+      "it": "matrimonio"
+    },
+    {
+      "en": "children",
+      "it": "figli"
+    },
+    {
+      "en": "partly",
+      "it": "in parte"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "place",
+      "it": "casa, posto"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "raise",
+      "it": "crescere"
+    },
+    {
+      "en": "meanwhile",
+      "it": "nel frattempo"
+    },
+    {
+      "en": "homelessness",
+      "it": "il problema dei senzatetto"
+    },
+    {
+      "en": "reached",
+      "it": "raggiunto"
+    },
+    {
+      "en": "record",
+      "it": "record"
+    },
+    {
+      "en": "levels",
+      "it": "livelli"
+    },
+    {
+      "en": "states",
+      "it": "stati"
+    },
+    {
+      "en": "easy",
+      "it": "facile"
+    },
+    {
+      "en": "solution",
+      "it": "soluzione"
+    },
+    {
+      "en": "begun",
+      "it": "cominciato"
+    },
+    {
+      "en": "experiment",
+      "it": "sperimentare"
+    },
+    {
+      "en": "Minneapolis",
+      "it": "Minneapolis (città)"
+    },
+    {
+      "en": "example",
+      "it": "esempio"
+    },
+    {
+      "en": "eliminated",
+      "it": "abolito, eliminato"
+    },
+    {
+      "en": "allowing",
+      "it": "permettendo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "neighborhood",
+      "it": "quartiere"
+    },
+    {
+      "en": "early",
+      "it": "primo, iniziale"
+    },
+    {
+      "en": "results",
+      "it": "risultati"
+    },
+    {
+      "en": "suggest",
+      "it": "suggeriscono"
+    },
+    {
+      "en": "rents",
+      "it": "affitti"
+    },
+    {
+      "en": "grown",
+      "it": "cresciuto"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "comparable",
+      "it": "paragonabile, simile"
+    },
+    {
+      "en": "reforms",
+      "it": "riforme"
+    },
+    {
+      "en": "remains",
+      "it": "resta"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    }
+  ]
+}

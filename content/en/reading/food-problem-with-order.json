@@ -1,0 +1,794 @@
+{
+  "id": "en.reading.food-problem-with-order",
+  "level": "B1",
+  "topic": "food",
+  "title": "A Problem with the Order",
+  "titleIt": "Un problema con l'ordinazione",
+  "speakers": {
+    "A": "Customer",
+    "B": "Manager"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Excuse me, could I speak to the manager, please?",
+      "it": "Mi scusi, potrei parlare con il direttore, per favore?",
+      "speaker": "A"
+    },
+    {
+      "en": "I'm the manager. My name is Kevin.",
+      "it": "Sono io il direttore. Mi chiamo Kevin.",
+      "speaker": "B"
+    },
+    {
+      "en": "Is there a problem?",
+      "it": "C'è qualche problema?",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm afraid there is.",
+      "it": "Temo di sì.",
+      "speaker": "A"
+    },
+    {
+      "en": "We've been waiting for our main courses for almost forty minutes.",
+      "it": "Aspettiamo i secondi da quasi quaranta minuti.",
+      "speaker": "A"
+    },
+    {
+      "en": "The table next to us arrived after we did, and they've already finished eating.",
+      "it": "Il tavolo accanto al nostro è arrivato dopo di noi e ha già finito di mangiare.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'm really sorry about that.",
+      "it": "Mi dispiace davvero.",
+      "speaker": "B"
+    },
+    {
+      "en": "Let me check with the kitchen right away.",
+      "it": "Controllo subito con la cucina.",
+      "speaker": "B"
+    },
+    {
+      "en": "I've just spoken to the chef.",
+      "it": "Ho appena parlato con lo chef.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "It seems that your order was never sent to the kitchen.",
+      "it": "Sembra che la vostra ordinazione non sia mai stata mandata in cucina.",
+      "speaker": "B"
+    },
+    {
+      "en": "It was our mistake, and I apologize.",
+      "it": "È stato un nostro errore, e mi scuso.",
+      "speaker": "B"
+    },
+    {
+      "en": "Well, at least now we know what happened.",
+      "it": "Beh, almeno ora sappiamo cos'è successo.",
+      "speaker": "A"
+    },
+    {
+      "en": "How long will it take now?",
+      "it": "Quanto ci vorrà adesso?",
+      "speaker": "A"
+    },
+    {
+      "en": "The chef is preparing your dishes as we speak.",
+      "it": "Lo chef sta preparando i vostri piatti proprio in questo momento.",
+      "speaker": "B"
+    },
+    {
+      "en": "They should be ready in about ten minutes.",
+      "it": "Dovrebbero essere pronti fra una decina di minuti.",
+      "speaker": "B"
+    },
+    {
+      "en": "Okay. My kids are starting to get really hungry, though.",
+      "it": "Va bene. Però i miei bambini cominciano ad avere davvero fame.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "I completely understand.",
+      "it": "La capisco perfettamente.",
+      "speaker": "B"
+    },
+    {
+      "en": "While you wait, I'll bring you some garlic bread and a plate of fries on the house.",
+      "it": "Mentre aspettate, vi porto del pane all'aglio e un piatto di patatine offerti dalla casa.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's very kind of you, thank you.",
+      "it": "È molto gentile da parte sua, grazie.",
+      "speaker": "A"
+    },
+    {
+      "en": "And of course, your desserts will be free tonight.",
+      "it": "E naturalmente stasera i dolci sono gratis.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oh, the kids will be happy to hear that!",
+      "it": "Oh, i bambini saranno felici di sentirlo!",
+      "speaker": "A"
+    },
+    {
+      "en": "Again, I'm very sorry for the delay.",
+      "it": "Ancora, mi scusi molto per il ritardo.",
+      "speaker": "B"
+    },
+    {
+      "en": "If you need anything else, just ask for me.",
+      "it": "Se le serve qualcos'altro, chieda pure di me.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you, Kevin. I appreciate it.",
+      "it": "Grazie, Kevin. Lo apprezzo.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "excuse me",
+      "it": "mi scusi"
+    },
+    {
+      "en": "could I speak to",
+      "it": "potrei parlare con"
+    },
+    {
+      "en": "my name is",
+      "it": "mi chiamo"
+    },
+    {
+      "en": "is there a problem",
+      "it": "c'è qualche problema"
+    },
+    {
+      "en": "I'm afraid there is",
+      "it": "temo di sì"
+    },
+    {
+      "en": "we've been waiting for",
+      "it": "aspettiamo da"
+    },
+    {
+      "en": "main courses",
+      "it": "secondi piatti, piatti principali"
+    },
+    {
+      "en": "for almost forty minutes",
+      "it": "da quasi quaranta minuti"
+    },
+    {
+      "en": "the table next to us",
+      "it": "il tavolo accanto al nostro"
+    },
+    {
+      "en": "after we did",
+      "it": "dopo di noi"
+    },
+    {
+      "en": "they've already finished eating",
+      "it": "hanno già finito di mangiare"
+    },
+    {
+      "en": "I'm really sorry about that",
+      "it": "mi dispiace davvero"
+    },
+    {
+      "en": "let me check with",
+      "it": "controllo con"
+    },
+    {
+      "en": "right away",
+      "it": "subito"
+    },
+    {
+      "en": "I've just spoken to",
+      "it": "ho appena parlato con"
+    },
+    {
+      "en": "it seems that",
+      "it": "sembra che"
+    },
+    {
+      "en": "was never sent to",
+      "it": "non è mai stata mandata a"
+    },
+    {
+      "en": "our mistake",
+      "it": "un nostro errore"
+    },
+    {
+      "en": "I apologize",
+      "it": "mi scuso"
+    },
+    {
+      "en": "at least",
+      "it": "almeno"
+    },
+    {
+      "en": "what happened",
+      "it": "cos'è successo"
+    },
+    {
+      "en": "how long will it take",
+      "it": "quanto ci vorrà"
+    },
+    {
+      "en": "as we speak",
+      "it": "proprio in questo momento"
+    },
+    {
+      "en": "should be ready",
+      "it": "dovrebbero essere pronti"
+    },
+    {
+      "en": "in about ten minutes",
+      "it": "fra una decina di minuti"
+    },
+    {
+      "en": "starting to get really hungry",
+      "it": "cominciano ad avere davvero fame"
+    },
+    {
+      "en": "I completely understand",
+      "it": "la capisco perfettamente"
+    },
+    {
+      "en": "while you wait",
+      "it": "mentre aspettate"
+    },
+    {
+      "en": "garlic bread",
+      "it": "pane all'aglio"
+    },
+    {
+      "en": "a plate of fries",
+      "it": "un piatto di patatine"
+    },
+    {
+      "en": "on the house",
+      "it": "offerto dalla casa"
+    },
+    {
+      "en": "that's very kind of you",
+      "it": "è molto gentile da parte sua"
+    },
+    {
+      "en": "of course",
+      "it": "naturalmente"
+    },
+    {
+      "en": "will be free",
+      "it": "saranno gratis"
+    },
+    {
+      "en": "will be happy to hear that",
+      "it": "saranno felici di sentirlo"
+    },
+    {
+      "en": "sorry for the delay",
+      "it": "mi scusi per il ritardo"
+    },
+    {
+      "en": "anything else",
+      "it": "qualcos'altro"
+    },
+    {
+      "en": "just ask for me",
+      "it": "chieda pure di me"
+    },
+    {
+      "en": "I appreciate it",
+      "it": "lo apprezzo"
+    },
+    {
+      "en": "Customer",
+      "it": "cliente"
+    },
+    {
+      "en": "Manager",
+      "it": "direttore"
+    },
+    {
+      "en": "excuse",
+      "it": "scusare"
+    },
+    {
+      "en": "speak",
+      "it": "parlare"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Kevin",
+      "it": "Kevin (nome)"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "afraid",
+      "it": "temo, spaventato"
+    },
+    {
+      "en": "waiting",
+      "it": "aspettando"
+    },
+    {
+      "en": "main",
+      "it": "principale"
+    },
+    {
+      "en": "courses",
+      "it": "portate, piatti"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "table",
+      "it": "tavolo"
+    },
+    {
+      "en": "arrived",
+      "it": "è arrivato"
+    },
+    {
+      "en": "finished",
+      "it": "finito"
+    },
+    {
+      "en": "eating",
+      "it": "mangiare"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "right",
+      "it": "giusto (right away: subito)"
+    },
+    {
+      "en": "spoken",
+      "it": "parlato"
+    },
+    {
+      "en": "chef",
+      "it": "chef, capocuoco"
+    },
+    {
+      "en": "seems",
+      "it": "sembra"
+    },
+    {
+      "en": "order",
+      "it": "ordinazione"
+    },
+    {
+      "en": "sent",
+      "it": "mandato"
+    },
+    {
+      "en": "mistake",
+      "it": "errore"
+    },
+    {
+      "en": "apologize",
+      "it": "mi scuso"
+    },
+    {
+      "en": "happened",
+      "it": "è successo"
+    },
+    {
+      "en": "take",
+      "it": "metterci (tempo)"
+    },
+    {
+      "en": "preparing",
+      "it": "preparando"
+    },
+    {
+      "en": "dishes",
+      "it": "piatti"
+    },
+    {
+      "en": "ready",
+      "it": "pronto"
+    },
+    {
+      "en": "kids",
+      "it": "bambini"
+    },
+    {
+      "en": "starting",
+      "it": "cominciando"
+    },
+    {
+      "en": "get",
+      "it": "diventare"
+    },
+    {
+      "en": "hungry",
+      "it": "affamato"
+    },
+    {
+      "en": "completely",
+      "it": "perfettamente"
+    },
+    {
+      "en": "understand",
+      "it": "capisco"
+    },
+    {
+      "en": "wait",
+      "it": "aspettare"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "garlic",
+      "it": "aglio"
+    },
+    {
+      "en": "bread",
+      "it": "pane"
+    },
+    {
+      "en": "plate",
+      "it": "piatto"
+    },
+    {
+      "en": "fries",
+      "it": "patatine fritte"
+    },
+    {
+      "en": "house",
+      "it": "casa (on the house: offerto)"
+    },
+    {
+      "en": "kind",
+      "it": "gentile"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: naturalmente)"
+    },
+    {
+      "en": "desserts",
+      "it": "dolci"
+    },
+    {
+      "en": "free",
+      "it": "gratis"
+    },
+    {
+      "en": "happy",
+      "it": "felice"
+    },
+    {
+      "en": "hear",
+      "it": "sentire"
+    },
+    {
+      "en": "delay",
+      "it": "ritardo"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "appreciate",
+      "it": "apprezzo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "we've",
+      "it": "noi abbiamo"
+    },
+    {
+      "en": "they've",
+      "it": "loro hanno"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "least",
+      "it": "il meno"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    }
+  ]
+}

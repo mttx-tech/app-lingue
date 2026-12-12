@@ -1,0 +1,469 @@
+{
+  "id": "en.reading.food-picnic",
+  "level": "A2",
+  "topic": "food",
+  "title": "A Picnic in the Park",
+  "titleIt": "Un picnic al parco",
+  "sentences": [
+    {
+      "en": "The weather is going to be sunny and warm tomorrow.",
+      "it": "Domani il tempo sarà soleggiato e caldo."
+    },
+    {
+      "en": "So Olivia and her friends are going to have a picnic in Lincoln Park.",
+      "it": "Così Olivia e i suoi amici faranno un picnic al Lincoln Park."
+    },
+    {
+      "en": "They're going to meet at the big fountain at noon.",
+      "it": "Si incontreranno alla grande fontana a mezzogiorno."
+    },
+    {
+      "en": "Everyone is going to bring something.",
+      "it": "Ognuno porterà qualcosa.",
+      "p": true
+    },
+    {
+      "en": "Olivia is going to make a pasta salad with tomatoes, olives, and mozzarella.",
+      "it": "Olivia preparerà un'insalata di pasta con pomodori, olive e mozzarella."
+    },
+    {
+      "en": "Her friend Ryan is going to buy fried chicken and some bread rolls.",
+      "it": "Il suo amico Ryan comprerà pollo fritto e qualche panino."
+    },
+    {
+      "en": "Kate is going to bring fruit: grapes, strawberries, and a big watermelon.",
+      "it": "Kate porterà la frutta: uva, fragole e una grande anguria."
+    },
+    {
+      "en": "Nobody wants to carry the watermelon, of course!",
+      "it": "Ovviamente nessuno vuole portare l'anguria!"
+    },
+    {
+      "en": "For drinks, they're going to take lemonade and bottles of water.",
+      "it": "Da bere porteranno limonata e bottiglie d'acqua.",
+      "p": true
+    },
+    {
+      "en": "Olivia has a big blanket, paper plates, and napkins.",
+      "it": "Olivia ha una grande coperta, piatti di carta e tovaglioli."
+    },
+    {
+      "en": "After lunch, they're going to play frisbee and relax in the sun.",
+      "it": "Dopo pranzo giocheranno a frisbee e si rilasseranno al sole."
+    },
+    {
+      "en": "Olivia is also going to take some trash bags.",
+      "it": "Olivia porterà anche dei sacchi della spazzatura."
+    },
+    {
+      "en": "She doesn't want to leave a mess in the park.",
+      "it": "Non vuole lasciare sporco nel parco."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "is going to be",
+      "it": "sarà"
+    },
+    {
+      "en": "sunny and warm",
+      "it": "soleggiato e caldo"
+    },
+    {
+      "en": "are going to have a picnic",
+      "it": "faranno un picnic"
+    },
+    {
+      "en": "Lincoln Park",
+      "it": "Lincoln Park (parco di Chicago)"
+    },
+    {
+      "en": "going to meet",
+      "it": "si incontreranno"
+    },
+    {
+      "en": "at noon",
+      "it": "a mezzogiorno"
+    },
+    {
+      "en": "is going to bring",
+      "it": "porterà"
+    },
+    {
+      "en": "is going to make",
+      "it": "preparerà"
+    },
+    {
+      "en": "pasta salad",
+      "it": "insalata di pasta"
+    },
+    {
+      "en": "is going to buy",
+      "it": "comprerà"
+    },
+    {
+      "en": "fried chicken",
+      "it": "pollo fritto"
+    },
+    {
+      "en": "bread rolls",
+      "it": "panini (pagnottelle)"
+    },
+    {
+      "en": "of course",
+      "it": "ovviamente, certo"
+    },
+    {
+      "en": "for drinks",
+      "it": "da bere"
+    },
+    {
+      "en": "going to take",
+      "it": "porteranno"
+    },
+    {
+      "en": "bottles of water",
+      "it": "bottiglie d'acqua"
+    },
+    {
+      "en": "paper plates",
+      "it": "piatti di carta"
+    },
+    {
+      "en": "going to play frisbee",
+      "it": "giocheranno a frisbee"
+    },
+    {
+      "en": "relax in the sun",
+      "it": "rilassarsi al sole"
+    },
+    {
+      "en": "trash bags",
+      "it": "sacchi della spazzatura"
+    },
+    {
+      "en": "leave a mess",
+      "it": "lasciare sporco, lasciare disordine"
+    },
+    {
+      "en": "weather",
+      "it": "tempo (meteo)"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "sunny",
+      "it": "soleggiato"
+    },
+    {
+      "en": "warm",
+      "it": "caldo"
+    },
+    {
+      "en": "Olivia",
+      "it": "Olivia (nome)"
+    },
+    {
+      "en": "picnic",
+      "it": "picnic"
+    },
+    {
+      "en": "Lincoln",
+      "it": "Lincoln (nome)"
+    },
+    {
+      "en": "meet",
+      "it": "incontrarsi"
+    },
+    {
+      "en": "fountain",
+      "it": "fontana"
+    },
+    {
+      "en": "noon",
+      "it": "mezzogiorno"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "make",
+      "it": "preparare"
+    },
+    {
+      "en": "pasta",
+      "it": "pasta"
+    },
+    {
+      "en": "salad",
+      "it": "insalata"
+    },
+    {
+      "en": "tomatoes",
+      "it": "pomodori"
+    },
+    {
+      "en": "olives",
+      "it": "olive"
+    },
+    {
+      "en": "mozzarella",
+      "it": "mozzarella"
+    },
+    {
+      "en": "Ryan",
+      "it": "Ryan (nome)"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "fried",
+      "it": "fritto"
+    },
+    {
+      "en": "chicken",
+      "it": "pollo"
+    },
+    {
+      "en": "bread",
+      "it": "pane"
+    },
+    {
+      "en": "rolls",
+      "it": "panini"
+    },
+    {
+      "en": "Kate",
+      "it": "Kate (nome)"
+    },
+    {
+      "en": "fruit",
+      "it": "frutta"
+    },
+    {
+      "en": "grapes",
+      "it": "uva"
+    },
+    {
+      "en": "strawberries",
+      "it": "fragole"
+    },
+    {
+      "en": "watermelon",
+      "it": "anguria"
+    },
+    {
+      "en": "wants",
+      "it": "vuole"
+    },
+    {
+      "en": "carry",
+      "it": "portare (in braccio)"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: ovviamente)"
+    },
+    {
+      "en": "drinks",
+      "it": "bevande"
+    },
+    {
+      "en": "take",
+      "it": "portare, prendere"
+    },
+    {
+      "en": "lemonade",
+      "it": "limonata"
+    },
+    {
+      "en": "bottles",
+      "it": "bottiglie"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "blanket",
+      "it": "coperta"
+    },
+    {
+      "en": "paper",
+      "it": "carta"
+    },
+    {
+      "en": "plates",
+      "it": "piatti"
+    },
+    {
+      "en": "napkins",
+      "it": "tovaglioli"
+    },
+    {
+      "en": "lunch",
+      "it": "pranzo"
+    },
+    {
+      "en": "play",
+      "it": "giocare"
+    },
+    {
+      "en": "frisbee",
+      "it": "frisbee"
+    },
+    {
+      "en": "relax",
+      "it": "rilassarsi"
+    },
+    {
+      "en": "sun",
+      "it": "sole"
+    },
+    {
+      "en": "trash",
+      "it": "spazzatura"
+    },
+    {
+      "en": "bags",
+      "it": "sacchi, borse"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare"
+    },
+    {
+      "en": "mess",
+      "it": "disordine, sporco"
+    },
+    {
+      "en": "park",
+      "it": "parco"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "doesn't",
+      "it": "non (lui, lei)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "tomorrow",
+      "it": "domani"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "friend",
+      "it": "amico, amica"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    }
+  ]
+}

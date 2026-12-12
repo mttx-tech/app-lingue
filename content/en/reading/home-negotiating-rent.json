@@ -1,0 +1,968 @@
+{
+  "id": "en.reading.home-negotiating-rent",
+  "level": "B2",
+  "topic": "home",
+  "title": "Negotiating the Rent",
+  "titleIt": "Trattare sull'affitto",
+  "speakers": {
+    "A": "Maria",
+    "B": "Landlord"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Thanks for coming in, Maria. As I mentioned in my email, your lease ends next month.",
+      "it": "Grazie di essere passata, Maria. Come le ho scritto per e-mail, il suo contratto scade il mese prossimo.",
+      "speaker": "B"
+    },
+    {
+      "en": "If you'd like to renew it, the new rent will be two thousand two hundred a month.",
+      "it": "Se desidera rinnovarlo, il nuovo affitto sarà di duemiladuecento al mese.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's a ten percent increase. I have to say, that's quite a lot.",
+      "it": "È un aumento del dieci per cento. Devo dire che è parecchio.",
+      "speaker": "A"
+    },
+    {
+      "en": "I understand, but property taxes have gone up, and so have my maintenance costs.",
+      "it": "Capisco, ma le tasse sugli immobili sono aumentate, e così i miei costi di manutenzione.",
+      "speaker": "B"
+    },
+    {
+      "en": "I appreciate that. But I've been a good tenant for three years.",
+      "it": "Lo capisco. Ma sono stata una buona inquilina per tre anni.",
+      "speaker": "A"
+    },
+    {
+      "en": "I've always paid on time, and I've never caused any problems.",
+      "it": "Ho sempre pagato puntuale e non ho mai creato problemi.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's true. You've been one of my best tenants.",
+      "it": "È vero. È stata una delle mie migliori inquiline.",
+      "speaker": "B"
+    },
+    {
+      "en": "I've also done some research on similar apartments in the area.",
+      "it": "Ho anche fatto qualche ricerca su appartamenti simili della zona.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Two-bedroom apartments on this street are renting for around two thousand fifty.",
+      "it": "Gli appartamenti con due camere in questa via si affittano a circa duemilacinquanta.",
+      "speaker": "A"
+    },
+    {
+      "en": "Some of them, maybe, but this building has a gym and a rooftop terrace.",
+      "it": "Alcuni forse sì, ma questo edificio ha una palestra e una terrazza sul tetto.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's a fair point.",
+      "it": "Giusta osservazione.",
+      "speaker": "A"
+    },
+    {
+      "en": "But the dishwasher has been broken for two months, and the bathroom window still doesn't close properly.",
+      "it": "Però la lavastoviglie è rotta da due mesi e la finestra del bagno ancora non si chiude bene.",
+      "speaker": "A"
+    },
+    {
+      "en": "I didn't realize the dishwasher hadn't been fixed yet. I apologize for that.",
+      "it": "Non sapevo che la lavastoviglie non fosse ancora stata aggiustata. Me ne scuso.",
+      "speaker": "B"
+    },
+    {
+      "en": "Here's what I'd like to propose.",
+      "it": "Ecco cosa vorrei proporre.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "I'd be willing to sign a two-year lease if you could keep the increase to five percent.",
+      "it": "Sarei disposta a firmare un contratto di due anni se lei potesse limitare l'aumento al cinque per cento.",
+      "speaker": "A"
+    },
+    {
+      "en": "That way, you won't have to look for a new tenant or leave the apartment empty.",
+      "it": "Così non dovrebbe cercare un nuovo inquilino né lasciare l'appartamento vuoto.",
+      "speaker": "A"
+    },
+    {
+      "en": "Hmm. Finding someone reliable does take time, and an empty month costs me money.",
+      "it": "Mmm. Trovare una persona affidabile richiede effettivamente tempo, e un mese a vuoto mi costa soldi.",
+      "speaker": "B"
+    },
+    {
+      "en": "Let's meet in the middle. How about seven percent, with a two-year lease?",
+      "it": "Veniamoci incontro. Che ne dice del sette per cento, con un contratto di due anni?",
+      "speaker": "B"
+    },
+    {
+      "en": "Seven percent, provided that the dishwasher and the window are repaired before I sign.",
+      "it": "Il sette per cento, a condizione che la lavastoviglie e la finestra vengano riparate prima che io firmi.",
+      "speaker": "A"
+    },
+    {
+      "en": "That sounds reasonable. I'll have someone come in this week.",
+      "it": "Mi sembra ragionevole. Faccio venire qualcuno questa settimana.",
+      "speaker": "B"
+    },
+    {
+      "en": "Great. Then I think we have a deal.",
+      "it": "Ottimo. Allora credo che siamo d'accordo.",
+      "speaker": "A"
+    },
+    {
+      "en": "We do. I'll send you the new lease by Friday.",
+      "it": "Sì. Le mando il nuovo contratto entro venerdì.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "thanks for coming in",
+      "it": "grazie di essere passata"
+    },
+    {
+      "en": "as I mentioned in my email",
+      "it": "come le ho scritto per e-mail"
+    },
+    {
+      "en": "your lease ends next month",
+      "it": "il suo contratto scade il mese prossimo"
+    },
+    {
+      "en": "if you'd like to renew it",
+      "it": "se desidera rinnovarlo"
+    },
+    {
+      "en": "two thousand two hundred a month",
+      "it": "duemiladuecento al mese"
+    },
+    {
+      "en": "a ten percent increase",
+      "it": "un aumento del dieci per cento"
+    },
+    {
+      "en": "I have to say",
+      "it": "devo dire"
+    },
+    {
+      "en": "quite a lot",
+      "it": "parecchio"
+    },
+    {
+      "en": "property taxes",
+      "it": "tasse sugli immobili"
+    },
+    {
+      "en": "have gone up",
+      "it": "sono aumentate"
+    },
+    {
+      "en": "and so have",
+      "it": "e così anche"
+    },
+    {
+      "en": "maintenance costs",
+      "it": "costi di manutenzione"
+    },
+    {
+      "en": "I appreciate that",
+      "it": "lo capisco"
+    },
+    {
+      "en": "a good tenant",
+      "it": "una buona inquilina"
+    },
+    {
+      "en": "for three years",
+      "it": "per tre anni"
+    },
+    {
+      "en": "paid on time",
+      "it": "pagato puntuale"
+    },
+    {
+      "en": "never caused any problems",
+      "it": "non ho mai creato problemi"
+    },
+    {
+      "en": "that's true",
+      "it": "è vero"
+    },
+    {
+      "en": "one of my best tenants",
+      "it": "una delle mie migliori inquiline"
+    },
+    {
+      "en": "done some research on",
+      "it": "fatto qualche ricerca su"
+    },
+    {
+      "en": "similar apartments in the area",
+      "it": "appartamenti simili della zona"
+    },
+    {
+      "en": "two-bedroom apartments",
+      "it": "appartamenti con due camere da letto"
+    },
+    {
+      "en": "are renting for around",
+      "it": "si affittano a circa"
+    },
+    {
+      "en": "two thousand fifty",
+      "it": "duemilacinquanta"
+    },
+    {
+      "en": "rooftop terrace",
+      "it": "terrazza sul tetto"
+    },
+    {
+      "en": "that's a fair point",
+      "it": "giusta osservazione"
+    },
+    {
+      "en": "has been broken for two months",
+      "it": "è rotta da due mesi"
+    },
+    {
+      "en": "doesn't close properly",
+      "it": "non si chiude bene"
+    },
+    {
+      "en": "hadn't been fixed yet",
+      "it": "non era ancora stata aggiustata"
+    },
+    {
+      "en": "I apologize for that",
+      "it": "me ne scuso"
+    },
+    {
+      "en": "here's what I'd like to propose",
+      "it": "ecco cosa vorrei proporre"
+    },
+    {
+      "en": "I'd be willing to",
+      "it": "sarei disposta a"
+    },
+    {
+      "en": "sign a two-year lease",
+      "it": "firmare un contratto di due anni"
+    },
+    {
+      "en": "keep the increase to five percent",
+      "it": "limitare l'aumento al cinque per cento"
+    },
+    {
+      "en": "that way",
+      "it": "così"
+    },
+    {
+      "en": "look for a new tenant",
+      "it": "cercare un nuovo inquilino"
+    },
+    {
+      "en": "leave the apartment empty",
+      "it": "lasciare l'appartamento vuoto"
+    },
+    {
+      "en": "finding someone reliable",
+      "it": "trovare una persona affidabile"
+    },
+    {
+      "en": "does take time",
+      "it": "richiede effettivamente tempo"
+    },
+    {
+      "en": "costs me money",
+      "it": "mi costa soldi"
+    },
+    {
+      "en": "let's meet in the middle",
+      "it": "veniamoci incontro"
+    },
+    {
+      "en": "how about",
+      "it": "che ne dice di"
+    },
+    {
+      "en": "seven percent",
+      "it": "il sette per cento"
+    },
+    {
+      "en": "provided that",
+      "it": "a condizione che"
+    },
+    {
+      "en": "are repaired",
+      "it": "vengano riparate"
+    },
+    {
+      "en": "that sounds reasonable",
+      "it": "mi sembra ragionevole"
+    },
+    {
+      "en": "I'll have someone come in",
+      "it": "faccio venire qualcuno"
+    },
+    {
+      "en": "this week",
+      "it": "questa settimana"
+    },
+    {
+      "en": "we have a deal",
+      "it": "siamo d'accordo"
+    },
+    {
+      "en": "by Friday",
+      "it": "entro venerdì"
+    },
+    {
+      "en": "Maria",
+      "it": "Maria (nome)"
+    },
+    {
+      "en": "Landlord",
+      "it": "padrone di casa"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "coming",
+      "it": "venire"
+    },
+    {
+      "en": "mentioned",
+      "it": "detto, accennato"
+    },
+    {
+      "en": "email",
+      "it": "e-mail"
+    },
+    {
+      "en": "lease",
+      "it": "contratto d'affitto"
+    },
+    {
+      "en": "ends",
+      "it": "scade"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "like",
+      "it": "volere (would like)"
+    },
+    {
+      "en": "renew",
+      "it": "rinnovare"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "rent",
+      "it": "affitto"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "percent",
+      "it": "per cento"
+    },
+    {
+      "en": "increase",
+      "it": "aumento"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "quite",
+      "it": "piuttosto"
+    },
+    {
+      "en": "understand",
+      "it": "capisco"
+    },
+    {
+      "en": "property",
+      "it": "immobile, proprietà"
+    },
+    {
+      "en": "taxes",
+      "it": "tasse"
+    },
+    {
+      "en": "gone",
+      "it": "andati (gone up: aumentati)"
+    },
+    {
+      "en": "maintenance",
+      "it": "manutenzione"
+    },
+    {
+      "en": "costs",
+      "it": "costi"
+    },
+    {
+      "en": "appreciate",
+      "it": "capisco, apprezzo"
+    },
+    {
+      "en": "tenant",
+      "it": "inquilino"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "paid",
+      "it": "pagato"
+    },
+    {
+      "en": "caused",
+      "it": "causato"
+    },
+    {
+      "en": "problems",
+      "it": "problemi"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "tenants",
+      "it": "inquilini"
+    },
+    {
+      "en": "done",
+      "it": "fatto"
+    },
+    {
+      "en": "research",
+      "it": "ricerca"
+    },
+    {
+      "en": "similar",
+      "it": "simile"
+    },
+    {
+      "en": "apartments",
+      "it": "appartamenti"
+    },
+    {
+      "en": "area",
+      "it": "zona"
+    },
+    {
+      "en": "two-bedroom",
+      "it": "con due camere da letto"
+    },
+    {
+      "en": "street",
+      "it": "via"
+    },
+    {
+      "en": "renting",
+      "it": "affittandosi"
+    },
+    {
+      "en": "fifty",
+      "it": "cinquanta"
+    },
+    {
+      "en": "building",
+      "it": "edificio"
+    },
+    {
+      "en": "gym",
+      "it": "palestra"
+    },
+    {
+      "en": "rooftop",
+      "it": "tetto"
+    },
+    {
+      "en": "terrace",
+      "it": "terrazza"
+    },
+    {
+      "en": "fair",
+      "it": "giusto"
+    },
+    {
+      "en": "point",
+      "it": "osservazione"
+    },
+    {
+      "en": "dishwasher",
+      "it": "lavastoviglie"
+    },
+    {
+      "en": "broken",
+      "it": "rotto"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "bathroom",
+      "it": "bagno"
+    },
+    {
+      "en": "window",
+      "it": "finestra"
+    },
+    {
+      "en": "close",
+      "it": "chiudersi"
+    },
+    {
+      "en": "properly",
+      "it": "bene"
+    },
+    {
+      "en": "realize",
+      "it": "rendersi conto"
+    },
+    {
+      "en": "fixed",
+      "it": "aggiustato"
+    },
+    {
+      "en": "apologize",
+      "it": "mi scuso"
+    },
+    {
+      "en": "propose",
+      "it": "proporre"
+    },
+    {
+      "en": "willing",
+      "it": "disposto"
+    },
+    {
+      "en": "sign",
+      "it": "firmare"
+    },
+    {
+      "en": "two-year",
+      "it": "di due anni"
+    },
+    {
+      "en": "keep",
+      "it": "mantenere, limitare"
+    },
+    {
+      "en": "way",
+      "it": "modo (that way: così)"
+    },
+    {
+      "en": "look",
+      "it": "cercare (con for)"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "empty",
+      "it": "vuoto"
+    },
+    {
+      "en": "hmm",
+      "it": "mmm"
+    },
+    {
+      "en": "finding",
+      "it": "trovare"
+    },
+    {
+      "en": "reliable",
+      "it": "affidabile"
+    },
+    {
+      "en": "take",
+      "it": "richiedere"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "meet",
+      "it": "incontrarsi"
+    },
+    {
+      "en": "middle",
+      "it": "mezzo"
+    },
+    {
+      "en": "provided",
+      "it": "a condizione (provided that)"
+    },
+    {
+      "en": "repaired",
+      "it": "riparato"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "reasonable",
+      "it": "ragionevole"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "think",
+      "it": "credo"
+    },
+    {
+      "en": "deal",
+      "it": "accordo"
+    },
+    {
+      "en": "send",
+      "it": "mandare"
+    },
+    {
+      "en": "Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "hadn't",
+      "it": "non aveva"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "doesn't",
+      "it": "non (lui, lei)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "won't",
+      "it": "non (al futuro)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "you'd",
+      "it": "tu + condizionale"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "around",
+      "it": "intorno, circa"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare, partire"
+    }
+  ]
+}

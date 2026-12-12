@@ -1,0 +1,562 @@
+{
+  "id": "en.reading.home-noisy-neighbor",
+  "level": "A2",
+  "topic": "home",
+  "title": "The Noisy Neighbor",
+  "titleIt": "Il vicino rumoroso",
+  "sentences": [
+    {
+      "en": "When I moved into my apartment last year, I thought it was perfect.",
+      "it": "Quando mi sono trasferita nel mio appartamento l'anno scorso, pensavo che fosse perfetto."
+    },
+    {
+      "en": "It was cheap, close to my office, and very quiet.",
+      "it": "Era economico, vicino all'ufficio e molto tranquillo."
+    },
+    {
+      "en": "Then, in March, a new neighbor moved in upstairs.",
+      "it": "Poi, a marzo, è arrivato un nuovo vicino al piano di sopra."
+    },
+    {
+      "en": "His name was Kyle, and he was a drummer in a rock band.",
+      "it": "Si chiamava Kyle e faceva il batterista in un gruppo rock.",
+      "p": true
+    },
+    {
+      "en": "Every evening, he practiced for two or three hours.",
+      "it": "Ogni sera si esercitava per due o tre ore."
+    },
+    {
+      "en": "On weekends, his friends came over, and they played music until three in the morning.",
+      "it": "Nei fine settimana venivano i suoi amici e suonavano fino alle tre del mattino."
+    },
+    {
+      "en": "I couldn't sleep, and I was always tired at work.",
+      "it": "Non riuscivo a dormire ed ero sempre stanca al lavoro."
+    },
+    {
+      "en": "At first, I was too shy to say anything.",
+      "it": "All'inizio ero troppo timida per dire qualcosa.",
+      "p": true
+    },
+    {
+      "en": "After two weeks, I finally knocked on his door.",
+      "it": "Dopo due settimane ho finalmente bussato alla sua porta."
+    },
+    {
+      "en": "I was nervous, but Kyle was very nice.",
+      "it": "Ero nervosa, ma Kyle è stato molto gentile."
+    },
+    {
+      "en": "He said he was sorry and that he didn't know the walls were so thin.",
+      "it": "Ha detto che gli dispiaceva e che non sapeva che i muri fossero così sottili."
+    },
+    {
+      "en": "Now he practices at a music studio, and the parties end at eleven.",
+      "it": "Ora si esercita in una sala prove e le feste finiscono alle undici.",
+      "p": true
+    },
+    {
+      "en": "Last month, he even invited me to one of his concerts.",
+      "it": "Il mese scorso mi ha perfino invitata a uno dei suoi concerti."
+    },
+    {
+      "en": "His band is actually quite good!",
+      "it": "Il suo gruppo in realtà è piuttosto bravo!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "moved into my apartment",
+      "it": "mi sono trasferita nel mio appartamento"
+    },
+    {
+      "en": "last year",
+      "it": "l'anno scorso"
+    },
+    {
+      "en": "close to my office",
+      "it": "vicino all'ufficio"
+    },
+    {
+      "en": "in March",
+      "it": "a marzo"
+    },
+    {
+      "en": "moved in upstairs",
+      "it": "è arrivato al piano di sopra"
+    },
+    {
+      "en": "his name was",
+      "it": "si chiamava"
+    },
+    {
+      "en": "rock band",
+      "it": "gruppo rock"
+    },
+    {
+      "en": "every evening",
+      "it": "ogni sera"
+    },
+    {
+      "en": "for two or three hours",
+      "it": "per due o tre ore"
+    },
+    {
+      "en": "on weekends",
+      "it": "nei fine settimana"
+    },
+    {
+      "en": "came over",
+      "it": "venivano (a casa sua)"
+    },
+    {
+      "en": "played music",
+      "it": "suonavano"
+    },
+    {
+      "en": "until three in the morning",
+      "it": "fino alle tre del mattino"
+    },
+    {
+      "en": "at work",
+      "it": "al lavoro"
+    },
+    {
+      "en": "at first",
+      "it": "all'inizio"
+    },
+    {
+      "en": "too shy to say anything",
+      "it": "troppo timida per dire qualcosa"
+    },
+    {
+      "en": "after two weeks",
+      "it": "dopo due settimane"
+    },
+    {
+      "en": "knocked on his door",
+      "it": "ho bussato alla sua porta"
+    },
+    {
+      "en": "he was sorry",
+      "it": "gli dispiaceva"
+    },
+    {
+      "en": "the walls were so thin",
+      "it": "i muri erano così sottili"
+    },
+    {
+      "en": "music studio",
+      "it": "sala prove"
+    },
+    {
+      "en": "at eleven",
+      "it": "alle undici"
+    },
+    {
+      "en": "last month",
+      "it": "il mese scorso"
+    },
+    {
+      "en": "invited me to",
+      "it": "mi ha invitata a"
+    },
+    {
+      "en": "one of his concerts",
+      "it": "uno dei suoi concerti"
+    },
+    {
+      "en": "is actually quite good",
+      "it": "in realtà è piuttosto bravo"
+    },
+    {
+      "en": "neighbor",
+      "it": "vicino di casa"
+    },
+    {
+      "en": "moved",
+      "it": "trasferita"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "thought",
+      "it": "pensavo"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "cheap",
+      "it": "economico"
+    },
+    {
+      "en": "close",
+      "it": "vicino"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "quiet",
+      "it": "tranquillo"
+    },
+    {
+      "en": "March",
+      "it": "marzo"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "upstairs",
+      "it": "al piano di sopra"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Kyle",
+      "it": "Kyle (nome)"
+    },
+    {
+      "en": "drummer",
+      "it": "batterista"
+    },
+    {
+      "en": "rock",
+      "it": "rock"
+    },
+    {
+      "en": "band",
+      "it": "gruppo musicale"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "practiced",
+      "it": "si esercitava"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "weekends",
+      "it": "fine settimana"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "came",
+      "it": "venivano"
+    },
+    {
+      "en": "played",
+      "it": "suonavano"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "sleep",
+      "it": "dormire"
+    },
+    {
+      "en": "tired",
+      "it": "stanco"
+    },
+    {
+      "en": "shy",
+      "it": "timido"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "finally",
+      "it": "finalmente"
+    },
+    {
+      "en": "knocked",
+      "it": "bussato"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "nervous",
+      "it": "nervoso"
+    },
+    {
+      "en": "nice",
+      "it": "gentile"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "walls",
+      "it": "muri, pareti"
+    },
+    {
+      "en": "thin",
+      "it": "sottile"
+    },
+    {
+      "en": "practices",
+      "it": "si esercita"
+    },
+    {
+      "en": "studio",
+      "it": "studio, sala"
+    },
+    {
+      "en": "parties",
+      "it": "feste"
+    },
+    {
+      "en": "end",
+      "it": "finiscono"
+    },
+    {
+      "en": "eleven",
+      "it": "undici"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "invited",
+      "it": "invitato"
+    },
+    {
+      "en": "concerts",
+      "it": "concerti"
+    },
+    {
+      "en": "actually",
+      "it": "in realtà"
+    },
+    {
+      "en": "quite",
+      "it": "piuttosto"
+    },
+    {
+      "en": "good",
+      "it": "bravo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "said",
+      "it": "disse, ha detto"
+    }
+  ]
+}

@@ -1,0 +1,795 @@
+{
+  "id": "en.reading.home-apartment-hunting",
+  "level": "B1",
+  "topic": "home",
+  "title": "Apartment Hunting in New York",
+  "titleIt": "Cercare casa a New York",
+  "sentences": [
+    {
+      "en": "If you've never looked for an apartment in New York City, you probably don't know how stressful it can be.",
+      "it": "Se non hai mai cercato un appartamento a New York, probabilmente non sai quanto possa essere stressante."
+    },
+    {
+      "en": "When I moved there for a job last year, I thought it would take me a week to find a place.",
+      "it": "Quando mi sono trasferita lì per lavoro l'anno scorso, pensavo che mi ci sarebbe voluta una settimana per trovare una casa."
+    },
+    {
+      "en": "In the end, it took almost two months.",
+      "it": "Alla fine ci sono voluti quasi due mesi."
+    },
+    {
+      "en": "The first problem was the price.",
+      "it": "Il primo problema era il prezzo.",
+      "p": true
+    },
+    {
+      "en": "A small one-bedroom apartment in Manhattan can easily cost more than three thousand dollars a month.",
+      "it": "Un piccolo bilocale a Manhattan può facilmente costare più di tremila dollari al mese."
+    },
+    {
+      "en": "Many landlords also ask you to earn forty times the monthly rent in a year, which was impossible for me.",
+      "it": "Molti proprietari chiedono anche di guadagnare in un anno quaranta volte l'affitto mensile, cosa per me impossibile."
+    },
+    {
+      "en": "The second problem was competition.",
+      "it": "Il secondo problema era la concorrenza.",
+      "p": true
+    },
+    {
+      "en": "Good apartments are rented within hours, so you have to decide immediately.",
+      "it": "Gli appartamenti buoni vengono affittati nel giro di poche ore, quindi bisogna decidere subito."
+    },
+    {
+      "en": "Once, I visited a nice studio in Brooklyn, but by the time I had called the agent, someone else had already signed the lease.",
+      "it": "Una volta ho visto un bel monolocale a Brooklyn, ma quando ho chiamato l'agente qualcun altro aveva già firmato il contratto."
+    },
+    {
+      "en": "I also saw some terrible places.",
+      "it": "Ho visto anche dei posti terribili.",
+      "p": true
+    },
+    {
+      "en": "One apartment had a bathtub in the kitchen, and another had no windows in the bedroom.",
+      "it": "Un appartamento aveva la vasca da bagno in cucina e un altro non aveva finestre nella camera da letto."
+    },
+    {
+      "en": "The agents always described them as \"charming\" or \"full of character.\"",
+      "it": "Gli agenti li descrivevano sempre come «affascinanti» o «pieni di carattere»."
+    },
+    {
+      "en": "Finally, a colleague told me about a room in a shared apartment in Queens.",
+      "it": "Alla fine una collega mi ha parlato di una stanza in un appartamento condiviso nel Queens.",
+      "p": true
+    },
+    {
+      "en": "It's a forty-minute subway ride from my office, but it's clean, safe, and affordable.",
+      "it": "È a quaranta minuti di metropolitana dall'ufficio, ma è pulita, sicura e a un prezzo accessibile."
+    },
+    {
+      "en": "My advice? Start looking early, have all your documents ready, and don't believe everything the ads say.",
+      "it": "Il mio consiglio? Comincia a cercare presto, tieni pronti tutti i documenti e non credere a tutto quello che dicono gli annunci."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "if you've never looked for",
+      "it": "se non hai mai cercato"
+    },
+    {
+      "en": "New York City",
+      "it": "New York (la città)"
+    },
+    {
+      "en": "how stressful it can be",
+      "it": "quanto possa essere stressante"
+    },
+    {
+      "en": "for a job",
+      "it": "per lavoro"
+    },
+    {
+      "en": "last year",
+      "it": "l'anno scorso"
+    },
+    {
+      "en": "it would take me a week",
+      "it": "mi ci sarebbe voluta una settimana"
+    },
+    {
+      "en": "find a place",
+      "it": "trovare una casa"
+    },
+    {
+      "en": "in the end",
+      "it": "alla fine"
+    },
+    {
+      "en": "it took almost two months",
+      "it": "ci sono voluti quasi due mesi"
+    },
+    {
+      "en": "the first problem",
+      "it": "il primo problema"
+    },
+    {
+      "en": "one-bedroom apartment",
+      "it": "bilocale (con una camera da letto)"
+    },
+    {
+      "en": "can easily cost",
+      "it": "può facilmente costare"
+    },
+    {
+      "en": "three thousand dollars",
+      "it": "tremila dollari"
+    },
+    {
+      "en": "a month",
+      "it": "al mese"
+    },
+    {
+      "en": "ask you to earn",
+      "it": "chiedono di guadagnare"
+    },
+    {
+      "en": "forty times the monthly rent",
+      "it": "quaranta volte l'affitto mensile"
+    },
+    {
+      "en": "in a year",
+      "it": "in un anno"
+    },
+    {
+      "en": "are rented within hours",
+      "it": "vengono affittati nel giro di poche ore"
+    },
+    {
+      "en": "decide immediately",
+      "it": "decidere subito"
+    },
+    {
+      "en": "by the time I had called the agent",
+      "it": "quando ho chiamato l'agente"
+    },
+    {
+      "en": "someone else",
+      "it": "qualcun altro"
+    },
+    {
+      "en": "had already signed the lease",
+      "it": "aveva già firmato il contratto d'affitto"
+    },
+    {
+      "en": "some terrible places",
+      "it": "dei posti terribili"
+    },
+    {
+      "en": "full of character",
+      "it": "pieni di carattere"
+    },
+    {
+      "en": "told me about",
+      "it": "mi ha parlato di"
+    },
+    {
+      "en": "a shared apartment",
+      "it": "un appartamento condiviso"
+    },
+    {
+      "en": "forty-minute subway ride",
+      "it": "quaranta minuti di metropolitana"
+    },
+    {
+      "en": "clean, safe, and affordable",
+      "it": "pulita, sicura e a un prezzo accessibile"
+    },
+    {
+      "en": "my advice",
+      "it": "il mio consiglio"
+    },
+    {
+      "en": "start looking early",
+      "it": "comincia a cercare presto"
+    },
+    {
+      "en": "have all your documents ready",
+      "it": "tieni pronti tutti i documenti"
+    },
+    {
+      "en": "don't believe everything",
+      "it": "non credere a tutto"
+    },
+    {
+      "en": "the ads say",
+      "it": "dicono gli annunci"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "apartments",
+      "it": "appartamenti"
+    },
+    {
+      "en": "looked",
+      "it": "cercato"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "City",
+      "it": "città"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "stressful",
+      "it": "stressante"
+    },
+    {
+      "en": "moved",
+      "it": "trasferita"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "thought",
+      "it": "pensavo"
+    },
+    {
+      "en": "take",
+      "it": "volerci (tempo)"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "place",
+      "it": "casa, posto"
+    },
+    {
+      "en": "took",
+      "it": "ci vollero"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "price",
+      "it": "prezzo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "one-bedroom",
+      "it": "con una camera da letto"
+    },
+    {
+      "en": "Manhattan",
+      "it": "Manhattan (quartiere di New York)"
+    },
+    {
+      "en": "easily",
+      "it": "facilmente"
+    },
+    {
+      "en": "cost",
+      "it": "costare"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "landlords",
+      "it": "proprietari (che affittano)"
+    },
+    {
+      "en": "ask",
+      "it": "chiedono"
+    },
+    {
+      "en": "earn",
+      "it": "guadagnare"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "monthly",
+      "it": "mensile"
+    },
+    {
+      "en": "rent",
+      "it": "affitto"
+    },
+    {
+      "en": "impossible",
+      "it": "impossibile"
+    },
+    {
+      "en": "competition",
+      "it": "concorrenza"
+    },
+    {
+      "en": "rented",
+      "it": "affittato"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "decide",
+      "it": "decidere"
+    },
+    {
+      "en": "immediately",
+      "it": "subito"
+    },
+    {
+      "en": "visited",
+      "it": "visitato"
+    },
+    {
+      "en": "nice",
+      "it": "bello"
+    },
+    {
+      "en": "studio",
+      "it": "monolocale"
+    },
+    {
+      "en": "Brooklyn",
+      "it": "Brooklyn (quartiere di New York)"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "agent",
+      "it": "agente immobiliare"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "signed",
+      "it": "firmato"
+    },
+    {
+      "en": "lease",
+      "it": "contratto d'affitto"
+    },
+    {
+      "en": "saw",
+      "it": "vidi"
+    },
+    {
+      "en": "terrible",
+      "it": "terribile"
+    },
+    {
+      "en": "places",
+      "it": "posti"
+    },
+    {
+      "en": "bathtub",
+      "it": "vasca da bagno"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "windows",
+      "it": "finestre"
+    },
+    {
+      "en": "bedroom",
+      "it": "camera da letto"
+    },
+    {
+      "en": "agents",
+      "it": "agenti"
+    },
+    {
+      "en": "described",
+      "it": "descrivevano"
+    },
+    {
+      "en": "charming",
+      "it": "affascinante"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "character",
+      "it": "carattere"
+    },
+    {
+      "en": "finally",
+      "it": "alla fine"
+    },
+    {
+      "en": "colleague",
+      "it": "collega"
+    },
+    {
+      "en": "told",
+      "it": "raccontò, disse"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "shared",
+      "it": "condiviso"
+    },
+    {
+      "en": "Queens",
+      "it": "Queens (quartiere di New York)"
+    },
+    {
+      "en": "forty-minute",
+      "it": "di quaranta minuti"
+    },
+    {
+      "en": "subway",
+      "it": "metropolitana"
+    },
+    {
+      "en": "ride",
+      "it": "viaggio, corsa"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "clean",
+      "it": "pulito"
+    },
+    {
+      "en": "safe",
+      "it": "sicuro"
+    },
+    {
+      "en": "affordable",
+      "it": "a un prezzo accessibile"
+    },
+    {
+      "en": "advice",
+      "it": "consiglio"
+    },
+    {
+      "en": "start",
+      "it": "comincia"
+    },
+    {
+      "en": "looking",
+      "it": "cercare"
+    },
+    {
+      "en": "early",
+      "it": "presto"
+    },
+    {
+      "en": "documents",
+      "it": "documenti"
+    },
+    {
+      "en": "ready",
+      "it": "pronto"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "ads",
+      "it": "annunci"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "within",
+      "it": "entro, nel giro di"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    }
+  ]
+}

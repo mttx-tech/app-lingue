@@ -1,0 +1,396 @@
+{
+  "id": "en.reading.people-new-classmate",
+  "level": "A1",
+  "topic": "people",
+  "title": "A New Classmate",
+  "titleIt": "Un nuovo compagno di classe",
+  "speakers": {
+    "A": "Emma",
+    "B": "Kenji"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hi! Are you new here?",
+      "it": "Ciao! Sei nuovo?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, it's my first day.",
+      "it": "Sì, è il mio primo giorno.",
+      "speaker": "B"
+    },
+    {
+      "en": "Welcome! I'm Emma. What's your name?",
+      "it": "Benvenuto! Io sono Emma. Come ti chiami?",
+      "speaker": "A"
+    },
+    {
+      "en": "My name is Kenji.",
+      "it": "Mi chiamo Kenji.",
+      "speaker": "B"
+    },
+    {
+      "en": "Nice to meet you, Kenji.",
+      "it": "Piacere di conoscerti, Kenji.",
+      "speaker": "A"
+    },
+    {
+      "en": "Nice to meet you too.",
+      "it": "Piacere mio.",
+      "speaker": "B"
+    },
+    {
+      "en": "Where are you from?",
+      "it": "Di dove sei?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "I'm from Japan, from Osaka.",
+      "it": "Sono giapponese, di Osaka.",
+      "speaker": "B"
+    },
+    {
+      "en": "Wow! Do you speak Japanese?",
+      "it": "Wow! Parli giapponese?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, and English too, but my English isn't perfect.",
+      "it": "Sì, e anche inglese, ma il mio inglese non è perfetto.",
+      "speaker": "B"
+    },
+    {
+      "en": "Your English is very good!",
+      "it": "Il tuo inglese è molto buono!",
+      "speaker": "A"
+    },
+    {
+      "en": "Thank you.",
+      "it": "Grazie.",
+      "speaker": "B"
+    },
+    {
+      "en": "How old are you?",
+      "it": "Quanti anni hai?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "I'm fourteen. And you?",
+      "it": "Ne ho quattordici. E tu?",
+      "speaker": "B"
+    },
+    {
+      "en": "Me too!",
+      "it": "Anch'io!",
+      "speaker": "A"
+    },
+    {
+      "en": "Do you have any brothers or sisters?",
+      "it": "Hai fratelli o sorelle?",
+      "speaker": "A"
+    },
+    {
+      "en": "I have one sister. She's six.",
+      "it": "Ho una sorella. Ha sei anni.",
+      "speaker": "B"
+    },
+    {
+      "en": "Come, I can show you the school.",
+      "it": "Vieni, ti faccio vedere la scuola.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "are you new here",
+      "it": "sei nuovo"
+    },
+    {
+      "en": "my first day",
+      "it": "il mio primo giorno"
+    },
+    {
+      "en": "what's your name",
+      "it": "come ti chiami"
+    },
+    {
+      "en": "my name is",
+      "it": "mi chiamo"
+    },
+    {
+      "en": "nice to meet you",
+      "it": "piacere di conoscerti"
+    },
+    {
+      "en": "nice to meet you too",
+      "it": "piacere mio"
+    },
+    {
+      "en": "where are you from",
+      "it": "di dove sei"
+    },
+    {
+      "en": "I'm from Japan",
+      "it": "sono giapponese"
+    },
+    {
+      "en": "speak Japanese",
+      "it": "parlare giapponese"
+    },
+    {
+      "en": "English too",
+      "it": "anche inglese"
+    },
+    {
+      "en": "how old are you",
+      "it": "quanti anni hai"
+    },
+    {
+      "en": "and you",
+      "it": "e tu"
+    },
+    {
+      "en": "me too",
+      "it": "anch'io"
+    },
+    {
+      "en": "brothers or sisters",
+      "it": "fratelli o sorelle"
+    },
+    {
+      "en": "show you the school",
+      "it": "farti vedere la scuola"
+    },
+    {
+      "en": "Emma",
+      "it": "Emma (nome)"
+    },
+    {
+      "en": "Kenji",
+      "it": "Kenji (nome)"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "nice",
+      "it": "piacevole"
+    },
+    {
+      "en": "meet",
+      "it": "conoscere"
+    },
+    {
+      "en": "Japan",
+      "it": "Giappone"
+    },
+    {
+      "en": "Osaka",
+      "it": "Osaka (città)"
+    },
+    {
+      "en": "wow",
+      "it": "wow"
+    },
+    {
+      "en": "speak",
+      "it": "parlare"
+    },
+    {
+      "en": "Japanese",
+      "it": "giapponese"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "old",
+      "it": "vecchio (how old: quanti anni)"
+    },
+    {
+      "en": "fourteen",
+      "it": "quattordici"
+    },
+    {
+      "en": "brothers",
+      "it": "fratelli"
+    },
+    {
+      "en": "sisters",
+      "it": "sorelle"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "come",
+      "it": "vieni"
+    },
+    {
+      "en": "show",
+      "it": "mostrare, far vedere"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "she's",
+      "it": "lei è, lei ha"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    }
+  ]
+}

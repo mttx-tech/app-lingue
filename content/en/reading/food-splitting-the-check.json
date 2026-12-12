@@ -1,0 +1,819 @@
+{
+  "id": "en.reading.food-splitting-the-check",
+  "level": "B1",
+  "topic": "food",
+  "title": "Splitting the Check",
+  "titleIt": "Dividere il conto",
+  "speakers": {
+    "A": "Lucia",
+    "B": "Josh"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "That was a great meal. I'm so full!",
+      "it": "È stata un'ottima cena. Sono pienissimo!",
+      "speaker": "B"
+    },
+    {
+      "en": "Me too. The ribs were amazing.",
+      "it": "Anch'io. Le costine erano fantastiche.",
+      "speaker": "A"
+    },
+    {
+      "en": "Should we ask for the check?",
+      "it": "Chiediamo il conto?",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure. Excuse me! Could we have the check, please?",
+      "it": "Certo. Mi scusi! Potremmo avere il conto, per favore?",
+      "speaker": "B"
+    },
+    {
+      "en": "Josh, can I ask you something?",
+      "it": "Josh, posso chiederti una cosa?",
+      "speaker": "A"
+    },
+    {
+      "en": "I've lived here for a month, and I'm still confused about tipping.",
+      "it": "Vivo qui da un mese e ho ancora le idee confuse sulle mance.",
+      "speaker": "A"
+    },
+    {
+      "en": "Don't worry, a lot of visitors find it confusing.",
+      "it": "Non preoccuparti, molti visitatori lo trovano complicato.",
+      "speaker": "B"
+    },
+    {
+      "en": "In Italy, the service is usually included in the price.",
+      "it": "In Italia il servizio di solito è compreso nel prezzo.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "People only leave a few coins if they're really happy.",
+      "it": "La gente lascia solo qualche moneta se è davvero contenta.",
+      "speaker": "A"
+    },
+    {
+      "en": "Here it's different.",
+      "it": "Qui è diverso.",
+      "speaker": "B"
+    },
+    {
+      "en": "Servers earn a very low salary, so tips are a big part of their income.",
+      "it": "I camerieri guadagnano uno stipendio molto basso, quindi le mance sono una parte importante del loro reddito.",
+      "speaker": "B"
+    },
+    {
+      "en": "You're expected to leave between fifteen and twenty percent.",
+      "it": "Ci si aspetta che tu lasci tra il quindici e il venti per cento.",
+      "speaker": "B"
+    },
+    {
+      "en": "Even if the service is bad?",
+      "it": "Anche se il servizio è pessimo?",
+      "speaker": "A"
+    },
+    {
+      "en": "If it's really terrible, you can leave less, but most people still tip something.",
+      "it": "Se è davvero terribile puoi lasciare meno, ma la maggior parte delle persone lascia comunque qualcosa.",
+      "speaker": "B"
+    },
+    {
+      "en": "Here's the check. Let's see.",
+      "it": "Ecco il conto. Vediamo.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "It's eighty-six dollars, including tax.",
+      "it": "Sono ottantasei dollari, tasse comprese.",
+      "speaker": "B"
+    },
+    {
+      "en": "Should we split it in half?",
+      "it": "Lo dividiamo a metà?",
+      "speaker": "A"
+    },
+    {
+      "en": "Well, I had two beers and you only had water.",
+      "it": "Beh, io ho preso due birre e tu solo acqua.",
+      "speaker": "B"
+    },
+    {
+      "en": "It's fairer if I pay a bit more.",
+      "it": "È più giusto se pago un po' di più.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's nice of you, but it's fine.",
+      "it": "È gentile da parte tua, ma va bene così.",
+      "speaker": "A"
+    },
+    {
+      "en": "You paid for the movie last week.",
+      "it": "La settimana scorsa hai pagato tu il cinema.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay, then half each, plus a twenty percent tip.",
+      "it": "Va bene, allora metà ciascuno, più il venti per cento di mancia.",
+      "speaker": "B"
+    },
+    {
+      "en": "That makes about fifty-two dollars each.",
+      "it": "Fanno circa cinquantadue dollari a testa.",
+      "speaker": "B"
+    },
+    {
+      "en": "Can we pay by card separately?",
+      "it": "Possiamo pagare con la carta separatamente?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, they'll split it for us. We just need to tell the server.",
+      "it": "Sì, ce lo dividono loro. Basta dirlo al cameriere.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "that was a great meal",
+      "it": "è stata un'ottima cena"
+    },
+    {
+      "en": "I'm so full",
+      "it": "sono pienissimo"
+    },
+    {
+      "en": "me too",
+      "it": "anch'io"
+    },
+    {
+      "en": "ask for the check",
+      "it": "chiedere il conto"
+    },
+    {
+      "en": "excuse me",
+      "it": "mi scusi"
+    },
+    {
+      "en": "could we have the check",
+      "it": "potremmo avere il conto"
+    },
+    {
+      "en": "can I ask you something",
+      "it": "posso chiederti una cosa"
+    },
+    {
+      "en": "I've lived here for a month",
+      "it": "vivo qui da un mese"
+    },
+    {
+      "en": "confused about tipping",
+      "it": "con le idee confuse sulle mance"
+    },
+    {
+      "en": "don't worry",
+      "it": "non preoccuparti"
+    },
+    {
+      "en": "a lot of visitors",
+      "it": "molti visitatori"
+    },
+    {
+      "en": "find it confusing",
+      "it": "lo trovano complicato"
+    },
+    {
+      "en": "included in the price",
+      "it": "compreso nel prezzo"
+    },
+    {
+      "en": "a few coins",
+      "it": "qualche moneta"
+    },
+    {
+      "en": "earn a very low salary",
+      "it": "guadagnano uno stipendio molto basso"
+    },
+    {
+      "en": "a big part of",
+      "it": "una parte importante di"
+    },
+    {
+      "en": "you're expected to leave",
+      "it": "ci si aspetta che tu lasci"
+    },
+    {
+      "en": "fifteen and twenty percent",
+      "it": "il quindici e il venti per cento"
+    },
+    {
+      "en": "even if",
+      "it": "anche se"
+    },
+    {
+      "en": "most people",
+      "it": "la maggior parte delle persone"
+    },
+    {
+      "en": "tip something",
+      "it": "lasciano qualcosa di mancia"
+    },
+    {
+      "en": "let's see",
+      "it": "vediamo"
+    },
+    {
+      "en": "eighty-six dollars",
+      "it": "ottantasei dollari"
+    },
+    {
+      "en": "including tax",
+      "it": "tasse comprese"
+    },
+    {
+      "en": "split it in half",
+      "it": "dividerlo a metà"
+    },
+    {
+      "en": "it's fairer if",
+      "it": "è più giusto se"
+    },
+    {
+      "en": "a bit more",
+      "it": "un po' di più"
+    },
+    {
+      "en": "that's nice of you",
+      "it": "è gentile da parte tua"
+    },
+    {
+      "en": "it's fine",
+      "it": "va bene così"
+    },
+    {
+      "en": "paid for the movie",
+      "it": "hai pagato il cinema"
+    },
+    {
+      "en": "last week",
+      "it": "la settimana scorsa"
+    },
+    {
+      "en": "half each",
+      "it": "metà ciascuno"
+    },
+    {
+      "en": "twenty percent tip",
+      "it": "il venti per cento di mancia"
+    },
+    {
+      "en": "that makes",
+      "it": "fanno"
+    },
+    {
+      "en": "fifty-two dollars each",
+      "it": "cinquantadue dollari a testa"
+    },
+    {
+      "en": "pay by card",
+      "it": "pagare con la carta"
+    },
+    {
+      "en": "split it for us",
+      "it": "ce lo dividono"
+    },
+    {
+      "en": "we just need to tell",
+      "it": "basta dire"
+    },
+    {
+      "en": "Lucia",
+      "it": "Lucia (nome)"
+    },
+    {
+      "en": "Josh",
+      "it": "Josh (nome)"
+    },
+    {
+      "en": "meal",
+      "it": "pasto, cena"
+    },
+    {
+      "en": "full",
+      "it": "pieno, sazio"
+    },
+    {
+      "en": "ribs",
+      "it": "costine"
+    },
+    {
+      "en": "amazing",
+      "it": "fantastico"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "check",
+      "it": "conto"
+    },
+    {
+      "en": "excuse",
+      "it": "scusare"
+    },
+    {
+      "en": "lived",
+      "it": "vissuto"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "confused",
+      "it": "confuso"
+    },
+    {
+      "en": "tipping",
+      "it": "dare la mancia"
+    },
+    {
+      "en": "worry",
+      "it": "preoccuparsi"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molti)"
+    },
+    {
+      "en": "visitors",
+      "it": "visitatori"
+    },
+    {
+      "en": "find",
+      "it": "trovano"
+    },
+    {
+      "en": "confusing",
+      "it": "complicato, che confonde"
+    },
+    {
+      "en": "Italy",
+      "it": "Italia"
+    },
+    {
+      "en": "service",
+      "it": "servizio"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "included",
+      "it": "compreso"
+    },
+    {
+      "en": "price",
+      "it": "prezzo"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare"
+    },
+    {
+      "en": "coins",
+      "it": "monete"
+    },
+    {
+      "en": "happy",
+      "it": "contento"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "servers",
+      "it": "camerieri"
+    },
+    {
+      "en": "earn",
+      "it": "guadagnano"
+    },
+    {
+      "en": "low",
+      "it": "basso"
+    },
+    {
+      "en": "salary",
+      "it": "stipendio"
+    },
+    {
+      "en": "tips",
+      "it": "mance"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "income",
+      "it": "reddito"
+    },
+    {
+      "en": "expected",
+      "it": "atteso (be expected to: ci si aspetta che)"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "percent",
+      "it": "per cento"
+    },
+    {
+      "en": "bad",
+      "it": "pessimo, cattivo"
+    },
+    {
+      "en": "terrible",
+      "it": "terribile"
+    },
+    {
+      "en": "tip",
+      "it": "lasciare la mancia, mancia"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, vediamo"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "eighty-six",
+      "it": "ottantasei"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "including",
+      "it": "compreso"
+    },
+    {
+      "en": "tax",
+      "it": "tasse"
+    },
+    {
+      "en": "split",
+      "it": "dividere"
+    },
+    {
+      "en": "half",
+      "it": "metà"
+    },
+    {
+      "en": "beers",
+      "it": "birre"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "fairer",
+      "it": "più giusto"
+    },
+    {
+      "en": "pay",
+      "it": "pagare"
+    },
+    {
+      "en": "bit",
+      "it": "pochino (a bit: un po')"
+    },
+    {
+      "en": "nice",
+      "it": "gentile"
+    },
+    {
+      "en": "fine",
+      "it": "bene"
+    },
+    {
+      "en": "paid",
+      "it": "pagato"
+    },
+    {
+      "en": "movie",
+      "it": "film, cinema"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, a testa"
+    },
+    {
+      "en": "plus",
+      "it": "più"
+    },
+    {
+      "en": "makes",
+      "it": "fa"
+    },
+    {
+      "en": "fifty-two",
+      "it": "cinquantadue"
+    },
+    {
+      "en": "card",
+      "it": "carta"
+    },
+    {
+      "en": "separately",
+      "it": "separatamente"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "tell",
+      "it": "dire"
+    },
+    {
+      "en": "server",
+      "it": "cameriere"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "they'll",
+      "it": "loro + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "great",
+      "it": "ottimo, fantastico"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    }
+  ]
+}
