@@ -1,0 +1,783 @@
+{
+  "id": "en.reading.city-grid",
+  "level": "B1",
+  "topic": "city",
+  "title": "Why American Cities Look Like Grids",
+  "titleIt": "Perché le città americane sembrano griglie",
+  "sentences": [
+    {
+      "en": "If you look at a map of an old European city, you will usually see a maze of narrow, winding streets.",
+      "it": "Se guardi la mappa di una vecchia città europea, di solito vedi un labirinto di strade strette e tortuose."
+    },
+    {
+      "en": "But if you look at a map of most American cities, you'll see something very different: a grid of straight streets that cross each other at right angles.",
+      "it": "Ma se guardi la mappa della maggior parte delle città americane, vedi qualcosa di molto diverso: una griglia di strade dritte che si incrociano ad angolo retto."
+    },
+    {
+      "en": "The grid system became popular in the United States in the eighteenth and nineteenth centuries.",
+      "it": "Il sistema a griglia si è diffuso negli Stati Uniti nel Settecento e nell'Ottocento.",
+      "p": true
+    },
+    {
+      "en": "Most American cities were built quickly, on land where there were no old buildings in the way.",
+      "it": "La maggior parte delle città americane è stata costruita in fretta, su terreni dove non c'erano vecchi edifici a fare da ostacolo."
+    },
+    {
+      "en": "A grid made it easy to divide the land into lots and sell them.",
+      "it": "La griglia rendeva facile dividere il terreno in lotti e venderli."
+    },
+    {
+      "en": "The most famous example is Manhattan.",
+      "it": "L'esempio più famoso è Manhattan.",
+      "p": true
+    },
+    {
+      "en": "In 1811, the city planned a grid of twelve avenues running north to south and one hundred and fifty-five streets running east to west.",
+      "it": "Nel 1811 la città ha progettato una griglia di dodici avenue da nord a sud e centocinquantacinque strade da est a ovest."
+    },
+    {
+      "en": "Most of the streets have numbers instead of names, which makes it very easy for visitors to find their way.",
+      "it": "La maggior parte delle strade ha un numero invece di un nome, il che rende molto facile ai visitatori orientarsi."
+    },
+    {
+      "en": "If you are on 42nd Street and you need to get to 50th Street, you know you have to walk eight blocks north.",
+      "it": "Se sei sulla 42ª strada e devi arrivare alla 50ª, sai che devi camminare otto isolati verso nord."
+    },
+    {
+      "en": "The grid also explains why Americans give directions in \"blocks.\"",
+      "it": "La griglia spiega anche perché gli americani danno indicazioni in «isolati».",
+      "p": true
+    },
+    {
+      "en": "A block is the distance between one street and the next.",
+      "it": "Un isolato è la distanza tra una strada e la successiva."
+    },
+    {
+      "en": "So if someone tells you the museum is \"three blocks down and two blocks over,\" they mean you should walk three streets in one direction and then two in the other.",
+      "it": "Quindi se qualcuno ti dice che il museo è «tre isolati giù e due di lato», intende che devi percorrere tre strade in una direzione e poi due nell'altra."
+    },
+    {
+      "en": "Not everyone loves the grid.",
+      "it": "Non a tutti piace la griglia.",
+      "p": true
+    },
+    {
+      "en": "Critics say it's boring and that it was designed for cars, not for people.",
+      "it": "I critici dicono che è noiosa e che è stata pensata per le macchine, non per le persone."
+    },
+    {
+      "en": "But for a tourist with a paper map, it's a gift.",
+      "it": "Ma per un turista con una cartina di carta è un regalo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "a map of an old European city",
+      "it": "la mappa di una vecchia città europea"
+    },
+    {
+      "en": "a maze of narrow, winding streets",
+      "it": "un labirinto di strade strette e tortuose"
+    },
+    {
+      "en": "most American cities",
+      "it": "la maggior parte delle città americane"
+    },
+    {
+      "en": "something very different",
+      "it": "qualcosa di molto diverso"
+    },
+    {
+      "en": "a grid of straight streets",
+      "it": "una griglia di strade dritte"
+    },
+    {
+      "en": "cross each other",
+      "it": "si incrociano"
+    },
+    {
+      "en": "at right angles",
+      "it": "ad angolo retto"
+    },
+    {
+      "en": "the grid system",
+      "it": "il sistema a griglia"
+    },
+    {
+      "en": "became popular",
+      "it": "si è diffuso"
+    },
+    {
+      "en": "the United States",
+      "it": "gli Stati Uniti"
+    },
+    {
+      "en": "in the eighteenth and nineteenth centuries",
+      "it": "nel Settecento e nell'Ottocento"
+    },
+    {
+      "en": "were built quickly",
+      "it": "sono state costruite in fretta"
+    },
+    {
+      "en": "on land",
+      "it": "su terreni"
+    },
+    {
+      "en": "in the way",
+      "it": "a fare da ostacolo"
+    },
+    {
+      "en": "made it easy to",
+      "it": "rendeva facile"
+    },
+    {
+      "en": "divide the land into lots",
+      "it": "dividere il terreno in lotti"
+    },
+    {
+      "en": "the most famous example",
+      "it": "l'esempio più famoso"
+    },
+    {
+      "en": "in 1811",
+      "it": "nel 1811"
+    },
+    {
+      "en": "twelve avenues",
+      "it": "dodici avenue (viali)"
+    },
+    {
+      "en": "running north to south",
+      "it": "da nord a sud"
+    },
+    {
+      "en": "one hundred and fifty-five streets",
+      "it": "centocinquantacinque strade"
+    },
+    {
+      "en": "running east to west",
+      "it": "da est a ovest"
+    },
+    {
+      "en": "have numbers instead of names",
+      "it": "hanno un numero invece di un nome"
+    },
+    {
+      "en": "which makes it very easy",
+      "it": "il che rende molto facile"
+    },
+    {
+      "en": "find their way",
+      "it": "orientarsi"
+    },
+    {
+      "en": "42nd Street",
+      "it": "la 42ª strada"
+    },
+    {
+      "en": "50th Street",
+      "it": "la 50ª strada"
+    },
+    {
+      "en": "eight blocks north",
+      "it": "otto isolati verso nord"
+    },
+    {
+      "en": "give directions",
+      "it": "danno indicazioni"
+    },
+    {
+      "en": "the distance between",
+      "it": "la distanza tra"
+    },
+    {
+      "en": "three blocks down and two blocks over",
+      "it": "tre isolati giù e due di lato"
+    },
+    {
+      "en": "they mean",
+      "it": "intendono"
+    },
+    {
+      "en": "in one direction",
+      "it": "in una direzione"
+    },
+    {
+      "en": "in the other",
+      "it": "nell'altra"
+    },
+    {
+      "en": "not everyone loves",
+      "it": "non a tutti piace"
+    },
+    {
+      "en": "critics say",
+      "it": "i critici dicono"
+    },
+    {
+      "en": "it was designed for cars",
+      "it": "è stata pensata per le macchine"
+    },
+    {
+      "en": "a paper map",
+      "it": "una cartina di carta"
+    },
+    {
+      "en": "it's a gift",
+      "it": "è un regalo"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "look",
+      "it": "sembrano, guardi"
+    },
+    {
+      "en": "map",
+      "it": "mappa"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "European",
+      "it": "europeo"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "maze",
+      "it": "labirinto"
+    },
+    {
+      "en": "narrow",
+      "it": "stretto"
+    },
+    {
+      "en": "winding",
+      "it": "tortuoso"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "grid",
+      "it": "griglia"
+    },
+    {
+      "en": "straight",
+      "it": "dritto"
+    },
+    {
+      "en": "cross",
+      "it": "incrociano"
+    },
+    {
+      "en": "right",
+      "it": "retto"
+    },
+    {
+      "en": "angles",
+      "it": "angoli"
+    },
+    {
+      "en": "system",
+      "it": "sistema"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "popular",
+      "it": "popolare, diffuso"
+    },
+    {
+      "en": "United",
+      "it": "uniti"
+    },
+    {
+      "en": "States",
+      "it": "stati"
+    },
+    {
+      "en": "eighteenth",
+      "it": "diciottesimo"
+    },
+    {
+      "en": "nineteenth",
+      "it": "diciannovesimo"
+    },
+    {
+      "en": "centuries",
+      "it": "secoli"
+    },
+    {
+      "en": "built",
+      "it": "costruito"
+    },
+    {
+      "en": "quickly",
+      "it": "in fretta"
+    },
+    {
+      "en": "land",
+      "it": "terreno"
+    },
+    {
+      "en": "buildings",
+      "it": "edifici"
+    },
+    {
+      "en": "way",
+      "it": "strada (in the way: d'ostacolo)"
+    },
+    {
+      "en": "easy",
+      "it": "facile"
+    },
+    {
+      "en": "divide",
+      "it": "dividere"
+    },
+    {
+      "en": "lots",
+      "it": "lotti"
+    },
+    {
+      "en": "sell",
+      "it": "vendere"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "example",
+      "it": "esempio"
+    },
+    {
+      "en": "Manhattan",
+      "it": "Manhattan (quartiere di New York)"
+    },
+    {
+      "en": "1811",
+      "it": "1811"
+    },
+    {
+      "en": "planned",
+      "it": "progettò"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "avenues",
+      "it": "viali"
+    },
+    {
+      "en": "running",
+      "it": "che vanno"
+    },
+    {
+      "en": "north",
+      "it": "nord"
+    },
+    {
+      "en": "south",
+      "it": "sud"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "fifty-five",
+      "it": "cinquantacinque"
+    },
+    {
+      "en": "east",
+      "it": "est"
+    },
+    {
+      "en": "west",
+      "it": "ovest"
+    },
+    {
+      "en": "numbers",
+      "it": "numeri"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "names",
+      "it": "nomi"
+    },
+    {
+      "en": "makes",
+      "it": "rende"
+    },
+    {
+      "en": "visitors",
+      "it": "visitatori"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "42nd",
+      "it": "quarantaduesima"
+    },
+    {
+      "en": "Street",
+      "it": "strada"
+    },
+    {
+      "en": "need",
+      "it": "dovere"
+    },
+    {
+      "en": "get",
+      "it": "arrivare"
+    },
+    {
+      "en": "50th",
+      "it": "cinquantesima"
+    },
+    {
+      "en": "walk",
+      "it": "camminare"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "blocks",
+      "it": "isolati"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    },
+    {
+      "en": "give",
+      "it": "danno"
+    },
+    {
+      "en": "directions",
+      "it": "indicazioni"
+    },
+    {
+      "en": "block",
+      "it": "isolato"
+    },
+    {
+      "en": "distance",
+      "it": "distanza"
+    },
+    {
+      "en": "next",
+      "it": "successivo"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "tells",
+      "it": "dice"
+    },
+    {
+      "en": "museum",
+      "it": "museo"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "over",
+      "it": "di lato, oltre"
+    },
+    {
+      "en": "mean",
+      "it": "intendono"
+    },
+    {
+      "en": "direction",
+      "it": "direzione"
+    },
+    {
+      "en": "loves",
+      "it": "ama"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "boring",
+      "it": "noioso"
+    },
+    {
+      "en": "designed",
+      "it": "progettato"
+    },
+    {
+      "en": "cars",
+      "it": "macchine"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "tourist",
+      "it": "turista"
+    },
+    {
+      "en": "paper",
+      "it": "carta"
+    },
+    {
+      "en": "gift",
+      "it": "regalo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "you'll",
+      "it": "tu + futuro"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    }
+  ]
+}

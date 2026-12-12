@@ -1,0 +1,954 @@
+{
+  "id": "en.reading.travel-high-speed-rail",
+  "level": "B2",
+  "topic": "travel",
+  "title": "Why America Has No Bullet Trains",
+  "titleIt": "Perché l'America non ha treni ad alta velocità",
+  "sentences": [
+    {
+      "en": "Travelers from Europe or Asia are often surprised to discover that the United States has almost no high-speed rail.",
+      "it": "I viaggiatori europei o asiatici sono spesso sorpresi di scoprire che gli Stati Uniti non hanno quasi nessuna linea ferroviaria ad alta velocità."
+    },
+    {
+      "en": "While Japan has been running bullet trains since 1964 and China has built more than forty thousand kilometers of high-speed lines in just two decades, America's fastest train, the Acela, reaches top speeds only on short stretches of track between Boston and Washington.",
+      "it": "Mentre il Giappone fa viaggiare i suoi treni proiettile dal 1964 e la Cina ha costruito più di quarantamila chilometri di linee ad alta velocità in appena vent'anni, il treno più veloce d'America, l'Acela, raggiunge la velocità massima solo su brevi tratti di binario tra Boston e Washington."
+    },
+    {
+      "en": "There are several reasons for this.",
+      "it": "Le ragioni sono diverse.",
+      "p": true
+    },
+    {
+      "en": "After the Second World War, the federal government invested enormous sums in the interstate highway system and in airports, while passenger railroads were left to decline.",
+      "it": "Dopo la seconda guerra mondiale il governo federale ha investito somme enormi nella rete autostradale interstatale e negli aeroporti, mentre le ferrovie passeggeri sono state lasciate andare in declino."
+    },
+    {
+      "en": "Car ownership became a symbol of freedom and the American way of life.",
+      "it": "Possedere un'auto è diventato un simbolo di libertà e dello stile di vita americano."
+    },
+    {
+      "en": "As a result, most American cities were designed around the car, which makes them difficult to serve by train.",
+      "it": "Di conseguenza la maggior parte delle città americane è stata progettata intorno all'auto, il che le rende difficili da servire con il treno."
+    },
+    {
+      "en": "Building new lines today is also extraordinarily expensive.",
+      "it": "Anche costruire nuove linee oggi costa straordinariamente tanto.",
+      "p": true
+    },
+    {
+      "en": "California voters approved a high-speed rail project between San Francisco and Los Angeles in 2008, but after years of lawsuits, land disputes, and rising costs, the first section is still not complete.",
+      "it": "Gli elettori della California hanno approvato nel 2008 un progetto di alta velocità tra San Francisco e Los Angeles, ma dopo anni di cause, dispute sui terreni e costi in aumento il primo tratto non è ancora finito."
+    },
+    {
+      "en": "Its estimated budget has grown from thirty-three billion dollars to more than one hundred billion.",
+      "it": "Il suo budget stimato è cresciuto da trentatré miliardi di dollari a più di cento miliardi."
+    },
+    {
+      "en": "Nevertheless, supporters remain optimistic.",
+      "it": "Ciononostante i sostenitori restano ottimisti.",
+      "p": true
+    },
+    {
+      "en": "In Florida, a privately funded line now connects Miami and Orlando, and its trains are surprisingly full.",
+      "it": "In Florida una linea finanziata da privati collega ora Miami e Orlando, e i suoi treni sono sorprendentemente pieni."
+    },
+    {
+      "en": "Another private company is building a line between Las Vegas and Southern California.",
+      "it": "Un'altra società privata sta costruendo una linea tra Las Vegas e la California del Sud."
+    },
+    {
+      "en": "If these projects succeed, they could prove that Americans are willing to leave their cars at home, as long as the train is fast, comfortable, and reliable.",
+      "it": "Se questi progetti avranno successo, potrebbero dimostrare che gli americani sono disposti a lasciare l'auto a casa, purché il treno sia veloce, comodo e affidabile."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "bullet trains",
+      "it": "treni proiettile (ad alta velocità)"
+    },
+    {
+      "en": "are often surprised to discover",
+      "it": "sono spesso sorpresi di scoprire"
+    },
+    {
+      "en": "the United States",
+      "it": "gli Stati Uniti"
+    },
+    {
+      "en": "high-speed rail",
+      "it": "ferrovia ad alta velocità"
+    },
+    {
+      "en": "has been running bullet trains since 1964",
+      "it": "fa viaggiare treni proiettile dal 1964"
+    },
+    {
+      "en": "forty thousand kilometers",
+      "it": "quarantamila chilometri"
+    },
+    {
+      "en": "high-speed lines",
+      "it": "linee ad alta velocità"
+    },
+    {
+      "en": "in just two decades",
+      "it": "in appena vent'anni"
+    },
+    {
+      "en": "America's fastest train",
+      "it": "il treno più veloce d'America"
+    },
+    {
+      "en": "reaches top speeds",
+      "it": "raggiunge la velocità massima"
+    },
+    {
+      "en": "short stretches of track",
+      "it": "brevi tratti di binario"
+    },
+    {
+      "en": "there are several reasons for this",
+      "it": "le ragioni sono diverse"
+    },
+    {
+      "en": "the Second World War",
+      "it": "la seconda guerra mondiale"
+    },
+    {
+      "en": "the federal government",
+      "it": "il governo federale"
+    },
+    {
+      "en": "invested enormous sums",
+      "it": "ha investito somme enormi"
+    },
+    {
+      "en": "the interstate highway system",
+      "it": "la rete autostradale interstatale"
+    },
+    {
+      "en": "passenger railroads",
+      "it": "ferrovie passeggeri"
+    },
+    {
+      "en": "were left to decline",
+      "it": "sono state lasciate andare in declino"
+    },
+    {
+      "en": "car ownership",
+      "it": "possedere un'auto"
+    },
+    {
+      "en": "the American way of life",
+      "it": "lo stile di vita americano"
+    },
+    {
+      "en": "as a result",
+      "it": "di conseguenza"
+    },
+    {
+      "en": "were designed around the car",
+      "it": "sono state progettate intorno all'auto"
+    },
+    {
+      "en": "which makes them difficult to serve",
+      "it": "il che le rende difficili da servire"
+    },
+    {
+      "en": "extraordinarily expensive",
+      "it": "straordinariamente costoso"
+    },
+    {
+      "en": "California voters",
+      "it": "gli elettori della California"
+    },
+    {
+      "en": "a high-speed rail project",
+      "it": "un progetto di alta velocità"
+    },
+    {
+      "en": "San Francisco",
+      "it": "San Francisco (città)"
+    },
+    {
+      "en": "Los Angeles",
+      "it": "Los Angeles (città)"
+    },
+    {
+      "en": "after years of lawsuits",
+      "it": "dopo anni di cause"
+    },
+    {
+      "en": "land disputes",
+      "it": "dispute sui terreni"
+    },
+    {
+      "en": "rising costs",
+      "it": "costi in aumento"
+    },
+    {
+      "en": "the first section",
+      "it": "il primo tratto"
+    },
+    {
+      "en": "still not complete",
+      "it": "non è ancora finito"
+    },
+    {
+      "en": "estimated budget",
+      "it": "budget stimato"
+    },
+    {
+      "en": "thirty-three billion dollars",
+      "it": "trentatré miliardi di dollari"
+    },
+    {
+      "en": "one hundred billion",
+      "it": "cento miliardi"
+    },
+    {
+      "en": "supporters remain optimistic",
+      "it": "i sostenitori restano ottimisti"
+    },
+    {
+      "en": "a privately funded line",
+      "it": "una linea finanziata da privati"
+    },
+    {
+      "en": "surprisingly full",
+      "it": "sorprendentemente pieni"
+    },
+    {
+      "en": "Las Vegas",
+      "it": "Las Vegas (città)"
+    },
+    {
+      "en": "Southern California",
+      "it": "la California del Sud"
+    },
+    {
+      "en": "if these projects succeed",
+      "it": "se questi progetti avranno successo"
+    },
+    {
+      "en": "could prove that",
+      "it": "potrebbero dimostrare che"
+    },
+    {
+      "en": "are willing to",
+      "it": "sono disposti a"
+    },
+    {
+      "en": "leave their cars at home",
+      "it": "lasciare l'auto a casa"
+    },
+    {
+      "en": "as long as",
+      "it": "purché"
+    },
+    {
+      "en": "fast, comfortable, and reliable",
+      "it": "veloce, comodo e affidabile"
+    },
+    {
+      "en": "bullet",
+      "it": "proiettile"
+    },
+    {
+      "en": "trains",
+      "it": "treni"
+    },
+    {
+      "en": "travelers",
+      "it": "viaggiatori"
+    },
+    {
+      "en": "Europe",
+      "it": "Europa"
+    },
+    {
+      "en": "Asia",
+      "it": "Asia"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "surprised",
+      "it": "sorpreso"
+    },
+    {
+      "en": "discover",
+      "it": "scoprire"
+    },
+    {
+      "en": "United",
+      "it": "uniti"
+    },
+    {
+      "en": "States",
+      "it": "stati"
+    },
+    {
+      "en": "high-speed",
+      "it": "ad alta velocità"
+    },
+    {
+      "en": "rail",
+      "it": "ferrovia"
+    },
+    {
+      "en": "Japan",
+      "it": "Giappone"
+    },
+    {
+      "en": "running",
+      "it": "far viaggiare"
+    },
+    {
+      "en": "1964",
+      "it": "1964"
+    },
+    {
+      "en": "China",
+      "it": "Cina"
+    },
+    {
+      "en": "built",
+      "it": "costruito"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "kilometers",
+      "it": "chilometri"
+    },
+    {
+      "en": "lines",
+      "it": "linee"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "America's",
+      "it": "dell'America"
+    },
+    {
+      "en": "fastest",
+      "it": "più veloce"
+    },
+    {
+      "en": "train",
+      "it": "treno"
+    },
+    {
+      "en": "Acela",
+      "it": "Acela (treno veloce americano)"
+    },
+    {
+      "en": "reaches",
+      "it": "raggiunge"
+    },
+    {
+      "en": "top",
+      "it": "massimo"
+    },
+    {
+      "en": "speeds",
+      "it": "velocità"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "stretches",
+      "it": "tratti"
+    },
+    {
+      "en": "track",
+      "it": "binario"
+    },
+    {
+      "en": "Boston",
+      "it": "Boston"
+    },
+    {
+      "en": "Washington",
+      "it": "Washington"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "reasons",
+      "it": "ragioni"
+    },
+    {
+      "en": "Second",
+      "it": "secondo"
+    },
+    {
+      "en": "World",
+      "it": "mondo, mondiale"
+    },
+    {
+      "en": "War",
+      "it": "guerra"
+    },
+    {
+      "en": "federal",
+      "it": "federale"
+    },
+    {
+      "en": "government",
+      "it": "governo"
+    },
+    {
+      "en": "invested",
+      "it": "investì"
+    },
+    {
+      "en": "enormous",
+      "it": "enorme"
+    },
+    {
+      "en": "sums",
+      "it": "somme"
+    },
+    {
+      "en": "interstate",
+      "it": "interstatale"
+    },
+    {
+      "en": "highway",
+      "it": "autostrada"
+    },
+    {
+      "en": "system",
+      "it": "rete, sistema"
+    },
+    {
+      "en": "airports",
+      "it": "aeroporti"
+    },
+    {
+      "en": "passenger",
+      "it": "passeggeri"
+    },
+    {
+      "en": "railroads",
+      "it": "ferrovie"
+    },
+    {
+      "en": "left",
+      "it": "lasciato"
+    },
+    {
+      "en": "decline",
+      "it": "declino"
+    },
+    {
+      "en": "car",
+      "it": "auto"
+    },
+    {
+      "en": "ownership",
+      "it": "proprietà"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "symbol",
+      "it": "simbolo"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "result",
+      "it": "risultato"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "designed",
+      "it": "progettato"
+    },
+    {
+      "en": "makes",
+      "it": "rende"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "serve",
+      "it": "servire"
+    },
+    {
+      "en": "building",
+      "it": "costruire"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "extraordinarily",
+      "it": "straordinariamente"
+    },
+    {
+      "en": "expensive",
+      "it": "costoso"
+    },
+    {
+      "en": "California",
+      "it": "California"
+    },
+    {
+      "en": "voters",
+      "it": "elettori"
+    },
+    {
+      "en": "approved",
+      "it": "approvarono"
+    },
+    {
+      "en": "project",
+      "it": "progetto"
+    },
+    {
+      "en": "San",
+      "it": "San (in San Francisco)"
+    },
+    {
+      "en": "Francisco",
+      "it": "Francisco (in San Francisco)"
+    },
+    {
+      "en": "Los",
+      "it": "Los (in Los Angeles)"
+    },
+    {
+      "en": "Angeles",
+      "it": "Angeles (in Los Angeles)"
+    },
+    {
+      "en": "2008",
+      "it": "2008"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "lawsuits",
+      "it": "cause legali"
+    },
+    {
+      "en": "land",
+      "it": "terreni"
+    },
+    {
+      "en": "disputes",
+      "it": "dispute"
+    },
+    {
+      "en": "rising",
+      "it": "in aumento"
+    },
+    {
+      "en": "costs",
+      "it": "costi"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "section",
+      "it": "tratto"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "complete",
+      "it": "completo"
+    },
+    {
+      "en": "estimated",
+      "it": "stimato"
+    },
+    {
+      "en": "budget",
+      "it": "budget"
+    },
+    {
+      "en": "grown",
+      "it": "cresciuto"
+    },
+    {
+      "en": "thirty-three",
+      "it": "trentatré"
+    },
+    {
+      "en": "billion",
+      "it": "miliardo, miliardi"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "nevertheless",
+      "it": "ciononostante"
+    },
+    {
+      "en": "supporters",
+      "it": "sostenitori"
+    },
+    {
+      "en": "remain",
+      "it": "restano"
+    },
+    {
+      "en": "optimistic",
+      "it": "ottimista"
+    },
+    {
+      "en": "Florida",
+      "it": "Florida"
+    },
+    {
+      "en": "privately",
+      "it": "privatamente"
+    },
+    {
+      "en": "funded",
+      "it": "finanziato"
+    },
+    {
+      "en": "line",
+      "it": "linea"
+    },
+    {
+      "en": "connects",
+      "it": "collega"
+    },
+    {
+      "en": "Miami",
+      "it": "Miami"
+    },
+    {
+      "en": "Orlando",
+      "it": "Orlando"
+    },
+    {
+      "en": "surprisingly",
+      "it": "sorprendentemente"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "company",
+      "it": "società"
+    },
+    {
+      "en": "Las",
+      "it": "Las (in Las Vegas)"
+    },
+    {
+      "en": "Vegas",
+      "it": "Vegas (in Las Vegas)"
+    },
+    {
+      "en": "Southern",
+      "it": "meridionale"
+    },
+    {
+      "en": "projects",
+      "it": "progetti"
+    },
+    {
+      "en": "succeed",
+      "it": "avere successo"
+    },
+    {
+      "en": "prove",
+      "it": "dimostrare"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    },
+    {
+      "en": "willing",
+      "it": "disposto"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare"
+    },
+    {
+      "en": "cars",
+      "it": "auto"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "long",
+      "it": "a lungo (as long as: purché)"
+    },
+    {
+      "en": "fast",
+      "it": "veloce"
+    },
+    {
+      "en": "comfortable",
+      "it": "comodo"
+    },
+    {
+      "en": "reliable",
+      "it": "affidabile"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "around",
+      "it": "intorno, circa"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "private",
+      "it": "privato"
+    }
+  ]
+}

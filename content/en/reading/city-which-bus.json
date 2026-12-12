@@ -1,0 +1,495 @@
+{
+  "id": "en.reading.city-which-bus",
+  "level": "A1",
+  "topic": "city",
+  "title": "Which Bus Goes to the Museum?",
+  "titleIt": "Quale autobus va al museo?",
+  "speakers": {
+    "A": "Lisa",
+    "B": "Driver"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hello. Does this bus go to the science museum?",
+      "it": "Buongiorno. Questo autobus va al museo della scienza?",
+      "speaker": "A"
+    },
+    {
+      "en": "No, sorry. This is the number 12. You need the number 7.",
+      "it": "No, mi dispiace. Questo è il 12. Le serve il 7.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oh. Where can I take the number 7?",
+      "it": "Ah. Dove posso prendere il 7?",
+      "speaker": "A"
+    },
+    {
+      "en": "The stop is across the street, in front of the bank.",
+      "it": "La fermata è dall'altra parte della strada, davanti alla banca.",
+      "speaker": "B"
+    },
+    {
+      "en": "How often does it come?",
+      "it": "Ogni quanto passa?",
+      "speaker": "A"
+    },
+    {
+      "en": "Every fifteen minutes.",
+      "it": "Ogni quindici minuti.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thanks.",
+      "it": "Grazie.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Excuse me, does this bus go to the science museum?",
+      "it": "Mi scusi, questo autobus va al museo della scienza?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, it does.",
+      "it": "Sì.",
+      "speaker": "B"
+    },
+    {
+      "en": "Great. How much is a ticket?",
+      "it": "Ottimo. Quanto costa un biglietto?",
+      "speaker": "A"
+    },
+    {
+      "en": "Two dollars fifty. You can pay with a card or with coins.",
+      "it": "Due dollari e cinquanta. Può pagare con la carta o con le monete.",
+      "speaker": "B"
+    },
+    {
+      "en": "Here you are. How many stops is it?",
+      "it": "Ecco a lei. Quante fermate sono?",
+      "speaker": "A"
+    },
+    {
+      "en": "It's six stops. About twenty minutes.",
+      "it": "Sono sei fermate. Circa venti minuti.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Can you tell me when we get there?",
+      "it": "Mi può dire quando arriviamo?",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure. Sit near the front, and I'll tell you.",
+      "it": "Certo. Si sieda davanti e glielo dico io.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you!",
+      "it": "Grazie!",
+      "speaker": "A"
+    },
+    {
+      "en": "This is your stop. The museum is on the left.",
+      "it": "Questa è la sua fermata. Il museo è a sinistra.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "does this bus go to",
+      "it": "questo autobus va a"
+    },
+    {
+      "en": "the science museum",
+      "it": "il museo della scienza"
+    },
+    {
+      "en": "the number 12",
+      "it": "il 12"
+    },
+    {
+      "en": "you need the number 7",
+      "it": "le serve il 7"
+    },
+    {
+      "en": "where can I take",
+      "it": "dove posso prendere"
+    },
+    {
+      "en": "across the street",
+      "it": "dall'altra parte della strada"
+    },
+    {
+      "en": "in front of the bank",
+      "it": "davanti alla banca"
+    },
+    {
+      "en": "how often does it come",
+      "it": "ogni quanto passa"
+    },
+    {
+      "en": "every fifteen minutes",
+      "it": "ogni quindici minuti"
+    },
+    {
+      "en": "excuse me",
+      "it": "mi scusi"
+    },
+    {
+      "en": "how much is a ticket",
+      "it": "quanto costa un biglietto"
+    },
+    {
+      "en": "two dollars fifty",
+      "it": "due dollari e cinquanta"
+    },
+    {
+      "en": "pay with a card or with coins",
+      "it": "pagare con la carta o con le monete"
+    },
+    {
+      "en": "here you are",
+      "it": "ecco a lei"
+    },
+    {
+      "en": "how many stops is it",
+      "it": "quante fermate sono"
+    },
+    {
+      "en": "six stops",
+      "it": "sei fermate"
+    },
+    {
+      "en": "about twenty minutes",
+      "it": "circa venti minuti"
+    },
+    {
+      "en": "can you tell me",
+      "it": "mi può dire"
+    },
+    {
+      "en": "when we get there",
+      "it": "quando arriviamo"
+    },
+    {
+      "en": "sit near the front",
+      "it": "si sieda davanti"
+    },
+    {
+      "en": "this is your stop",
+      "it": "questa è la sua fermata"
+    },
+    {
+      "en": "on the left",
+      "it": "a sinistra"
+    },
+    {
+      "en": "bus",
+      "it": "autobus"
+    },
+    {
+      "en": "museum",
+      "it": "museo"
+    },
+    {
+      "en": "Lisa",
+      "it": "Lisa (nome)"
+    },
+    {
+      "en": "Driver",
+      "it": "autista"
+    },
+    {
+      "en": "hello",
+      "it": "buongiorno, salve"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "sorry",
+      "it": "mi dispiace"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "12",
+      "it": "12"
+    },
+    {
+      "en": "need",
+      "it": "servire, avere bisogno"
+    },
+    {
+      "en": "7",
+      "it": "7"
+    },
+    {
+      "en": "oh",
+      "it": "ah, oh"
+    },
+    {
+      "en": "take",
+      "it": "prendere"
+    },
+    {
+      "en": "stop",
+      "it": "fermata"
+    },
+    {
+      "en": "across",
+      "it": "dall'altra parte di"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "front",
+      "it": "davanti"
+    },
+    {
+      "en": "bank",
+      "it": "banca"
+    },
+    {
+      "en": "often",
+      "it": "spesso (how often: ogni quanto)"
+    },
+    {
+      "en": "come",
+      "it": "passa, viene"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "excuse",
+      "it": "scusare"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "ticket",
+      "it": "biglietto"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "fifty",
+      "it": "cinquanta"
+    },
+    {
+      "en": "pay",
+      "it": "pagare"
+    },
+    {
+      "en": "card",
+      "it": "carta"
+    },
+    {
+      "en": "coins",
+      "it": "monete"
+    },
+    {
+      "en": "stops",
+      "it": "fermate"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "tell",
+      "it": "dire"
+    },
+    {
+      "en": "get",
+      "it": "arrivare"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "sit",
+      "it": "si sieda"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "left",
+      "it": "sinistra"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    }
+  ]
+}

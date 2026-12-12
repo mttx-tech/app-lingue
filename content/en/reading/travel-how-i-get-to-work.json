@@ -1,0 +1,402 @@
+{
+  "id": "en.reading.travel-how-i-get-to-work",
+  "level": "A1",
+  "topic": "travel",
+  "title": "How I Get to Work",
+  "titleIt": "Come vado al lavoro",
+  "sentences": [
+    {
+      "en": "My name is Carlos, and I work in an office downtown.",
+      "it": "Mi chiamo Carlos e lavoro in un ufficio in centro."
+    },
+    {
+      "en": "I live in a small town, about twenty miles from the city.",
+      "it": "Vivo in una cittadina a circa venti miglia dalla città."
+    },
+    {
+      "en": "Every morning, I get up at six o'clock.",
+      "it": "Ogni mattina mi alzo alle sei.",
+      "p": true
+    },
+    {
+      "en": "I walk to the bus stop near my house.",
+      "it": "Vado a piedi alla fermata dell'autobus vicino a casa mia."
+    },
+    {
+      "en": "The bus takes me to the train station in ten minutes.",
+      "it": "L'autobus mi porta alla stazione in dieci minuti."
+    },
+    {
+      "en": "Then I take the train to the city.",
+      "it": "Poi prendo il treno per la città.",
+      "p": true
+    },
+    {
+      "en": "The trip is forty minutes, so I read a book or listen to music.",
+      "it": "Il viaggio dura quaranta minuti, quindi leggo un libro o ascolto musica."
+    },
+    {
+      "en": "From the station, I walk to my office.",
+      "it": "Dalla stazione vado a piedi in ufficio."
+    },
+    {
+      "en": "I don't have a car, and I don't want one.",
+      "it": "Non ho la macchina e non la voglio.",
+      "p": true
+    },
+    {
+      "en": "The train is cheap, fast, and relaxing.",
+      "it": "Il treno è economico, veloce e rilassante."
+    },
+    {
+      "en": "On Fridays, I ride my bike to the station when the weather is nice.",
+      "it": "Il venerdì, quando il tempo è bello, vado in bici fino alla stazione."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "my name is",
+      "it": "mi chiamo"
+    },
+    {
+      "en": "in an office downtown",
+      "it": "in un ufficio in centro"
+    },
+    {
+      "en": "a small town",
+      "it": "una cittadina"
+    },
+    {
+      "en": "about twenty miles from",
+      "it": "a circa venti miglia da"
+    },
+    {
+      "en": "get up",
+      "it": "mi alzo"
+    },
+    {
+      "en": "at six o'clock",
+      "it": "alle sei"
+    },
+    {
+      "en": "walk to the bus stop",
+      "it": "vado a piedi alla fermata dell'autobus"
+    },
+    {
+      "en": "bus stop",
+      "it": "fermata dell'autobus"
+    },
+    {
+      "en": "near my house",
+      "it": "vicino a casa mia"
+    },
+    {
+      "en": "takes me to",
+      "it": "mi porta a"
+    },
+    {
+      "en": "train station",
+      "it": "stazione dei treni"
+    },
+    {
+      "en": "in ten minutes",
+      "it": "in dieci minuti"
+    },
+    {
+      "en": "take the train",
+      "it": "prendo il treno"
+    },
+    {
+      "en": "forty minutes",
+      "it": "quaranta minuti"
+    },
+    {
+      "en": "read a book",
+      "it": "leggo un libro"
+    },
+    {
+      "en": "listen to music",
+      "it": "ascolto musica"
+    },
+    {
+      "en": "I don't want one",
+      "it": "non la voglio"
+    },
+    {
+      "en": "cheap, fast, and relaxing",
+      "it": "economico, veloce e rilassante"
+    },
+    {
+      "en": "on Fridays",
+      "it": "il venerdì"
+    },
+    {
+      "en": "ride my bike",
+      "it": "vado in bici"
+    },
+    {
+      "en": "the weather is nice",
+      "it": "il tempo è bello"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Carlos",
+      "it": "Carlos (nome)"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "downtown",
+      "it": "in centro"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "town",
+      "it": "cittadina"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "miles",
+      "it": "miglia"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "o'clock",
+      "it": "in punto (ora)"
+    },
+    {
+      "en": "walk",
+      "it": "vado a piedi"
+    },
+    {
+      "en": "bus",
+      "it": "autobus"
+    },
+    {
+      "en": "stop",
+      "it": "fermata"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "takes",
+      "it": "porta"
+    },
+    {
+      "en": "train",
+      "it": "treno"
+    },
+    {
+      "en": "station",
+      "it": "stazione"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "listen",
+      "it": "ascoltare"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "cheap",
+      "it": "economico"
+    },
+    {
+      "en": "fast",
+      "it": "veloce"
+    },
+    {
+      "en": "relaxing",
+      "it": "rilassante"
+    },
+    {
+      "en": "Fridays",
+      "it": "venerdì"
+    },
+    {
+      "en": "ride",
+      "it": "andare (in bici)"
+    },
+    {
+      "en": "bike",
+      "it": "bici"
+    },
+    {
+      "en": "weather",
+      "it": "tempo (meteo)"
+    },
+    {
+      "en": "nice",
+      "it": "bello"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    }
+  ]
+}

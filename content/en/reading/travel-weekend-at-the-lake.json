@@ -1,0 +1,401 @@
+{
+  "id": "en.reading.travel-weekend-at-the-lake",
+  "level": "A1",
+  "topic": "travel",
+  "title": "A Weekend at the Lake",
+  "titleIt": "Un fine settimana al lago",
+  "sentences": [
+    {
+      "en": "Every summer, my family rents a cabin by a lake in Michigan.",
+      "it": "Ogni estate la mia famiglia affitta una baita vicino a un lago nel Michigan."
+    },
+    {
+      "en": "We drive there on Friday afternoon.",
+      "it": "Ci andiamo in macchina il venerdì pomeriggio."
+    },
+    {
+      "en": "The trip takes four hours, and my little brother always asks, \"Are we there yet?\"",
+      "it": "Il viaggio dura quattro ore e il mio fratellino chiede sempre: «Siamo arrivati?»"
+    },
+    {
+      "en": "The cabin is old and small, but it's very comfortable.",
+      "it": "La baita è vecchia e piccola, ma è molto comoda.",
+      "p": true
+    },
+    {
+      "en": "There's no TV and no internet.",
+      "it": "Non c'è la televisione e non c'è internet."
+    },
+    {
+      "en": "In the morning, we swim in the lake or go fishing with Dad.",
+      "it": "La mattina nuotiamo nel lago o andiamo a pescare con papà."
+    },
+    {
+      "en": "In the afternoon, we take a boat to a small island.",
+      "it": "Il pomeriggio prendiamo una barca per andare su un'isoletta."
+    },
+    {
+      "en": "In the evening, we make a fire and cook hot dogs.",
+      "it": "La sera accendiamo un fuoco e cuociamo gli hot dog.",
+      "p": true
+    },
+    {
+      "en": "Then we look at the stars.",
+      "it": "Poi guardiamo le stelle."
+    },
+    {
+      "en": "On Sunday, we drive home, tired and happy.",
+      "it": "La domenica torniamo a casa in macchina, stanchi e felici."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "every summer",
+      "it": "ogni estate"
+    },
+    {
+      "en": "rents a cabin",
+      "it": "affitta una baita"
+    },
+    {
+      "en": "by a lake",
+      "it": "vicino a un lago"
+    },
+    {
+      "en": "we drive there",
+      "it": "ci andiamo in macchina"
+    },
+    {
+      "en": "on Friday afternoon",
+      "it": "il venerdì pomeriggio"
+    },
+    {
+      "en": "takes four hours",
+      "it": "dura quattro ore"
+    },
+    {
+      "en": "my little brother",
+      "it": "il mio fratellino"
+    },
+    {
+      "en": "are we there yet",
+      "it": "siamo arrivati"
+    },
+    {
+      "en": "very comfortable",
+      "it": "molto comoda"
+    },
+    {
+      "en": "no TV and no internet",
+      "it": "niente televisione e niente internet"
+    },
+    {
+      "en": "in the morning",
+      "it": "la mattina"
+    },
+    {
+      "en": "go fishing",
+      "it": "andiamo a pescare"
+    },
+    {
+      "en": "in the afternoon",
+      "it": "il pomeriggio"
+    },
+    {
+      "en": "take a boat",
+      "it": "prendiamo una barca"
+    },
+    {
+      "en": "a small island",
+      "it": "un'isoletta"
+    },
+    {
+      "en": "in the evening",
+      "it": "la sera"
+    },
+    {
+      "en": "make a fire",
+      "it": "accendiamo un fuoco"
+    },
+    {
+      "en": "cook hot dogs",
+      "it": "cuociamo gli hot dog"
+    },
+    {
+      "en": "look at the stars",
+      "it": "guardiamo le stelle"
+    },
+    {
+      "en": "on Sunday",
+      "it": "la domenica"
+    },
+    {
+      "en": "drive home",
+      "it": "torniamo a casa in macchina"
+    },
+    {
+      "en": "tired and happy",
+      "it": "stanchi e felici"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "rents",
+      "it": "affitta"
+    },
+    {
+      "en": "cabin",
+      "it": "baita"
+    },
+    {
+      "en": "lake",
+      "it": "lago"
+    },
+    {
+      "en": "Michigan",
+      "it": "Michigan (stato americano)"
+    },
+    {
+      "en": "drive",
+      "it": "andare in macchina"
+    },
+    {
+      "en": "Friday",
+      "it": "venerdì"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    },
+    {
+      "en": "takes",
+      "it": "dura"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "little",
+      "it": "piccolo"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "asks",
+      "it": "chiede"
+    },
+    {
+      "en": "yet",
+      "it": "ancora (are we there yet: siamo arrivati)"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "comfortable",
+      "it": "comodo"
+    },
+    {
+      "en": "TV",
+      "it": "televisione"
+    },
+    {
+      "en": "internet",
+      "it": "internet"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "swim",
+      "it": "nuotiamo"
+    },
+    {
+      "en": "fishing",
+      "it": "pescare"
+    },
+    {
+      "en": "Dad",
+      "it": "papà"
+    },
+    {
+      "en": "boat",
+      "it": "barca"
+    },
+    {
+      "en": "island",
+      "it": "isola"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "fire",
+      "it": "fuoco"
+    },
+    {
+      "en": "cook",
+      "it": "cuociamo"
+    },
+    {
+      "en": "hot",
+      "it": "caldo (hot dog: panino con würstel)"
+    },
+    {
+      "en": "dogs",
+      "it": "cani (hot dogs: panini con würstel)"
+    },
+    {
+      "en": "stars",
+      "it": "stelle"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "home",
+      "it": "a casa"
+    },
+    {
+      "en": "tired",
+      "it": "stanco"
+    },
+    {
+      "en": "happy",
+      "it": "felice"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    },
+    {
+      "en": "look",
+      "it": "guardare, sembrare"
+    }
+  ]
+}

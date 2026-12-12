@@ -1,0 +1,422 @@
+{
+  "id": "en.reading.travel-first-flight",
+  "level": "A1",
+  "topic": "travel",
+  "title": "My First Flight",
+  "titleIt": "Il mio primo volo",
+  "sentences": [
+    {
+      "en": "Last month, I took my first flight.",
+      "it": "Il mese scorso ho preso il mio primo aereo."
+    },
+    {
+      "en": "I flew from Chicago to Miami to visit my aunt.",
+      "it": "Sono andata in aereo da Chicago a Miami per trovare mia zia."
+    },
+    {
+      "en": "I was very nervous.",
+      "it": "Ero molto nervosa."
+    },
+    {
+      "en": "At the airport, I checked in my suitcase and went through security.",
+      "it": "In aeroporto ho registrato la valigia e sono passata ai controlli di sicurezza.",
+      "p": true
+    },
+    {
+      "en": "Then I waited at the gate for an hour.",
+      "it": "Poi ho aspettato al gate per un'ora."
+    },
+    {
+      "en": "My seat was next to the window.",
+      "it": "Il mio posto era accanto al finestrino."
+    },
+    {
+      "en": "When the plane took off, I closed my eyes.",
+      "it": "Quando l'aereo è decollato, ho chiuso gli occhi.",
+      "p": true
+    },
+    {
+      "en": "But after a few minutes, I opened them and looked out the window.",
+      "it": "Ma dopo qualche minuto li ho aperti e ho guardato fuori dal finestrino."
+    },
+    {
+      "en": "The clouds were beautiful, and the houses looked like toys!",
+      "it": "Le nuvole erano bellissime e le case sembravano giocattoli!"
+    },
+    {
+      "en": "The flight attendant gave me a drink and some cookies.",
+      "it": "L'assistente di volo mi ha dato una bibita e dei biscotti."
+    },
+    {
+      "en": "Three hours later, we landed in Miami.",
+      "it": "Tre ore dopo siamo atterrati a Miami.",
+      "p": true
+    },
+    {
+      "en": "Now I love flying!",
+      "it": "Adesso adoro volare!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "last month",
+      "it": "il mese scorso"
+    },
+    {
+      "en": "took my first flight",
+      "it": "ho preso il mio primo aereo"
+    },
+    {
+      "en": "flew from Chicago to Miami",
+      "it": "sono andata in aereo da Chicago a Miami"
+    },
+    {
+      "en": "to visit my aunt",
+      "it": "per trovare mia zia"
+    },
+    {
+      "en": "very nervous",
+      "it": "molto nervosa"
+    },
+    {
+      "en": "checked in my suitcase",
+      "it": "ho registrato la valigia"
+    },
+    {
+      "en": "went through security",
+      "it": "sono passata ai controlli di sicurezza"
+    },
+    {
+      "en": "at the gate",
+      "it": "al gate (uscita d'imbarco)"
+    },
+    {
+      "en": "for an hour",
+      "it": "per un'ora"
+    },
+    {
+      "en": "next to the window",
+      "it": "accanto al finestrino"
+    },
+    {
+      "en": "the plane took off",
+      "it": "l'aereo è decollato"
+    },
+    {
+      "en": "closed my eyes",
+      "it": "ho chiuso gli occhi"
+    },
+    {
+      "en": "after a few minutes",
+      "it": "dopo qualche minuto"
+    },
+    {
+      "en": "looked out the window",
+      "it": "ho guardato fuori dal finestrino"
+    },
+    {
+      "en": "looked like toys",
+      "it": "sembravano giocattoli"
+    },
+    {
+      "en": "flight attendant",
+      "it": "assistente di volo"
+    },
+    {
+      "en": "some cookies",
+      "it": "dei biscotti"
+    },
+    {
+      "en": "three hours later",
+      "it": "tre ore dopo"
+    },
+    {
+      "en": "we landed",
+      "it": "siamo atterrati"
+    },
+    {
+      "en": "I love flying",
+      "it": "adoro volare"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "took",
+      "it": "presi"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "flight",
+      "it": "volo"
+    },
+    {
+      "en": "flew",
+      "it": "volai"
+    },
+    {
+      "en": "Chicago",
+      "it": "Chicago (città)"
+    },
+    {
+      "en": "Miami",
+      "it": "Miami (città)"
+    },
+    {
+      "en": "visit",
+      "it": "andare a trovare"
+    },
+    {
+      "en": "aunt",
+      "it": "zia"
+    },
+    {
+      "en": "nervous",
+      "it": "nervoso"
+    },
+    {
+      "en": "airport",
+      "it": "aeroporto"
+    },
+    {
+      "en": "checked",
+      "it": "registrato (checked in)"
+    },
+    {
+      "en": "suitcase",
+      "it": "valigia"
+    },
+    {
+      "en": "went",
+      "it": "passai, andai"
+    },
+    {
+      "en": "security",
+      "it": "sicurezza, controlli"
+    },
+    {
+      "en": "waited",
+      "it": "aspettai"
+    },
+    {
+      "en": "gate",
+      "it": "uscita d'imbarco"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "seat",
+      "it": "posto"
+    },
+    {
+      "en": "window",
+      "it": "finestrino"
+    },
+    {
+      "en": "plane",
+      "it": "aereo"
+    },
+    {
+      "en": "closed",
+      "it": "chiusi"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "opened",
+      "it": "aprii"
+    },
+    {
+      "en": "looked",
+      "it": "guardai, sembravano"
+    },
+    {
+      "en": "clouds",
+      "it": "nuvole"
+    },
+    {
+      "en": "beautiful",
+      "it": "bellissimo"
+    },
+    {
+      "en": "houses",
+      "it": "case"
+    },
+    {
+      "en": "toys",
+      "it": "giocattoli"
+    },
+    {
+      "en": "attendant",
+      "it": "assistente"
+    },
+    {
+      "en": "gave",
+      "it": "diede"
+    },
+    {
+      "en": "drink",
+      "it": "bibita"
+    },
+    {
+      "en": "cookies",
+      "it": "biscotti"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "landed",
+      "it": "atterrammo"
+    },
+    {
+      "en": "love",
+      "it": "adoro"
+    },
+    {
+      "en": "flying",
+      "it": "volare"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    }
+  ]
+}

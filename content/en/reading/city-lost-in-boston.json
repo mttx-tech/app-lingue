@@ -1,0 +1,618 @@
+{
+  "id": "en.reading.city-lost-in-boston",
+  "level": "A2",
+  "topic": "city",
+  "title": "Lost in Boston",
+  "titleIt": "Perso a Boston",
+  "sentences": [
+    {
+      "en": "Last fall, I went to Boston for a job interview.",
+      "it": "Lo scorso autunno sono andato a Boston per un colloquio di lavoro."
+    },
+    {
+      "en": "The interview was at ten o'clock in an office building near the harbor.",
+      "it": "Il colloquio era alle dieci in un palazzo di uffici vicino al porto."
+    },
+    {
+      "en": "I arrived by train at eight thirty, so I thought I had plenty of time.",
+      "it": "Sono arrivato in treno alle otto e mezza, quindi pensavo di avere un sacco di tempo."
+    },
+    {
+      "en": "Unfortunately, my phone battery died as soon as I left the station.",
+      "it": "Purtroppo il telefono si è scaricato appena sono uscito dalla stazione.",
+      "p": true
+    },
+    {
+      "en": "Without a map, I was completely lost.",
+      "it": "Senza mappa, ero completamente perso."
+    },
+    {
+      "en": "Boston isn't like New York, where the streets are straight and numbered.",
+      "it": "Boston non è come New York, dove le strade sono dritte e numerate."
+    },
+    {
+      "en": "The streets in the old part of the city are narrow, and they go in every direction.",
+      "it": "Le strade della parte vecchia della città sono strette e vanno in tutte le direzioni."
+    },
+    {
+      "en": "I asked a man for directions, but he was a tourist too.",
+      "it": "Ho chiesto indicazioni a un uomo, ma anche lui era un turista.",
+      "p": true
+    },
+    {
+      "en": "Then I asked a woman who was walking her dog.",
+      "it": "Poi l'ho chiesto a una donna che portava a spasso il cane."
+    },
+    {
+      "en": "She told me to follow the red line on the sidewalk.",
+      "it": "Mi ha detto di seguire la linea rossa sul marciapiede."
+    },
+    {
+      "en": "\"It's the Freedom Trail,\" she said. \"It goes right past the harbor.\"",
+      "it": "«È il Freedom Trail», ha detto. «Passa proprio vicino al porto.»"
+    },
+    {
+      "en": "I followed the red line past old churches and historic buildings.",
+      "it": "Ho seguito la linea rossa passando davanti a vecchie chiese ed edifici storici.",
+      "p": true
+    },
+    {
+      "en": "I arrived at the interview at nine fifty-five, hot and out of breath.",
+      "it": "Sono arrivato al colloquio alle dieci meno cinque, accaldato e senza fiato."
+    },
+    {
+      "en": "I got the job, and now I live in Boston.",
+      "it": "Ho ottenuto il lavoro e adesso vivo a Boston."
+    },
+    {
+      "en": "But I still always carry a phone charger!",
+      "it": "Ma porto ancora sempre con me un caricabatterie!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "last fall",
+      "it": "lo scorso autunno"
+    },
+    {
+      "en": "a job interview",
+      "it": "un colloquio di lavoro"
+    },
+    {
+      "en": "at ten o'clock",
+      "it": "alle dieci"
+    },
+    {
+      "en": "an office building",
+      "it": "un palazzo di uffici"
+    },
+    {
+      "en": "near the harbor",
+      "it": "vicino al porto"
+    },
+    {
+      "en": "by train",
+      "it": "in treno"
+    },
+    {
+      "en": "at eight thirty",
+      "it": "alle otto e mezza"
+    },
+    {
+      "en": "plenty of time",
+      "it": "un sacco di tempo"
+    },
+    {
+      "en": "my phone battery died",
+      "it": "il telefono si è scaricato"
+    },
+    {
+      "en": "as soon as",
+      "it": "appena"
+    },
+    {
+      "en": "without a map",
+      "it": "senza mappa"
+    },
+    {
+      "en": "completely lost",
+      "it": "completamente perso"
+    },
+    {
+      "en": "straight and numbered",
+      "it": "dritte e numerate"
+    },
+    {
+      "en": "the old part of the city",
+      "it": "la parte vecchia della città"
+    },
+    {
+      "en": "in every direction",
+      "it": "in tutte le direzioni"
+    },
+    {
+      "en": "asked a man for directions",
+      "it": "ho chiesto indicazioni a un uomo"
+    },
+    {
+      "en": "he was a tourist too",
+      "it": "anche lui era un turista"
+    },
+    {
+      "en": "walking her dog",
+      "it": "portava a spasso il cane"
+    },
+    {
+      "en": "follow the red line",
+      "it": "seguire la linea rossa"
+    },
+    {
+      "en": "on the sidewalk",
+      "it": "sul marciapiede"
+    },
+    {
+      "en": "Freedom Trail",
+      "it": "Freedom Trail (percorso storico di Boston)"
+    },
+    {
+      "en": "goes right past",
+      "it": "passa proprio vicino a"
+    },
+    {
+      "en": "past old churches",
+      "it": "davanti a vecchie chiese"
+    },
+    {
+      "en": "historic buildings",
+      "it": "edifici storici"
+    },
+    {
+      "en": "at nine fifty-five",
+      "it": "alle dieci meno cinque"
+    },
+    {
+      "en": "hot and out of breath",
+      "it": "accaldato e senza fiato"
+    },
+    {
+      "en": "I got the job",
+      "it": "ho ottenuto il lavoro"
+    },
+    {
+      "en": "phone charger",
+      "it": "caricabatterie"
+    },
+    {
+      "en": "lost",
+      "it": "perso"
+    },
+    {
+      "en": "Boston",
+      "it": "Boston (città)"
+    },
+    {
+      "en": "fall",
+      "it": "autunno"
+    },
+    {
+      "en": "went",
+      "it": "andai"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "interview",
+      "it": "colloquio"
+    },
+    {
+      "en": "o'clock",
+      "it": "in punto (ora)"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "building",
+      "it": "palazzo, edificio"
+    },
+    {
+      "en": "harbor",
+      "it": "porto"
+    },
+    {
+      "en": "arrived",
+      "it": "arrivai"
+    },
+    {
+      "en": "train",
+      "it": "treno"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "thought",
+      "it": "pensavo"
+    },
+    {
+      "en": "plenty",
+      "it": "abbondanza"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "unfortunately",
+      "it": "purtroppo"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "battery",
+      "it": "batteria"
+    },
+    {
+      "en": "died",
+      "it": "si scaricò"
+    },
+    {
+      "en": "soon",
+      "it": "presto (as soon as: appena)"
+    },
+    {
+      "en": "left",
+      "it": "uscii"
+    },
+    {
+      "en": "station",
+      "it": "stazione"
+    },
+    {
+      "en": "map",
+      "it": "mappa"
+    },
+    {
+      "en": "completely",
+      "it": "completamente"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "straight",
+      "it": "dritto"
+    },
+    {
+      "en": "numbered",
+      "it": "numerato"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "narrow",
+      "it": "stretto"
+    },
+    {
+      "en": "direction",
+      "it": "direzione"
+    },
+    {
+      "en": "asked",
+      "it": "chiesi"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "directions",
+      "it": "indicazioni"
+    },
+    {
+      "en": "tourist",
+      "it": "turista"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "walking",
+      "it": "portare a spasso"
+    },
+    {
+      "en": "dog",
+      "it": "cane"
+    },
+    {
+      "en": "told",
+      "it": "disse"
+    },
+    {
+      "en": "follow",
+      "it": "seguire"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "line",
+      "it": "linea"
+    },
+    {
+      "en": "sidewalk",
+      "it": "marciapiede"
+    },
+    {
+      "en": "Freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "Trail",
+      "it": "sentiero, percorso"
+    },
+    {
+      "en": "said",
+      "it": "disse"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    },
+    {
+      "en": "right",
+      "it": "proprio"
+    },
+    {
+      "en": "past",
+      "it": "davanti a, oltre"
+    },
+    {
+      "en": "followed",
+      "it": "seguii"
+    },
+    {
+      "en": "churches",
+      "it": "chiese"
+    },
+    {
+      "en": "historic",
+      "it": "storico"
+    },
+    {
+      "en": "buildings",
+      "it": "edifici"
+    },
+    {
+      "en": "fifty-five",
+      "it": "cinquantacinque"
+    },
+    {
+      "en": "hot",
+      "it": "accaldato"
+    },
+    {
+      "en": "breath",
+      "it": "fiato"
+    },
+    {
+      "en": "got",
+      "it": "ottenni"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "carry",
+      "it": "porto con me"
+    },
+    {
+      "en": "charger",
+      "it": "caricabatterie"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "nine",
+      "it": "nove"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    }
+  ]
+}

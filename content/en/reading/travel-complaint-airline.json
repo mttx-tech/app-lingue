@@ -1,0 +1,1134 @@
+{
+  "id": "en.reading.travel-complaint-airline",
+  "level": "B2",
+  "topic": "travel",
+  "title": "Complaining to the Airline",
+  "titleIt": "Reclamo alla compagnia aerea",
+  "speakers": {
+    "A": "Customer Service",
+    "B": "Mr. Harris"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Thank you for calling Skyline Airlines. My name is Tanya. How can I help you today?",
+      "it": "Grazie per aver chiamato Skyline Airlines. Mi chiamo Tanya. Come posso aiutarla oggi?",
+      "speaker": "A"
+    },
+    {
+      "en": "Hi, Tanya. I'm calling to make a complaint about a flight I took last week.",
+      "it": "Salve, Tanya. Chiamo per fare un reclamo su un volo che ho preso la settimana scorsa.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm sorry to hear that. Could you give me your booking reference?",
+      "it": "Mi dispiace. Può darmi il codice di prenotazione?",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure. It's K-7-X-P-2-M.",
+      "it": "Certo. È K-7-X-P-2-M.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you, Mr. Harris. I see you were on flight 482 from Dallas to Seattle on the fourteenth.",
+      "it": "Grazie, signor Harris. Vedo che era sul volo 482 da Dallas a Seattle il quattordici.",
+      "speaker": "A"
+    },
+    {
+      "en": "What seems to be the problem?",
+      "it": "Qual è il problema?",
+      "speaker": "A"
+    },
+    {
+      "en": "Well, where do I begin? The flight was scheduled to leave at two in the afternoon.",
+      "it": "Beh, da dove comincio? Il volo doveva partire alle due del pomeriggio.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "We boarded on time, but then we sat on the plane for three hours without moving.",
+      "it": "Ci siamo imbarcati in orario, ma poi siamo rimasti seduti sull'aereo per tre ore senza muoverci.",
+      "speaker": "B"
+    },
+    {
+      "en": "The air conditioning wasn't working properly, and nobody gave us any information.",
+      "it": "L'aria condizionata non funzionava bene e nessuno ci ha dato informazioni.",
+      "speaker": "B"
+    },
+    {
+      "en": "That sounds very unpleasant. Was the reason for the delay ever explained?",
+      "it": "Sembra molto spiacevole. Le hanno mai spiegato il motivo del ritardo?",
+      "speaker": "A"
+    },
+    {
+      "en": "Eventually, the captain announced that there was a technical problem.",
+      "it": "Alla fine il comandante ha annunciato che c'era un problema tecnico.",
+      "speaker": "B"
+    },
+    {
+      "en": "By the time we landed in Seattle, I had missed my connecting flight to Anchorage.",
+      "it": "Quando siamo atterrati a Seattle, avevo perso la coincidenza per Anchorage.",
+      "speaker": "B"
+    },
+    {
+      "en": "I had to spend the night in a hotel at my own expense, and I missed the first day of a conference.",
+      "it": "Ho dovuto passare la notte in un albergo a mie spese e ho perso il primo giorno di una conferenza.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "I completely understand your frustration, and I apologize on behalf of the airline.",
+      "it": "Capisco perfettamente la sua frustrazione e mi scuso a nome della compagnia.",
+      "speaker": "A"
+    },
+    {
+      "en": "Since the delay was caused by a mechanical issue, you're entitled to compensation.",
+      "it": "Visto che il ritardo è stato causato da un guasto meccanico, ha diritto a un risarcimento.",
+      "speaker": "A"
+    },
+    {
+      "en": "What exactly does that mean?",
+      "it": "Che cosa significa esattamente?",
+      "speaker": "B"
+    },
+    {
+      "en": "We'll reimburse your hotel costs if you send us the receipt.",
+      "it": "Le rimborseremo le spese d'albergo se ci manda la ricevuta.",
+      "speaker": "A"
+    },
+    {
+      "en": "In addition, I can offer you a travel voucher worth three hundred dollars.",
+      "it": "Inoltre posso offrirle un buono viaggio del valore di trecento dollari.",
+      "speaker": "A"
+    },
+    {
+      "en": "To be honest, I'd prefer a refund rather than a voucher.",
+      "it": "A dire il vero, preferirei un rimborso piuttosto che un buono.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "After this experience, I'm not sure I'll be flying with you again.",
+      "it": "Dopo questa esperienza non sono sicuro che volerò di nuovo con voi.",
+      "speaker": "B"
+    },
+    {
+      "en": "I understand. Let me speak to my supervisor. Could you hold for a moment, please?",
+      "it": "Capisco. Mi lasci parlare con il mio responsabile. Può attendere un momento, per favore?",
+      "speaker": "A"
+    },
+    {
+      "en": "Of course.",
+      "it": "Certo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you for waiting, Mr. Harris. My supervisor has approved a cash refund of two hundred and fifty dollars, plus the hotel reimbursement.",
+      "it": "Grazie dell'attesa, signor Harris. Il mio responsabile ha approvato un rimborso in denaro di duecentocinquanta dollari, più il rimborso dell'albergo.",
+      "speaker": "A"
+    },
+    {
+      "en": "That seems fair. How long will it take?",
+      "it": "Mi sembra giusto. Quanto tempo ci vorrà?",
+      "speaker": "B"
+    },
+    {
+      "en": "The money should appear in your account within seven to ten business days.",
+      "it": "I soldi dovrebbero arrivare sul suo conto entro sette-dieci giorni lavorativi.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'll also send you a confirmation email with a case number.",
+      "it": "Le manderò anche un'e-mail di conferma con un numero di pratica.",
+      "speaker": "A"
+    },
+    {
+      "en": "Thank you, Tanya. You've been very helpful.",
+      "it": "Grazie, Tanya. È stata molto disponibile.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "thank you for calling",
+      "it": "grazie per aver chiamato"
+    },
+    {
+      "en": "Skyline Airlines",
+      "it": "Skyline Airlines (nome della compagnia)"
+    },
+    {
+      "en": "my name is",
+      "it": "mi chiamo"
+    },
+    {
+      "en": "how can I help you today",
+      "it": "come posso aiutarla oggi"
+    },
+    {
+      "en": "make a complaint about",
+      "it": "fare un reclamo su"
+    },
+    {
+      "en": "a flight I took last week",
+      "it": "un volo che ho preso la settimana scorsa"
+    },
+    {
+      "en": "I'm sorry to hear that",
+      "it": "mi dispiace"
+    },
+    {
+      "en": "booking reference",
+      "it": "codice di prenotazione"
+    },
+    {
+      "en": "K-7-X-P-2-M",
+      "it": "K-7-X-P-2-M (codice)"
+    },
+    {
+      "en": "flight 482",
+      "it": "il volo 482"
+    },
+    {
+      "en": "on the fourteenth",
+      "it": "il quattordici"
+    },
+    {
+      "en": "what seems to be the problem",
+      "it": "qual è il problema"
+    },
+    {
+      "en": "where do I begin",
+      "it": "da dove comincio"
+    },
+    {
+      "en": "was scheduled to leave",
+      "it": "doveva partire"
+    },
+    {
+      "en": "at two in the afternoon",
+      "it": "alle due del pomeriggio"
+    },
+    {
+      "en": "we boarded on time",
+      "it": "ci siamo imbarcati in orario"
+    },
+    {
+      "en": "without moving",
+      "it": "senza muoverci"
+    },
+    {
+      "en": "air conditioning",
+      "it": "aria condizionata"
+    },
+    {
+      "en": "wasn't working properly",
+      "it": "non funzionava bene"
+    },
+    {
+      "en": "nobody gave us any information",
+      "it": "nessuno ci ha dato informazioni"
+    },
+    {
+      "en": "that sounds very unpleasant",
+      "it": "sembra molto spiacevole"
+    },
+    {
+      "en": "the reason for the delay",
+      "it": "il motivo del ritardo"
+    },
+    {
+      "en": "ever explained",
+      "it": "mai spiegato"
+    },
+    {
+      "en": "a technical problem",
+      "it": "un problema tecnico"
+    },
+    {
+      "en": "by the time we landed",
+      "it": "quando siamo atterrati"
+    },
+    {
+      "en": "my connecting flight",
+      "it": "la coincidenza"
+    },
+    {
+      "en": "spend the night",
+      "it": "passare la notte"
+    },
+    {
+      "en": "at my own expense",
+      "it": "a mie spese"
+    },
+    {
+      "en": "the first day of a conference",
+      "it": "il primo giorno di una conferenza"
+    },
+    {
+      "en": "I completely understand your frustration",
+      "it": "capisco perfettamente la sua frustrazione"
+    },
+    {
+      "en": "on behalf of",
+      "it": "a nome di"
+    },
+    {
+      "en": "was caused by a mechanical issue",
+      "it": "è stato causato da un guasto meccanico"
+    },
+    {
+      "en": "you're entitled to compensation",
+      "it": "ha diritto a un risarcimento"
+    },
+    {
+      "en": "what exactly does that mean",
+      "it": "che cosa significa esattamente"
+    },
+    {
+      "en": "we'll reimburse your hotel costs",
+      "it": "le rimborseremo le spese d'albergo"
+    },
+    {
+      "en": "in addition",
+      "it": "inoltre"
+    },
+    {
+      "en": "a travel voucher",
+      "it": "un buono viaggio"
+    },
+    {
+      "en": "worth three hundred dollars",
+      "it": "del valore di trecento dollari"
+    },
+    {
+      "en": "to be honest",
+      "it": "a dire il vero"
+    },
+    {
+      "en": "I'd prefer a refund rather than a voucher",
+      "it": "preferirei un rimborso piuttosto che un buono"
+    },
+    {
+      "en": "I'm not sure",
+      "it": "non sono sicuro"
+    },
+    {
+      "en": "let me speak to my supervisor",
+      "it": "mi lasci parlare con il mio responsabile"
+    },
+    {
+      "en": "could you hold for a moment",
+      "it": "può attendere un momento"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "thank you for waiting",
+      "it": "grazie dell'attesa"
+    },
+    {
+      "en": "a cash refund",
+      "it": "un rimborso in denaro"
+    },
+    {
+      "en": "two hundred and fifty dollars",
+      "it": "duecentocinquanta dollari"
+    },
+    {
+      "en": "that seems fair",
+      "it": "mi sembra giusto"
+    },
+    {
+      "en": "how long will it take",
+      "it": "quanto tempo ci vorrà"
+    },
+    {
+      "en": "appear in your account",
+      "it": "arrivare sul suo conto"
+    },
+    {
+      "en": "within seven to ten business days",
+      "it": "entro sette-dieci giorni lavorativi"
+    },
+    {
+      "en": "a confirmation email",
+      "it": "un'e-mail di conferma"
+    },
+    {
+      "en": "a case number",
+      "it": "un numero di pratica"
+    },
+    {
+      "en": "you've been very helpful",
+      "it": "è stata molto disponibile"
+    },
+    {
+      "en": "airline",
+      "it": "compagnia aerea"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Harris",
+      "it": "Harris (cognome)"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "calling",
+      "it": "chiamare"
+    },
+    {
+      "en": "Skyline",
+      "it": "orizzonte"
+    },
+    {
+      "en": "Airlines",
+      "it": "linee aeree"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Tanya",
+      "it": "Tanya (nome)"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "complaint",
+      "it": "reclamo"
+    },
+    {
+      "en": "flight",
+      "it": "volo"
+    },
+    {
+      "en": "took",
+      "it": "presi"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "hear",
+      "it": "sentire"
+    },
+    {
+      "en": "booking",
+      "it": "prenotazione"
+    },
+    {
+      "en": "reference",
+      "it": "codice, riferimento"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "482",
+      "it": "482"
+    },
+    {
+      "en": "Dallas",
+      "it": "Dallas"
+    },
+    {
+      "en": "Seattle",
+      "it": "Seattle"
+    },
+    {
+      "en": "fourteenth",
+      "it": "quattordicesimo, il quattordici"
+    },
+    {
+      "en": "seems",
+      "it": "sembra"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "begin",
+      "it": "cominciare"
+    },
+    {
+      "en": "scheduled",
+      "it": "previsto"
+    },
+    {
+      "en": "leave",
+      "it": "partire"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "boarded",
+      "it": "ci imbarcammo"
+    },
+    {
+      "en": "time",
+      "it": "orario"
+    },
+    {
+      "en": "sat",
+      "it": "restammo seduti"
+    },
+    {
+      "en": "plane",
+      "it": "aereo"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "moving",
+      "it": "muoversi"
+    },
+    {
+      "en": "air",
+      "it": "aria"
+    },
+    {
+      "en": "conditioning",
+      "it": "condizionamento"
+    },
+    {
+      "en": "working",
+      "it": "funzionare"
+    },
+    {
+      "en": "properly",
+      "it": "bene"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "gave",
+      "it": "diede"
+    },
+    {
+      "en": "information",
+      "it": "informazioni"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "unpleasant",
+      "it": "spiacevole"
+    },
+    {
+      "en": "reason",
+      "it": "motivo"
+    },
+    {
+      "en": "delay",
+      "it": "ritardo"
+    },
+    {
+      "en": "explained",
+      "it": "spiegato"
+    },
+    {
+      "en": "eventually",
+      "it": "alla fine"
+    },
+    {
+      "en": "captain",
+      "it": "comandante"
+    },
+    {
+      "en": "announced",
+      "it": "annunciò"
+    },
+    {
+      "en": "technical",
+      "it": "tecnico"
+    },
+    {
+      "en": "landed",
+      "it": "atterrammo"
+    },
+    {
+      "en": "missed",
+      "it": "perso"
+    },
+    {
+      "en": "connecting",
+      "it": "in coincidenza"
+    },
+    {
+      "en": "Anchorage",
+      "it": "Anchorage (città dell'Alaska)"
+    },
+    {
+      "en": "spend",
+      "it": "passare"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "hotel",
+      "it": "albergo"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "expense",
+      "it": "spesa"
+    },
+    {
+      "en": "conference",
+      "it": "conferenza"
+    },
+    {
+      "en": "completely",
+      "it": "completamente"
+    },
+    {
+      "en": "understand",
+      "it": "capisco"
+    },
+    {
+      "en": "frustration",
+      "it": "frustrazione"
+    },
+    {
+      "en": "apologize",
+      "it": "mi scuso"
+    },
+    {
+      "en": "behalf",
+      "it": "nome (on behalf of: a nome di)"
+    },
+    {
+      "en": "caused",
+      "it": "causato"
+    },
+    {
+      "en": "mechanical",
+      "it": "meccanico"
+    },
+    {
+      "en": "issue",
+      "it": "problema, guasto"
+    },
+    {
+      "en": "entitled",
+      "it": "avente diritto"
+    },
+    {
+      "en": "compensation",
+      "it": "risarcimento"
+    },
+    {
+      "en": "exactly",
+      "it": "esattamente"
+    },
+    {
+      "en": "mean",
+      "it": "significa"
+    },
+    {
+      "en": "reimburse",
+      "it": "rimborsare"
+    },
+    {
+      "en": "costs",
+      "it": "costi, spese"
+    },
+    {
+      "en": "send",
+      "it": "mandare"
+    },
+    {
+      "en": "receipt",
+      "it": "ricevuta"
+    },
+    {
+      "en": "addition",
+      "it": "aggiunta (in addition: inoltre)"
+    },
+    {
+      "en": "offer",
+      "it": "offrire"
+    },
+    {
+      "en": "travel",
+      "it": "viaggio"
+    },
+    {
+      "en": "voucher",
+      "it": "buono"
+    },
+    {
+      "en": "worth",
+      "it": "del valore di"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "honest",
+      "it": "sincero"
+    },
+    {
+      "en": "prefer",
+      "it": "preferire"
+    },
+    {
+      "en": "refund",
+      "it": "rimborso"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "flying",
+      "it": "volare"
+    },
+    {
+      "en": "speak",
+      "it": "parlare"
+    },
+    {
+      "en": "supervisor",
+      "it": "responsabile"
+    },
+    {
+      "en": "hold",
+      "it": "attendere (in linea)"
+    },
+    {
+      "en": "moment",
+      "it": "momento"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "waiting",
+      "it": "attesa"
+    },
+    {
+      "en": "approved",
+      "it": "approvato"
+    },
+    {
+      "en": "cash",
+      "it": "contanti, denaro"
+    },
+    {
+      "en": "fifty",
+      "it": "cinquanta"
+    },
+    {
+      "en": "plus",
+      "it": "più"
+    },
+    {
+      "en": "reimbursement",
+      "it": "rimborso"
+    },
+    {
+      "en": "fair",
+      "it": "giusto"
+    },
+    {
+      "en": "long",
+      "it": "a lungo (how long: quanto tempo)"
+    },
+    {
+      "en": "take",
+      "it": "volerci"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "appear",
+      "it": "comparire"
+    },
+    {
+      "en": "account",
+      "it": "conto"
+    },
+    {
+      "en": "business",
+      "it": "lavorativo"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "confirmation",
+      "it": "conferma"
+    },
+    {
+      "en": "email",
+      "it": "e-mail"
+    },
+    {
+      "en": "case",
+      "it": "pratica"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "helpful",
+      "it": "disponibile, utile"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "wasn't",
+      "it": "non era"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "we'll",
+      "it": "noi + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "within",
+      "it": "entro, nel giro di"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    }
+  ]
+}

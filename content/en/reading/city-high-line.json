@@ -1,0 +1,946 @@
+{
+  "id": "en.reading.city-high-line",
+  "level": "B2",
+  "topic": "city",
+  "title": "From Railway to Park",
+  "titleIt": "Da ferrovia a parco",
+  "sentences": [
+    {
+      "en": "From the 1930s to 1980, freight trains carried meat, milk, and other goods along an elevated railway on the west side of Manhattan.",
+      "it": "Dagli anni Trenta al 1980 i treni merci trasportavano carne, latte e altre merci lungo una ferrovia sopraelevata sul lato ovest di Manhattan."
+    },
+    {
+      "en": "The tracks ran nine meters above the street, sometimes passing straight through the middle of buildings.",
+      "it": "I binari correvano nove metri sopra la strada, a volte attraversando addirittura il centro degli edifici."
+    },
+    {
+      "en": "When trucks replaced trains, the line was abandoned, and wild plants slowly took over.",
+      "it": "Quando i camion hanno sostituito i treni, la linea è stata abbandonata e piano piano le piante selvatiche hanno preso il sopravvento."
+    },
+    {
+      "en": "By the 1990s, most people considered the rusty structure an eyesore, and property owners in the area wanted it demolished.",
+      "it": "Negli anni Novanta la maggior parte della gente considerava quella struttura arrugginita un pugno nell'occhio e i proprietari degli immobili della zona volevano che fosse demolita.",
+      "p": true
+    },
+    {
+      "en": "But in 1999, two local residents, Joshua David and Robert Hammond, founded a group called Friends of the High Line.",
+      "it": "Ma nel 1999 due abitanti del quartiere, Joshua David e Robert Hammond, hanno fondato un'associazione chiamata Friends of the High Line."
+    },
+    {
+      "en": "They had visited the abandoned tracks and been amazed by the unexpected wilderness in the middle of the city.",
+      "it": "Avevano visitato i binari abbandonati ed erano rimasti stupiti da quella natura selvaggia inattesa in mezzo alla città."
+    },
+    {
+      "en": "Instead of tearing the structure down, they argued, why not turn it into a public park?",
+      "it": "Invece di abbatterla, sostenevano, perché non trasformarla in un parco pubblico?"
+    },
+    {
+      "en": "It took ten years of campaigning, fundraising, and negotiating with the city before the first section opened in 2009.",
+      "it": "Ci sono voluti dieci anni di campagne, raccolte fondi e trattative con il comune prima che il primo tratto aprisse nel 2009.",
+      "p": true
+    },
+    {
+      "en": "The designers kept many original features, including sections of the old tracks, and planted grasses and flowers inspired by the wild plants that had grown there.",
+      "it": "I progettisti hanno conservato molti elementi originali, tra cui tratti dei vecchi binari, e hanno piantato erbe e fiori ispirati alle piante selvatiche che vi erano cresciute."
+    },
+    {
+      "en": "The High Line was an immediate success.",
+      "it": "La High Line è stata un successo immediato.",
+      "p": true
+    },
+    {
+      "en": "Today, it attracts around eight million visitors a year, and cities around the world, from Chicago to Seoul, have copied the idea.",
+      "it": "Oggi attira circa otto milioni di visitatori all'anno e città di tutto il mondo, da Chicago a Seul, ne hanno copiato l'idea."
+    },
+    {
+      "en": "Its success has had a downside, though.",
+      "it": "Il suo successo, però, ha avuto un rovescio della medaglia."
+    },
+    {
+      "en": "Property values in the surrounding neighborhood rose dramatically, and many long-time residents and small businesses could no longer afford to stay.",
+      "it": "I prezzi degli immobili nel quartiere circostante sono saliti enormemente e molti residenti storici e piccole attività non hanno più potuto permettersi di restare."
+    },
+    {
+      "en": "Even one of the founders has admitted that they should have thought more about who the park was really for.",
+      "it": "Anche uno dei fondatori ha ammesso che avrebbero dovuto pensare di più a chi fosse davvero destinato il parco."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "from the 1930s to 1980",
+      "it": "dagli anni Trenta al 1980"
+    },
+    {
+      "en": "freight trains",
+      "it": "treni merci"
+    },
+    {
+      "en": "meat, milk, and other goods",
+      "it": "carne, latte e altre merci"
+    },
+    {
+      "en": "an elevated railway",
+      "it": "una ferrovia sopraelevata"
+    },
+    {
+      "en": "on the west side of Manhattan",
+      "it": "sul lato ovest di Manhattan"
+    },
+    {
+      "en": "nine meters above the street",
+      "it": "nove metri sopra la strada"
+    },
+    {
+      "en": "passing straight through",
+      "it": "attraversando addirittura"
+    },
+    {
+      "en": "the middle of buildings",
+      "it": "il centro degli edifici"
+    },
+    {
+      "en": "trucks replaced trains",
+      "it": "i camion hanno sostituito i treni"
+    },
+    {
+      "en": "was abandoned",
+      "it": "è stata abbandonata"
+    },
+    {
+      "en": "wild plants",
+      "it": "piante selvatiche"
+    },
+    {
+      "en": "slowly took over",
+      "it": "piano piano hanno preso il sopravvento"
+    },
+    {
+      "en": "by the 1990s",
+      "it": "negli anni Novanta"
+    },
+    {
+      "en": "the rusty structure",
+      "it": "la struttura arrugginita"
+    },
+    {
+      "en": "an eyesore",
+      "it": "un pugno nell'occhio"
+    },
+    {
+      "en": "property owners",
+      "it": "proprietari degli immobili"
+    },
+    {
+      "en": "in the area",
+      "it": "della zona"
+    },
+    {
+      "en": "wanted it demolished",
+      "it": "volevano che fosse demolita"
+    },
+    {
+      "en": "in 1999",
+      "it": "nel 1999"
+    },
+    {
+      "en": "local residents",
+      "it": "abitanti del quartiere"
+    },
+    {
+      "en": "Joshua David",
+      "it": "Joshua David (cofondatore)"
+    },
+    {
+      "en": "Robert Hammond",
+      "it": "Robert Hammond (cofondatore)"
+    },
+    {
+      "en": "founded a group",
+      "it": "hanno fondato un'associazione"
+    },
+    {
+      "en": "Friends of the High Line",
+      "it": "Friends of the High Line (Amici della High Line)"
+    },
+    {
+      "en": "been amazed by",
+      "it": "erano rimasti stupiti da"
+    },
+    {
+      "en": "the unexpected wilderness",
+      "it": "la natura selvaggia inattesa"
+    },
+    {
+      "en": "in the middle of the city",
+      "it": "in mezzo alla città"
+    },
+    {
+      "en": "instead of tearing the structure down",
+      "it": "invece di abbattere la struttura"
+    },
+    {
+      "en": "they argued",
+      "it": "sostenevano"
+    },
+    {
+      "en": "why not turn it into",
+      "it": "perché non trasformarla in"
+    },
+    {
+      "en": "a public park",
+      "it": "un parco pubblico"
+    },
+    {
+      "en": "it took ten years of campaigning",
+      "it": "ci sono voluti dieci anni di campagne"
+    },
+    {
+      "en": "fundraising",
+      "it": "raccolta fondi"
+    },
+    {
+      "en": "negotiating with the city",
+      "it": "trattative con il comune"
+    },
+    {
+      "en": "the first section opened",
+      "it": "il primo tratto ha aperto"
+    },
+    {
+      "en": "in 2009",
+      "it": "nel 2009"
+    },
+    {
+      "en": "kept many original features",
+      "it": "hanno conservato molti elementi originali"
+    },
+    {
+      "en": "sections of the old tracks",
+      "it": "tratti dei vecchi binari"
+    },
+    {
+      "en": "grasses and flowers",
+      "it": "erbe e fiori"
+    },
+    {
+      "en": "inspired by",
+      "it": "ispirati a"
+    },
+    {
+      "en": "had grown there",
+      "it": "vi erano cresciute"
+    },
+    {
+      "en": "the High Line",
+      "it": "la High Line (parco sopraelevato di New York)"
+    },
+    {
+      "en": "an immediate success",
+      "it": "un successo immediato"
+    },
+    {
+      "en": "eight million visitors a year",
+      "it": "otto milioni di visitatori all'anno"
+    },
+    {
+      "en": "cities around the world",
+      "it": "città di tutto il mondo"
+    },
+    {
+      "en": "have copied the idea",
+      "it": "ne hanno copiato l'idea"
+    },
+    {
+      "en": "has had a downside",
+      "it": "ha avuto un rovescio della medaglia"
+    },
+    {
+      "en": "property values",
+      "it": "prezzi degli immobili"
+    },
+    {
+      "en": "the surrounding neighborhood",
+      "it": "il quartiere circostante"
+    },
+    {
+      "en": "rose dramatically",
+      "it": "sono saliti enormemente"
+    },
+    {
+      "en": "long-time residents",
+      "it": "residenti storici"
+    },
+    {
+      "en": "small businesses",
+      "it": "piccole attività"
+    },
+    {
+      "en": "could no longer afford to stay",
+      "it": "non hanno più potuto permettersi di restare"
+    },
+    {
+      "en": "one of the founders",
+      "it": "uno dei fondatori"
+    },
+    {
+      "en": "has admitted that",
+      "it": "ha ammesso che"
+    },
+    {
+      "en": "should have thought more about",
+      "it": "avrebbero dovuto pensare di più a"
+    },
+    {
+      "en": "who the park was really for",
+      "it": "a chi fosse davvero destinato il parco"
+    },
+    {
+      "en": "railway",
+      "it": "ferrovia"
+    },
+    {
+      "en": "park",
+      "it": "parco"
+    },
+    {
+      "en": "1930s",
+      "it": "anni Trenta"
+    },
+    {
+      "en": "1980",
+      "it": "1980"
+    },
+    {
+      "en": "freight",
+      "it": "merci"
+    },
+    {
+      "en": "trains",
+      "it": "treni"
+    },
+    {
+      "en": "carried",
+      "it": "trasportavano"
+    },
+    {
+      "en": "meat",
+      "it": "carne"
+    },
+    {
+      "en": "milk",
+      "it": "latte"
+    },
+    {
+      "en": "goods",
+      "it": "merci"
+    },
+    {
+      "en": "elevated",
+      "it": "sopraelevato"
+    },
+    {
+      "en": "west",
+      "it": "ovest"
+    },
+    {
+      "en": "side",
+      "it": "lato"
+    },
+    {
+      "en": "Manhattan",
+      "it": "Manhattan (quartiere di New York)"
+    },
+    {
+      "en": "tracks",
+      "it": "binari"
+    },
+    {
+      "en": "ran",
+      "it": "correvano"
+    },
+    {
+      "en": "nine",
+      "it": "nove"
+    },
+    {
+      "en": "meters",
+      "it": "metri"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "passing",
+      "it": "passando"
+    },
+    {
+      "en": "straight",
+      "it": "direttamente"
+    },
+    {
+      "en": "middle",
+      "it": "centro, mezzo"
+    },
+    {
+      "en": "buildings",
+      "it": "edifici"
+    },
+    {
+      "en": "trucks",
+      "it": "camion"
+    },
+    {
+      "en": "replaced",
+      "it": "sostituirono"
+    },
+    {
+      "en": "line",
+      "it": "linea"
+    },
+    {
+      "en": "abandoned",
+      "it": "abbandonato"
+    },
+    {
+      "en": "wild",
+      "it": "selvatico"
+    },
+    {
+      "en": "plants",
+      "it": "piante"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "took",
+      "it": "presero (took over: presero il sopravvento)"
+    },
+    {
+      "en": "1990s",
+      "it": "anni Novanta"
+    },
+    {
+      "en": "considered",
+      "it": "consideravano"
+    },
+    {
+      "en": "rusty",
+      "it": "arrugginito"
+    },
+    {
+      "en": "structure",
+      "it": "struttura"
+    },
+    {
+      "en": "eyesore",
+      "it": "pugno nell'occhio"
+    },
+    {
+      "en": "property",
+      "it": "immobiliare"
+    },
+    {
+      "en": "owners",
+      "it": "proprietari"
+    },
+    {
+      "en": "area",
+      "it": "zona"
+    },
+    {
+      "en": "demolished",
+      "it": "demolito"
+    },
+    {
+      "en": "1999",
+      "it": "1999"
+    },
+    {
+      "en": "local",
+      "it": "del posto"
+    },
+    {
+      "en": "residents",
+      "it": "abitanti"
+    },
+    {
+      "en": "Joshua",
+      "it": "Joshua (nome)"
+    },
+    {
+      "en": "David",
+      "it": "David (cognome)"
+    },
+    {
+      "en": "Robert",
+      "it": "Robert (nome)"
+    },
+    {
+      "en": "Hammond",
+      "it": "Hammond (cognome)"
+    },
+    {
+      "en": "founded",
+      "it": "fondarono"
+    },
+    {
+      "en": "group",
+      "it": "gruppo, associazione"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "Friends",
+      "it": "amici"
+    },
+    {
+      "en": "High",
+      "it": "alto"
+    },
+    {
+      "en": "visited",
+      "it": "visitato"
+    },
+    {
+      "en": "amazed",
+      "it": "stupito"
+    },
+    {
+      "en": "unexpected",
+      "it": "inatteso"
+    },
+    {
+      "en": "wilderness",
+      "it": "natura selvaggia"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "tearing",
+      "it": "abbattere (tearing down)"
+    },
+    {
+      "en": "argued",
+      "it": "sostenevano"
+    },
+    {
+      "en": "turn",
+      "it": "trasformare"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "campaigning",
+      "it": "fare campagna"
+    },
+    {
+      "en": "negotiating",
+      "it": "trattare"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "section",
+      "it": "tratto"
+    },
+    {
+      "en": "opened",
+      "it": "aprì"
+    },
+    {
+      "en": "2009",
+      "it": "2009"
+    },
+    {
+      "en": "designers",
+      "it": "progettisti"
+    },
+    {
+      "en": "kept",
+      "it": "conservarono"
+    },
+    {
+      "en": "original",
+      "it": "originale"
+    },
+    {
+      "en": "features",
+      "it": "elementi"
+    },
+    {
+      "en": "including",
+      "it": "tra cui"
+    },
+    {
+      "en": "sections",
+      "it": "tratti"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "planted",
+      "it": "piantarono"
+    },
+    {
+      "en": "grasses",
+      "it": "erbe"
+    },
+    {
+      "en": "flowers",
+      "it": "fiori"
+    },
+    {
+      "en": "inspired",
+      "it": "ispirato"
+    },
+    {
+      "en": "grown",
+      "it": "cresciuto"
+    },
+    {
+      "en": "immediate",
+      "it": "immediato"
+    },
+    {
+      "en": "success",
+      "it": "successo"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "attracts",
+      "it": "attira"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "million",
+      "it": "milioni"
+    },
+    {
+      "en": "visitors",
+      "it": "visitatori"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "Chicago",
+      "it": "Chicago"
+    },
+    {
+      "en": "Seoul",
+      "it": "Seul"
+    },
+    {
+      "en": "copied",
+      "it": "copiato"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "downside",
+      "it": "svantaggio"
+    },
+    {
+      "en": "values",
+      "it": "valori, prezzi"
+    },
+    {
+      "en": "surrounding",
+      "it": "circostante"
+    },
+    {
+      "en": "neighborhood",
+      "it": "quartiere"
+    },
+    {
+      "en": "rose",
+      "it": "salirono"
+    },
+    {
+      "en": "dramatically",
+      "it": "enormemente"
+    },
+    {
+      "en": "long-time",
+      "it": "di lunga data"
+    },
+    {
+      "en": "businesses",
+      "it": "attività"
+    },
+    {
+      "en": "longer",
+      "it": "più (no longer: non più)"
+    },
+    {
+      "en": "afford",
+      "it": "permettersi"
+    },
+    {
+      "en": "stay",
+      "it": "restare"
+    },
+    {
+      "en": "founders",
+      "it": "fondatori"
+    },
+    {
+      "en": "admitted",
+      "it": "ammesso"
+    },
+    {
+      "en": "thought",
+      "it": "pensato"
+    },
+    {
+      "en": "really",
+      "it": "davvero"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "around",
+      "it": "intorno, circa"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "along",
+      "it": "lungo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva, volle"
+    }
+  ]
+}

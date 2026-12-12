@@ -1,0 +1,488 @@
+{
+  "id": "en.reading.city-post-office",
+  "level": "A1",
+  "topic": "city",
+  "title": "At the Post Office",
+  "titleIt": "All'ufficio postale",
+  "speakers": {
+    "A": "Customer",
+    "B": "Clerk"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Next, please!",
+      "it": "Il prossimo, prego!",
+      "speaker": "B"
+    },
+    {
+      "en": "Hi. I want to send this package to Italy.",
+      "it": "Salve. Voglio spedire questo pacco in Italia.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay. Please put it on the scale.",
+      "it": "Va bene. Lo metta sulla bilancia, per favore.",
+      "speaker": "B"
+    },
+    {
+      "en": "It's two kilos. What's in it?",
+      "it": "Sono due chili. Cosa c'è dentro?",
+      "speaker": "B"
+    },
+    {
+      "en": "Some books and a sweater for my sister.",
+      "it": "Dei libri e un maglione per mia sorella.",
+      "speaker": "A"
+    },
+    {
+      "en": "Do you want to send it by air or by sea?",
+      "it": "Vuole spedirlo per via aerea o via mare?",
+      "speaker": "B"
+    },
+    {
+      "en": "How long does it take by air?",
+      "it": "Quanto ci mette per via aerea?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "About one week.",
+      "it": "Circa una settimana.",
+      "speaker": "B"
+    },
+    {
+      "en": "And by sea?",
+      "it": "E via mare?",
+      "speaker": "A"
+    },
+    {
+      "en": "About two months.",
+      "it": "Circa due mesi.",
+      "speaker": "B"
+    },
+    {
+      "en": "Two months? That's too long. By air, please. How much is it?",
+      "it": "Due mesi? È troppo. Per via aerea, per favore. Quanto costa?",
+      "speaker": "A"
+    },
+    {
+      "en": "It's forty-five dollars.",
+      "it": "Sono quarantacinque dollari.",
+      "speaker": "B"
+    },
+    {
+      "en": "Wow, that's expensive.",
+      "it": "Wow, è caro.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Sorry, sending packages abroad is expensive.",
+      "it": "Mi dispiace, spedire pacchi all'estero costa.",
+      "speaker": "B"
+    },
+    {
+      "en": "Please write the address here and fill out this form.",
+      "it": "Scriva qui l'indirizzo e compili questo modulo, per favore.",
+      "speaker": "B"
+    },
+    {
+      "en": "Okay. Can I also buy five stamps for postcards?",
+      "it": "Va bene. Posso comprare anche cinque francobolli per cartoline?",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure. That's eight dollars more.",
+      "it": "Certo. Sono otto dollari in più.",
+      "speaker": "B"
+    },
+    {
+      "en": "Here you are. Thank you!",
+      "it": "Ecco a lei. Grazie!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "next, please",
+      "it": "il prossimo, prego"
+    },
+    {
+      "en": "send this package to Italy",
+      "it": "spedire questo pacco in Italia"
+    },
+    {
+      "en": "put it on the scale",
+      "it": "lo metta sulla bilancia"
+    },
+    {
+      "en": "two kilos",
+      "it": "due chili"
+    },
+    {
+      "en": "what's in it",
+      "it": "cosa c'è dentro"
+    },
+    {
+      "en": "some books and a sweater",
+      "it": "dei libri e un maglione"
+    },
+    {
+      "en": "by air or by sea",
+      "it": "per via aerea o via mare"
+    },
+    {
+      "en": "how long does it take",
+      "it": "quanto ci mette"
+    },
+    {
+      "en": "about one week",
+      "it": "circa una settimana"
+    },
+    {
+      "en": "about two months",
+      "it": "circa due mesi"
+    },
+    {
+      "en": "that's too long",
+      "it": "è troppo"
+    },
+    {
+      "en": "how much is it",
+      "it": "quanto costa"
+    },
+    {
+      "en": "forty-five dollars",
+      "it": "quarantacinque dollari"
+    },
+    {
+      "en": "that's expensive",
+      "it": "è caro"
+    },
+    {
+      "en": "sending packages abroad",
+      "it": "spedire pacchi all'estero"
+    },
+    {
+      "en": "write the address",
+      "it": "scriva l'indirizzo"
+    },
+    {
+      "en": "fill out this form",
+      "it": "compili questo modulo"
+    },
+    {
+      "en": "five stamps for postcards",
+      "it": "cinque francobolli per cartoline"
+    },
+    {
+      "en": "eight dollars more",
+      "it": "otto dollari in più"
+    },
+    {
+      "en": "here you are",
+      "it": "ecco a lei"
+    },
+    {
+      "en": "thank you",
+      "it": "grazie"
+    },
+    {
+      "en": "Customer",
+      "it": "cliente"
+    },
+    {
+      "en": "Clerk",
+      "it": "impiegato"
+    },
+    {
+      "en": "next",
+      "it": "prossimo"
+    },
+    {
+      "en": "want",
+      "it": "voglio"
+    },
+    {
+      "en": "send",
+      "it": "spedire"
+    },
+    {
+      "en": "package",
+      "it": "pacco"
+    },
+    {
+      "en": "Italy",
+      "it": "Italia"
+    },
+    {
+      "en": "put",
+      "it": "mettere"
+    },
+    {
+      "en": "scale",
+      "it": "bilancia"
+    },
+    {
+      "en": "kilos",
+      "it": "chili"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "sweater",
+      "it": "maglione"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "air",
+      "it": "aria (by air: per via aerea)"
+    },
+    {
+      "en": "sea",
+      "it": "mare"
+    },
+    {
+      "en": "long",
+      "it": "a lungo (how long: quanto tempo)"
+    },
+    {
+      "en": "take",
+      "it": "metterci"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "forty-five",
+      "it": "quarantacinque"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "wow",
+      "it": "wow"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "sorry",
+      "it": "mi dispiace"
+    },
+    {
+      "en": "sending",
+      "it": "spedire"
+    },
+    {
+      "en": "packages",
+      "it": "pacchi"
+    },
+    {
+      "en": "abroad",
+      "it": "all'estero"
+    },
+    {
+      "en": "write",
+      "it": "scrivere"
+    },
+    {
+      "en": "address",
+      "it": "indirizzo"
+    },
+    {
+      "en": "fill",
+      "it": "compilare (fill out)"
+    },
+    {
+      "en": "form",
+      "it": "modulo"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "stamps",
+      "it": "francobolli"
+    },
+    {
+      "en": "postcards",
+      "it": "cartoline"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    }
+  ]
+}

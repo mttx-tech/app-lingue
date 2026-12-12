@@ -1,0 +1,508 @@
+{
+  "id": "en.reading.travel-renting-a-car",
+  "level": "A1",
+  "topic": "travel",
+  "title": "Renting a Car",
+  "titleIt": "Noleggiare un'auto",
+  "speakers": {
+    "A": "Emily",
+    "B": "Agent"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hi there. How can I help you?",
+      "it": "Salve. Come posso aiutarla?",
+      "speaker": "B"
+    },
+    {
+      "en": "Hi. I'd like to rent a car for a week.",
+      "it": "Salve. Vorrei noleggiare un'auto per una settimana.",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure. Small, medium, or large?",
+      "it": "Certo. Piccola, media o grande?",
+      "speaker": "B"
+    },
+    {
+      "en": "Small, please. It's just me.",
+      "it": "Piccola, per favore. Sono da sola.",
+      "speaker": "A"
+    },
+    {
+      "en": "We have a small car for forty dollars a day.",
+      "it": "Abbiamo un'utilitaria a quaranta dollari al giorno.",
+      "speaker": "B"
+    },
+    {
+      "en": "Is it automatic? I can't drive a stick shift.",
+      "it": "È automatica? Non so guidare con il cambio manuale.",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, all our cars are automatic.",
+      "it": "Sì, tutte le nostre auto sono automatiche.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Can I see your driver's license and a credit card?",
+      "it": "Posso vedere la patente e una carta di credito?",
+      "speaker": "B"
+    },
+    {
+      "en": "Here you go.",
+      "it": "Ecco qui.",
+      "speaker": "A"
+    },
+    {
+      "en": "Do you want insurance?",
+      "it": "Vuole l'assicurazione?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, please.",
+      "it": "Sì, grazie.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay. Please bring the car back with a full tank.",
+      "it": "Va bene. Per favore riporti l'auto con il pieno.",
+      "speaker": "B"
+    },
+    {
+      "en": "Where is the gas station?",
+      "it": "Dov'è il distributore di benzina?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "There's one near the airport.",
+      "it": "Ce n'è uno vicino all'aeroporto.",
+      "speaker": "B"
+    },
+    {
+      "en": "Here are the keys. The car is in parking space B4.",
+      "it": "Ecco le chiavi. L'auto è nel posto auto B4.",
+      "speaker": "B"
+    },
+    {
+      "en": "What color is it?",
+      "it": "Di che colore è?",
+      "speaker": "A"
+    },
+    {
+      "en": "It's white. Drive safely!",
+      "it": "È bianca. Guidi con prudenza!",
+      "speaker": "B"
+    },
+    {
+      "en": "Thanks!",
+      "it": "Grazie!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "hi there",
+      "it": "salve"
+    },
+    {
+      "en": "how can I help you",
+      "it": "come posso aiutarla"
+    },
+    {
+      "en": "I'd like to rent a car",
+      "it": "vorrei noleggiare un'auto"
+    },
+    {
+      "en": "for a week",
+      "it": "per una settimana"
+    },
+    {
+      "en": "small, medium, or large",
+      "it": "piccola, media o grande"
+    },
+    {
+      "en": "it's just me",
+      "it": "sono da sola"
+    },
+    {
+      "en": "forty dollars a day",
+      "it": "quaranta dollari al giorno"
+    },
+    {
+      "en": "stick shift",
+      "it": "cambio manuale"
+    },
+    {
+      "en": "can I see",
+      "it": "posso vedere"
+    },
+    {
+      "en": "driver's license",
+      "it": "patente di guida"
+    },
+    {
+      "en": "credit card",
+      "it": "carta di credito"
+    },
+    {
+      "en": "here you go",
+      "it": "ecco qui"
+    },
+    {
+      "en": "do you want insurance",
+      "it": "vuole l'assicurazione"
+    },
+    {
+      "en": "bring the car back",
+      "it": "riporti l'auto"
+    },
+    {
+      "en": "with a full tank",
+      "it": "con il pieno"
+    },
+    {
+      "en": "gas station",
+      "it": "distributore di benzina"
+    },
+    {
+      "en": "near the airport",
+      "it": "vicino all'aeroporto"
+    },
+    {
+      "en": "here are the keys",
+      "it": "ecco le chiavi"
+    },
+    {
+      "en": "parking space",
+      "it": "posto auto"
+    },
+    {
+      "en": "what color is it",
+      "it": "di che colore è"
+    },
+    {
+      "en": "drive safely",
+      "it": "guidi con prudenza"
+    },
+    {
+      "en": "Emily",
+      "it": "Emily (nome)"
+    },
+    {
+      "en": "Agent",
+      "it": "addetto"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "rent",
+      "it": "noleggiare"
+    },
+    {
+      "en": "car",
+      "it": "auto, macchina"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "medium",
+      "it": "medio"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "automatic",
+      "it": "automatico"
+    },
+    {
+      "en": "drive",
+      "it": "guidare"
+    },
+    {
+      "en": "stick",
+      "it": "leva"
+    },
+    {
+      "en": "shift",
+      "it": "cambio"
+    },
+    {
+      "en": "cars",
+      "it": "auto"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "driver's",
+      "it": "del conducente"
+    },
+    {
+      "en": "license",
+      "it": "patente"
+    },
+    {
+      "en": "credit",
+      "it": "credito"
+    },
+    {
+      "en": "card",
+      "it": "carta"
+    },
+    {
+      "en": "go",
+      "it": "ecco (here you go)"
+    },
+    {
+      "en": "want",
+      "it": "vuole"
+    },
+    {
+      "en": "insurance",
+      "it": "assicurazione"
+    },
+    {
+      "en": "bring",
+      "it": "portare (bring back: riportare)"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "tank",
+      "it": "serbatoio"
+    },
+    {
+      "en": "gas",
+      "it": "benzina"
+    },
+    {
+      "en": "station",
+      "it": "stazione"
+    },
+    {
+      "en": "airport",
+      "it": "aeroporto"
+    },
+    {
+      "en": "keys",
+      "it": "chiavi"
+    },
+    {
+      "en": "parking",
+      "it": "parcheggio"
+    },
+    {
+      "en": "space",
+      "it": "posto, spazio"
+    },
+    {
+      "en": "B4",
+      "it": "B4"
+    },
+    {
+      "en": "color",
+      "it": "colore"
+    },
+    {
+      "en": "white",
+      "it": "bianco"
+    },
+    {
+      "en": "safely",
+      "it": "con prudenza"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    }
+  ]
+}

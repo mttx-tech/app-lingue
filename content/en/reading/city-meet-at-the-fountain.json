@@ -1,0 +1,515 @@
+{
+  "id": "en.reading.city-meet-at-the-fountain",
+  "level": "A1",
+  "topic": "city",
+  "title": "Meet Me at the Fountain",
+  "titleIt": "Ci vediamo alla fontana",
+  "speakers": {
+    "A": "Emma",
+    "B": "Leo"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hi, Emma! Do you want to go to the movies tonight?",
+      "it": "Ciao, Emma! Vuoi andare al cinema stasera?",
+      "speaker": "B"
+    },
+    {
+      "en": "Sure! Which movie theater?",
+      "it": "Certo! In quale cinema?",
+      "speaker": "A"
+    },
+    {
+      "en": "The new one downtown, on Main Street.",
+      "it": "Quello nuovo in centro, su Main Street.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oh, I don't know it. Where is it exactly?",
+      "it": "Ah, non lo conosco. Dov'è esattamente?",
+      "speaker": "A"
+    },
+    {
+      "en": "It's in the main square, next to the big fountain.",
+      "it": "È nella piazza principale, accanto alla grande fontana.",
+      "speaker": "B"
+    },
+    {
+      "en": "Is it near the library?",
+      "it": "È vicino alla biblioteca?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes. The library is on the other side of the square.",
+      "it": "Sì. La biblioteca è dall'altra parte della piazza.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Okay, I know where that is. What time does the movie start?",
+      "it": "Va bene, so dov'è. A che ora comincia il film?",
+      "speaker": "A"
+    },
+    {
+      "en": "At eight.",
+      "it": "Alle otto.",
+      "speaker": "B"
+    },
+    {
+      "en": "Let's meet at the fountain at a quarter to eight.",
+      "it": "Vediamoci alla fontana alle otto meno un quarto.",
+      "speaker": "A"
+    },
+    {
+      "en": "Perfect. How are you getting there?",
+      "it": "Perfetto. Come ci arrivi?",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm taking the subway. The station is very close.",
+      "it": "Prendo la metropolitana. La stazione è vicinissima.",
+      "speaker": "A"
+    },
+    {
+      "en": "Great. I'm going to walk.",
+      "it": "Ottimo. Io vado a piedi.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Do you want to eat something after the movie?",
+      "it": "Vuoi mangiare qualcosa dopo il film?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes! There's a good pizza place across from the theater.",
+      "it": "Sì! Di fronte al cinema c'è una buona pizzeria.",
+      "speaker": "B"
+    },
+    {
+      "en": "Perfect. See you tonight!",
+      "it": "Perfetto. Ci vediamo stasera!",
+      "speaker": "A"
+    },
+    {
+      "en": "See you at the fountain!",
+      "it": "Ci vediamo alla fontana!",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "do you want to go to the movies",
+      "it": "vuoi andare al cinema"
+    },
+    {
+      "en": "which movie theater",
+      "it": "in quale cinema"
+    },
+    {
+      "en": "movie theater",
+      "it": "cinema"
+    },
+    {
+      "en": "the new one downtown",
+      "it": "quello nuovo in centro"
+    },
+    {
+      "en": "Main Street",
+      "it": "Main Street (via principale)"
+    },
+    {
+      "en": "I don't know it",
+      "it": "non lo conosco"
+    },
+    {
+      "en": "where is it exactly",
+      "it": "dov'è esattamente"
+    },
+    {
+      "en": "the main square",
+      "it": "la piazza principale"
+    },
+    {
+      "en": "next to the big fountain",
+      "it": "accanto alla grande fontana"
+    },
+    {
+      "en": "near the library",
+      "it": "vicino alla biblioteca"
+    },
+    {
+      "en": "on the other side of the square",
+      "it": "dall'altra parte della piazza"
+    },
+    {
+      "en": "I know where that is",
+      "it": "so dov'è"
+    },
+    {
+      "en": "what time does the movie start",
+      "it": "a che ora comincia il film"
+    },
+    {
+      "en": "at eight",
+      "it": "alle otto"
+    },
+    {
+      "en": "let's meet",
+      "it": "vediamoci"
+    },
+    {
+      "en": "at a quarter to eight",
+      "it": "alle otto meno un quarto"
+    },
+    {
+      "en": "how are you getting there",
+      "it": "come ci arrivi"
+    },
+    {
+      "en": "I'm taking the subway",
+      "it": "prendo la metropolitana"
+    },
+    {
+      "en": "very close",
+      "it": "vicinissima"
+    },
+    {
+      "en": "I'm going to walk",
+      "it": "vado a piedi"
+    },
+    {
+      "en": "eat something",
+      "it": "mangiare qualcosa"
+    },
+    {
+      "en": "after the movie",
+      "it": "dopo il film"
+    },
+    {
+      "en": "a good pizza place",
+      "it": "una buona pizzeria"
+    },
+    {
+      "en": "across from the theater",
+      "it": "di fronte al cinema"
+    },
+    {
+      "en": "see you tonight",
+      "it": "ci vediamo stasera"
+    },
+    {
+      "en": "see you at the fountain",
+      "it": "ci vediamo alla fontana"
+    },
+    {
+      "en": "meet",
+      "it": "incontrarsi"
+    },
+    {
+      "en": "fountain",
+      "it": "fontana"
+    },
+    {
+      "en": "Emma",
+      "it": "Emma (nome)"
+    },
+    {
+      "en": "Leo",
+      "it": "Leo (nome)"
+    },
+    {
+      "en": "want",
+      "it": "vuoi"
+    },
+    {
+      "en": "movies",
+      "it": "cinema"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "movie",
+      "it": "film"
+    },
+    {
+      "en": "theater",
+      "it": "cinema, teatro"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "downtown",
+      "it": "in centro"
+    },
+    {
+      "en": "Main",
+      "it": "principale"
+    },
+    {
+      "en": "Street",
+      "it": "strada"
+    },
+    {
+      "en": "oh",
+      "it": "ah"
+    },
+    {
+      "en": "exactly",
+      "it": "esattamente"
+    },
+    {
+      "en": "square",
+      "it": "piazza"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "library",
+      "it": "biblioteca"
+    },
+    {
+      "en": "side",
+      "it": "parte, lato"
+    },
+    {
+      "en": "time",
+      "it": "ora"
+    },
+    {
+      "en": "start",
+      "it": "comincia"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "quarter",
+      "it": "quarto"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "getting",
+      "it": "arrivando"
+    },
+    {
+      "en": "taking",
+      "it": "prendendo"
+    },
+    {
+      "en": "subway",
+      "it": "metropolitana"
+    },
+    {
+      "en": "station",
+      "it": "stazione"
+    },
+    {
+      "en": "close",
+      "it": "vicino"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "walk",
+      "it": "andare a piedi"
+    },
+    {
+      "en": "eat",
+      "it": "mangiare"
+    },
+    {
+      "en": "pizza",
+      "it": "pizza"
+    },
+    {
+      "en": "place",
+      "it": "locale, posto"
+    },
+    {
+      "en": "across",
+      "it": "di fronte (across from)"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "id": "en.reading.travel-hotel-reception",
+  "level": "A1",
+  "topic": "travel",
+  "title": "At the Hotel",
+  "titleIt": "All'albergo",
+  "speakers": {
+    "A": "Receptionist",
+    "B": "Mr. Lee"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Good evening, welcome to the Ocean View Hotel.",
+      "it": "Buonasera, benvenuto all'Ocean View Hotel.",
+      "speaker": "A"
+    },
+    {
+      "en": "Good evening. I have a reservation. My name is David Lee.",
+      "it": "Buonasera. Ho una prenotazione. Mi chiamo David Lee.",
+      "speaker": "B"
+    },
+    {
+      "en": "Let me check... Yes, a single room for three nights.",
+      "it": "Controllo... Sì, una camera singola per tre notti.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's right.",
+      "it": "Esatto.",
+      "speaker": "B"
+    },
+    {
+      "en": "Can I see your ID, please?",
+      "it": "Posso vedere un documento, per favore?",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure, here's my driver's license.",
+      "it": "Certo, ecco la mia patente.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you. Your room is on the fifth floor, room 512.",
+      "it": "Grazie. La sua camera è al quinto piano, la 512.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Here's your key card.",
+      "it": "Ecco la sua tessera magnetica.",
+      "speaker": "A"
+    },
+    {
+      "en": "What time is breakfast?",
+      "it": "A che ora è la colazione?",
+      "speaker": "B"
+    },
+    {
+      "en": "From seven to ten, in the restaurant on the first floor.",
+      "it": "Dalle sette alle dieci, nel ristorante al pianterreno.",
+      "speaker": "A"
+    },
+    {
+      "en": "Is there Wi-Fi in the room?",
+      "it": "C'è il Wi-Fi in camera?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, it's free. The password is on the card.",
+      "it": "Sì, è gratuito. La password è sulla tessera.",
+      "speaker": "A"
+    },
+    {
+      "en": "Great. And where's the elevator?",
+      "it": "Ottimo. E dov'è l'ascensore?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "It's over there, on the right.",
+      "it": "È laggiù, a destra.",
+      "speaker": "A"
+    },
+    {
+      "en": "Do you need help with your bags?",
+      "it": "Le serve aiuto con i bagagli?",
+      "speaker": "A"
+    },
+    {
+      "en": "No, thanks. I only have one small bag.",
+      "it": "No, grazie. Ho solo una borsa piccola.",
+      "speaker": "B"
+    },
+    {
+      "en": "Enjoy your stay, Mr. Lee!",
+      "it": "Buon soggiorno, signor Lee!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "good evening",
+      "it": "buonasera"
+    },
+    {
+      "en": "welcome to",
+      "it": "benvenuto a"
+    },
+    {
+      "en": "Ocean View Hotel",
+      "it": "Ocean View Hotel (nome dell'albergo)"
+    },
+    {
+      "en": "I have a reservation",
+      "it": "ho una prenotazione"
+    },
+    {
+      "en": "my name is",
+      "it": "mi chiamo"
+    },
+    {
+      "en": "let me check",
+      "it": "controllo"
+    },
+    {
+      "en": "a single room",
+      "it": "una camera singola"
+    },
+    {
+      "en": "for three nights",
+      "it": "per tre notti"
+    },
+    {
+      "en": "that's right",
+      "it": "esatto"
+    },
+    {
+      "en": "can I see your ID",
+      "it": "posso vedere un documento"
+    },
+    {
+      "en": "driver's license",
+      "it": "patente di guida"
+    },
+    {
+      "en": "on the fifth floor",
+      "it": "al quinto piano"
+    },
+    {
+      "en": "room 512",
+      "it": "la camera 512"
+    },
+    {
+      "en": "key card",
+      "it": "tessera magnetica (chiave)"
+    },
+    {
+      "en": "what time is breakfast",
+      "it": "a che ora è la colazione"
+    },
+    {
+      "en": "from seven to ten",
+      "it": "dalle sette alle dieci"
+    },
+    {
+      "en": "on the first floor",
+      "it": "al pianterreno (negli Stati Uniti si conta da terra)"
+    },
+    {
+      "en": "it's free",
+      "it": "è gratuito"
+    },
+    {
+      "en": "over there",
+      "it": "laggiù"
+    },
+    {
+      "en": "on the right",
+      "it": "a destra"
+    },
+    {
+      "en": "do you need help with your bags",
+      "it": "le serve aiuto con i bagagli"
+    },
+    {
+      "en": "no, thanks",
+      "it": "no, grazie"
+    },
+    {
+      "en": "enjoy your stay",
+      "it": "buon soggiorno"
+    },
+    {
+      "en": "Receptionist",
+      "it": "receptionist, addetto alla reception"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Lee",
+      "it": "Lee (cognome)"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto"
+    },
+    {
+      "en": "Ocean",
+      "it": "oceano"
+    },
+    {
+      "en": "View",
+      "it": "vista"
+    },
+    {
+      "en": "Hotel",
+      "it": "albergo"
+    },
+    {
+      "en": "reservation",
+      "it": "prenotazione"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "David",
+      "it": "David (nome)"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "single",
+      "it": "singolo"
+    },
+    {
+      "en": "room",
+      "it": "camera"
+    },
+    {
+      "en": "nights",
+      "it": "notti"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "ID",
+      "it": "documento d'identità"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "driver's",
+      "it": "del conducente"
+    },
+    {
+      "en": "license",
+      "it": "patente"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "fifth",
+      "it": "quinto"
+    },
+    {
+      "en": "floor",
+      "it": "piano"
+    },
+    {
+      "en": "512",
+      "it": "512"
+    },
+    {
+      "en": "key",
+      "it": "chiave"
+    },
+    {
+      "en": "card",
+      "it": "tessera"
+    },
+    {
+      "en": "time",
+      "it": "ora"
+    },
+    {
+      "en": "breakfast",
+      "it": "colazione"
+    },
+    {
+      "en": "restaurant",
+      "it": "ristorante"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "Wi-Fi",
+      "it": "Wi-Fi"
+    },
+    {
+      "en": "free",
+      "it": "gratuito"
+    },
+    {
+      "en": "password",
+      "it": "password"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "elevator",
+      "it": "ascensore"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "help",
+      "it": "aiuto"
+    },
+    {
+      "en": "bags",
+      "it": "bagagli, borse"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "bag",
+      "it": "borsa"
+    },
+    {
+      "en": "enjoy",
+      "it": "godersi"
+    },
+    {
+      "en": "stay",
+      "it": "soggiorno"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "where's",
+      "it": "dov'è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    }
+  ]
+}

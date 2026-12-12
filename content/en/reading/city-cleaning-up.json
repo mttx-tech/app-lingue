@@ -1,0 +1,646 @@
+{
+  "id": "en.reading.city-cleaning-up",
+  "level": "A2",
+  "topic": "city",
+  "title": "Cleaning Up the Neighborhood",
+  "titleIt": "Ripulire il quartiere",
+  "sentences": [
+    {
+      "en": "Two years ago, our neighborhood park was in terrible condition.",
+      "it": "Due anni fa il parco del nostro quartiere era in pessime condizioni."
+    },
+    {
+      "en": "There was trash everywhere, the benches were broken, and nobody wanted to go there.",
+      "it": "C'era spazzatura dappertutto, le panchine erano rotte e nessuno voleva andarci."
+    },
+    {
+      "en": "The city said it didn't have enough money to fix it.",
+      "it": "Il comune diceva di non avere abbastanza soldi per sistemarlo."
+    },
+    {
+      "en": "So my neighbor, Mrs. Johnson, decided to do something.",
+      "it": "Così la mia vicina, la signora Johnson, ha deciso di fare qualcosa.",
+      "p": true
+    },
+    {
+      "en": "She put a sign on every door in our street: \"Park cleanup, Saturday, 9 a.m. Bring gloves!\"",
+      "it": "Ha messo un cartello su ogni porta della nostra strada: «Pulizia del parco, sabato alle 9. Portate i guanti!»"
+    },
+    {
+      "en": "On the first Saturday, only eight people came.",
+      "it": "Il primo sabato sono venute solo otto persone."
+    },
+    {
+      "en": "We filled thirty bags with trash in three hours.",
+      "it": "In tre ore abbiamo riempito trenta sacchi di spazzatura."
+    },
+    {
+      "en": "The next month, twenty people came, and a local store gave us paint for the benches.",
+      "it": "Il mese dopo sono venute venti persone e un negozio del quartiere ci ha dato la vernice per le panchine.",
+      "p": true
+    },
+    {
+      "en": "Some teenagers painted a big colorful picture on the wall of the old bathroom building.",
+      "it": "Alcuni ragazzi hanno dipinto un grande murale colorato sul muro del vecchio edificio dei bagni."
+    },
+    {
+      "en": "A retired gardener planted flowers and taught the kids how to take care of them.",
+      "it": "Un giardiniere in pensione ha piantato dei fiori e ha insegnato ai bambini come curarli."
+    },
+    {
+      "en": "Today, the park is clean and beautiful, and it's full of families on weekends.",
+      "it": "Oggi il parco è pulito e bello, e nel fine settimana è pieno di famiglie.",
+      "p": true
+    },
+    {
+      "en": "We still meet there on the first Saturday of every month.",
+      "it": "Ci troviamo ancora lì il primo sabato di ogni mese."
+    },
+    {
+      "en": "I've met more neighbors in two years than in the ten years before.",
+      "it": "In due anni ho conosciuto più vicini che nei dieci anni precedenti."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "two years ago",
+      "it": "due anni fa"
+    },
+    {
+      "en": "our neighborhood park",
+      "it": "il parco del nostro quartiere"
+    },
+    {
+      "en": "in terrible condition",
+      "it": "in pessime condizioni"
+    },
+    {
+      "en": "trash everywhere",
+      "it": "spazzatura dappertutto"
+    },
+    {
+      "en": "the benches were broken",
+      "it": "le panchine erano rotte"
+    },
+    {
+      "en": "nobody wanted to go there",
+      "it": "nessuno voleva andarci"
+    },
+    {
+      "en": "the city said",
+      "it": "il comune diceva"
+    },
+    {
+      "en": "enough money to fix it",
+      "it": "abbastanza soldi per sistemarlo"
+    },
+    {
+      "en": "Mrs. Johnson",
+      "it": "la signora Johnson"
+    },
+    {
+      "en": "decided to do something",
+      "it": "ha deciso di fare qualcosa"
+    },
+    {
+      "en": "put a sign on every door",
+      "it": "ha messo un cartello su ogni porta"
+    },
+    {
+      "en": "park cleanup",
+      "it": "pulizia del parco"
+    },
+    {
+      "en": "9 a.m.",
+      "it": "le 9 di mattina"
+    },
+    {
+      "en": "bring gloves",
+      "it": "portate i guanti"
+    },
+    {
+      "en": "on the first Saturday",
+      "it": "il primo sabato"
+    },
+    {
+      "en": "only eight people came",
+      "it": "sono venute solo otto persone"
+    },
+    {
+      "en": "filled thirty bags with trash",
+      "it": "abbiamo riempito trenta sacchi di spazzatura"
+    },
+    {
+      "en": "in three hours",
+      "it": "in tre ore"
+    },
+    {
+      "en": "the next month",
+      "it": "il mese dopo"
+    },
+    {
+      "en": "a local store",
+      "it": "un negozio del quartiere"
+    },
+    {
+      "en": "paint for the benches",
+      "it": "vernice per le panchine"
+    },
+    {
+      "en": "a big colorful picture",
+      "it": "un grande murale colorato"
+    },
+    {
+      "en": "on the wall",
+      "it": "sul muro"
+    },
+    {
+      "en": "the old bathroom building",
+      "it": "il vecchio edificio dei bagni"
+    },
+    {
+      "en": "a retired gardener",
+      "it": "un giardiniere in pensione"
+    },
+    {
+      "en": "planted flowers",
+      "it": "ha piantato dei fiori"
+    },
+    {
+      "en": "take care of them",
+      "it": "curarli"
+    },
+    {
+      "en": "clean and beautiful",
+      "it": "pulito e bello"
+    },
+    {
+      "en": "full of families",
+      "it": "pieno di famiglie"
+    },
+    {
+      "en": "on weekends",
+      "it": "nel fine settimana"
+    },
+    {
+      "en": "we still meet there",
+      "it": "ci troviamo ancora lì"
+    },
+    {
+      "en": "the first Saturday of every month",
+      "it": "il primo sabato di ogni mese"
+    },
+    {
+      "en": "I've met more neighbors",
+      "it": "ho conosciuto più vicini"
+    },
+    {
+      "en": "in the ten years before",
+      "it": "nei dieci anni precedenti"
+    },
+    {
+      "en": "neighborhood",
+      "it": "quartiere"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "park",
+      "it": "parco"
+    },
+    {
+      "en": "terrible",
+      "it": "pessimo, terribile"
+    },
+    {
+      "en": "condition",
+      "it": "condizione"
+    },
+    {
+      "en": "trash",
+      "it": "spazzatura"
+    },
+    {
+      "en": "everywhere",
+      "it": "dappertutto"
+    },
+    {
+      "en": "benches",
+      "it": "panchine"
+    },
+    {
+      "en": "broken",
+      "it": "rotto"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva"
+    },
+    {
+      "en": "city",
+      "it": "comune, città"
+    },
+    {
+      "en": "said",
+      "it": "disse"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "fix",
+      "it": "sistemare"
+    },
+    {
+      "en": "neighbor",
+      "it": "vicina"
+    },
+    {
+      "en": "Mrs",
+      "it": "signora"
+    },
+    {
+      "en": "Johnson",
+      "it": "Johnson (cognome)"
+    },
+    {
+      "en": "decided",
+      "it": "decise"
+    },
+    {
+      "en": "put",
+      "it": "mise"
+    },
+    {
+      "en": "sign",
+      "it": "cartello"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "cleanup",
+      "it": "pulizia"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "9",
+      "it": "9"
+    },
+    {
+      "en": "a.m.",
+      "it": "di mattina"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "gloves",
+      "it": "guanti"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "came",
+      "it": "vennero"
+    },
+    {
+      "en": "filled",
+      "it": "riempimmo"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "bags",
+      "it": "sacchi"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "next",
+      "it": "successivo"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "local",
+      "it": "del posto"
+    },
+    {
+      "en": "store",
+      "it": "negozio"
+    },
+    {
+      "en": "gave",
+      "it": "diede"
+    },
+    {
+      "en": "paint",
+      "it": "vernice"
+    },
+    {
+      "en": "teenagers",
+      "it": "ragazzi, adolescenti"
+    },
+    {
+      "en": "painted",
+      "it": "dipinsero"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "colorful",
+      "it": "colorato"
+    },
+    {
+      "en": "picture",
+      "it": "dipinto, immagine"
+    },
+    {
+      "en": "wall",
+      "it": "muro"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "bathroom",
+      "it": "bagno"
+    },
+    {
+      "en": "building",
+      "it": "edificio"
+    },
+    {
+      "en": "retired",
+      "it": "in pensione"
+    },
+    {
+      "en": "gardener",
+      "it": "giardiniere"
+    },
+    {
+      "en": "planted",
+      "it": "piantò"
+    },
+    {
+      "en": "flowers",
+      "it": "fiori"
+    },
+    {
+      "en": "taught",
+      "it": "insegnò"
+    },
+    {
+      "en": "kids",
+      "it": "bambini"
+    },
+    {
+      "en": "take",
+      "it": "prendersi (take care of: curare)"
+    },
+    {
+      "en": "care",
+      "it": "cura"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "clean",
+      "it": "pulito"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "weekends",
+      "it": "fine settimana"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "meet",
+      "it": "incontrarsi"
+    },
+    {
+      "en": "met",
+      "it": "conosciuto"
+    },
+    {
+      "en": "neighbors",
+      "it": "vicini"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    }
+  ]
+}

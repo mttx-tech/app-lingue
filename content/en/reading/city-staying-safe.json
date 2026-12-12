@@ -1,0 +1,775 @@
+{
+  "id": "en.reading.city-staying-safe",
+  "level": "B1",
+  "topic": "city",
+  "title": "Staying Safe in a Big City",
+  "titleIt": "Stare al sicuro in una grande città",
+  "sentences": [
+    {
+      "en": "Big cities can be exciting, but they can also feel overwhelming, especially if you're visiting one for the first time.",
+      "it": "Le grandi città possono essere emozionanti, ma possono anche sembrare travolgenti, soprattutto se le visiti per la prima volta."
+    },
+    {
+      "en": "Most American cities are much safer than they were thirty years ago.",
+      "it": "La maggior parte delle città americane è molto più sicura di trent'anni fa."
+    },
+    {
+      "en": "Still, it's a good idea to follow a few simple rules.",
+      "it": "Comunque è una buona idea seguire alcune semplici regole."
+    },
+    {
+      "en": "First, try not to look like a tourist.",
+      "it": "Primo, cerca di non sembrare un turista.",
+      "p": true
+    },
+    {
+      "en": "Don't walk around staring at a big paper map or holding your phone out in front of you.",
+      "it": "Non andare in giro con gli occhi fissi su una grande cartina o con il telefono in mano davanti a te."
+    },
+    {
+      "en": "If you need to check directions, step into a shop or a café first.",
+      "it": "Se devi controllare le indicazioni, entra prima in un negozio o in un bar."
+    },
+    {
+      "en": "Second, be careful with your belongings.",
+      "it": "Secondo, fai attenzione alle tue cose.",
+      "p": true
+    },
+    {
+      "en": "Keep your wallet in a front pocket, and never leave your bag hanging on the back of a chair in a restaurant.",
+      "it": "Tieni il portafoglio in una tasca davanti e non lasciare mai la borsa appesa allo schienale della sedia al ristorante."
+    },
+    {
+      "en": "On crowded subways and buses, hold your backpack in front of you.",
+      "it": "Sulle metropolitane e sugli autobus affollati, tieni lo zaino davanti."
+    },
+    {
+      "en": "Third, pay attention to your surroundings, especially at night.",
+      "it": "Terzo, fai attenzione a quello che ti circonda, soprattutto di notte.",
+      "p": true
+    },
+    {
+      "en": "Stick to busy, well-lit streets, and avoid using headphones when you're walking alone.",
+      "it": "Resta sulle strade frequentate e ben illuminate ed evita di usare le cuffie quando cammini da solo."
+    },
+    {
+      "en": "If a street feels empty or uncomfortable, trust your instincts and go another way.",
+      "it": "Se una strada ti sembra deserta o non ti senti a tuo agio, fidati del tuo istinto e cambia strada."
+    },
+    {
+      "en": "Finally, know who to ask for help.",
+      "it": "Infine, sappi a chi chiedere aiuto.",
+      "p": true
+    },
+    {
+      "en": "Hotel staff, shop owners, and police officers are usually happy to give directions.",
+      "it": "Il personale degli alberghi, i negozianti e i poliziotti di solito sono felici di dare indicazioni."
+    },
+    {
+      "en": "In an emergency, call 911.",
+      "it": "In caso di emergenza, chiama il 911."
+    },
+    {
+      "en": "Following these tips won't make you nervous; it will make you feel more relaxed and confident.",
+      "it": "Seguire questi consigli non ti renderà nervoso, ti farà sentire più rilassato e sicuro di te."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "can also feel overwhelming",
+      "it": "possono anche sembrare travolgenti"
+    },
+    {
+      "en": "for the first time",
+      "it": "per la prima volta"
+    },
+    {
+      "en": "much safer than they were",
+      "it": "molto più sicure di quanto fossero"
+    },
+    {
+      "en": "thirty years ago",
+      "it": "trent'anni fa"
+    },
+    {
+      "en": "it's a good idea to",
+      "it": "è una buona idea"
+    },
+    {
+      "en": "follow a few simple rules",
+      "it": "seguire alcune semplici regole"
+    },
+    {
+      "en": "try not to look like a tourist",
+      "it": "cerca di non sembrare un turista"
+    },
+    {
+      "en": "walk around",
+      "it": "andare in giro"
+    },
+    {
+      "en": "staring at a big paper map",
+      "it": "con gli occhi fissi su una grande cartina"
+    },
+    {
+      "en": "holding your phone out in front of you",
+      "it": "con il telefono in mano davanti a te"
+    },
+    {
+      "en": "check directions",
+      "it": "controllare le indicazioni"
+    },
+    {
+      "en": "step into a shop",
+      "it": "entra in un negozio"
+    },
+    {
+      "en": "be careful with your belongings",
+      "it": "fai attenzione alle tue cose"
+    },
+    {
+      "en": "in a front pocket",
+      "it": "in una tasca davanti"
+    },
+    {
+      "en": "hanging on the back of a chair",
+      "it": "appesa allo schienale della sedia"
+    },
+    {
+      "en": "on crowded subways and buses",
+      "it": "sulle metropolitane e sugli autobus affollati"
+    },
+    {
+      "en": "hold your backpack in front of you",
+      "it": "tieni lo zaino davanti"
+    },
+    {
+      "en": "pay attention to your surroundings",
+      "it": "fai attenzione a quello che ti circonda"
+    },
+    {
+      "en": "at night",
+      "it": "di notte"
+    },
+    {
+      "en": "stick to busy, well-lit streets",
+      "it": "resta sulle strade frequentate e ben illuminate"
+    },
+    {
+      "en": "avoid using headphones",
+      "it": "evita di usare le cuffie"
+    },
+    {
+      "en": "walking alone",
+      "it": "cammini da solo"
+    },
+    {
+      "en": "feels empty or uncomfortable",
+      "it": "sembra deserta o non ti senti a tuo agio"
+    },
+    {
+      "en": "trust your instincts",
+      "it": "fidati del tuo istinto"
+    },
+    {
+      "en": "go another way",
+      "it": "cambia strada"
+    },
+    {
+      "en": "know who to ask for help",
+      "it": "sappi a chi chiedere aiuto"
+    },
+    {
+      "en": "hotel staff",
+      "it": "il personale degli alberghi"
+    },
+    {
+      "en": "shop owners",
+      "it": "negozianti"
+    },
+    {
+      "en": "police officers",
+      "it": "poliziotti"
+    },
+    {
+      "en": "give directions",
+      "it": "dare indicazioni"
+    },
+    {
+      "en": "in an emergency",
+      "it": "in caso di emergenza"
+    },
+    {
+      "en": "call 911",
+      "it": "chiama il 911 (numero di emergenza americano)"
+    },
+    {
+      "en": "following these tips",
+      "it": "seguire questi consigli"
+    },
+    {
+      "en": "relaxed and confident",
+      "it": "rilassato e sicuro di te"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "exciting",
+      "it": "emozionante"
+    },
+    {
+      "en": "feel",
+      "it": "sembrare, sentirsi"
+    },
+    {
+      "en": "overwhelming",
+      "it": "travolgente"
+    },
+    {
+      "en": "especially",
+      "it": "soprattutto"
+    },
+    {
+      "en": "visiting",
+      "it": "visitando"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "time",
+      "it": "volta"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "safer",
+      "it": "più sicuro"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "still",
+      "it": "comunque"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "follow",
+      "it": "seguire"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "rules",
+      "it": "regole"
+    },
+    {
+      "en": "try",
+      "it": "cerca"
+    },
+    {
+      "en": "look",
+      "it": "sembrare"
+    },
+    {
+      "en": "tourist",
+      "it": "turista"
+    },
+    {
+      "en": "walk",
+      "it": "camminare"
+    },
+    {
+      "en": "staring",
+      "it": "fissare"
+    },
+    {
+      "en": "paper",
+      "it": "carta"
+    },
+    {
+      "en": "map",
+      "it": "cartina"
+    },
+    {
+      "en": "holding",
+      "it": "tenendo"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "front",
+      "it": "davanti"
+    },
+    {
+      "en": "need",
+      "it": "dovere"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "directions",
+      "it": "indicazioni"
+    },
+    {
+      "en": "step",
+      "it": "entrare"
+    },
+    {
+      "en": "shop",
+      "it": "negozio"
+    },
+    {
+      "en": "café",
+      "it": "bar, caffè"
+    },
+    {
+      "en": "careful",
+      "it": "attento"
+    },
+    {
+      "en": "belongings",
+      "it": "cose, averi"
+    },
+    {
+      "en": "keep",
+      "it": "tieni"
+    },
+    {
+      "en": "wallet",
+      "it": "portafoglio"
+    },
+    {
+      "en": "pocket",
+      "it": "tasca"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare"
+    },
+    {
+      "en": "bag",
+      "it": "borsa"
+    },
+    {
+      "en": "hanging",
+      "it": "appeso"
+    },
+    {
+      "en": "back",
+      "it": "schienale, dietro"
+    },
+    {
+      "en": "chair",
+      "it": "sedia"
+    },
+    {
+      "en": "restaurant",
+      "it": "ristorante"
+    },
+    {
+      "en": "crowded",
+      "it": "affollato"
+    },
+    {
+      "en": "subways",
+      "it": "metropolitane"
+    },
+    {
+      "en": "buses",
+      "it": "autobus"
+    },
+    {
+      "en": "hold",
+      "it": "tieni"
+    },
+    {
+      "en": "backpack",
+      "it": "zaino"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "pay",
+      "it": "fare (pay attention: fare attenzione)"
+    },
+    {
+      "en": "attention",
+      "it": "attenzione"
+    },
+    {
+      "en": "surroundings",
+      "it": "dintorni, ambiente circostante"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "stick",
+      "it": "restare (stick to)"
+    },
+    {
+      "en": "busy",
+      "it": "frequentato"
+    },
+    {
+      "en": "well-lit",
+      "it": "ben illuminato"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "avoid",
+      "it": "evita"
+    },
+    {
+      "en": "using",
+      "it": "usare"
+    },
+    {
+      "en": "headphones",
+      "it": "cuffie"
+    },
+    {
+      "en": "walking",
+      "it": "camminando"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "empty",
+      "it": "vuoto, deserto"
+    },
+    {
+      "en": "uncomfortable",
+      "it": "a disagio"
+    },
+    {
+      "en": "trust",
+      "it": "fidati"
+    },
+    {
+      "en": "instincts",
+      "it": "istinto"
+    },
+    {
+      "en": "way",
+      "it": "strada"
+    },
+    {
+      "en": "finally",
+      "it": "infine"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "help",
+      "it": "aiuto"
+    },
+    {
+      "en": "hotel",
+      "it": "albergo"
+    },
+    {
+      "en": "staff",
+      "it": "personale"
+    },
+    {
+      "en": "owners",
+      "it": "proprietari"
+    },
+    {
+      "en": "police",
+      "it": "polizia"
+    },
+    {
+      "en": "officers",
+      "it": "agenti"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "happy",
+      "it": "felice"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "emergency",
+      "it": "emergenza"
+    },
+    {
+      "en": "call",
+      "it": "chiama"
+    },
+    {
+      "en": "911",
+      "it": "911"
+    },
+    {
+      "en": "following",
+      "it": "seguire"
+    },
+    {
+      "en": "tips",
+      "it": "consigli"
+    },
+    {
+      "en": "nervous",
+      "it": "nervoso"
+    },
+    {
+      "en": "relaxed",
+      "it": "rilassato"
+    },
+    {
+      "en": "confident",
+      "it": "sicuro di sé"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "won't",
+      "it": "non (al futuro)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "around",
+      "it": "intorno, circa"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "feels",
+      "it": "si sente"
+    }
+  ]
+}

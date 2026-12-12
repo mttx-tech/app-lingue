@@ -1,0 +1,616 @@
+{
+  "id": "en.reading.travel-cheap-travel-tips",
+  "level": "A2",
+  "topic": "travel",
+  "title": "Five Tips for Traveling on a Budget",
+  "titleIt": "Cinque consigli per viaggiare spendendo poco",
+  "sentences": [
+    {
+      "en": "Traveling doesn't have to be expensive.",
+      "it": "Viaggiare non deve per forza essere caro."
+    },
+    {
+      "en": "Here are five simple tips that can help you save money on your next trip.",
+      "it": "Ecco cinque semplici consigli che possono aiutarti a risparmiare nel tuo prossimo viaggio."
+    },
+    {
+      "en": "First, be flexible with your dates.",
+      "it": "Primo, sii flessibile con le date.",
+      "p": true
+    },
+    {
+      "en": "Flights are usually cheaper on Tuesdays and Wednesdays than on Fridays and Sundays.",
+      "it": "Di solito i voli costano meno il martedì e il mercoledì che il venerdì e la domenica."
+    },
+    {
+      "en": "If you can travel in spring or fall instead of summer, hotels will cost much less too.",
+      "it": "Se puoi viaggiare in primavera o in autunno invece che d'estate, anche gli alberghi costeranno molto meno."
+    },
+    {
+      "en": "Second, don't stay in expensive hotels.",
+      "it": "Secondo, non alloggiare in alberghi cari.",
+      "p": true
+    },
+    {
+      "en": "Hostels are a great option, and they're not only for young people.",
+      "it": "Gli ostelli sono un'ottima alternativa e non sono solo per i giovani."
+    },
+    {
+      "en": "You can also rent a room in someone's home, which is often cheaper and more interesting.",
+      "it": "Puoi anche affittare una stanza a casa di qualcuno, che spesso costa meno ed è più interessante."
+    },
+    {
+      "en": "Third, use public transportation.",
+      "it": "Terzo, usa i mezzi pubblici.",
+      "p": true
+    },
+    {
+      "en": "Taxis are expensive, but buses and subways are cheap, and you can see how local people live.",
+      "it": "I taxi sono cari, ma autobus e metropolitane costano poco e puoi vedere come vive la gente del posto."
+    },
+    {
+      "en": "Fourth, eat where the locals eat.",
+      "it": "Quarto, mangia dove mangiano quelli del posto.",
+      "p": true
+    },
+    {
+      "en": "Restaurants near famous tourist attractions are usually more expensive and not as good.",
+      "it": "I ristoranti vicino alle attrazioni turistiche famose di solito sono più cari e meno buoni."
+    },
+    {
+      "en": "Finally, travel light.",
+      "it": "Infine, viaggia leggero.",
+      "p": true
+    },
+    {
+      "en": "Many airlines charge extra for checked bags, so try to take only a carry-on bag.",
+      "it": "Molte compagnie aeree fanno pagare in più i bagagli da stiva, quindi cerca di portare solo il bagaglio a mano."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "doesn't have to be expensive",
+      "it": "non deve per forza essere caro"
+    },
+    {
+      "en": "here are five simple tips",
+      "it": "ecco cinque semplici consigli"
+    },
+    {
+      "en": "save money",
+      "it": "risparmiare"
+    },
+    {
+      "en": "on your next trip",
+      "it": "nel tuo prossimo viaggio"
+    },
+    {
+      "en": "be flexible with your dates",
+      "it": "sii flessibile con le date"
+    },
+    {
+      "en": "are usually cheaper",
+      "it": "di solito costano meno"
+    },
+    {
+      "en": "on Tuesdays and Wednesdays",
+      "it": "il martedì e il mercoledì"
+    },
+    {
+      "en": "on Fridays and Sundays",
+      "it": "il venerdì e la domenica"
+    },
+    {
+      "en": "in spring or fall",
+      "it": "in primavera o in autunno"
+    },
+    {
+      "en": "instead of summer",
+      "it": "invece che d'estate"
+    },
+    {
+      "en": "will cost much less too",
+      "it": "anche costeranno molto meno"
+    },
+    {
+      "en": "don't stay in expensive hotels",
+      "it": "non alloggiare in alberghi cari"
+    },
+    {
+      "en": "a great option",
+      "it": "un'ottima alternativa"
+    },
+    {
+      "en": "not only for young people",
+      "it": "non solo per i giovani"
+    },
+    {
+      "en": "rent a room in someone's home",
+      "it": "affittare una stanza a casa di qualcuno"
+    },
+    {
+      "en": "use public transportation",
+      "it": "usa i mezzi pubblici"
+    },
+    {
+      "en": "public transportation",
+      "it": "mezzi pubblici"
+    },
+    {
+      "en": "how local people live",
+      "it": "come vive la gente del posto"
+    },
+    {
+      "en": "where the locals eat",
+      "it": "dove mangiano quelli del posto"
+    },
+    {
+      "en": "famous tourist attractions",
+      "it": "attrazioni turistiche famose"
+    },
+    {
+      "en": "not as good",
+      "it": "meno buoni"
+    },
+    {
+      "en": "travel light",
+      "it": "viaggia leggero"
+    },
+    {
+      "en": "charge extra for checked bags",
+      "it": "fanno pagare in più i bagagli da stiva"
+    },
+    {
+      "en": "checked bags",
+      "it": "bagagli da stiva"
+    },
+    {
+      "en": "try to take",
+      "it": "cerca di portare"
+    },
+    {
+      "en": "carry-on bag",
+      "it": "bagaglio a mano"
+    },
+    {
+      "en": "tips",
+      "it": "consigli"
+    },
+    {
+      "en": "traveling",
+      "it": "viaggiare"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "save",
+      "it": "risparmiare"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    },
+    {
+      "en": "flexible",
+      "it": "flessibile"
+    },
+    {
+      "en": "dates",
+      "it": "date"
+    },
+    {
+      "en": "flights",
+      "it": "voli"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "cheaper",
+      "it": "più economico"
+    },
+    {
+      "en": "Tuesdays",
+      "it": "martedì"
+    },
+    {
+      "en": "Wednesdays",
+      "it": "mercoledì"
+    },
+    {
+      "en": "Fridays",
+      "it": "venerdì"
+    },
+    {
+      "en": "Sundays",
+      "it": "domenica"
+    },
+    {
+      "en": "travel",
+      "it": "viaggiare"
+    },
+    {
+      "en": "spring",
+      "it": "primavera"
+    },
+    {
+      "en": "fall",
+      "it": "autunno"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "hotels",
+      "it": "alberghi"
+    },
+    {
+      "en": "cost",
+      "it": "costare"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "stay",
+      "it": "alloggiare"
+    },
+    {
+      "en": "hostels",
+      "it": "ostelli"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "option",
+      "it": "alternativa"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "rent",
+      "it": "affittare"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "someone's",
+      "it": "di qualcuno"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "interesting",
+      "it": "interessante"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "use",
+      "it": "usa"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "transportation",
+      "it": "trasporti"
+    },
+    {
+      "en": "taxis",
+      "it": "taxi"
+    },
+    {
+      "en": "buses",
+      "it": "autobus"
+    },
+    {
+      "en": "subways",
+      "it": "metropolitane"
+    },
+    {
+      "en": "cheap",
+      "it": "economico"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "local",
+      "it": "locale, del posto"
+    },
+    {
+      "en": "fourth",
+      "it": "quarto"
+    },
+    {
+      "en": "eat",
+      "it": "mangia"
+    },
+    {
+      "en": "locals",
+      "it": "gente del posto"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "tourist",
+      "it": "turistico"
+    },
+    {
+      "en": "attractions",
+      "it": "attrazioni"
+    },
+    {
+      "en": "finally",
+      "it": "infine"
+    },
+    {
+      "en": "light",
+      "it": "leggero"
+    },
+    {
+      "en": "airlines",
+      "it": "compagnie aeree"
+    },
+    {
+      "en": "charge",
+      "it": "far pagare"
+    },
+    {
+      "en": "extra",
+      "it": "in più"
+    },
+    {
+      "en": "checked",
+      "it": "imbarcato (in stiva)"
+    },
+    {
+      "en": "bags",
+      "it": "bagagli"
+    },
+    {
+      "en": "try",
+      "it": "cercare"
+    },
+    {
+      "en": "take",
+      "it": "portare"
+    },
+    {
+      "en": "carry-on",
+      "it": "a mano (bagaglio)"
+    },
+    {
+      "en": "bag",
+      "it": "bagaglio"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "doesn't",
+      "it": "non (lui, lei)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    }
+  ]
+}

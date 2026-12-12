@@ -1,0 +1,790 @@
+{
+  "id": "en.reading.city-to-the-hospital",
+  "level": "A2",
+  "topic": "city",
+  "title": "How Do I Get to the Hospital?",
+  "titleIt": "Come arrivo all'ospedale?",
+  "speakers": {
+    "A": "Grace",
+    "B": "Pharmacist"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Excuse me, I'm sorry to bother you. Could you help me?",
+      "it": "Mi scusi, mi spiace disturbarla. Potrebbe aiutarmi?",
+      "speaker": "A"
+    },
+    {
+      "en": "Of course. What's the problem?",
+      "it": "Certo. Qual è il problema?",
+      "speaker": "B"
+    },
+    {
+      "en": "My father is at St. Mary's Hospital, and I need to get there quickly.",
+      "it": "Mio padre è al St. Mary's Hospital e devo arrivarci in fretta.",
+      "speaker": "A"
+    },
+    {
+      "en": "But I'm not from here, and my phone isn't working.",
+      "it": "Ma non sono di qui e il mio telefono non funziona.",
+      "speaker": "A"
+    },
+    {
+      "en": "Don't worry. It's not too far. Are you driving or walking?",
+      "it": "Non si preoccupi. Non è troppo lontano. È in macchina o a piedi?",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm walking.",
+      "it": "A piedi.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay. When you leave the pharmacy, turn right.",
+      "it": "Va bene. Quando esce dalla farmacia, giri a destra.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Walk to the end of this street, until you see a big church.",
+      "it": "Cammini fino in fondo alla strada, finché non vede una grande chiesa.",
+      "speaker": "B"
+    },
+    {
+      "en": "Turn right, and walk to the church.",
+      "it": "Giro a destra e cammino fino alla chiesa.",
+      "speaker": "A"
+    },
+    {
+      "en": "Exactly. At the church, cross the street and turn left onto Washington Avenue.",
+      "it": "Esatto. Alla chiesa attraversi la strada e giri a sinistra su Washington Avenue.",
+      "speaker": "B"
+    },
+    {
+      "en": "Washington Avenue. Is it a big street?",
+      "it": "Washington Avenue. È una strada grande?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, it's very wide, with a lot of traffic. Be careful when you cross.",
+      "it": "Sì, è molto larga, con tanto traffico. Faccia attenzione quando attraversa.",
+      "speaker": "B"
+    },
+    {
+      "en": "Go straight on Washington Avenue for about five blocks.",
+      "it": "Vada dritto su Washington Avenue per circa cinque isolati.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "You'll pass a school, a gas station, and a big supermarket.",
+      "it": "Passerà davanti a una scuola, un distributore di benzina e un grande supermercato.",
+      "speaker": "B"
+    },
+    {
+      "en": "A school, a gas station, and a supermarket.",
+      "it": "Una scuola, un distributore e un supermercato.",
+      "speaker": "A"
+    },
+    {
+      "en": "Right. After the supermarket, you'll see the hospital on your left.",
+      "it": "Giusto. Dopo il supermercato vedrà l'ospedale sulla sinistra.",
+      "speaker": "B"
+    },
+    {
+      "en": "It's a tall white building. You can't miss it.",
+      "it": "È un edificio alto e bianco. Non può sbagliare.",
+      "speaker": "B"
+    },
+    {
+      "en": "How long does it take on foot?",
+      "it": "Quanto ci vuole a piedi?",
+      "speaker": "A"
+    },
+    {
+      "en": "About fifteen minutes.",
+      "it": "Circa quindici minuti.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "If you're in a hurry, you can take the number 4 bus. The stop is across from the church.",
+      "it": "Se ha fretta, può prendere l'autobus numero 4. La fermata è di fronte alla chiesa.",
+      "speaker": "B"
+    },
+    {
+      "en": "I think I'll walk. It's probably faster.",
+      "it": "Credo che andrò a piedi. Probabilmente è più veloce.",
+      "speaker": "A"
+    },
+    {
+      "en": "Good luck. I hope your father is okay.",
+      "it": "In bocca al lupo. Spero che suo padre stia bene.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you so much. You've been very kind.",
+      "it": "Grazie mille. È stato molto gentile.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "excuse me",
+      "it": "mi scusi"
+    },
+    {
+      "en": "I'm sorry to bother you",
+      "it": "mi spiace disturbarla"
+    },
+    {
+      "en": "could you help me",
+      "it": "potrebbe aiutarmi"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "what's the problem",
+      "it": "qual è il problema"
+    },
+    {
+      "en": "St. Mary's Hospital",
+      "it": "St. Mary's Hospital (nome dell'ospedale)"
+    },
+    {
+      "en": "get there quickly",
+      "it": "arrivarci in fretta"
+    },
+    {
+      "en": "I'm not from here",
+      "it": "non sono di qui"
+    },
+    {
+      "en": "isn't working",
+      "it": "non funziona"
+    },
+    {
+      "en": "don't worry",
+      "it": "non si preoccupi"
+    },
+    {
+      "en": "not too far",
+      "it": "non troppo lontano"
+    },
+    {
+      "en": "are you driving or walking",
+      "it": "è in macchina o a piedi"
+    },
+    {
+      "en": "when you leave the pharmacy",
+      "it": "quando esce dalla farmacia"
+    },
+    {
+      "en": "turn right",
+      "it": "giri a destra"
+    },
+    {
+      "en": "walk to the end of this street",
+      "it": "cammini fino in fondo alla strada"
+    },
+    {
+      "en": "until you see",
+      "it": "finché non vede"
+    },
+    {
+      "en": "a big church",
+      "it": "una grande chiesa"
+    },
+    {
+      "en": "cross the street",
+      "it": "attraversi la strada"
+    },
+    {
+      "en": "turn left onto",
+      "it": "giri a sinistra su"
+    },
+    {
+      "en": "Washington Avenue",
+      "it": "Washington Avenue (nome di strada)"
+    },
+    {
+      "en": "a lot of traffic",
+      "it": "tanto traffico"
+    },
+    {
+      "en": "be careful",
+      "it": "faccia attenzione"
+    },
+    {
+      "en": "go straight",
+      "it": "vada dritto"
+    },
+    {
+      "en": "for about five blocks",
+      "it": "per circa cinque isolati"
+    },
+    {
+      "en": "you'll pass",
+      "it": "passerà davanti a"
+    },
+    {
+      "en": "gas station",
+      "it": "distributore di benzina"
+    },
+    {
+      "en": "on your left",
+      "it": "sulla sinistra"
+    },
+    {
+      "en": "a tall white building",
+      "it": "un edificio alto e bianco"
+    },
+    {
+      "en": "you can't miss it",
+      "it": "non può sbagliare"
+    },
+    {
+      "en": "how long does it take on foot",
+      "it": "quanto ci vuole a piedi"
+    },
+    {
+      "en": "about fifteen minutes",
+      "it": "circa quindici minuti"
+    },
+    {
+      "en": "if you're in a hurry",
+      "it": "se ha fretta"
+    },
+    {
+      "en": "the number 4 bus",
+      "it": "l'autobus numero 4"
+    },
+    {
+      "en": "across from the church",
+      "it": "di fronte alla chiesa"
+    },
+    {
+      "en": "I think I'll walk",
+      "it": "credo che andrò a piedi"
+    },
+    {
+      "en": "good luck",
+      "it": "in bocca al lupo"
+    },
+    {
+      "en": "I hope your father is okay",
+      "it": "spero che suo padre stia bene"
+    },
+    {
+      "en": "thank you so much",
+      "it": "grazie mille"
+    },
+    {
+      "en": "you've been very kind",
+      "it": "è stato molto gentile"
+    },
+    {
+      "en": "hospital",
+      "it": "ospedale"
+    },
+    {
+      "en": "Grace",
+      "it": "Grace (nome)"
+    },
+    {
+      "en": "Pharmacist",
+      "it": "farmacista"
+    },
+    {
+      "en": "excuse",
+      "it": "scusare"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "bother",
+      "it": "disturbare"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "St",
+      "it": "santo, santa"
+    },
+    {
+      "en": "Mary's",
+      "it": "di Maria"
+    },
+    {
+      "en": "need",
+      "it": "devo"
+    },
+    {
+      "en": "get",
+      "it": "arrivare"
+    },
+    {
+      "en": "quickly",
+      "it": "in fretta"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "working",
+      "it": "funzionando"
+    },
+    {
+      "en": "worry",
+      "it": "preoccuparsi"
+    },
+    {
+      "en": "far",
+      "it": "lontano"
+    },
+    {
+      "en": "driving",
+      "it": "guidando"
+    },
+    {
+      "en": "walking",
+      "it": "camminando"
+    },
+    {
+      "en": "leave",
+      "it": "esce"
+    },
+    {
+      "en": "pharmacy",
+      "it": "farmacia"
+    },
+    {
+      "en": "turn",
+      "it": "girare"
+    },
+    {
+      "en": "right",
+      "it": "destra, giusto"
+    },
+    {
+      "en": "walk",
+      "it": "camminare"
+    },
+    {
+      "en": "end",
+      "it": "fondo, fine"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "church",
+      "it": "chiesa"
+    },
+    {
+      "en": "exactly",
+      "it": "esatto"
+    },
+    {
+      "en": "cross",
+      "it": "attraversare"
+    },
+    {
+      "en": "left",
+      "it": "sinistra"
+    },
+    {
+      "en": "Washington",
+      "it": "Washington (nome)"
+    },
+    {
+      "en": "Avenue",
+      "it": "viale"
+    },
+    {
+      "en": "wide",
+      "it": "largo"
+    },
+    {
+      "en": "traffic",
+      "it": "traffico"
+    },
+    {
+      "en": "careful",
+      "it": "attento"
+    },
+    {
+      "en": "straight",
+      "it": "dritto"
+    },
+    {
+      "en": "blocks",
+      "it": "isolati"
+    },
+    {
+      "en": "pass",
+      "it": "passare davanti a"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "gas",
+      "it": "benzina"
+    },
+    {
+      "en": "station",
+      "it": "stazione"
+    },
+    {
+      "en": "supermarket",
+      "it": "supermercato"
+    },
+    {
+      "en": "tall",
+      "it": "alto"
+    },
+    {
+      "en": "white",
+      "it": "bianco"
+    },
+    {
+      "en": "building",
+      "it": "edificio"
+    },
+    {
+      "en": "miss",
+      "it": "non vedere"
+    },
+    {
+      "en": "long",
+      "it": "a lungo (how long: quanto tempo)"
+    },
+    {
+      "en": "take",
+      "it": "volerci"
+    },
+    {
+      "en": "foot",
+      "it": "piede (on foot: a piedi)"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "hurry",
+      "it": "fretta"
+    },
+    {
+      "en": "bus",
+      "it": "autobus"
+    },
+    {
+      "en": "4",
+      "it": "4"
+    },
+    {
+      "en": "stop",
+      "it": "fermata"
+    },
+    {
+      "en": "across",
+      "it": "di fronte (across from)"
+    },
+    {
+      "en": "think",
+      "it": "credo"
+    },
+    {
+      "en": "faster",
+      "it": "più veloce"
+    },
+    {
+      "en": "good",
+      "it": "buono"
+    },
+    {
+      "en": "luck",
+      "it": "fortuna"
+    },
+    {
+      "en": "hope",
+      "it": "spero"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "kind",
+      "it": "gentile"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "you'll",
+      "it": "tu + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "onto",
+      "it": "su"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    }
+  ]
+}

@@ -1,0 +1,658 @@
+{
+  "id": "en.reading.city-chinatown",
+  "level": "A2",
+  "topic": "city",
+  "title": "A Walk Through Chinatown",
+  "titleIt": "Una passeggiata a Chinatown",
+  "sentences": [
+    {
+      "en": "San Francisco's Chinatown is the oldest Chinatown in North America.",
+      "it": "La Chinatown di San Francisco è la più antica del Nord America."
+    },
+    {
+      "en": "It started in the 1850s, when thousands of Chinese workers came to California during the Gold Rush.",
+      "it": "È nata intorno al 1850, quando migliaia di lavoratori cinesi arrivarono in California durante la corsa all'oro."
+    },
+    {
+      "en": "Today, it's one of the most popular places in the city.",
+      "it": "Oggi è uno dei posti più famosi della città."
+    },
+    {
+      "en": "Last Saturday, my friend Wei showed me around.",
+      "it": "Sabato scorso la mia amica Wei mi ha fatto da guida.",
+      "p": true
+    },
+    {
+      "en": "We entered through the Dragon Gate, a big green gate on Grant Avenue.",
+      "it": "Siamo entrate dal Dragon Gate, un grande portale verde su Grant Avenue."
+    },
+    {
+      "en": "The street was full of red lanterns, and the shops sold everything from tea to silk dresses.",
+      "it": "La strada era piena di lanterne rosse e i negozi vendevano di tutto, dal tè ai vestiti di seta."
+    },
+    {
+      "en": "Wei took me to a small bakery where we bought egg tarts and coconut buns.",
+      "it": "Wei mi ha portata in una piccola pasticceria dove abbiamo comprato tortine all'uovo e panini al cocco.",
+      "p": true
+    },
+    {
+      "en": "They were delicious and very cheap.",
+      "it": "Erano deliziosi e molto economici."
+    },
+    {
+      "en": "Then we visited a fortune cookie factory in a narrow alley.",
+      "it": "Poi abbiamo visitato una fabbrica di biscotti della fortuna in un vicolo stretto."
+    },
+    {
+      "en": "We watched two women fold the cookies by hand, very quickly.",
+      "it": "Abbiamo guardato due donne piegare i biscotti a mano, velocissime."
+    },
+    {
+      "en": "In Portsmouth Square, a lot of old men were playing Chinese chess.",
+      "it": "A Portsmouth Square tanti anziani giocavano agli scacchi cinesi.",
+      "p": true
+    },
+    {
+      "en": "Wei explained the rules to me, but they were too complicated!",
+      "it": "Wei mi ha spiegato le regole, ma erano troppo complicate!"
+    },
+    {
+      "en": "We finished the day with dim sum at her favorite restaurant.",
+      "it": "Abbiamo finito la giornata con il dim sum nel suo ristorante preferito."
+    },
+    {
+      "en": "It was like a short trip to another country.",
+      "it": "È stato come fare un breve viaggio in un altro paese."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "San Francisco's Chinatown",
+      "it": "la Chinatown di San Francisco"
+    },
+    {
+      "en": "the oldest Chinatown in North America",
+      "it": "la Chinatown più antica del Nord America"
+    },
+    {
+      "en": "North America",
+      "it": "Nord America"
+    },
+    {
+      "en": "in the 1850s",
+      "it": "intorno al 1850 (negli anni Cinquanta dell'Ottocento)"
+    },
+    {
+      "en": "thousands of Chinese workers",
+      "it": "migliaia di lavoratori cinesi"
+    },
+    {
+      "en": "the Gold Rush",
+      "it": "la corsa all'oro"
+    },
+    {
+      "en": "one of the most popular places",
+      "it": "uno dei posti più famosi"
+    },
+    {
+      "en": "last Saturday",
+      "it": "sabato scorso"
+    },
+    {
+      "en": "showed me around",
+      "it": "mi ha fatto da guida"
+    },
+    {
+      "en": "entered through",
+      "it": "siamo entrate da"
+    },
+    {
+      "en": "Dragon Gate",
+      "it": "Dragon Gate (portale d'ingresso di Chinatown)"
+    },
+    {
+      "en": "Grant Avenue",
+      "it": "Grant Avenue (nome di strada)"
+    },
+    {
+      "en": "full of red lanterns",
+      "it": "piena di lanterne rosse"
+    },
+    {
+      "en": "everything from tea to silk dresses",
+      "it": "di tutto, dal tè ai vestiti di seta"
+    },
+    {
+      "en": "egg tarts",
+      "it": "tortine all'uovo"
+    },
+    {
+      "en": "coconut buns",
+      "it": "panini al cocco"
+    },
+    {
+      "en": "delicious and very cheap",
+      "it": "deliziosi e molto economici"
+    },
+    {
+      "en": "fortune cookie factory",
+      "it": "fabbrica di biscotti della fortuna"
+    },
+    {
+      "en": "in a narrow alley",
+      "it": "in un vicolo stretto"
+    },
+    {
+      "en": "fold the cookies by hand",
+      "it": "piegare i biscotti a mano"
+    },
+    {
+      "en": "very quickly",
+      "it": "velocissime"
+    },
+    {
+      "en": "Portsmouth Square",
+      "it": "Portsmouth Square (piazza di Chinatown)"
+    },
+    {
+      "en": "a lot of old men",
+      "it": "tanti anziani"
+    },
+    {
+      "en": "Chinese chess",
+      "it": "scacchi cinesi"
+    },
+    {
+      "en": "explained the rules to me",
+      "it": "mi ha spiegato le regole"
+    },
+    {
+      "en": "too complicated",
+      "it": "troppo complicate"
+    },
+    {
+      "en": "finished the day with",
+      "it": "abbiamo finito la giornata con"
+    },
+    {
+      "en": "dim sum",
+      "it": "dim sum (piccoli piatti cinesi al vapore)"
+    },
+    {
+      "en": "her favorite restaurant",
+      "it": "il suo ristorante preferito"
+    },
+    {
+      "en": "a short trip to another country",
+      "it": "un breve viaggio in un altro paese"
+    },
+    {
+      "en": "Chinatown",
+      "it": "Chinatown (quartiere cinese)"
+    },
+    {
+      "en": "San",
+      "it": "San (in San Francisco)"
+    },
+    {
+      "en": "Francisco's",
+      "it": "di San Francisco"
+    },
+    {
+      "en": "oldest",
+      "it": "più antico"
+    },
+    {
+      "en": "North",
+      "it": "nord"
+    },
+    {
+      "en": "America",
+      "it": "America"
+    },
+    {
+      "en": "started",
+      "it": "cominciò"
+    },
+    {
+      "en": "1850s",
+      "it": "anni Cinquanta dell'Ottocento"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "Chinese",
+      "it": "cinese"
+    },
+    {
+      "en": "workers",
+      "it": "lavoratori"
+    },
+    {
+      "en": "came",
+      "it": "arrivarono"
+    },
+    {
+      "en": "California",
+      "it": "California"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "Gold",
+      "it": "oro"
+    },
+    {
+      "en": "Rush",
+      "it": "corsa"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "popular",
+      "it": "famoso, popolare"
+    },
+    {
+      "en": "places",
+      "it": "posti"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "friend",
+      "it": "amica"
+    },
+    {
+      "en": "Wei",
+      "it": "Wei (nome)"
+    },
+    {
+      "en": "showed",
+      "it": "mostrò"
+    },
+    {
+      "en": "around",
+      "it": "in giro"
+    },
+    {
+      "en": "entered",
+      "it": "entrammo"
+    },
+    {
+      "en": "Dragon",
+      "it": "drago"
+    },
+    {
+      "en": "Gate",
+      "it": "porta, portale"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "green",
+      "it": "verde"
+    },
+    {
+      "en": "Grant",
+      "it": "Grant (nome)"
+    },
+    {
+      "en": "Avenue",
+      "it": "viale"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "lanterns",
+      "it": "lanterne"
+    },
+    {
+      "en": "shops",
+      "it": "negozi"
+    },
+    {
+      "en": "sold",
+      "it": "vendevano"
+    },
+    {
+      "en": "tea",
+      "it": "tè"
+    },
+    {
+      "en": "silk",
+      "it": "seta"
+    },
+    {
+      "en": "dresses",
+      "it": "vestiti"
+    },
+    {
+      "en": "took",
+      "it": "portò"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "bakery",
+      "it": "pasticceria, panetteria"
+    },
+    {
+      "en": "bought",
+      "it": "comprammo"
+    },
+    {
+      "en": "egg",
+      "it": "uovo"
+    },
+    {
+      "en": "tarts",
+      "it": "tortine"
+    },
+    {
+      "en": "coconut",
+      "it": "cocco"
+    },
+    {
+      "en": "buns",
+      "it": "panini dolci"
+    },
+    {
+      "en": "delicious",
+      "it": "delizioso"
+    },
+    {
+      "en": "cheap",
+      "it": "economico"
+    },
+    {
+      "en": "visited",
+      "it": "visitammo"
+    },
+    {
+      "en": "fortune",
+      "it": "fortuna"
+    },
+    {
+      "en": "cookie",
+      "it": "biscotto"
+    },
+    {
+      "en": "factory",
+      "it": "fabbrica"
+    },
+    {
+      "en": "narrow",
+      "it": "stretto"
+    },
+    {
+      "en": "alley",
+      "it": "vicolo"
+    },
+    {
+      "en": "watched",
+      "it": "guardammo"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "fold",
+      "it": "piegare"
+    },
+    {
+      "en": "cookies",
+      "it": "biscotti"
+    },
+    {
+      "en": "hand",
+      "it": "mano"
+    },
+    {
+      "en": "quickly",
+      "it": "velocemente"
+    },
+    {
+      "en": "Portsmouth",
+      "it": "Portsmouth (nome)"
+    },
+    {
+      "en": "Square",
+      "it": "piazza"
+    },
+    {
+      "en": "old",
+      "it": "anziano"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "playing",
+      "it": "giocando"
+    },
+    {
+      "en": "chess",
+      "it": "scacchi"
+    },
+    {
+      "en": "explained",
+      "it": "spiegò"
+    },
+    {
+      "en": "rules",
+      "it": "regole"
+    },
+    {
+      "en": "complicated",
+      "it": "complicato"
+    },
+    {
+      "en": "finished",
+      "it": "finimmo"
+    },
+    {
+      "en": "day",
+      "it": "giornata"
+    },
+    {
+      "en": "dim",
+      "it": "dim (in dim sum)"
+    },
+    {
+      "en": "sum",
+      "it": "sum (in dim sum)"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "restaurant",
+      "it": "ristorante"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    }
+  ]
+}

@@ -1,0 +1,978 @@
+{
+  "id": "en.reading.travel-digital-nomads",
+  "level": "B2",
+  "topic": "travel",
+  "title": "The Rise of the Digital Nomad",
+  "titleIt": "L'ascesa del nomade digitale",
+  "sentences": [
+    {
+      "en": "Five years ago, Rachel worked as a graphic designer in a downtown office in Seattle.",
+      "it": "Cinque anni fa Rachel lavorava come grafica in un ufficio in centro a Seattle."
+    },
+    {
+      "en": "Today, she does exactly the same job, but from a different country every few months.",
+      "it": "Oggi fa esattamente lo stesso lavoro, ma da un paese diverso ogni pochi mesi."
+    },
+    {
+      "en": "So far, she has lived in Mexico, Portugal, Thailand, and Colombia, carrying little more than a laptop and a backpack.",
+      "it": "Finora ha vissuto in Messico, Portogallo, Thailandia e Colombia, portando con sé poco più di un portatile e uno zaino."
+    },
+    {
+      "en": "Rachel is one of a growing number of so-called digital nomads: people who use technology to work remotely while traveling the world.",
+      "it": "Rachel è una dei sempre più numerosi cosiddetti nomadi digitali: persone che usano la tecnologia per lavorare da remoto mentre girano il mondo."
+    },
+    {
+      "en": "The trend existed before 2020, but the pandemic accelerated it dramatically.",
+      "it": "La tendenza esisteva già prima del 2020, ma la pandemia l'ha accelerata enormemente.",
+      "p": true
+    },
+    {
+      "en": "Once companies realized that their employees could work just as effectively from home, many of them stopped caring where \"home\" actually was.",
+      "it": "Quando le aziende si sono rese conto che i dipendenti potevano lavorare altrettanto bene da casa, molte hanno smesso di preoccuparsi di dove si trovasse davvero quella «casa»."
+    },
+    {
+      "en": "Dozens of countries, from Estonia to Costa Rica, have since introduced special visas designed to attract remote workers.",
+      "it": "Da allora decine di paesi, dall'Estonia al Costa Rica, hanno introdotto visti speciali pensati per attirare chi lavora da remoto."
+    },
+    {
+      "en": "The lifestyle certainly has its appeal.",
+      "it": "Questo stile di vita ha certamente il suo fascino.",
+      "p": true
+    },
+    {
+      "en": "Nomads often earn an American salary while paying a fraction of American living costs.",
+      "it": "I nomadi spesso guadagnano uno stipendio americano pagando una frazione del costo della vita americano."
+    },
+    {
+      "en": "They can explore new cultures, learn languages, and swap gray winters for tropical beaches.",
+      "it": "Possono scoprire nuove culture, imparare lingue e scambiare inverni grigi con spiagge tropicali."
+    },
+    {
+      "en": "Yet the reality is less glamorous than the photos on social media suggest.",
+      "it": "Eppure la realtà è meno affascinante di quanto suggeriscano le foto sui social.",
+      "p": true
+    },
+    {
+      "en": "Rachel admits that she sometimes feels lonely and that maintaining friendships is difficult when you never stay anywhere for long.",
+      "it": "Rachel ammette di sentirsi a volte sola e che mantenere le amicizie è difficile quando non ci si ferma mai a lungo da nessuna parte."
+    },
+    {
+      "en": "Unreliable internet connections, time-zone differences, and complicated tax rules add further stress.",
+      "it": "Connessioni internet poco affidabili, differenze di fuso orario e regole fiscali complicate aggiungono altro stress."
+    },
+    {
+      "en": "There is also growing resentment in some popular destinations, where locals complain that wealthy foreigners are driving up rents.",
+      "it": "C'è anche un crescente malcontento in alcune mete popolari, dove la gente del posto si lamenta che gli stranieri ricchi fanno salire gli affitti."
+    },
+    {
+      "en": "\"It's an amazing life,\" Rachel says, \"but it's not a permanent vacation, and it's not for everyone.\"",
+      "it": "«È una vita fantastica», dice Rachel, «ma non è una vacanza permanente e non è per tutti.»"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "digital nomads",
+      "it": "nomadi digitali"
+    },
+    {
+      "en": "five years ago",
+      "it": "cinque anni fa"
+    },
+    {
+      "en": "worked as a graphic designer",
+      "it": "lavorava come grafica"
+    },
+    {
+      "en": "graphic designer",
+      "it": "grafico, grafica"
+    },
+    {
+      "en": "a downtown office",
+      "it": "un ufficio in centro"
+    },
+    {
+      "en": "exactly the same job",
+      "it": "esattamente lo stesso lavoro"
+    },
+    {
+      "en": "every few months",
+      "it": "ogni pochi mesi"
+    },
+    {
+      "en": "so far",
+      "it": "finora"
+    },
+    {
+      "en": "little more than",
+      "it": "poco più di"
+    },
+    {
+      "en": "a growing number of",
+      "it": "un numero crescente di"
+    },
+    {
+      "en": "so-called",
+      "it": "cosiddetti"
+    },
+    {
+      "en": "work remotely",
+      "it": "lavorare da remoto"
+    },
+    {
+      "en": "while traveling the world",
+      "it": "mentre girano il mondo"
+    },
+    {
+      "en": "the trend existed before 2020",
+      "it": "la tendenza esisteva già prima del 2020"
+    },
+    {
+      "en": "accelerated it dramatically",
+      "it": "l'ha accelerata enormemente"
+    },
+    {
+      "en": "once companies realized",
+      "it": "quando le aziende si sono rese conto"
+    },
+    {
+      "en": "just as effectively",
+      "it": "altrettanto bene"
+    },
+    {
+      "en": "stopped caring",
+      "it": "hanno smesso di preoccuparsi"
+    },
+    {
+      "en": "where home actually was",
+      "it": "dove si trovasse davvero la casa"
+    },
+    {
+      "en": "dozens of countries",
+      "it": "decine di paesi"
+    },
+    {
+      "en": "Costa Rica",
+      "it": "Costa Rica"
+    },
+    {
+      "en": "have since introduced",
+      "it": "da allora hanno introdotto"
+    },
+    {
+      "en": "special visas",
+      "it": "visti speciali"
+    },
+    {
+      "en": "designed to attract remote workers",
+      "it": "pensati per attirare chi lavora da remoto"
+    },
+    {
+      "en": "the lifestyle certainly has its appeal",
+      "it": "questo stile di vita ha certamente il suo fascino"
+    },
+    {
+      "en": "an American salary",
+      "it": "uno stipendio americano"
+    },
+    {
+      "en": "a fraction of",
+      "it": "una frazione di"
+    },
+    {
+      "en": "living costs",
+      "it": "costo della vita"
+    },
+    {
+      "en": "explore new cultures",
+      "it": "scoprire nuove culture"
+    },
+    {
+      "en": "learn languages",
+      "it": "imparare lingue"
+    },
+    {
+      "en": "swap gray winters for tropical beaches",
+      "it": "scambiare inverni grigi con spiagge tropicali"
+    },
+    {
+      "en": "less glamorous than",
+      "it": "meno affascinante di"
+    },
+    {
+      "en": "social media",
+      "it": "social"
+    },
+    {
+      "en": "feels lonely",
+      "it": "si sente sola"
+    },
+    {
+      "en": "maintaining friendships",
+      "it": "mantenere le amicizie"
+    },
+    {
+      "en": "never stay anywhere for long",
+      "it": "non ci si ferma mai a lungo da nessuna parte"
+    },
+    {
+      "en": "unreliable internet connections",
+      "it": "connessioni internet poco affidabili"
+    },
+    {
+      "en": "time-zone differences",
+      "it": "differenze di fuso orario"
+    },
+    {
+      "en": "complicated tax rules",
+      "it": "regole fiscali complicate"
+    },
+    {
+      "en": "add further stress",
+      "it": "aggiungono altro stress"
+    },
+    {
+      "en": "growing resentment",
+      "it": "crescente malcontento"
+    },
+    {
+      "en": "popular destinations",
+      "it": "mete popolari"
+    },
+    {
+      "en": "wealthy foreigners",
+      "it": "stranieri ricchi"
+    },
+    {
+      "en": "are driving up rents",
+      "it": "fanno salire gli affitti"
+    },
+    {
+      "en": "an amazing life",
+      "it": "una vita fantastica"
+    },
+    {
+      "en": "a permanent vacation",
+      "it": "una vacanza permanente"
+    },
+    {
+      "en": "not for everyone",
+      "it": "non è per tutti"
+    },
+    {
+      "en": "digital",
+      "it": "digitale"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "Rachel",
+      "it": "Rachel (nome)"
+    },
+    {
+      "en": "worked",
+      "it": "lavorava"
+    },
+    {
+      "en": "graphic",
+      "it": "grafico"
+    },
+    {
+      "en": "designer",
+      "it": "designer"
+    },
+    {
+      "en": "downtown",
+      "it": "in centro"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "Seattle",
+      "it": "Seattle"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "exactly",
+      "it": "esattamente"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "far",
+      "it": "lontano (so far: finora)"
+    },
+    {
+      "en": "lived",
+      "it": "vissuto"
+    },
+    {
+      "en": "Mexico",
+      "it": "Messico"
+    },
+    {
+      "en": "Portugal",
+      "it": "Portogallo"
+    },
+    {
+      "en": "Thailand",
+      "it": "Thailandia"
+    },
+    {
+      "en": "Colombia",
+      "it": "Colombia"
+    },
+    {
+      "en": "carrying",
+      "it": "portando"
+    },
+    {
+      "en": "laptop",
+      "it": "portatile"
+    },
+    {
+      "en": "backpack",
+      "it": "zaino"
+    },
+    {
+      "en": "growing",
+      "it": "crescente"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "nomads",
+      "it": "nomadi"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "use",
+      "it": "usano"
+    },
+    {
+      "en": "technology",
+      "it": "tecnologia"
+    },
+    {
+      "en": "work",
+      "it": "lavorare"
+    },
+    {
+      "en": "remotely",
+      "it": "da remoto"
+    },
+    {
+      "en": "traveling",
+      "it": "viaggiando"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "trend",
+      "it": "tendenza"
+    },
+    {
+      "en": "existed",
+      "it": "esisteva"
+    },
+    {
+      "en": "2020",
+      "it": "2020"
+    },
+    {
+      "en": "pandemic",
+      "it": "pandemia"
+    },
+    {
+      "en": "accelerated",
+      "it": "accelerato"
+    },
+    {
+      "en": "dramatically",
+      "it": "enormemente"
+    },
+    {
+      "en": "companies",
+      "it": "aziende"
+    },
+    {
+      "en": "realized",
+      "it": "si resero conto"
+    },
+    {
+      "en": "employees",
+      "it": "dipendenti"
+    },
+    {
+      "en": "effectively",
+      "it": "efficacemente"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "stopped",
+      "it": "smisero"
+    },
+    {
+      "en": "caring",
+      "it": "preoccuparsi"
+    },
+    {
+      "en": "actually",
+      "it": "davvero"
+    },
+    {
+      "en": "dozens",
+      "it": "decine"
+    },
+    {
+      "en": "countries",
+      "it": "paesi"
+    },
+    {
+      "en": "Estonia",
+      "it": "Estonia"
+    },
+    {
+      "en": "Costa",
+      "it": "Costa (in Costa Rica)"
+    },
+    {
+      "en": "Rica",
+      "it": "Rica (in Costa Rica)"
+    },
+    {
+      "en": "introduced",
+      "it": "introdotto"
+    },
+    {
+      "en": "special",
+      "it": "speciale"
+    },
+    {
+      "en": "visas",
+      "it": "visti"
+    },
+    {
+      "en": "designed",
+      "it": "pensato"
+    },
+    {
+      "en": "attract",
+      "it": "attirare"
+    },
+    {
+      "en": "remote",
+      "it": "a distanza"
+    },
+    {
+      "en": "workers",
+      "it": "lavoratori"
+    },
+    {
+      "en": "lifestyle",
+      "it": "stile di vita"
+    },
+    {
+      "en": "certainly",
+      "it": "certamente"
+    },
+    {
+      "en": "appeal",
+      "it": "fascino"
+    },
+    {
+      "en": "earn",
+      "it": "guadagnano"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "salary",
+      "it": "stipendio"
+    },
+    {
+      "en": "paying",
+      "it": "pagando"
+    },
+    {
+      "en": "fraction",
+      "it": "frazione"
+    },
+    {
+      "en": "living",
+      "it": "vita"
+    },
+    {
+      "en": "costs",
+      "it": "costi"
+    },
+    {
+      "en": "explore",
+      "it": "esplorare"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "cultures",
+      "it": "culture"
+    },
+    {
+      "en": "learn",
+      "it": "imparare"
+    },
+    {
+      "en": "languages",
+      "it": "lingue"
+    },
+    {
+      "en": "swap",
+      "it": "scambiare"
+    },
+    {
+      "en": "gray",
+      "it": "grigio"
+    },
+    {
+      "en": "winters",
+      "it": "inverni"
+    },
+    {
+      "en": "tropical",
+      "it": "tropicale"
+    },
+    {
+      "en": "beaches",
+      "it": "spiagge"
+    },
+    {
+      "en": "yet",
+      "it": "eppure"
+    },
+    {
+      "en": "reality",
+      "it": "realtà"
+    },
+    {
+      "en": "glamorous",
+      "it": "affascinante"
+    },
+    {
+      "en": "photos",
+      "it": "foto"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "media",
+      "it": "media"
+    },
+    {
+      "en": "suggest",
+      "it": "suggeriscono"
+    },
+    {
+      "en": "admits",
+      "it": "ammette"
+    },
+    {
+      "en": "feels",
+      "it": "si sente"
+    },
+    {
+      "en": "lonely",
+      "it": "solo"
+    },
+    {
+      "en": "maintaining",
+      "it": "mantenere"
+    },
+    {
+      "en": "friendships",
+      "it": "amicizie"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "stay",
+      "it": "fermarsi"
+    },
+    {
+      "en": "anywhere",
+      "it": "da nessuna parte"
+    },
+    {
+      "en": "long",
+      "it": "a lungo"
+    },
+    {
+      "en": "unreliable",
+      "it": "inaffidabile"
+    },
+    {
+      "en": "internet",
+      "it": "internet"
+    },
+    {
+      "en": "connections",
+      "it": "connessioni"
+    },
+    {
+      "en": "time-zone",
+      "it": "di fuso orario"
+    },
+    {
+      "en": "differences",
+      "it": "differenze"
+    },
+    {
+      "en": "complicated",
+      "it": "complicato"
+    },
+    {
+      "en": "tax",
+      "it": "fiscale"
+    },
+    {
+      "en": "rules",
+      "it": "regole"
+    },
+    {
+      "en": "add",
+      "it": "aggiungono"
+    },
+    {
+      "en": "further",
+      "it": "ulteriore"
+    },
+    {
+      "en": "stress",
+      "it": "stress"
+    },
+    {
+      "en": "resentment",
+      "it": "risentimento"
+    },
+    {
+      "en": "popular",
+      "it": "popolare"
+    },
+    {
+      "en": "destinations",
+      "it": "mete"
+    },
+    {
+      "en": "locals",
+      "it": "gente del posto"
+    },
+    {
+      "en": "complain",
+      "it": "si lamentano"
+    },
+    {
+      "en": "wealthy",
+      "it": "ricco"
+    },
+    {
+      "en": "foreigners",
+      "it": "stranieri"
+    },
+    {
+      "en": "driving",
+      "it": "spingendo (driving up: facendo salire)"
+    },
+    {
+      "en": "rents",
+      "it": "affitti"
+    },
+    {
+      "en": "amazing",
+      "it": "fantastico"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "permanent",
+      "it": "permanente"
+    },
+    {
+      "en": "vacation",
+      "it": "vacanza"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    }
+  ]
+}

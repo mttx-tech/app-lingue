@@ -1,0 +1,602 @@
+{
+  "id": "en.reading.city-without-a-car",
+  "level": "A2",
+  "topic": "city",
+  "title": "Getting Around Without a Car",
+  "titleIt": "Spostarsi senza macchina",
+  "sentences": [
+    {
+      "en": "In most American cities, people drive everywhere.",
+      "it": "Nella maggior parte delle città americane la gente va dappertutto in macchina."
+    },
+    {
+      "en": "But in Portland, Oregon, many people choose to live without a car.",
+      "it": "Ma a Portland, nell'Oregon, molte persone scelgono di vivere senza macchina."
+    },
+    {
+      "en": "Daniel is one of them.",
+      "it": "Daniel è una di loro."
+    },
+    {
+      "en": "Every morning, Daniel rides his bike to work.",
+      "it": "Ogni mattina Daniel va al lavoro in bici.",
+      "p": true
+    },
+    {
+      "en": "Portland has more than five hundred kilometers of bike lanes, so it's safe and easy.",
+      "it": "Portland ha più di cinquecento chilometri di piste ciclabili, quindi è sicuro e facile."
+    },
+    {
+      "en": "When it rains, which happens a lot in Portland, he takes the light rail.",
+      "it": "Quando piove, cosa che a Portland succede spesso, prende la metropolitana leggera."
+    },
+    {
+      "en": "The trains are clean, and they come every ten minutes.",
+      "it": "I treni sono puliti e passano ogni dieci minuti."
+    },
+    {
+      "en": "On weekends, Daniel walks to the farmers market and the shops in his neighborhood.",
+      "it": "Nel fine settimana Daniel va a piedi al mercato dei contadini e nei negozi del suo quartiere.",
+      "p": true
+    },
+    {
+      "en": "If he needs to go somewhere far, he rents a car for a few hours with an app.",
+      "it": "Se deve andare in un posto lontano, noleggia un'auto per qualche ora con un'app."
+    },
+    {
+      "en": "Daniel says that living without a car saves him almost ten thousand dollars a year.",
+      "it": "Daniel dice che vivere senza macchina gli fa risparmiare quasi diecimila dollari all'anno.",
+      "p": true
+    },
+    {
+      "en": "He doesn't pay for gas, insurance, or parking.",
+      "it": "Non paga benzina, assicurazione o parcheggio."
+    },
+    {
+      "en": "He's also healthier, because he exercises every day without going to the gym.",
+      "it": "È anche più in forma, perché fa movimento tutti i giorni senza andare in palestra."
+    },
+    {
+      "en": "\"The only problem,\" he says, \"is when I have to carry a new sofa home!\"",
+      "it": "«L'unico problema», dice, «è quando devo portare a casa un divano nuovo!»"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "in most American cities",
+      "it": "nella maggior parte delle città americane"
+    },
+    {
+      "en": "drive everywhere",
+      "it": "va dappertutto in macchina"
+    },
+    {
+      "en": "Portland, Oregon",
+      "it": "Portland, nell'Oregon"
+    },
+    {
+      "en": "choose to live",
+      "it": "scelgono di vivere"
+    },
+    {
+      "en": "one of them",
+      "it": "una di loro"
+    },
+    {
+      "en": "every morning",
+      "it": "ogni mattina"
+    },
+    {
+      "en": "rides his bike to work",
+      "it": "va al lavoro in bici"
+    },
+    {
+      "en": "five hundred kilometers",
+      "it": "cinquecento chilometri"
+    },
+    {
+      "en": "bike lanes",
+      "it": "piste ciclabili"
+    },
+    {
+      "en": "safe and easy",
+      "it": "sicuro e facile"
+    },
+    {
+      "en": "which happens a lot",
+      "it": "cosa che succede spesso"
+    },
+    {
+      "en": "light rail",
+      "it": "metropolitana leggera"
+    },
+    {
+      "en": "every ten minutes",
+      "it": "ogni dieci minuti"
+    },
+    {
+      "en": "on weekends",
+      "it": "nel fine settimana"
+    },
+    {
+      "en": "farmers market",
+      "it": "mercato dei contadini"
+    },
+    {
+      "en": "in his neighborhood",
+      "it": "del suo quartiere"
+    },
+    {
+      "en": "go somewhere far",
+      "it": "andare in un posto lontano"
+    },
+    {
+      "en": "rents a car",
+      "it": "noleggia un'auto"
+    },
+    {
+      "en": "for a few hours",
+      "it": "per qualche ora"
+    },
+    {
+      "en": "with an app",
+      "it": "con un'app"
+    },
+    {
+      "en": "saves him almost ten thousand dollars a year",
+      "it": "gli fa risparmiare quasi diecimila dollari all'anno"
+    },
+    {
+      "en": "pay for gas, insurance, or parking",
+      "it": "pagare benzina, assicurazione o parcheggio"
+    },
+    {
+      "en": "he exercises every day",
+      "it": "fa movimento tutti i giorni"
+    },
+    {
+      "en": "without going to the gym",
+      "it": "senza andare in palestra"
+    },
+    {
+      "en": "the only problem",
+      "it": "l'unico problema"
+    },
+    {
+      "en": "carry a new sofa home",
+      "it": "portare a casa un divano nuovo"
+    },
+    {
+      "en": "car",
+      "it": "macchina, auto"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "people",
+      "it": "gente, persone"
+    },
+    {
+      "en": "drive",
+      "it": "andare in macchina"
+    },
+    {
+      "en": "everywhere",
+      "it": "dappertutto"
+    },
+    {
+      "en": "Portland",
+      "it": "Portland (città)"
+    },
+    {
+      "en": "Oregon",
+      "it": "Oregon (stato americano)"
+    },
+    {
+      "en": "choose",
+      "it": "scelgono"
+    },
+    {
+      "en": "Daniel",
+      "it": "Daniel (nome)"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "rides",
+      "it": "va (in bici)"
+    },
+    {
+      "en": "bike",
+      "it": "bici"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "kilometers",
+      "it": "chilometri"
+    },
+    {
+      "en": "lanes",
+      "it": "corsie"
+    },
+    {
+      "en": "safe",
+      "it": "sicuro"
+    },
+    {
+      "en": "easy",
+      "it": "facile"
+    },
+    {
+      "en": "rains",
+      "it": "piove"
+    },
+    {
+      "en": "happens",
+      "it": "succede"
+    },
+    {
+      "en": "takes",
+      "it": "prende"
+    },
+    {
+      "en": "light",
+      "it": "leggero"
+    },
+    {
+      "en": "rail",
+      "it": "ferrovia"
+    },
+    {
+      "en": "trains",
+      "it": "treni"
+    },
+    {
+      "en": "clean",
+      "it": "pulito"
+    },
+    {
+      "en": "come",
+      "it": "passano"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "weekends",
+      "it": "fine settimana"
+    },
+    {
+      "en": "walks",
+      "it": "va a piedi"
+    },
+    {
+      "en": "farmers",
+      "it": "contadini"
+    },
+    {
+      "en": "market",
+      "it": "mercato"
+    },
+    {
+      "en": "shops",
+      "it": "negozi"
+    },
+    {
+      "en": "neighborhood",
+      "it": "quartiere"
+    },
+    {
+      "en": "needs",
+      "it": "deve"
+    },
+    {
+      "en": "somewhere",
+      "it": "da qualche parte"
+    },
+    {
+      "en": "far",
+      "it": "lontano"
+    },
+    {
+      "en": "rents",
+      "it": "noleggia"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "app",
+      "it": "app"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "living",
+      "it": "vivere"
+    },
+    {
+      "en": "saves",
+      "it": "fa risparmiare"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "pay",
+      "it": "pagare"
+    },
+    {
+      "en": "gas",
+      "it": "benzina"
+    },
+    {
+      "en": "insurance",
+      "it": "assicurazione"
+    },
+    {
+      "en": "parking",
+      "it": "parcheggio"
+    },
+    {
+      "en": "healthier",
+      "it": "più in salute"
+    },
+    {
+      "en": "exercises",
+      "it": "fa movimento"
+    },
+    {
+      "en": "going",
+      "it": "andare"
+    },
+    {
+      "en": "gym",
+      "it": "palestra"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "carry",
+      "it": "portare"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "sofa",
+      "it": "divano"
+    },
+    {
+      "en": "home",
+      "it": "a casa"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "he's",
+      "it": "lui è, lui ha"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "doesn't",
+      "it": "non (lui, lei)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    }
+  ]
+}

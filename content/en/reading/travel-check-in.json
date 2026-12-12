@@ -1,0 +1,423 @@
+{
+  "id": "en.reading.travel-check-in",
+  "level": "A1",
+  "topic": "travel",
+  "title": "At the Check-in Desk",
+  "titleIt": "Al banco dell'accettazione",
+  "speakers": {
+    "A": "Agent",
+    "B": "Passenger"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Good morning. Where are you flying today?",
+      "it": "Buongiorno. Dove vola oggi?",
+      "speaker": "A"
+    },
+    {
+      "en": "To Denver.",
+      "it": "A Denver.",
+      "speaker": "B"
+    },
+    {
+      "en": "Can I see your passport, please?",
+      "it": "Posso vedere il passaporto, per favore?",
+      "speaker": "A"
+    },
+    {
+      "en": "Here you are.",
+      "it": "Ecco a lei.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you. Do you have any bags to check?",
+      "it": "Grazie. Ha bagagli da imbarcare?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, this suitcase.",
+      "it": "Sì, questa valigia.",
+      "speaker": "B"
+    },
+    {
+      "en": "Please put it on the scale.",
+      "it": "La metta sulla bilancia, per favore.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "It's twenty-two kilos. That's fine.",
+      "it": "Sono ventidue chili. Va bene.",
+      "speaker": "A"
+    },
+    {
+      "en": "Can I have a window seat?",
+      "it": "Posso avere un posto al finestrino?",
+      "speaker": "B"
+    },
+    {
+      "en": "Sorry, the window seats are all taken.",
+      "it": "Mi dispiace, i posti al finestrino sono tutti occupati.",
+      "speaker": "A"
+    },
+    {
+      "en": "Is an aisle seat okay?",
+      "it": "Va bene un posto sul corridoio?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, that's okay.",
+      "it": "Sì, va bene.",
+      "speaker": "B"
+    },
+    {
+      "en": "Here's your boarding pass.",
+      "it": "Ecco la sua carta d'imbarco.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Your flight leaves from gate twelve.",
+      "it": "Il suo volo parte dal gate dodici.",
+      "speaker": "A"
+    },
+    {
+      "en": "Boarding starts at nine forty.",
+      "it": "L'imbarco comincia alle nove e quaranta.",
+      "speaker": "A"
+    },
+    {
+      "en": "Is the flight on time?",
+      "it": "Il volo è in orario?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, it is. Have a nice flight!",
+      "it": "Sì. Buon volo!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "good morning",
+      "it": "buongiorno"
+    },
+    {
+      "en": "where are you flying today",
+      "it": "dove vola oggi"
+    },
+    {
+      "en": "can I see your passport",
+      "it": "posso vedere il passaporto"
+    },
+    {
+      "en": "here you are",
+      "it": "ecco a lei"
+    },
+    {
+      "en": "bags to check",
+      "it": "bagagli da imbarcare"
+    },
+    {
+      "en": "put it on the scale",
+      "it": "la metta sulla bilancia"
+    },
+    {
+      "en": "twenty-two kilos",
+      "it": "ventidue chili"
+    },
+    {
+      "en": "that's fine",
+      "it": "va bene"
+    },
+    {
+      "en": "window seat",
+      "it": "posto al finestrino"
+    },
+    {
+      "en": "window seats",
+      "it": "posti al finestrino"
+    },
+    {
+      "en": "are all taken",
+      "it": "sono tutti occupati"
+    },
+    {
+      "en": "aisle seat",
+      "it": "posto sul corridoio"
+    },
+    {
+      "en": "boarding pass",
+      "it": "carta d'imbarco"
+    },
+    {
+      "en": "leaves from gate twelve",
+      "it": "parte dal gate dodici"
+    },
+    {
+      "en": "boarding starts",
+      "it": "l'imbarco comincia"
+    },
+    {
+      "en": "at nine forty",
+      "it": "alle nove e quaranta"
+    },
+    {
+      "en": "on time",
+      "it": "in orario"
+    },
+    {
+      "en": "have a nice flight",
+      "it": "buon volo"
+    },
+    {
+      "en": "Agent",
+      "it": "addetto"
+    },
+    {
+      "en": "Passenger",
+      "it": "passeggero"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "flying",
+      "it": "volando"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "Denver",
+      "it": "Denver (città)"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "passport",
+      "it": "passaporto"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "bags",
+      "it": "bagagli, borse"
+    },
+    {
+      "en": "check",
+      "it": "imbarcare (il bagaglio), controllare"
+    },
+    {
+      "en": "suitcase",
+      "it": "valigia"
+    },
+    {
+      "en": "put",
+      "it": "mettere"
+    },
+    {
+      "en": "scale",
+      "it": "bilancia"
+    },
+    {
+      "en": "twenty-two",
+      "it": "ventidue"
+    },
+    {
+      "en": "kilos",
+      "it": "chili"
+    },
+    {
+      "en": "fine",
+      "it": "bene"
+    },
+    {
+      "en": "window",
+      "it": "finestrino"
+    },
+    {
+      "en": "seat",
+      "it": "posto"
+    },
+    {
+      "en": "sorry",
+      "it": "mi dispiace"
+    },
+    {
+      "en": "seats",
+      "it": "posti"
+    },
+    {
+      "en": "taken",
+      "it": "occupato"
+    },
+    {
+      "en": "aisle",
+      "it": "corridoio"
+    },
+    {
+      "en": "boarding",
+      "it": "imbarco"
+    },
+    {
+      "en": "pass",
+      "it": "lasciapassare (boarding pass: carta d'imbarco)"
+    },
+    {
+      "en": "flight",
+      "it": "volo"
+    },
+    {
+      "en": "leaves",
+      "it": "parte"
+    },
+    {
+      "en": "gate",
+      "it": "uscita d'imbarco"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "starts",
+      "it": "comincia"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "time",
+      "it": "orario, tempo"
+    },
+    {
+      "en": "nice",
+      "it": "bello"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "nine",
+      "it": "nove"
+    }
+  ]
+}

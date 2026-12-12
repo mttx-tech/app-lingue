@@ -1,0 +1,922 @@
+{
+  "id": "en.reading.city-detroit-comeback",
+  "level": "B2",
+  "topic": "city",
+  "title": "The Comeback of Detroit",
+  "titleIt": "La rinascita di Detroit",
+  "sentences": [
+    {
+      "en": "In the 1950s, Detroit was one of the richest cities in America.",
+      "it": "Negli anni Cinquanta Detroit era una delle città più ricche d'America."
+    },
+    {
+      "en": "Known as the Motor City, it was the center of the American car industry, and nearly two million people lived there.",
+      "it": "Conosciuta come Motor City, era il centro dell'industria automobilistica americana e ci vivevano quasi due milioni di persone."
+    },
+    {
+      "en": "Well-paid factory jobs allowed workers without a college education to buy homes and cars and send their children to university.",
+      "it": "I lavori in fabbrica ben pagati permettevano agli operai senza laurea di comprare casa e auto e di mandare i figli all'università."
+    },
+    {
+      "en": "Over the following decades, however, the city went into a long and painful decline.",
+      "it": "Nei decenni successivi, però, la città è entrata in un declino lungo e doloroso.",
+      "p": true
+    },
+    {
+      "en": "Car companies moved their factories to the suburbs, to other states, and eventually abroad.",
+      "it": "Le case automobilistiche hanno spostato le fabbriche in periferia, in altri stati e infine all'estero."
+    },
+    {
+      "en": "Racial tensions and riots in 1967 accelerated the departure of middle-class families.",
+      "it": "Le tensioni razziali e le rivolte del 1967 hanno accelerato la partenza delle famiglie della classe media."
+    },
+    {
+      "en": "By 2013, the population had fallen below seven hundred thousand, tens of thousands of houses stood empty, and the city declared bankruptcy, the largest municipal bankruptcy in American history.",
+      "it": "Nel 2013 la popolazione era scesa sotto i settecentomila abitanti, decine di migliaia di case erano vuote e la città ha dichiarato bancarotta, il più grande fallimento di un comune nella storia americana."
+    },
+    {
+      "en": "Since then, however, Detroit has begun a remarkable recovery.",
+      "it": "Da allora, però, Detroit ha cominciato una ripresa notevole.",
+      "p": true
+    },
+    {
+      "en": "Downtown, abandoned office buildings have been turned into hotels and apartments, and new restaurants and shops have opened.",
+      "it": "In centro, palazzi di uffici abbandonati sono stati trasformati in alberghi e appartamenti e hanno aperto nuovi ristoranti e negozi."
+    },
+    {
+      "en": "Empty lots have become community gardens and urban farms.",
+      "it": "I terreni abbandonati sono diventati orti comunitari e fattorie urbane."
+    },
+    {
+      "en": "The historic Michigan Central Station, a symbol of the city's decline that stood empty for thirty years, was restored by Ford and reopened in 2024.",
+      "it": "La storica stazione Michigan Central, simbolo del declino della città e rimasta vuota per trent'anni, è stata restaurata dalla Ford e riaperta nel 2024."
+    },
+    {
+      "en": "Still, the comeback is far from complete.",
+      "it": "Eppure la rinascita è tutt'altro che completa.",
+      "p": true
+    },
+    {
+      "en": "Many neighborhoods outside the center remain poor, and some long-time residents feel that the new investment has benefited newcomers more than the people who stayed through the hard times.",
+      "it": "Molti quartieri fuori dal centro restano poveri e alcuni residenti di lunga data hanno l'impressione che i nuovi investimenti abbiano favorito i nuovi arrivati più di chi è rimasto nei momenti difficili."
+    },
+    {
+      "en": "Detroit's story is a reminder that cities can die and be reborn, but also that recovery rarely reaches everyone at the same time.",
+      "it": "La storia di Detroit ricorda che le città possono morire e rinascere, ma anche che la ripresa raramente arriva a tutti nello stesso momento."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "in the 1950s",
+      "it": "negli anni Cinquanta"
+    },
+    {
+      "en": "one of the richest cities",
+      "it": "una delle città più ricche"
+    },
+    {
+      "en": "known as the Motor City",
+      "it": "conosciuta come Motor City (città dell'automobile)"
+    },
+    {
+      "en": "the American car industry",
+      "it": "l'industria automobilistica americana"
+    },
+    {
+      "en": "nearly two million people",
+      "it": "quasi due milioni di persone"
+    },
+    {
+      "en": "well-paid factory jobs",
+      "it": "lavori in fabbrica ben pagati"
+    },
+    {
+      "en": "without a college education",
+      "it": "senza laurea"
+    },
+    {
+      "en": "send their children to university",
+      "it": "mandare i figli all'università"
+    },
+    {
+      "en": "over the following decades",
+      "it": "nei decenni successivi"
+    },
+    {
+      "en": "went into a long and painful decline",
+      "it": "è entrata in un declino lungo e doloroso"
+    },
+    {
+      "en": "car companies",
+      "it": "case automobilistiche"
+    },
+    {
+      "en": "to other states",
+      "it": "in altri stati"
+    },
+    {
+      "en": "eventually abroad",
+      "it": "infine all'estero"
+    },
+    {
+      "en": "racial tensions and riots",
+      "it": "tensioni razziali e rivolte"
+    },
+    {
+      "en": "in 1967",
+      "it": "nel 1967"
+    },
+    {
+      "en": "accelerated the departure of",
+      "it": "hanno accelerato la partenza di"
+    },
+    {
+      "en": "middle-class families",
+      "it": "famiglie della classe media"
+    },
+    {
+      "en": "by 2013",
+      "it": "nel 2013"
+    },
+    {
+      "en": "had fallen below seven hundred thousand",
+      "it": "era scesa sotto i settecentomila"
+    },
+    {
+      "en": "tens of thousands of houses",
+      "it": "decine di migliaia di case"
+    },
+    {
+      "en": "stood empty",
+      "it": "erano vuote"
+    },
+    {
+      "en": "declared bankruptcy",
+      "it": "ha dichiarato bancarotta"
+    },
+    {
+      "en": "the largest municipal bankruptcy",
+      "it": "il più grande fallimento di un comune"
+    },
+    {
+      "en": "in American history",
+      "it": "nella storia americana"
+    },
+    {
+      "en": "since then",
+      "it": "da allora"
+    },
+    {
+      "en": "has begun a remarkable recovery",
+      "it": "ha cominciato una ripresa notevole"
+    },
+    {
+      "en": "abandoned office buildings",
+      "it": "palazzi di uffici abbandonati"
+    },
+    {
+      "en": "have been turned into",
+      "it": "sono stati trasformati in"
+    },
+    {
+      "en": "empty lots",
+      "it": "terreni abbandonati"
+    },
+    {
+      "en": "community gardens",
+      "it": "orti comunitari"
+    },
+    {
+      "en": "urban farms",
+      "it": "fattorie urbane"
+    },
+    {
+      "en": "Michigan Central Station",
+      "it": "stazione Michigan Central (Detroit)"
+    },
+    {
+      "en": "a symbol of the city's decline",
+      "it": "un simbolo del declino della città"
+    },
+    {
+      "en": "for thirty years",
+      "it": "per trent'anni"
+    },
+    {
+      "en": "was restored by Ford",
+      "it": "è stata restaurata dalla Ford"
+    },
+    {
+      "en": "reopened in 2024",
+      "it": "riaperta nel 2024"
+    },
+    {
+      "en": "far from complete",
+      "it": "tutt'altro che completa"
+    },
+    {
+      "en": "outside the center",
+      "it": "fuori dal centro"
+    },
+    {
+      "en": "remain poor",
+      "it": "restano poveri"
+    },
+    {
+      "en": "long-time residents",
+      "it": "residenti di lunga data"
+    },
+    {
+      "en": "the new investment",
+      "it": "i nuovi investimenti"
+    },
+    {
+      "en": "has benefited newcomers",
+      "it": "ha favorito i nuovi arrivati"
+    },
+    {
+      "en": "stayed through the hard times",
+      "it": "sono rimasti nei momenti difficili"
+    },
+    {
+      "en": "is a reminder that",
+      "it": "ricorda che"
+    },
+    {
+      "en": "die and be reborn",
+      "it": "morire e rinascere"
+    },
+    {
+      "en": "rarely reaches everyone",
+      "it": "raramente arriva a tutti"
+    },
+    {
+      "en": "at the same time",
+      "it": "nello stesso momento"
+    },
+    {
+      "en": "comeback",
+      "it": "rinascita, ritorno"
+    },
+    {
+      "en": "Detroit",
+      "it": "Detroit (città del Michigan)"
+    },
+    {
+      "en": "1950s",
+      "it": "anni Cinquanta"
+    },
+    {
+      "en": "richest",
+      "it": "più ricco"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "America",
+      "it": "America"
+    },
+    {
+      "en": "known",
+      "it": "conosciuto"
+    },
+    {
+      "en": "Motor",
+      "it": "motore"
+    },
+    {
+      "en": "City",
+      "it": "città"
+    },
+    {
+      "en": "center",
+      "it": "centro"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "car",
+      "it": "auto"
+    },
+    {
+      "en": "industry",
+      "it": "industria"
+    },
+    {
+      "en": "nearly",
+      "it": "quasi"
+    },
+    {
+      "en": "million",
+      "it": "milione"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "lived",
+      "it": "vivevano"
+    },
+    {
+      "en": "well-paid",
+      "it": "ben pagato"
+    },
+    {
+      "en": "factory",
+      "it": "fabbrica"
+    },
+    {
+      "en": "jobs",
+      "it": "lavori"
+    },
+    {
+      "en": "allowed",
+      "it": "permettevano"
+    },
+    {
+      "en": "workers",
+      "it": "operai"
+    },
+    {
+      "en": "college",
+      "it": "università"
+    },
+    {
+      "en": "education",
+      "it": "istruzione"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "homes",
+      "it": "case"
+    },
+    {
+      "en": "cars",
+      "it": "auto"
+    },
+    {
+      "en": "send",
+      "it": "mandare"
+    },
+    {
+      "en": "children",
+      "it": "figli"
+    },
+    {
+      "en": "university",
+      "it": "università"
+    },
+    {
+      "en": "following",
+      "it": "successivo"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "went",
+      "it": "entrò"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "painful",
+      "it": "doloroso"
+    },
+    {
+      "en": "decline",
+      "it": "declino"
+    },
+    {
+      "en": "companies",
+      "it": "aziende"
+    },
+    {
+      "en": "moved",
+      "it": "spostarono"
+    },
+    {
+      "en": "factories",
+      "it": "fabbriche"
+    },
+    {
+      "en": "suburbs",
+      "it": "periferia"
+    },
+    {
+      "en": "states",
+      "it": "stati"
+    },
+    {
+      "en": "eventually",
+      "it": "infine"
+    },
+    {
+      "en": "abroad",
+      "it": "all'estero"
+    },
+    {
+      "en": "racial",
+      "it": "razziale"
+    },
+    {
+      "en": "tensions",
+      "it": "tensioni"
+    },
+    {
+      "en": "riots",
+      "it": "rivolte"
+    },
+    {
+      "en": "1967",
+      "it": "1967"
+    },
+    {
+      "en": "accelerated",
+      "it": "accelerarono"
+    },
+    {
+      "en": "departure",
+      "it": "partenza"
+    },
+    {
+      "en": "middle-class",
+      "it": "della classe media"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "2013",
+      "it": "2013"
+    },
+    {
+      "en": "population",
+      "it": "popolazione"
+    },
+    {
+      "en": "fallen",
+      "it": "sceso"
+    },
+    {
+      "en": "below",
+      "it": "sotto"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "tens",
+      "it": "decine"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "houses",
+      "it": "case"
+    },
+    {
+      "en": "stood",
+      "it": "stavano"
+    },
+    {
+      "en": "empty",
+      "it": "vuoto"
+    },
+    {
+      "en": "declared",
+      "it": "dichiarò"
+    },
+    {
+      "en": "bankruptcy",
+      "it": "bancarotta, fallimento"
+    },
+    {
+      "en": "largest",
+      "it": "più grande"
+    },
+    {
+      "en": "municipal",
+      "it": "comunale"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "begun",
+      "it": "cominciato"
+    },
+    {
+      "en": "remarkable",
+      "it": "notevole"
+    },
+    {
+      "en": "recovery",
+      "it": "ripresa"
+    },
+    {
+      "en": "downtown",
+      "it": "in centro"
+    },
+    {
+      "en": "abandoned",
+      "it": "abbandonato"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "buildings",
+      "it": "edifici, palazzi"
+    },
+    {
+      "en": "turned",
+      "it": "trasformato"
+    },
+    {
+      "en": "hotels",
+      "it": "alberghi"
+    },
+    {
+      "en": "apartments",
+      "it": "appartamenti"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "shops",
+      "it": "negozi"
+    },
+    {
+      "en": "opened",
+      "it": "aperto"
+    },
+    {
+      "en": "lots",
+      "it": "terreni"
+    },
+    {
+      "en": "become",
+      "it": "diventato"
+    },
+    {
+      "en": "community",
+      "it": "comunitario"
+    },
+    {
+      "en": "gardens",
+      "it": "orti"
+    },
+    {
+      "en": "urban",
+      "it": "urbano"
+    },
+    {
+      "en": "farms",
+      "it": "fattorie"
+    },
+    {
+      "en": "historic",
+      "it": "storico"
+    },
+    {
+      "en": "Michigan",
+      "it": "Michigan"
+    },
+    {
+      "en": "Central",
+      "it": "centrale"
+    },
+    {
+      "en": "Station",
+      "it": "stazione"
+    },
+    {
+      "en": "symbol",
+      "it": "simbolo"
+    },
+    {
+      "en": "city's",
+      "it": "della città"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "restored",
+      "it": "restaurato"
+    },
+    {
+      "en": "Ford",
+      "it": "Ford (casa automobilistica)"
+    },
+    {
+      "en": "reopened",
+      "it": "riaperto"
+    },
+    {
+      "en": "2024",
+      "it": "2024"
+    },
+    {
+      "en": "still",
+      "it": "eppure"
+    },
+    {
+      "en": "far",
+      "it": "lontano (far from: tutt'altro che)"
+    },
+    {
+      "en": "complete",
+      "it": "completo"
+    },
+    {
+      "en": "neighborhoods",
+      "it": "quartieri"
+    },
+    {
+      "en": "outside",
+      "it": "fuori da"
+    },
+    {
+      "en": "remain",
+      "it": "restano"
+    },
+    {
+      "en": "poor",
+      "it": "povero"
+    },
+    {
+      "en": "long-time",
+      "it": "di lunga data"
+    },
+    {
+      "en": "residents",
+      "it": "residenti"
+    },
+    {
+      "en": "feel",
+      "it": "hanno l'impressione"
+    },
+    {
+      "en": "investment",
+      "it": "investimenti"
+    },
+    {
+      "en": "benefited",
+      "it": "favorito"
+    },
+    {
+      "en": "newcomers",
+      "it": "nuovi arrivati"
+    },
+    {
+      "en": "stayed",
+      "it": "rimasti"
+    },
+    {
+      "en": "hard",
+      "it": "difficile"
+    },
+    {
+      "en": "times",
+      "it": "tempi"
+    },
+    {
+      "en": "Detroit's",
+      "it": "di Detroit"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "reminder",
+      "it": "promemoria"
+    },
+    {
+      "en": "die",
+      "it": "morire"
+    },
+    {
+      "en": "reborn",
+      "it": "rinato"
+    },
+    {
+      "en": "rarely",
+      "it": "raramente"
+    },
+    {
+      "en": "reaches",
+      "it": "raggiunge"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "time",
+      "it": "momento"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    }
+  ]
+}

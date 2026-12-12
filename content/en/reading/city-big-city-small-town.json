@@ -1,0 +1,362 @@
+{
+  "id": "en.reading.city-big-city-small-town",
+  "level": "A1",
+  "topic": "city",
+  "title": "Big City or Small Town?",
+  "titleIt": "Grande città o paesino?",
+  "sentences": [
+    {
+      "en": "My name is Jake. I grew up in a small town in Kansas.",
+      "it": "Mi chiamo Jake. Sono cresciuto in un paesino del Kansas."
+    },
+    {
+      "en": "Now I live in Chicago, a very big city.",
+      "it": "Adesso vivo a Chicago, una città molto grande."
+    },
+    {
+      "en": "In my town, everybody knows everybody.",
+      "it": "Nel mio paese si conoscono tutti.",
+      "p": true
+    },
+    {
+      "en": "It's quiet and safe, and the houses are big.",
+      "it": "È tranquillo e sicuro e le case sono grandi."
+    },
+    {
+      "en": "But there isn't much to do, and there's only one movie theater.",
+      "it": "Ma non c'è molto da fare e c'è un solo cinema."
+    },
+    {
+      "en": "Chicago is very different.",
+      "it": "Chicago è molto diversa.",
+      "p": true
+    },
+    {
+      "en": "There are tall buildings, busy streets, and millions of people.",
+      "it": "Ci sono grattacieli, strade trafficate e milioni di persone."
+    },
+    {
+      "en": "There are museums, concerts, and restaurants from every country.",
+      "it": "Ci sono musei, concerti e ristoranti di ogni paese."
+    },
+    {
+      "en": "But it's noisy, and apartments are small and expensive.",
+      "it": "Ma è rumorosa e gli appartamenti sono piccoli e cari."
+    },
+    {
+      "en": "I like living in Chicago, but sometimes I miss my quiet little town.",
+      "it": "Mi piace vivere a Chicago, ma a volte mi manca il mio paesino tranquillo.",
+      "p": true
+    }
+  ],
+  "glossary": [
+    {
+      "en": "my name is Jake",
+      "it": "mi chiamo Jake"
+    },
+    {
+      "en": "I grew up",
+      "it": "sono cresciuto"
+    },
+    {
+      "en": "a small town",
+      "it": "un paesino"
+    },
+    {
+      "en": "a very big city",
+      "it": "una città molto grande"
+    },
+    {
+      "en": "everybody knows everybody",
+      "it": "si conoscono tutti"
+    },
+    {
+      "en": "quiet and safe",
+      "it": "tranquillo e sicuro"
+    },
+    {
+      "en": "there isn't much to do",
+      "it": "non c'è molto da fare"
+    },
+    {
+      "en": "movie theater",
+      "it": "cinema"
+    },
+    {
+      "en": "very different",
+      "it": "molto diversa"
+    },
+    {
+      "en": "tall buildings",
+      "it": "grattacieli, edifici alti"
+    },
+    {
+      "en": "busy streets",
+      "it": "strade trafficate"
+    },
+    {
+      "en": "millions of people",
+      "it": "milioni di persone"
+    },
+    {
+      "en": "from every country",
+      "it": "di ogni paese"
+    },
+    {
+      "en": "small and expensive",
+      "it": "piccoli e cari"
+    },
+    {
+      "en": "I like living in",
+      "it": "mi piace vivere a"
+    },
+    {
+      "en": "sometimes I miss",
+      "it": "a volte mi manca"
+    },
+    {
+      "en": "my quiet little town",
+      "it": "il mio paesino tranquillo"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "town",
+      "it": "paese, cittadina"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Jake",
+      "it": "Jake (nome)"
+    },
+    {
+      "en": "grew",
+      "it": "crebbi (grew up)"
+    },
+    {
+      "en": "Kansas",
+      "it": "Kansas (stato americano)"
+    },
+    {
+      "en": "Chicago",
+      "it": "Chicago (città)"
+    },
+    {
+      "en": "everybody",
+      "it": "tutti"
+    },
+    {
+      "en": "knows",
+      "it": "conosce"
+    },
+    {
+      "en": "quiet",
+      "it": "tranquillo"
+    },
+    {
+      "en": "safe",
+      "it": "sicuro"
+    },
+    {
+      "en": "houses",
+      "it": "case"
+    },
+    {
+      "en": "movie",
+      "it": "film"
+    },
+    {
+      "en": "theater",
+      "it": "sala (movie theater: cinema)"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "tall",
+      "it": "alto"
+    },
+    {
+      "en": "buildings",
+      "it": "edifici"
+    },
+    {
+      "en": "busy",
+      "it": "trafficato, affollato"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "museums",
+      "it": "musei"
+    },
+    {
+      "en": "concerts",
+      "it": "concerti"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "noisy",
+      "it": "rumoroso"
+    },
+    {
+      "en": "apartments",
+      "it": "appartamenti"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "living",
+      "it": "vivere"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "miss",
+      "it": "mi manca"
+    },
+    {
+      "en": "little",
+      "it": "piccolo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    }
+  ]
+}

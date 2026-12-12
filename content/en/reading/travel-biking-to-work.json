@@ -1,0 +1,710 @@
+{
+  "id": "en.reading.travel-biking-to-work",
+  "level": "B1",
+  "topic": "travel",
+  "title": "Why I Started Biking to Work",
+  "titleIt": "Perché ho cominciato ad andare al lavoro in bici",
+  "sentences": [
+    {
+      "en": "For ten years, I drove to work every day.",
+      "it": "Per dieci anni sono andato al lavoro in macchina tutti i giorni."
+    },
+    {
+      "en": "My office is only eight kilometers from my apartment, but in rush hour the trip often took forty-five minutes.",
+      "it": "Il mio ufficio è a soli otto chilometri da casa, ma all'ora di punta il tragitto spesso richiedeva quarantacinque minuti."
+    },
+    {
+      "en": "I spent that time stuck in traffic, listening to the radio and getting more and more stressed.",
+      "it": "Passavo quel tempo bloccato nel traffico, ascoltando la radio e diventando sempre più nervoso."
+    },
+    {
+      "en": "Last spring, my car needed expensive repairs, and I had to find another way to get to work for two weeks.",
+      "it": "La primavera scorsa la mia macchina aveva bisogno di riparazioni costose e per due settimane ho dovuto trovare un altro modo per andare al lavoro.",
+      "p": true
+    },
+    {
+      "en": "A colleague lent me his old bike, and I decided to give it a try.",
+      "it": "Un collega mi ha prestato la sua vecchia bici e ho deciso di provare."
+    },
+    {
+      "en": "The first day was terrible.",
+      "it": "Il primo giorno è stato terribile."
+    },
+    {
+      "en": "I got lost twice, it started raining, and I arrived at the office wet and sweaty.",
+      "it": "Mi sono perso due volte, ha cominciato a piovere e sono arrivato in ufficio bagnato e sudato."
+    },
+    {
+      "en": "But after a few days, something surprising happened: I started to enjoy it.",
+      "it": "Ma dopo qualche giorno è successa una cosa sorprendente: ha cominciato a piacermi.",
+      "p": true
+    },
+    {
+      "en": "I found a quiet route along the river, and the trip took only twenty-five minutes, which was faster than by car.",
+      "it": "Ho trovato un percorso tranquillo lungo il fiume e il tragitto richiedeva solo venticinque minuti, meno che in macchina."
+    },
+    {
+      "en": "I arrived at work feeling awake and in a good mood.",
+      "it": "Arrivavo al lavoro sveglio e di buon umore."
+    },
+    {
+      "en": "When my car was fixed, I didn't want to go back.",
+      "it": "Quando la macchina è stata aggiustata, non volevo più tornare indietro.",
+      "p": true
+    },
+    {
+      "en": "I bought my own bike, a good raincoat, and a lock.",
+      "it": "Mi sono comprato una bici, un buon impermeabile e un lucchetto."
+    },
+    {
+      "en": "I've saved hundreds of dollars on gas and parking, and I've lost five kilos without going to the gym.",
+      "it": "Ho risparmiato centinaia di dollari di benzina e parcheggio e ho perso cinque chili senza andare in palestra."
+    },
+    {
+      "en": "Now I only use the car on weekends or when it snows.",
+      "it": "Ora uso la macchina solo nel fine settimana o quando nevica."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "for ten years",
+      "it": "per dieci anni"
+    },
+    {
+      "en": "I drove to work",
+      "it": "sono andato al lavoro in macchina"
+    },
+    {
+      "en": "every day",
+      "it": "tutti i giorni"
+    },
+    {
+      "en": "eight kilometers from my apartment",
+      "it": "a otto chilometri da casa"
+    },
+    {
+      "en": "in rush hour",
+      "it": "all'ora di punta"
+    },
+    {
+      "en": "the trip often took",
+      "it": "il tragitto spesso richiedeva"
+    },
+    {
+      "en": "forty-five minutes",
+      "it": "quarantacinque minuti"
+    },
+    {
+      "en": "stuck in traffic",
+      "it": "bloccato nel traffico"
+    },
+    {
+      "en": "listening to the radio",
+      "it": "ascoltando la radio"
+    },
+    {
+      "en": "more and more stressed",
+      "it": "sempre più nervoso"
+    },
+    {
+      "en": "last spring",
+      "it": "la primavera scorsa"
+    },
+    {
+      "en": "expensive repairs",
+      "it": "riparazioni costose"
+    },
+    {
+      "en": "find another way",
+      "it": "trovare un altro modo"
+    },
+    {
+      "en": "get to work",
+      "it": "andare al lavoro"
+    },
+    {
+      "en": "for two weeks",
+      "it": "per due settimane"
+    },
+    {
+      "en": "lent me his old bike",
+      "it": "mi ha prestato la sua vecchia bici"
+    },
+    {
+      "en": "give it a try",
+      "it": "provare"
+    },
+    {
+      "en": "I got lost twice",
+      "it": "mi sono perso due volte"
+    },
+    {
+      "en": "it started raining",
+      "it": "ha cominciato a piovere"
+    },
+    {
+      "en": "wet and sweaty",
+      "it": "bagnato e sudato"
+    },
+    {
+      "en": "something surprising happened",
+      "it": "è successa una cosa sorprendente"
+    },
+    {
+      "en": "a quiet route",
+      "it": "un percorso tranquillo"
+    },
+    {
+      "en": "along the river",
+      "it": "lungo il fiume"
+    },
+    {
+      "en": "twenty-five minutes",
+      "it": "venticinque minuti"
+    },
+    {
+      "en": "faster than by car",
+      "it": "più veloce che in macchina"
+    },
+    {
+      "en": "feeling awake",
+      "it": "sveglio"
+    },
+    {
+      "en": "in a good mood",
+      "it": "di buon umore"
+    },
+    {
+      "en": "my car was fixed",
+      "it": "la macchina è stata aggiustata"
+    },
+    {
+      "en": "go back",
+      "it": "tornare indietro"
+    },
+    {
+      "en": "my own bike",
+      "it": "una bici tutta mia"
+    },
+    {
+      "en": "a good raincoat",
+      "it": "un buon impermeabile"
+    },
+    {
+      "en": "hundreds of dollars",
+      "it": "centinaia di dollari"
+    },
+    {
+      "en": "on gas and parking",
+      "it": "di benzina e parcheggio"
+    },
+    {
+      "en": "I've lost five kilos",
+      "it": "ho perso cinque chili"
+    },
+    {
+      "en": "without going to the gym",
+      "it": "senza andare in palestra"
+    },
+    {
+      "en": "on weekends",
+      "it": "nel fine settimana"
+    },
+    {
+      "en": "when it snows",
+      "it": "quando nevica"
+    },
+    {
+      "en": "started",
+      "it": "cominciai"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "drove",
+      "it": "guidai, andai in macchina"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "kilometers",
+      "it": "chilometri"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "rush",
+      "it": "fretta (rush hour: ora di punta)"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "trip",
+      "it": "tragitto, viaggio"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "took",
+      "it": "richiedeva"
+    },
+    {
+      "en": "forty-five",
+      "it": "quarantacinque"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "spent",
+      "it": "passavo"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "stuck",
+      "it": "bloccato"
+    },
+    {
+      "en": "traffic",
+      "it": "traffico"
+    },
+    {
+      "en": "listening",
+      "it": "ascoltare"
+    },
+    {
+      "en": "radio",
+      "it": "radio"
+    },
+    {
+      "en": "getting",
+      "it": "diventando"
+    },
+    {
+      "en": "stressed",
+      "it": "stressato, nervoso"
+    },
+    {
+      "en": "spring",
+      "it": "primavera"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "needed",
+      "it": "aveva bisogno"
+    },
+    {
+      "en": "expensive",
+      "it": "costoso"
+    },
+    {
+      "en": "repairs",
+      "it": "riparazioni"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "colleague",
+      "it": "collega"
+    },
+    {
+      "en": "lent",
+      "it": "prestò"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "bike",
+      "it": "bici"
+    },
+    {
+      "en": "decided",
+      "it": "decisi"
+    },
+    {
+      "en": "try",
+      "it": "prova"
+    },
+    {
+      "en": "terrible",
+      "it": "terribile"
+    },
+    {
+      "en": "lost",
+      "it": "perso"
+    },
+    {
+      "en": "twice",
+      "it": "due volte"
+    },
+    {
+      "en": "raining",
+      "it": "piovere"
+    },
+    {
+      "en": "arrived",
+      "it": "arrivai"
+    },
+    {
+      "en": "wet",
+      "it": "bagnato"
+    },
+    {
+      "en": "sweaty",
+      "it": "sudato"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "surprising",
+      "it": "sorprendente"
+    },
+    {
+      "en": "happened",
+      "it": "successe"
+    },
+    {
+      "en": "enjoy",
+      "it": "piacere, godersi"
+    },
+    {
+      "en": "found",
+      "it": "trovai"
+    },
+    {
+      "en": "quiet",
+      "it": "tranquillo"
+    },
+    {
+      "en": "route",
+      "it": "percorso"
+    },
+    {
+      "en": "river",
+      "it": "fiume"
+    },
+    {
+      "en": "twenty-five",
+      "it": "venticinque"
+    },
+    {
+      "en": "faster",
+      "it": "più veloce"
+    },
+    {
+      "en": "feeling",
+      "it": "sentendosi"
+    },
+    {
+      "en": "awake",
+      "it": "sveglio"
+    },
+    {
+      "en": "mood",
+      "it": "umore"
+    },
+    {
+      "en": "fixed",
+      "it": "aggiustato"
+    },
+    {
+      "en": "bought",
+      "it": "comprai"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "raincoat",
+      "it": "impermeabile"
+    },
+    {
+      "en": "lock",
+      "it": "lucchetto"
+    },
+    {
+      "en": "saved",
+      "it": "risparmiato"
+    },
+    {
+      "en": "hundreds",
+      "it": "centinaia"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "gas",
+      "it": "benzina"
+    },
+    {
+      "en": "parking",
+      "it": "parcheggio"
+    },
+    {
+      "en": "kilos",
+      "it": "chili"
+    },
+    {
+      "en": "going",
+      "it": "andare"
+    },
+    {
+      "en": "gym",
+      "it": "palestra"
+    },
+    {
+      "en": "use",
+      "it": "uso"
+    },
+    {
+      "en": "weekends",
+      "it": "fine settimana"
+    },
+    {
+      "en": "snows",
+      "it": "nevica"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "along",
+      "it": "lungo"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "got",
+      "it": "prese, ottenne, arrivò, diventò"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    }
+  ]
+}

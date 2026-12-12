@@ -1,0 +1,910 @@
+{
+  "id": "en.reading.travel-missed-connection",
+  "level": "B1",
+  "topic": "travel",
+  "title": "A Missed Connection",
+  "titleIt": "Una coincidenza persa",
+  "speakers": {
+    "A": "Agent",
+    "B": "Mr. Turner"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Excuse me, I've just missed my connecting flight to Toronto.",
+      "it": "Mi scusi, ho appena perso il volo in coincidenza per Toronto.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm sorry to hear that. Can I see your boarding pass?",
+      "it": "Mi dispiace. Posso vedere la sua carta d'imbarco?",
+      "speaker": "A"
+    },
+    {
+      "en": "Here it is. My first flight from Miami was delayed by two hours.",
+      "it": "Eccola. Il mio primo volo da Miami ha avuto due ore di ritardo.",
+      "speaker": "B"
+    },
+    {
+      "en": "When I got to the gate, the doors had already closed.",
+      "it": "Quando sono arrivato al gate, le porte erano già chiuse.",
+      "speaker": "B"
+    },
+    {
+      "en": "I see. Since the delay was our fault, we'll rebook you at no extra cost.",
+      "it": "Capisco. Visto che il ritardo è stato colpa nostra, la riprenotiamo senza costi aggiuntivi.",
+      "speaker": "A"
+    },
+    {
+      "en": "Thank you. When is the next flight?",
+      "it": "Grazie. Quando parte il prossimo volo?",
+      "speaker": "B"
+    },
+    {
+      "en": "Let me check... The next direct flight to Toronto is at six forty this evening, but it's full.",
+      "it": "Controllo... Il prossimo volo diretto per Toronto è alle sei e quaranta di stasera, ma è pieno.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Oh no. What other options are there?",
+      "it": "Oh no. Che altre possibilità ci sono?",
+      "speaker": "B"
+    },
+    {
+      "en": "There's a seat on a flight at nine fifteen tomorrow morning.",
+      "it": "C'è un posto su un volo domani mattina alle nove e un quarto.",
+      "speaker": "A"
+    },
+    {
+      "en": "Or I can put you on a flight to Montreal tonight, with a connection to Toronto.",
+      "it": "Oppure posso metterla su un volo per Montreal stasera, con una coincidenza per Toronto.",
+      "speaker": "A"
+    },
+    {
+      "en": "What time would I arrive in Toronto that way?",
+      "it": "A che ora arriverei a Toronto in quel modo?",
+      "speaker": "B"
+    },
+    {
+      "en": "At about one in the morning.",
+      "it": "Verso l'una di notte.",
+      "speaker": "A"
+    },
+    {
+      "en": "Hmm. I have an important meeting at nine tomorrow.",
+      "it": "Mmm. Domani alle nove ho una riunione importante.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "I think I'd rather arrive late tonight than miss the meeting.",
+      "it": "Credo che preferisco arrivare tardi stanotte piuttosto che perdere la riunione.",
+      "speaker": "B"
+    },
+    {
+      "en": "I understand. I'll book you on the Montreal flight, then.",
+      "it": "Capisco. Allora la prenoto sul volo per Montreal.",
+      "speaker": "A"
+    },
+    {
+      "en": "It leaves at seven ten from gate B22.",
+      "it": "Parte alle sette e dieci dal gate B22.",
+      "speaker": "A"
+    },
+    {
+      "en": "And what about my suitcase? Will it be transferred automatically?",
+      "it": "E la mia valigia? Verrà trasferita automaticamente?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, your bag will be sent to Toronto on the same flights.",
+      "it": "Sì, il suo bagaglio verrà mandato a Toronto con gli stessi voli.",
+      "speaker": "A"
+    },
+    {
+      "en": "Great. Is there anything else I should know?",
+      "it": "Ottimo. C'è qualcos'altro che dovrei sapere?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Since you have to wait a few hours, here's a meal voucher for fifteen dollars.",
+      "it": "Visto che deve aspettare qualche ora, ecco un buono pasto da quindici dollari.",
+      "speaker": "A"
+    },
+    {
+      "en": "You can use it at any restaurant in the terminal.",
+      "it": "Può usarlo in qualsiasi ristorante del terminal.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's very helpful. Thank you for your help.",
+      "it": "È molto utile. Grazie dell'aiuto.",
+      "speaker": "B"
+    },
+    {
+      "en": "You're welcome, Mr. Turner. I hope the rest of your trip goes smoothly.",
+      "it": "Prego, signor Turner. Spero che il resto del viaggio vada liscio.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "excuse me",
+      "it": "mi scusi"
+    },
+    {
+      "en": "I've just missed",
+      "it": "ho appena perso"
+    },
+    {
+      "en": "my connecting flight",
+      "it": "il volo in coincidenza"
+    },
+    {
+      "en": "I'm sorry to hear that",
+      "it": "mi dispiace"
+    },
+    {
+      "en": "boarding pass",
+      "it": "carta d'imbarco"
+    },
+    {
+      "en": "here it is",
+      "it": "eccola"
+    },
+    {
+      "en": "was delayed by two hours",
+      "it": "ha avuto due ore di ritardo"
+    },
+    {
+      "en": "when I got to the gate",
+      "it": "quando sono arrivato al gate"
+    },
+    {
+      "en": "had already closed",
+      "it": "erano già chiuse"
+    },
+    {
+      "en": "I see",
+      "it": "capisco"
+    },
+    {
+      "en": "the delay was our fault",
+      "it": "il ritardo è stato colpa nostra"
+    },
+    {
+      "en": "we'll rebook you",
+      "it": "la riprenotiamo"
+    },
+    {
+      "en": "at no extra cost",
+      "it": "senza costi aggiuntivi"
+    },
+    {
+      "en": "let me check",
+      "it": "controllo"
+    },
+    {
+      "en": "the next direct flight",
+      "it": "il prossimo volo diretto"
+    },
+    {
+      "en": "at six forty this evening",
+      "it": "alle sei e quaranta di stasera"
+    },
+    {
+      "en": "it's full",
+      "it": "è pieno"
+    },
+    {
+      "en": "what other options are there",
+      "it": "che altre possibilità ci sono"
+    },
+    {
+      "en": "at nine fifteen tomorrow morning",
+      "it": "domani mattina alle nove e un quarto"
+    },
+    {
+      "en": "put you on a flight",
+      "it": "metterla su un volo"
+    },
+    {
+      "en": "with a connection to",
+      "it": "con una coincidenza per"
+    },
+    {
+      "en": "what time would I arrive",
+      "it": "a che ora arriverei"
+    },
+    {
+      "en": "that way",
+      "it": "in quel modo"
+    },
+    {
+      "en": "at about one in the morning",
+      "it": "verso l'una di notte"
+    },
+    {
+      "en": "an important meeting",
+      "it": "una riunione importante"
+    },
+    {
+      "en": "I'd rather arrive late tonight",
+      "it": "preferisco arrivare tardi stanotte"
+    },
+    {
+      "en": "than miss the meeting",
+      "it": "piuttosto che perdere la riunione"
+    },
+    {
+      "en": "I'll book you on",
+      "it": "la prenoto su"
+    },
+    {
+      "en": "at seven ten",
+      "it": "alle sette e dieci"
+    },
+    {
+      "en": "gate B22",
+      "it": "gate B22"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "will it be transferred automatically",
+      "it": "verrà trasferita automaticamente"
+    },
+    {
+      "en": "will be sent to",
+      "it": "verrà mandato a"
+    },
+    {
+      "en": "on the same flights",
+      "it": "con gli stessi voli"
+    },
+    {
+      "en": "anything else I should know",
+      "it": "qualcos'altro che dovrei sapere"
+    },
+    {
+      "en": "wait a few hours",
+      "it": "aspettare qualche ora"
+    },
+    {
+      "en": "a meal voucher",
+      "it": "un buono pasto"
+    },
+    {
+      "en": "for fifteen dollars",
+      "it": "da quindici dollari"
+    },
+    {
+      "en": "at any restaurant",
+      "it": "in qualsiasi ristorante"
+    },
+    {
+      "en": "that's very helpful",
+      "it": "è molto utile"
+    },
+    {
+      "en": "thank you for your help",
+      "it": "grazie dell'aiuto"
+    },
+    {
+      "en": "you're welcome",
+      "it": "prego"
+    },
+    {
+      "en": "the rest of your trip",
+      "it": "il resto del viaggio"
+    },
+    {
+      "en": "goes smoothly",
+      "it": "vada liscio"
+    },
+    {
+      "en": "missed",
+      "it": "perso"
+    },
+    {
+      "en": "connection",
+      "it": "coincidenza"
+    },
+    {
+      "en": "Agent",
+      "it": "addetto"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Turner",
+      "it": "Turner (cognome)"
+    },
+    {
+      "en": "excuse",
+      "it": "scusare"
+    },
+    {
+      "en": "connecting",
+      "it": "in coincidenza"
+    },
+    {
+      "en": "flight",
+      "it": "volo"
+    },
+    {
+      "en": "Toronto",
+      "it": "Toronto"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "hear",
+      "it": "sentire"
+    },
+    {
+      "en": "see",
+      "it": "vedere, capire"
+    },
+    {
+      "en": "boarding",
+      "it": "imbarco"
+    },
+    {
+      "en": "pass",
+      "it": "lasciapassare (boarding pass: carta d'imbarco)"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "Miami",
+      "it": "Miami"
+    },
+    {
+      "en": "delayed",
+      "it": "in ritardo"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "got",
+      "it": "arrivai"
+    },
+    {
+      "en": "gate",
+      "it": "uscita d'imbarco"
+    },
+    {
+      "en": "doors",
+      "it": "porte"
+    },
+    {
+      "en": "closed",
+      "it": "chiuso"
+    },
+    {
+      "en": "delay",
+      "it": "ritardo"
+    },
+    {
+      "en": "fault",
+      "it": "colpa"
+    },
+    {
+      "en": "rebook",
+      "it": "riprenotare"
+    },
+    {
+      "en": "extra",
+      "it": "aggiuntivo"
+    },
+    {
+      "en": "cost",
+      "it": "costo"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "direct",
+      "it": "diretto"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "options",
+      "it": "possibilità"
+    },
+    {
+      "en": "seat",
+      "it": "posto"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "tomorrow",
+      "it": "domani"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "put",
+      "it": "mettere"
+    },
+    {
+      "en": "Montreal",
+      "it": "Montreal"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera, stanotte"
+    },
+    {
+      "en": "time",
+      "it": "ora"
+    },
+    {
+      "en": "arrive",
+      "it": "arrivare"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "hmm",
+      "it": "mmm"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "meeting",
+      "it": "riunione"
+    },
+    {
+      "en": "think",
+      "it": "credo"
+    },
+    {
+      "en": "late",
+      "it": "tardi"
+    },
+    {
+      "en": "miss",
+      "it": "perdere"
+    },
+    {
+      "en": "understand",
+      "it": "capisco"
+    },
+    {
+      "en": "book",
+      "it": "prenotare"
+    },
+    {
+      "en": "leaves",
+      "it": "parte"
+    },
+    {
+      "en": "B22",
+      "it": "B22"
+    },
+    {
+      "en": "suitcase",
+      "it": "valigia"
+    },
+    {
+      "en": "transferred",
+      "it": "trasferito"
+    },
+    {
+      "en": "automatically",
+      "it": "automaticamente"
+    },
+    {
+      "en": "bag",
+      "it": "bagaglio"
+    },
+    {
+      "en": "sent",
+      "it": "mandato"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "flights",
+      "it": "voli"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "wait",
+      "it": "aspettare"
+    },
+    {
+      "en": "meal",
+      "it": "pasto"
+    },
+    {
+      "en": "voucher",
+      "it": "buono"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "restaurant",
+      "it": "ristorante"
+    },
+    {
+      "en": "terminal",
+      "it": "terminal"
+    },
+    {
+      "en": "helpful",
+      "it": "utile"
+    },
+    {
+      "en": "help",
+      "it": "aiuto"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto (you're welcome: prego)"
+    },
+    {
+      "en": "hope",
+      "it": "spero"
+    },
+    {
+      "en": "rest",
+      "it": "resto"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    },
+    {
+      "en": "smoothly",
+      "it": "liscio, senza intoppi"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "we'll",
+      "it": "noi + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "nine",
+      "it": "nove"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    }
+  ]
+}

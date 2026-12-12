@@ -1,0 +1,1343 @@
+{
+  "id": "en.reading.city-town-meeting",
+  "level": "B2",
+  "topic": "city",
+  "title": "Bike Lanes or Parking?",
+  "titleIt": "Piste ciclabili o parcheggi?",
+  "speakers": {
+    "A": "Councilwoman Reed",
+    "B": "Mr. Foster"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Thank you all for coming tonight. As you know, the city is proposing to add a protected bike lane on Main Street.",
+      "it": "Grazie a tutti di essere venuti stasera. Come sapete, il comune propone di aggiungere una pista ciclabile protetta su Main Street.",
+      "speaker": "A"
+    },
+    {
+      "en": "This would mean removing about forty parking spaces. I'd like to hear your opinions. Yes, sir?",
+      "it": "Questo significherebbe eliminare circa quaranta posti auto. Vorrei sentire le vostre opinioni. Sì, signore?",
+      "speaker": "A"
+    },
+    {
+      "en": "Good evening. My name is Tom Foster, and I've owned the hardware store on Main Street for twenty-two years.",
+      "it": "Buonasera. Mi chiamo Tom Foster e da ventidue anni sono il proprietario della ferramenta su Main Street.",
+      "speaker": "B"
+    },
+    {
+      "en": "With all due respect, I think this plan could seriously hurt local businesses.",
+      "it": "Con tutto il rispetto, credo che questo progetto potrebbe danneggiare seriamente le attività del quartiere.",
+      "speaker": "B"
+    },
+    {
+      "en": "Most of my customers drive. If they can't find parking, they'll just go to the big stores at the mall.",
+      "it": "La maggior parte dei miei clienti viene in macchina. Se non trovano parcheggio, andranno semplicemente nei grandi negozi del centro commerciale.",
+      "speaker": "B"
+    },
+    {
+      "en": "I understand your concern, Mr. Foster. It's one we've heard from several business owners.",
+      "it": "Capisco la sua preoccupazione, signor Foster. L'abbiamo sentita da diversi commercianti.",
+      "speaker": "A"
+    },
+    {
+      "en": "However, studies from other cities suggest that bike lanes often have the opposite effect.",
+      "it": "Però gli studi fatti in altre città suggeriscono che le piste ciclabili spesso hanno l'effetto opposto.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "When New York added bike lanes on several avenues, sales at nearby shops actually increased.",
+      "it": "Quando New York ha aggiunto piste ciclabili su diverse avenue, le vendite dei negozi vicini sono addirittura aumentate.",
+      "speaker": "A"
+    },
+    {
+      "en": "New York isn't our town. People there don't depend on their cars the way we do.",
+      "it": "New York non è la nostra città. Lì la gente non dipende dalla macchina come noi.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's a fair point. But people on bikes and on foot tend to visit shops more often, even if they spend a little less each time.",
+      "it": "Giusta osservazione. Ma chi va in bici o a piedi tende a passare nei negozi più spesso, anche se spende un po' meno ogni volta.",
+      "speaker": "A"
+    },
+    {
+      "en": "Maybe, but I sell lumber and paint. Nobody is going to carry a ladder home on a bicycle.",
+      "it": "Forse, ma io vendo legname e vernici. Nessuno si porterà a casa una scala in bicicletta.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's true. What if we kept some short-term loading spaces in front of shops like yours?",
+      "it": "È vero. E se mantenessimo alcuni posti per il carico e scarico di breve durata davanti a negozi come il suo?",
+      "speaker": "A"
+    },
+    {
+      "en": "That would help. How many are we talking about?",
+      "it": "Sarebbe d'aiuto. Di quanti stiamo parlando?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "We're considering eight loading spaces with a fifteen-minute limit, spread along the street.",
+      "it": "Stiamo valutando otto posti di carico e scarico con un limite di quindici minuti, distribuiti lungo la strada.",
+      "speaker": "A"
+    },
+    {
+      "en": "We're also looking at turning the empty lot behind the post office into a public parking area.",
+      "it": "Stiamo anche pensando di trasformare il terreno vuoto dietro l'ufficio postale in un parcheggio pubblico.",
+      "speaker": "A"
+    },
+    {
+      "en": "Behind the post office? That's only two blocks from my store.",
+      "it": "Dietro l'ufficio postale? È a soli due isolati dal mio negozio.",
+      "speaker": "B"
+    },
+    {
+      "en": "If that were included in the plan, I'd feel much more comfortable with it.",
+      "it": "Se fosse incluso nel progetto, mi sentirei molto più tranquillo.",
+      "speaker": "B"
+    },
+    {
+      "en": "I can't promise anything tonight, but I'll make sure it's part of the proposal that goes to the council.",
+      "it": "Stasera non posso promettere niente, ma mi assicurerò che faccia parte della proposta che andrà al consiglio comunale.",
+      "speaker": "A"
+    },
+    {
+      "en": "There's one more thing. Two cyclists were hit by cars on Main Street last year.",
+      "it": "C'è un'altra cosa. L'anno scorso due ciclisti sono stati investiti da auto su Main Street.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "One of them was my nephew. So I'm not against safety; I just want a solution that works for everyone.",
+      "it": "Uno dei due era mio nipote. Quindi non sono contrario alla sicurezza, voglio solo una soluzione che vada bene per tutti.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm sorry to hear about your nephew. I hope he's recovered.",
+      "it": "Mi dispiace per suo nipote. Spero che si sia ripreso.",
+      "speaker": "A"
+    },
+    {
+      "en": "He has, thank you. He was lucky.",
+      "it": "Sì, grazie. È stato fortunato.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you for sharing that, and for being so constructive.",
+      "it": "Grazie di averlo raccontato e di essere stato così costruttivo.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's exactly the kind of compromise we're hoping to find. Next speaker, please.",
+      "it": "È proprio il tipo di compromesso che speriamo di trovare. Il prossimo intervento, prego.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "thank you all for coming tonight",
+      "it": "grazie a tutti di essere venuti stasera"
+    },
+    {
+      "en": "as you know",
+      "it": "come sapete"
+    },
+    {
+      "en": "the city is proposing",
+      "it": "il comune propone"
+    },
+    {
+      "en": "a protected bike lane",
+      "it": "una pista ciclabile protetta"
+    },
+    {
+      "en": "Main Street",
+      "it": "Main Street (via principale)"
+    },
+    {
+      "en": "this would mean removing",
+      "it": "questo significherebbe eliminare"
+    },
+    {
+      "en": "about forty parking spaces",
+      "it": "circa quaranta posti auto"
+    },
+    {
+      "en": "parking spaces",
+      "it": "posti auto"
+    },
+    {
+      "en": "I'd like to hear your opinions",
+      "it": "vorrei sentire le vostre opinioni"
+    },
+    {
+      "en": "yes, sir",
+      "it": "sì, signore"
+    },
+    {
+      "en": "good evening",
+      "it": "buonasera"
+    },
+    {
+      "en": "my name is",
+      "it": "mi chiamo"
+    },
+    {
+      "en": "I've owned the hardware store",
+      "it": "sono il proprietario della ferramenta"
+    },
+    {
+      "en": "hardware store",
+      "it": "ferramenta"
+    },
+    {
+      "en": "for twenty-two years",
+      "it": "da ventidue anni"
+    },
+    {
+      "en": "with all due respect",
+      "it": "con tutto il rispetto"
+    },
+    {
+      "en": "seriously hurt local businesses",
+      "it": "danneggiare seriamente le attività del quartiere"
+    },
+    {
+      "en": "most of my customers drive",
+      "it": "la maggior parte dei miei clienti viene in macchina"
+    },
+    {
+      "en": "find parking",
+      "it": "trovare parcheggio"
+    },
+    {
+      "en": "the big stores at the mall",
+      "it": "i grandi negozi del centro commerciale"
+    },
+    {
+      "en": "I understand your concern",
+      "it": "capisco la sua preoccupazione"
+    },
+    {
+      "en": "business owners",
+      "it": "commercianti"
+    },
+    {
+      "en": "studies from other cities",
+      "it": "gli studi fatti in altre città"
+    },
+    {
+      "en": "the opposite effect",
+      "it": "l'effetto opposto"
+    },
+    {
+      "en": "New York",
+      "it": "New York (città)"
+    },
+    {
+      "en": "sales at nearby shops",
+      "it": "le vendite dei negozi vicini"
+    },
+    {
+      "en": "actually increased",
+      "it": "sono addirittura aumentate"
+    },
+    {
+      "en": "depend on their cars",
+      "it": "dipende dalla macchina"
+    },
+    {
+      "en": "the way we do",
+      "it": "come noi"
+    },
+    {
+      "en": "that's a fair point",
+      "it": "giusta osservazione"
+    },
+    {
+      "en": "on foot",
+      "it": "a piedi"
+    },
+    {
+      "en": "tend to visit shops more often",
+      "it": "tende a passare nei negozi più spesso"
+    },
+    {
+      "en": "a little less each time",
+      "it": "un po' meno ogni volta"
+    },
+    {
+      "en": "lumber and paint",
+      "it": "legname e vernici"
+    },
+    {
+      "en": "carry a ladder home",
+      "it": "portarsi a casa una scala"
+    },
+    {
+      "en": "that's true",
+      "it": "è vero"
+    },
+    {
+      "en": "what if we kept",
+      "it": "e se mantenessimo"
+    },
+    {
+      "en": "short-term loading spaces",
+      "it": "posti di carico e scarico di breve durata"
+    },
+    {
+      "en": "in front of shops like yours",
+      "it": "davanti a negozi come il suo"
+    },
+    {
+      "en": "that would help",
+      "it": "sarebbe d'aiuto"
+    },
+    {
+      "en": "how many are we talking about",
+      "it": "di quanti stiamo parlando"
+    },
+    {
+      "en": "we're considering",
+      "it": "stiamo valutando"
+    },
+    {
+      "en": "eight loading spaces",
+      "it": "otto posti di carico e scarico"
+    },
+    {
+      "en": "a fifteen-minute limit",
+      "it": "un limite di quindici minuti"
+    },
+    {
+      "en": "spread along the street",
+      "it": "distribuiti lungo la strada"
+    },
+    {
+      "en": "we're also looking at",
+      "it": "stiamo anche pensando di"
+    },
+    {
+      "en": "the empty lot",
+      "it": "il terreno vuoto"
+    },
+    {
+      "en": "behind the post office",
+      "it": "dietro l'ufficio postale"
+    },
+    {
+      "en": "post office",
+      "it": "ufficio postale"
+    },
+    {
+      "en": "a public parking area",
+      "it": "un parcheggio pubblico"
+    },
+    {
+      "en": "two blocks from my store",
+      "it": "due isolati dal mio negozio"
+    },
+    {
+      "en": "if that were included in the plan",
+      "it": "se fosse incluso nel progetto"
+    },
+    {
+      "en": "I'd feel much more comfortable with it",
+      "it": "mi sentirei molto più tranquillo"
+    },
+    {
+      "en": "I can't promise anything",
+      "it": "non posso promettere niente"
+    },
+    {
+      "en": "I'll make sure",
+      "it": "mi assicurerò"
+    },
+    {
+      "en": "part of the proposal",
+      "it": "parte della proposta"
+    },
+    {
+      "en": "goes to the council",
+      "it": "andrà al consiglio comunale"
+    },
+    {
+      "en": "one more thing",
+      "it": "un'altra cosa"
+    },
+    {
+      "en": "were hit by cars",
+      "it": "sono stati investiti da auto"
+    },
+    {
+      "en": "last year",
+      "it": "l'anno scorso"
+    },
+    {
+      "en": "my nephew",
+      "it": "mio nipote"
+    },
+    {
+      "en": "I'm not against safety",
+      "it": "non sono contrario alla sicurezza"
+    },
+    {
+      "en": "a solution that works for everyone",
+      "it": "una soluzione che vada bene per tutti"
+    },
+    {
+      "en": "I'm sorry to hear about",
+      "it": "mi dispiace per"
+    },
+    {
+      "en": "I hope he's recovered",
+      "it": "spero che si sia ripreso"
+    },
+    {
+      "en": "he was lucky",
+      "it": "è stato fortunato"
+    },
+    {
+      "en": "thank you for sharing that",
+      "it": "grazie di averlo raccontato"
+    },
+    {
+      "en": "so constructive",
+      "it": "così costruttivo"
+    },
+    {
+      "en": "exactly the kind of compromise",
+      "it": "proprio il tipo di compromesso"
+    },
+    {
+      "en": "we're hoping to find",
+      "it": "speriamo di trovare"
+    },
+    {
+      "en": "next speaker, please",
+      "it": "il prossimo intervento, prego"
+    },
+    {
+      "en": "bike",
+      "it": "bici"
+    },
+    {
+      "en": "lanes",
+      "it": "corsie, piste"
+    },
+    {
+      "en": "parking",
+      "it": "parcheggio"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Foster",
+      "it": "Foster (cognome)"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "coming",
+      "it": "venire"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "city",
+      "it": "comune, città"
+    },
+    {
+      "en": "proposing",
+      "it": "proponendo"
+    },
+    {
+      "en": "add",
+      "it": "aggiungere"
+    },
+    {
+      "en": "protected",
+      "it": "protetto"
+    },
+    {
+      "en": "lane",
+      "it": "corsia, pista"
+    },
+    {
+      "en": "Main",
+      "it": "principale"
+    },
+    {
+      "en": "Street",
+      "it": "strada"
+    },
+    {
+      "en": "mean",
+      "it": "significare"
+    },
+    {
+      "en": "removing",
+      "it": "eliminare"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "spaces",
+      "it": "posti"
+    },
+    {
+      "en": "hear",
+      "it": "sentire"
+    },
+    {
+      "en": "opinions",
+      "it": "opinioni"
+    },
+    {
+      "en": "sir",
+      "it": "signore"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Tom",
+      "it": "Tom (nome)"
+    },
+    {
+      "en": "owned",
+      "it": "posseduto"
+    },
+    {
+      "en": "hardware",
+      "it": "ferramenta"
+    },
+    {
+      "en": "store",
+      "it": "negozio"
+    },
+    {
+      "en": "twenty-two",
+      "it": "ventidue"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "due",
+      "it": "dovuto"
+    },
+    {
+      "en": "respect",
+      "it": "rispetto"
+    },
+    {
+      "en": "think",
+      "it": "credo"
+    },
+    {
+      "en": "plan",
+      "it": "progetto, piano"
+    },
+    {
+      "en": "seriously",
+      "it": "seriamente"
+    },
+    {
+      "en": "hurt",
+      "it": "danneggiare"
+    },
+    {
+      "en": "local",
+      "it": "del quartiere"
+    },
+    {
+      "en": "businesses",
+      "it": "attività"
+    },
+    {
+      "en": "customers",
+      "it": "clienti"
+    },
+    {
+      "en": "drive",
+      "it": "vengono in macchina"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "stores",
+      "it": "negozi"
+    },
+    {
+      "en": "mall",
+      "it": "centro commerciale"
+    },
+    {
+      "en": "understand",
+      "it": "capisco"
+    },
+    {
+      "en": "concern",
+      "it": "preoccupazione"
+    },
+    {
+      "en": "heard",
+      "it": "sentito"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "business",
+      "it": "attività commerciale"
+    },
+    {
+      "en": "owners",
+      "it": "proprietari"
+    },
+    {
+      "en": "studies",
+      "it": "studi"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "suggest",
+      "it": "suggeriscono"
+    },
+    {
+      "en": "opposite",
+      "it": "opposto"
+    },
+    {
+      "en": "effect",
+      "it": "effetto"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "added",
+      "it": "aggiunse"
+    },
+    {
+      "en": "avenues",
+      "it": "viali"
+    },
+    {
+      "en": "sales",
+      "it": "vendite"
+    },
+    {
+      "en": "nearby",
+      "it": "vicino"
+    },
+    {
+      "en": "shops",
+      "it": "negozi"
+    },
+    {
+      "en": "actually",
+      "it": "addirittura, in realtà"
+    },
+    {
+      "en": "increased",
+      "it": "aumentarono"
+    },
+    {
+      "en": "town",
+      "it": "città"
+    },
+    {
+      "en": "people",
+      "it": "gente, persone"
+    },
+    {
+      "en": "depend",
+      "it": "dipendere"
+    },
+    {
+      "en": "cars",
+      "it": "macchine"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "fair",
+      "it": "giusto"
+    },
+    {
+      "en": "point",
+      "it": "osservazione"
+    },
+    {
+      "en": "bikes",
+      "it": "bici"
+    },
+    {
+      "en": "foot",
+      "it": "piede (on foot: a piedi)"
+    },
+    {
+      "en": "tend",
+      "it": "tendono"
+    },
+    {
+      "en": "visit",
+      "it": "visitare"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "spend",
+      "it": "spendono"
+    },
+    {
+      "en": "time",
+      "it": "volta"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "sell",
+      "it": "vendo"
+    },
+    {
+      "en": "lumber",
+      "it": "legname"
+    },
+    {
+      "en": "paint",
+      "it": "vernice"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "carry",
+      "it": "portare"
+    },
+    {
+      "en": "ladder",
+      "it": "scala (a pioli)"
+    },
+    {
+      "en": "home",
+      "it": "a casa"
+    },
+    {
+      "en": "bicycle",
+      "it": "bicicletta"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "kept",
+      "it": "mantenessimo"
+    },
+    {
+      "en": "short-term",
+      "it": "di breve durata"
+    },
+    {
+      "en": "loading",
+      "it": "carico"
+    },
+    {
+      "en": "front",
+      "it": "davanti"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "talking",
+      "it": "parlando"
+    },
+    {
+      "en": "considering",
+      "it": "valutando"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "fifteen-minute",
+      "it": "di quindici minuti"
+    },
+    {
+      "en": "limit",
+      "it": "limite"
+    },
+    {
+      "en": "spread",
+      "it": "distribuito"
+    },
+    {
+      "en": "looking",
+      "it": "pensando (looking at)"
+    },
+    {
+      "en": "turning",
+      "it": "trasformare"
+    },
+    {
+      "en": "empty",
+      "it": "vuoto"
+    },
+    {
+      "en": "lot",
+      "it": "terreno"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "post",
+      "it": "posta"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "area",
+      "it": "area"
+    },
+    {
+      "en": "blocks",
+      "it": "isolati"
+    },
+    {
+      "en": "included",
+      "it": "incluso"
+    },
+    {
+      "en": "feel",
+      "it": "sentirsi"
+    },
+    {
+      "en": "comfortable",
+      "it": "a proprio agio"
+    },
+    {
+      "en": "promise",
+      "it": "promettere"
+    },
+    {
+      "en": "sure",
+      "it": "sicuro (make sure: assicurarsi)"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "proposal",
+      "it": "proposta"
+    },
+    {
+      "en": "council",
+      "it": "consiglio comunale"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "cyclists",
+      "it": "ciclisti"
+    },
+    {
+      "en": "hit",
+      "it": "investito"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "nephew",
+      "it": "nipote (figlio del fratello o della sorella)"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "safety",
+      "it": "sicurezza"
+    },
+    {
+      "en": "want",
+      "it": "voglio"
+    },
+    {
+      "en": "solution",
+      "it": "soluzione"
+    },
+    {
+      "en": "works",
+      "it": "funziona"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "hope",
+      "it": "spero"
+    },
+    {
+      "en": "recovered",
+      "it": "ripreso"
+    },
+    {
+      "en": "lucky",
+      "it": "fortunato"
+    },
+    {
+      "en": "sharing",
+      "it": "condividere"
+    },
+    {
+      "en": "constructive",
+      "it": "costruttivo"
+    },
+    {
+      "en": "exactly",
+      "it": "proprio"
+    },
+    {
+      "en": "kind",
+      "it": "tipo"
+    },
+    {
+      "en": "compromise",
+      "it": "compromesso"
+    },
+    {
+      "en": "hoping",
+      "it": "sperando"
+    },
+    {
+      "en": "speaker",
+      "it": "chi interviene"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "yours",
+      "it": "il tuo"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "he's",
+      "it": "lui è, lui ha"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "we've",
+      "it": "noi abbiamo"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "they'll",
+      "it": "loro + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "along",
+      "it": "lungo"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    }
+  ]
+}

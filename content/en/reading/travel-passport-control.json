@@ -1,0 +1,639 @@
+{
+  "id": "en.reading.travel-passport-control",
+  "level": "A2",
+  "topic": "travel",
+  "title": "At Passport Control",
+  "titleIt": "Al controllo passaporti",
+  "speakers": {
+    "A": "Officer",
+    "B": "Marco"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Next, please. Good afternoon. Passport, please.",
+      "it": "Il prossimo, prego. Buon pomeriggio. Il passaporto, per favore.",
+      "speaker": "A"
+    },
+    {
+      "en": "Good afternoon. Here it is.",
+      "it": "Buon pomeriggio. Eccolo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Where are you flying from today?",
+      "it": "Da dove arriva oggi?",
+      "speaker": "A"
+    },
+    {
+      "en": "From Rome.",
+      "it": "Da Roma.",
+      "speaker": "B"
+    },
+    {
+      "en": "What's the purpose of your visit?",
+      "it": "Qual è il motivo della sua visita?",
+      "speaker": "A"
+    },
+    {
+      "en": "Tourism. I'm on vacation.",
+      "it": "Turismo. Sono in vacanza.",
+      "speaker": "B"
+    },
+    {
+      "en": "How long are you planning to stay in the United States?",
+      "it": "Quanto tempo pensa di restare negli Stati Uniti?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Two weeks.",
+      "it": "Due settimane.",
+      "speaker": "B"
+    },
+    {
+      "en": "Where are you going to stay?",
+      "it": "Dove alloggerà?",
+      "speaker": "A"
+    },
+    {
+      "en": "The first week, I'm staying at a hotel in New York.",
+      "it": "La prima settimana sto in un albergo a New York.",
+      "speaker": "B"
+    },
+    {
+      "en": "Then I'm going to visit my cousin in Boston.",
+      "it": "Poi vado a trovare mio cugino a Boston.",
+      "speaker": "B"
+    },
+    {
+      "en": "Do you have the address of your hotel?",
+      "it": "Ha l'indirizzo dell'albergo?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, it's on this paper.",
+      "it": "Sì, è su questo foglio.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Thank you. Have you been to the United States before?",
+      "it": "Grazie. È già stato negli Stati Uniti?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, once. I came to Florida five years ago.",
+      "it": "Sì, una volta. Sono venuto in Florida cinque anni fa.",
+      "speaker": "B"
+    },
+    {
+      "en": "Do you have a return ticket?",
+      "it": "Ha un biglietto di ritorno?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes. I'm flying back to Rome on the twentieth.",
+      "it": "Sì. Torno a Roma in aereo il venti.",
+      "speaker": "B"
+    },
+    {
+      "en": "Are you bringing any food, plants, or animals into the country?",
+      "it": "Porta nel paese cibo, piante o animali?",
+      "speaker": "A"
+    },
+    {
+      "en": "Only some chocolate for my cousin.",
+      "it": "Solo un po' di cioccolato per mio cugino.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "That's fine. Please look at the camera.",
+      "it": "Va bene. Guardi la telecamera, per favore.",
+      "speaker": "A"
+    },
+    {
+      "en": "Now put your right hand on the scanner.",
+      "it": "Ora metta la mano destra sullo scanner.",
+      "speaker": "A"
+    },
+    {
+      "en": "Like this?",
+      "it": "Così?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, perfect. Welcome to the United States. Enjoy your stay.",
+      "it": "Sì, perfetto. Benvenuto negli Stati Uniti. Buon soggiorno.",
+      "speaker": "A"
+    },
+    {
+      "en": "Thank you!",
+      "it": "Grazie!",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "next, please",
+      "it": "il prossimo, prego"
+    },
+    {
+      "en": "good afternoon",
+      "it": "buon pomeriggio"
+    },
+    {
+      "en": "here it is",
+      "it": "eccolo"
+    },
+    {
+      "en": "where are you flying from today",
+      "it": "da dove arriva oggi"
+    },
+    {
+      "en": "what's the purpose of your visit",
+      "it": "qual è il motivo della sua visita"
+    },
+    {
+      "en": "I'm on vacation",
+      "it": "sono in vacanza"
+    },
+    {
+      "en": "how long are you planning to stay",
+      "it": "quanto tempo pensa di restare"
+    },
+    {
+      "en": "the United States",
+      "it": "gli Stati Uniti"
+    },
+    {
+      "en": "two weeks",
+      "it": "due settimane"
+    },
+    {
+      "en": "where are you going to stay",
+      "it": "dove alloggerà"
+    },
+    {
+      "en": "the first week",
+      "it": "la prima settimana"
+    },
+    {
+      "en": "I'm staying at a hotel",
+      "it": "sto in un albergo"
+    },
+    {
+      "en": "New York",
+      "it": "New York (città)"
+    },
+    {
+      "en": "I'm going to visit my cousin",
+      "it": "vado a trovare mio cugino"
+    },
+    {
+      "en": "on this paper",
+      "it": "su questo foglio"
+    },
+    {
+      "en": "have you been to",
+      "it": "è già stato in"
+    },
+    {
+      "en": "I came to Florida",
+      "it": "sono venuto in Florida"
+    },
+    {
+      "en": "five years ago",
+      "it": "cinque anni fa"
+    },
+    {
+      "en": "a return ticket",
+      "it": "un biglietto di ritorno"
+    },
+    {
+      "en": "I'm flying back",
+      "it": "torno in aereo"
+    },
+    {
+      "en": "on the twentieth",
+      "it": "il venti"
+    },
+    {
+      "en": "into the country",
+      "it": "nel paese"
+    },
+    {
+      "en": "some chocolate",
+      "it": "un po' di cioccolato"
+    },
+    {
+      "en": "that's fine",
+      "it": "va bene"
+    },
+    {
+      "en": "look at the camera",
+      "it": "guardi la telecamera"
+    },
+    {
+      "en": "your right hand",
+      "it": "la mano destra"
+    },
+    {
+      "en": "like this",
+      "it": "così"
+    },
+    {
+      "en": "welcome to",
+      "it": "benvenuto in"
+    },
+    {
+      "en": "enjoy your stay",
+      "it": "buon soggiorno"
+    },
+    {
+      "en": "Officer",
+      "it": "agente"
+    },
+    {
+      "en": "Marco",
+      "it": "Marco (nome)"
+    },
+    {
+      "en": "passport",
+      "it": "passaporto"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "flying",
+      "it": "volando"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "Rome",
+      "it": "Roma"
+    },
+    {
+      "en": "purpose",
+      "it": "motivo, scopo"
+    },
+    {
+      "en": "visit",
+      "it": "visita, andare a trovare"
+    },
+    {
+      "en": "tourism",
+      "it": "turismo"
+    },
+    {
+      "en": "vacation",
+      "it": "vacanza"
+    },
+    {
+      "en": "long",
+      "it": "a lungo (how long: quanto tempo)"
+    },
+    {
+      "en": "planning",
+      "it": "pensando, progettando"
+    },
+    {
+      "en": "stay",
+      "it": "restare, alloggiare"
+    },
+    {
+      "en": "United",
+      "it": "uniti"
+    },
+    {
+      "en": "States",
+      "it": "stati"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "staying",
+      "it": "alloggiando"
+    },
+    {
+      "en": "hotel",
+      "it": "albergo"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "cousin",
+      "it": "cugino"
+    },
+    {
+      "en": "Boston",
+      "it": "Boston (città)"
+    },
+    {
+      "en": "address",
+      "it": "indirizzo"
+    },
+    {
+      "en": "paper",
+      "it": "foglio"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "came",
+      "it": "venni"
+    },
+    {
+      "en": "Florida",
+      "it": "Florida (stato americano)"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "return",
+      "it": "ritorno"
+    },
+    {
+      "en": "ticket",
+      "it": "biglietto"
+    },
+    {
+      "en": "back",
+      "it": "indietro (fly back: tornare in aereo)"
+    },
+    {
+      "en": "twentieth",
+      "it": "ventesimo, il venti"
+    },
+    {
+      "en": "bringing",
+      "it": "portando"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "plants",
+      "it": "piante"
+    },
+    {
+      "en": "animals",
+      "it": "animali"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "chocolate",
+      "it": "cioccolato"
+    },
+    {
+      "en": "fine",
+      "it": "bene"
+    },
+    {
+      "en": "look",
+      "it": "guardi"
+    },
+    {
+      "en": "camera",
+      "it": "telecamera"
+    },
+    {
+      "en": "put",
+      "it": "metta"
+    },
+    {
+      "en": "right",
+      "it": "destro"
+    },
+    {
+      "en": "hand",
+      "it": "mano"
+    },
+    {
+      "en": "scanner",
+      "it": "scanner"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto"
+    },
+    {
+      "en": "enjoy",
+      "it": "godersi"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    }
+  ]
+}

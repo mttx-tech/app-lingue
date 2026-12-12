@@ -1,0 +1,353 @@
+{
+  "id": "en.reading.travel-taxi-driver",
+  "level": "A1",
+  "topic": "travel",
+  "title": "Sam the Taxi Driver",
+  "titleIt": "Sam il tassista",
+  "sentences": [
+    {
+      "en": "Sam is a taxi driver in New York City.",
+      "it": "Sam fa il tassista a New York."
+    },
+    {
+      "en": "He drives a yellow taxi, and he works at night.",
+      "it": "Guida un taxi giallo e lavora di notte."
+    },
+    {
+      "en": "He starts at eight in the evening and finishes at six in the morning.",
+      "it": "Comincia alle otto di sera e finisce alle sei di mattina."
+    },
+    {
+      "en": "Sam knows every street in the city.",
+      "it": "Sam conosce ogni strada della città.",
+      "p": true
+    },
+    {
+      "en": "He takes people to the airport, to restaurants, and to hotels.",
+      "it": "Porta le persone all'aeroporto, ai ristoranti e agli alberghi."
+    },
+    {
+      "en": "Some passengers are quiet, but others talk a lot.",
+      "it": "Alcuni passeggeri sono silenziosi, ma altri parlano molto."
+    },
+    {
+      "en": "Sam likes the talkers.",
+      "it": "A Sam piacciono quelli che chiacchierano."
+    },
+    {
+      "en": "Last night, a woman left her bag in the back seat.",
+      "it": "Ieri sera una donna ha lasciato la borsa sul sedile posteriore.",
+      "p": true
+    },
+    {
+      "en": "Sam found it and drove back to her hotel.",
+      "it": "Sam l'ha trovata ed è tornato con il taxi al suo albergo."
+    },
+    {
+      "en": "She was very happy and gave him a big tip.",
+      "it": "Lei era molto contenta e gli ha dato una bella mancia."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "taxi driver",
+      "it": "tassista"
+    },
+    {
+      "en": "New York City",
+      "it": "New York (la città)"
+    },
+    {
+      "en": "a yellow taxi",
+      "it": "un taxi giallo"
+    },
+    {
+      "en": "at night",
+      "it": "di notte"
+    },
+    {
+      "en": "at eight in the evening",
+      "it": "alle otto di sera"
+    },
+    {
+      "en": "at six in the morning",
+      "it": "alle sei di mattina"
+    },
+    {
+      "en": "every street in the city",
+      "it": "ogni strada della città"
+    },
+    {
+      "en": "takes people to the airport",
+      "it": "porta le persone all'aeroporto"
+    },
+    {
+      "en": "talk a lot",
+      "it": "parlano molto"
+    },
+    {
+      "en": "last night",
+      "it": "ieri sera"
+    },
+    {
+      "en": "left her bag",
+      "it": "ha lasciato la borsa"
+    },
+    {
+      "en": "in the back seat",
+      "it": "sul sedile posteriore"
+    },
+    {
+      "en": "drove back to",
+      "it": "è tornato con l'auto a"
+    },
+    {
+      "en": "gave him a big tip",
+      "it": "gli ha dato una bella mancia"
+    },
+    {
+      "en": "Sam",
+      "it": "Sam (nome)"
+    },
+    {
+      "en": "taxi",
+      "it": "taxi"
+    },
+    {
+      "en": "driver",
+      "it": "autista, conducente"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "City",
+      "it": "città"
+    },
+    {
+      "en": "drives",
+      "it": "guida"
+    },
+    {
+      "en": "yellow",
+      "it": "giallo"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "night",
+      "it": "notte, sera"
+    },
+    {
+      "en": "starts",
+      "it": "comincia"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "finishes",
+      "it": "finisce"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "knows",
+      "it": "conosce"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "takes",
+      "it": "porta"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "airport",
+      "it": "aeroporto"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "hotels",
+      "it": "alberghi"
+    },
+    {
+      "en": "passengers",
+      "it": "passeggeri"
+    },
+    {
+      "en": "quiet",
+      "it": "silenzioso"
+    },
+    {
+      "en": "talk",
+      "it": "parlano"
+    },
+    {
+      "en": "likes",
+      "it": "gli piacciono"
+    },
+    {
+      "en": "talkers",
+      "it": "chiacchieroni"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "left",
+      "it": "lasciò"
+    },
+    {
+      "en": "bag",
+      "it": "borsa"
+    },
+    {
+      "en": "back",
+      "it": "posteriore, indietro"
+    },
+    {
+      "en": "seat",
+      "it": "sedile"
+    },
+    {
+      "en": "found",
+      "it": "trovò"
+    },
+    {
+      "en": "drove",
+      "it": "guidò"
+    },
+    {
+      "en": "hotel",
+      "it": "albergo"
+    },
+    {
+      "en": "happy",
+      "it": "contento"
+    },
+    {
+      "en": "gave",
+      "it": "diede"
+    },
+    {
+      "en": "tip",
+      "it": "mancia"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    }
+  ]
+}

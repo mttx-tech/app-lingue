@@ -1,0 +1,734 @@
+{
+  "id": "en.reading.travel-insurance",
+  "level": "B1",
+  "topic": "travel",
+  "title": "Why I Never Travel Without Insurance",
+  "titleIt": "Perché non viaggio mai senza assicurazione",
+  "sentences": [
+    {
+      "en": "When I booked my trip to Costa Rica two years ago, the website offered me travel insurance for sixty dollars.",
+      "it": "Quando ho prenotato il mio viaggio in Costa Rica due anni fa, il sito mi ha proposto un'assicurazione di viaggio per sessanta dollari."
+    },
+    {
+      "en": "I almost said no.",
+      "it": "Ho quasi detto di no."
+    },
+    {
+      "en": "I was young and healthy, and I thought nothing bad could happen in just ten days.",
+      "it": "Ero giovane e in salute e pensavo che in soli dieci giorni non potesse succedere niente di male."
+    },
+    {
+      "en": "At the last moment, I changed my mind and clicked \"yes.\"",
+      "it": "All'ultimo momento ho cambiato idea e ho cliccato «sì»."
+    },
+    {
+      "en": "It was the best decision I've ever made.",
+      "it": "È stata la decisione migliore che abbia mai preso."
+    },
+    {
+      "en": "On the fourth day, I went zip-lining through the rainforest.",
+      "it": "Il quarto giorno sono andata a fare zip-line nella foresta pluviale.",
+      "p": true
+    },
+    {
+      "en": "Everything went well until the very last platform, where I landed badly and heard a horrible crack.",
+      "it": "È andato tutto bene fino all'ultimissima piattaforma, dove sono atterrata male e ho sentito un crac orribile."
+    },
+    {
+      "en": "I had broken my ankle.",
+      "it": "Mi ero rotta la caviglia."
+    },
+    {
+      "en": "An ambulance took me to a hospital two hours away.",
+      "it": "Un'ambulanza mi ha portata in un ospedale a due ore di distanza.",
+      "p": true
+    },
+    {
+      "en": "The doctors were excellent, but I needed surgery, and I had to stay in the hospital for four nights.",
+      "it": "I medici erano bravissimi, ma avevo bisogno di un intervento e sono dovuta restare in ospedale quattro notti."
+    },
+    {
+      "en": "I also had to change my flight home and buy a business class seat, because I couldn't bend my leg.",
+      "it": "Ho dovuto anche cambiare il volo di ritorno e comprare un posto in business class, perché non potevo piegare la gamba."
+    },
+    {
+      "en": "The total cost was more than twenty-five thousand dollars.",
+      "it": "Il costo totale è stato di più di venticinquemila dollari.",
+      "p": true
+    },
+    {
+      "en": "Thanks to my insurance, I only paid a few hundred.",
+      "it": "Grazie all'assicurazione ho pagato solo qualche centinaio di dollari."
+    },
+    {
+      "en": "Without it, I would probably still be paying off the debt today.",
+      "it": "Senza, probabilmente starei ancora pagando il debito."
+    },
+    {
+      "en": "Now, whenever my friends tell me that travel insurance is a waste of money, I show them the scar on my ankle.",
+      "it": "Adesso, ogni volta che i miei amici mi dicono che l'assicurazione di viaggio è uno spreco di soldi, mostro loro la cicatrice sulla caviglia."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "booked my trip to Costa Rica",
+      "it": "ho prenotato il mio viaggio in Costa Rica"
+    },
+    {
+      "en": "Costa Rica",
+      "it": "Costa Rica"
+    },
+    {
+      "en": "two years ago",
+      "it": "due anni fa"
+    },
+    {
+      "en": "travel insurance",
+      "it": "assicurazione di viaggio"
+    },
+    {
+      "en": "for sixty dollars",
+      "it": "per sessanta dollari"
+    },
+    {
+      "en": "I almost said no",
+      "it": "ho quasi detto di no"
+    },
+    {
+      "en": "young and healthy",
+      "it": "giovane e in salute"
+    },
+    {
+      "en": "nothing bad could happen",
+      "it": "non poteva succedere niente di male"
+    },
+    {
+      "en": "in just ten days",
+      "it": "in soli dieci giorni"
+    },
+    {
+      "en": "at the last moment",
+      "it": "all'ultimo momento"
+    },
+    {
+      "en": "changed my mind",
+      "it": "ho cambiato idea"
+    },
+    {
+      "en": "the best decision I've ever made",
+      "it": "la decisione migliore che abbia mai preso"
+    },
+    {
+      "en": "on the fourth day",
+      "it": "il quarto giorno"
+    },
+    {
+      "en": "went zip-lining",
+      "it": "sono andata a fare zip-line (scivolare appesi a un cavo)"
+    },
+    {
+      "en": "through the rainforest",
+      "it": "nella foresta pluviale"
+    },
+    {
+      "en": "everything went well",
+      "it": "è andato tutto bene"
+    },
+    {
+      "en": "the very last platform",
+      "it": "l'ultimissima piattaforma"
+    },
+    {
+      "en": "landed badly",
+      "it": "sono atterrata male"
+    },
+    {
+      "en": "a horrible crack",
+      "it": "un crac orribile"
+    },
+    {
+      "en": "I had broken my ankle",
+      "it": "mi ero rotta la caviglia"
+    },
+    {
+      "en": "took me to a hospital",
+      "it": "mi ha portata in un ospedale"
+    },
+    {
+      "en": "two hours away",
+      "it": "a due ore di distanza"
+    },
+    {
+      "en": "I needed surgery",
+      "it": "avevo bisogno di un intervento"
+    },
+    {
+      "en": "stay in the hospital",
+      "it": "restare in ospedale"
+    },
+    {
+      "en": "for four nights",
+      "it": "per quattro notti"
+    },
+    {
+      "en": "my flight home",
+      "it": "il volo di ritorno"
+    },
+    {
+      "en": "a business class seat",
+      "it": "un posto in business class"
+    },
+    {
+      "en": "bend my leg",
+      "it": "piegare la gamba"
+    },
+    {
+      "en": "the total cost",
+      "it": "il costo totale"
+    },
+    {
+      "en": "twenty-five thousand dollars",
+      "it": "venticinquemila dollari"
+    },
+    {
+      "en": "thanks to",
+      "it": "grazie a"
+    },
+    {
+      "en": "a few hundred",
+      "it": "qualche centinaio"
+    },
+    {
+      "en": "I would probably still be paying off the debt",
+      "it": "probabilmente starei ancora pagando il debito"
+    },
+    {
+      "en": "a waste of money",
+      "it": "uno spreco di soldi"
+    },
+    {
+      "en": "the scar on my ankle",
+      "it": "la cicatrice sulla caviglia"
+    },
+    {
+      "en": "travel",
+      "it": "viaggiare, viaggio"
+    },
+    {
+      "en": "insurance",
+      "it": "assicurazione"
+    },
+    {
+      "en": "booked",
+      "it": "prenotai"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    },
+    {
+      "en": "Costa",
+      "it": "Costa (in Costa Rica)"
+    },
+    {
+      "en": "Rica",
+      "it": "Rica (in Costa Rica)"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "website",
+      "it": "sito"
+    },
+    {
+      "en": "offered",
+      "it": "propose"
+    },
+    {
+      "en": "sixty",
+      "it": "sessanta"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "said",
+      "it": "dissi"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "healthy",
+      "it": "sano, in salute"
+    },
+    {
+      "en": "thought",
+      "it": "pensavo"
+    },
+    {
+      "en": "bad",
+      "it": "male"
+    },
+    {
+      "en": "happen",
+      "it": "succedere"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "last",
+      "it": "ultimo"
+    },
+    {
+      "en": "moment",
+      "it": "momento"
+    },
+    {
+      "en": "changed",
+      "it": "cambiai"
+    },
+    {
+      "en": "mind",
+      "it": "idea, mente"
+    },
+    {
+      "en": "clicked",
+      "it": "cliccai"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "decision",
+      "it": "decisione"
+    },
+    {
+      "en": "made",
+      "it": "preso, fatto"
+    },
+    {
+      "en": "fourth",
+      "it": "quarto"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "went",
+      "it": "andai"
+    },
+    {
+      "en": "zip-lining",
+      "it": "fare zip-line"
+    },
+    {
+      "en": "rainforest",
+      "it": "foresta pluviale"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "platform",
+      "it": "piattaforma"
+    },
+    {
+      "en": "landed",
+      "it": "atterrai"
+    },
+    {
+      "en": "badly",
+      "it": "male"
+    },
+    {
+      "en": "heard",
+      "it": "sentii"
+    },
+    {
+      "en": "horrible",
+      "it": "orribile"
+    },
+    {
+      "en": "crack",
+      "it": "crac, rumore secco"
+    },
+    {
+      "en": "broken",
+      "it": "rotto"
+    },
+    {
+      "en": "ankle",
+      "it": "caviglia"
+    },
+    {
+      "en": "ambulance",
+      "it": "ambulanza"
+    },
+    {
+      "en": "took",
+      "it": "portò"
+    },
+    {
+      "en": "hospital",
+      "it": "ospedale"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "doctors",
+      "it": "medici"
+    },
+    {
+      "en": "excellent",
+      "it": "eccellente"
+    },
+    {
+      "en": "needed",
+      "it": "avevo bisogno"
+    },
+    {
+      "en": "surgery",
+      "it": "intervento chirurgico"
+    },
+    {
+      "en": "stay",
+      "it": "restare"
+    },
+    {
+      "en": "nights",
+      "it": "notti"
+    },
+    {
+      "en": "change",
+      "it": "cambiare"
+    },
+    {
+      "en": "flight",
+      "it": "volo"
+    },
+    {
+      "en": "home",
+      "it": "a casa, di ritorno"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "business",
+      "it": "affari (business class: classe business)"
+    },
+    {
+      "en": "class",
+      "it": "classe"
+    },
+    {
+      "en": "seat",
+      "it": "posto"
+    },
+    {
+      "en": "bend",
+      "it": "piegare"
+    },
+    {
+      "en": "leg",
+      "it": "gamba"
+    },
+    {
+      "en": "total",
+      "it": "totale"
+    },
+    {
+      "en": "cost",
+      "it": "costo"
+    },
+    {
+      "en": "twenty-five",
+      "it": "venticinque"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie (thanks to: grazie a)"
+    },
+    {
+      "en": "paid",
+      "it": "pagai"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "paying",
+      "it": "pagando (paying off: estinguere)"
+    },
+    {
+      "en": "debt",
+      "it": "debito"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "whenever",
+      "it": "ogni volta che"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "tell",
+      "it": "dicono"
+    },
+    {
+      "en": "waste",
+      "it": "spreco"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "show",
+      "it": "mostro"
+    },
+    {
+      "en": "scar",
+      "it": "cicatrice"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    }
+  ]
+}

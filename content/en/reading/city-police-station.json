@@ -1,0 +1,976 @@
+{
+  "id": "en.reading.city-police-station",
+  "level": "B1",
+  "topic": "city",
+  "title": "At the Police Station",
+  "titleIt": "Al commissariato",
+  "speakers": {
+    "A": "Officer",
+    "B": "Daniel"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Good afternoon. How can I help you?",
+      "it": "Buon pomeriggio. Come posso aiutarla?",
+      "speaker": "A"
+    },
+    {
+      "en": "Hi. I'd like to report a stolen wallet.",
+      "it": "Salve. Vorrei denunciare il furto del portafoglio.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm sorry to hear that. When and where did it happen?",
+      "it": "Mi dispiace. Quando e dove è successo?",
+      "speaker": "A"
+    },
+    {
+      "en": "About an hour ago, on the subway. I was on the red line, going from Central Station to the university.",
+      "it": "Circa un'ora fa, in metropolitana. Ero sulla linea rossa, dalla stazione centrale all'università.",
+      "speaker": "B"
+    },
+    {
+      "en": "Did you see the person who took it?",
+      "it": "Ha visto la persona che l'ha preso?",
+      "speaker": "A"
+    },
+    {
+      "en": "Not really. The train was very crowded.",
+      "it": "Non proprio. Il treno era pienissimo.",
+      "speaker": "B"
+    },
+    {
+      "en": "A man bumped into me when the doors opened, and he apologized.",
+      "it": "Un uomo mi è venuto addosso quando si sono aperte le porte e si è scusato.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "When I got off two stops later, my wallet wasn't in my back pocket anymore.",
+      "it": "Quando sono sceso due fermate dopo, il portafoglio non era più nella tasca posteriore.",
+      "speaker": "B"
+    },
+    {
+      "en": "Unfortunately, that's a common trick. Can you describe the man?",
+      "it": "Purtroppo è un trucco comune. Può descrivere l'uomo?",
+      "speaker": "A"
+    },
+    {
+      "en": "He was tall, maybe in his thirties, with short dark hair.",
+      "it": "Era alto, forse sulla trentina, con i capelli corti e scuri.",
+      "speaker": "B"
+    },
+    {
+      "en": "He was wearing a gray jacket and a baseball cap.",
+      "it": "Indossava una giacca grigia e un cappellino da baseball.",
+      "speaker": "B"
+    },
+    {
+      "en": "What was in the wallet?",
+      "it": "Cosa c'era nel portafoglio?",
+      "speaker": "A"
+    },
+    {
+      "en": "About sixty dollars in cash, my driver's license, two credit cards, and my student ID.",
+      "it": "Circa sessanta dollari in contanti, la patente, due carte di credito e il tesserino universitario.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Have you canceled your credit cards yet?",
+      "it": "Ha già bloccato le carte di credito?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, I called the bank right away.",
+      "it": "Sì, ho chiamato subito la banca.",
+      "speaker": "B"
+    },
+    {
+      "en": "Good. That's the most important thing.",
+      "it": "Bene. È la cosa più importante.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'll need your name, address, and phone number for the report.",
+      "it": "Per la denuncia mi servono nome, indirizzo e numero di telefono.",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure. My name is Daniel Kim, K-I-M.",
+      "it": "Certo. Mi chiamo Daniel Kim, K-I-M.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you. I've filed the report. Here's a copy with the case number.",
+      "it": "Grazie. Ho registrato la denuncia. Ecco una copia con il numero di pratica.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "You'll need it to get a new driver's license.",
+      "it": "Le servirà per avere una nuova patente.",
+      "speaker": "A"
+    },
+    {
+      "en": "Do you think there's any chance I'll get my wallet back?",
+      "it": "Pensa che ci sia qualche possibilità di riavere il portafoglio?",
+      "speaker": "B"
+    },
+    {
+      "en": "To be honest, it's not very likely, but sometimes thieves throw wallets away after taking the cash.",
+      "it": "Sinceramente non è molto probabile, ma a volte i ladri buttano via i portafogli dopo aver preso i contanti.",
+      "speaker": "A"
+    },
+    {
+      "en": "If someone finds it and brings it here, we'll call you.",
+      "it": "Se qualcuno lo trova e lo porta qui, la chiamiamo.",
+      "speaker": "A"
+    },
+    {
+      "en": "In the future, try to keep your wallet in a front pocket on the subway.",
+      "it": "In futuro cerchi di tenere il portafoglio in una tasca davanti, in metropolitana.",
+      "speaker": "A"
+    },
+    {
+      "en": "I've definitely learned my lesson. Thanks for your help.",
+      "it": "Ho decisamente imparato la lezione. Grazie dell'aiuto.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "good afternoon",
+      "it": "buon pomeriggio"
+    },
+    {
+      "en": "how can I help you",
+      "it": "come posso aiutarla"
+    },
+    {
+      "en": "report a stolen wallet",
+      "it": "denunciare il furto del portafoglio"
+    },
+    {
+      "en": "I'm sorry to hear that",
+      "it": "mi dispiace"
+    },
+    {
+      "en": "when and where did it happen",
+      "it": "quando e dove è successo"
+    },
+    {
+      "en": "about an hour ago",
+      "it": "circa un'ora fa"
+    },
+    {
+      "en": "on the subway",
+      "it": "in metropolitana"
+    },
+    {
+      "en": "the red line",
+      "it": "la linea rossa"
+    },
+    {
+      "en": "Central Station",
+      "it": "la stazione centrale"
+    },
+    {
+      "en": "did you see the person who took it",
+      "it": "ha visto la persona che l'ha preso"
+    },
+    {
+      "en": "not really",
+      "it": "non proprio"
+    },
+    {
+      "en": "very crowded",
+      "it": "pienissimo"
+    },
+    {
+      "en": "bumped into me",
+      "it": "mi è venuto addosso"
+    },
+    {
+      "en": "when the doors opened",
+      "it": "quando si sono aperte le porte"
+    },
+    {
+      "en": "he apologized",
+      "it": "si è scusato"
+    },
+    {
+      "en": "I got off two stops later",
+      "it": "sono sceso due fermate dopo"
+    },
+    {
+      "en": "in my back pocket",
+      "it": "nella tasca posteriore"
+    },
+    {
+      "en": "wasn't in my back pocket anymore",
+      "it": "non era più nella tasca posteriore"
+    },
+    {
+      "en": "a common trick",
+      "it": "un trucco comune"
+    },
+    {
+      "en": "describe the man",
+      "it": "descrivere l'uomo"
+    },
+    {
+      "en": "in his thirties",
+      "it": "sulla trentina"
+    },
+    {
+      "en": "short dark hair",
+      "it": "capelli corti e scuri"
+    },
+    {
+      "en": "was wearing a gray jacket",
+      "it": "indossava una giacca grigia"
+    },
+    {
+      "en": "baseball cap",
+      "it": "cappellino da baseball"
+    },
+    {
+      "en": "in cash",
+      "it": "in contanti"
+    },
+    {
+      "en": "driver's license",
+      "it": "patente di guida"
+    },
+    {
+      "en": "two credit cards",
+      "it": "due carte di credito"
+    },
+    {
+      "en": "student ID",
+      "it": "tesserino universitario"
+    },
+    {
+      "en": "have you canceled",
+      "it": "ha bloccato"
+    },
+    {
+      "en": "called the bank right away",
+      "it": "ho chiamato subito la banca"
+    },
+    {
+      "en": "the most important thing",
+      "it": "la cosa più importante"
+    },
+    {
+      "en": "for the report",
+      "it": "per la denuncia"
+    },
+    {
+      "en": "my name is",
+      "it": "mi chiamo"
+    },
+    {
+      "en": "K-I-M",
+      "it": "K-I-M (lettere del cognome)"
+    },
+    {
+      "en": "I've filed the report",
+      "it": "ho registrato la denuncia"
+    },
+    {
+      "en": "here's a copy",
+      "it": "ecco una copia"
+    },
+    {
+      "en": "the case number",
+      "it": "il numero di pratica"
+    },
+    {
+      "en": "any chance",
+      "it": "qualche possibilità"
+    },
+    {
+      "en": "get my wallet back",
+      "it": "riavere il portafoglio"
+    },
+    {
+      "en": "to be honest",
+      "it": "sinceramente"
+    },
+    {
+      "en": "not very likely",
+      "it": "non molto probabile"
+    },
+    {
+      "en": "throw wallets away",
+      "it": "buttano via i portafogli"
+    },
+    {
+      "en": "after taking the cash",
+      "it": "dopo aver preso i contanti"
+    },
+    {
+      "en": "brings it here",
+      "it": "lo porta qui"
+    },
+    {
+      "en": "in the future",
+      "it": "in futuro"
+    },
+    {
+      "en": "in a front pocket",
+      "it": "in una tasca davanti"
+    },
+    {
+      "en": "I've definitely learned my lesson",
+      "it": "ho decisamente imparato la lezione"
+    },
+    {
+      "en": "thanks for your help",
+      "it": "grazie dell'aiuto"
+    },
+    {
+      "en": "station",
+      "it": "stazione"
+    },
+    {
+      "en": "Officer",
+      "it": "agente"
+    },
+    {
+      "en": "Daniel",
+      "it": "Daniel (nome)"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "help",
+      "it": "aiutare, aiuto"
+    },
+    {
+      "en": "report",
+      "it": "denunciare, denuncia"
+    },
+    {
+      "en": "stolen",
+      "it": "rubato"
+    },
+    {
+      "en": "wallet",
+      "it": "portafoglio"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "hear",
+      "it": "sentire"
+    },
+    {
+      "en": "happen",
+      "it": "succedere"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "subway",
+      "it": "metropolitana"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "line",
+      "it": "linea"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "Central",
+      "it": "centrale"
+    },
+    {
+      "en": "university",
+      "it": "università"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "took",
+      "it": "prese"
+    },
+    {
+      "en": "really",
+      "it": "davvero"
+    },
+    {
+      "en": "train",
+      "it": "treno"
+    },
+    {
+      "en": "crowded",
+      "it": "affollato"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "bumped",
+      "it": "urtò"
+    },
+    {
+      "en": "doors",
+      "it": "porte"
+    },
+    {
+      "en": "opened",
+      "it": "si aprirono"
+    },
+    {
+      "en": "apologized",
+      "it": "si scusò"
+    },
+    {
+      "en": "got",
+      "it": "scesi (got off)"
+    },
+    {
+      "en": "stops",
+      "it": "fermate"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "back",
+      "it": "posteriore"
+    },
+    {
+      "en": "pocket",
+      "it": "tasca"
+    },
+    {
+      "en": "anymore",
+      "it": "più (non più)"
+    },
+    {
+      "en": "unfortunately",
+      "it": "purtroppo"
+    },
+    {
+      "en": "common",
+      "it": "comune"
+    },
+    {
+      "en": "trick",
+      "it": "trucco"
+    },
+    {
+      "en": "describe",
+      "it": "descrivere"
+    },
+    {
+      "en": "tall",
+      "it": "alto"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "thirties",
+      "it": "trent'anni"
+    },
+    {
+      "en": "short",
+      "it": "corto"
+    },
+    {
+      "en": "dark",
+      "it": "scuro"
+    },
+    {
+      "en": "hair",
+      "it": "capelli"
+    },
+    {
+      "en": "wearing",
+      "it": "indossava"
+    },
+    {
+      "en": "gray",
+      "it": "grigio"
+    },
+    {
+      "en": "jacket",
+      "it": "giacca"
+    },
+    {
+      "en": "baseball",
+      "it": "baseball"
+    },
+    {
+      "en": "cap",
+      "it": "cappellino"
+    },
+    {
+      "en": "sixty",
+      "it": "sessanta"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "cash",
+      "it": "contanti"
+    },
+    {
+      "en": "driver's",
+      "it": "del conducente"
+    },
+    {
+      "en": "license",
+      "it": "patente"
+    },
+    {
+      "en": "credit",
+      "it": "credito"
+    },
+    {
+      "en": "cards",
+      "it": "carte"
+    },
+    {
+      "en": "student",
+      "it": "studente"
+    },
+    {
+      "en": "ID",
+      "it": "tesserino, documento"
+    },
+    {
+      "en": "canceled",
+      "it": "bloccato, annullato"
+    },
+    {
+      "en": "called",
+      "it": "chiamai"
+    },
+    {
+      "en": "bank",
+      "it": "banca"
+    },
+    {
+      "en": "right",
+      "it": "subito (right away)"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "need",
+      "it": "servire"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "address",
+      "it": "indirizzo"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "Kim",
+      "it": "Kim (cognome)"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "filed",
+      "it": "registrato"
+    },
+    {
+      "en": "copy",
+      "it": "copia"
+    },
+    {
+      "en": "case",
+      "it": "pratica"
+    },
+    {
+      "en": "get",
+      "it": "ottenere, riavere"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "think",
+      "it": "pensa"
+    },
+    {
+      "en": "chance",
+      "it": "possibilità"
+    },
+    {
+      "en": "honest",
+      "it": "sincero"
+    },
+    {
+      "en": "likely",
+      "it": "probabile"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "thieves",
+      "it": "ladri"
+    },
+    {
+      "en": "throw",
+      "it": "buttare"
+    },
+    {
+      "en": "wallets",
+      "it": "portafogli"
+    },
+    {
+      "en": "taking",
+      "it": "prendere"
+    },
+    {
+      "en": "finds",
+      "it": "trova"
+    },
+    {
+      "en": "brings",
+      "it": "porta"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "future",
+      "it": "futuro"
+    },
+    {
+      "en": "try",
+      "it": "cerchi"
+    },
+    {
+      "en": "keep",
+      "it": "tenere"
+    },
+    {
+      "en": "front",
+      "it": "davanti"
+    },
+    {
+      "en": "definitely",
+      "it": "decisamente"
+    },
+    {
+      "en": "learned",
+      "it": "imparato"
+    },
+    {
+      "en": "lesson",
+      "it": "lezione"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "wasn't",
+      "it": "non era"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "you'll",
+      "it": "tu + futuro"
+    },
+    {
+      "en": "we'll",
+      "it": "noi + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    }
+  ]
+}

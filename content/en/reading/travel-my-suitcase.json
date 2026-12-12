@@ -1,0 +1,370 @@
+{
+  "id": "en.reading.travel-my-suitcase",
+  "level": "A1",
+  "topic": "travel",
+  "title": "What's in My Suitcase?",
+  "titleIt": "Cosa c'è nella mia valigia?",
+  "sentences": [
+    {
+      "en": "Next week, I'm going to Florida for five days.",
+      "it": "La settimana prossima vado in Florida per cinque giorni."
+    },
+    {
+      "en": "Today I'm packing my suitcase.",
+      "it": "Oggi faccio la valigia."
+    },
+    {
+      "en": "It's a small blue suitcase with wheels.",
+      "it": "È una piccola valigia blu con le ruote."
+    },
+    {
+      "en": "First, I put in my clothes: three T-shirts, two pairs of shorts, and a dress.",
+      "it": "Prima metto i vestiti: tre magliette, due paia di pantaloncini e un vestito.",
+      "p": true
+    },
+    {
+      "en": "I also pack my swimsuit, my sunglasses, and a hat.",
+      "it": "Metto anche il costume, gli occhiali da sole e un cappello."
+    },
+    {
+      "en": "It's very hot in Florida in July!",
+      "it": "In Florida a luglio fa molto caldo!"
+    },
+    {
+      "en": "Then I put in my toothbrush, my shampoo, and some sunscreen.",
+      "it": "Poi metto lo spazzolino, lo shampoo e un po' di crema solare.",
+      "p": true
+    },
+    {
+      "en": "My passport and my phone charger go in my backpack.",
+      "it": "Il passaporto e il caricabatterie del telefono vanno nello zaino."
+    },
+    {
+      "en": "Oh no, the suitcase is too full, and I can't close it!",
+      "it": "Oh no, la valigia è troppo piena e non riesco a chiuderla!",
+      "p": true
+    },
+    {
+      "en": "Maybe I don't need three pairs of shoes.",
+      "it": "Forse non mi servono tre paia di scarpe."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "next week",
+      "it": "la settimana prossima"
+    },
+    {
+      "en": "I'm going to Florida",
+      "it": "vado in Florida"
+    },
+    {
+      "en": "for five days",
+      "it": "per cinque giorni"
+    },
+    {
+      "en": "I'm packing my suitcase",
+      "it": "faccio la valigia"
+    },
+    {
+      "en": "with wheels",
+      "it": "con le ruote"
+    },
+    {
+      "en": "put in",
+      "it": "metto (dentro)"
+    },
+    {
+      "en": "two pairs of shorts",
+      "it": "due paia di pantaloncini"
+    },
+    {
+      "en": "I also pack",
+      "it": "metto anche"
+    },
+    {
+      "en": "very hot",
+      "it": "molto caldo"
+    },
+    {
+      "en": "in July",
+      "it": "a luglio"
+    },
+    {
+      "en": "some sunscreen",
+      "it": "un po' di crema solare"
+    },
+    {
+      "en": "phone charger",
+      "it": "caricabatterie del telefono"
+    },
+    {
+      "en": "too full",
+      "it": "troppo piena"
+    },
+    {
+      "en": "I can't close it",
+      "it": "non riesco a chiuderla"
+    },
+    {
+      "en": "oh no",
+      "it": "oh no"
+    },
+    {
+      "en": "three pairs of shoes",
+      "it": "tre paia di scarpe"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "Florida",
+      "it": "Florida (stato americano)"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "packing",
+      "it": "fare (la valigia)"
+    },
+    {
+      "en": "suitcase",
+      "it": "valigia"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "blue",
+      "it": "blu"
+    },
+    {
+      "en": "wheels",
+      "it": "ruote"
+    },
+    {
+      "en": "put",
+      "it": "metto"
+    },
+    {
+      "en": "clothes",
+      "it": "vestiti"
+    },
+    {
+      "en": "T-shirts",
+      "it": "magliette"
+    },
+    {
+      "en": "pairs",
+      "it": "paia"
+    },
+    {
+      "en": "shorts",
+      "it": "pantaloncini"
+    },
+    {
+      "en": "dress",
+      "it": "vestito (da donna)"
+    },
+    {
+      "en": "pack",
+      "it": "metto in valigia"
+    },
+    {
+      "en": "swimsuit",
+      "it": "costume da bagno"
+    },
+    {
+      "en": "sunglasses",
+      "it": "occhiali da sole"
+    },
+    {
+      "en": "hat",
+      "it": "cappello"
+    },
+    {
+      "en": "hot",
+      "it": "caldo"
+    },
+    {
+      "en": "July",
+      "it": "luglio"
+    },
+    {
+      "en": "toothbrush",
+      "it": "spazzolino"
+    },
+    {
+      "en": "shampoo",
+      "it": "shampoo"
+    },
+    {
+      "en": "sunscreen",
+      "it": "crema solare"
+    },
+    {
+      "en": "passport",
+      "it": "passaporto"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "charger",
+      "it": "caricabatterie"
+    },
+    {
+      "en": "backpack",
+      "it": "zaino"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "close",
+      "it": "chiudere"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "need",
+      "it": "servire"
+    },
+    {
+      "en": "shoes",
+      "it": "scarpe"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    }
+  ]
+}

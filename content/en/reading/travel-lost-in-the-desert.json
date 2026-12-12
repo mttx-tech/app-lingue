@@ -1,0 +1,890 @@
+{
+  "id": "en.reading.travel-lost-in-the-desert",
+  "level": "B2",
+  "topic": "travel",
+  "title": "Lost in the Desert",
+  "titleIt": "Persi nel deserto",
+  "sentences": [
+    {
+      "en": "It was supposed to be an easy day hike.",
+      "it": "Doveva essere una facile escursione di un giorno."
+    },
+    {
+      "en": "My brother Matt and I had driven out to Joshua Tree National Park early in the morning, planning to walk a ten-kilometer loop and be back at the car by lunchtime.",
+      "it": "Io e mio fratello Matt eravamo andati in macchina al parco nazionale di Joshua Tree di prima mattina, con l'idea di fare un percorso ad anello di dieci chilometri e tornare alla macchina per pranzo."
+    },
+    {
+      "en": "We each had two bottles of water, some snacks, and our phones.",
+      "it": "Avevamo due bottiglie d'acqua a testa, qualcosa da mangiare e i telefoni."
+    },
+    {
+      "en": "It didn't occur to us that this might not be enough.",
+      "it": "Non ci era venuto in mente che potesse non bastare."
+    },
+    {
+      "en": "About an hour into the hike, the trail became harder to follow.",
+      "it": "Dopo circa un'ora di cammino il sentiero è diventato più difficile da seguire.",
+      "p": true
+    },
+    {
+      "en": "The path was marked only by small piles of rocks, and at some point we must have missed one.",
+      "it": "Il percorso era segnato solo da piccoli mucchi di pietre e a un certo punto dobbiamo averne mancato uno."
+    },
+    {
+      "en": "By the time we realized we were no longer on the trail, every direction looked exactly the same: sand, rocks, and strange, twisted trees.",
+      "it": "Quando ci siamo accorti di non essere più sul sentiero, ogni direzione sembrava identica: sabbia, rocce e strani alberi contorti."
+    },
+    {
+      "en": "Our phones had no signal.",
+      "it": "I telefoni non avevano campo."
+    },
+    {
+      "en": "By noon, the temperature had climbed above forty degrees, and we had almost finished our water.",
+      "it": "A mezzogiorno la temperatura era salita oltre i quaranta gradi e avevamo quasi finito l'acqua.",
+      "p": true
+    },
+    {
+      "en": "Matt wanted to keep walking, but I remembered reading that lost hikers should stay in one place, especially in extreme heat.",
+      "it": "Matt voleva continuare a camminare, ma mi sono ricordato di aver letto che gli escursionisti che si perdono dovrebbero restare fermi, soprattutto con un caldo estremo."
+    },
+    {
+      "en": "We found a large rock that gave us some shade, and we waited.",
+      "it": "Abbiamo trovato una grande roccia che ci faceva un po' d'ombra e abbiamo aspettato."
+    },
+    {
+      "en": "Those were the longest hours of my life.",
+      "it": "Sono state le ore più lunghe della mia vita."
+    },
+    {
+      "en": "Late in the afternoon, we heard voices.",
+      "it": "Nel tardo pomeriggio abbiamo sentito delle voci.",
+      "p": true
+    },
+    {
+      "en": "A park ranger, who had noticed our car was still in the parking lot, had come looking for us.",
+      "it": "Una guardia del parco, che aveva notato che la nostra macchina era ancora nel parcheggio, era venuta a cercarci."
+    },
+    {
+      "en": "She gave us water and walked us back, explaining that she rescues unprepared tourists almost every week.",
+      "it": "Ci ha dato dell'acqua e ci ha riaccompagnati, spiegando che soccorre turisti impreparati quasi ogni settimana."
+    },
+    {
+      "en": "Since that day, I never go hiking without a paper map, far more water than I think I'll need, and a promise to tell someone exactly where I'm going.",
+      "it": "Da quel giorno non vado mai a fare escursioni senza una cartina di carta, molta più acqua di quanta pensi di averne bisogno e la promessa di dire a qualcuno esattamente dove vado."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "it was supposed to be",
+      "it": "doveva essere"
+    },
+    {
+      "en": "an easy day hike",
+      "it": "una facile escursione di un giorno"
+    },
+    {
+      "en": "my brother Matt and I",
+      "it": "io e mio fratello Matt"
+    },
+    {
+      "en": "had driven out to",
+      "it": "eravamo andati in macchina a"
+    },
+    {
+      "en": "Joshua Tree National Park",
+      "it": "parco nazionale di Joshua Tree (California)"
+    },
+    {
+      "en": "early in the morning",
+      "it": "di prima mattina"
+    },
+    {
+      "en": "a ten-kilometer loop",
+      "it": "un percorso ad anello di dieci chilometri"
+    },
+    {
+      "en": "by lunchtime",
+      "it": "per pranzo"
+    },
+    {
+      "en": "two bottles of water",
+      "it": "due bottiglie d'acqua"
+    },
+    {
+      "en": "it didn't occur to us",
+      "it": "non ci era venuto in mente"
+    },
+    {
+      "en": "might not be enough",
+      "it": "potesse non bastare"
+    },
+    {
+      "en": "about an hour into the hike",
+      "it": "dopo circa un'ora di cammino"
+    },
+    {
+      "en": "harder to follow",
+      "it": "più difficile da seguire"
+    },
+    {
+      "en": "was marked only by",
+      "it": "era segnato solo da"
+    },
+    {
+      "en": "small piles of rocks",
+      "it": "piccoli mucchi di pietre"
+    },
+    {
+      "en": "at some point",
+      "it": "a un certo punto"
+    },
+    {
+      "en": "we must have missed one",
+      "it": "dobbiamo averne mancato uno"
+    },
+    {
+      "en": "by the time we realized",
+      "it": "quando ci siamo accorti"
+    },
+    {
+      "en": "no longer on the trail",
+      "it": "non più sul sentiero"
+    },
+    {
+      "en": "looked exactly the same",
+      "it": "sembrava identica"
+    },
+    {
+      "en": "twisted trees",
+      "it": "alberi contorti"
+    },
+    {
+      "en": "had no signal",
+      "it": "non avevano campo"
+    },
+    {
+      "en": "by noon",
+      "it": "a mezzogiorno"
+    },
+    {
+      "en": "had climbed above forty degrees",
+      "it": "era salita oltre i quaranta gradi"
+    },
+    {
+      "en": "keep walking",
+      "it": "continuare a camminare"
+    },
+    {
+      "en": "I remembered reading that",
+      "it": "mi sono ricordato di aver letto che"
+    },
+    {
+      "en": "lost hikers",
+      "it": "escursionisti che si perdono"
+    },
+    {
+      "en": "stay in one place",
+      "it": "restare fermi"
+    },
+    {
+      "en": "in extreme heat",
+      "it": "con un caldo estremo"
+    },
+    {
+      "en": "gave us some shade",
+      "it": "ci faceva un po' d'ombra"
+    },
+    {
+      "en": "the longest hours of my life",
+      "it": "le ore più lunghe della mia vita"
+    },
+    {
+      "en": "late in the afternoon",
+      "it": "nel tardo pomeriggio"
+    },
+    {
+      "en": "we heard voices",
+      "it": "abbiamo sentito delle voci"
+    },
+    {
+      "en": "park ranger",
+      "it": "guardia del parco"
+    },
+    {
+      "en": "in the parking lot",
+      "it": "nel parcheggio"
+    },
+    {
+      "en": "had come looking for us",
+      "it": "era venuta a cercarci"
+    },
+    {
+      "en": "walked us back",
+      "it": "ci ha riaccompagnati"
+    },
+    {
+      "en": "rescues unprepared tourists",
+      "it": "soccorre turisti impreparati"
+    },
+    {
+      "en": "almost every week",
+      "it": "quasi ogni settimana"
+    },
+    {
+      "en": "since that day",
+      "it": "da quel giorno"
+    },
+    {
+      "en": "go hiking",
+      "it": "fare escursioni"
+    },
+    {
+      "en": "a paper map",
+      "it": "una cartina di carta"
+    },
+    {
+      "en": "far more water than",
+      "it": "molta più acqua di quanta"
+    },
+    {
+      "en": "I think I'll need",
+      "it": "penso di averne bisogno"
+    },
+    {
+      "en": "a promise to tell someone",
+      "it": "la promessa di dire a qualcuno"
+    },
+    {
+      "en": "lost",
+      "it": "perso"
+    },
+    {
+      "en": "supposed",
+      "it": "previsto (be supposed to: dovere)"
+    },
+    {
+      "en": "easy",
+      "it": "facile"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "hike",
+      "it": "escursione"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "Matt",
+      "it": "Matt (nome)"
+    },
+    {
+      "en": "driven",
+      "it": "guidato, andati in macchina"
+    },
+    {
+      "en": "Joshua",
+      "it": "Joshua (nome)"
+    },
+    {
+      "en": "Tree",
+      "it": "albero"
+    },
+    {
+      "en": "National",
+      "it": "nazionale"
+    },
+    {
+      "en": "Park",
+      "it": "parco"
+    },
+    {
+      "en": "early",
+      "it": "presto"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "planning",
+      "it": "progettando"
+    },
+    {
+      "en": "walk",
+      "it": "camminare, percorrere"
+    },
+    {
+      "en": "ten-kilometer",
+      "it": "di dieci chilometri"
+    },
+    {
+      "en": "loop",
+      "it": "anello"
+    },
+    {
+      "en": "back",
+      "it": "di ritorno"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "lunchtime",
+      "it": "ora di pranzo"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno"
+    },
+    {
+      "en": "bottles",
+      "it": "bottiglie"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "snacks",
+      "it": "spuntini"
+    },
+    {
+      "en": "phones",
+      "it": "telefoni"
+    },
+    {
+      "en": "occur",
+      "it": "venire in mente"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "trail",
+      "it": "sentiero"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "harder",
+      "it": "più difficile"
+    },
+    {
+      "en": "follow",
+      "it": "seguire"
+    },
+    {
+      "en": "path",
+      "it": "percorso, sentiero"
+    },
+    {
+      "en": "marked",
+      "it": "segnato"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "piles",
+      "it": "mucchi"
+    },
+    {
+      "en": "rocks",
+      "it": "pietre, rocce"
+    },
+    {
+      "en": "point",
+      "it": "punto"
+    },
+    {
+      "en": "missed",
+      "it": "mancato"
+    },
+    {
+      "en": "realized",
+      "it": "ci accorgemmo"
+    },
+    {
+      "en": "longer",
+      "it": "più (no longer: non più)"
+    },
+    {
+      "en": "direction",
+      "it": "direzione"
+    },
+    {
+      "en": "looked",
+      "it": "sembrava"
+    },
+    {
+      "en": "exactly",
+      "it": "esattamente"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "sand",
+      "it": "sabbia"
+    },
+    {
+      "en": "strange",
+      "it": "strano"
+    },
+    {
+      "en": "twisted",
+      "it": "contorto"
+    },
+    {
+      "en": "trees",
+      "it": "alberi"
+    },
+    {
+      "en": "signal",
+      "it": "segnale, campo"
+    },
+    {
+      "en": "noon",
+      "it": "mezzogiorno"
+    },
+    {
+      "en": "temperature",
+      "it": "temperatura"
+    },
+    {
+      "en": "climbed",
+      "it": "salita"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "degrees",
+      "it": "gradi"
+    },
+    {
+      "en": "finished",
+      "it": "finito"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva"
+    },
+    {
+      "en": "keep",
+      "it": "continuare"
+    },
+    {
+      "en": "walking",
+      "it": "camminare"
+    },
+    {
+      "en": "remembered",
+      "it": "mi ricordai"
+    },
+    {
+      "en": "reading",
+      "it": "leggere"
+    },
+    {
+      "en": "hikers",
+      "it": "escursionisti"
+    },
+    {
+      "en": "stay",
+      "it": "restare"
+    },
+    {
+      "en": "place",
+      "it": "posto"
+    },
+    {
+      "en": "especially",
+      "it": "soprattutto"
+    },
+    {
+      "en": "extreme",
+      "it": "estremo"
+    },
+    {
+      "en": "heat",
+      "it": "caldo"
+    },
+    {
+      "en": "found",
+      "it": "trovammo"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "rock",
+      "it": "roccia"
+    },
+    {
+      "en": "gave",
+      "it": "dava"
+    },
+    {
+      "en": "shade",
+      "it": "ombra"
+    },
+    {
+      "en": "waited",
+      "it": "aspettammo"
+    },
+    {
+      "en": "longest",
+      "it": "più lungo"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "late",
+      "it": "tardo"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "heard",
+      "it": "sentimmo"
+    },
+    {
+      "en": "voices",
+      "it": "voci"
+    },
+    {
+      "en": "ranger",
+      "it": "guardia forestale"
+    },
+    {
+      "en": "noticed",
+      "it": "notato"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "parking",
+      "it": "parcheggio"
+    },
+    {
+      "en": "lot",
+      "it": "area"
+    },
+    {
+      "en": "come",
+      "it": "venuta"
+    },
+    {
+      "en": "looking",
+      "it": "cercare (con for)"
+    },
+    {
+      "en": "walked",
+      "it": "accompagnò a piedi"
+    },
+    {
+      "en": "explaining",
+      "it": "spiegando"
+    },
+    {
+      "en": "rescues",
+      "it": "soccorre"
+    },
+    {
+      "en": "unprepared",
+      "it": "impreparato"
+    },
+    {
+      "en": "tourists",
+      "it": "turisti"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "hiking",
+      "it": "escursioni"
+    },
+    {
+      "en": "paper",
+      "it": "carta"
+    },
+    {
+      "en": "map",
+      "it": "cartina"
+    },
+    {
+      "en": "think",
+      "it": "penso"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "promise",
+      "it": "promessa"
+    },
+    {
+      "en": "tell",
+      "it": "dire"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    }
+  ]
+}

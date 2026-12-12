@@ -1,0 +1,918 @@
+{
+  "id": "en.reading.travel-overtourism",
+  "level": "B2",
+  "topic": "travel",
+  "title": "Too Many Tourists",
+  "titleIt": "Troppi turisti",
+  "sentences": [
+    {
+      "en": "Every summer, the streets of Venice are filled with so many visitors that residents can barely walk to the grocery store.",
+      "it": "Ogni estate le strade di Venezia si riempiono di così tanti visitatori che i residenti riescono a malapena ad arrivare a piedi al negozio di alimentari."
+    },
+    {
+      "en": "Venice is far from the only victim of what has become known as overtourism.",
+      "it": "Venezia è tutt'altro che l'unica vittima di quello che è diventato noto come overtourism, cioè turismo eccessivo."
+    },
+    {
+      "en": "From Barcelona to Amsterdam, and from Machu Picchu to Mount Everest, popular destinations are struggling to cope with the crowds.",
+      "it": "Da Barcellona ad Amsterdam, e da Machu Picchu all'Everest, le mete più popolari faticano a gestire la folla."
+    },
+    {
+      "en": "The causes are not hard to identify.",
+      "it": "Le cause non sono difficili da individuare.",
+      "p": true
+    },
+    {
+      "en": "Cheap flights have made international travel affordable for millions of people who previously couldn't afford it.",
+      "it": "I voli economici hanno reso i viaggi internazionali accessibili a milioni di persone che prima non potevano permetterseli."
+    },
+    {
+      "en": "Cruise ships unload thousands of passengers at once, who often spend only a few hours in a city.",
+      "it": "Le navi da crociera fanno sbarcare migliaia di passeggeri in una volta, che spesso passano in città solo poche ore."
+    },
+    {
+      "en": "Meanwhile, social media encourages everyone to visit the same handful of photogenic spots.",
+      "it": "Nel frattempo i social spingono tutti a visitare gli stessi pochi luoghi fotogenici."
+    },
+    {
+      "en": "For local residents, the consequences can be severe.",
+      "it": "Per i residenti le conseguenze possono essere gravi.",
+      "p": true
+    },
+    {
+      "en": "Rents rise as apartments are converted into short-term rentals for tourists, forcing families out of neighborhoods where they have lived for generations.",
+      "it": "Gli affitti aumentano perché gli appartamenti vengono trasformati in affitti brevi per turisti, costringendo le famiglie a lasciare quartieri in cui vivono da generazioni."
+    },
+    {
+      "en": "Traditional shops are replaced by souvenir stands, and historic sites are damaged by the sheer number of feet that walk through them every day.",
+      "it": "I negozi tradizionali vengono sostituiti da bancarelle di souvenir e i siti storici vengono danneggiati dal semplice numero di persone che li attraversano ogni giorno."
+    },
+    {
+      "en": "Some cities have started to fight back.",
+      "it": "Alcune città hanno cominciato a reagire.",
+      "p": true
+    },
+    {
+      "en": "Venice now charges day-trippers an entrance fee, and Amsterdam has banned new hotels in the city center.",
+      "it": "Venezia ora fa pagare un biglietto d'ingresso a chi viene in giornata e Amsterdam ha vietato nuovi alberghi in centro."
+    },
+    {
+      "en": "Critics argue, however, that such measures simply turn popular destinations into theme parks for the wealthy.",
+      "it": "I critici sostengono però che misure del genere trasformino semplicemente le mete più popolari in parchi a tema per ricchi."
+    },
+    {
+      "en": "Perhaps the most effective solution lies with travelers themselves: visiting in the off-season, staying longer, and exploring places that don't appear on every list of \"must-see\" destinations.",
+      "it": "Forse la soluzione più efficace è nelle mani dei viaggiatori stessi: visitare i luoghi in bassa stagione, fermarsi più a lungo ed esplorare posti che non compaiono in ogni lista di mete «da non perdere»."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "are filled with",
+      "it": "si riempiono di"
+    },
+    {
+      "en": "so many visitors that",
+      "it": "così tanti visitatori che"
+    },
+    {
+      "en": "residents can barely walk",
+      "it": "i residenti riescono a malapena a camminare"
+    },
+    {
+      "en": "grocery store",
+      "it": "negozio di alimentari"
+    },
+    {
+      "en": "far from the only victim",
+      "it": "tutt'altro che l'unica vittima"
+    },
+    {
+      "en": "what has become known as",
+      "it": "quello che è diventato noto come"
+    },
+    {
+      "en": "Machu Picchu",
+      "it": "Machu Picchu (città inca in Perù)"
+    },
+    {
+      "en": "Mount Everest",
+      "it": "l'Everest"
+    },
+    {
+      "en": "popular destinations",
+      "it": "mete popolari"
+    },
+    {
+      "en": "are struggling to cope with the crowds",
+      "it": "faticano a gestire la folla"
+    },
+    {
+      "en": "the causes are not hard to identify",
+      "it": "le cause non sono difficili da individuare"
+    },
+    {
+      "en": "cheap flights",
+      "it": "voli economici"
+    },
+    {
+      "en": "have made international travel affordable",
+      "it": "hanno reso accessibili i viaggi internazionali"
+    },
+    {
+      "en": "millions of people",
+      "it": "milioni di persone"
+    },
+    {
+      "en": "who previously couldn't afford it",
+      "it": "che prima non potevano permetterselo"
+    },
+    {
+      "en": "cruise ships",
+      "it": "navi da crociera"
+    },
+    {
+      "en": "unload thousands of passengers at once",
+      "it": "fanno sbarcare migliaia di passeggeri in una volta"
+    },
+    {
+      "en": "only a few hours",
+      "it": "solo poche ore"
+    },
+    {
+      "en": "social media",
+      "it": "social, social network"
+    },
+    {
+      "en": "encourages everyone to",
+      "it": "spinge tutti a"
+    },
+    {
+      "en": "the same handful of",
+      "it": "gli stessi pochi"
+    },
+    {
+      "en": "photogenic spots",
+      "it": "luoghi fotogenici"
+    },
+    {
+      "en": "local residents",
+      "it": "residenti"
+    },
+    {
+      "en": "the consequences can be severe",
+      "it": "le conseguenze possono essere gravi"
+    },
+    {
+      "en": "rents rise",
+      "it": "gli affitti aumentano"
+    },
+    {
+      "en": "are converted into",
+      "it": "vengono trasformati in"
+    },
+    {
+      "en": "short-term rentals",
+      "it": "affitti brevi"
+    },
+    {
+      "en": "forcing families out of",
+      "it": "costringendo le famiglie a lasciare"
+    },
+    {
+      "en": "for generations",
+      "it": "da generazioni"
+    },
+    {
+      "en": "traditional shops",
+      "it": "negozi tradizionali"
+    },
+    {
+      "en": "are replaced by",
+      "it": "vengono sostituiti da"
+    },
+    {
+      "en": "souvenir stands",
+      "it": "bancarelle di souvenir"
+    },
+    {
+      "en": "historic sites",
+      "it": "siti storici"
+    },
+    {
+      "en": "the sheer number of",
+      "it": "il semplice numero di"
+    },
+    {
+      "en": "walk through them",
+      "it": "li attraversano"
+    },
+    {
+      "en": "fight back",
+      "it": "reagire"
+    },
+    {
+      "en": "charges day-trippers an entrance fee",
+      "it": "fa pagare un biglietto d'ingresso a chi viene in giornata"
+    },
+    {
+      "en": "has banned new hotels",
+      "it": "ha vietato nuovi alberghi"
+    },
+    {
+      "en": "in the city center",
+      "it": "in centro"
+    },
+    {
+      "en": "critics argue, however",
+      "it": "i critici sostengono però"
+    },
+    {
+      "en": "such measures",
+      "it": "misure del genere"
+    },
+    {
+      "en": "turn popular destinations into theme parks",
+      "it": "trasformano le mete popolari in parchi a tema"
+    },
+    {
+      "en": "for the wealthy",
+      "it": "per ricchi"
+    },
+    {
+      "en": "the most effective solution",
+      "it": "la soluzione più efficace"
+    },
+    {
+      "en": "lies with travelers themselves",
+      "it": "è nelle mani dei viaggiatori stessi"
+    },
+    {
+      "en": "in the off-season",
+      "it": "in bassa stagione"
+    },
+    {
+      "en": "staying longer",
+      "it": "fermarsi più a lungo"
+    },
+    {
+      "en": "must-see destinations",
+      "it": "mete da non perdere"
+    },
+    {
+      "en": "tourists",
+      "it": "turisti"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "Venice",
+      "it": "Venezia"
+    },
+    {
+      "en": "filled",
+      "it": "pieno"
+    },
+    {
+      "en": "visitors",
+      "it": "visitatori"
+    },
+    {
+      "en": "residents",
+      "it": "residenti"
+    },
+    {
+      "en": "barely",
+      "it": "a malapena"
+    },
+    {
+      "en": "walk",
+      "it": "camminare, andare a piedi"
+    },
+    {
+      "en": "grocery",
+      "it": "alimentari"
+    },
+    {
+      "en": "store",
+      "it": "negozio"
+    },
+    {
+      "en": "far",
+      "it": "lontano (far from: tutt'altro che)"
+    },
+    {
+      "en": "victim",
+      "it": "vittima"
+    },
+    {
+      "en": "become",
+      "it": "diventato"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "overtourism",
+      "it": "turismo eccessivo"
+    },
+    {
+      "en": "Barcelona",
+      "it": "Barcellona"
+    },
+    {
+      "en": "Amsterdam",
+      "it": "Amsterdam"
+    },
+    {
+      "en": "Machu",
+      "it": "Machu (in Machu Picchu)"
+    },
+    {
+      "en": "Picchu",
+      "it": "Picchu (in Machu Picchu)"
+    },
+    {
+      "en": "Mount",
+      "it": "monte"
+    },
+    {
+      "en": "Everest",
+      "it": "Everest"
+    },
+    {
+      "en": "popular",
+      "it": "popolare"
+    },
+    {
+      "en": "destinations",
+      "it": "mete, destinazioni"
+    },
+    {
+      "en": "struggling",
+      "it": "faticando"
+    },
+    {
+      "en": "cope",
+      "it": "far fronte"
+    },
+    {
+      "en": "crowds",
+      "it": "folla"
+    },
+    {
+      "en": "causes",
+      "it": "cause"
+    },
+    {
+      "en": "hard",
+      "it": "difficile"
+    },
+    {
+      "en": "identify",
+      "it": "individuare"
+    },
+    {
+      "en": "cheap",
+      "it": "economico"
+    },
+    {
+      "en": "flights",
+      "it": "voli"
+    },
+    {
+      "en": "made",
+      "it": "reso"
+    },
+    {
+      "en": "international",
+      "it": "internazionale"
+    },
+    {
+      "en": "travel",
+      "it": "viaggi, viaggiare"
+    },
+    {
+      "en": "affordable",
+      "it": "accessibile"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "previously",
+      "it": "prima"
+    },
+    {
+      "en": "afford",
+      "it": "permettersi"
+    },
+    {
+      "en": "cruise",
+      "it": "crociera"
+    },
+    {
+      "en": "ships",
+      "it": "navi"
+    },
+    {
+      "en": "unload",
+      "it": "sbarcare, scaricare"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "passengers",
+      "it": "passeggeri"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "spend",
+      "it": "passano"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "meanwhile",
+      "it": "nel frattempo"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "media",
+      "it": "media"
+    },
+    {
+      "en": "encourages",
+      "it": "incoraggia, spinge"
+    },
+    {
+      "en": "visit",
+      "it": "visitare"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "handful",
+      "it": "manciata"
+    },
+    {
+      "en": "photogenic",
+      "it": "fotogenico"
+    },
+    {
+      "en": "spots",
+      "it": "luoghi"
+    },
+    {
+      "en": "local",
+      "it": "locale"
+    },
+    {
+      "en": "consequences",
+      "it": "conseguenze"
+    },
+    {
+      "en": "severe",
+      "it": "grave"
+    },
+    {
+      "en": "rents",
+      "it": "affitti"
+    },
+    {
+      "en": "rise",
+      "it": "aumentano"
+    },
+    {
+      "en": "apartments",
+      "it": "appartamenti"
+    },
+    {
+      "en": "converted",
+      "it": "trasformato"
+    },
+    {
+      "en": "short-term",
+      "it": "a breve termine"
+    },
+    {
+      "en": "rentals",
+      "it": "affitti"
+    },
+    {
+      "en": "forcing",
+      "it": "costringendo"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "neighborhoods",
+      "it": "quartieri"
+    },
+    {
+      "en": "lived",
+      "it": "vissuto"
+    },
+    {
+      "en": "generations",
+      "it": "generazioni"
+    },
+    {
+      "en": "traditional",
+      "it": "tradizionale"
+    },
+    {
+      "en": "shops",
+      "it": "negozi"
+    },
+    {
+      "en": "replaced",
+      "it": "sostituito"
+    },
+    {
+      "en": "souvenir",
+      "it": "souvenir"
+    },
+    {
+      "en": "stands",
+      "it": "bancarelle"
+    },
+    {
+      "en": "historic",
+      "it": "storico"
+    },
+    {
+      "en": "sites",
+      "it": "siti"
+    },
+    {
+      "en": "damaged",
+      "it": "danneggiato"
+    },
+    {
+      "en": "sheer",
+      "it": "semplice, puro"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "feet",
+      "it": "piedi"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "started",
+      "it": "cominciato"
+    },
+    {
+      "en": "fight",
+      "it": "combattere (fight back: reagire)"
+    },
+    {
+      "en": "charges",
+      "it": "fa pagare"
+    },
+    {
+      "en": "day-trippers",
+      "it": "gitanti in giornata"
+    },
+    {
+      "en": "entrance",
+      "it": "ingresso"
+    },
+    {
+      "en": "fee",
+      "it": "tariffa"
+    },
+    {
+      "en": "banned",
+      "it": "vietato"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "hotels",
+      "it": "alberghi"
+    },
+    {
+      "en": "center",
+      "it": "centro"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "argue",
+      "it": "sostengono"
+    },
+    {
+      "en": "measures",
+      "it": "misure"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "turn",
+      "it": "trasformare"
+    },
+    {
+      "en": "theme",
+      "it": "tema"
+    },
+    {
+      "en": "parks",
+      "it": "parchi"
+    },
+    {
+      "en": "wealthy",
+      "it": "ricchi"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "effective",
+      "it": "efficace"
+    },
+    {
+      "en": "solution",
+      "it": "soluzione"
+    },
+    {
+      "en": "lies",
+      "it": "si trova"
+    },
+    {
+      "en": "travelers",
+      "it": "viaggiatori"
+    },
+    {
+      "en": "themselves",
+      "it": "stessi"
+    },
+    {
+      "en": "visiting",
+      "it": "visitare"
+    },
+    {
+      "en": "off-season",
+      "it": "bassa stagione"
+    },
+    {
+      "en": "staying",
+      "it": "fermarsi"
+    },
+    {
+      "en": "longer",
+      "it": "più a lungo"
+    },
+    {
+      "en": "exploring",
+      "it": "esplorare"
+    },
+    {
+      "en": "places",
+      "it": "posti"
+    },
+    {
+      "en": "appear",
+      "it": "compaiono"
+    },
+    {
+      "en": "list",
+      "it": "lista"
+    },
+    {
+      "en": "must-see",
+      "it": "da non perdere"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "id": "en.reading.city-my-town",
+  "level": "A1",
+  "topic": "city",
+  "title": "My Town",
+  "titleIt": "La mia città",
+  "sentences": [
+    {
+      "en": "I live in Burlington, a small city in Vermont.",
+      "it": "Vivo a Burlington, una piccola città del Vermont."
+    },
+    {
+      "en": "It's near a big lake called Lake Champlain.",
+      "it": "È vicino a un grande lago che si chiama lago Champlain."
+    },
+    {
+      "en": "About forty thousand people live here.",
+      "it": "Ci vivono circa quarantamila persone."
+    },
+    {
+      "en": "The center of town is very nice.",
+      "it": "Il centro della città è molto bello.",
+      "p": true
+    },
+    {
+      "en": "There is a long street with no cars, only people.",
+      "it": "C'è una lunga strada senza macchine, solo persone."
+    },
+    {
+      "en": "On this street, there are cafés, restaurants, and many small shops.",
+      "it": "Su questa strada ci sono caffè, ristoranti e tanti piccoli negozi."
+    },
+    {
+      "en": "In summer, musicians play there every evening.",
+      "it": "D'estate lì suonano dei musicisti ogni sera."
+    },
+    {
+      "en": "There is also a university, so there are a lot of young people.",
+      "it": "C'è anche un'università, quindi ci sono tanti giovani.",
+      "p": true
+    },
+    {
+      "en": "My favorite place is the park by the lake.",
+      "it": "Il mio posto preferito è il parco sul lago."
+    },
+    {
+      "en": "I go there on Sundays to walk and look at the sunset.",
+      "it": "Ci vado la domenica a passeggiare e a guardare il tramonto."
+    },
+    {
+      "en": "In winter, it's very cold and there is a lot of snow.",
+      "it": "D'inverno fa molto freddo e c'è tanta neve.",
+      "p": true
+    },
+    {
+      "en": "But I love my town in every season.",
+      "it": "Ma adoro la mia città in ogni stagione."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "a small city",
+      "it": "una piccola città"
+    },
+    {
+      "en": "near a big lake",
+      "it": "vicino a un grande lago"
+    },
+    {
+      "en": "called Lake Champlain",
+      "it": "che si chiama lago Champlain"
+    },
+    {
+      "en": "about forty thousand people",
+      "it": "circa quarantamila persone"
+    },
+    {
+      "en": "the center of town",
+      "it": "il centro della città"
+    },
+    {
+      "en": "very nice",
+      "it": "molto bello"
+    },
+    {
+      "en": "a long street",
+      "it": "una lunga strada"
+    },
+    {
+      "en": "with no cars",
+      "it": "senza macchine"
+    },
+    {
+      "en": "many small shops",
+      "it": "tanti piccoli negozi"
+    },
+    {
+      "en": "in summer",
+      "it": "d'estate"
+    },
+    {
+      "en": "every evening",
+      "it": "ogni sera"
+    },
+    {
+      "en": "a lot of young people",
+      "it": "tanti giovani"
+    },
+    {
+      "en": "my favorite place",
+      "it": "il mio posto preferito"
+    },
+    {
+      "en": "the park by the lake",
+      "it": "il parco sul lago"
+    },
+    {
+      "en": "on Sundays",
+      "it": "la domenica"
+    },
+    {
+      "en": "look at the sunset",
+      "it": "guardare il tramonto"
+    },
+    {
+      "en": "in winter",
+      "it": "d'inverno"
+    },
+    {
+      "en": "a lot of snow",
+      "it": "tanta neve"
+    },
+    {
+      "en": "in every season",
+      "it": "in ogni stagione"
+    },
+    {
+      "en": "town",
+      "it": "città, cittadina"
+    },
+    {
+      "en": "Burlington",
+      "it": "Burlington (città)"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "Vermont",
+      "it": "Vermont (stato americano)"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "lake",
+      "it": "lago"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "Champlain",
+      "it": "Champlain (nome del lago)"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "center",
+      "it": "centro"
+    },
+    {
+      "en": "nice",
+      "it": "bello"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "cars",
+      "it": "macchine"
+    },
+    {
+      "en": "cafés",
+      "it": "caffè (locali)"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "shops",
+      "it": "negozi"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "musicians",
+      "it": "musicisti"
+    },
+    {
+      "en": "play",
+      "it": "suonano"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "university",
+      "it": "università"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "place",
+      "it": "posto"
+    },
+    {
+      "en": "park",
+      "it": "parco"
+    },
+    {
+      "en": "Sundays",
+      "it": "domenica"
+    },
+    {
+      "en": "walk",
+      "it": "passeggiare"
+    },
+    {
+      "en": "look",
+      "it": "guardare"
+    },
+    {
+      "en": "sunset",
+      "it": "tramonto"
+    },
+    {
+      "en": "winter",
+      "it": "inverno"
+    },
+    {
+      "en": "cold",
+      "it": "freddo"
+    },
+    {
+      "en": "snow",
+      "it": "neve"
+    },
+    {
+      "en": "season",
+      "it": "stagione"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    }
+  ]
+}

@@ -1,0 +1,931 @@
+{
+  "id": "en.reading.city-calling-city-hall",
+  "level": "B1",
+  "topic": "city",
+  "title": "Calling City Hall",
+  "titleIt": "Chiamare il comune",
+  "speakers": {
+    "A": "Operator",
+    "B": "Mr. Garcia"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Good morning, you've reached the City of Riverside, three-one-one service. How can I help you?",
+      "it": "Buongiorno, ha chiamato il servizio 311 del comune di Riverside. Come posso aiutarla?",
+      "speaker": "A"
+    },
+    {
+      "en": "Good morning. I'd like to report a problem on my street.",
+      "it": "Buongiorno. Vorrei segnalare un problema nella mia strada.",
+      "speaker": "B"
+    },
+    {
+      "en": "Of course. What kind of problem is it?",
+      "it": "Certo. Che tipo di problema è?",
+      "speaker": "A"
+    },
+    {
+      "en": "There's a huge pothole in the middle of the road, right in front of my house.",
+      "it": "C'è un'enorme buca in mezzo alla strada, proprio davanti a casa mia.",
+      "speaker": "B"
+    },
+    {
+      "en": "It's been there for almost a month, and it's getting bigger every day.",
+      "it": "È lì da quasi un mese e diventa ogni giorno più grande.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm sorry to hear that. Could you give me the exact address?",
+      "it": "Mi dispiace. Mi può dare l'indirizzo esatto?",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure. It's 2140 Elm Street, between Fifth and Sixth Avenue.",
+      "it": "Certo. È al 2140 di Elm Street, tra la Quinta e la Sesta avenue.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "How big would you say it is?",
+      "it": "Quanto direbbe che è grande?",
+      "speaker": "A"
+    },
+    {
+      "en": "About one meter wide and quite deep.",
+      "it": "Circa un metro di larghezza e piuttosto profonda.",
+      "speaker": "B"
+    },
+    {
+      "en": "Yesterday, a cyclist almost fell because of it.",
+      "it": "Ieri un ciclista è quasi caduto per colpa sua.",
+      "speaker": "B"
+    },
+    {
+      "en": "That sounds dangerous. I'll mark it as a priority.",
+      "it": "Sembra pericoloso. La segno come priorità.",
+      "speaker": "A"
+    },
+    {
+      "en": "Thank you. While I have you on the phone, there's another problem.",
+      "it": "Grazie. Già che la ho al telefono, c'è un altro problema.",
+      "speaker": "B"
+    },
+    {
+      "en": "Go ahead.",
+      "it": "Prego, dica.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "The streetlight on the corner hasn't worked for two weeks.",
+      "it": "Il lampione all'angolo non funziona da due settimane.",
+      "speaker": "B"
+    },
+    {
+      "en": "The street is completely dark at night, and some neighbors feel unsafe walking home.",
+      "it": "Di notte la strada è completamente buia e alcuni vicini non si sentono sicuri a tornare a casa a piedi.",
+      "speaker": "B"
+    },
+    {
+      "en": "Is there a number on the pole? Each streetlight has one.",
+      "it": "C'è un numero sul palo? Ogni lampione ne ha uno.",
+      "speaker": "A"
+    },
+    {
+      "en": "Let me check from my window... Yes, it's SL-4471.",
+      "it": "Controllo dalla finestra... Sì, è SL-4471.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you. I've created two separate reports.",
+      "it": "Grazie. Ho creato due segnalazioni separate.",
+      "speaker": "A"
+    },
+    {
+      "en": "How long will it take to fix them?",
+      "it": "Quanto ci vorrà per sistemarli?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "The streetlight should be repaired within five working days.",
+      "it": "Il lampione dovrebbe essere riparato entro cinque giorni lavorativi.",
+      "speaker": "A"
+    },
+    {
+      "en": "For the pothole, a crew will inspect it this week, and repairs usually happen within two weeks.",
+      "it": "Per la buca, una squadra verrà a controllarla questa settimana e di solito le riparazioni si fanno entro due settimane.",
+      "speaker": "A"
+    },
+    {
+      "en": "Is there a way to follow the progress?",
+      "it": "C'è un modo per seguire l'andamento?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes. I'll give you two reference numbers, and you can check their status on our website or our app.",
+      "it": "Sì. Le do due numeri di riferimento e può controllarne lo stato sul nostro sito o sulla nostra app.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's great. Thank you for your help.",
+      "it": "Ottimo. Grazie dell'aiuto.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "good morning",
+      "it": "buongiorno"
+    },
+    {
+      "en": "you've reached",
+      "it": "ha chiamato"
+    },
+    {
+      "en": "the City of Riverside",
+      "it": "il comune di Riverside"
+    },
+    {
+      "en": "three-one-one service",
+      "it": "servizio 311 (numero per segnalazioni al comune)"
+    },
+    {
+      "en": "how can I help you",
+      "it": "come posso aiutarla"
+    },
+    {
+      "en": "report a problem",
+      "it": "segnalare un problema"
+    },
+    {
+      "en": "on my street",
+      "it": "nella mia strada"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "what kind of problem",
+      "it": "che tipo di problema"
+    },
+    {
+      "en": "a huge pothole",
+      "it": "un'enorme buca"
+    },
+    {
+      "en": "in the middle of the road",
+      "it": "in mezzo alla strada"
+    },
+    {
+      "en": "right in front of my house",
+      "it": "proprio davanti a casa mia"
+    },
+    {
+      "en": "it's been there for almost a month",
+      "it": "è lì da quasi un mese"
+    },
+    {
+      "en": "it's getting bigger",
+      "it": "diventa più grande"
+    },
+    {
+      "en": "I'm sorry to hear that",
+      "it": "mi dispiace"
+    },
+    {
+      "en": "the exact address",
+      "it": "l'indirizzo esatto"
+    },
+    {
+      "en": "2140 Elm Street",
+      "it": "2140 Elm Street (indirizzo)"
+    },
+    {
+      "en": "between Fifth and Sixth Avenue",
+      "it": "tra la Quinta e la Sesta avenue"
+    },
+    {
+      "en": "how big would you say it is",
+      "it": "quanto direbbe che è grande"
+    },
+    {
+      "en": "about one meter wide",
+      "it": "circa un metro di larghezza"
+    },
+    {
+      "en": "quite deep",
+      "it": "piuttosto profonda"
+    },
+    {
+      "en": "almost fell",
+      "it": "è quasi caduto"
+    },
+    {
+      "en": "because of it",
+      "it": "per colpa sua"
+    },
+    {
+      "en": "that sounds dangerous",
+      "it": "sembra pericoloso"
+    },
+    {
+      "en": "mark it as a priority",
+      "it": "la segno come priorità"
+    },
+    {
+      "en": "while I have you on the phone",
+      "it": "già che la ho al telefono"
+    },
+    {
+      "en": "go ahead",
+      "it": "prego, dica"
+    },
+    {
+      "en": "on the corner",
+      "it": "all'angolo"
+    },
+    {
+      "en": "hasn't worked for two weeks",
+      "it": "non funziona da due settimane"
+    },
+    {
+      "en": "completely dark at night",
+      "it": "completamente buia di notte"
+    },
+    {
+      "en": "feel unsafe walking home",
+      "it": "non si sentono sicuri a tornare a casa a piedi"
+    },
+    {
+      "en": "let me check",
+      "it": "controllo"
+    },
+    {
+      "en": "from my window",
+      "it": "dalla finestra"
+    },
+    {
+      "en": "SL-4471",
+      "it": "SL-4471 (codice del lampione)"
+    },
+    {
+      "en": "two separate reports",
+      "it": "due segnalazioni separate"
+    },
+    {
+      "en": "how long will it take to fix them",
+      "it": "quanto ci vorrà per sistemarli"
+    },
+    {
+      "en": "within five working days",
+      "it": "entro cinque giorni lavorativi"
+    },
+    {
+      "en": "a crew will inspect it",
+      "it": "una squadra verrà a controllarla"
+    },
+    {
+      "en": "this week",
+      "it": "questa settimana"
+    },
+    {
+      "en": "within two weeks",
+      "it": "entro due settimane"
+    },
+    {
+      "en": "follow the progress",
+      "it": "seguire l'andamento"
+    },
+    {
+      "en": "reference numbers",
+      "it": "numeri di riferimento"
+    },
+    {
+      "en": "check their status",
+      "it": "controllarne lo stato"
+    },
+    {
+      "en": "thank you for your help",
+      "it": "grazie dell'aiuto"
+    },
+    {
+      "en": "City",
+      "it": "città, comune"
+    },
+    {
+      "en": "Operator",
+      "it": "operatrice"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "reached",
+      "it": "raggiunto"
+    },
+    {
+      "en": "Riverside",
+      "it": "Riverside (città)"
+    },
+    {
+      "en": "three-one-one",
+      "it": "tre-uno-uno"
+    },
+    {
+      "en": "service",
+      "it": "servizio"
+    },
+    {
+      "en": "help",
+      "it": "aiutare, aiuto"
+    },
+    {
+      "en": "report",
+      "it": "segnalare, segnalazione"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "kind",
+      "it": "tipo"
+    },
+    {
+      "en": "huge",
+      "it": "enorme"
+    },
+    {
+      "en": "pothole",
+      "it": "buca"
+    },
+    {
+      "en": "middle",
+      "it": "mezzo"
+    },
+    {
+      "en": "road",
+      "it": "strada"
+    },
+    {
+      "en": "right",
+      "it": "proprio"
+    },
+    {
+      "en": "front",
+      "it": "davanti"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "getting",
+      "it": "diventando"
+    },
+    {
+      "en": "bigger",
+      "it": "più grande"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "hear",
+      "it": "sentire"
+    },
+    {
+      "en": "exact",
+      "it": "esatto"
+    },
+    {
+      "en": "address",
+      "it": "indirizzo"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "2140",
+      "it": "2140"
+    },
+    {
+      "en": "Elm",
+      "it": "olmo (nome di strada)"
+    },
+    {
+      "en": "Fifth",
+      "it": "quinta"
+    },
+    {
+      "en": "Sixth",
+      "it": "sesta"
+    },
+    {
+      "en": "Avenue",
+      "it": "viale"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "meter",
+      "it": "metro"
+    },
+    {
+      "en": "wide",
+      "it": "largo"
+    },
+    {
+      "en": "quite",
+      "it": "piuttosto"
+    },
+    {
+      "en": "deep",
+      "it": "profondo"
+    },
+    {
+      "en": "yesterday",
+      "it": "ieri"
+    },
+    {
+      "en": "cyclist",
+      "it": "ciclista"
+    },
+    {
+      "en": "fell",
+      "it": "cadde"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "dangerous",
+      "it": "pericoloso"
+    },
+    {
+      "en": "mark",
+      "it": "segnare"
+    },
+    {
+      "en": "priority",
+      "it": "priorità"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "go",
+      "it": "procedere (go ahead)"
+    },
+    {
+      "en": "ahead",
+      "it": "avanti"
+    },
+    {
+      "en": "streetlight",
+      "it": "lampione"
+    },
+    {
+      "en": "corner",
+      "it": "angolo"
+    },
+    {
+      "en": "worked",
+      "it": "funzionato"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "completely",
+      "it": "completamente"
+    },
+    {
+      "en": "dark",
+      "it": "buio"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "neighbors",
+      "it": "vicini"
+    },
+    {
+      "en": "feel",
+      "it": "sentirsi"
+    },
+    {
+      "en": "unsafe",
+      "it": "non sicuro"
+    },
+    {
+      "en": "walking",
+      "it": "camminare"
+    },
+    {
+      "en": "home",
+      "it": "a casa"
+    },
+    {
+      "en": "pole",
+      "it": "palo"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "window",
+      "it": "finestra"
+    },
+    {
+      "en": "created",
+      "it": "creato"
+    },
+    {
+      "en": "separate",
+      "it": "separato"
+    },
+    {
+      "en": "reports",
+      "it": "segnalazioni"
+    },
+    {
+      "en": "long",
+      "it": "a lungo (how long: quanto tempo)"
+    },
+    {
+      "en": "take",
+      "it": "volerci"
+    },
+    {
+      "en": "fix",
+      "it": "sistemare"
+    },
+    {
+      "en": "repaired",
+      "it": "riparato"
+    },
+    {
+      "en": "working",
+      "it": "lavorativo"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "crew",
+      "it": "squadra"
+    },
+    {
+      "en": "inspect",
+      "it": "ispezionare"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "repairs",
+      "it": "riparazioni"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "happen",
+      "it": "avvengono"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "follow",
+      "it": "seguire"
+    },
+    {
+      "en": "progress",
+      "it": "andamento, progressi"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "reference",
+      "it": "riferimento"
+    },
+    {
+      "en": "numbers",
+      "it": "numeri"
+    },
+    {
+      "en": "status",
+      "it": "stato"
+    },
+    {
+      "en": "website",
+      "it": "sito"
+    },
+    {
+      "en": "app",
+      "it": "app"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "hasn't",
+      "it": "non ha"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "within",
+      "it": "entro, nel giro di"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    }
+  ]
+}

@@ -1,0 +1,1061 @@
+{
+  "id": "en.reading.travel-used-car",
+  "level": "B2",
+  "topic": "travel",
+  "title": "Buying a Used Car",
+  "titleIt": "Comprare un'auto usata",
+  "speakers": {
+    "A": "Megan",
+    "B": "Salesman"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Good afternoon! Are you looking for anything in particular today?",
+      "it": "Buon pomeriggio! Cerca qualcosa in particolare oggi?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, I'm interested in the silver Honda Civic on your website. The 2019 model.",
+      "it": "Sì, mi interessa la Honda Civic argento sul vostro sito. Il modello del 2019.",
+      "speaker": "A"
+    },
+    {
+      "en": "Excellent choice. It's right over here. It's in great condition, as you can see.",
+      "it": "Ottima scelta. È proprio qui. È in ottime condizioni, come può vedere.",
+      "speaker": "B"
+    },
+    {
+      "en": "How many miles does it have?",
+      "it": "Quante miglia ha?",
+      "speaker": "A"
+    },
+    {
+      "en": "Just under forty-five thousand. That's very low for a car of this age.",
+      "it": "Poco meno di quarantacinquemila. Sono pochissime per un'auto di questa età.",
+      "speaker": "B"
+    },
+    {
+      "en": "Has it ever been in an accident?",
+      "it": "Ha mai avuto incidenti?",
+      "speaker": "A"
+    },
+    {
+      "en": "No, never. We can show you the full vehicle history report.",
+      "it": "No, mai. Possiamo mostrarle la storia completa del veicolo.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "And who was the previous owner?",
+      "it": "E chi era il proprietario precedente?",
+      "speaker": "A"
+    },
+    {
+      "en": "A retired teacher who only used it to drive to the grocery store and back, or so I'm told.",
+      "it": "Un insegnante in pensione che la usava solo per andare al supermercato e tornare, o almeno così mi hanno detto.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's what they always say! Would it be possible to take it for a test drive?",
+      "it": "È quello che dicono sempre! Sarebbe possibile fare un giro di prova?",
+      "speaker": "A"
+    },
+    {
+      "en": "Of course. I'll just need to make a copy of your driver's license.",
+      "it": "Certo. Mi serve solo fare una copia della sua patente.",
+      "speaker": "B"
+    },
+    {
+      "en": "Here you go.",
+      "it": "Ecco qui.",
+      "speaker": "A"
+    },
+    {
+      "en": "So, what did you think?",
+      "it": "Allora, che ne pensa?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "It drives well, but I noticed a slight noise when I braked, and the tires look fairly worn.",
+      "it": "Si guida bene, ma ho notato un leggero rumore quando frenavo e le gomme sembrano piuttosto consumate.",
+      "speaker": "A"
+    },
+    {
+      "en": "The brakes are fine, I can assure you. But I take your point about the tires.",
+      "it": "I freni sono a posto, glielo assicuro. Ma ha ragione sulle gomme.",
+      "speaker": "B"
+    },
+    {
+      "en": "The price on your website is seventeen thousand five hundred.",
+      "it": "Il prezzo sul vostro sito è diciassettemilacinquecento.",
+      "speaker": "A"
+    },
+    {
+      "en": "Considering the tires and the brakes, I was thinking more like fifteen thousand.",
+      "it": "Considerando le gomme e i freni, pensavo più a quindicimila.",
+      "speaker": "A"
+    },
+    {
+      "en": "Fifteen? I'm afraid that's quite a bit below what we can accept.",
+      "it": "Quindicimila? Temo che sia parecchio sotto quello che possiamo accettare.",
+      "speaker": "B"
+    },
+    {
+      "en": "Cars like this one sell very quickly.",
+      "it": "Le auto come questa si vendono molto in fretta.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "I've seen two similar Civics at other dealerships for around sixteen.",
+      "it": "Ho visto due Civic simili in altre concessionarie a circa sedicimila.",
+      "speaker": "A"
+    },
+    {
+      "en": "Let me talk to my manager and see what I can do.",
+      "it": "Mi lasci parlare con il mio responsabile e vedere cosa posso fare.",
+      "speaker": "B"
+    },
+    {
+      "en": "Okay, here's the best we can do: sixteen thousand two hundred, and we'll put four new tires on it.",
+      "it": "Bene, ecco il meglio che possiamo fare: sedicimiladuecento, e montiamo quattro gomme nuove.",
+      "speaker": "B"
+    },
+    {
+      "en": "And you'll have a mechanic check the brakes before I pick it up?",
+      "it": "E farete controllare i freni da un meccanico prima che la ritiri?",
+      "speaker": "A"
+    },
+    {
+      "en": "Absolutely. And it comes with a three-month warranty.",
+      "it": "Assolutamente. E ha una garanzia di tre mesi.",
+      "speaker": "B"
+    },
+    {
+      "en": "In that case, I think we have a deal.",
+      "it": "In tal caso, credo che siamo d'accordo.",
+      "speaker": "A"
+    },
+    {
+      "en": "Wonderful! Let's go inside and do the paperwork.",
+      "it": "Splendido! Andiamo dentro a sbrigare le pratiche.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "good afternoon",
+      "it": "buon pomeriggio"
+    },
+    {
+      "en": "are you looking for anything in particular",
+      "it": "cerca qualcosa in particolare"
+    },
+    {
+      "en": "I'm interested in",
+      "it": "mi interessa"
+    },
+    {
+      "en": "Honda Civic",
+      "it": "Honda Civic (modello di auto)"
+    },
+    {
+      "en": "the 2019 model",
+      "it": "il modello del 2019"
+    },
+    {
+      "en": "excellent choice",
+      "it": "ottima scelta"
+    },
+    {
+      "en": "right over here",
+      "it": "proprio qui"
+    },
+    {
+      "en": "in great condition",
+      "it": "in ottime condizioni"
+    },
+    {
+      "en": "as you can see",
+      "it": "come può vedere"
+    },
+    {
+      "en": "how many miles does it have",
+      "it": "quante miglia ha"
+    },
+    {
+      "en": "just under forty-five thousand",
+      "it": "poco meno di quarantacinquemila"
+    },
+    {
+      "en": "a car of this age",
+      "it": "un'auto di questa età"
+    },
+    {
+      "en": "has it ever been in an accident",
+      "it": "ha mai avuto incidenti"
+    },
+    {
+      "en": "the full vehicle history report",
+      "it": "la storia completa del veicolo"
+    },
+    {
+      "en": "the previous owner",
+      "it": "il proprietario precedente"
+    },
+    {
+      "en": "a retired teacher",
+      "it": "un insegnante in pensione"
+    },
+    {
+      "en": "grocery store",
+      "it": "supermercato, negozio di alimentari"
+    },
+    {
+      "en": "or so I'm told",
+      "it": "o almeno così mi hanno detto"
+    },
+    {
+      "en": "that's what they always say",
+      "it": "è quello che dicono sempre"
+    },
+    {
+      "en": "take it for a test drive",
+      "it": "fare un giro di prova"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "make a copy of",
+      "it": "fare una copia di"
+    },
+    {
+      "en": "driver's license",
+      "it": "patente di guida"
+    },
+    {
+      "en": "here you go",
+      "it": "ecco qui"
+    },
+    {
+      "en": "what did you think",
+      "it": "che ne pensa"
+    },
+    {
+      "en": "it drives well",
+      "it": "si guida bene"
+    },
+    {
+      "en": "a slight noise",
+      "it": "un leggero rumore"
+    },
+    {
+      "en": "the tires look fairly worn",
+      "it": "le gomme sembrano piuttosto consumate"
+    },
+    {
+      "en": "I can assure you",
+      "it": "glielo assicuro"
+    },
+    {
+      "en": "I take your point",
+      "it": "ha ragione"
+    },
+    {
+      "en": "seventeen thousand five hundred",
+      "it": "diciassettemilacinquecento"
+    },
+    {
+      "en": "considering",
+      "it": "considerando"
+    },
+    {
+      "en": "more like fifteen thousand",
+      "it": "più a quindicimila"
+    },
+    {
+      "en": "I'm afraid",
+      "it": "temo"
+    },
+    {
+      "en": "quite a bit below",
+      "it": "parecchio sotto"
+    },
+    {
+      "en": "sell very quickly",
+      "it": "si vendono molto in fretta"
+    },
+    {
+      "en": "other dealerships",
+      "it": "altre concessionarie"
+    },
+    {
+      "en": "for around sixteen",
+      "it": "a circa sedicimila"
+    },
+    {
+      "en": "let me talk to my manager",
+      "it": "mi lasci parlare con il mio responsabile"
+    },
+    {
+      "en": "see what I can do",
+      "it": "vedere cosa posso fare"
+    },
+    {
+      "en": "the best we can do",
+      "it": "il meglio che possiamo fare"
+    },
+    {
+      "en": "sixteen thousand two hundred",
+      "it": "sedicimiladuecento"
+    },
+    {
+      "en": "put four new tires on it",
+      "it": "montiamo quattro gomme nuove"
+    },
+    {
+      "en": "have a mechanic check the brakes",
+      "it": "far controllare i freni da un meccanico"
+    },
+    {
+      "en": "before I pick it up",
+      "it": "prima che la ritiri"
+    },
+    {
+      "en": "a three-month warranty",
+      "it": "una garanzia di tre mesi"
+    },
+    {
+      "en": "in that case",
+      "it": "in tal caso"
+    },
+    {
+      "en": "we have a deal",
+      "it": "siamo d'accordo"
+    },
+    {
+      "en": "do the paperwork",
+      "it": "sbrigare le pratiche"
+    },
+    {
+      "en": "used",
+      "it": "usato"
+    },
+    {
+      "en": "car",
+      "it": "auto"
+    },
+    {
+      "en": "Megan",
+      "it": "Megan (nome)"
+    },
+    {
+      "en": "Salesman",
+      "it": "venditore"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "looking",
+      "it": "cercando (con for)"
+    },
+    {
+      "en": "particular",
+      "it": "particolare"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "interested",
+      "it": "interessato"
+    },
+    {
+      "en": "silver",
+      "it": "argento"
+    },
+    {
+      "en": "Honda",
+      "it": "Honda (marca)"
+    },
+    {
+      "en": "Civic",
+      "it": "Civic (modello)"
+    },
+    {
+      "en": "website",
+      "it": "sito"
+    },
+    {
+      "en": "2019",
+      "it": "2019"
+    },
+    {
+      "en": "model",
+      "it": "modello"
+    },
+    {
+      "en": "excellent",
+      "it": "ottimo"
+    },
+    {
+      "en": "choice",
+      "it": "scelta"
+    },
+    {
+      "en": "right",
+      "it": "proprio"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "condition",
+      "it": "condizione"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "miles",
+      "it": "miglia"
+    },
+    {
+      "en": "forty-five",
+      "it": "quarantacinque"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "low",
+      "it": "basso"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "accident",
+      "it": "incidente"
+    },
+    {
+      "en": "show",
+      "it": "mostrare"
+    },
+    {
+      "en": "full",
+      "it": "completo"
+    },
+    {
+      "en": "vehicle",
+      "it": "veicolo"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "report",
+      "it": "rapporto"
+    },
+    {
+      "en": "previous",
+      "it": "precedente"
+    },
+    {
+      "en": "owner",
+      "it": "proprietario"
+    },
+    {
+      "en": "retired",
+      "it": "in pensione"
+    },
+    {
+      "en": "teacher",
+      "it": "insegnante"
+    },
+    {
+      "en": "drive",
+      "it": "guidare, andare in auto"
+    },
+    {
+      "en": "grocery",
+      "it": "alimentari"
+    },
+    {
+      "en": "store",
+      "it": "negozio"
+    },
+    {
+      "en": "told",
+      "it": "detto"
+    },
+    {
+      "en": "say",
+      "it": "dicono"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "take",
+      "it": "prendere, fare"
+    },
+    {
+      "en": "test",
+      "it": "prova"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "copy",
+      "it": "copia"
+    },
+    {
+      "en": "driver's",
+      "it": "del conducente"
+    },
+    {
+      "en": "license",
+      "it": "patente"
+    },
+    {
+      "en": "go",
+      "it": "ecco (here you go)"
+    },
+    {
+      "en": "think",
+      "it": "pensare"
+    },
+    {
+      "en": "drives",
+      "it": "si guida"
+    },
+    {
+      "en": "noticed",
+      "it": "notai"
+    },
+    {
+      "en": "slight",
+      "it": "leggero"
+    },
+    {
+      "en": "noise",
+      "it": "rumore"
+    },
+    {
+      "en": "braked",
+      "it": "frenavo"
+    },
+    {
+      "en": "tires",
+      "it": "gomme, pneumatici"
+    },
+    {
+      "en": "look",
+      "it": "sembrano"
+    },
+    {
+      "en": "fairly",
+      "it": "piuttosto"
+    },
+    {
+      "en": "worn",
+      "it": "consumato"
+    },
+    {
+      "en": "brakes",
+      "it": "freni"
+    },
+    {
+      "en": "fine",
+      "it": "a posto"
+    },
+    {
+      "en": "assure",
+      "it": "assicurare"
+    },
+    {
+      "en": "point",
+      "it": "osservazione"
+    },
+    {
+      "en": "price",
+      "it": "prezzo"
+    },
+    {
+      "en": "seventeen",
+      "it": "diciassette"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "thinking",
+      "it": "pensando"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "afraid",
+      "it": "temo"
+    },
+    {
+      "en": "quite",
+      "it": "piuttosto"
+    },
+    {
+      "en": "bit",
+      "it": "pezzetto (quite a bit: parecchio)"
+    },
+    {
+      "en": "below",
+      "it": "sotto"
+    },
+    {
+      "en": "accept",
+      "it": "accettare"
+    },
+    {
+      "en": "cars",
+      "it": "auto"
+    },
+    {
+      "en": "sell",
+      "it": "si vendono"
+    },
+    {
+      "en": "quickly",
+      "it": "in fretta"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "similar",
+      "it": "simile"
+    },
+    {
+      "en": "Civics",
+      "it": "Civic (plurale)"
+    },
+    {
+      "en": "dealerships",
+      "it": "concessionarie"
+    },
+    {
+      "en": "around",
+      "it": "circa"
+    },
+    {
+      "en": "sixteen",
+      "it": "sedici"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "manager",
+      "it": "responsabile"
+    },
+    {
+      "en": "best",
+      "it": "meglio"
+    },
+    {
+      "en": "put",
+      "it": "montare, mettere"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "mechanic",
+      "it": "meccanico"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "pick",
+      "it": "ritirare (pick up)"
+    },
+    {
+      "en": "absolutely",
+      "it": "assolutamente"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "three-month",
+      "it": "di tre mesi"
+    },
+    {
+      "en": "warranty",
+      "it": "garanzia"
+    },
+    {
+      "en": "case",
+      "it": "caso"
+    },
+    {
+      "en": "deal",
+      "it": "accordo"
+    },
+    {
+      "en": "wonderful",
+      "it": "splendido"
+    },
+    {
+      "en": "inside",
+      "it": "dentro"
+    },
+    {
+      "en": "paperwork",
+      "it": "pratiche, documenti"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "you'll",
+      "it": "tu + futuro"
+    },
+    {
+      "en": "we'll",
+      "it": "noi + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    }
+  ]
+}

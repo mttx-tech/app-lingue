@@ -1,0 +1,406 @@
+{
+  "id": "en.reading.city-sunday-in-the-park",
+  "level": "A1",
+  "topic": "city",
+  "title": "Sunday in the Park",
+  "titleIt": "Domenica al parco",
+  "sentences": [
+    {
+      "en": "It's Sunday morning, and the sun is shining.",
+      "it": "È domenica mattina e splende il sole."
+    },
+    {
+      "en": "The city park is full of people.",
+      "it": "Il parco della città è pieno di gente."
+    },
+    {
+      "en": "Near the entrance, a man is selling hot dogs and ice cream.",
+      "it": "Vicino all'ingresso un uomo vende hot dog e gelati.",
+      "p": true
+    },
+    {
+      "en": "Some children are playing soccer on the grass.",
+      "it": "Alcuni bambini giocano a calcio sull'erba."
+    },
+    {
+      "en": "A young couple is having a picnic under a big tree.",
+      "it": "Una giovane coppia fa un picnic sotto un grande albero."
+    },
+    {
+      "en": "By the lake, an old woman is feeding the ducks.",
+      "it": "Vicino al lago una signora anziana dà da mangiare alle anatre.",
+      "p": true
+    },
+    {
+      "en": "Some people are running, and others are riding their bikes.",
+      "it": "Alcune persone corrono e altre vanno in bici."
+    },
+    {
+      "en": "In the middle of the park, there is a fountain.",
+      "it": "In mezzo al parco c'è una fontana."
+    },
+    {
+      "en": "A man is playing the guitar next to it, and people are listening.",
+      "it": "Accanto c'è un uomo che suona la chitarra e la gente ascolta."
+    },
+    {
+      "en": "I'm sitting on a bench and reading a book.",
+      "it": "Io sono seduto su una panchina e leggo un libro.",
+      "p": true
+    },
+    {
+      "en": "I love Sundays in the park!",
+      "it": "Adoro le domeniche al parco!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Sunday morning",
+      "it": "domenica mattina"
+    },
+    {
+      "en": "the sun is shining",
+      "it": "splende il sole"
+    },
+    {
+      "en": "the city park",
+      "it": "il parco della città"
+    },
+    {
+      "en": "full of people",
+      "it": "pieno di gente"
+    },
+    {
+      "en": "near the entrance",
+      "it": "vicino all'ingresso"
+    },
+    {
+      "en": "is selling",
+      "it": "vende"
+    },
+    {
+      "en": "hot dogs",
+      "it": "hot dog (panini con würstel)"
+    },
+    {
+      "en": "ice cream",
+      "it": "gelato, gelati"
+    },
+    {
+      "en": "are playing soccer",
+      "it": "giocano a calcio"
+    },
+    {
+      "en": "on the grass",
+      "it": "sull'erba"
+    },
+    {
+      "en": "a young couple",
+      "it": "una giovane coppia"
+    },
+    {
+      "en": "is having a picnic",
+      "it": "fa un picnic"
+    },
+    {
+      "en": "under a big tree",
+      "it": "sotto un grande albero"
+    },
+    {
+      "en": "by the lake",
+      "it": "vicino al lago"
+    },
+    {
+      "en": "an old woman",
+      "it": "una signora anziana"
+    },
+    {
+      "en": "is feeding the ducks",
+      "it": "dà da mangiare alle anatre"
+    },
+    {
+      "en": "are riding their bikes",
+      "it": "vanno in bici"
+    },
+    {
+      "en": "in the middle of the park",
+      "it": "in mezzo al parco"
+    },
+    {
+      "en": "is playing the guitar",
+      "it": "suona la chitarra"
+    },
+    {
+      "en": "next to it",
+      "it": "accanto"
+    },
+    {
+      "en": "I'm sitting on a bench",
+      "it": "sono seduto su una panchina"
+    },
+    {
+      "en": "reading a book",
+      "it": "leggo un libro"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "Sundays",
+      "it": "domeniche"
+    },
+    {
+      "en": "park",
+      "it": "parco"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "sun",
+      "it": "sole"
+    },
+    {
+      "en": "shining",
+      "it": "splendendo"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "people",
+      "it": "gente, persone"
+    },
+    {
+      "en": "entrance",
+      "it": "ingresso"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "selling",
+      "it": "vendendo"
+    },
+    {
+      "en": "hot",
+      "it": "caldo (hot dog: panino con würstel)"
+    },
+    {
+      "en": "dogs",
+      "it": "cani (hot dogs: panini con würstel)"
+    },
+    {
+      "en": "ice",
+      "it": "ghiaccio"
+    },
+    {
+      "en": "cream",
+      "it": "crema"
+    },
+    {
+      "en": "children",
+      "it": "bambini"
+    },
+    {
+      "en": "playing",
+      "it": "giocando, suonando"
+    },
+    {
+      "en": "soccer",
+      "it": "calcio"
+    },
+    {
+      "en": "grass",
+      "it": "erba"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "couple",
+      "it": "coppia"
+    },
+    {
+      "en": "having",
+      "it": "facendo"
+    },
+    {
+      "en": "picnic",
+      "it": "picnic"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "tree",
+      "it": "albero"
+    },
+    {
+      "en": "lake",
+      "it": "lago"
+    },
+    {
+      "en": "old",
+      "it": "anziano"
+    },
+    {
+      "en": "woman",
+      "it": "donna, signora"
+    },
+    {
+      "en": "feeding",
+      "it": "dando da mangiare"
+    },
+    {
+      "en": "ducks",
+      "it": "anatre"
+    },
+    {
+      "en": "running",
+      "it": "correndo"
+    },
+    {
+      "en": "riding",
+      "it": "andando (in bici)"
+    },
+    {
+      "en": "bikes",
+      "it": "bici"
+    },
+    {
+      "en": "middle",
+      "it": "mezzo"
+    },
+    {
+      "en": "fountain",
+      "it": "fontana"
+    },
+    {
+      "en": "guitar",
+      "it": "chitarra"
+    },
+    {
+      "en": "listening",
+      "it": "ascoltando"
+    },
+    {
+      "en": "sitting",
+      "it": "seduto"
+    },
+    {
+      "en": "bench",
+      "it": "panchina"
+    },
+    {
+      "en": "reading",
+      "it": "leggendo"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    }
+  ]
+}

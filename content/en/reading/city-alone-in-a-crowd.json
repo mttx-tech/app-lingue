@@ -1,0 +1,906 @@
+{
+  "id": "en.reading.city-alone-in-a-crowd",
+  "level": "B2",
+  "topic": "city",
+  "title": "Alone in a Crowd",
+  "titleIt": "Soli in mezzo alla folla",
+  "sentences": [
+    {
+      "en": "It seems like a paradox: the more people live around us, the lonelier many of us feel.",
+      "it": "Sembra un paradosso: più persone vivono intorno a noi, più molti di noi si sentono soli."
+    },
+    {
+      "en": "In large cities, millions of residents pass each other every day on crowded sidewalks and subways, yet surveys consistently show that city dwellers report higher levels of loneliness than people in small towns.",
+      "it": "Nelle grandi città milioni di abitanti si incrociano ogni giorno su marciapiedi e metropolitane affollati, eppure i sondaggi mostrano costantemente che chi vive in città dichiara livelli di solitudine più alti di chi vive nei piccoli centri."
+    },
+    {
+      "en": "There are several explanations.",
+      "it": "Le spiegazioni sono diverse.",
+      "p": true
+    },
+    {
+      "en": "City residents move more often, which makes it harder to build lasting relationships with neighbors.",
+      "it": "Chi vive in città cambia casa più spesso, il che rende più difficile costruire rapporti duraturi con i vicini."
+    },
+    {
+      "en": "Many live alone; in Manhattan, for instance, about half of all households consist of a single person.",
+      "it": "Molti vivono da soli: a Manhattan, per esempio, circa la metà delle famiglie è composta da una sola persona."
+    },
+    {
+      "en": "Long working hours and long commutes leave little energy for socializing.",
+      "it": "Orari di lavoro lunghi e lunghi tragitti lasciano poca energia per la vita sociale."
+    },
+    {
+      "en": "And the constant stimulation of urban life can lead people to withdraw into their own private bubbles, wearing headphones and avoiding eye contact.",
+      "it": "E la stimolazione continua della vita urbana può portare le persone a chiudersi nella propria bolla, con le cuffie nelle orecchie ed evitando di incrociare lo sguardo degli altri."
+    },
+    {
+      "en": "This matters because loneliness isn't just unpleasant; it's a serious health risk.",
+      "it": "Questo conta perché la solitudine non è solo spiacevole, è un serio rischio per la salute.",
+      "p": true
+    },
+    {
+      "en": "Research has linked chronic loneliness to heart disease, depression, and even early death.",
+      "it": "Le ricerche hanno collegato la solitudine cronica alle malattie cardiache, alla depressione e perfino alla morte prematura."
+    },
+    {
+      "en": "Some experts have compared its effects to smoking fifteen cigarettes a day.",
+      "it": "Alcuni esperti ne hanno paragonato gli effetti a fumare quindici sigarette al giorno."
+    },
+    {
+      "en": "Fortunately, cities are beginning to respond.",
+      "it": "Per fortuna le città cominciano a reagire.",
+      "p": true
+    },
+    {
+      "en": "Some are designing public spaces that encourage people to linger and talk, such as benches that face each other, community gardens, and pedestrian streets.",
+      "it": "Alcune progettano spazi pubblici che invogliano le persone a fermarsi e parlare, come panchine una di fronte all'altra, orti comunitari e strade pedonali."
+    },
+    {
+      "en": "Libraries are offering clubs and classes, and apps connect neighbors who want to share tools or meals.",
+      "it": "Le biblioteche offrono gruppi e corsi e alcune app mettono in contatto i vicini che vogliono condividere attrezzi o pasti."
+    },
+    {
+      "en": "But perhaps the simplest solution is also the oldest: saying hello to the person next door.",
+      "it": "Ma forse la soluzione più semplice è anche la più antica: salutare chi abita alla porta accanto."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "it seems like a paradox",
+      "it": "sembra un paradosso"
+    },
+    {
+      "en": "the more people live around us",
+      "it": "più persone vivono intorno a noi"
+    },
+    {
+      "en": "the lonelier many of us feel",
+      "it": "più molti di noi si sentono soli"
+    },
+    {
+      "en": "pass each other",
+      "it": "si incrociano"
+    },
+    {
+      "en": "crowded sidewalks and subways",
+      "it": "marciapiedi e metropolitane affollati"
+    },
+    {
+      "en": "surveys consistently show",
+      "it": "i sondaggi mostrano costantemente"
+    },
+    {
+      "en": "city dwellers",
+      "it": "chi vive in città"
+    },
+    {
+      "en": "report higher levels of loneliness",
+      "it": "dichiarano livelli di solitudine più alti"
+    },
+    {
+      "en": "small towns",
+      "it": "piccoli centri"
+    },
+    {
+      "en": "there are several explanations",
+      "it": "le spiegazioni sono diverse"
+    },
+    {
+      "en": "move more often",
+      "it": "cambiano casa più spesso"
+    },
+    {
+      "en": "which makes it harder to",
+      "it": "il che rende più difficile"
+    },
+    {
+      "en": "build lasting relationships",
+      "it": "costruire rapporti duraturi"
+    },
+    {
+      "en": "live alone",
+      "it": "vivono da soli"
+    },
+    {
+      "en": "for instance",
+      "it": "per esempio"
+    },
+    {
+      "en": "about half of all households",
+      "it": "circa la metà delle famiglie"
+    },
+    {
+      "en": "consist of a single person",
+      "it": "è composta da una sola persona"
+    },
+    {
+      "en": "long working hours",
+      "it": "orari di lavoro lunghi"
+    },
+    {
+      "en": "long commutes",
+      "it": "lunghi tragitti casa-lavoro"
+    },
+    {
+      "en": "leave little energy for socializing",
+      "it": "lasciano poca energia per la vita sociale"
+    },
+    {
+      "en": "the constant stimulation of urban life",
+      "it": "la stimolazione continua della vita urbana"
+    },
+    {
+      "en": "withdraw into their own private bubbles",
+      "it": "chiudersi nella propria bolla"
+    },
+    {
+      "en": "avoiding eye contact",
+      "it": "evitando di incrociare lo sguardo"
+    },
+    {
+      "en": "this matters because",
+      "it": "questo conta perché"
+    },
+    {
+      "en": "isn't just unpleasant",
+      "it": "non è solo spiacevole"
+    },
+    {
+      "en": "a serious health risk",
+      "it": "un serio rischio per la salute"
+    },
+    {
+      "en": "research has linked",
+      "it": "le ricerche hanno collegato"
+    },
+    {
+      "en": "chronic loneliness",
+      "it": "solitudine cronica"
+    },
+    {
+      "en": "heart disease",
+      "it": "malattie cardiache"
+    },
+    {
+      "en": "early death",
+      "it": "morte prematura"
+    },
+    {
+      "en": "have compared its effects to",
+      "it": "ne hanno paragonato gli effetti a"
+    },
+    {
+      "en": "fifteen cigarettes a day",
+      "it": "quindici sigarette al giorno"
+    },
+    {
+      "en": "are beginning to respond",
+      "it": "cominciano a reagire"
+    },
+    {
+      "en": "public spaces",
+      "it": "spazi pubblici"
+    },
+    {
+      "en": "encourage people to linger and talk",
+      "it": "invogliano le persone a fermarsi e parlare"
+    },
+    {
+      "en": "such as",
+      "it": "come"
+    },
+    {
+      "en": "benches that face each other",
+      "it": "panchine una di fronte all'altra"
+    },
+    {
+      "en": "community gardens",
+      "it": "orti comunitari"
+    },
+    {
+      "en": "pedestrian streets",
+      "it": "strade pedonali"
+    },
+    {
+      "en": "clubs and classes",
+      "it": "gruppi e corsi"
+    },
+    {
+      "en": "connect neighbors",
+      "it": "mettono in contatto i vicini"
+    },
+    {
+      "en": "share tools or meals",
+      "it": "condividere attrezzi o pasti"
+    },
+    {
+      "en": "the simplest solution",
+      "it": "la soluzione più semplice"
+    },
+    {
+      "en": "saying hello to",
+      "it": "salutare"
+    },
+    {
+      "en": "the person next door",
+      "it": "chi abita alla porta accanto"
+    },
+    {
+      "en": "alone",
+      "it": "solo"
+    },
+    {
+      "en": "seems",
+      "it": "sembra"
+    },
+    {
+      "en": "paradox",
+      "it": "paradosso"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "live",
+      "it": "vivono"
+    },
+    {
+      "en": "around",
+      "it": "intorno"
+    },
+    {
+      "en": "lonelier",
+      "it": "più solo"
+    },
+    {
+      "en": "feel",
+      "it": "si sentono"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "residents",
+      "it": "abitanti"
+    },
+    {
+      "en": "pass",
+      "it": "incrociano"
+    },
+    {
+      "en": "crowded",
+      "it": "affollato"
+    },
+    {
+      "en": "sidewalks",
+      "it": "marciapiedi"
+    },
+    {
+      "en": "subways",
+      "it": "metropolitane"
+    },
+    {
+      "en": "yet",
+      "it": "eppure"
+    },
+    {
+      "en": "surveys",
+      "it": "sondaggi"
+    },
+    {
+      "en": "consistently",
+      "it": "costantemente"
+    },
+    {
+      "en": "show",
+      "it": "mostrano"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "dwellers",
+      "it": "abitanti"
+    },
+    {
+      "en": "report",
+      "it": "dichiarano"
+    },
+    {
+      "en": "higher",
+      "it": "più alto"
+    },
+    {
+      "en": "levels",
+      "it": "livelli"
+    },
+    {
+      "en": "loneliness",
+      "it": "solitudine"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "towns",
+      "it": "paesi, centri"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "explanations",
+      "it": "spiegazioni"
+    },
+    {
+      "en": "move",
+      "it": "traslocano"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "makes",
+      "it": "rende"
+    },
+    {
+      "en": "harder",
+      "it": "più difficile"
+    },
+    {
+      "en": "build",
+      "it": "costruire"
+    },
+    {
+      "en": "lasting",
+      "it": "duraturo"
+    },
+    {
+      "en": "relationships",
+      "it": "rapporti"
+    },
+    {
+      "en": "neighbors",
+      "it": "vicini"
+    },
+    {
+      "en": "Manhattan",
+      "it": "Manhattan (quartiere di New York)"
+    },
+    {
+      "en": "instance",
+      "it": "esempio"
+    },
+    {
+      "en": "half",
+      "it": "metà"
+    },
+    {
+      "en": "households",
+      "it": "nuclei familiari"
+    },
+    {
+      "en": "consist",
+      "it": "consistere"
+    },
+    {
+      "en": "single",
+      "it": "singolo"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "working",
+      "it": "lavorativo"
+    },
+    {
+      "en": "hours",
+      "it": "ore, orari"
+    },
+    {
+      "en": "commutes",
+      "it": "tragitti casa-lavoro"
+    },
+    {
+      "en": "leave",
+      "it": "lasciano"
+    },
+    {
+      "en": "energy",
+      "it": "energia"
+    },
+    {
+      "en": "socializing",
+      "it": "socializzare"
+    },
+    {
+      "en": "constant",
+      "it": "costante"
+    },
+    {
+      "en": "stimulation",
+      "it": "stimolazione"
+    },
+    {
+      "en": "urban",
+      "it": "urbano"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "lead",
+      "it": "portare"
+    },
+    {
+      "en": "withdraw",
+      "it": "ritirarsi"
+    },
+    {
+      "en": "private",
+      "it": "privato"
+    },
+    {
+      "en": "bubbles",
+      "it": "bolle"
+    },
+    {
+      "en": "wearing",
+      "it": "indossando"
+    },
+    {
+      "en": "headphones",
+      "it": "cuffie"
+    },
+    {
+      "en": "avoiding",
+      "it": "evitando"
+    },
+    {
+      "en": "eye",
+      "it": "occhio"
+    },
+    {
+      "en": "contact",
+      "it": "contatto"
+    },
+    {
+      "en": "matters",
+      "it": "conta"
+    },
+    {
+      "en": "unpleasant",
+      "it": "spiacevole"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "health",
+      "it": "salute"
+    },
+    {
+      "en": "risk",
+      "it": "rischio"
+    },
+    {
+      "en": "research",
+      "it": "ricerca"
+    },
+    {
+      "en": "linked",
+      "it": "collegato"
+    },
+    {
+      "en": "chronic",
+      "it": "cronico"
+    },
+    {
+      "en": "heart",
+      "it": "cuore"
+    },
+    {
+      "en": "disease",
+      "it": "malattia"
+    },
+    {
+      "en": "depression",
+      "it": "depressione"
+    },
+    {
+      "en": "early",
+      "it": "precoce"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "experts",
+      "it": "esperti"
+    },
+    {
+      "en": "compared",
+      "it": "paragonato"
+    },
+    {
+      "en": "effects",
+      "it": "effetti"
+    },
+    {
+      "en": "smoking",
+      "it": "fumare"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "cigarettes",
+      "it": "sigarette"
+    },
+    {
+      "en": "fortunately",
+      "it": "per fortuna"
+    },
+    {
+      "en": "beginning",
+      "it": "cominciando"
+    },
+    {
+      "en": "respond",
+      "it": "reagire"
+    },
+    {
+      "en": "designing",
+      "it": "progettando"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "spaces",
+      "it": "spazi"
+    },
+    {
+      "en": "encourage",
+      "it": "incoraggiano"
+    },
+    {
+      "en": "linger",
+      "it": "trattenersi"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "benches",
+      "it": "panchine"
+    },
+    {
+      "en": "face",
+      "it": "sono rivolti verso"
+    },
+    {
+      "en": "community",
+      "it": "comunitario"
+    },
+    {
+      "en": "gardens",
+      "it": "orti"
+    },
+    {
+      "en": "pedestrian",
+      "it": "pedonale"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "libraries",
+      "it": "biblioteche"
+    },
+    {
+      "en": "offering",
+      "it": "offrendo"
+    },
+    {
+      "en": "clubs",
+      "it": "gruppi, club"
+    },
+    {
+      "en": "classes",
+      "it": "corsi"
+    },
+    {
+      "en": "apps",
+      "it": "app"
+    },
+    {
+      "en": "connect",
+      "it": "mettono in contatto"
+    },
+    {
+      "en": "want",
+      "it": "vogliono"
+    },
+    {
+      "en": "share",
+      "it": "condividere"
+    },
+    {
+      "en": "tools",
+      "it": "attrezzi"
+    },
+    {
+      "en": "meals",
+      "it": "pasti"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "simplest",
+      "it": "più semplice"
+    },
+    {
+      "en": "solution",
+      "it": "soluzione"
+    },
+    {
+      "en": "oldest",
+      "it": "più antico"
+    },
+    {
+      "en": "saying",
+      "it": "dire"
+    },
+    {
+      "en": "hello",
+      "it": "ciao"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    }
+  ]
+}

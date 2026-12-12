@@ -1,0 +1,822 @@
+{
+  "id": "en.reading.city-rooftop-gardens",
+  "level": "B1",
+  "topic": "city",
+  "title": "Farms in the Sky",
+  "titleIt": "Fattorie in cielo",
+  "sentences": [
+    {
+      "en": "When you think of a farm, you probably imagine green fields, cows, and a red barn in the countryside.",
+      "it": "Quando pensi a una fattoria, probabilmente immagini campi verdi, mucche e un fienile rosso in campagna."
+    },
+    {
+      "en": "You probably don't imagine the roof of a building in the middle of Brooklyn.",
+      "it": "Probabilmente non immagini il tetto di un palazzo in mezzo a Brooklyn."
+    },
+    {
+      "en": "But that's exactly where you'll find one of the largest rooftop farms in the world.",
+      "it": "Eppure è proprio lì che si trova una delle fattorie su tetto più grandi del mondo."
+    },
+    {
+      "en": "Brooklyn Grange started in 2010 on top of an old warehouse.",
+      "it": "Brooklyn Grange è nata nel 2010 in cima a un vecchio magazzino.",
+      "p": true
+    },
+    {
+      "en": "Today, it grows more than forty thousand kilograms of vegetables every year on several rooftops across New York City.",
+      "it": "Oggi coltiva più di quarantamila chili di verdure all'anno su diversi tetti di New York."
+    },
+    {
+      "en": "Tomatoes, lettuce, peppers, and herbs are sold to local restaurants and at farmers markets.",
+      "it": "Pomodori, lattuga, peperoni ed erbe aromatiche vengono venduti ai ristoranti della zona e ai mercati dei contadini."
+    },
+    {
+      "en": "There are even beehives that produce honey.",
+      "it": "Ci sono perfino delle arnie che producono miele."
+    },
+    {
+      "en": "Rooftop farms have many benefits for cities.",
+      "it": "Le fattorie sui tetti portano molti benefici alle città.",
+      "p": true
+    },
+    {
+      "en": "The plants absorb rainwater, which reduces flooding in the streets during storms.",
+      "it": "Le piante assorbono l'acqua piovana, il che riduce gli allagamenti delle strade durante i temporali."
+    },
+    {
+      "en": "They also keep the buildings below cooler in summer, so people use less air conditioning.",
+      "it": "Tengono anche più freschi d'estate gli edifici sottostanti, quindi la gente usa meno l'aria condizionata."
+    },
+    {
+      "en": "And because the food is grown so close to where it's eaten, it doesn't need to travel hundreds of kilometers by truck.",
+      "it": "E poiché il cibo viene coltivato così vicino a dove viene mangiato, non deve viaggiare per centinaia di chilometri in camion."
+    },
+    {
+      "en": "Rooftop farming isn't easy, though.",
+      "it": "Coltivare sui tetti però non è facile.",
+      "p": true
+    },
+    {
+      "en": "The roofs must be strong enough to hold tons of soil, and everything has to be carried up by elevator or crane.",
+      "it": "I tetti devono essere abbastanza robusti da reggere tonnellate di terra e tutto deve essere portato su con l'ascensore o con la gru."
+    },
+    {
+      "en": "Wind can also be a problem at the top of tall buildings.",
+      "it": "Anche il vento può essere un problema in cima agli edifici alti."
+    },
+    {
+      "en": "Still, more and more cities are encouraging people to turn their empty roofs into gardens.",
+      "it": "Eppure sempre più città incoraggiano la gente a trasformare i tetti vuoti in orti."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "when you think of a farm",
+      "it": "quando pensi a una fattoria"
+    },
+    {
+      "en": "green fields",
+      "it": "campi verdi"
+    },
+    {
+      "en": "a red barn",
+      "it": "un fienile rosso"
+    },
+    {
+      "en": "in the countryside",
+      "it": "in campagna"
+    },
+    {
+      "en": "the roof of a building",
+      "it": "il tetto di un palazzo"
+    },
+    {
+      "en": "in the middle of Brooklyn",
+      "it": "in mezzo a Brooklyn"
+    },
+    {
+      "en": "that's exactly where",
+      "it": "è proprio lì che"
+    },
+    {
+      "en": "one of the largest rooftop farms",
+      "it": "una delle fattorie su tetto più grandi"
+    },
+    {
+      "en": "rooftop farms",
+      "it": "fattorie sui tetti"
+    },
+    {
+      "en": "in the world",
+      "it": "del mondo"
+    },
+    {
+      "en": "Brooklyn Grange",
+      "it": "Brooklyn Grange (nome della fattoria)"
+    },
+    {
+      "en": "in 2010",
+      "it": "nel 2010"
+    },
+    {
+      "en": "on top of an old warehouse",
+      "it": "in cima a un vecchio magazzino"
+    },
+    {
+      "en": "forty thousand kilograms of vegetables",
+      "it": "quarantamila chili di verdure"
+    },
+    {
+      "en": "every year",
+      "it": "all'anno"
+    },
+    {
+      "en": "across New York City",
+      "it": "in tutta New York"
+    },
+    {
+      "en": "New York City",
+      "it": "New York (la città)"
+    },
+    {
+      "en": "local restaurants",
+      "it": "ristoranti della zona"
+    },
+    {
+      "en": "farmers markets",
+      "it": "mercati dei contadini"
+    },
+    {
+      "en": "there are even beehives",
+      "it": "ci sono perfino delle arnie"
+    },
+    {
+      "en": "produce honey",
+      "it": "producono miele"
+    },
+    {
+      "en": "have many benefits for",
+      "it": "portano molti benefici a"
+    },
+    {
+      "en": "absorb rainwater",
+      "it": "assorbono l'acqua piovana"
+    },
+    {
+      "en": "which reduces flooding",
+      "it": "il che riduce gli allagamenti"
+    },
+    {
+      "en": "during storms",
+      "it": "durante i temporali"
+    },
+    {
+      "en": "keep the buildings below cooler",
+      "it": "tengono più freschi gli edifici sottostanti"
+    },
+    {
+      "en": "in summer",
+      "it": "d'estate"
+    },
+    {
+      "en": "air conditioning",
+      "it": "aria condizionata"
+    },
+    {
+      "en": "so close to where it's eaten",
+      "it": "così vicino a dove viene mangiato"
+    },
+    {
+      "en": "hundreds of kilometers",
+      "it": "centinaia di chilometri"
+    },
+    {
+      "en": "by truck",
+      "it": "in camion"
+    },
+    {
+      "en": "rooftop farming",
+      "it": "coltivare sui tetti"
+    },
+    {
+      "en": "isn't easy, though",
+      "it": "però non è facile"
+    },
+    {
+      "en": "strong enough to hold tons of soil",
+      "it": "abbastanza robusti da reggere tonnellate di terra"
+    },
+    {
+      "en": "has to be carried up",
+      "it": "deve essere portato su"
+    },
+    {
+      "en": "by elevator or crane",
+      "it": "con l'ascensore o con la gru"
+    },
+    {
+      "en": "at the top of tall buildings",
+      "it": "in cima agli edifici alti"
+    },
+    {
+      "en": "more and more cities",
+      "it": "sempre più città"
+    },
+    {
+      "en": "are encouraging people to",
+      "it": "incoraggiano la gente a"
+    },
+    {
+      "en": "turn their empty roofs into gardens",
+      "it": "trasformare i tetti vuoti in orti"
+    },
+    {
+      "en": "farms",
+      "it": "fattorie"
+    },
+    {
+      "en": "think",
+      "it": "pensi"
+    },
+    {
+      "en": "farm",
+      "it": "fattoria"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "imagine",
+      "it": "immagini"
+    },
+    {
+      "en": "green",
+      "it": "verde"
+    },
+    {
+      "en": "fields",
+      "it": "campi"
+    },
+    {
+      "en": "cows",
+      "it": "mucche"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "barn",
+      "it": "fienile"
+    },
+    {
+      "en": "countryside",
+      "it": "campagna"
+    },
+    {
+      "en": "roof",
+      "it": "tetto"
+    },
+    {
+      "en": "building",
+      "it": "palazzo, edificio"
+    },
+    {
+      "en": "middle",
+      "it": "mezzo"
+    },
+    {
+      "en": "Brooklyn",
+      "it": "Brooklyn (quartiere di New York)"
+    },
+    {
+      "en": "exactly",
+      "it": "proprio, esattamente"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "largest",
+      "it": "più grande"
+    },
+    {
+      "en": "rooftop",
+      "it": "sul tetto"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "Grange",
+      "it": "fattoria"
+    },
+    {
+      "en": "started",
+      "it": "nacque"
+    },
+    {
+      "en": "2010",
+      "it": "2010"
+    },
+    {
+      "en": "top",
+      "it": "cima"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "warehouse",
+      "it": "magazzino"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "grows",
+      "it": "coltiva"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "kilograms",
+      "it": "chilogrammi"
+    },
+    {
+      "en": "vegetables",
+      "it": "verdure"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "rooftops",
+      "it": "tetti"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "City",
+      "it": "città"
+    },
+    {
+      "en": "tomatoes",
+      "it": "pomodori"
+    },
+    {
+      "en": "lettuce",
+      "it": "lattuga"
+    },
+    {
+      "en": "peppers",
+      "it": "peperoni"
+    },
+    {
+      "en": "herbs",
+      "it": "erbe aromatiche"
+    },
+    {
+      "en": "sold",
+      "it": "venduto"
+    },
+    {
+      "en": "local",
+      "it": "del posto, della zona"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "farmers",
+      "it": "contadini"
+    },
+    {
+      "en": "markets",
+      "it": "mercati"
+    },
+    {
+      "en": "beehives",
+      "it": "arnie"
+    },
+    {
+      "en": "produce",
+      "it": "producono"
+    },
+    {
+      "en": "honey",
+      "it": "miele"
+    },
+    {
+      "en": "benefits",
+      "it": "benefici"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "plants",
+      "it": "piante"
+    },
+    {
+      "en": "absorb",
+      "it": "assorbono"
+    },
+    {
+      "en": "rainwater",
+      "it": "acqua piovana"
+    },
+    {
+      "en": "reduces",
+      "it": "riduce"
+    },
+    {
+      "en": "flooding",
+      "it": "allagamenti"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "storms",
+      "it": "temporali"
+    },
+    {
+      "en": "keep",
+      "it": "tengono"
+    },
+    {
+      "en": "buildings",
+      "it": "edifici"
+    },
+    {
+      "en": "below",
+      "it": "sotto, sottostante"
+    },
+    {
+      "en": "cooler",
+      "it": "più fresco"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "use",
+      "it": "usano"
+    },
+    {
+      "en": "air",
+      "it": "aria"
+    },
+    {
+      "en": "conditioning",
+      "it": "condizionamento"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "grown",
+      "it": "coltivato"
+    },
+    {
+      "en": "close",
+      "it": "vicino"
+    },
+    {
+      "en": "eaten",
+      "it": "mangiato"
+    },
+    {
+      "en": "need",
+      "it": "dovere, avere bisogno"
+    },
+    {
+      "en": "travel",
+      "it": "viaggiare"
+    },
+    {
+      "en": "hundreds",
+      "it": "centinaia"
+    },
+    {
+      "en": "kilometers",
+      "it": "chilometri"
+    },
+    {
+      "en": "truck",
+      "it": "camion"
+    },
+    {
+      "en": "farming",
+      "it": "coltivare"
+    },
+    {
+      "en": "easy",
+      "it": "facile"
+    },
+    {
+      "en": "roofs",
+      "it": "tetti"
+    },
+    {
+      "en": "strong",
+      "it": "robusto"
+    },
+    {
+      "en": "hold",
+      "it": "reggere"
+    },
+    {
+      "en": "tons",
+      "it": "tonnellate"
+    },
+    {
+      "en": "soil",
+      "it": "terra"
+    },
+    {
+      "en": "carried",
+      "it": "portato"
+    },
+    {
+      "en": "elevator",
+      "it": "ascensore"
+    },
+    {
+      "en": "crane",
+      "it": "gru"
+    },
+    {
+      "en": "wind",
+      "it": "vento"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "tall",
+      "it": "alto"
+    },
+    {
+      "en": "still",
+      "it": "eppure"
+    },
+    {
+      "en": "encouraging",
+      "it": "incoraggiando"
+    },
+    {
+      "en": "turn",
+      "it": "trasformare"
+    },
+    {
+      "en": "empty",
+      "it": "vuoto"
+    },
+    {
+      "en": "gardens",
+      "it": "orti, giardini"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "doesn't",
+      "it": "non (lui, lei)"
+    },
+    {
+      "en": "you'll",
+      "it": "tu + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "across",
+      "it": "attraverso, dall'altra parte"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "id": "en.reading.city-day-downtown",
+  "level": "A1",
+  "topic": "city",
+  "title": "A Day Downtown",
+  "titleIt": "Una giornata in centro",
+  "sentences": [
+    {
+      "en": "On Saturday, Mia and her mom went downtown.",
+      "it": "Sabato Mia e sua mamma sono andate in centro."
+    },
+    {
+      "en": "They took the subway because parking downtown is very expensive.",
+      "it": "Hanno preso la metropolitana perché parcheggiare in centro costa molto."
+    },
+    {
+      "en": "First, they went to the art museum.",
+      "it": "Prima sono andate al museo d'arte.",
+      "p": true
+    },
+    {
+      "en": "Mia liked the old paintings, but her mom liked the modern art.",
+      "it": "A Mia sono piaciuti i quadri antichi, a sua mamma l'arte moderna."
+    },
+    {
+      "en": "Then they had lunch at a small Mexican restaurant near the museum.",
+      "it": "Poi hanno pranzato in un piccolo ristorante messicano vicino al museo."
+    },
+    {
+      "en": "After lunch, they walked to the shopping mall.",
+      "it": "Dopo pranzo sono andate a piedi al centro commerciale.",
+      "p": true
+    },
+    {
+      "en": "Mia bought a new pair of jeans, and her mom bought a book.",
+      "it": "Mia ha comprato un paio di jeans nuovi e sua mamma un libro."
+    },
+    {
+      "en": "At four o'clock, they went to the top of a tall building.",
+      "it": "Alle quattro sono salite in cima a un grattacielo."
+    },
+    {
+      "en": "From there, they could see the whole city.",
+      "it": "Da lì potevano vedere tutta la città."
+    },
+    {
+      "en": "In the evening, they took the subway home.",
+      "it": "La sera sono tornate a casa in metropolitana.",
+      "p": true
+    },
+    {
+      "en": "They were tired, but it was a wonderful day.",
+      "it": "Erano stanche, ma è stata una giornata fantastica."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "on Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "went downtown",
+      "it": "sono andate in centro"
+    },
+    {
+      "en": "took the subway",
+      "it": "hanno preso la metropolitana"
+    },
+    {
+      "en": "parking downtown is very expensive",
+      "it": "parcheggiare in centro costa molto"
+    },
+    {
+      "en": "the art museum",
+      "it": "il museo d'arte"
+    },
+    {
+      "en": "old paintings",
+      "it": "quadri antichi"
+    },
+    {
+      "en": "modern art",
+      "it": "arte moderna"
+    },
+    {
+      "en": "had lunch",
+      "it": "hanno pranzato"
+    },
+    {
+      "en": "a small Mexican restaurant",
+      "it": "un piccolo ristorante messicano"
+    },
+    {
+      "en": "near the museum",
+      "it": "vicino al museo"
+    },
+    {
+      "en": "after lunch",
+      "it": "dopo pranzo"
+    },
+    {
+      "en": "walked to",
+      "it": "sono andate a piedi a"
+    },
+    {
+      "en": "shopping mall",
+      "it": "centro commerciale"
+    },
+    {
+      "en": "a new pair of jeans",
+      "it": "un paio di jeans nuovi"
+    },
+    {
+      "en": "at four o'clock",
+      "it": "alle quattro"
+    },
+    {
+      "en": "to the top of",
+      "it": "in cima a"
+    },
+    {
+      "en": "a tall building",
+      "it": "un grattacielo, un edificio alto"
+    },
+    {
+      "en": "the whole city",
+      "it": "tutta la città"
+    },
+    {
+      "en": "in the evening",
+      "it": "la sera"
+    },
+    {
+      "en": "took the subway home",
+      "it": "sono tornate a casa in metropolitana"
+    },
+    {
+      "en": "a wonderful day",
+      "it": "una giornata fantastica"
+    },
+    {
+      "en": "day",
+      "it": "giornata"
+    },
+    {
+      "en": "downtown",
+      "it": "in centro"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "Mia",
+      "it": "Mia (nome)"
+    },
+    {
+      "en": "mom",
+      "it": "mamma"
+    },
+    {
+      "en": "went",
+      "it": "andarono"
+    },
+    {
+      "en": "took",
+      "it": "presero"
+    },
+    {
+      "en": "subway",
+      "it": "metropolitana"
+    },
+    {
+      "en": "parking",
+      "it": "parcheggiare"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "art",
+      "it": "arte"
+    },
+    {
+      "en": "museum",
+      "it": "museo"
+    },
+    {
+      "en": "liked",
+      "it": "le piacevano"
+    },
+    {
+      "en": "old",
+      "it": "antico, vecchio"
+    },
+    {
+      "en": "paintings",
+      "it": "quadri"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "lunch",
+      "it": "pranzo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "Mexican",
+      "it": "messicano"
+    },
+    {
+      "en": "restaurant",
+      "it": "ristorante"
+    },
+    {
+      "en": "walked",
+      "it": "andarono a piedi"
+    },
+    {
+      "en": "shopping",
+      "it": "shopping, compere"
+    },
+    {
+      "en": "mall",
+      "it": "centro commerciale"
+    },
+    {
+      "en": "bought",
+      "it": "comprò"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "pair",
+      "it": "paio"
+    },
+    {
+      "en": "jeans",
+      "it": "jeans"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "o'clock",
+      "it": "in punto (ora)"
+    },
+    {
+      "en": "top",
+      "it": "cima"
+    },
+    {
+      "en": "tall",
+      "it": "alto"
+    },
+    {
+      "en": "building",
+      "it": "edificio"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "home",
+      "it": "a casa"
+    },
+    {
+      "en": "tired",
+      "it": "stanco"
+    },
+    {
+      "en": "wonderful",
+      "it": "fantastico"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    }
+  ]
+}

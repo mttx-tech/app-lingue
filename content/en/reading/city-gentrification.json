@@ -1,0 +1,935 @@
+{
+  "id": "en.reading.city-gentrification",
+  "level": "B2",
+  "topic": "city",
+  "title": "When a Neighborhood Changes",
+  "titleIt": "Quando un quartiere cambia",
+  "sentences": [
+    {
+      "en": "When Maria Delgado opened her small grocery store in East Austin thirty years ago, the neighborhood was mostly Latino and working-class.",
+      "it": "Quando Maria Delgado ha aperto il suo piccolo negozio di alimentari a East Austin trent'anni fa, il quartiere era abitato soprattutto da latinoamericani e da famiglie operaie."
+    },
+    {
+      "en": "Rents were cheap, families had lived on the same streets for generations, and everyone knew everyone.",
+      "it": "Gli affitti erano bassi, le famiglie vivevano nelle stesse strade da generazioni e si conoscevano tutti."
+    },
+    {
+      "en": "Today, the street outside her shop is lined with coffee bars, yoga studios, and restaurants where a sandwich costs eighteen dollars.",
+      "it": "Oggi la strada fuori dal suo negozio è piena di caffetterie, studi di yoga e ristoranti dove un panino costa diciotto dollari."
+    },
+    {
+      "en": "This process is known as gentrification.",
+      "it": "Questo fenomeno si chiama gentrificazione.",
+      "p": true
+    },
+    {
+      "en": "It usually begins when artists and young professionals, attracted by low rents, move into a poorer neighborhood.",
+      "it": "Di solito comincia quando artisti e giovani professionisti, attirati dagli affitti bassi, si trasferiscono in un quartiere più povero."
+    },
+    {
+      "en": "Their arrival makes the area more fashionable, which attracts developers and wealthier residents.",
+      "it": "Il loro arrivo rende la zona più di moda, il che attira costruttori e residenti più ricchi."
+    },
+    {
+      "en": "Property values rise, and so do rents.",
+      "it": "I prezzi degli immobili salgono, e con loro gli affitti."
+    },
+    {
+      "en": "Supporters point out that gentrification brings real benefits: safer streets, new businesses, better schools, and renovated buildings.",
+      "it": "I sostenitori fanno notare che la gentrificazione porta benefici reali: strade più sicure, nuove attività, scuole migliori ed edifici ristrutturati.",
+      "p": true
+    },
+    {
+      "en": "Homeowners who bought decades ago can sell their houses for many times what they paid.",
+      "it": "Chi ha comprato casa decenni fa può venderla a un prezzo molte volte superiore a quello pagato."
+    },
+    {
+      "en": "For renters, however, the story is very different.",
+      "it": "Per chi è in affitto, però, la storia è molto diversa.",
+      "p": true
+    },
+    {
+      "en": "Many long-time residents can no longer afford to live in the neighborhood where they grew up, and they are forced to move to distant suburbs, far from their jobs and communities.",
+      "it": "Molti residenti di lunga data non possono più permettersi di vivere nel quartiere in cui sono cresciuti e sono costretti a trasferirsi in periferie lontane, lontano dal lavoro e dalla loro comunità."
+    },
+    {
+      "en": "Small, family-owned businesses like Maria's struggle to compete with rising costs.",
+      "it": "Le piccole attività a conduzione familiare come quella di Maria faticano a reggere i costi in aumento."
+    },
+    {
+      "en": "Cities have tried various solutions, from rent control to requiring developers to include affordable apartments in new buildings.",
+      "it": "Le città hanno provato varie soluzioni, dal controllo degli affitti all'obbligo per i costruttori di includere appartamenti a prezzi accessibili nei nuovi edifici.",
+      "p": true
+    },
+    {
+      "en": "None has completely solved the problem.",
+      "it": "Nessuna ha risolto del tutto il problema."
+    },
+    {
+      "en": "\"I'm not against change,\" Maria says.",
+      "it": "«Non sono contraria al cambiamento», dice Maria."
+    },
+    {
+      "en": "\"I just wish the neighborhood could improve without losing the people who made it a neighborhood in the first place.\"",
+      "it": "«Vorrei solo che il quartiere potesse migliorare senza perdere le persone che ne hanno fatto un quartiere fin dall'inizio.»"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "grocery store",
+      "it": "negozio di alimentari"
+    },
+    {
+      "en": "East Austin",
+      "it": "East Austin (quartiere di Austin, in Texas)"
+    },
+    {
+      "en": "thirty years ago",
+      "it": "trent'anni fa"
+    },
+    {
+      "en": "mostly Latino and working-class",
+      "it": "abitato soprattutto da latinoamericani e da famiglie operaie"
+    },
+    {
+      "en": "working-class",
+      "it": "della classe operaia"
+    },
+    {
+      "en": "for generations",
+      "it": "da generazioni"
+    },
+    {
+      "en": "everyone knew everyone",
+      "it": "si conoscevano tutti"
+    },
+    {
+      "en": "is lined with",
+      "it": "è piena di (lungo la strada)"
+    },
+    {
+      "en": "coffee bars",
+      "it": "caffetterie"
+    },
+    {
+      "en": "yoga studios",
+      "it": "studi di yoga"
+    },
+    {
+      "en": "a sandwich costs eighteen dollars",
+      "it": "un panino costa diciotto dollari"
+    },
+    {
+      "en": "this process is known as",
+      "it": "questo fenomeno si chiama"
+    },
+    {
+      "en": "young professionals",
+      "it": "giovani professionisti"
+    },
+    {
+      "en": "attracted by low rents",
+      "it": "attirati dagli affitti bassi"
+    },
+    {
+      "en": "move into a poorer neighborhood",
+      "it": "si trasferiscono in un quartiere più povero"
+    },
+    {
+      "en": "their arrival",
+      "it": "il loro arrivo"
+    },
+    {
+      "en": "more fashionable",
+      "it": "più di moda"
+    },
+    {
+      "en": "wealthier residents",
+      "it": "residenti più ricchi"
+    },
+    {
+      "en": "property values rise",
+      "it": "i prezzi degli immobili salgono"
+    },
+    {
+      "en": "and so do rents",
+      "it": "e con loro gli affitti"
+    },
+    {
+      "en": "supporters point out that",
+      "it": "i sostenitori fanno notare che"
+    },
+    {
+      "en": "brings real benefits",
+      "it": "porta benefici reali"
+    },
+    {
+      "en": "safer streets",
+      "it": "strade più sicure"
+    },
+    {
+      "en": "new businesses",
+      "it": "nuove attività"
+    },
+    {
+      "en": "renovated buildings",
+      "it": "edifici ristrutturati"
+    },
+    {
+      "en": "decades ago",
+      "it": "decenni fa"
+    },
+    {
+      "en": "for many times what they paid",
+      "it": "a un prezzo molte volte superiore a quello pagato"
+    },
+    {
+      "en": "the story is very different",
+      "it": "la storia è molto diversa"
+    },
+    {
+      "en": "long-time residents",
+      "it": "residenti di lunga data"
+    },
+    {
+      "en": "can no longer afford to live",
+      "it": "non possono più permettersi di vivere"
+    },
+    {
+      "en": "where they grew up",
+      "it": "in cui sono cresciuti"
+    },
+    {
+      "en": "are forced to move",
+      "it": "sono costretti a trasferirsi"
+    },
+    {
+      "en": "distant suburbs",
+      "it": "periferie lontane"
+    },
+    {
+      "en": "far from their jobs",
+      "it": "lontano dal lavoro"
+    },
+    {
+      "en": "family-owned businesses",
+      "it": "attività a conduzione familiare"
+    },
+    {
+      "en": "struggle to compete with rising costs",
+      "it": "faticano a reggere i costi in aumento"
+    },
+    {
+      "en": "have tried various solutions",
+      "it": "hanno provato varie soluzioni"
+    },
+    {
+      "en": "rent control",
+      "it": "controllo degli affitti"
+    },
+    {
+      "en": "requiring developers to include",
+      "it": "obbligare i costruttori a includere"
+    },
+    {
+      "en": "affordable apartments",
+      "it": "appartamenti a prezzi accessibili"
+    },
+    {
+      "en": "none has completely solved the problem",
+      "it": "nessuna ha risolto del tutto il problema"
+    },
+    {
+      "en": "I'm not against change",
+      "it": "non sono contraria al cambiamento"
+    },
+    {
+      "en": "I just wish",
+      "it": "vorrei solo che"
+    },
+    {
+      "en": "without losing the people",
+      "it": "senza perdere le persone"
+    },
+    {
+      "en": "in the first place",
+      "it": "fin dall'inizio"
+    },
+    {
+      "en": "neighborhood",
+      "it": "quartiere"
+    },
+    {
+      "en": "Maria",
+      "it": "Maria (nome)"
+    },
+    {
+      "en": "Delgado",
+      "it": "Delgado (cognome)"
+    },
+    {
+      "en": "opened",
+      "it": "aprì"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "grocery",
+      "it": "alimentari"
+    },
+    {
+      "en": "store",
+      "it": "negozio"
+    },
+    {
+      "en": "East",
+      "it": "est"
+    },
+    {
+      "en": "Austin",
+      "it": "Austin (città del Texas)"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "mostly",
+      "it": "soprattutto"
+    },
+    {
+      "en": "Latino",
+      "it": "latinoamericano"
+    },
+    {
+      "en": "rents",
+      "it": "affitti"
+    },
+    {
+      "en": "cheap",
+      "it": "economico"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "lived",
+      "it": "vissuto"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "generations",
+      "it": "generazioni"
+    },
+    {
+      "en": "knew",
+      "it": "conoscevano"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "outside",
+      "it": "fuori da"
+    },
+    {
+      "en": "shop",
+      "it": "negozio"
+    },
+    {
+      "en": "lined",
+      "it": "fiancheggiato"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "bars",
+      "it": "bar"
+    },
+    {
+      "en": "yoga",
+      "it": "yoga"
+    },
+    {
+      "en": "studios",
+      "it": "studi"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "sandwich",
+      "it": "panino"
+    },
+    {
+      "en": "costs",
+      "it": "costa, costi"
+    },
+    {
+      "en": "eighteen",
+      "it": "diciotto"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "process",
+      "it": "processo, fenomeno"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "gentrification",
+      "it": "gentrificazione (trasformazione di un quartiere popolare in zona benestante)"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "begins",
+      "it": "comincia"
+    },
+    {
+      "en": "artists",
+      "it": "artisti"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "professionals",
+      "it": "professionisti"
+    },
+    {
+      "en": "attracted",
+      "it": "attirato"
+    },
+    {
+      "en": "low",
+      "it": "basso"
+    },
+    {
+      "en": "move",
+      "it": "trasferirsi"
+    },
+    {
+      "en": "poorer",
+      "it": "più povero"
+    },
+    {
+      "en": "arrival",
+      "it": "arrivo"
+    },
+    {
+      "en": "makes",
+      "it": "rende"
+    },
+    {
+      "en": "area",
+      "it": "zona"
+    },
+    {
+      "en": "fashionable",
+      "it": "di moda"
+    },
+    {
+      "en": "attracts",
+      "it": "attira"
+    },
+    {
+      "en": "developers",
+      "it": "costruttori, imprese edili"
+    },
+    {
+      "en": "wealthier",
+      "it": "più ricco"
+    },
+    {
+      "en": "residents",
+      "it": "residenti"
+    },
+    {
+      "en": "property",
+      "it": "immobiliare"
+    },
+    {
+      "en": "values",
+      "it": "valori, prezzi"
+    },
+    {
+      "en": "rise",
+      "it": "salgono"
+    },
+    {
+      "en": "supporters",
+      "it": "sostenitori"
+    },
+    {
+      "en": "point",
+      "it": "fanno notare (point out)"
+    },
+    {
+      "en": "brings",
+      "it": "porta"
+    },
+    {
+      "en": "real",
+      "it": "reale"
+    },
+    {
+      "en": "benefits",
+      "it": "benefici"
+    },
+    {
+      "en": "safer",
+      "it": "più sicuro"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "businesses",
+      "it": "attività"
+    },
+    {
+      "en": "better",
+      "it": "migliore"
+    },
+    {
+      "en": "schools",
+      "it": "scuole"
+    },
+    {
+      "en": "renovated",
+      "it": "ristrutturato"
+    },
+    {
+      "en": "buildings",
+      "it": "edifici"
+    },
+    {
+      "en": "homeowners",
+      "it": "proprietari di casa"
+    },
+    {
+      "en": "bought",
+      "it": "comprato"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "sell",
+      "it": "vendere"
+    },
+    {
+      "en": "houses",
+      "it": "case"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "paid",
+      "it": "pagato"
+    },
+    {
+      "en": "renters",
+      "it": "affittuari"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "long-time",
+      "it": "di lunga data"
+    },
+    {
+      "en": "longer",
+      "it": "più (no longer: non più)"
+    },
+    {
+      "en": "afford",
+      "it": "permettersi"
+    },
+    {
+      "en": "live",
+      "it": "vivere"
+    },
+    {
+      "en": "grew",
+      "it": "crebbero (grew up)"
+    },
+    {
+      "en": "forced",
+      "it": "costretto"
+    },
+    {
+      "en": "distant",
+      "it": "lontano"
+    },
+    {
+      "en": "suburbs",
+      "it": "periferie"
+    },
+    {
+      "en": "far",
+      "it": "lontano"
+    },
+    {
+      "en": "jobs",
+      "it": "lavori"
+    },
+    {
+      "en": "communities",
+      "it": "comunità"
+    },
+    {
+      "en": "family-owned",
+      "it": "a conduzione familiare"
+    },
+    {
+      "en": "Maria's",
+      "it": "di Maria"
+    },
+    {
+      "en": "struggle",
+      "it": "faticano"
+    },
+    {
+      "en": "compete",
+      "it": "competere"
+    },
+    {
+      "en": "rising",
+      "it": "in aumento"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "tried",
+      "it": "provato"
+    },
+    {
+      "en": "various",
+      "it": "vari"
+    },
+    {
+      "en": "solutions",
+      "it": "soluzioni"
+    },
+    {
+      "en": "control",
+      "it": "controllo"
+    },
+    {
+      "en": "requiring",
+      "it": "obbligare"
+    },
+    {
+      "en": "include",
+      "it": "includere"
+    },
+    {
+      "en": "affordable",
+      "it": "accessibile"
+    },
+    {
+      "en": "apartments",
+      "it": "appartamenti"
+    },
+    {
+      "en": "none",
+      "it": "nessuno"
+    },
+    {
+      "en": "completely",
+      "it": "completamente"
+    },
+    {
+      "en": "solved",
+      "it": "risolto"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "change",
+      "it": "cambiamento"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "wish",
+      "it": "vorrei"
+    },
+    {
+      "en": "improve",
+      "it": "migliorare"
+    },
+    {
+      "en": "losing",
+      "it": "perdere"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "made",
+      "it": "fecero"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "place",
+      "it": "posto (in the first place: fin dall'inizio)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "rent",
+      "it": "affitto"
+    }
+  ]
+}

@@ -1,0 +1,1116 @@
+{
+  "id": "en.reading.city-noise-complaint",
+  "level": "B2",
+  "topic": "city",
+  "title": "A Noise Complaint",
+  "titleIt": "Un reclamo per il rumore",
+  "speakers": {
+    "A": "Hannah",
+    "B": "Site Manager"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Excuse me, are you in charge of this construction site?",
+      "it": "Mi scusi, è lei il responsabile di questo cantiere?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, I'm the site manager. Dave Russo. What can I do for you?",
+      "it": "Sì, sono il capocantiere. Dave Russo. Cosa posso fare per lei?",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm Hannah. I live in the building across the street, on the third floor.",
+      "it": "Sono Hannah. Abito nel palazzo di fronte, al secondo piano.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'd like to talk to you about the noise.",
+      "it": "Vorrei parlarle del rumore.",
+      "speaker": "A"
+    },
+    {
+      "en": "I had a feeling you might. Go ahead.",
+      "it": "Me lo immaginavo. Dica pure.",
+      "speaker": "B"
+    },
+    {
+      "en": "For the past two weeks, your crew has been starting work at six thirty in the morning.",
+      "it": "Nelle ultime due settimane la sua squadra ha cominciato a lavorare alle sei e mezza del mattino.",
+      "speaker": "A"
+    },
+    {
+      "en": "The drilling is so loud that it wakes up my whole family, including my baby daughter.",
+      "it": "Il trapano è così rumoroso che sveglia tutta la mia famiglia, compresa la mia bambina piccola.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "I'm sorry about that. I realize it's disruptive.",
+      "it": "Mi dispiace. Mi rendo conto che è un disturbo.",
+      "speaker": "B"
+    },
+    {
+      "en": "We're behind schedule because of the rain last month, so we've been starting earlier to catch up.",
+      "it": "Siamo in ritardo sulla tabella di marcia per via della pioggia del mese scorso, quindi abbiamo cominciato prima per recuperare.",
+      "speaker": "B"
+    },
+    {
+      "en": "I understand that, but isn't there a city rule about construction hours?",
+      "it": "Lo capisco, ma non c'è una regola del comune sugli orari dei cantieri?",
+      "speaker": "A"
+    },
+    {
+      "en": "I checked online, and it says work isn't allowed before seven on weekdays.",
+      "it": "Ho controllato online e dice che non si può lavorare prima delle sette nei giorni feriali.",
+      "speaker": "A"
+    },
+    {
+      "en": "You're right. To be honest, I thought we had a special permit, but I'll double-check with the office.",
+      "it": "Ha ragione. Sinceramente pensavo che avessimo un permesso speciale, ma ricontrollerò con l'ufficio.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'd appreciate that.",
+      "it": "Le sarei grata.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "And there's another issue. Last Saturday, the trucks were blocking the entrance to our parking garage for hours.",
+      "it": "E c'è un altro problema. Sabato scorso i camion hanno bloccato l'ingresso del nostro garage per ore.",
+      "speaker": "A"
+    },
+    {
+      "en": "My neighbor couldn't get his car out to go to work.",
+      "it": "Il mio vicino non è riuscito a tirare fuori la macchina per andare al lavoro.",
+      "speaker": "A"
+    },
+    {
+      "en": "That shouldn't have happened. Our drivers are supposed to keep the driveway clear at all times.",
+      "it": "Non sarebbe dovuto succedere. I nostri autisti dovrebbero tenere sempre libero il passo carrabile.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'll speak to them personally today.",
+      "it": "Oggi parlerò con loro di persona.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you. How much longer is the project going to last?",
+      "it": "Grazie. Quanto durerà ancora il cantiere?",
+      "speaker": "A"
+    },
+    {
+      "en": "The noisiest part, the foundations and the steel frame, should be finished in about six weeks.",
+      "it": "La parte più rumorosa, le fondamenta e la struttura in acciaio, dovrebbe finire tra circa sei settimane.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "After that, most of the work will be inside, so it will be much quieter.",
+      "it": "Dopo, la maggior parte del lavoro sarà all'interno, quindi ci sarà molto meno rumore.",
+      "speaker": "B"
+    },
+    {
+      "en": "Six more weeks. Well, that's manageable, as long as you don't start before seven.",
+      "it": "Altre sei settimane. Beh, si può sopportare, purché non cominciate prima delle sette.",
+      "speaker": "A"
+    },
+    {
+      "en": "You have my word. And here's my card.",
+      "it": "Ha la mia parola. Ed ecco il mio biglietto da visita.",
+      "speaker": "B"
+    },
+    {
+      "en": "If there are any more problems, call me directly instead of the city. It'll be faster.",
+      "it": "Se ci sono altri problemi, chiami direttamente me invece del comune. Sarà più rapido.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you, Dave. I appreciate you being so understanding.",
+      "it": "Grazie, Dave. Apprezzo che sia stato così comprensivo.",
+      "speaker": "A"
+    },
+    {
+      "en": "Not at all. We're going to be neighbors for a while, so we might as well get along.",
+      "it": "Si figuri. Saremo vicini per un po', tanto vale andare d'accordo.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "excuse me",
+      "it": "mi scusi"
+    },
+    {
+      "en": "are you in charge of",
+      "it": "è lei il responsabile di"
+    },
+    {
+      "en": "construction site",
+      "it": "cantiere"
+    },
+    {
+      "en": "site manager",
+      "it": "capocantiere"
+    },
+    {
+      "en": "what can I do for you",
+      "it": "cosa posso fare per lei"
+    },
+    {
+      "en": "across the street",
+      "it": "di fronte, dall'altra parte della strada"
+    },
+    {
+      "en": "on the third floor",
+      "it": "al secondo piano (negli Stati Uniti si conta da terra)"
+    },
+    {
+      "en": "I'd like to talk to you about",
+      "it": "vorrei parlarle di"
+    },
+    {
+      "en": "I had a feeling you might",
+      "it": "me lo immaginavo"
+    },
+    {
+      "en": "go ahead",
+      "it": "dica pure"
+    },
+    {
+      "en": "for the past two weeks",
+      "it": "nelle ultime due settimane"
+    },
+    {
+      "en": "your crew has been starting work",
+      "it": "la sua squadra ha cominciato a lavorare"
+    },
+    {
+      "en": "at six thirty in the morning",
+      "it": "alle sei e mezza del mattino"
+    },
+    {
+      "en": "the drilling is so loud that",
+      "it": "il trapano è così rumoroso che"
+    },
+    {
+      "en": "wakes up my whole family",
+      "it": "sveglia tutta la mia famiglia"
+    },
+    {
+      "en": "my baby daughter",
+      "it": "la mia bambina piccola"
+    },
+    {
+      "en": "I'm sorry about that",
+      "it": "mi dispiace"
+    },
+    {
+      "en": "I realize it's disruptive",
+      "it": "mi rendo conto che è un disturbo"
+    },
+    {
+      "en": "we're behind schedule",
+      "it": "siamo in ritardo sulla tabella di marcia"
+    },
+    {
+      "en": "because of the rain",
+      "it": "per via della pioggia"
+    },
+    {
+      "en": "last month",
+      "it": "il mese scorso"
+    },
+    {
+      "en": "to catch up",
+      "it": "per recuperare"
+    },
+    {
+      "en": "a city rule about construction hours",
+      "it": "una regola del comune sugli orari dei cantieri"
+    },
+    {
+      "en": "isn't allowed before seven",
+      "it": "non si può prima delle sette"
+    },
+    {
+      "en": "on weekdays",
+      "it": "nei giorni feriali"
+    },
+    {
+      "en": "you're right",
+      "it": "ha ragione"
+    },
+    {
+      "en": "to be honest",
+      "it": "sinceramente"
+    },
+    {
+      "en": "a special permit",
+      "it": "un permesso speciale"
+    },
+    {
+      "en": "I'll double-check",
+      "it": "ricontrollerò"
+    },
+    {
+      "en": "I'd appreciate that",
+      "it": "le sarei grata"
+    },
+    {
+      "en": "another issue",
+      "it": "un altro problema"
+    },
+    {
+      "en": "last Saturday",
+      "it": "sabato scorso"
+    },
+    {
+      "en": "were blocking the entrance",
+      "it": "hanno bloccato l'ingresso"
+    },
+    {
+      "en": "parking garage",
+      "it": "garage, autorimessa"
+    },
+    {
+      "en": "for hours",
+      "it": "per ore"
+    },
+    {
+      "en": "get his car out",
+      "it": "tirare fuori la macchina"
+    },
+    {
+      "en": "to go to work",
+      "it": "per andare al lavoro"
+    },
+    {
+      "en": "that shouldn't have happened",
+      "it": "non sarebbe dovuto succedere"
+    },
+    {
+      "en": "are supposed to keep the driveway clear",
+      "it": "dovrebbero tenere libero il passo carrabile"
+    },
+    {
+      "en": "at all times",
+      "it": "sempre"
+    },
+    {
+      "en": "I'll speak to them personally",
+      "it": "parlerò con loro di persona"
+    },
+    {
+      "en": "how much longer",
+      "it": "quanto ancora"
+    },
+    {
+      "en": "going to last",
+      "it": "durerà"
+    },
+    {
+      "en": "the noisiest part",
+      "it": "la parte più rumorosa"
+    },
+    {
+      "en": "the foundations and the steel frame",
+      "it": "le fondamenta e la struttura in acciaio"
+    },
+    {
+      "en": "in about six weeks",
+      "it": "tra circa sei settimane"
+    },
+    {
+      "en": "after that",
+      "it": "dopo"
+    },
+    {
+      "en": "much quieter",
+      "it": "molto più tranquillo"
+    },
+    {
+      "en": "six more weeks",
+      "it": "altre sei settimane"
+    },
+    {
+      "en": "that's manageable",
+      "it": "si può sopportare"
+    },
+    {
+      "en": "as long as",
+      "it": "purché"
+    },
+    {
+      "en": "you have my word",
+      "it": "ha la mia parola"
+    },
+    {
+      "en": "here's my card",
+      "it": "ecco il mio biglietto da visita"
+    },
+    {
+      "en": "call me directly",
+      "it": "chiami direttamente me"
+    },
+    {
+      "en": "instead of the city",
+      "it": "invece del comune"
+    },
+    {
+      "en": "I appreciate you being so understanding",
+      "it": "apprezzo che sia stato così comprensivo"
+    },
+    {
+      "en": "not at all",
+      "it": "si figuri"
+    },
+    {
+      "en": "for a while",
+      "it": "per un po'"
+    },
+    {
+      "en": "we might as well get along",
+      "it": "tanto vale andare d'accordo"
+    },
+    {
+      "en": "noise",
+      "it": "rumore"
+    },
+    {
+      "en": "Hannah",
+      "it": "Hannah (nome)"
+    },
+    {
+      "en": "Site",
+      "it": "cantiere"
+    },
+    {
+      "en": "Manager",
+      "it": "responsabile"
+    },
+    {
+      "en": "excuse",
+      "it": "scusare"
+    },
+    {
+      "en": "charge",
+      "it": "responsabilità (in charge of: responsabile di)"
+    },
+    {
+      "en": "construction",
+      "it": "costruzione, cantiere"
+    },
+    {
+      "en": "Dave",
+      "it": "Dave (nome)"
+    },
+    {
+      "en": "Russo",
+      "it": "Russo (cognome)"
+    },
+    {
+      "en": "live",
+      "it": "abito"
+    },
+    {
+      "en": "building",
+      "it": "palazzo"
+    },
+    {
+      "en": "across",
+      "it": "dall'altra parte di"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "floor",
+      "it": "piano"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "feeling",
+      "it": "sensazione"
+    },
+    {
+      "en": "go",
+      "it": "procedere (go ahead)"
+    },
+    {
+      "en": "ahead",
+      "it": "avanti"
+    },
+    {
+      "en": "past",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "crew",
+      "it": "squadra"
+    },
+    {
+      "en": "starting",
+      "it": "cominciando"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "drilling",
+      "it": "trapanare"
+    },
+    {
+      "en": "loud",
+      "it": "rumoroso"
+    },
+    {
+      "en": "wakes",
+      "it": "sveglia"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "including",
+      "it": "compreso"
+    },
+    {
+      "en": "baby",
+      "it": "neonata, piccola"
+    },
+    {
+      "en": "daughter",
+      "it": "figlia"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "realize",
+      "it": "mi rendo conto"
+    },
+    {
+      "en": "disruptive",
+      "it": "che disturba"
+    },
+    {
+      "en": "behind",
+      "it": "indietro"
+    },
+    {
+      "en": "schedule",
+      "it": "tabella di marcia"
+    },
+    {
+      "en": "rain",
+      "it": "pioggia"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "earlier",
+      "it": "prima"
+    },
+    {
+      "en": "catch",
+      "it": "recuperare (catch up)"
+    },
+    {
+      "en": "understand",
+      "it": "capisco"
+    },
+    {
+      "en": "city",
+      "it": "comune"
+    },
+    {
+      "en": "rule",
+      "it": "regola"
+    },
+    {
+      "en": "hours",
+      "it": "orari, ore"
+    },
+    {
+      "en": "checked",
+      "it": "controllato"
+    },
+    {
+      "en": "online",
+      "it": "online"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "allowed",
+      "it": "permesso"
+    },
+    {
+      "en": "weekdays",
+      "it": "giorni feriali"
+    },
+    {
+      "en": "right",
+      "it": "ragione"
+    },
+    {
+      "en": "honest",
+      "it": "sincero"
+    },
+    {
+      "en": "thought",
+      "it": "pensavo"
+    },
+    {
+      "en": "special",
+      "it": "speciale"
+    },
+    {
+      "en": "permit",
+      "it": "permesso"
+    },
+    {
+      "en": "double-check",
+      "it": "ricontrollare"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "appreciate",
+      "it": "apprezzare"
+    },
+    {
+      "en": "issue",
+      "it": "problema"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "trucks",
+      "it": "camion"
+    },
+    {
+      "en": "blocking",
+      "it": "bloccando"
+    },
+    {
+      "en": "entrance",
+      "it": "ingresso"
+    },
+    {
+      "en": "parking",
+      "it": "parcheggio"
+    },
+    {
+      "en": "garage",
+      "it": "garage"
+    },
+    {
+      "en": "neighbor",
+      "it": "vicino"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "happened",
+      "it": "successo"
+    },
+    {
+      "en": "drivers",
+      "it": "autisti"
+    },
+    {
+      "en": "supposed",
+      "it": "previsto (be supposed to: dovere)"
+    },
+    {
+      "en": "keep",
+      "it": "tenere"
+    },
+    {
+      "en": "driveway",
+      "it": "passo carrabile, vialetto"
+    },
+    {
+      "en": "clear",
+      "it": "libero"
+    },
+    {
+      "en": "times",
+      "it": "momenti"
+    },
+    {
+      "en": "speak",
+      "it": "parlare"
+    },
+    {
+      "en": "personally",
+      "it": "di persona"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "longer",
+      "it": "più a lungo"
+    },
+    {
+      "en": "project",
+      "it": "cantiere, progetto"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "last",
+      "it": "durare"
+    },
+    {
+      "en": "noisiest",
+      "it": "più rumoroso"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "foundations",
+      "it": "fondamenta"
+    },
+    {
+      "en": "steel",
+      "it": "acciaio"
+    },
+    {
+      "en": "frame",
+      "it": "struttura, telaio"
+    },
+    {
+      "en": "finished",
+      "it": "finito"
+    },
+    {
+      "en": "inside",
+      "it": "all'interno"
+    },
+    {
+      "en": "quieter",
+      "it": "più silenzioso"
+    },
+    {
+      "en": "manageable",
+      "it": "gestibile"
+    },
+    {
+      "en": "long",
+      "it": "a lungo (as long as: purché)"
+    },
+    {
+      "en": "start",
+      "it": "cominciare"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "card",
+      "it": "biglietto da visita"
+    },
+    {
+      "en": "problems",
+      "it": "problemi"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "directly",
+      "it": "direttamente"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "faster",
+      "it": "più rapido"
+    },
+    {
+      "en": "understanding",
+      "it": "comprensivo"
+    },
+    {
+      "en": "neighbors",
+      "it": "vicini"
+    },
+    {
+      "en": "while",
+      "it": "periodo (for a while: per un po')"
+    },
+    {
+      "en": "might",
+      "it": "potremmo"
+    },
+    {
+      "en": "get",
+      "it": "andare (get along: andare d'accordo)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "we've",
+      "it": "noi abbiamo"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "it'll",
+      "it": "futuro (soggetto neutro)"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "shouldn't",
+      "it": "non dovrebbe"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "along",
+      "it": "lungo"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    }
+  ]
+}

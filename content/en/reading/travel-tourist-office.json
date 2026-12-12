@@ -1,0 +1,758 @@
+{
+  "id": "en.reading.travel-tourist-office",
+  "level": "A2",
+  "topic": "travel",
+  "title": "At the Tourist Information Office",
+  "titleIt": "All'ufficio informazioni turistiche",
+  "speakers": {
+    "A": "Clerk",
+    "B": "Tourist"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hi, welcome to Charleston! How can I help you?",
+      "it": "Salve, benvenuto a Charleston! Come posso aiutarla?",
+      "speaker": "A"
+    },
+    {
+      "en": "Hi. I'm here for two days, and I don't know where to start.",
+      "it": "Salve. Sono qui per due giorni e non so da dove cominciare.",
+      "speaker": "B"
+    },
+    {
+      "en": "No problem. Do you like history?",
+      "it": "Nessun problema. Le piace la storia?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, very much.",
+      "it": "Sì, molto.",
+      "speaker": "B"
+    },
+    {
+      "en": "Then you should take a walking tour of the old town.",
+      "it": "Allora dovrebbe fare una visita guidata a piedi del centro storico.",
+      "speaker": "A"
+    },
+    {
+      "en": "It starts here every morning at ten and takes two hours.",
+      "it": "Parte da qui ogni mattina alle dieci e dura due ore.",
+      "speaker": "A"
+    },
+    {
+      "en": "How much does it cost?",
+      "it": "Quanto costa?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Twenty-five dollars.",
+      "it": "Venticinque dollari.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's okay. What else is there to see?",
+      "it": "Va bene. Cos'altro c'è da vedere?",
+      "speaker": "B"
+    },
+    {
+      "en": "You can take a boat to Fort Sumter. That's where the Civil War started.",
+      "it": "Può prendere un battello per Fort Sumter. È lì che è cominciata la guerra civile.",
+      "speaker": "A"
+    },
+    {
+      "en": "Interesting! Where does the boat leave from?",
+      "it": "Interessante! Da dove parte il battello?",
+      "speaker": "B"
+    },
+    {
+      "en": "From the harbor, about fifteen minutes from here on foot.",
+      "it": "Dal porto, a circa quindici minuti da qui a piedi.",
+      "speaker": "A"
+    },
+    {
+      "en": "Here's a map. The harbor is here, and we're here.",
+      "it": "Ecco una cartina. Il porto è qui e noi siamo qui.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Thanks. And can you recommend a good restaurant?",
+      "it": "Grazie. E mi può consigliare un buon ristorante?",
+      "speaker": "B"
+    },
+    {
+      "en": "I'd like to try some local food.",
+      "it": "Vorrei provare qualche piatto tipico.",
+      "speaker": "B"
+    },
+    {
+      "en": "You have to try shrimp and grits. It's a typical dish here.",
+      "it": "Deve assolutamente provare shrimp and grits. È un piatto tipico di qui.",
+      "speaker": "A"
+    },
+    {
+      "en": "There's a great place called Magnolia's on East Bay Street.",
+      "it": "C'è un ottimo locale che si chiama Magnolia's su East Bay Street.",
+      "speaker": "A"
+    },
+    {
+      "en": "Should I make a reservation?",
+      "it": "Devo prenotare?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, it's usually very busy in the evening.",
+      "it": "Sì, di solito la sera è pienissimo.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Okay, I'll call them. One more question. Is it safe to walk at night?",
+      "it": "Va bene, li chiamo. Un'ultima domanda. È sicuro camminare di notte?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, the old town is very safe.",
+      "it": "Sì, il centro storico è molto sicuro.",
+      "speaker": "A"
+    },
+    {
+      "en": "But take a taxi if you go far from the center.",
+      "it": "Ma prenda un taxi se va lontano dal centro.",
+      "speaker": "A"
+    },
+    {
+      "en": "Great. Thank you so much for your help!",
+      "it": "Ottimo. Grazie mille dell'aiuto!",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "welcome to Charleston",
+      "it": "benvenuto a Charleston"
+    },
+    {
+      "en": "how can I help you",
+      "it": "come posso aiutarla"
+    },
+    {
+      "en": "for two days",
+      "it": "per due giorni"
+    },
+    {
+      "en": "where to start",
+      "it": "da dove cominciare"
+    },
+    {
+      "en": "no problem",
+      "it": "nessun problema"
+    },
+    {
+      "en": "very much",
+      "it": "molto"
+    },
+    {
+      "en": "take a walking tour",
+      "it": "fare una visita guidata a piedi"
+    },
+    {
+      "en": "the old town",
+      "it": "il centro storico"
+    },
+    {
+      "en": "every morning",
+      "it": "ogni mattina"
+    },
+    {
+      "en": "takes two hours",
+      "it": "dura due ore"
+    },
+    {
+      "en": "how much does it cost",
+      "it": "quanto costa"
+    },
+    {
+      "en": "twenty-five dollars",
+      "it": "venticinque dollari"
+    },
+    {
+      "en": "what else is there to see",
+      "it": "cos'altro c'è da vedere"
+    },
+    {
+      "en": "take a boat",
+      "it": "prendere un battello"
+    },
+    {
+      "en": "Fort Sumter",
+      "it": "Fort Sumter (forte nel porto di Charleston)"
+    },
+    {
+      "en": "the Civil War",
+      "it": "la guerra civile americana"
+    },
+    {
+      "en": "where does the boat leave from",
+      "it": "da dove parte il battello"
+    },
+    {
+      "en": "about fifteen minutes from here on foot",
+      "it": "a circa quindici minuti da qui a piedi"
+    },
+    {
+      "en": "here's a map",
+      "it": "ecco una cartina"
+    },
+    {
+      "en": "can you recommend",
+      "it": "mi può consigliare"
+    },
+    {
+      "en": "a good restaurant",
+      "it": "un buon ristorante"
+    },
+    {
+      "en": "I'd like to try some local food",
+      "it": "vorrei provare qualche piatto tipico"
+    },
+    {
+      "en": "you have to try",
+      "it": "deve assolutamente provare"
+    },
+    {
+      "en": "shrimp and grits",
+      "it": "gamberi con polenta di mais (piatto del Sud)"
+    },
+    {
+      "en": "a typical dish",
+      "it": "un piatto tipico"
+    },
+    {
+      "en": "a great place called",
+      "it": "un ottimo locale che si chiama"
+    },
+    {
+      "en": "East Bay Street",
+      "it": "East Bay Street (nome di strada)"
+    },
+    {
+      "en": "make a reservation",
+      "it": "prenotare"
+    },
+    {
+      "en": "very busy in the evening",
+      "it": "pienissimo la sera"
+    },
+    {
+      "en": "one more question",
+      "it": "un'ultima domanda"
+    },
+    {
+      "en": "is it safe to walk at night",
+      "it": "è sicuro camminare di notte"
+    },
+    {
+      "en": "take a taxi",
+      "it": "prenda un taxi"
+    },
+    {
+      "en": "far from the center",
+      "it": "lontano dal centro"
+    },
+    {
+      "en": "thank you so much for your help",
+      "it": "grazie mille dell'aiuto"
+    },
+    {
+      "en": "Clerk",
+      "it": "impiegato"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto"
+    },
+    {
+      "en": "Charleston",
+      "it": "Charleston (città della Carolina del Sud)"
+    },
+    {
+      "en": "help",
+      "it": "aiutare, aiuto"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "start",
+      "it": "cominciare"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "walking",
+      "it": "a piedi"
+    },
+    {
+      "en": "tour",
+      "it": "visita guidata"
+    },
+    {
+      "en": "old",
+      "it": "vecchio, storico"
+    },
+    {
+      "en": "town",
+      "it": "città"
+    },
+    {
+      "en": "starts",
+      "it": "parte"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "takes",
+      "it": "dura"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "cost",
+      "it": "costa"
+    },
+    {
+      "en": "twenty-five",
+      "it": "venticinque"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "boat",
+      "it": "battello"
+    },
+    {
+      "en": "Fort",
+      "it": "forte"
+    },
+    {
+      "en": "Sumter",
+      "it": "Sumter (nome)"
+    },
+    {
+      "en": "Civil",
+      "it": "civile"
+    },
+    {
+      "en": "War",
+      "it": "guerra"
+    },
+    {
+      "en": "started",
+      "it": "cominciò"
+    },
+    {
+      "en": "interesting",
+      "it": "interessante"
+    },
+    {
+      "en": "leave",
+      "it": "parte"
+    },
+    {
+      "en": "harbor",
+      "it": "porto"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "foot",
+      "it": "piede (on foot: a piedi)"
+    },
+    {
+      "en": "map",
+      "it": "cartina"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "recommend",
+      "it": "consigliare"
+    },
+    {
+      "en": "restaurant",
+      "it": "ristorante"
+    },
+    {
+      "en": "try",
+      "it": "provare"
+    },
+    {
+      "en": "local",
+      "it": "locale"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "shrimp",
+      "it": "gamberi"
+    },
+    {
+      "en": "grits",
+      "it": "polenta di mais"
+    },
+    {
+      "en": "typical",
+      "it": "tipico"
+    },
+    {
+      "en": "dish",
+      "it": "piatto"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "place",
+      "it": "locale, posto"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "Magnolia's",
+      "it": "Magnolia's (nome del ristorante)"
+    },
+    {
+      "en": "East",
+      "it": "est"
+    },
+    {
+      "en": "Bay",
+      "it": "baia"
+    },
+    {
+      "en": "Street",
+      "it": "strada"
+    },
+    {
+      "en": "reservation",
+      "it": "prenotazione"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "busy",
+      "it": "affollato"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "question",
+      "it": "domanda"
+    },
+    {
+      "en": "safe",
+      "it": "sicuro"
+    },
+    {
+      "en": "walk",
+      "it": "camminare"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "taxi",
+      "it": "taxi"
+    },
+    {
+      "en": "far",
+      "it": "lontano"
+    },
+    {
+      "en": "center",
+      "it": "centro"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    }
+  ]
+}

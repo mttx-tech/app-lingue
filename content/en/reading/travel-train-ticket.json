@@ -1,0 +1,476 @@
+{
+  "id": "en.reading.travel-train-ticket",
+  "level": "A1",
+  "topic": "travel",
+  "title": "Buying a Train Ticket",
+  "titleIt": "Comprare un biglietto del treno",
+  "speakers": {
+    "A": "Traveler",
+    "B": "Clerk"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hello. One ticket to Boston, please.",
+      "it": "Buongiorno. Un biglietto per Boston, per favore.",
+      "speaker": "A"
+    },
+    {
+      "en": "One way or round trip?",
+      "it": "Solo andata o andata e ritorno?",
+      "speaker": "B"
+    },
+    {
+      "en": "Round trip, please.",
+      "it": "Andata e ritorno, per favore.",
+      "speaker": "A"
+    },
+    {
+      "en": "When do you want to go?",
+      "it": "Quando vuole partire?",
+      "speaker": "B"
+    },
+    {
+      "en": "Today, if possible.",
+      "it": "Oggi, se possibile.",
+      "speaker": "A"
+    },
+    {
+      "en": "There's a train at ten fifteen and one at eleven thirty.",
+      "it": "C'è un treno alle dieci e un quarto e uno alle undici e mezza.",
+      "speaker": "B"
+    },
+    {
+      "en": "Ten fifteen, please. How long is the trip?",
+      "it": "Alle dieci e un quarto, per favore. Quanto dura il viaggio?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "About four hours.",
+      "it": "Circa quattro ore.",
+      "speaker": "B"
+    },
+    {
+      "en": "And when do you want to come back?",
+      "it": "E quando vuole tornare?",
+      "speaker": "A"
+    },
+    {
+      "en": "On Sunday evening.",
+      "it": "Domenica sera.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay. That's eighty-five dollars.",
+      "it": "Va bene. Sono ottantacinque dollari.",
+      "speaker": "B"
+    },
+    {
+      "en": "Can I pay by card?",
+      "it": "Posso pagare con la carta?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, of course.",
+      "it": "Sì, certo.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Here's your ticket. The train leaves from track seven.",
+      "it": "Ecco il biglietto. Il treno parte dal binario sette.",
+      "speaker": "B"
+    },
+    {
+      "en": "Track seven. Where is it?",
+      "it": "Binario sette. Dov'è?",
+      "speaker": "A"
+    },
+    {
+      "en": "Go straight and turn left.",
+      "it": "Vada dritto e giri a sinistra.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you very much!",
+      "it": "Grazie mille!",
+      "speaker": "A"
+    },
+    {
+      "en": "You're welcome. Have a good trip!",
+      "it": "Prego. Buon viaggio!",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "one ticket to Boston",
+      "it": "un biglietto per Boston"
+    },
+    {
+      "en": "one way",
+      "it": "solo andata"
+    },
+    {
+      "en": "round trip",
+      "it": "andata e ritorno"
+    },
+    {
+      "en": "when do you want to go",
+      "it": "quando vuole partire"
+    },
+    {
+      "en": "if possible",
+      "it": "se possibile"
+    },
+    {
+      "en": "at ten fifteen",
+      "it": "alle dieci e un quarto"
+    },
+    {
+      "en": "at eleven thirty",
+      "it": "alle undici e mezza"
+    },
+    {
+      "en": "how long is the trip",
+      "it": "quanto dura il viaggio"
+    },
+    {
+      "en": "about four hours",
+      "it": "circa quattro ore"
+    },
+    {
+      "en": "come back",
+      "it": "tornare"
+    },
+    {
+      "en": "on Sunday evening",
+      "it": "domenica sera"
+    },
+    {
+      "en": "eighty-five dollars",
+      "it": "ottantacinque dollari"
+    },
+    {
+      "en": "pay by card",
+      "it": "pagare con la carta"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "here's your ticket",
+      "it": "ecco il biglietto"
+    },
+    {
+      "en": "leaves from track seven",
+      "it": "parte dal binario sette"
+    },
+    {
+      "en": "go straight",
+      "it": "vada dritto"
+    },
+    {
+      "en": "turn left",
+      "it": "giri a sinistra"
+    },
+    {
+      "en": "thank you very much",
+      "it": "grazie mille"
+    },
+    {
+      "en": "you're welcome",
+      "it": "prego"
+    },
+    {
+      "en": "have a good trip",
+      "it": "buon viaggio"
+    },
+    {
+      "en": "Traveler",
+      "it": "viaggiatore"
+    },
+    {
+      "en": "Clerk",
+      "it": "impiegato (allo sportello)"
+    },
+    {
+      "en": "hello",
+      "it": "buongiorno, salve"
+    },
+    {
+      "en": "ticket",
+      "it": "biglietto"
+    },
+    {
+      "en": "Boston",
+      "it": "Boston (città)"
+    },
+    {
+      "en": "way",
+      "it": "direzione (one way: solo andata)"
+    },
+    {
+      "en": "round",
+      "it": "giro (round trip: andata e ritorno)"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    },
+    {
+      "en": "want",
+      "it": "vuole"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "train",
+      "it": "treno"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "eleven",
+      "it": "undici"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "long",
+      "it": "lungo (how long: quanto tempo)"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "eighty-five",
+      "it": "ottantacinque"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "pay",
+      "it": "pagare"
+    },
+    {
+      "en": "card",
+      "it": "carta"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "leaves",
+      "it": "parte"
+    },
+    {
+      "en": "track",
+      "it": "binario"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "straight",
+      "it": "dritto"
+    },
+    {
+      "en": "turn",
+      "it": "girare"
+    },
+    {
+      "en": "left",
+      "it": "sinistra"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto (you're welcome: prego)"
+    },
+    {
+      "en": "good",
+      "it": "buono"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    }
+  ]
+}

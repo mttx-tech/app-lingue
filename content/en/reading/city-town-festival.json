@@ -1,0 +1,754 @@
+{
+  "id": "en.reading.city-town-festival",
+  "level": "B1",
+  "topic": "city",
+  "title": "The Weekend Our Town Comes Alive",
+  "titleIt": "Il fine settimana in cui il nostro paese si anima",
+  "sentences": [
+    {
+      "en": "For most of the year, Gilroy, California, is a quiet town of about sixty thousand people.",
+      "it": "Per gran parte dell'anno Gilroy, in California, è una cittadina tranquilla di circa sessantamila abitanti."
+    },
+    {
+      "en": "But every summer, for one weekend, it becomes one of the busiest places in the state.",
+      "it": "Ma ogni estate, per un fine settimana, diventa uno dei posti più affollati dello stato."
+    },
+    {
+      "en": "That's when the Gilroy Garlic Festival takes place.",
+      "it": "È allora che si tiene il Gilroy Garlic Festival, la festa dell'aglio."
+    },
+    {
+      "en": "Gilroy calls itself \"the garlic capital of the world,\" and as soon as you arrive, you understand why.",
+      "it": "Gilroy si definisce «la capitale mondiale dell'aglio» e appena arrivi capisci perché.",
+      "p": true
+    },
+    {
+      "en": "The smell of garlic is everywhere, even on the highway.",
+      "it": "L'odore dell'aglio è dappertutto, perfino in autostrada."
+    },
+    {
+      "en": "At the festival, you can try almost anything made with garlic: garlic bread, garlic fries, garlic chicken, and even garlic ice cream.",
+      "it": "Alla festa puoi assaggiare quasi tutto ciò che è fatto con l'aglio: pane all'aglio, patatine all'aglio, pollo all'aglio e perfino gelato all'aglio."
+    },
+    {
+      "en": "I tried the ice cream once, and I'm not sure I'd do it again!",
+      "it": "Io il gelato l'ho provato una volta e non sono sicuro che lo rifarei!"
+    },
+    {
+      "en": "The most popular event is the cooking show called \"Pyro Chefs.\"",
+      "it": "L'evento più seguito è lo spettacolo di cucina chiamato «Pyro Chefs».",
+      "p": true
+    },
+    {
+      "en": "Professional cooks prepare food in giant pans over huge flames, while the crowd cheers.",
+      "it": "Cuochi professionisti preparano il cibo in padelle giganti sopra fiamme enormi, mentre la folla applaude."
+    },
+    {
+      "en": "There are also concerts, cooking competitions, and games for children.",
+      "it": "Ci sono anche concerti, gare di cucina e giochi per bambini."
+    },
+    {
+      "en": "What I love most, though, is the community spirit.",
+      "it": "Ma la cosa che amo di più è lo spirito di comunità.",
+      "p": true
+    },
+    {
+      "en": "Most of the work is done by volunteers, and the money goes to local schools and charities.",
+      "it": "La maggior parte del lavoro è fatta da volontari e i soldi vanno alle scuole e alle associazioni benefiche della zona."
+    },
+    {
+      "en": "My parents have volunteered at the festival for over twenty years, and now my sister and I help them.",
+      "it": "I miei genitori fanno i volontari alla festa da più di vent'anni e adesso io e mia sorella li aiutiamo."
+    },
+    {
+      "en": "By Sunday night, we're exhausted and we smell terrible, but we can't wait for next year.",
+      "it": "La domenica sera siamo sfiniti e puzziamo tremendamente, ma non vediamo l'ora che arrivi l'anno prossimo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "for most of the year",
+      "it": "per gran parte dell'anno"
+    },
+    {
+      "en": "Gilroy, California",
+      "it": "Gilroy, in California"
+    },
+    {
+      "en": "a quiet town",
+      "it": "una cittadina tranquilla"
+    },
+    {
+      "en": "about sixty thousand people",
+      "it": "circa sessantamila abitanti"
+    },
+    {
+      "en": "every summer",
+      "it": "ogni estate"
+    },
+    {
+      "en": "for one weekend",
+      "it": "per un fine settimana"
+    },
+    {
+      "en": "one of the busiest places",
+      "it": "uno dei posti più affollati"
+    },
+    {
+      "en": "in the state",
+      "it": "dello stato"
+    },
+    {
+      "en": "Gilroy Garlic Festival",
+      "it": "Gilroy Garlic Festival (festa dell'aglio di Gilroy)"
+    },
+    {
+      "en": "takes place",
+      "it": "si tiene"
+    },
+    {
+      "en": "calls itself",
+      "it": "si definisce"
+    },
+    {
+      "en": "the garlic capital of the world",
+      "it": "la capitale mondiale dell'aglio"
+    },
+    {
+      "en": "as soon as you arrive",
+      "it": "appena arrivi"
+    },
+    {
+      "en": "you understand why",
+      "it": "capisci perché"
+    },
+    {
+      "en": "the smell of garlic",
+      "it": "l'odore dell'aglio"
+    },
+    {
+      "en": "on the highway",
+      "it": "in autostrada"
+    },
+    {
+      "en": "almost anything made with garlic",
+      "it": "quasi tutto ciò che è fatto con l'aglio"
+    },
+    {
+      "en": "garlic bread",
+      "it": "pane all'aglio"
+    },
+    {
+      "en": "garlic fries",
+      "it": "patatine all'aglio"
+    },
+    {
+      "en": "garlic chicken",
+      "it": "pollo all'aglio"
+    },
+    {
+      "en": "garlic ice cream",
+      "it": "gelato all'aglio"
+    },
+    {
+      "en": "ice cream",
+      "it": "gelato"
+    },
+    {
+      "en": "I'm not sure I'd do it again",
+      "it": "non sono sicuro che lo rifarei"
+    },
+    {
+      "en": "the most popular event",
+      "it": "l'evento più seguito"
+    },
+    {
+      "en": "cooking show",
+      "it": "spettacolo di cucina"
+    },
+    {
+      "en": "Pyro Chefs",
+      "it": "Pyro Chefs (cuochi del fuoco)"
+    },
+    {
+      "en": "professional cooks",
+      "it": "cuochi professionisti"
+    },
+    {
+      "en": "in giant pans",
+      "it": "in padelle giganti"
+    },
+    {
+      "en": "over huge flames",
+      "it": "sopra fiamme enormi"
+    },
+    {
+      "en": "the crowd cheers",
+      "it": "la folla applaude"
+    },
+    {
+      "en": "cooking competitions",
+      "it": "gare di cucina"
+    },
+    {
+      "en": "games for children",
+      "it": "giochi per bambini"
+    },
+    {
+      "en": "what I love most",
+      "it": "la cosa che amo di più"
+    },
+    {
+      "en": "the community spirit",
+      "it": "lo spirito di comunità"
+    },
+    {
+      "en": "is done by volunteers",
+      "it": "è fatta da volontari"
+    },
+    {
+      "en": "local schools and charities",
+      "it": "scuole e associazioni benefiche della zona"
+    },
+    {
+      "en": "have volunteered",
+      "it": "fanno i volontari"
+    },
+    {
+      "en": "for over twenty years",
+      "it": "da più di vent'anni"
+    },
+    {
+      "en": "my sister and I",
+      "it": "io e mia sorella"
+    },
+    {
+      "en": "by Sunday night",
+      "it": "la domenica sera"
+    },
+    {
+      "en": "we smell terrible",
+      "it": "puzziamo tremendamente"
+    },
+    {
+      "en": "we can't wait for next year",
+      "it": "non vediamo l'ora che arrivi l'anno prossimo"
+    },
+    {
+      "en": "weekend",
+      "it": "fine settimana"
+    },
+    {
+      "en": "town",
+      "it": "paese, cittadina"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "Gilroy",
+      "it": "Gilroy (città)"
+    },
+    {
+      "en": "California",
+      "it": "California"
+    },
+    {
+      "en": "quiet",
+      "it": "tranquillo"
+    },
+    {
+      "en": "sixty",
+      "it": "sessanta"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "people",
+      "it": "persone, abitanti"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "becomes",
+      "it": "diventa"
+    },
+    {
+      "en": "busiest",
+      "it": "più affollato"
+    },
+    {
+      "en": "places",
+      "it": "posti"
+    },
+    {
+      "en": "state",
+      "it": "stato"
+    },
+    {
+      "en": "Garlic",
+      "it": "aglio"
+    },
+    {
+      "en": "Festival",
+      "it": "festa, festival"
+    },
+    {
+      "en": "takes",
+      "it": "si tiene (takes place)"
+    },
+    {
+      "en": "place",
+      "it": "luogo"
+    },
+    {
+      "en": "calls",
+      "it": "chiama, definisce"
+    },
+    {
+      "en": "capital",
+      "it": "capitale"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "soon",
+      "it": "presto (as soon as: appena)"
+    },
+    {
+      "en": "arrive",
+      "it": "arrivi"
+    },
+    {
+      "en": "understand",
+      "it": "capisci"
+    },
+    {
+      "en": "smell",
+      "it": "odore, puzzare"
+    },
+    {
+      "en": "everywhere",
+      "it": "dappertutto"
+    },
+    {
+      "en": "highway",
+      "it": "autostrada"
+    },
+    {
+      "en": "try",
+      "it": "assaggiare, provare"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "bread",
+      "it": "pane"
+    },
+    {
+      "en": "fries",
+      "it": "patatine fritte"
+    },
+    {
+      "en": "chicken",
+      "it": "pollo"
+    },
+    {
+      "en": "ice",
+      "it": "ghiaccio"
+    },
+    {
+      "en": "cream",
+      "it": "crema"
+    },
+    {
+      "en": "tried",
+      "it": "provai"
+    },
+    {
+      "en": "sure",
+      "it": "sicuro"
+    },
+    {
+      "en": "popular",
+      "it": "seguito, popolare"
+    },
+    {
+      "en": "event",
+      "it": "evento"
+    },
+    {
+      "en": "cooking",
+      "it": "cucina"
+    },
+    {
+      "en": "show",
+      "it": "spettacolo"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "Pyro",
+      "it": "fuoco (prefisso)"
+    },
+    {
+      "en": "Chefs",
+      "it": "cuochi"
+    },
+    {
+      "en": "professional",
+      "it": "professionista"
+    },
+    {
+      "en": "cooks",
+      "it": "cuochi"
+    },
+    {
+      "en": "prepare",
+      "it": "preparano"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "giant",
+      "it": "gigante"
+    },
+    {
+      "en": "pans",
+      "it": "padelle"
+    },
+    {
+      "en": "huge",
+      "it": "enorme"
+    },
+    {
+      "en": "flames",
+      "it": "fiamme"
+    },
+    {
+      "en": "crowd",
+      "it": "folla"
+    },
+    {
+      "en": "cheers",
+      "it": "applaude"
+    },
+    {
+      "en": "concerts",
+      "it": "concerti"
+    },
+    {
+      "en": "competitions",
+      "it": "gare"
+    },
+    {
+      "en": "games",
+      "it": "giochi"
+    },
+    {
+      "en": "children",
+      "it": "bambini"
+    },
+    {
+      "en": "love",
+      "it": "amo"
+    },
+    {
+      "en": "community",
+      "it": "comunità"
+    },
+    {
+      "en": "spirit",
+      "it": "spirito"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "done",
+      "it": "fatto"
+    },
+    {
+      "en": "volunteers",
+      "it": "volontari"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "local",
+      "it": "della zona"
+    },
+    {
+      "en": "schools",
+      "it": "scuole"
+    },
+    {
+      "en": "charities",
+      "it": "associazioni benefiche"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "volunteered",
+      "it": "fatto volontariato"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "help",
+      "it": "aiutiamo"
+    },
+    {
+      "en": "Sunday",
+      "it": "domenica"
+    },
+    {
+      "en": "night",
+      "it": "sera"
+    },
+    {
+      "en": "exhausted",
+      "it": "sfinito"
+    },
+    {
+      "en": "terrible",
+      "it": "terribile"
+    },
+    {
+      "en": "wait",
+      "it": "aspettare"
+    },
+    {
+      "en": "next",
+      "it": "prossimo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    }
+  ]
+}

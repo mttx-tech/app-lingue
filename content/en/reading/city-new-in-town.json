@@ -1,0 +1,389 @@
+{
+  "id": "en.reading.city-new-in-town",
+  "level": "A1",
+  "topic": "city",
+  "title": "New in Town",
+  "titleIt": "Nuova in città",
+  "sentences": [
+    {
+      "en": "Last week, Yuki moved from Japan to San Diego for a new job.",
+      "it": "La settimana scorsa Yuki si è trasferita dal Giappone a San Diego per un nuovo lavoro."
+    },
+    {
+      "en": "She doesn't know the city yet, so every day she explores a new part of it.",
+      "it": "Non conosce ancora la città, quindi ogni giorno ne esplora una parte nuova."
+    },
+    {
+      "en": "On Monday, she found a supermarket and a bank near her apartment.",
+      "it": "Lunedì ha trovato un supermercato e una banca vicino al suo appartamento.",
+      "p": true
+    },
+    {
+      "en": "On Tuesday, she took the bus to the beach.",
+      "it": "Martedì ha preso l'autobus per andare in spiaggia."
+    },
+    {
+      "en": "On Wednesday, she got lost!",
+      "it": "Mercoledì si è persa!"
+    },
+    {
+      "en": "She asked a woman for directions, and the woman walked with her to the right street.",
+      "it": "Ha chiesto indicazioni a una donna e la donna l'ha accompagnata a piedi fino alla strada giusta."
+    },
+    {
+      "en": "Yuki thinks the people here are very friendly.",
+      "it": "Yuki pensa che la gente qui sia molto cordiale.",
+      "p": true
+    },
+    {
+      "en": "The weather is warm and sunny almost every day.",
+      "it": "Il tempo è caldo e soleggiato quasi tutti i giorni."
+    },
+    {
+      "en": "She misses her family, but she is happy in her new city.",
+      "it": "Le manca la famiglia, ma è contenta nella sua nuova città."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "last week",
+      "it": "la settimana scorsa"
+    },
+    {
+      "en": "moved from Japan to San Diego",
+      "it": "si è trasferita dal Giappone a San Diego"
+    },
+    {
+      "en": "San Diego",
+      "it": "San Diego (città della California)"
+    },
+    {
+      "en": "for a new job",
+      "it": "per un nuovo lavoro"
+    },
+    {
+      "en": "she doesn't know the city yet",
+      "it": "non conosce ancora la città"
+    },
+    {
+      "en": "every day",
+      "it": "ogni giorno"
+    },
+    {
+      "en": "a new part of it",
+      "it": "una parte nuova"
+    },
+    {
+      "en": "on Monday",
+      "it": "lunedì"
+    },
+    {
+      "en": "near her apartment",
+      "it": "vicino al suo appartamento"
+    },
+    {
+      "en": "on Tuesday",
+      "it": "martedì"
+    },
+    {
+      "en": "took the bus to the beach",
+      "it": "ha preso l'autobus per andare in spiaggia"
+    },
+    {
+      "en": "on Wednesday",
+      "it": "mercoledì"
+    },
+    {
+      "en": "she got lost",
+      "it": "si è persa"
+    },
+    {
+      "en": "asked a woman for directions",
+      "it": "ha chiesto indicazioni a una donna"
+    },
+    {
+      "en": "walked with her",
+      "it": "l'ha accompagnata a piedi"
+    },
+    {
+      "en": "the right street",
+      "it": "la strada giusta"
+    },
+    {
+      "en": "very friendly",
+      "it": "molto cordiale"
+    },
+    {
+      "en": "warm and sunny",
+      "it": "caldo e soleggiato"
+    },
+    {
+      "en": "almost every day",
+      "it": "quasi tutti i giorni"
+    },
+    {
+      "en": "she misses her family",
+      "it": "le manca la famiglia"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "Yuki",
+      "it": "Yuki (nome)"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferì"
+    },
+    {
+      "en": "Japan",
+      "it": "Giappone"
+    },
+    {
+      "en": "San",
+      "it": "San (in San Diego)"
+    },
+    {
+      "en": "Diego",
+      "it": "Diego (in San Diego)"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "explores",
+      "it": "esplora"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "Monday",
+      "it": "lunedì"
+    },
+    {
+      "en": "found",
+      "it": "trovò"
+    },
+    {
+      "en": "supermarket",
+      "it": "supermercato"
+    },
+    {
+      "en": "bank",
+      "it": "banca"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "Tuesday",
+      "it": "martedì"
+    },
+    {
+      "en": "took",
+      "it": "prese"
+    },
+    {
+      "en": "bus",
+      "it": "autobus"
+    },
+    {
+      "en": "beach",
+      "it": "spiaggia"
+    },
+    {
+      "en": "Wednesday",
+      "it": "mercoledì"
+    },
+    {
+      "en": "lost",
+      "it": "perso"
+    },
+    {
+      "en": "asked",
+      "it": "chiese"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "directions",
+      "it": "indicazioni"
+    },
+    {
+      "en": "walked",
+      "it": "camminò"
+    },
+    {
+      "en": "right",
+      "it": "giusto"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "thinks",
+      "it": "pensa"
+    },
+    {
+      "en": "people",
+      "it": "gente, persone"
+    },
+    {
+      "en": "friendly",
+      "it": "cordiale"
+    },
+    {
+      "en": "weather",
+      "it": "tempo (meteo)"
+    },
+    {
+      "en": "warm",
+      "it": "caldo"
+    },
+    {
+      "en": "sunny",
+      "it": "soleggiato"
+    },
+    {
+      "en": "misses",
+      "it": "le manca"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "happy",
+      "it": "contento"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "doesn't",
+      "it": "non (lui, lei)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "got",
+      "it": "prese, ottenne, arrivò, diventò"
+    }
+  ]
+}

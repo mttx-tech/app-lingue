@@ -1,0 +1,618 @@
+{
+  "id": "en.reading.travel-route-66",
+  "level": "A2",
+  "topic": "travel",
+  "title": "A Road Trip on Route 66",
+  "titleIt": "Un viaggio in macchina sulla Route 66",
+  "sentences": [
+    {
+      "en": "Route 66 is one of the most famous roads in America.",
+      "it": "La Route 66 è una delle strade più famose d'America."
+    },
+    {
+      "en": "It goes from Chicago to Los Angeles, and it's almost four thousand kilometers long.",
+      "it": "Va da Chicago a Los Angeles ed è lunga quasi quattromila chilometri."
+    },
+    {
+      "en": "Two summers ago, my sister and I decided to drive the whole thing.",
+      "it": "Due estati fa io e mia sorella abbiamo deciso di percorrerla tutta in macchina."
+    },
+    {
+      "en": "We rented a red convertible in Chicago and started our trip on a Monday morning.",
+      "it": "Abbiamo noleggiato una decappottabile rossa a Chicago e abbiamo cominciato il viaggio un lunedì mattina.",
+      "p": true
+    },
+    {
+      "en": "Every day, we drove for five or six hours and stopped in small towns.",
+      "it": "Ogni giorno guidavamo per cinque o sei ore e ci fermavamo in piccoli paesi."
+    },
+    {
+      "en": "We slept in old motels with neon signs and ate in classic diners.",
+      "it": "Dormivamo in vecchi motel con le insegne al neon e mangiavamo in diner (tavole calde) classiche."
+    },
+    {
+      "en": "The landscape changed a lot during the trip.",
+      "it": "Il paesaggio è cambiato molto durante il viaggio.",
+      "p": true
+    },
+    {
+      "en": "In Illinois and Missouri, there were green fields and farms.",
+      "it": "In Illinois e nel Missouri c'erano campi verdi e fattorie."
+    },
+    {
+      "en": "In Arizona, we saw red rocks, deserts, and the Grand Canyon.",
+      "it": "In Arizona abbiamo visto rocce rosse, deserti e il Grand Canyon."
+    },
+    {
+      "en": "That was the most beautiful part of the trip.",
+      "it": "È stata la parte più bella del viaggio."
+    },
+    {
+      "en": "Not everything was perfect.",
+      "it": "Non è andato tutto alla perfezione.",
+      "p": true
+    },
+    {
+      "en": "In Texas, our car broke down in the middle of nowhere, and we waited three hours for help.",
+      "it": "In Texas la macchina si è guastata in mezzo al nulla e abbiamo aspettato tre ore che arrivasse aiuto."
+    },
+    {
+      "en": "But after two weeks, we finally saw the Pacific Ocean in Santa Monica.",
+      "it": "Ma dopo due settimane abbiamo finalmente visto l'oceano Pacifico a Santa Monica."
+    },
+    {
+      "en": "It was the best vacation of my life.",
+      "it": "È stata la vacanza più bella della mia vita."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Route 66",
+      "it": "Route 66 (strada storica americana)"
+    },
+    {
+      "en": "one of the most famous roads",
+      "it": "una delle strade più famose"
+    },
+    {
+      "en": "Los Angeles",
+      "it": "Los Angeles (città)"
+    },
+    {
+      "en": "four thousand kilometers long",
+      "it": "lunga quattromila chilometri"
+    },
+    {
+      "en": "two summers ago",
+      "it": "due estati fa"
+    },
+    {
+      "en": "my sister and I",
+      "it": "io e mia sorella"
+    },
+    {
+      "en": "drive the whole thing",
+      "it": "percorrerla tutta in macchina"
+    },
+    {
+      "en": "rented a red convertible",
+      "it": "abbiamo noleggiato una decappottabile rossa"
+    },
+    {
+      "en": "on a Monday morning",
+      "it": "un lunedì mattina"
+    },
+    {
+      "en": "for five or six hours",
+      "it": "per cinque o sei ore"
+    },
+    {
+      "en": "small towns",
+      "it": "piccoli paesi"
+    },
+    {
+      "en": "neon signs",
+      "it": "insegne al neon"
+    },
+    {
+      "en": "classic diners",
+      "it": "diner classici (tavole calde americane)"
+    },
+    {
+      "en": "changed a lot",
+      "it": "è cambiato molto"
+    },
+    {
+      "en": "during the trip",
+      "it": "durante il viaggio"
+    },
+    {
+      "en": "green fields and farms",
+      "it": "campi verdi e fattorie"
+    },
+    {
+      "en": "red rocks",
+      "it": "rocce rosse"
+    },
+    {
+      "en": "Grand Canyon",
+      "it": "Grand Canyon (canyon in Arizona)"
+    },
+    {
+      "en": "the most beautiful part",
+      "it": "la parte più bella"
+    },
+    {
+      "en": "not everything was perfect",
+      "it": "non è andato tutto alla perfezione"
+    },
+    {
+      "en": "broke down",
+      "it": "si è guastata"
+    },
+    {
+      "en": "in the middle of nowhere",
+      "it": "in mezzo al nulla"
+    },
+    {
+      "en": "waited three hours for help",
+      "it": "abbiamo aspettato tre ore che arrivasse aiuto"
+    },
+    {
+      "en": "after two weeks",
+      "it": "dopo due settimane"
+    },
+    {
+      "en": "the Pacific Ocean",
+      "it": "l'oceano Pacifico"
+    },
+    {
+      "en": "Santa Monica",
+      "it": "Santa Monica (città in California)"
+    },
+    {
+      "en": "the best vacation of my life",
+      "it": "la vacanza più bella della mia vita"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    },
+    {
+      "en": "Route",
+      "it": "strada, percorso"
+    },
+    {
+      "en": "66",
+      "it": "66"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "roads",
+      "it": "strade"
+    },
+    {
+      "en": "America",
+      "it": "America"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    },
+    {
+      "en": "Chicago",
+      "it": "Chicago (città)"
+    },
+    {
+      "en": "Los",
+      "it": "Los (in Los Angeles)"
+    },
+    {
+      "en": "Angeles",
+      "it": "Angeles (in Los Angeles)"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "kilometers",
+      "it": "chilometri"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "summers",
+      "it": "estati"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "decided",
+      "it": "decidemmo"
+    },
+    {
+      "en": "drive",
+      "it": "percorrere in macchina"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "rented",
+      "it": "noleggiammo"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "convertible",
+      "it": "decappottabile"
+    },
+    {
+      "en": "started",
+      "it": "cominciammo"
+    },
+    {
+      "en": "Monday",
+      "it": "lunedì"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "drove",
+      "it": "guidavamo"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "stopped",
+      "it": "ci fermavamo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "towns",
+      "it": "paesi"
+    },
+    {
+      "en": "slept",
+      "it": "dormivamo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "motels",
+      "it": "motel"
+    },
+    {
+      "en": "neon",
+      "it": "neon"
+    },
+    {
+      "en": "signs",
+      "it": "insegne"
+    },
+    {
+      "en": "ate",
+      "it": "mangiavamo"
+    },
+    {
+      "en": "classic",
+      "it": "classico"
+    },
+    {
+      "en": "diners",
+      "it": "tavole calde"
+    },
+    {
+      "en": "landscape",
+      "it": "paesaggio"
+    },
+    {
+      "en": "changed",
+      "it": "cambiò"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "Illinois",
+      "it": "Illinois (stato americano)"
+    },
+    {
+      "en": "Missouri",
+      "it": "Missouri (stato americano)"
+    },
+    {
+      "en": "green",
+      "it": "verde"
+    },
+    {
+      "en": "fields",
+      "it": "campi"
+    },
+    {
+      "en": "farms",
+      "it": "fattorie"
+    },
+    {
+      "en": "Arizona",
+      "it": "Arizona (stato americano)"
+    },
+    {
+      "en": "saw",
+      "it": "vedemmo"
+    },
+    {
+      "en": "rocks",
+      "it": "rocce"
+    },
+    {
+      "en": "deserts",
+      "it": "deserti"
+    },
+    {
+      "en": "Grand",
+      "it": "grande"
+    },
+    {
+      "en": "Canyon",
+      "it": "canyon"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "Texas",
+      "it": "Texas (stato americano)"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "broke",
+      "it": "si ruppe (broke down: si guastò)"
+    },
+    {
+      "en": "middle",
+      "it": "mezzo"
+    },
+    {
+      "en": "nowhere",
+      "it": "nessun luogo"
+    },
+    {
+      "en": "waited",
+      "it": "aspettammo"
+    },
+    {
+      "en": "help",
+      "it": "aiuto"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "finally",
+      "it": "finalmente"
+    },
+    {
+      "en": "Pacific",
+      "it": "Pacifico"
+    },
+    {
+      "en": "Ocean",
+      "it": "oceano"
+    },
+    {
+      "en": "Santa",
+      "it": "Santa (in Santa Monica)"
+    },
+    {
+      "en": "Monica",
+      "it": "Monica (in Santa Monica)"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "vacation",
+      "it": "vacanza"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    }
+  ]
+}

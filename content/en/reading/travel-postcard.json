@@ -1,0 +1,394 @@
+{
+  "id": "en.reading.travel-postcard",
+  "level": "A1",
+  "topic": "travel",
+  "title": "A Postcard from San Francisco",
+  "titleIt": "Una cartolina da San Francisco",
+  "sentences": [
+    {
+      "en": "Dear Grandma,",
+      "it": "Cara nonna,"
+    },
+    {
+      "en": "I'm on vacation in San Francisco with Mom and Dad.",
+      "it": "Sono in vacanza a San Francisco con mamma e papà."
+    },
+    {
+      "en": "Our hotel is small, but it's near the ocean.",
+      "it": "Il nostro albergo è piccolo, ma è vicino all'oceano."
+    },
+    {
+      "en": "The weather is cool and windy, so I wear my jacket every day.",
+      "it": "Il tempo è fresco e ventoso, quindi metto la giacca tutti i giorni.",
+      "p": true
+    },
+    {
+      "en": "The streets here are very steep!",
+      "it": "Qui le strade sono molto ripide!"
+    },
+    {
+      "en": "Today we took a cable car up a big hill.",
+      "it": "Oggi abbiamo preso una cable car per salire su una grande collina."
+    },
+    {
+      "en": "Tomorrow we're going to visit the Golden Gate Bridge.",
+      "it": "Domani andiamo a visitare il Golden Gate Bridge.",
+      "p": true
+    },
+    {
+      "en": "It's red and very long.",
+      "it": "È rosso e molto lungo."
+    },
+    {
+      "en": "The food is great, and I eat ice cream every afternoon.",
+      "it": "Il cibo è ottimo e mangio il gelato ogni pomeriggio."
+    },
+    {
+      "en": "See you next week!",
+      "it": "Ci vediamo la settimana prossima!",
+      "p": true
+    },
+    {
+      "en": "Love, Lily",
+      "it": "Con affetto, Lily"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "dear Grandma",
+      "it": "cara nonna"
+    },
+    {
+      "en": "on vacation",
+      "it": "in vacanza"
+    },
+    {
+      "en": "San Francisco",
+      "it": "San Francisco (città)"
+    },
+    {
+      "en": "near the ocean",
+      "it": "vicino all'oceano"
+    },
+    {
+      "en": "cool and windy",
+      "it": "fresco e ventoso"
+    },
+    {
+      "en": "wear my jacket",
+      "it": "metto la giacca"
+    },
+    {
+      "en": "every day",
+      "it": "tutti i giorni"
+    },
+    {
+      "en": "very steep",
+      "it": "molto ripide"
+    },
+    {
+      "en": "took a cable car",
+      "it": "abbiamo preso una cable car (tram trainato da un cavo)"
+    },
+    {
+      "en": "up a big hill",
+      "it": "su per una grande collina"
+    },
+    {
+      "en": "we're going to visit",
+      "it": "andiamo a visitare"
+    },
+    {
+      "en": "Golden Gate Bridge",
+      "it": "Golden Gate Bridge (ponte di San Francisco)"
+    },
+    {
+      "en": "very long",
+      "it": "molto lungo"
+    },
+    {
+      "en": "ice cream",
+      "it": "gelato"
+    },
+    {
+      "en": "every afternoon",
+      "it": "ogni pomeriggio"
+    },
+    {
+      "en": "see you next week",
+      "it": "ci vediamo la settimana prossima"
+    },
+    {
+      "en": "love, Lily",
+      "it": "con affetto, Lily"
+    },
+    {
+      "en": "dear",
+      "it": "caro"
+    },
+    {
+      "en": "Grandma",
+      "it": "nonna"
+    },
+    {
+      "en": "vacation",
+      "it": "vacanza"
+    },
+    {
+      "en": "San",
+      "it": "San (in San Francisco)"
+    },
+    {
+      "en": "Francisco",
+      "it": "Francisco (in San Francisco)"
+    },
+    {
+      "en": "Mom",
+      "it": "mamma"
+    },
+    {
+      "en": "Dad",
+      "it": "papà"
+    },
+    {
+      "en": "hotel",
+      "it": "albergo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "ocean",
+      "it": "oceano"
+    },
+    {
+      "en": "weather",
+      "it": "tempo (meteo)"
+    },
+    {
+      "en": "cool",
+      "it": "fresco"
+    },
+    {
+      "en": "windy",
+      "it": "ventoso"
+    },
+    {
+      "en": "wear",
+      "it": "indosso, metto"
+    },
+    {
+      "en": "jacket",
+      "it": "giacca"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "steep",
+      "it": "ripido"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "took",
+      "it": "prendemmo"
+    },
+    {
+      "en": "cable",
+      "it": "cavo"
+    },
+    {
+      "en": "car",
+      "it": "vettura, macchina"
+    },
+    {
+      "en": "hill",
+      "it": "collina"
+    },
+    {
+      "en": "tomorrow",
+      "it": "domani"
+    },
+    {
+      "en": "Golden",
+      "it": "dorato (Golden Gate: nome dello stretto)"
+    },
+    {
+      "en": "Gate",
+      "it": "porta, cancello"
+    },
+    {
+      "en": "Bridge",
+      "it": "ponte"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "ice",
+      "it": "ghiaccio"
+    },
+    {
+      "en": "cream",
+      "it": "crema"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "love",
+      "it": "affetto, amore"
+    },
+    {
+      "en": "Lily",
+      "it": "Lily (nome)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "eat",
+      "it": "mangiare"
+    },
+    {
+      "en": "visit",
+      "it": "visitare, andare a trovare"
+    }
+  ]
+}

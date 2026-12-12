@@ -1,0 +1,474 @@
+{
+  "id": "en.reading.city-where-is-the-station",
+  "level": "A1",
+  "topic": "city",
+  "title": "Excuse Me, Where Is the Station?",
+  "titleIt": "Mi scusi, dov'è la stazione?",
+  "speakers": {
+    "A": "Tourist",
+    "B": "Man"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Excuse me, can you help me?",
+      "it": "Mi scusi, può aiutarmi?",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure. What do you need?",
+      "it": "Certo. Di cosa ha bisogno?",
+      "speaker": "B"
+    },
+    {
+      "en": "Where is the train station, please?",
+      "it": "Dov'è la stazione dei treni, per favore?",
+      "speaker": "A"
+    },
+    {
+      "en": "It's not far. It's about ten minutes on foot.",
+      "it": "Non è lontana. Sono circa dieci minuti a piedi.",
+      "speaker": "B"
+    },
+    {
+      "en": "Great! How do I get there?",
+      "it": "Ottimo! Come ci arrivo?",
+      "speaker": "A"
+    },
+    {
+      "en": "Go straight down this street to the traffic lights.",
+      "it": "Vada dritto per questa strada fino al semaforo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Straight to the traffic lights. Okay.",
+      "it": "Dritto fino al semaforo. Va bene.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "At the traffic lights, turn left.",
+      "it": "Al semaforo giri a sinistra.",
+      "speaker": "B"
+    },
+    {
+      "en": "Then walk past the post office and the bank.",
+      "it": "Poi passi davanti all'ufficio postale e alla banca.",
+      "speaker": "B"
+    },
+    {
+      "en": "Past the post office and the bank.",
+      "it": "Davanti all'ufficio postale e alla banca.",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes. Then take the second street on the right.",
+      "it": "Sì. Poi prenda la seconda strada a destra.",
+      "speaker": "B"
+    },
+    {
+      "en": "The station is at the end of that street.",
+      "it": "La stazione è in fondo a quella strada.",
+      "speaker": "B"
+    },
+    {
+      "en": "Is it a big building?",
+      "it": "È un edificio grande?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Yes, it's a big old building with a clock. You can't miss it.",
+      "it": "Sì, è un grande edificio antico con un orologio. Non può sbagliare.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you very much!",
+      "it": "Grazie mille!",
+      "speaker": "A"
+    },
+    {
+      "en": "You're welcome. Have a nice day!",
+      "it": "Prego. Buona giornata!",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "excuse me",
+      "it": "mi scusi"
+    },
+    {
+      "en": "can you help me",
+      "it": "può aiutarmi"
+    },
+    {
+      "en": "what do you need",
+      "it": "di cosa ha bisogno"
+    },
+    {
+      "en": "train station",
+      "it": "stazione dei treni"
+    },
+    {
+      "en": "it's not far",
+      "it": "non è lontana"
+    },
+    {
+      "en": "about ten minutes on foot",
+      "it": "circa dieci minuti a piedi"
+    },
+    {
+      "en": "how do I get there",
+      "it": "come ci arrivo"
+    },
+    {
+      "en": "go straight down this street",
+      "it": "vada dritto per questa strada"
+    },
+    {
+      "en": "traffic lights",
+      "it": "semaforo"
+    },
+    {
+      "en": "turn left",
+      "it": "giri a sinistra"
+    },
+    {
+      "en": "walk past",
+      "it": "passi davanti a"
+    },
+    {
+      "en": "post office",
+      "it": "ufficio postale"
+    },
+    {
+      "en": "take the second street on the right",
+      "it": "prenda la seconda strada a destra"
+    },
+    {
+      "en": "on the right",
+      "it": "a destra"
+    },
+    {
+      "en": "at the end of that street",
+      "it": "in fondo a quella strada"
+    },
+    {
+      "en": "a big building",
+      "it": "un edificio grande"
+    },
+    {
+      "en": "a big old building with a clock",
+      "it": "un grande edificio antico con un orologio"
+    },
+    {
+      "en": "you can't miss it",
+      "it": "non può sbagliare"
+    },
+    {
+      "en": "thank you very much",
+      "it": "grazie mille"
+    },
+    {
+      "en": "you're welcome",
+      "it": "prego"
+    },
+    {
+      "en": "have a nice day",
+      "it": "buona giornata"
+    },
+    {
+      "en": "Tourist",
+      "it": "turista"
+    },
+    {
+      "en": "Man",
+      "it": "uomo, signore"
+    },
+    {
+      "en": "excuse",
+      "it": "scusare"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "train",
+      "it": "treno"
+    },
+    {
+      "en": "station",
+      "it": "stazione"
+    },
+    {
+      "en": "far",
+      "it": "lontano"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "foot",
+      "it": "piede (on foot: a piedi)"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "get",
+      "it": "arrivare"
+    },
+    {
+      "en": "straight",
+      "it": "dritto"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "traffic",
+      "it": "traffico"
+    },
+    {
+      "en": "lights",
+      "it": "luci (traffic lights: semaforo)"
+    },
+    {
+      "en": "turn",
+      "it": "girare"
+    },
+    {
+      "en": "left",
+      "it": "sinistra"
+    },
+    {
+      "en": "walk",
+      "it": "camminare, passare"
+    },
+    {
+      "en": "past",
+      "it": "davanti a, oltre"
+    },
+    {
+      "en": "post",
+      "it": "posta"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "bank",
+      "it": "banca"
+    },
+    {
+      "en": "take",
+      "it": "prendere"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "right",
+      "it": "destra"
+    },
+    {
+      "en": "end",
+      "it": "fondo, fine"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "building",
+      "it": "edificio"
+    },
+    {
+      "en": "old",
+      "it": "antico, vecchio"
+    },
+    {
+      "en": "clock",
+      "it": "orologio"
+    },
+    {
+      "en": "miss",
+      "it": "non vedere, perdere"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto (you're welcome: prego)"
+    },
+    {
+      "en": "nice",
+      "it": "bello"
+    },
+    {
+      "en": "day",
+      "it": "giornata"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    }
+  ]
+}

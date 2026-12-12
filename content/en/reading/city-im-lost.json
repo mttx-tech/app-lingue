@@ -1,0 +1,788 @@
+{
+  "id": "en.reading.city-im-lost",
+  "level": "A2",
+  "topic": "city",
+  "title": "I'm Lost!",
+  "titleIt": "Mi sono persa!",
+  "speakers": {
+    "A": "Chloe",
+    "B": "Ethan"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hello?",
+      "it": "Pronto?",
+      "speaker": "B"
+    },
+    {
+      "en": "Ethan, it's Chloe. I'm trying to find your new apartment, but I think I'm lost.",
+      "it": "Ethan, sono Chloe. Sto cercando il tuo nuovo appartamento, ma credo di essermi persa.",
+      "speaker": "A"
+    },
+    {
+      "en": "Oh no! Where are you right now?",
+      "it": "Oh no! Dove sei in questo momento?",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm not sure. I got off the bus at Park Street, like you said.",
+      "it": "Non sono sicura. Sono scesa dall'autobus a Park Street, come avevi detto tu.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay, good. And then?",
+      "it": "Va bene, bene. E poi?",
+      "speaker": "B"
+    },
+    {
+      "en": "Then I walked for about ten minutes, but I don't see any coffee shop.",
+      "it": "Poi ho camminato per circa dieci minuti, ma non vedo nessun bar.",
+      "speaker": "A"
+    },
+    {
+      "en": "Did you turn left or right when you got off the bus?",
+      "it": "Hai girato a sinistra o a destra quando sei scesa dall'autobus?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Right, I think.",
+      "it": "A destra, credo.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's the problem. You needed to turn left.",
+      "it": "Ecco il problema. Dovevi girare a sinistra.",
+      "speaker": "B"
+    },
+    {
+      "en": "Oops. Sorry!",
+      "it": "Ops. Scusa!",
+      "speaker": "A"
+    },
+    {
+      "en": "No problem. What can you see around you?",
+      "it": "Nessun problema. Cosa vedi intorno a te?",
+      "speaker": "B"
+    },
+    {
+      "en": "There's a big gas station on the corner, and across the street there's a church.",
+      "it": "C'è un grande distributore di benzina all'angolo e dall'altra parte della strada c'è una chiesa.",
+      "speaker": "A"
+    },
+    {
+      "en": "Is it a red brick church with a tall tower?",
+      "it": "È una chiesa di mattoni rossi con un campanile alto?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Yes, that's it!",
+      "it": "Sì, è quella!",
+      "speaker": "A"
+    },
+    {
+      "en": "Great, I know where you are. You're not far.",
+      "it": "Perfetto, so dove sei. Non sei lontana.",
+      "speaker": "B"
+    },
+    {
+      "en": "Walk back toward the bus stop, but don't stop there.",
+      "it": "Torna indietro verso la fermata dell'autobus, ma non fermarti lì.",
+      "speaker": "B"
+    },
+    {
+      "en": "Keep walking straight for two more blocks.",
+      "it": "Continua dritto per altri due isolati.",
+      "speaker": "B"
+    },
+    {
+      "en": "Two blocks past the bus stop. Okay.",
+      "it": "Due isolati dopo la fermata. Va bene.",
+      "speaker": "A"
+    },
+    {
+      "en": "Then you'll see a coffee shop called Bean There on the corner.",
+      "it": "Poi vedrai un bar che si chiama Bean There all'angolo.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "My building is the one next to it, number 42.",
+      "it": "Il mio palazzo è quello accanto, il numero 42.",
+      "speaker": "B"
+    },
+    {
+      "en": "Which floor are you on?",
+      "it": "A che piano sei?",
+      "speaker": "A"
+    },
+    {
+      "en": "The third floor. Ring the bell that says \"Miller and Lopez.\"",
+      "it": "Al secondo piano. Suona il campanello con scritto «Miller e Lopez».",
+      "speaker": "B"
+    },
+    {
+      "en": "Got it. See you in ten minutes!",
+      "it": "Capito. Ci vediamo tra dieci minuti!",
+      "speaker": "A"
+    },
+    {
+      "en": "Call me again if you get lost!",
+      "it": "Richiamami se ti perdi!",
+      "speaker": "B"
+    },
+    {
+      "en": "Very funny!",
+      "it": "Spiritoso!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I'm lost",
+      "it": "mi sono persa"
+    },
+    {
+      "en": "it's Chloe",
+      "it": "sono Chloe"
+    },
+    {
+      "en": "I'm trying to find",
+      "it": "sto cercando"
+    },
+    {
+      "en": "your new apartment",
+      "it": "il tuo nuovo appartamento"
+    },
+    {
+      "en": "I think I'm lost",
+      "it": "credo di essermi persa"
+    },
+    {
+      "en": "oh no",
+      "it": "oh no"
+    },
+    {
+      "en": "where are you right now",
+      "it": "dove sei in questo momento"
+    },
+    {
+      "en": "I'm not sure",
+      "it": "non sono sicura"
+    },
+    {
+      "en": "I got off the bus",
+      "it": "sono scesa dall'autobus"
+    },
+    {
+      "en": "Park Street",
+      "it": "Park Street (nome di strada)"
+    },
+    {
+      "en": "like you said",
+      "it": "come avevi detto tu"
+    },
+    {
+      "en": "about ten minutes",
+      "it": "circa dieci minuti"
+    },
+    {
+      "en": "coffee shop",
+      "it": "bar, caffè"
+    },
+    {
+      "en": "did you turn left or right",
+      "it": "hai girato a sinistra o a destra"
+    },
+    {
+      "en": "that's the problem",
+      "it": "ecco il problema"
+    },
+    {
+      "en": "you needed to turn left",
+      "it": "dovevi girare a sinistra"
+    },
+    {
+      "en": "no problem",
+      "it": "nessun problema"
+    },
+    {
+      "en": "what can you see around you",
+      "it": "cosa vedi intorno a te"
+    },
+    {
+      "en": "gas station",
+      "it": "distributore di benzina"
+    },
+    {
+      "en": "on the corner",
+      "it": "all'angolo"
+    },
+    {
+      "en": "across the street",
+      "it": "dall'altra parte della strada"
+    },
+    {
+      "en": "a red brick church",
+      "it": "una chiesa di mattoni rossi"
+    },
+    {
+      "en": "a tall tower",
+      "it": "un campanile alto"
+    },
+    {
+      "en": "that's it",
+      "it": "è quella"
+    },
+    {
+      "en": "I know where you are",
+      "it": "so dove sei"
+    },
+    {
+      "en": "walk back toward the bus stop",
+      "it": "torna indietro verso la fermata dell'autobus"
+    },
+    {
+      "en": "bus stop",
+      "it": "fermata dell'autobus"
+    },
+    {
+      "en": "keep walking straight",
+      "it": "continua dritto"
+    },
+    {
+      "en": "for two more blocks",
+      "it": "per altri due isolati"
+    },
+    {
+      "en": "two blocks past",
+      "it": "due isolati dopo"
+    },
+    {
+      "en": "called Bean There",
+      "it": "che si chiama Bean There (gioco di parole su been there)"
+    },
+    {
+      "en": "the one next to it",
+      "it": "quello accanto"
+    },
+    {
+      "en": "number 42",
+      "it": "il numero 42"
+    },
+    {
+      "en": "which floor are you on",
+      "it": "a che piano sei"
+    },
+    {
+      "en": "the third floor",
+      "it": "il secondo piano (negli Stati Uniti si conta da terra)"
+    },
+    {
+      "en": "ring the bell",
+      "it": "suona il campanello"
+    },
+    {
+      "en": "that says",
+      "it": "con scritto"
+    },
+    {
+      "en": "got it",
+      "it": "capito"
+    },
+    {
+      "en": "see you in ten minutes",
+      "it": "ci vediamo tra dieci minuti"
+    },
+    {
+      "en": "call me again",
+      "it": "richiamami"
+    },
+    {
+      "en": "if you get lost",
+      "it": "se ti perdi"
+    },
+    {
+      "en": "very funny",
+      "it": "spiritoso"
+    },
+    {
+      "en": "hello",
+      "it": "pronto"
+    },
+    {
+      "en": "Chloe",
+      "it": "Chloe (nome)"
+    },
+    {
+      "en": "Ethan",
+      "it": "Ethan (nome)"
+    },
+    {
+      "en": "trying",
+      "it": "cercando"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "think",
+      "it": "credo"
+    },
+    {
+      "en": "lost",
+      "it": "perso"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "right",
+      "it": "destra, proprio"
+    },
+    {
+      "en": "sure",
+      "it": "sicuro"
+    },
+    {
+      "en": "got",
+      "it": "scesi (got off)"
+    },
+    {
+      "en": "bus",
+      "it": "autobus"
+    },
+    {
+      "en": "Park",
+      "it": "parco"
+    },
+    {
+      "en": "Street",
+      "it": "strada"
+    },
+    {
+      "en": "said",
+      "it": "dicesti"
+    },
+    {
+      "en": "walked",
+      "it": "camminai"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "shop",
+      "it": "negozio, locale"
+    },
+    {
+      "en": "turn",
+      "it": "girare"
+    },
+    {
+      "en": "left",
+      "it": "sinistra"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "needed",
+      "it": "dovevi"
+    },
+    {
+      "en": "oops",
+      "it": "ops"
+    },
+    {
+      "en": "sorry",
+      "it": "scusa"
+    },
+    {
+      "en": "around",
+      "it": "intorno"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "gas",
+      "it": "benzina"
+    },
+    {
+      "en": "station",
+      "it": "stazione"
+    },
+    {
+      "en": "corner",
+      "it": "angolo"
+    },
+    {
+      "en": "across",
+      "it": "dall'altra parte di"
+    },
+    {
+      "en": "church",
+      "it": "chiesa"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "brick",
+      "it": "mattoni"
+    },
+    {
+      "en": "tall",
+      "it": "alto"
+    },
+    {
+      "en": "tower",
+      "it": "torre, campanile"
+    },
+    {
+      "en": "great",
+      "it": "perfetto"
+    },
+    {
+      "en": "far",
+      "it": "lontano"
+    },
+    {
+      "en": "walk",
+      "it": "camminare"
+    },
+    {
+      "en": "back",
+      "it": "indietro"
+    },
+    {
+      "en": "toward",
+      "it": "verso"
+    },
+    {
+      "en": "stop",
+      "it": "fermata, fermarsi"
+    },
+    {
+      "en": "keep",
+      "it": "continuare"
+    },
+    {
+      "en": "walking",
+      "it": "camminare"
+    },
+    {
+      "en": "straight",
+      "it": "dritto"
+    },
+    {
+      "en": "blocks",
+      "it": "isolati"
+    },
+    {
+      "en": "past",
+      "it": "dopo, oltre"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "Bean",
+      "it": "chicco (di caffè)"
+    },
+    {
+      "en": "building",
+      "it": "palazzo"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "42",
+      "it": "42"
+    },
+    {
+      "en": "floor",
+      "it": "piano"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "ring",
+      "it": "suonare"
+    },
+    {
+      "en": "bell",
+      "it": "campanello"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "Miller",
+      "it": "Miller (cognome)"
+    },
+    {
+      "en": "Lopez",
+      "it": "Lopez (cognome)"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "funny",
+      "it": "divertente, spiritoso"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "you'll",
+      "it": "tu + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    }
+  ]
+}

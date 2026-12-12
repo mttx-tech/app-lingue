@@ -1,0 +1,750 @@
+{
+  "id": "en.reading.travel-planning-vacation",
+  "level": "A2",
+  "topic": "travel",
+  "title": "Planning a Vacation",
+  "titleIt": "Organizzare una vacanza",
+  "speakers": {
+    "A": "Kate",
+    "B": "Ben"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Ben, we need to decide where we're going this summer.",
+      "it": "Ben, dobbiamo decidere dove andiamo quest'estate.",
+      "speaker": "A"
+    },
+    {
+      "en": "I know. I was thinking about Hawaii.",
+      "it": "Lo so. Pensavo alle Hawaii.",
+      "speaker": "B"
+    },
+    {
+      "en": "Hawaii? That's really expensive.",
+      "it": "Le Hawaii? È carissimo.",
+      "speaker": "A"
+    },
+    {
+      "en": "The flights alone cost almost a thousand dollars each.",
+      "it": "Solo i voli costano quasi mille dollari a testa.",
+      "speaker": "A"
+    },
+    {
+      "en": "You're right. What about Mexico? It's closer and cheaper.",
+      "it": "Hai ragione. E il Messico? È più vicino e costa meno.",
+      "speaker": "B"
+    },
+    {
+      "en": "Mexico sounds good. Where in Mexico?",
+      "it": "Il Messico mi piace. Dove, in Messico?",
+      "speaker": "A"
+    },
+    {
+      "en": "My friend Diego went to Tulum last year. He loved it.",
+      "it": "Il mio amico Diego è andato a Tulum l'anno scorso. Gli è piaciuto tantissimo.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "There are beautiful beaches and old Mayan ruins.",
+      "it": "Ci sono spiagge bellissime e antiche rovine maya.",
+      "speaker": "B"
+    },
+    {
+      "en": "That sounds perfect. I want to relax on the beach.",
+      "it": "Sembra perfetto. Voglio rilassarmi in spiaggia.",
+      "speaker": "A"
+    },
+    {
+      "en": "And I want to visit the ruins and go snorkeling.",
+      "it": "E io voglio visitare le rovine e fare snorkeling.",
+      "speaker": "B"
+    },
+    {
+      "en": "We can do both. How long should we stay?",
+      "it": "Possiamo fare tutte e due le cose. Quanto dovremmo restare?",
+      "speaker": "A"
+    },
+    {
+      "en": "How about ten days?",
+      "it": "Che ne dici di dieci giorni?",
+      "speaker": "B"
+    },
+    {
+      "en": "I can only take one week off work.",
+      "it": "Posso prendere solo una settimana di ferie.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Okay, one week then.",
+      "it": "Va bene, allora una settimana.",
+      "speaker": "B"
+    },
+    {
+      "en": "Should we stay in a hotel or rent an apartment?",
+      "it": "Stiamo in albergo o affittiamo un appartamento?",
+      "speaker": "B"
+    },
+    {
+      "en": "An apartment is better. We can cook breakfast and save some money.",
+      "it": "Meglio un appartamento. Possiamo farci la colazione e risparmiare un po'.",
+      "speaker": "A"
+    },
+    {
+      "en": "Good idea. I'll look online tonight.",
+      "it": "Buona idea. Stasera guardo online.",
+      "speaker": "B"
+    },
+    {
+      "en": "And I'll check the flights. When do you want to go?",
+      "it": "E io controllo i voli. Quando vuoi partire?",
+      "speaker": "A"
+    },
+    {
+      "en": "The end of July?",
+      "it": "Alla fine di luglio?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "That's hurricane season, isn't it?",
+      "it": "È la stagione degli uragani, no?",
+      "speaker": "A"
+    },
+    {
+      "en": "Hmm, you're right. What about the beginning of June?",
+      "it": "Mmm, hai ragione. E all'inizio di giugno?",
+      "speaker": "B"
+    },
+    {
+      "en": "Perfect. Let's book everything this weekend.",
+      "it": "Perfetto. Prenotiamo tutto questo fine settimana.",
+      "speaker": "A"
+    },
+    {
+      "en": "I can't wait!",
+      "it": "Non vedo l'ora!",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "we need to decide",
+      "it": "dobbiamo decidere"
+    },
+    {
+      "en": "where we're going",
+      "it": "dove andiamo"
+    },
+    {
+      "en": "this summer",
+      "it": "quest'estate"
+    },
+    {
+      "en": "I was thinking about",
+      "it": "pensavo a"
+    },
+    {
+      "en": "really expensive",
+      "it": "carissimo"
+    },
+    {
+      "en": "the flights alone",
+      "it": "solo i voli"
+    },
+    {
+      "en": "a thousand dollars each",
+      "it": "mille dollari a testa"
+    },
+    {
+      "en": "you're right",
+      "it": "hai ragione"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "closer and cheaper",
+      "it": "più vicino e costa meno"
+    },
+    {
+      "en": "sounds good",
+      "it": "mi piace"
+    },
+    {
+      "en": "last year",
+      "it": "l'anno scorso"
+    },
+    {
+      "en": "he loved it",
+      "it": "gli è piaciuto tantissimo"
+    },
+    {
+      "en": "beautiful beaches",
+      "it": "spiagge bellissime"
+    },
+    {
+      "en": "old Mayan ruins",
+      "it": "antiche rovine maya"
+    },
+    {
+      "en": "that sounds perfect",
+      "it": "sembra perfetto"
+    },
+    {
+      "en": "relax on the beach",
+      "it": "rilassarmi in spiaggia"
+    },
+    {
+      "en": "go snorkeling",
+      "it": "fare snorkeling (nuotare con maschera e boccaglio)"
+    },
+    {
+      "en": "we can do both",
+      "it": "possiamo fare tutte e due le cose"
+    },
+    {
+      "en": "how long should we stay",
+      "it": "quanto dovremmo restare"
+    },
+    {
+      "en": "how about",
+      "it": "che ne dici di"
+    },
+    {
+      "en": "take one week off work",
+      "it": "prendere una settimana di ferie"
+    },
+    {
+      "en": "one week then",
+      "it": "allora una settimana"
+    },
+    {
+      "en": "rent an apartment",
+      "it": "affittiamo un appartamento"
+    },
+    {
+      "en": "cook breakfast",
+      "it": "farci la colazione"
+    },
+    {
+      "en": "save some money",
+      "it": "risparmiare un po'"
+    },
+    {
+      "en": "good idea",
+      "it": "buona idea"
+    },
+    {
+      "en": "look online",
+      "it": "guardare online"
+    },
+    {
+      "en": "check the flights",
+      "it": "controllare i voli"
+    },
+    {
+      "en": "the end of July",
+      "it": "la fine di luglio"
+    },
+    {
+      "en": "hurricane season",
+      "it": "la stagione degli uragani"
+    },
+    {
+      "en": "isn't it",
+      "it": "no?, vero?"
+    },
+    {
+      "en": "the beginning of June",
+      "it": "l'inizio di giugno"
+    },
+    {
+      "en": "let's book everything",
+      "it": "prenotiamo tutto"
+    },
+    {
+      "en": "this weekend",
+      "it": "questo fine settimana"
+    },
+    {
+      "en": "I can't wait",
+      "it": "non vedo l'ora"
+    },
+    {
+      "en": "Kate",
+      "it": "Kate (nome)"
+    },
+    {
+      "en": "Ben",
+      "it": "Ben (nome)"
+    },
+    {
+      "en": "need",
+      "it": "dobbiamo"
+    },
+    {
+      "en": "decide",
+      "it": "decidere"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "thinking",
+      "it": "pensando"
+    },
+    {
+      "en": "Hawaii",
+      "it": "Hawaii"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "flights",
+      "it": "voli"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    },
+    {
+      "en": "cost",
+      "it": "costano"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno"
+    },
+    {
+      "en": "right",
+      "it": "ragione"
+    },
+    {
+      "en": "Mexico",
+      "it": "Messico"
+    },
+    {
+      "en": "closer",
+      "it": "più vicino"
+    },
+    {
+      "en": "cheaper",
+      "it": "più economico"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "friend",
+      "it": "amico"
+    },
+    {
+      "en": "Diego",
+      "it": "Diego (nome)"
+    },
+    {
+      "en": "went",
+      "it": "andò"
+    },
+    {
+      "en": "Tulum",
+      "it": "Tulum (località in Messico)"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "loved",
+      "it": "gli è piaciuto"
+    },
+    {
+      "en": "beautiful",
+      "it": "bellissimo"
+    },
+    {
+      "en": "beaches",
+      "it": "spiagge"
+    },
+    {
+      "en": "old",
+      "it": "antico"
+    },
+    {
+      "en": "Mayan",
+      "it": "maya"
+    },
+    {
+      "en": "ruins",
+      "it": "rovine"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "want",
+      "it": "voglio"
+    },
+    {
+      "en": "relax",
+      "it": "rilassarsi"
+    },
+    {
+      "en": "beach",
+      "it": "spiaggia"
+    },
+    {
+      "en": "visit",
+      "it": "visitare"
+    },
+    {
+      "en": "snorkeling",
+      "it": "snorkeling"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "long",
+      "it": "a lungo (how long: quanto tempo)"
+    },
+    {
+      "en": "stay",
+      "it": "restare, alloggiare"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "take",
+      "it": "prendere"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "hotel",
+      "it": "albergo"
+    },
+    {
+      "en": "rent",
+      "it": "affittare"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "better",
+      "it": "meglio"
+    },
+    {
+      "en": "cook",
+      "it": "preparare"
+    },
+    {
+      "en": "breakfast",
+      "it": "colazione"
+    },
+    {
+      "en": "save",
+      "it": "risparmiare"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "look",
+      "it": "guardare"
+    },
+    {
+      "en": "online",
+      "it": "online"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "July",
+      "it": "luglio"
+    },
+    {
+      "en": "hurricane",
+      "it": "uragano"
+    },
+    {
+      "en": "season",
+      "it": "stagione"
+    },
+    {
+      "en": "hmm",
+      "it": "mmm"
+    },
+    {
+      "en": "beginning",
+      "it": "inizio"
+    },
+    {
+      "en": "June",
+      "it": "giugno"
+    },
+    {
+      "en": "book",
+      "it": "prenotare"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "weekend",
+      "it": "fine settimana"
+    },
+    {
+      "en": "wait",
+      "it": "aspettare"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    }
+  ]
+}

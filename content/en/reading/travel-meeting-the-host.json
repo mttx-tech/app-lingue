@@ -1,0 +1,938 @@
+{
+  "id": "en.reading.travel-meeting-the-host",
+  "level": "B1",
+  "topic": "travel",
+  "title": "Meeting the Host",
+  "titleIt": "Incontrare chi ti ospita",
+  "speakers": {
+    "A": "Sophie",
+    "B": "Jim"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hi, you must be Sophie! Welcome to New Orleans. I'm Jim.",
+      "it": "Ciao, tu devi essere Sophie! Benvenuta a New Orleans. Sono Jim.",
+      "speaker": "B"
+    },
+    {
+      "en": "Hi, Jim. Thanks for waiting. My flight was a little late.",
+      "it": "Ciao, Jim. Grazie di avermi aspettato. Il mio volo era un po' in ritardo.",
+      "speaker": "A"
+    },
+    {
+      "en": "No worries. Did you find the house easily?",
+      "it": "Non preoccuparti. Hai trovato la casa facilmente?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, the taxi driver knew exactly where it was. What a beautiful house!",
+      "it": "Sì, il tassista sapeva esattamente dov'era. Che bella casa!",
+      "speaker": "A"
+    },
+    {
+      "en": "Thanks. It was built in 1890. Come in, I'll show you around.",
+      "it": "Grazie. È stata costruita nel 1890. Entra, ti faccio fare un giro.",
+      "speaker": "B"
+    },
+    {
+      "en": "This is your room. The bathroom is just across the hall.",
+      "it": "Questa è la tua camera. Il bagno è proprio dall'altra parte del corridoio.",
+      "speaker": "B"
+    },
+    {
+      "en": "It's lovely. Is it okay if I use the kitchen?",
+      "it": "È deliziosa. Posso usare la cucina?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Of course. Help yourself to coffee and tea.",
+      "it": "Certo. Serviti pure di caffè e tè.",
+      "speaker": "B"
+    },
+    {
+      "en": "There's also some milk and bread in the fridge.",
+      "it": "In frigo ci sono anche latte e pane.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's very kind. What's the Wi-Fi password?",
+      "it": "Molto gentile. Qual è la password del Wi-Fi?",
+      "speaker": "A"
+    },
+    {
+      "en": "It's on the card next to your bed.",
+      "it": "È sul biglietto accanto al letto.",
+      "speaker": "B"
+    },
+    {
+      "en": "Here are your keys. The big one is for the front door, and the small one is for the gate.",
+      "it": "Ecco le chiavi. Quella grande è per la porta d'ingresso e quella piccola per il cancello.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thanks. Are there any house rules I should know about?",
+      "it": "Grazie. Ci sono regole della casa che dovrei conoscere?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Just one: please be quiet after eleven. My kids go to bed early.",
+      "it": "Solo una: per favore, fai silenzio dopo le undici. I miei figli vanno a letto presto.",
+      "speaker": "B"
+    },
+    {
+      "en": "No problem. Do you have any tips for my first day here?",
+      "it": "Nessun problema. Hai qualche consiglio per il mio primo giorno qui?",
+      "speaker": "A"
+    },
+    {
+      "en": "Definitely start with breakfast at Café du Monde. Try the beignets.",
+      "it": "Sicuramente comincia con la colazione al Café du Monde. Prova i beignet.",
+      "speaker": "B"
+    },
+    {
+      "en": "What are beignets?",
+      "it": "Cosa sono i beignet?",
+      "speaker": "A"
+    },
+    {
+      "en": "They're like small donuts covered in sugar. They're amazing.",
+      "it": "Sono come piccole ciambelle ricoperte di zucchero. Sono fantastici.",
+      "speaker": "B"
+    },
+    {
+      "en": "In the evening, go to Frenchmen Street. There's live jazz in almost every bar.",
+      "it": "La sera vai su Frenchmen Street. C'è jazz dal vivo in quasi tutti i locali.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "That sounds perfect. How do I get there from here?",
+      "it": "Sembra perfetto. Come ci arrivo da qui?",
+      "speaker": "A"
+    },
+    {
+      "en": "Take the streetcar on Canal Street. It stops right at the corner.",
+      "it": "Prendi il tram su Canal Street. Si ferma proprio all'angolo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Great. Thanks so much for everything, Jim.",
+      "it": "Ottimo. Grazie mille di tutto, Jim.",
+      "speaker": "A"
+    },
+    {
+      "en": "My pleasure. If you need anything, just send me a message.",
+      "it": "Figurati. Se ti serve qualcosa, mandami un messaggio.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "you must be Sophie",
+      "it": "tu devi essere Sophie"
+    },
+    {
+      "en": "welcome to New Orleans",
+      "it": "benvenuta a New Orleans"
+    },
+    {
+      "en": "New Orleans",
+      "it": "New Orleans (città della Louisiana)"
+    },
+    {
+      "en": "thanks for waiting",
+      "it": "grazie di avermi aspettato"
+    },
+    {
+      "en": "a little late",
+      "it": "un po' in ritardo"
+    },
+    {
+      "en": "no worries",
+      "it": "non preoccuparti"
+    },
+    {
+      "en": "did you find the house easily",
+      "it": "hai trovato la casa facilmente"
+    },
+    {
+      "en": "taxi driver",
+      "it": "tassista"
+    },
+    {
+      "en": "knew exactly where it was",
+      "it": "sapeva esattamente dov'era"
+    },
+    {
+      "en": "what a beautiful house",
+      "it": "che bella casa"
+    },
+    {
+      "en": "it was built in 1890",
+      "it": "è stata costruita nel 1890"
+    },
+    {
+      "en": "come in",
+      "it": "entra"
+    },
+    {
+      "en": "I'll show you around",
+      "it": "ti faccio fare un giro"
+    },
+    {
+      "en": "just across the hall",
+      "it": "proprio dall'altra parte del corridoio"
+    },
+    {
+      "en": "is it okay if I use",
+      "it": "posso usare"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "help yourself to",
+      "it": "serviti pure di"
+    },
+    {
+      "en": "that's very kind",
+      "it": "molto gentile"
+    },
+    {
+      "en": "next to your bed",
+      "it": "accanto al letto"
+    },
+    {
+      "en": "here are your keys",
+      "it": "ecco le chiavi"
+    },
+    {
+      "en": "the big one",
+      "it": "quella grande"
+    },
+    {
+      "en": "front door",
+      "it": "porta d'ingresso"
+    },
+    {
+      "en": "the small one",
+      "it": "quella piccola"
+    },
+    {
+      "en": "house rules",
+      "it": "regole della casa"
+    },
+    {
+      "en": "I should know about",
+      "it": "che dovrei conoscere"
+    },
+    {
+      "en": "be quiet after eleven",
+      "it": "fai silenzio dopo le undici"
+    },
+    {
+      "en": "go to bed early",
+      "it": "vanno a letto presto"
+    },
+    {
+      "en": "no problem",
+      "it": "nessun problema"
+    },
+    {
+      "en": "any tips for",
+      "it": "qualche consiglio per"
+    },
+    {
+      "en": "my first day here",
+      "it": "il mio primo giorno qui"
+    },
+    {
+      "en": "start with breakfast",
+      "it": "comincia con la colazione"
+    },
+    {
+      "en": "Café du Monde",
+      "it": "Café du Monde (caffè famoso di New Orleans)"
+    },
+    {
+      "en": "small donuts covered in sugar",
+      "it": "piccole ciambelle ricoperte di zucchero"
+    },
+    {
+      "en": "in the evening",
+      "it": "la sera"
+    },
+    {
+      "en": "Frenchmen Street",
+      "it": "Frenchmen Street (strada della musica a New Orleans)"
+    },
+    {
+      "en": "live jazz",
+      "it": "jazz dal vivo"
+    },
+    {
+      "en": "in almost every bar",
+      "it": "in quasi tutti i locali"
+    },
+    {
+      "en": "that sounds perfect",
+      "it": "sembra perfetto"
+    },
+    {
+      "en": "how do I get there from here",
+      "it": "come ci arrivo da qui"
+    },
+    {
+      "en": "take the streetcar",
+      "it": "prendi il tram"
+    },
+    {
+      "en": "Canal Street",
+      "it": "Canal Street (via principale di New Orleans)"
+    },
+    {
+      "en": "right at the corner",
+      "it": "proprio all'angolo"
+    },
+    {
+      "en": "thanks so much for everything",
+      "it": "grazie mille di tutto"
+    },
+    {
+      "en": "my pleasure",
+      "it": "figurati"
+    },
+    {
+      "en": "if you need anything",
+      "it": "se ti serve qualcosa"
+    },
+    {
+      "en": "send me a message",
+      "it": "mandami un messaggio"
+    },
+    {
+      "en": "Sophie",
+      "it": "Sophie (nome)"
+    },
+    {
+      "en": "Jim",
+      "it": "Jim (nome)"
+    },
+    {
+      "en": "must",
+      "it": "devi (deduzione)"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto"
+    },
+    {
+      "en": "New",
+      "it": "New (in New Orleans)"
+    },
+    {
+      "en": "Orleans",
+      "it": "Orleans (in New Orleans)"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "waiting",
+      "it": "aspettare"
+    },
+    {
+      "en": "flight",
+      "it": "volo"
+    },
+    {
+      "en": "little",
+      "it": "poco"
+    },
+    {
+      "en": "late",
+      "it": "in ritardo"
+    },
+    {
+      "en": "worries",
+      "it": "preoccupazioni"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "easily",
+      "it": "facilmente"
+    },
+    {
+      "en": "taxi",
+      "it": "taxi"
+    },
+    {
+      "en": "driver",
+      "it": "autista"
+    },
+    {
+      "en": "knew",
+      "it": "sapeva"
+    },
+    {
+      "en": "exactly",
+      "it": "esattamente"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "built",
+      "it": "costruito"
+    },
+    {
+      "en": "1890",
+      "it": "1890"
+    },
+    {
+      "en": "come",
+      "it": "entra"
+    },
+    {
+      "en": "show",
+      "it": "mostrare"
+    },
+    {
+      "en": "around",
+      "it": "in giro"
+    },
+    {
+      "en": "room",
+      "it": "camera"
+    },
+    {
+      "en": "bathroom",
+      "it": "bagno"
+    },
+    {
+      "en": "across",
+      "it": "dall'altra parte di"
+    },
+    {
+      "en": "hall",
+      "it": "corridoio"
+    },
+    {
+      "en": "lovely",
+      "it": "delizioso"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "help",
+      "it": "servirsi (help yourself)"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "tea",
+      "it": "tè"
+    },
+    {
+      "en": "milk",
+      "it": "latte"
+    },
+    {
+      "en": "bread",
+      "it": "pane"
+    },
+    {
+      "en": "fridge",
+      "it": "frigo"
+    },
+    {
+      "en": "kind",
+      "it": "gentile"
+    },
+    {
+      "en": "Wi-Fi",
+      "it": "Wi-Fi"
+    },
+    {
+      "en": "password",
+      "it": "password"
+    },
+    {
+      "en": "card",
+      "it": "biglietto"
+    },
+    {
+      "en": "bed",
+      "it": "letto"
+    },
+    {
+      "en": "keys",
+      "it": "chiavi"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "front",
+      "it": "davanti"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "gate",
+      "it": "cancello"
+    },
+    {
+      "en": "rules",
+      "it": "regole"
+    },
+    {
+      "en": "quiet",
+      "it": "silenzioso"
+    },
+    {
+      "en": "eleven",
+      "it": "undici"
+    },
+    {
+      "en": "kids",
+      "it": "figli"
+    },
+    {
+      "en": "early",
+      "it": "presto"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "tips",
+      "it": "consigli"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "definitely",
+      "it": "sicuramente"
+    },
+    {
+      "en": "start",
+      "it": "comincia"
+    },
+    {
+      "en": "breakfast",
+      "it": "colazione"
+    },
+    {
+      "en": "Café",
+      "it": "caffè (locale)"
+    },
+    {
+      "en": "du",
+      "it": "del (francese)"
+    },
+    {
+      "en": "Monde",
+      "it": "mondo (francese)"
+    },
+    {
+      "en": "try",
+      "it": "prova"
+    },
+    {
+      "en": "beignets",
+      "it": "beignet (frittelle dolci)"
+    },
+    {
+      "en": "donuts",
+      "it": "ciambelle"
+    },
+    {
+      "en": "covered",
+      "it": "ricoperto"
+    },
+    {
+      "en": "sugar",
+      "it": "zucchero"
+    },
+    {
+      "en": "amazing",
+      "it": "fantastico"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "Frenchmen",
+      "it": "francesi"
+    },
+    {
+      "en": "Street",
+      "it": "strada"
+    },
+    {
+      "en": "live",
+      "it": "dal vivo"
+    },
+    {
+      "en": "jazz",
+      "it": "jazz"
+    },
+    {
+      "en": "bar",
+      "it": "locale, bar"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "get",
+      "it": "arrivare"
+    },
+    {
+      "en": "take",
+      "it": "prendi"
+    },
+    {
+      "en": "streetcar",
+      "it": "tram"
+    },
+    {
+      "en": "Canal",
+      "it": "canale"
+    },
+    {
+      "en": "stops",
+      "it": "si ferma"
+    },
+    {
+      "en": "corner",
+      "it": "angolo"
+    },
+    {
+      "en": "great",
+      "it": "ottimo"
+    },
+    {
+      "en": "pleasure",
+      "it": "piacere"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "send",
+      "it": "mandare"
+    },
+    {
+      "en": "message",
+      "it": "messaggio"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "yourself",
+      "it": "te stesso"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    }
+  ]
+}

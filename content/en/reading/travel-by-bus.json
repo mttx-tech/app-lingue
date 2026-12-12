@@ -1,0 +1,686 @@
+{
+  "id": "en.reading.travel-by-bus",
+  "level": "A2",
+  "topic": "travel",
+  "title": "Across America by Bus",
+  "titleIt": "Attraverso l'America in autobus",
+  "sentences": [
+    {
+      "en": "Most Americans travel long distances by plane or by car.",
+      "it": "La maggior parte degli americani percorre le lunghe distanze in aereo o in macchina."
+    },
+    {
+      "en": "But there is a cheaper option: the long-distance bus.",
+      "it": "Ma c'è un'alternativa più economica: l'autobus a lunga percorrenza."
+    },
+    {
+      "en": "Last year, I traveled from New York to San Francisco by bus, and it was an adventure.",
+      "it": "L'anno scorso ho viaggiato da New York a San Francisco in autobus, ed è stata un'avventura."
+    },
+    {
+      "en": "The trip took three and a half days, and the ticket cost only one hundred and eighty dollars.",
+      "it": "Il viaggio è durato tre giorni e mezzo e il biglietto è costato solo centottanta dollari.",
+      "p": true
+    },
+    {
+      "en": "A plane ticket was more than twice as expensive.",
+      "it": "Un biglietto aereo costava più del doppio."
+    },
+    {
+      "en": "The bus stopped every few hours, so we could buy food and stretch our legs.",
+      "it": "L'autobus si fermava ogni poche ore, così potevamo comprare da mangiare e sgranchirci le gambe."
+    },
+    {
+      "en": "We changed buses three times, in Cleveland, Chicago, and Denver.",
+      "it": "Abbiamo cambiato autobus tre volte, a Cleveland, Chicago e Denver."
+    },
+    {
+      "en": "Sleeping on the bus was difficult.",
+      "it": "Dormire sull'autobus era difficile.",
+      "p": true
+    },
+    {
+      "en": "The seats were narrower than airplane seats, and the man next to me snored all night.",
+      "it": "I sedili erano più stretti di quelli dell'aereo e l'uomo accanto a me ha russato tutta la notte."
+    },
+    {
+      "en": "But I met some interesting people.",
+      "it": "Però ho conosciuto persone interessanti."
+    },
+    {
+      "en": "There was a grandmother who was going to see her grandchildren for the first time, and a young musician who was moving to California.",
+      "it": "C'era una nonna che andava a conoscere i nipotini per la prima volta e un giovane musicista che si trasferiva in California."
+    },
+    {
+      "en": "The best thing was the view from the window.",
+      "it": "La cosa più bella era la vista dal finestrino.",
+      "p": true
+    },
+    {
+      "en": "I saw the whole country slowly change, from big cities to empty plains and high mountains.",
+      "it": "Ho visto tutto il paese cambiare lentamente, dalle grandi città alle pianure deserte e alle alte montagne."
+    },
+    {
+      "en": "Would I do it again? Maybe, but next time I'll bring a better pillow!",
+      "it": "Lo rifarei? Forse, ma la prossima volta porterò un cuscino migliore!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "most Americans",
+      "it": "la maggior parte degli americani"
+    },
+    {
+      "en": "long distances",
+      "it": "lunghe distanze"
+    },
+    {
+      "en": "by plane or by car",
+      "it": "in aereo o in macchina"
+    },
+    {
+      "en": "a cheaper option",
+      "it": "un'alternativa più economica"
+    },
+    {
+      "en": "the long-distance bus",
+      "it": "l'autobus a lunga percorrenza"
+    },
+    {
+      "en": "last year",
+      "it": "l'anno scorso"
+    },
+    {
+      "en": "New York",
+      "it": "New York (città)"
+    },
+    {
+      "en": "San Francisco",
+      "it": "San Francisco (città)"
+    },
+    {
+      "en": "took three and a half days",
+      "it": "è durato tre giorni e mezzo"
+    },
+    {
+      "en": "one hundred and eighty dollars",
+      "it": "centottanta dollari"
+    },
+    {
+      "en": "a plane ticket",
+      "it": "un biglietto aereo"
+    },
+    {
+      "en": "more than twice as expensive",
+      "it": "più del doppio"
+    },
+    {
+      "en": "every few hours",
+      "it": "ogni poche ore"
+    },
+    {
+      "en": "buy food",
+      "it": "comprare da mangiare"
+    },
+    {
+      "en": "stretch our legs",
+      "it": "sgranchirci le gambe"
+    },
+    {
+      "en": "changed buses three times",
+      "it": "abbiamo cambiato autobus tre volte"
+    },
+    {
+      "en": "narrower than airplane seats",
+      "it": "più stretti dei sedili dell'aereo"
+    },
+    {
+      "en": "the man next to me",
+      "it": "l'uomo accanto a me"
+    },
+    {
+      "en": "snored all night",
+      "it": "ha russato tutta la notte"
+    },
+    {
+      "en": "I met some interesting people",
+      "it": "ho conosciuto persone interessanti"
+    },
+    {
+      "en": "was going to see her grandchildren",
+      "it": "andava a conoscere i nipotini"
+    },
+    {
+      "en": "for the first time",
+      "it": "per la prima volta"
+    },
+    {
+      "en": "was moving to California",
+      "it": "si trasferiva in California"
+    },
+    {
+      "en": "the best thing",
+      "it": "la cosa più bella"
+    },
+    {
+      "en": "the view from the window",
+      "it": "la vista dal finestrino"
+    },
+    {
+      "en": "the whole country",
+      "it": "tutto il paese"
+    },
+    {
+      "en": "slowly change",
+      "it": "cambiare lentamente"
+    },
+    {
+      "en": "empty plains",
+      "it": "pianure deserte"
+    },
+    {
+      "en": "high mountains",
+      "it": "alte montagne"
+    },
+    {
+      "en": "would I do it again",
+      "it": "lo rifarei"
+    },
+    {
+      "en": "next time",
+      "it": "la prossima volta"
+    },
+    {
+      "en": "a better pillow",
+      "it": "un cuscino migliore"
+    },
+    {
+      "en": "bus",
+      "it": "autobus"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    },
+    {
+      "en": "travel",
+      "it": "viaggiano"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "distances",
+      "it": "distanze"
+    },
+    {
+      "en": "plane",
+      "it": "aereo"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "cheaper",
+      "it": "più economico"
+    },
+    {
+      "en": "option",
+      "it": "alternativa, opzione"
+    },
+    {
+      "en": "long-distance",
+      "it": "a lunga percorrenza"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "traveled",
+      "it": "viaggiai"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "San",
+      "it": "San (in San Francisco)"
+    },
+    {
+      "en": "Francisco",
+      "it": "Francisco (in San Francisco)"
+    },
+    {
+      "en": "adventure",
+      "it": "avventura"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    },
+    {
+      "en": "took",
+      "it": "durò"
+    },
+    {
+      "en": "half",
+      "it": "mezzo"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "ticket",
+      "it": "biglietto"
+    },
+    {
+      "en": "cost",
+      "it": "costò"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "eighty",
+      "it": "ottanta"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "twice",
+      "it": "due volte"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "stopped",
+      "it": "si fermava"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "stretch",
+      "it": "sgranchire"
+    },
+    {
+      "en": "legs",
+      "it": "gambe"
+    },
+    {
+      "en": "changed",
+      "it": "cambiammo"
+    },
+    {
+      "en": "buses",
+      "it": "autobus"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "Cleveland",
+      "it": "Cleveland (città)"
+    },
+    {
+      "en": "Chicago",
+      "it": "Chicago (città)"
+    },
+    {
+      "en": "Denver",
+      "it": "Denver (città)"
+    },
+    {
+      "en": "sleeping",
+      "it": "dormire"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "seats",
+      "it": "sedili"
+    },
+    {
+      "en": "narrower",
+      "it": "più stretto"
+    },
+    {
+      "en": "airplane",
+      "it": "aereo"
+    },
+    {
+      "en": "snored",
+      "it": "russò"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "met",
+      "it": "conobbi"
+    },
+    {
+      "en": "interesting",
+      "it": "interessante"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "grandmother",
+      "it": "nonna"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "see",
+      "it": "vedere, conoscere"
+    },
+    {
+      "en": "grandchildren",
+      "it": "nipoti (di nonni)"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "time",
+      "it": "volta"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "musician",
+      "it": "musicista"
+    },
+    {
+      "en": "moving",
+      "it": "trasferendosi"
+    },
+    {
+      "en": "California",
+      "it": "California (stato americano)"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "view",
+      "it": "vista"
+    },
+    {
+      "en": "window",
+      "it": "finestrino"
+    },
+    {
+      "en": "saw",
+      "it": "vidi"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "change",
+      "it": "cambiare"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "empty",
+      "it": "vuoto, deserto"
+    },
+    {
+      "en": "plains",
+      "it": "pianure"
+    },
+    {
+      "en": "high",
+      "it": "alto"
+    },
+    {
+      "en": "mountains",
+      "it": "montagne"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "bring",
+      "it": "portare"
+    },
+    {
+      "en": "better",
+      "it": "migliore"
+    },
+    {
+      "en": "pillow",
+      "it": "cuscino"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    }
+  ]
+}

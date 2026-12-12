@@ -11,6 +11,8 @@ import COMMON, { MORE } from './reading/common.mjs';
 import food from './reading/food.mjs';
 import home from './reading/home.mjs';
 import people from './reading/people.mjs';
+import travel from './reading/travel.mjs';
+import city from './reading/city.mjs';
 
 const DIR = 'content/en/reading';
 
@@ -156,6 +158,6 @@ Emma=Emma (nome)
 `,
 });
 
-for (const spec of [...people, ...home, ...food]) text(spec);
+for (const spec of [...people, ...home, ...food, ...travel, ...city]) text(spec);
 
 console.log(`Testi scritti in ${DIR}.`);

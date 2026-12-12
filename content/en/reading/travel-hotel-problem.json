@@ -1,0 +1,774 @@
+{
+  "id": "en.reading.travel-hotel-problem",
+  "level": "A2",
+  "topic": "travel",
+  "title": "A Problem with the Room",
+  "titleIt": "Un problema con la camera",
+  "speakers": {
+    "A": "Guest",
+    "B": "Manager"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Excuse me, I'm in room 304. I have a problem with my room.",
+      "it": "Mi scusi, sono nella camera 304. Ho un problema con la mia camera.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'm sorry to hear that. What's the problem?",
+      "it": "Mi dispiace. Qual è il problema?",
+      "speaker": "B"
+    },
+    {
+      "en": "Actually, there are a few problems.",
+      "it": "In realtà ci sono un po' di problemi.",
+      "speaker": "A"
+    },
+    {
+      "en": "First, the air conditioning doesn't work, and it's very hot in the room.",
+      "it": "Primo, l'aria condizionata non funziona e in camera fa molto caldo.",
+      "speaker": "A"
+    },
+    {
+      "en": "Oh, I'm very sorry. I'll send someone to fix it right away.",
+      "it": "Oh, mi dispiace molto. Mando subito qualcuno ad aggiustarla.",
+      "speaker": "B"
+    },
+    {
+      "en": "Also, the room is right above the bar.",
+      "it": "Inoltre la camera è proprio sopra il bar.",
+      "speaker": "A"
+    },
+    {
+      "en": "Last night, the music was so loud that I couldn't sleep.",
+      "it": "Ieri sera la musica era così alta che non sono riuscita a dormire.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Yes, the bar is open until one in the morning on weekends.",
+      "it": "Sì, nel fine settimana il bar è aperto fino all'una di notte.",
+      "speaker": "B"
+    },
+    {
+      "en": "And when I booked, I asked for a room with a view of the sea.",
+      "it": "E quando ho prenotato avevo chiesto una camera con vista sul mare.",
+      "speaker": "A"
+    },
+    {
+      "en": "But my window looks at the parking lot.",
+      "it": "Ma la mia finestra dà sul parcheggio.",
+      "speaker": "A"
+    },
+    {
+      "en": "Let me check your reservation.",
+      "it": "Mi lasci controllare la sua prenotazione.",
+      "speaker": "B"
+    },
+    {
+      "en": "You're right. You booked a sea-view room. That was our mistake.",
+      "it": "Ha ragione. Ha prenotato una camera vista mare. È stato un nostro errore.",
+      "speaker": "B"
+    },
+    {
+      "en": "So, can I change rooms?",
+      "it": "Allora, posso cambiare camera?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Of course. We have a sea-view room on the eighth floor.",
+      "it": "Certo. Abbiamo una camera vista mare all'ottavo piano.",
+      "speaker": "B"
+    },
+    {
+      "en": "It's very quiet, and the air conditioning works perfectly.",
+      "it": "È molto tranquilla e l'aria condizionata funziona benissimo.",
+      "speaker": "B"
+    },
+    {
+      "en": "That sounds much better.",
+      "it": "Mi sembra molto meglio.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'll also give you free breakfast for the rest of your stay.",
+      "it": "Le offro anche la colazione gratis per il resto del soggiorno.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's very kind of you. Thank you.",
+      "it": "È molto gentile da parte sua. Grazie.",
+      "speaker": "A"
+    },
+    {
+      "en": "Would you like someone to help you move your bags?",
+      "it": "Vuole che qualcuno l'aiuti a spostare i bagagli?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Yes, please. That would be great.",
+      "it": "Sì, grazie. Sarebbe perfetto.",
+      "speaker": "A"
+    },
+    {
+      "en": "Here's your new key. The room number is 815.",
+      "it": "Ecco la nuova chiave. Il numero della camera è 815.",
+      "speaker": "B"
+    },
+    {
+      "en": "Again, I apologize for the trouble.",
+      "it": "Mi scuso ancora per il disagio.",
+      "speaker": "B"
+    },
+    {
+      "en": "No problem. Thank you for your help.",
+      "it": "Nessun problema. Grazie dell'aiuto.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "excuse me",
+      "it": "mi scusi"
+    },
+    {
+      "en": "room 304",
+      "it": "la camera 304"
+    },
+    {
+      "en": "I'm sorry to hear that",
+      "it": "mi dispiace"
+    },
+    {
+      "en": "a few problems",
+      "it": "un po' di problemi"
+    },
+    {
+      "en": "the air conditioning doesn't work",
+      "it": "l'aria condizionata non funziona"
+    },
+    {
+      "en": "air conditioning",
+      "it": "aria condizionata"
+    },
+    {
+      "en": "very hot",
+      "it": "molto caldo"
+    },
+    {
+      "en": "I'll send someone to fix it",
+      "it": "mando qualcuno ad aggiustarla"
+    },
+    {
+      "en": "right away",
+      "it": "subito"
+    },
+    {
+      "en": "right above the bar",
+      "it": "proprio sopra il bar"
+    },
+    {
+      "en": "last night",
+      "it": "ieri sera"
+    },
+    {
+      "en": "so loud that",
+      "it": "così alta che"
+    },
+    {
+      "en": "I couldn't sleep",
+      "it": "non sono riuscita a dormire"
+    },
+    {
+      "en": "until one in the morning",
+      "it": "fino all'una di notte"
+    },
+    {
+      "en": "on weekends",
+      "it": "nel fine settimana"
+    },
+    {
+      "en": "I asked for",
+      "it": "avevo chiesto"
+    },
+    {
+      "en": "a view of the sea",
+      "it": "vista sul mare"
+    },
+    {
+      "en": "looks at the parking lot",
+      "it": "dà sul parcheggio"
+    },
+    {
+      "en": "parking lot",
+      "it": "parcheggio"
+    },
+    {
+      "en": "let me check",
+      "it": "mi lasci controllare"
+    },
+    {
+      "en": "you're right",
+      "it": "ha ragione"
+    },
+    {
+      "en": "sea-view room",
+      "it": "camera vista mare"
+    },
+    {
+      "en": "that was our mistake",
+      "it": "è stato un nostro errore"
+    },
+    {
+      "en": "change rooms",
+      "it": "cambiare camera"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "on the eighth floor",
+      "it": "all'ottavo piano"
+    },
+    {
+      "en": "works perfectly",
+      "it": "funziona benissimo"
+    },
+    {
+      "en": "that sounds much better",
+      "it": "mi sembra molto meglio"
+    },
+    {
+      "en": "free breakfast",
+      "it": "colazione gratis"
+    },
+    {
+      "en": "for the rest of your stay",
+      "it": "per il resto del soggiorno"
+    },
+    {
+      "en": "that's very kind of you",
+      "it": "è molto gentile da parte sua"
+    },
+    {
+      "en": "would you like someone to help you",
+      "it": "vuole che qualcuno l'aiuti"
+    },
+    {
+      "en": "move your bags",
+      "it": "spostare i bagagli"
+    },
+    {
+      "en": "that would be great",
+      "it": "sarebbe perfetto"
+    },
+    {
+      "en": "here's your new key",
+      "it": "ecco la nuova chiave"
+    },
+    {
+      "en": "the room number",
+      "it": "il numero della camera"
+    },
+    {
+      "en": "I apologize for the trouble",
+      "it": "mi scuso per il disagio"
+    },
+    {
+      "en": "no problem",
+      "it": "nessun problema"
+    },
+    {
+      "en": "thank you for your help",
+      "it": "grazie dell'aiuto"
+    },
+    {
+      "en": "Guest",
+      "it": "ospite, cliente"
+    },
+    {
+      "en": "Manager",
+      "it": "direttore"
+    },
+    {
+      "en": "excuse",
+      "it": "scusare"
+    },
+    {
+      "en": "room",
+      "it": "camera"
+    },
+    {
+      "en": "304",
+      "it": "304"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "hear",
+      "it": "sentire"
+    },
+    {
+      "en": "actually",
+      "it": "in realtà"
+    },
+    {
+      "en": "problems",
+      "it": "problemi"
+    },
+    {
+      "en": "air",
+      "it": "aria"
+    },
+    {
+      "en": "conditioning",
+      "it": "condizionamento"
+    },
+    {
+      "en": "work",
+      "it": "funziona"
+    },
+    {
+      "en": "hot",
+      "it": "caldo"
+    },
+    {
+      "en": "send",
+      "it": "mandare"
+    },
+    {
+      "en": "fix",
+      "it": "aggiustare"
+    },
+    {
+      "en": "right",
+      "it": "proprio, subito"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "bar",
+      "it": "bar"
+    },
+    {
+      "en": "night",
+      "it": "sera, notte"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "loud",
+      "it": "alto, forte (di suono)"
+    },
+    {
+      "en": "sleep",
+      "it": "dormire"
+    },
+    {
+      "en": "open",
+      "it": "aperto"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "weekends",
+      "it": "fine settimana"
+    },
+    {
+      "en": "booked",
+      "it": "prenotai"
+    },
+    {
+      "en": "asked",
+      "it": "chiesi"
+    },
+    {
+      "en": "view",
+      "it": "vista"
+    },
+    {
+      "en": "sea",
+      "it": "mare"
+    },
+    {
+      "en": "window",
+      "it": "finestra"
+    },
+    {
+      "en": "looks",
+      "it": "dà su"
+    },
+    {
+      "en": "parking",
+      "it": "parcheggio"
+    },
+    {
+      "en": "lot",
+      "it": "area"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "reservation",
+      "it": "prenotazione"
+    },
+    {
+      "en": "sea-view",
+      "it": "vista mare"
+    },
+    {
+      "en": "mistake",
+      "it": "errore"
+    },
+    {
+      "en": "change",
+      "it": "cambiare"
+    },
+    {
+      "en": "rooms",
+      "it": "camere"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "eighth",
+      "it": "ottavo"
+    },
+    {
+      "en": "floor",
+      "it": "piano"
+    },
+    {
+      "en": "quiet",
+      "it": "tranquillo"
+    },
+    {
+      "en": "works",
+      "it": "funziona"
+    },
+    {
+      "en": "perfectly",
+      "it": "perfettamente"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "better",
+      "it": "meglio"
+    },
+    {
+      "en": "give",
+      "it": "dare, offrire"
+    },
+    {
+      "en": "free",
+      "it": "gratuito"
+    },
+    {
+      "en": "breakfast",
+      "it": "colazione"
+    },
+    {
+      "en": "rest",
+      "it": "resto"
+    },
+    {
+      "en": "stay",
+      "it": "soggiorno"
+    },
+    {
+      "en": "kind",
+      "it": "gentile"
+    },
+    {
+      "en": "help",
+      "it": "aiutare, aiuto"
+    },
+    {
+      "en": "move",
+      "it": "spostare"
+    },
+    {
+      "en": "bags",
+      "it": "bagagli"
+    },
+    {
+      "en": "great",
+      "it": "perfetto"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "key",
+      "it": "chiave"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "815",
+      "it": "815"
+    },
+    {
+      "en": "apologize",
+      "it": "mi scuso"
+    },
+    {
+      "en": "trouble",
+      "it": "disagio"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "doesn't",
+      "it": "non (lui, lei)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    }
+  ]
+}

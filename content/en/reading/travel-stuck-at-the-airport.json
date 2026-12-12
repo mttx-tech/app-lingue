@@ -1,0 +1,602 @@
+{
+  "id": "en.reading.travel-stuck-at-the-airport",
+  "level": "A2",
+  "topic": "travel",
+  "title": "Stuck at the Airport",
+  "titleIt": "Bloccati all'aeroporto",
+  "sentences": [
+    {
+      "en": "It was December 23rd, and I was flying home to Minneapolis for Christmas.",
+      "it": "Era il 23 dicembre e tornavo in aereo a Minneapolis per Natale."
+    },
+    {
+      "en": "When I arrived at the airport in Denver, I looked at the departures board.",
+      "it": "Quando sono arrivato all'aeroporto di Denver, ho guardato il tabellone delle partenze."
+    },
+    {
+      "en": "Next to my flight, there was one word in red: \"CANCELED.\"",
+      "it": "Accanto al mio volo c'era una parola in rosso: «CANCELLATO»."
+    },
+    {
+      "en": "There was a big snowstorm in the Midwest, and hundreds of flights were canceled.",
+      "it": "C'era una grande tempesta di neve nel Midwest e centinaia di voli erano stati cancellati.",
+      "p": true
+    },
+    {
+      "en": "The line at the airline desk was very long.",
+      "it": "La coda allo sportello della compagnia aerea era lunghissima."
+    },
+    {
+      "en": "I waited for two hours, and then the agent told me the next free seat was on December 26th.",
+      "it": "Ho aspettato due ore e poi l'addetta mi ha detto che il primo posto libero era il 26 dicembre."
+    },
+    {
+      "en": "I couldn't believe it!",
+      "it": "Non ci potevo credere!"
+    },
+    {
+      "en": "All the hotels near the airport were full, so I spent the night on the floor near my gate.",
+      "it": "Tutti gli alberghi vicino all'aeroporto erano pieni, quindi ho passato la notte sul pavimento vicino al mio gate.",
+      "p": true
+    },
+    {
+      "en": "Hundreds of other passengers did the same.",
+      "it": "Centinaia di altri passeggeri hanno fatto lo stesso."
+    },
+    {
+      "en": "At midnight, some airport workers brought us blankets, pillows, and hot chocolate.",
+      "it": "A mezzanotte alcuni dipendenti dell'aeroporto ci hanno portato coperte, cuscini e cioccolata calda."
+    },
+    {
+      "en": "A family from Iowa shared their cookies with everybody, and a man played the guitar.",
+      "it": "Una famiglia dell'Iowa ha diviso i biscotti con tutti e un uomo ha suonato la chitarra."
+    },
+    {
+      "en": "In the morning, the airline found me a seat on a different flight.",
+      "it": "La mattina la compagnia aerea mi ha trovato un posto su un altro volo.",
+      "p": true
+    },
+    {
+      "en": "I arrived home on Christmas Eve, just in time for dinner.",
+      "it": "Sono arrivato a casa la vigilia di Natale, giusto in tempo per la cena."
+    },
+    {
+      "en": "It was a terrible trip, but I'll never forget that night at the airport.",
+      "it": "È stato un viaggio terribile, ma non dimenticherò mai quella notte all'aeroporto."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "December 23rd",
+      "it": "il 23 dicembre"
+    },
+    {
+      "en": "I was flying home",
+      "it": "tornavo a casa in aereo"
+    },
+    {
+      "en": "for Christmas",
+      "it": "per Natale"
+    },
+    {
+      "en": "departures board",
+      "it": "tabellone delle partenze"
+    },
+    {
+      "en": "next to my flight",
+      "it": "accanto al mio volo"
+    },
+    {
+      "en": "one word in red",
+      "it": "una parola in rosso"
+    },
+    {
+      "en": "a big snowstorm",
+      "it": "una grande tempesta di neve"
+    },
+    {
+      "en": "the Midwest",
+      "it": "il Midwest (Stati Uniti centro-settentrionali)"
+    },
+    {
+      "en": "hundreds of flights",
+      "it": "centinaia di voli"
+    },
+    {
+      "en": "were canceled",
+      "it": "erano stati cancellati"
+    },
+    {
+      "en": "the line at the airline desk",
+      "it": "la coda allo sportello della compagnia aerea"
+    },
+    {
+      "en": "for two hours",
+      "it": "per due ore"
+    },
+    {
+      "en": "the next free seat",
+      "it": "il primo posto libero"
+    },
+    {
+      "en": "December 26th",
+      "it": "il 26 dicembre"
+    },
+    {
+      "en": "I couldn't believe it",
+      "it": "non ci potevo credere"
+    },
+    {
+      "en": "near the airport",
+      "it": "vicino all'aeroporto"
+    },
+    {
+      "en": "spent the night",
+      "it": "ho passato la notte"
+    },
+    {
+      "en": "on the floor",
+      "it": "sul pavimento"
+    },
+    {
+      "en": "did the same",
+      "it": "hanno fatto lo stesso"
+    },
+    {
+      "en": "at midnight",
+      "it": "a mezzanotte"
+    },
+    {
+      "en": "airport workers",
+      "it": "dipendenti dell'aeroporto"
+    },
+    {
+      "en": "hot chocolate",
+      "it": "cioccolata calda"
+    },
+    {
+      "en": "shared their cookies with everybody",
+      "it": "ha diviso i biscotti con tutti"
+    },
+    {
+      "en": "played the guitar",
+      "it": "ha suonato la chitarra"
+    },
+    {
+      "en": "in the morning",
+      "it": "la mattina"
+    },
+    {
+      "en": "found me a seat",
+      "it": "mi ha trovato un posto"
+    },
+    {
+      "en": "on a different flight",
+      "it": "su un altro volo"
+    },
+    {
+      "en": "Christmas Eve",
+      "it": "vigilia di Natale"
+    },
+    {
+      "en": "just in time for dinner",
+      "it": "giusto in tempo per la cena"
+    },
+    {
+      "en": "I'll never forget",
+      "it": "non dimenticherò mai"
+    },
+    {
+      "en": "airport",
+      "it": "aeroporto"
+    },
+    {
+      "en": "December",
+      "it": "dicembre"
+    },
+    {
+      "en": "23rd",
+      "it": "23"
+    },
+    {
+      "en": "flying",
+      "it": "volando"
+    },
+    {
+      "en": "Minneapolis",
+      "it": "Minneapolis (città)"
+    },
+    {
+      "en": "Christmas",
+      "it": "Natale"
+    },
+    {
+      "en": "arrived",
+      "it": "arrivai"
+    },
+    {
+      "en": "Denver",
+      "it": "Denver (città)"
+    },
+    {
+      "en": "looked",
+      "it": "guardai"
+    },
+    {
+      "en": "departures",
+      "it": "partenze"
+    },
+    {
+      "en": "board",
+      "it": "tabellone"
+    },
+    {
+      "en": "flight",
+      "it": "volo"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "canceled",
+      "it": "cancellato"
+    },
+    {
+      "en": "snowstorm",
+      "it": "tempesta di neve"
+    },
+    {
+      "en": "Midwest",
+      "it": "Midwest"
+    },
+    {
+      "en": "hundreds",
+      "it": "centinaia"
+    },
+    {
+      "en": "flights",
+      "it": "voli"
+    },
+    {
+      "en": "line",
+      "it": "coda, fila"
+    },
+    {
+      "en": "airline",
+      "it": "compagnia aerea"
+    },
+    {
+      "en": "desk",
+      "it": "sportello"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "waited",
+      "it": "aspettai"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "agent",
+      "it": "addetta"
+    },
+    {
+      "en": "told",
+      "it": "disse"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "seat",
+      "it": "posto"
+    },
+    {
+      "en": "26th",
+      "it": "26"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "hotels",
+      "it": "alberghi"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "spent",
+      "it": "passai"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "floor",
+      "it": "pavimento"
+    },
+    {
+      "en": "gate",
+      "it": "uscita d'imbarco"
+    },
+    {
+      "en": "passengers",
+      "it": "passeggeri"
+    },
+    {
+      "en": "midnight",
+      "it": "mezzanotte"
+    },
+    {
+      "en": "workers",
+      "it": "lavoratori, dipendenti"
+    },
+    {
+      "en": "brought",
+      "it": "portarono"
+    },
+    {
+      "en": "blankets",
+      "it": "coperte"
+    },
+    {
+      "en": "pillows",
+      "it": "cuscini"
+    },
+    {
+      "en": "hot",
+      "it": "caldo"
+    },
+    {
+      "en": "chocolate",
+      "it": "cioccolata"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "Iowa",
+      "it": "Iowa (stato americano)"
+    },
+    {
+      "en": "shared",
+      "it": "condivise"
+    },
+    {
+      "en": "cookies",
+      "it": "biscotti"
+    },
+    {
+      "en": "everybody",
+      "it": "tutti"
+    },
+    {
+      "en": "played",
+      "it": "suonò"
+    },
+    {
+      "en": "guitar",
+      "it": "chitarra"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "found",
+      "it": "trovò"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "Eve",
+      "it": "vigilia"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "terrible",
+      "it": "terribile"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    },
+    {
+      "en": "forget",
+      "it": "dimenticare"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    }
+  ]
+}

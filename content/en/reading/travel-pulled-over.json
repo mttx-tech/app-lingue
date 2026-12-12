@@ -1,0 +1,806 @@
+{
+  "id": "en.reading.travel-pulled-over",
+  "level": "B1",
+  "topic": "travel",
+  "title": "Pulled Over",
+  "titleIt": "Fermato dalla polizia",
+  "speakers": {
+    "A": "Officer",
+    "B": "Luca"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Good evening, sir. Do you know why I stopped you?",
+      "it": "Buonasera, signore. Sa perché l'ho fermata?",
+      "speaker": "A"
+    },
+    {
+      "en": "Good evening, officer. No, I'm not sure.",
+      "it": "Buonasera, agente. No, non ne sono sicuro.",
+      "speaker": "B"
+    },
+    {
+      "en": "You were driving fifty-five miles per hour in a thirty-five zone.",
+      "it": "Andava a cinquantacinque miglia all'ora in una zona con il limite di trentacinque.",
+      "speaker": "A"
+    },
+    {
+      "en": "Really? I'm sorry. I didn't see the sign.",
+      "it": "Davvero? Mi dispiace. Non ho visto il cartello.",
+      "speaker": "B"
+    },
+    {
+      "en": "The speed limit changes right after the bridge.",
+      "it": "Il limite di velocità cambia subito dopo il ponte.",
+      "speaker": "A"
+    },
+    {
+      "en": "There's a school on this street.",
+      "it": "Su questa strada c'è una scuola.",
+      "speaker": "A"
+    },
+    {
+      "en": "Can I see your license and registration, please?",
+      "it": "Posso vedere patente e libretto, per favore?",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Here's my license. It's an Italian license, but I also have an international driving permit.",
+      "it": "Ecco la patente. È italiana, ma ho anche il permesso di guida internazionale.",
+      "speaker": "B"
+    },
+    {
+      "en": "This is a rental car, so the registration should be in the glove compartment.",
+      "it": "È un'auto a noleggio, quindi il libretto dovrebbe essere nel vano portaoggetti.",
+      "speaker": "B"
+    },
+    {
+      "en": "Okay, go ahead and get it, please.",
+      "it": "Va bene, lo prenda pure, per favore.",
+      "speaker": "A"
+    },
+    {
+      "en": "Here it is, with the rental agreement.",
+      "it": "Eccolo, con il contratto di noleggio.",
+      "speaker": "B"
+    },
+    {
+      "en": "Thank you. Please wait in the car. I'll be right back.",
+      "it": "Grazie. Aspetti in macchina, per favore. Torno subito.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay, Mr. Rossi. Everything is in order.",
+      "it": "Bene, signor Rossi. È tutto in regola.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "How long have you been in the United States?",
+      "it": "Da quanto tempo è negli Stati Uniti?",
+      "speaker": "A"
+    },
+    {
+      "en": "Just five days. I'm driving from Boston to Washington.",
+      "it": "Solo cinque giorni. Sto andando in macchina da Boston a Washington.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm still getting used to miles instead of kilometers.",
+      "it": "Mi sto ancora abituando alle miglia invece che ai chilometri.",
+      "speaker": "B"
+    },
+    {
+      "en": "I understand. It can be confusing.",
+      "it": "Capisco. Può confondere.",
+      "speaker": "A"
+    },
+    {
+      "en": "This time, I'm only going to give you a warning.",
+      "it": "Questa volta le faccio solo un avvertimento.",
+      "speaker": "A"
+    },
+    {
+      "en": "Thank you very much, officer. I really appreciate it.",
+      "it": "Grazie mille, agente. Lo apprezzo davvero.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "But please be careful. Speeding tickets in this state can be over two hundred dollars.",
+      "it": "Ma faccia attenzione, per favore. Le multe per eccesso di velocità in questo stato possono superare i duecento dollari.",
+      "speaker": "A"
+    },
+    {
+      "en": "And if you get a ticket in a rental car, the company will charge you an extra fee.",
+      "it": "E se prende una multa con un'auto a noleggio, la compagnia le addebiterà un costo in più.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'll definitely slow down.",
+      "it": "Rallenterò di sicuro.",
+      "speaker": "B"
+    },
+    {
+      "en": "Have a safe trip, sir.",
+      "it": "Buon viaggio e faccia attenzione, signore.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "good evening",
+      "it": "buonasera"
+    },
+    {
+      "en": "do you know why I stopped you",
+      "it": "sa perché l'ho fermata"
+    },
+    {
+      "en": "I'm not sure",
+      "it": "non ne sono sicuro"
+    },
+    {
+      "en": "fifty-five miles per hour",
+      "it": "cinquantacinque miglia all'ora"
+    },
+    {
+      "en": "in a thirty-five zone",
+      "it": "in una zona con il limite di trentacinque"
+    },
+    {
+      "en": "I didn't see the sign",
+      "it": "non ho visto il cartello"
+    },
+    {
+      "en": "the speed limit",
+      "it": "il limite di velocità"
+    },
+    {
+      "en": "right after the bridge",
+      "it": "subito dopo il ponte"
+    },
+    {
+      "en": "on this street",
+      "it": "su questa strada"
+    },
+    {
+      "en": "license and registration",
+      "it": "patente e libretto di circolazione"
+    },
+    {
+      "en": "an Italian license",
+      "it": "una patente italiana"
+    },
+    {
+      "en": "international driving permit",
+      "it": "permesso di guida internazionale"
+    },
+    {
+      "en": "a rental car",
+      "it": "un'auto a noleggio"
+    },
+    {
+      "en": "glove compartment",
+      "it": "vano portaoggetti"
+    },
+    {
+      "en": "go ahead and get it",
+      "it": "lo prenda pure"
+    },
+    {
+      "en": "here it is",
+      "it": "eccolo"
+    },
+    {
+      "en": "rental agreement",
+      "it": "contratto di noleggio"
+    },
+    {
+      "en": "wait in the car",
+      "it": "aspetti in macchina"
+    },
+    {
+      "en": "I'll be right back",
+      "it": "torno subito"
+    },
+    {
+      "en": "everything is in order",
+      "it": "è tutto in regola"
+    },
+    {
+      "en": "how long have you been",
+      "it": "da quanto tempo è"
+    },
+    {
+      "en": "the United States",
+      "it": "gli Stati Uniti"
+    },
+    {
+      "en": "just five days",
+      "it": "solo cinque giorni"
+    },
+    {
+      "en": "I'm still getting used to",
+      "it": "mi sto ancora abituando a"
+    },
+    {
+      "en": "miles instead of kilometers",
+      "it": "miglia invece che chilometri"
+    },
+    {
+      "en": "it can be confusing",
+      "it": "può confondere"
+    },
+    {
+      "en": "this time",
+      "it": "questa volta"
+    },
+    {
+      "en": "give you a warning",
+      "it": "farle un avvertimento"
+    },
+    {
+      "en": "thank you very much",
+      "it": "grazie mille"
+    },
+    {
+      "en": "I really appreciate it",
+      "it": "lo apprezzo davvero"
+    },
+    {
+      "en": "be careful",
+      "it": "faccia attenzione"
+    },
+    {
+      "en": "speeding tickets",
+      "it": "multe per eccesso di velocità"
+    },
+    {
+      "en": "in this state",
+      "it": "in questo stato"
+    },
+    {
+      "en": "over two hundred dollars",
+      "it": "più di duecento dollari"
+    },
+    {
+      "en": "get a ticket",
+      "it": "prendere una multa"
+    },
+    {
+      "en": "charge you an extra fee",
+      "it": "addebitarle un costo in più"
+    },
+    {
+      "en": "I'll definitely slow down",
+      "it": "rallenterò di sicuro"
+    },
+    {
+      "en": "have a safe trip",
+      "it": "buon viaggio, faccia attenzione"
+    },
+    {
+      "en": "Officer",
+      "it": "agente"
+    },
+    {
+      "en": "Luca",
+      "it": "Luca (nome)"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "sir",
+      "it": "signore"
+    },
+    {
+      "en": "stopped",
+      "it": "fermai"
+    },
+    {
+      "en": "sure",
+      "it": "sicuro"
+    },
+    {
+      "en": "driving",
+      "it": "guidando"
+    },
+    {
+      "en": "fifty-five",
+      "it": "cinquantacinque"
+    },
+    {
+      "en": "miles",
+      "it": "miglia"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "thirty-five",
+      "it": "trentacinque"
+    },
+    {
+      "en": "zone",
+      "it": "zona"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "sign",
+      "it": "cartello"
+    },
+    {
+      "en": "speed",
+      "it": "velocità"
+    },
+    {
+      "en": "limit",
+      "it": "limite"
+    },
+    {
+      "en": "changes",
+      "it": "cambia"
+    },
+    {
+      "en": "bridge",
+      "it": "ponte"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "license",
+      "it": "patente"
+    },
+    {
+      "en": "registration",
+      "it": "libretto di circolazione"
+    },
+    {
+      "en": "Italian",
+      "it": "italiano"
+    },
+    {
+      "en": "international",
+      "it": "internazionale"
+    },
+    {
+      "en": "permit",
+      "it": "permesso"
+    },
+    {
+      "en": "rental",
+      "it": "a noleggio"
+    },
+    {
+      "en": "car",
+      "it": "macchina, auto"
+    },
+    {
+      "en": "glove",
+      "it": "guanto"
+    },
+    {
+      "en": "compartment",
+      "it": "scomparto"
+    },
+    {
+      "en": "go",
+      "it": "procedere (go ahead)"
+    },
+    {
+      "en": "ahead",
+      "it": "avanti"
+    },
+    {
+      "en": "get",
+      "it": "prendere"
+    },
+    {
+      "en": "agreement",
+      "it": "contratto"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "wait",
+      "it": "aspettare"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Rossi",
+      "it": "Rossi (cognome)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "order",
+      "it": "ordine, regola"
+    },
+    {
+      "en": "long",
+      "it": "a lungo (how long: quanto tempo)"
+    },
+    {
+      "en": "United",
+      "it": "uniti"
+    },
+    {
+      "en": "States",
+      "it": "stati"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "Boston",
+      "it": "Boston"
+    },
+    {
+      "en": "Washington",
+      "it": "Washington"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "getting",
+      "it": "abituandosi (getting used to)"
+    },
+    {
+      "en": "used",
+      "it": "abituato"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "kilometers",
+      "it": "chilometri"
+    },
+    {
+      "en": "understand",
+      "it": "capisco"
+    },
+    {
+      "en": "confusing",
+      "it": "che confonde"
+    },
+    {
+      "en": "time",
+      "it": "volta"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "warning",
+      "it": "avvertimento"
+    },
+    {
+      "en": "really",
+      "it": "davvero"
+    },
+    {
+      "en": "appreciate",
+      "it": "apprezzo"
+    },
+    {
+      "en": "careful",
+      "it": "attento"
+    },
+    {
+      "en": "speeding",
+      "it": "eccesso di velocità"
+    },
+    {
+      "en": "tickets",
+      "it": "multe"
+    },
+    {
+      "en": "state",
+      "it": "stato"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "ticket",
+      "it": "multa"
+    },
+    {
+      "en": "company",
+      "it": "compagnia"
+    },
+    {
+      "en": "charge",
+      "it": "addebitare"
+    },
+    {
+      "en": "extra",
+      "it": "in più"
+    },
+    {
+      "en": "fee",
+      "it": "costo, tariffa"
+    },
+    {
+      "en": "definitely",
+      "it": "di sicuro"
+    },
+    {
+      "en": "slow",
+      "it": "rallentare (slow down)"
+    },
+    {
+      "en": "safe",
+      "it": "sicuro"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "per",
+      "it": "per, a (ogni)"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    }
+  ]
+}

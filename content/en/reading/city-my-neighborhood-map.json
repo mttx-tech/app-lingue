@@ -1,0 +1,386 @@
+{
+  "id": "en.reading.city-my-neighborhood-map",
+  "level": "A1",
+  "topic": "city",
+  "title": "A Map of My Neighborhood",
+  "titleIt": "La mappa del mio quartiere",
+  "sentences": [
+    {
+      "en": "This is a map of my neighborhood.",
+      "it": "Questa è la mappa del mio quartiere."
+    },
+    {
+      "en": "My apartment building is on Oak Street, next to a small supermarket.",
+      "it": "Il mio palazzo è su Oak Street, accanto a un piccolo supermercato."
+    },
+    {
+      "en": "Across from my building, there is a bakery.",
+      "it": "Di fronte al mio palazzo c'è una panetteria.",
+      "p": true
+    },
+    {
+      "en": "I buy fresh bread there every morning.",
+      "it": "Lì compro il pane fresco ogni mattina."
+    },
+    {
+      "en": "Between the bakery and the bank, there is a flower shop.",
+      "it": "Tra la panetteria e la banca c'è un fioraio."
+    },
+    {
+      "en": "At the end of the street, on the corner, there is a pharmacy.",
+      "it": "In fondo alla strada, all'angolo, c'è una farmacia.",
+      "p": true
+    },
+    {
+      "en": "Behind the pharmacy, there is a big park with a playground.",
+      "it": "Dietro la farmacia c'è un grande parco con un parco giochi."
+    },
+    {
+      "en": "The bus stop is in front of the park.",
+      "it": "La fermata dell'autobus è davanti al parco."
+    },
+    {
+      "en": "The library is on Maple Avenue, two blocks from my house.",
+      "it": "La biblioteca è su Maple Avenue, a due isolati da casa mia.",
+      "p": true
+    },
+    {
+      "en": "The post office is near the library.",
+      "it": "L'ufficio postale è vicino alla biblioteca."
+    },
+    {
+      "en": "Everything I need is close, so I don't need a car.",
+      "it": "Tutto quello che mi serve è vicino, quindi non ho bisogno della macchina."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "a map of my neighborhood",
+      "it": "la mappa del mio quartiere"
+    },
+    {
+      "en": "apartment building",
+      "it": "palazzo, condominio"
+    },
+    {
+      "en": "Oak Street",
+      "it": "Oak Street (nome di strada)"
+    },
+    {
+      "en": "next to",
+      "it": "accanto a"
+    },
+    {
+      "en": "a small supermarket",
+      "it": "un piccolo supermercato"
+    },
+    {
+      "en": "across from",
+      "it": "di fronte a"
+    },
+    {
+      "en": "fresh bread",
+      "it": "pane fresco"
+    },
+    {
+      "en": "every morning",
+      "it": "ogni mattina"
+    },
+    {
+      "en": "between the bakery and the bank",
+      "it": "tra la panetteria e la banca"
+    },
+    {
+      "en": "flower shop",
+      "it": "fioraio"
+    },
+    {
+      "en": "at the end of the street",
+      "it": "in fondo alla strada"
+    },
+    {
+      "en": "on the corner",
+      "it": "all'angolo"
+    },
+    {
+      "en": "behind the pharmacy",
+      "it": "dietro la farmacia"
+    },
+    {
+      "en": "a big park",
+      "it": "un grande parco"
+    },
+    {
+      "en": "bus stop",
+      "it": "fermata dell'autobus"
+    },
+    {
+      "en": "in front of",
+      "it": "davanti a"
+    },
+    {
+      "en": "Maple Avenue",
+      "it": "Maple Avenue (nome di strada)"
+    },
+    {
+      "en": "two blocks from my house",
+      "it": "a due isolati da casa mia"
+    },
+    {
+      "en": "post office",
+      "it": "ufficio postale"
+    },
+    {
+      "en": "near the library",
+      "it": "vicino alla biblioteca"
+    },
+    {
+      "en": "everything I need",
+      "it": "tutto quello che mi serve"
+    },
+    {
+      "en": "I don't need a car",
+      "it": "non ho bisogno della macchina"
+    },
+    {
+      "en": "map",
+      "it": "mappa, cartina"
+    },
+    {
+      "en": "neighborhood",
+      "it": "quartiere"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "building",
+      "it": "palazzo, edificio"
+    },
+    {
+      "en": "Oak",
+      "it": "quercia (nome di strada)"
+    },
+    {
+      "en": "Street",
+      "it": "strada"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "supermarket",
+      "it": "supermercato"
+    },
+    {
+      "en": "across",
+      "it": "di fronte (across from)"
+    },
+    {
+      "en": "bakery",
+      "it": "panetteria"
+    },
+    {
+      "en": "buy",
+      "it": "compro"
+    },
+    {
+      "en": "fresh",
+      "it": "fresco"
+    },
+    {
+      "en": "bread",
+      "it": "pane"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "bank",
+      "it": "banca"
+    },
+    {
+      "en": "flower",
+      "it": "fiore"
+    },
+    {
+      "en": "shop",
+      "it": "negozio"
+    },
+    {
+      "en": "end",
+      "it": "fondo, fine"
+    },
+    {
+      "en": "corner",
+      "it": "angolo"
+    },
+    {
+      "en": "pharmacy",
+      "it": "farmacia"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "park",
+      "it": "parco"
+    },
+    {
+      "en": "playground",
+      "it": "parco giochi"
+    },
+    {
+      "en": "bus",
+      "it": "autobus"
+    },
+    {
+      "en": "stop",
+      "it": "fermata"
+    },
+    {
+      "en": "front",
+      "it": "davanti"
+    },
+    {
+      "en": "library",
+      "it": "biblioteca"
+    },
+    {
+      "en": "Maple",
+      "it": "acero (nome di strada)"
+    },
+    {
+      "en": "Avenue",
+      "it": "viale"
+    },
+    {
+      "en": "blocks",
+      "it": "isolati"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "post",
+      "it": "posta"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "close",
+      "it": "vicino"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    }
+  ]
+}

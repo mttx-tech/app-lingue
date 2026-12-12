@@ -1,0 +1,634 @@
+{
+  "id": "en.reading.travel-camping-yosemite",
+  "level": "A2",
+  "topic": "travel",
+  "title": "Camping in Yosemite",
+  "titleIt": "In campeggio a Yosemite",
+  "sentences": [
+    {
+      "en": "Last August, I went camping in Yosemite National Park with three friends from college.",
+      "it": "Lo scorso agosto sono andata in campeggio nel parco nazionale di Yosemite con tre amici dell'università."
+    },
+    {
+      "en": "None of us had much experience, but we were excited.",
+      "it": "Nessuno di noi aveva molta esperienza, ma eravamo entusiasti."
+    },
+    {
+      "en": "We borrowed tents and sleeping bags and bought lots of food.",
+      "it": "Abbiamo preso in prestito tende e sacchi a pelo e abbiamo comprato tanto cibo."
+    },
+    {
+      "en": "When we arrived, a park ranger gave us some important advice.",
+      "it": "Quando siamo arrivati, una guardia forestale ci ha dato alcuni consigli importanti.",
+      "p": true
+    },
+    {
+      "en": "\"Never leave food in your tent or in your car,\" she said.",
+      "it": "«Non lasciate mai il cibo nella tenda o in macchina», ha detto."
+    },
+    {
+      "en": "\"There are bears here, and they can smell it from far away.\"",
+      "it": "«Qui ci sono gli orsi e lo sentono da lontano.»"
+    },
+    {
+      "en": "She showed us the special metal boxes where we had to keep our food.",
+      "it": "Ci ha mostrato le speciali casse di metallo dove dovevamo tenere il cibo."
+    },
+    {
+      "en": "The first night was very cold, and nobody slept well.",
+      "it": "La prima notte faceva molto freddo e nessuno ha dormito bene.",
+      "p": true
+    },
+    {
+      "en": "In the morning, we hiked to a waterfall.",
+      "it": "La mattina abbiamo fatto un'escursione fino a una cascata."
+    },
+    {
+      "en": "The trail was steep and difficult, but the view from the top was amazing.",
+      "it": "Il sentiero era ripido e difficile, ma la vista dalla cima era stupenda."
+    },
+    {
+      "en": "On the third night, we heard a noise outside our tents.",
+      "it": "La terza notte abbiamo sentito un rumore fuori dalle tende.",
+      "p": true
+    },
+    {
+      "en": "My friend Josh opened his tent and saw a big black bear next to the food box!",
+      "it": "Il mio amico Josh ha aperto la tenda e ha visto un grosso orso nero vicino alla cassa del cibo!"
+    },
+    {
+      "en": "Luckily, the box was closed, and after a few minutes the bear walked away.",
+      "it": "Per fortuna la cassa era chiusa e dopo qualche minuto l'orso se n'è andato."
+    },
+    {
+      "en": "We didn't sleep much that night either.",
+      "it": "Neanche quella notte abbiamo dormito molto."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "went camping",
+      "it": "sono andata in campeggio"
+    },
+    {
+      "en": "Yosemite National Park",
+      "it": "parco nazionale di Yosemite (California)"
+    },
+    {
+      "en": "friends from college",
+      "it": "amici dell'università"
+    },
+    {
+      "en": "none of us",
+      "it": "nessuno di noi"
+    },
+    {
+      "en": "much experience",
+      "it": "molta esperienza"
+    },
+    {
+      "en": "we were excited",
+      "it": "eravamo entusiasti"
+    },
+    {
+      "en": "borrowed tents and sleeping bags",
+      "it": "abbiamo preso in prestito tende e sacchi a pelo"
+    },
+    {
+      "en": "sleeping bags",
+      "it": "sacchi a pelo"
+    },
+    {
+      "en": "lots of food",
+      "it": "tanto cibo"
+    },
+    {
+      "en": "park ranger",
+      "it": "guardia forestale"
+    },
+    {
+      "en": "some important advice",
+      "it": "alcuni consigli importanti"
+    },
+    {
+      "en": "never leave food",
+      "it": "non lasciate mai il cibo"
+    },
+    {
+      "en": "from far away",
+      "it": "da lontano"
+    },
+    {
+      "en": "metal boxes",
+      "it": "casse di metallo"
+    },
+    {
+      "en": "where we had to keep our food",
+      "it": "dove dovevamo tenere il cibo"
+    },
+    {
+      "en": "the first night",
+      "it": "la prima notte"
+    },
+    {
+      "en": "nobody slept well",
+      "it": "nessuno ha dormito bene"
+    },
+    {
+      "en": "in the morning",
+      "it": "la mattina"
+    },
+    {
+      "en": "hiked to a waterfall",
+      "it": "abbiamo fatto un'escursione fino a una cascata"
+    },
+    {
+      "en": "steep and difficult",
+      "it": "ripido e difficile"
+    },
+    {
+      "en": "the view from the top",
+      "it": "la vista dalla cima"
+    },
+    {
+      "en": "was amazing",
+      "it": "era stupenda"
+    },
+    {
+      "en": "the third night",
+      "it": "la terza notte"
+    },
+    {
+      "en": "heard a noise",
+      "it": "abbiamo sentito un rumore"
+    },
+    {
+      "en": "outside our tents",
+      "it": "fuori dalle tende"
+    },
+    {
+      "en": "a big black bear",
+      "it": "un grosso orso nero"
+    },
+    {
+      "en": "next to",
+      "it": "vicino a"
+    },
+    {
+      "en": "the food box",
+      "it": "la cassa del cibo"
+    },
+    {
+      "en": "after a few minutes",
+      "it": "dopo qualche minuto"
+    },
+    {
+      "en": "walked away",
+      "it": "se n'è andato"
+    },
+    {
+      "en": "that night either",
+      "it": "neanche quella notte"
+    },
+    {
+      "en": "camping",
+      "it": "campeggio"
+    },
+    {
+      "en": "August",
+      "it": "agosto"
+    },
+    {
+      "en": "went",
+      "it": "andai"
+    },
+    {
+      "en": "Yosemite",
+      "it": "Yosemite (parco in California)"
+    },
+    {
+      "en": "National",
+      "it": "nazionale"
+    },
+    {
+      "en": "Park",
+      "it": "parco"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "college",
+      "it": "università"
+    },
+    {
+      "en": "none",
+      "it": "nessuno"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "excited",
+      "it": "entusiasta"
+    },
+    {
+      "en": "borrowed",
+      "it": "prendemmo in prestito"
+    },
+    {
+      "en": "tents",
+      "it": "tende"
+    },
+    {
+      "en": "sleeping",
+      "it": "dormire"
+    },
+    {
+      "en": "bags",
+      "it": "sacchi"
+    },
+    {
+      "en": "bought",
+      "it": "comprammo"
+    },
+    {
+      "en": "lots",
+      "it": "tanto (lots of: tanti)"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "arrived",
+      "it": "arrivammo"
+    },
+    {
+      "en": "ranger",
+      "it": "guardia forestale"
+    },
+    {
+      "en": "gave",
+      "it": "diede"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "advice",
+      "it": "consigli"
+    },
+    {
+      "en": "tent",
+      "it": "tenda"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "said",
+      "it": "disse"
+    },
+    {
+      "en": "bears",
+      "it": "orsi"
+    },
+    {
+      "en": "smell",
+      "it": "sentire l'odore"
+    },
+    {
+      "en": "showed",
+      "it": "mostrò"
+    },
+    {
+      "en": "special",
+      "it": "speciale"
+    },
+    {
+      "en": "metal",
+      "it": "metallo"
+    },
+    {
+      "en": "boxes",
+      "it": "casse"
+    },
+    {
+      "en": "keep",
+      "it": "tenere"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "cold",
+      "it": "freddo"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "slept",
+      "it": "dormì"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "hiked",
+      "it": "facemmo un'escursione"
+    },
+    {
+      "en": "waterfall",
+      "it": "cascata"
+    },
+    {
+      "en": "trail",
+      "it": "sentiero"
+    },
+    {
+      "en": "steep",
+      "it": "ripido"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "view",
+      "it": "vista"
+    },
+    {
+      "en": "top",
+      "it": "cima"
+    },
+    {
+      "en": "amazing",
+      "it": "stupendo"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "heard",
+      "it": "sentimmo"
+    },
+    {
+      "en": "noise",
+      "it": "rumore"
+    },
+    {
+      "en": "outside",
+      "it": "fuori"
+    },
+    {
+      "en": "friend",
+      "it": "amico"
+    },
+    {
+      "en": "Josh",
+      "it": "Josh (nome)"
+    },
+    {
+      "en": "opened",
+      "it": "aprì"
+    },
+    {
+      "en": "saw",
+      "it": "vide"
+    },
+    {
+      "en": "big",
+      "it": "grosso"
+    },
+    {
+      "en": "black",
+      "it": "nero"
+    },
+    {
+      "en": "bear",
+      "it": "orso"
+    },
+    {
+      "en": "box",
+      "it": "cassa"
+    },
+    {
+      "en": "luckily",
+      "it": "per fortuna"
+    },
+    {
+      "en": "closed",
+      "it": "chiuso"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "walked",
+      "it": "se ne andò (walked away)"
+    },
+    {
+      "en": "either",
+      "it": "neanche"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare, partire"
+    },
+    {
+      "en": "sleep",
+      "it": "dormire"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    }
+  ]
+}

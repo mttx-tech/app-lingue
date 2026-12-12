@@ -1,0 +1,946 @@
+{
+  "id": "en.reading.travel-should-we-stop-flying",
+  "level": "B2",
+  "topic": "travel",
+  "title": "Should We Stop Flying?",
+  "titleIt": "Dovremmo smettere di volare?",
+  "sentences": [
+    {
+      "en": "A single round-trip flight from New York to London produces roughly the same amount of carbon dioxide as an average person in India emits in an entire year.",
+      "it": "Un solo volo di andata e ritorno da New York a Londra produce all'incirca la stessa quantità di anidride carbonica che una persona media in India emette in un anno intero."
+    },
+    {
+      "en": "Statistics like this have led some people to question whether flying for pleasure can still be justified.",
+      "it": "Statistiche come questa hanno portato alcune persone a chiedersi se volare per piacere si possa ancora giustificare."
+    },
+    {
+      "en": "In Sweden, a movement known as \"flygskam,\" or flight shame, gained popularity a few years ago.",
+      "it": "In Svezia, qualche anno fa, si è diffuso un movimento noto come «flygskam», cioè la vergogna di volare.",
+      "p": true
+    },
+    {
+      "en": "Its supporters pledged to avoid air travel whenever possible and to take trains instead.",
+      "it": "I suoi sostenitori si sono impegnati a evitare l'aereo ogni volta che è possibile e a prendere invece il treno."
+    },
+    {
+      "en": "In Europe, where distances are relatively short and rail networks are well developed, this is a realistic option.",
+      "it": "In Europa, dove le distanze sono relativamente brevi e le reti ferroviarie sono ben sviluppate, è un'alternativa realistica."
+    },
+    {
+      "en": "Night trains, which had almost disappeared, are now returning on routes between major cities.",
+      "it": "I treni notturni, che erano quasi scomparsi, stanno tornando sulle tratte tra le grandi città."
+    },
+    {
+      "en": "In the United States, however, the situation is very different.",
+      "it": "Negli Stati Uniti, però, la situazione è molto diversa.",
+      "p": true
+    },
+    {
+      "en": "The country is enormous, and passenger rail service outside the Northeast is often slow and infrequent.",
+      "it": "Il paese è enorme e il servizio ferroviario passeggeri fuori dal Nordest è spesso lento e poco frequente."
+    },
+    {
+      "en": "Traveling from Chicago to Los Angeles by train takes more than two days, compared with four hours by plane.",
+      "it": "Viaggiare da Chicago a Los Angeles in treno richiede più di due giorni, contro le quattro ore dell'aereo."
+    },
+    {
+      "en": "For most Americans, giving up flying would mean giving up seeing distant relatives.",
+      "it": "Per la maggior parte degli americani rinunciare all'aereo significherebbe rinunciare a vedere i parenti lontani."
+    },
+    {
+      "en": "Some experts believe that technology will eventually solve the problem.",
+      "it": "Alcuni esperti credono che prima o poi la tecnologia risolverà il problema.",
+      "p": true
+    },
+    {
+      "en": "Airlines are investing in sustainable fuels, and several companies are developing electric planes for short distances.",
+      "it": "Le compagnie aeree stanno investendo in carburanti sostenibili e diverse aziende stanno sviluppando aerei elettrici per le brevi distanze."
+    },
+    {
+      "en": "Others warn that these innovations are decades away from making a real difference.",
+      "it": "Altri avvertono che mancano decenni prima che queste innovazioni facciano una vera differenza."
+    },
+    {
+      "en": "In the meantime, perhaps the most realistic approach is not to stop flying altogether, but to fly less often and to stay longer when we do.",
+      "it": "Nel frattempo, forse l'approccio più realistico non è smettere del tutto di volare, ma volare meno spesso e fermarsi più a lungo quando lo facciamo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "a single round-trip flight",
+      "it": "un solo volo di andata e ritorno"
+    },
+    {
+      "en": "New York",
+      "it": "New York (città)"
+    },
+    {
+      "en": "roughly the same amount of",
+      "it": "all'incirca la stessa quantità di"
+    },
+    {
+      "en": "carbon dioxide",
+      "it": "anidride carbonica"
+    },
+    {
+      "en": "an average person",
+      "it": "una persona media"
+    },
+    {
+      "en": "in an entire year",
+      "it": "in un anno intero"
+    },
+    {
+      "en": "have led some people to question whether",
+      "it": "hanno portato alcune persone a chiedersi se"
+    },
+    {
+      "en": "flying for pleasure",
+      "it": "volare per piacere"
+    },
+    {
+      "en": "can still be justified",
+      "it": "si possa ancora giustificare"
+    },
+    {
+      "en": "a movement known as",
+      "it": "un movimento noto come"
+    },
+    {
+      "en": "flight shame",
+      "it": "vergogna di volare"
+    },
+    {
+      "en": "gained popularity",
+      "it": "si è diffuso"
+    },
+    {
+      "en": "a few years ago",
+      "it": "qualche anno fa"
+    },
+    {
+      "en": "pledged to avoid air travel",
+      "it": "si sono impegnati a evitare l'aereo"
+    },
+    {
+      "en": "whenever possible",
+      "it": "ogni volta che è possibile"
+    },
+    {
+      "en": "take trains instead",
+      "it": "prendere invece il treno"
+    },
+    {
+      "en": "relatively short",
+      "it": "relativamente brevi"
+    },
+    {
+      "en": "rail networks",
+      "it": "reti ferroviarie"
+    },
+    {
+      "en": "well developed",
+      "it": "ben sviluppate"
+    },
+    {
+      "en": "a realistic option",
+      "it": "un'alternativa realistica"
+    },
+    {
+      "en": "night trains",
+      "it": "treni notturni"
+    },
+    {
+      "en": "had almost disappeared",
+      "it": "erano quasi scomparsi"
+    },
+    {
+      "en": "on routes between major cities",
+      "it": "sulle tratte tra le grandi città"
+    },
+    {
+      "en": "the United States",
+      "it": "gli Stati Uniti"
+    },
+    {
+      "en": "the situation is very different",
+      "it": "la situazione è molto diversa"
+    },
+    {
+      "en": "passenger rail service",
+      "it": "servizio ferroviario passeggeri"
+    },
+    {
+      "en": "outside the Northeast",
+      "it": "fuori dal Nordest"
+    },
+    {
+      "en": "slow and infrequent",
+      "it": "lento e poco frequente"
+    },
+    {
+      "en": "Los Angeles",
+      "it": "Los Angeles (città)"
+    },
+    {
+      "en": "takes more than two days",
+      "it": "richiede più di due giorni"
+    },
+    {
+      "en": "compared with",
+      "it": "contro, rispetto a"
+    },
+    {
+      "en": "four hours by plane",
+      "it": "quattro ore in aereo"
+    },
+    {
+      "en": "most Americans",
+      "it": "la maggior parte degli americani"
+    },
+    {
+      "en": "giving up flying",
+      "it": "rinunciare all'aereo"
+    },
+    {
+      "en": "would mean",
+      "it": "significherebbe"
+    },
+    {
+      "en": "distant relatives",
+      "it": "parenti lontani"
+    },
+    {
+      "en": "will eventually solve the problem",
+      "it": "prima o poi risolverà il problema"
+    },
+    {
+      "en": "are investing in",
+      "it": "stanno investendo in"
+    },
+    {
+      "en": "sustainable fuels",
+      "it": "carburanti sostenibili"
+    },
+    {
+      "en": "are developing electric planes",
+      "it": "stanno sviluppando aerei elettrici"
+    },
+    {
+      "en": "for short distances",
+      "it": "per le brevi distanze"
+    },
+    {
+      "en": "are decades away from",
+      "it": "mancano decenni prima di"
+    },
+    {
+      "en": "making a real difference",
+      "it": "fare una vera differenza"
+    },
+    {
+      "en": "in the meantime",
+      "it": "nel frattempo"
+    },
+    {
+      "en": "the most realistic approach",
+      "it": "l'approccio più realistico"
+    },
+    {
+      "en": "stop flying altogether",
+      "it": "smettere del tutto di volare"
+    },
+    {
+      "en": "fly less often",
+      "it": "volare meno spesso"
+    },
+    {
+      "en": "stay longer",
+      "it": "fermarsi più a lungo"
+    },
+    {
+      "en": "when we do",
+      "it": "quando lo facciamo"
+    },
+    {
+      "en": "stop",
+      "it": "smettere"
+    },
+    {
+      "en": "flying",
+      "it": "volare"
+    },
+    {
+      "en": "single",
+      "it": "singolo"
+    },
+    {
+      "en": "round-trip",
+      "it": "di andata e ritorno"
+    },
+    {
+      "en": "flight",
+      "it": "volo"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "produces",
+      "it": "produce"
+    },
+    {
+      "en": "roughly",
+      "it": "all'incirca"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "amount",
+      "it": "quantità"
+    },
+    {
+      "en": "carbon",
+      "it": "carbonio"
+    },
+    {
+      "en": "dioxide",
+      "it": "diossido"
+    },
+    {
+      "en": "average",
+      "it": "medio"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "India",
+      "it": "India"
+    },
+    {
+      "en": "emits",
+      "it": "emette"
+    },
+    {
+      "en": "entire",
+      "it": "intero"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "statistics",
+      "it": "statistiche"
+    },
+    {
+      "en": "led",
+      "it": "portato"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "question",
+      "it": "chiedersi, mettere in dubbio"
+    },
+    {
+      "en": "pleasure",
+      "it": "piacere"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "justified",
+      "it": "giustificato"
+    },
+    {
+      "en": "Sweden",
+      "it": "Svezia"
+    },
+    {
+      "en": "movement",
+      "it": "movimento"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "flygskam",
+      "it": "vergogna di volare (svedese)"
+    },
+    {
+      "en": "shame",
+      "it": "vergogna"
+    },
+    {
+      "en": "gained",
+      "it": "guadagnò"
+    },
+    {
+      "en": "popularity",
+      "it": "popolarità"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "supporters",
+      "it": "sostenitori"
+    },
+    {
+      "en": "pledged",
+      "it": "si impegnarono"
+    },
+    {
+      "en": "avoid",
+      "it": "evitare"
+    },
+    {
+      "en": "air",
+      "it": "aria (air travel: viaggi in aereo)"
+    },
+    {
+      "en": "travel",
+      "it": "viaggi"
+    },
+    {
+      "en": "whenever",
+      "it": "ogni volta che"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "trains",
+      "it": "treni"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "Europe",
+      "it": "Europa"
+    },
+    {
+      "en": "distances",
+      "it": "distanze"
+    },
+    {
+      "en": "relatively",
+      "it": "relativamente"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "rail",
+      "it": "ferroviario"
+    },
+    {
+      "en": "networks",
+      "it": "reti"
+    },
+    {
+      "en": "developed",
+      "it": "sviluppato"
+    },
+    {
+      "en": "realistic",
+      "it": "realistico"
+    },
+    {
+      "en": "option",
+      "it": "alternativa"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "disappeared",
+      "it": "scomparso"
+    },
+    {
+      "en": "returning",
+      "it": "tornando"
+    },
+    {
+      "en": "routes",
+      "it": "tratte"
+    },
+    {
+      "en": "major",
+      "it": "principale, grande"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "United",
+      "it": "uniti"
+    },
+    {
+      "en": "States",
+      "it": "stati"
+    },
+    {
+      "en": "situation",
+      "it": "situazione"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "enormous",
+      "it": "enorme"
+    },
+    {
+      "en": "passenger",
+      "it": "passeggeri"
+    },
+    {
+      "en": "service",
+      "it": "servizio"
+    },
+    {
+      "en": "outside",
+      "it": "fuori da"
+    },
+    {
+      "en": "Northeast",
+      "it": "Nordest"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "slow",
+      "it": "lento"
+    },
+    {
+      "en": "infrequent",
+      "it": "poco frequente"
+    },
+    {
+      "en": "traveling",
+      "it": "viaggiare"
+    },
+    {
+      "en": "Chicago",
+      "it": "Chicago"
+    },
+    {
+      "en": "Los",
+      "it": "Los (in Los Angeles)"
+    },
+    {
+      "en": "Angeles",
+      "it": "Angeles (in Los Angeles)"
+    },
+    {
+      "en": "train",
+      "it": "treno"
+    },
+    {
+      "en": "takes",
+      "it": "richiede"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "compared",
+      "it": "paragonato"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "plane",
+      "it": "aereo"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    },
+    {
+      "en": "giving",
+      "it": "rinunciare (giving up)"
+    },
+    {
+      "en": "mean",
+      "it": "significare"
+    },
+    {
+      "en": "seeing",
+      "it": "vedere"
+    },
+    {
+      "en": "distant",
+      "it": "lontano"
+    },
+    {
+      "en": "relatives",
+      "it": "parenti"
+    },
+    {
+      "en": "experts",
+      "it": "esperti"
+    },
+    {
+      "en": "believe",
+      "it": "credono"
+    },
+    {
+      "en": "technology",
+      "it": "tecnologia"
+    },
+    {
+      "en": "eventually",
+      "it": "prima o poi"
+    },
+    {
+      "en": "solve",
+      "it": "risolvere"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "airlines",
+      "it": "compagnie aeree"
+    },
+    {
+      "en": "investing",
+      "it": "investendo"
+    },
+    {
+      "en": "sustainable",
+      "it": "sostenibile"
+    },
+    {
+      "en": "fuels",
+      "it": "carburanti"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "companies",
+      "it": "aziende"
+    },
+    {
+      "en": "developing",
+      "it": "sviluppando"
+    },
+    {
+      "en": "electric",
+      "it": "elettrico"
+    },
+    {
+      "en": "planes",
+      "it": "aerei"
+    },
+    {
+      "en": "warn",
+      "it": "avvertono"
+    },
+    {
+      "en": "innovations",
+      "it": "innovazioni"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "real",
+      "it": "vero"
+    },
+    {
+      "en": "difference",
+      "it": "differenza"
+    },
+    {
+      "en": "meantime",
+      "it": "frattempo"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "approach",
+      "it": "approccio"
+    },
+    {
+      "en": "altogether",
+      "it": "del tutto"
+    },
+    {
+      "en": "fly",
+      "it": "volare"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "stay",
+      "it": "fermarsi"
+    },
+    {
+      "en": "longer",
+      "it": "più a lungo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "making",
+      "it": "facendo"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    }
+  ]
+}

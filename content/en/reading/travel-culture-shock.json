@@ -1,0 +1,738 @@
+{
+  "id": "en.reading.travel-culture-shock",
+  "level": "B1",
+  "topic": "travel",
+  "title": "Culture Shock in Japan",
+  "titleIt": "Lo shock culturale in Giappone",
+  "sentences": [
+    {
+      "en": "When I moved to Tokyo to teach English, I thought I was well prepared.",
+      "it": "Quando mi sono trasferita a Tokyo per insegnare inglese, pensavo di essere ben preparata."
+    },
+    {
+      "en": "I had read several books about Japanese culture and had learned some basic phrases.",
+      "it": "Avevo letto diversi libri sulla cultura giapponese e avevo imparato qualche frase di base."
+    },
+    {
+      "en": "But nothing could have prepared me for my first few weeks there.",
+      "it": "Ma niente avrebbe potuto prepararmi alle mie prime settimane lì."
+    },
+    {
+      "en": "Everything was different, from the food to the way people behaved on the train.",
+      "it": "Era tutto diverso, dal cibo al modo in cui la gente si comportava in treno.",
+      "p": true
+    },
+    {
+      "en": "On the subway, nobody talked on the phone, and it was so quiet that I felt embarrassed when my bag made a noise.",
+      "it": "In metropolitana nessuno parlava al telefono e c'era così silenzio che mi sentivo in imbarazzo quando la mia borsa faceva rumore."
+    },
+    {
+      "en": "At restaurants, I didn't know whether I should leave a tip.",
+      "it": "Al ristorante non sapevo se dovessi lasciare la mancia."
+    },
+    {
+      "en": "When I tried, the waiter ran after me to give the money back!",
+      "it": "Quando ci ho provato, il cameriere mi è corso dietro per restituirmi i soldi!"
+    },
+    {
+      "en": "I also made some embarrassing mistakes.",
+      "it": "Ho fatto anche qualche errore imbarazzante.",
+      "p": true
+    },
+    {
+      "en": "Once, I walked into a friend's house with my shoes on, and everyone went silent.",
+      "it": "Una volta sono entrata in casa di un'amica con le scarpe e sono rimasti tutti zitti."
+    },
+    {
+      "en": "Another time, I stuck my chopsticks straight up in my bowl of rice, which is something people only do at funerals.",
+      "it": "Un'altra volta ho piantato le bacchette dritte nella ciotola di riso, cosa che si fa solo ai funerali."
+    },
+    {
+      "en": "After about two months, things started to change.",
+      "it": "Dopo circa due mesi le cose hanno cominciato a cambiare.",
+      "p": true
+    },
+    {
+      "en": "I began to understand the unwritten rules, and I even started to appreciate them.",
+      "it": "Ho cominciato a capire le regole non scritte e ho perfino cominciato ad apprezzarle."
+    },
+    {
+      "en": "I loved how clean and safe the city was, and how polite people were.",
+      "it": "Adoravo quanto fosse pulita e sicura la città e quanto fosse educata la gente."
+    },
+    {
+      "en": "When I went back home after two years, I experienced a new kind of culture shock: everything in America seemed so loud!",
+      "it": "Quando sono tornata a casa dopo due anni, ho provato un nuovo tipo di shock culturale: in America tutto mi sembrava così rumoroso!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "culture shock",
+      "it": "shock culturale"
+    },
+    {
+      "en": "moved to Tokyo",
+      "it": "mi sono trasferita a Tokyo"
+    },
+    {
+      "en": "teach English",
+      "it": "insegnare inglese"
+    },
+    {
+      "en": "well prepared",
+      "it": "ben preparata"
+    },
+    {
+      "en": "several books about Japanese culture",
+      "it": "diversi libri sulla cultura giapponese"
+    },
+    {
+      "en": "some basic phrases",
+      "it": "qualche frase di base"
+    },
+    {
+      "en": "nothing could have prepared me for",
+      "it": "niente avrebbe potuto prepararmi a"
+    },
+    {
+      "en": "my first few weeks",
+      "it": "le mie prime settimane"
+    },
+    {
+      "en": "from the food to",
+      "it": "dal cibo a"
+    },
+    {
+      "en": "the way people behaved",
+      "it": "il modo in cui la gente si comportava"
+    },
+    {
+      "en": "on the train",
+      "it": "in treno"
+    },
+    {
+      "en": "on the subway",
+      "it": "in metropolitana"
+    },
+    {
+      "en": "talked on the phone",
+      "it": "parlava al telefono"
+    },
+    {
+      "en": "I felt embarrassed",
+      "it": "mi sentivo in imbarazzo"
+    },
+    {
+      "en": "made a noise",
+      "it": "faceva rumore"
+    },
+    {
+      "en": "whether I should leave a tip",
+      "it": "se dovessi lasciare la mancia"
+    },
+    {
+      "en": "ran after me",
+      "it": "mi è corso dietro"
+    },
+    {
+      "en": "give the money back",
+      "it": "restituirmi i soldi"
+    },
+    {
+      "en": "some embarrassing mistakes",
+      "it": "qualche errore imbarazzante"
+    },
+    {
+      "en": "walked into a friend's house",
+      "it": "sono entrata in casa di un'amica"
+    },
+    {
+      "en": "with my shoes on",
+      "it": "con le scarpe"
+    },
+    {
+      "en": "went silent",
+      "it": "sono rimasti zitti"
+    },
+    {
+      "en": "another time",
+      "it": "un'altra volta"
+    },
+    {
+      "en": "stuck my chopsticks straight up",
+      "it": "ho piantato le bacchette dritte"
+    },
+    {
+      "en": "bowl of rice",
+      "it": "ciotola di riso"
+    },
+    {
+      "en": "at funerals",
+      "it": "ai funerali"
+    },
+    {
+      "en": "after about two months",
+      "it": "dopo circa due mesi"
+    },
+    {
+      "en": "things started to change",
+      "it": "le cose hanno cominciato a cambiare"
+    },
+    {
+      "en": "the unwritten rules",
+      "it": "le regole non scritte"
+    },
+    {
+      "en": "I even started to appreciate them",
+      "it": "ho perfino cominciato ad apprezzarle"
+    },
+    {
+      "en": "clean and safe",
+      "it": "pulita e sicura"
+    },
+    {
+      "en": "how polite people were",
+      "it": "quanto fosse educata la gente"
+    },
+    {
+      "en": "went back home",
+      "it": "sono tornata a casa"
+    },
+    {
+      "en": "after two years",
+      "it": "dopo due anni"
+    },
+    {
+      "en": "I experienced",
+      "it": "ho provato"
+    },
+    {
+      "en": "a new kind of",
+      "it": "un nuovo tipo di"
+    },
+    {
+      "en": "seemed so loud",
+      "it": "sembrava così rumoroso"
+    },
+    {
+      "en": "culture",
+      "it": "cultura"
+    },
+    {
+      "en": "shock",
+      "it": "shock"
+    },
+    {
+      "en": "moved",
+      "it": "mi trasferii"
+    },
+    {
+      "en": "Tokyo",
+      "it": "Tokyo"
+    },
+    {
+      "en": "teach",
+      "it": "insegnare"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "thought",
+      "it": "pensavo"
+    },
+    {
+      "en": "prepared",
+      "it": "preparato"
+    },
+    {
+      "en": "read",
+      "it": "letto"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "Japanese",
+      "it": "giapponese"
+    },
+    {
+      "en": "learned",
+      "it": "imparato"
+    },
+    {
+      "en": "basic",
+      "it": "di base"
+    },
+    {
+      "en": "phrases",
+      "it": "frasi"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "people",
+      "it": "gente, persone"
+    },
+    {
+      "en": "behaved",
+      "it": "si comportava"
+    },
+    {
+      "en": "train",
+      "it": "treno"
+    },
+    {
+      "en": "subway",
+      "it": "metropolitana"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "talked",
+      "it": "parlava"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "quiet",
+      "it": "silenzioso"
+    },
+    {
+      "en": "felt",
+      "it": "mi sentivo"
+    },
+    {
+      "en": "embarrassed",
+      "it": "imbarazzato"
+    },
+    {
+      "en": "bag",
+      "it": "borsa"
+    },
+    {
+      "en": "noise",
+      "it": "rumore"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare"
+    },
+    {
+      "en": "tip",
+      "it": "mancia"
+    },
+    {
+      "en": "tried",
+      "it": "provai"
+    },
+    {
+      "en": "waiter",
+      "it": "cameriere"
+    },
+    {
+      "en": "ran",
+      "it": "corse"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "embarrassing",
+      "it": "imbarazzante"
+    },
+    {
+      "en": "mistakes",
+      "it": "errori"
+    },
+    {
+      "en": "walked",
+      "it": "entrai (walked into)"
+    },
+    {
+      "en": "friend's",
+      "it": "di un'amica"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "shoes",
+      "it": "scarpe"
+    },
+    {
+      "en": "silent",
+      "it": "zitto, silenzioso"
+    },
+    {
+      "en": "time",
+      "it": "volta"
+    },
+    {
+      "en": "stuck",
+      "it": "piantai, infilai"
+    },
+    {
+      "en": "chopsticks",
+      "it": "bacchette"
+    },
+    {
+      "en": "straight",
+      "it": "dritto"
+    },
+    {
+      "en": "bowl",
+      "it": "ciotola"
+    },
+    {
+      "en": "rice",
+      "it": "riso"
+    },
+    {
+      "en": "funerals",
+      "it": "funerali"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "change",
+      "it": "cambiare"
+    },
+    {
+      "en": "began",
+      "it": "cominciai"
+    },
+    {
+      "en": "understand",
+      "it": "capire"
+    },
+    {
+      "en": "unwritten",
+      "it": "non scritto"
+    },
+    {
+      "en": "rules",
+      "it": "regole"
+    },
+    {
+      "en": "appreciate",
+      "it": "apprezzare"
+    },
+    {
+      "en": "loved",
+      "it": "adoravo"
+    },
+    {
+      "en": "clean",
+      "it": "pulito"
+    },
+    {
+      "en": "safe",
+      "it": "sicuro"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "polite",
+      "it": "educato"
+    },
+    {
+      "en": "went",
+      "it": "tornai"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "experienced",
+      "it": "provai"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "America",
+      "it": "America"
+    },
+    {
+      "en": "seemed",
+      "it": "sembrava"
+    },
+    {
+      "en": "loud",
+      "it": "rumoroso"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "started",
+      "it": "cominciò"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    }
+  ]
+}

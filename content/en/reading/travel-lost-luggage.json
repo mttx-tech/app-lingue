@@ -1,0 +1,558 @@
+{
+  "id": "en.reading.travel-lost-luggage",
+  "level": "A2",
+  "topic": "travel",
+  "title": "Where Is My Suitcase?",
+  "titleIt": "Dov'è la mia valigia?",
+  "sentences": [
+    {
+      "en": "Last summer, I flew from New York to Seattle for my best friend's wedding.",
+      "it": "L'estate scorsa sono andato in aereo da New York a Seattle per il matrimonio del mio migliore amico."
+    },
+    {
+      "en": "I had to change planes in Chicago, and I only had forty minutes between flights.",
+      "it": "Dovevo cambiare aereo a Chicago e avevo solo quaranta minuti tra un volo e l'altro."
+    },
+    {
+      "en": "I ran through the airport and arrived at the gate just in time.",
+      "it": "Ho attraversato l'aeroporto di corsa e sono arrivato al gate appena in tempo."
+    },
+    {
+      "en": "Unfortunately, my suitcase wasn't as fast as I was.",
+      "it": "Purtroppo la mia valigia non è stata veloce quanto me.",
+      "p": true
+    },
+    {
+      "en": "In Seattle, I waited at the baggage claim for half an hour, but it never appeared.",
+      "it": "A Seattle ho aspettato al ritiro bagagli per mezz'ora, ma non è mai comparsa."
+    },
+    {
+      "en": "I went to the airline's lost luggage office and filled out a form.",
+      "it": "Sono andato all'ufficio bagagli smarriti della compagnia aerea e ho compilato un modulo."
+    },
+    {
+      "en": "The woman at the desk said that my bag was probably still in Chicago.",
+      "it": "La donna allo sportello ha detto che probabilmente la mia valigia era ancora a Chicago."
+    },
+    {
+      "en": "The problem was that my suit for the wedding was inside it!",
+      "it": "Il problema era che il vestito per il matrimonio era lì dentro!",
+      "p": true
+    },
+    {
+      "en": "The wedding was the next afternoon, so I had to go shopping that evening.",
+      "it": "Il matrimonio era il pomeriggio seguente, quindi quella sera sono dovuto andare a fare compere."
+    },
+    {
+      "en": "I bought a new suit, a shirt, and a pair of shoes.",
+      "it": "Ho comprato un abito nuovo, una camicia e un paio di scarpe."
+    },
+    {
+      "en": "My suitcase arrived at my hotel two days later, after the wedding.",
+      "it": "La valigia è arrivata al mio albergo due giorni dopo, a matrimonio finito.",
+      "p": true
+    },
+    {
+      "en": "The airline paid for some of my new clothes, but not all of them.",
+      "it": "La compagnia aerea mi ha rimborsato una parte dei vestiti nuovi, ma non tutti."
+    },
+    {
+      "en": "Now I always pack important things in my carry-on bag.",
+      "it": "Ora metto sempre le cose importanti nel bagaglio a mano."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "last summer",
+      "it": "l'estate scorsa"
+    },
+    {
+      "en": "flew from New York to Seattle",
+      "it": "sono andato in aereo da New York a Seattle"
+    },
+    {
+      "en": "my best friend's wedding",
+      "it": "il matrimonio del mio migliore amico"
+    },
+    {
+      "en": "I had to change planes",
+      "it": "dovevo cambiare aereo"
+    },
+    {
+      "en": "between flights",
+      "it": "tra un volo e l'altro"
+    },
+    {
+      "en": "ran through the airport",
+      "it": "ho attraversato l'aeroporto di corsa"
+    },
+    {
+      "en": "arrived at the gate",
+      "it": "sono arrivato al gate"
+    },
+    {
+      "en": "just in time",
+      "it": "appena in tempo"
+    },
+    {
+      "en": "wasn't as fast as I was",
+      "it": "non è stata veloce quanto me"
+    },
+    {
+      "en": "baggage claim",
+      "it": "ritiro bagagli"
+    },
+    {
+      "en": "for half an hour",
+      "it": "per mezz'ora"
+    },
+    {
+      "en": "it never appeared",
+      "it": "non è mai comparsa"
+    },
+    {
+      "en": "lost luggage office",
+      "it": "ufficio bagagli smarriti"
+    },
+    {
+      "en": "filled out a form",
+      "it": "ho compilato un modulo"
+    },
+    {
+      "en": "the woman at the desk",
+      "it": "la donna allo sportello"
+    },
+    {
+      "en": "was probably still in Chicago",
+      "it": "probabilmente era ancora a Chicago"
+    },
+    {
+      "en": "my suit for the wedding",
+      "it": "il mio vestito per il matrimonio"
+    },
+    {
+      "en": "the next afternoon",
+      "it": "il pomeriggio seguente"
+    },
+    {
+      "en": "I had to go shopping",
+      "it": "sono dovuto andare a fare compere"
+    },
+    {
+      "en": "that evening",
+      "it": "quella sera"
+    },
+    {
+      "en": "a pair of shoes",
+      "it": "un paio di scarpe"
+    },
+    {
+      "en": "two days later",
+      "it": "due giorni dopo"
+    },
+    {
+      "en": "paid for some of",
+      "it": "ha rimborsato una parte di"
+    },
+    {
+      "en": "not all of them",
+      "it": "non tutti"
+    },
+    {
+      "en": "carry-on bag",
+      "it": "bagaglio a mano"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "flew",
+      "it": "volai"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "Seattle",
+      "it": "Seattle (città)"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "friend's",
+      "it": "dell'amico"
+    },
+    {
+      "en": "wedding",
+      "it": "matrimonio"
+    },
+    {
+      "en": "change",
+      "it": "cambiare"
+    },
+    {
+      "en": "planes",
+      "it": "aerei"
+    },
+    {
+      "en": "Chicago",
+      "it": "Chicago (città)"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "flights",
+      "it": "voli"
+    },
+    {
+      "en": "ran",
+      "it": "corsi"
+    },
+    {
+      "en": "airport",
+      "it": "aeroporto"
+    },
+    {
+      "en": "arrived",
+      "it": "arrivai"
+    },
+    {
+      "en": "gate",
+      "it": "uscita d'imbarco"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "unfortunately",
+      "it": "purtroppo"
+    },
+    {
+      "en": "suitcase",
+      "it": "valigia"
+    },
+    {
+      "en": "fast",
+      "it": "veloce"
+    },
+    {
+      "en": "waited",
+      "it": "aspettai"
+    },
+    {
+      "en": "baggage",
+      "it": "bagagli"
+    },
+    {
+      "en": "claim",
+      "it": "ritiro"
+    },
+    {
+      "en": "half",
+      "it": "mezzo"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "appeared",
+      "it": "comparve"
+    },
+    {
+      "en": "went",
+      "it": "andai"
+    },
+    {
+      "en": "airline's",
+      "it": "della compagnia aerea"
+    },
+    {
+      "en": "lost",
+      "it": "smarrito"
+    },
+    {
+      "en": "luggage",
+      "it": "bagagli"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "filled",
+      "it": "compilai (filled out)"
+    },
+    {
+      "en": "form",
+      "it": "modulo"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "desk",
+      "it": "sportello, banco"
+    },
+    {
+      "en": "said",
+      "it": "disse"
+    },
+    {
+      "en": "bag",
+      "it": "valigia, borsa"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "suit",
+      "it": "abito da uomo"
+    },
+    {
+      "en": "inside",
+      "it": "dentro"
+    },
+    {
+      "en": "next",
+      "it": "successivo"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "shopping",
+      "it": "fare compere"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "bought",
+      "it": "comprai"
+    },
+    {
+      "en": "shirt",
+      "it": "camicia"
+    },
+    {
+      "en": "pair",
+      "it": "paio"
+    },
+    {
+      "en": "shoes",
+      "it": "scarpe"
+    },
+    {
+      "en": "hotel",
+      "it": "albergo"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "airline",
+      "it": "compagnia aerea"
+    },
+    {
+      "en": "paid",
+      "it": "pagò"
+    },
+    {
+      "en": "clothes",
+      "it": "vestiti"
+    },
+    {
+      "en": "pack",
+      "it": "metto (in valigia)"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "carry-on",
+      "it": "a mano (bagaglio)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "wasn't",
+      "it": "non era"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    }
+  ]
+}

@@ -1,0 +1,892 @@
+{
+  "id": "en.reading.city-parking-ticket",
+  "level": "B1",
+  "topic": "city",
+  "title": "A Parking Ticket",
+  "titleIt": "Una multa per divieto di sosta",
+  "speakers": {
+    "A": "Olivia",
+    "B": "Marcus"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Oh, come on! There's a ticket on my windshield!",
+      "it": "Oh, ma dai! C'è una multa sul parabrezza!",
+      "speaker": "B"
+    },
+    {
+      "en": "What? We were only gone for forty minutes.",
+      "it": "Cosa? Siamo stati via solo quaranta minuti.",
+      "speaker": "A"
+    },
+    {
+      "en": "Let me see... \"Parking in a loading zone. Fine: seventy-five dollars.\"",
+      "it": "Fammi vedere... «Sosta in zona di carico e scarico. Multa: settantacinque dollari.»",
+      "speaker": "B"
+    },
+    {
+      "en": "A loading zone? But there's no sign here.",
+      "it": "Zona di carico e scarico? Ma qui non c'è nessun cartello.",
+      "speaker": "A"
+    },
+    {
+      "en": "Wait, look. There's a small sign on that pole, behind the tree.",
+      "it": "Aspetta, guarda. C'è un cartellino su quel palo, dietro l'albero.",
+      "speaker": "B"
+    },
+    {
+      "en": "You can barely see it! That's not fair.",
+      "it": "Si vede a malapena! Non è giusto.",
+      "speaker": "A"
+    },
+    {
+      "en": "It says \"Loading zone, seven a.m. to six p.m., Monday to Saturday.\"",
+      "it": "Dice «Zona di carico e scarico, dalle sette alle diciotto, dal lunedì al sabato».",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "And what time is it now?",
+      "it": "E che ore sono adesso?",
+      "speaker": "A"
+    },
+    {
+      "en": "Five thirty. So technically, they're right.",
+      "it": "Le cinque e mezza. Quindi, tecnicamente, hanno ragione.",
+      "speaker": "B"
+    },
+    {
+      "en": "But the sign is hidden by the branches. You should contest the ticket.",
+      "it": "Ma il cartello è nascosto dai rami. Dovresti contestare la multa.",
+      "speaker": "A"
+    },
+    {
+      "en": "Is that even possible?",
+      "it": "Si può fare?",
+      "speaker": "B"
+    },
+    {
+      "en": "Sure. My brother did it last year, and he didn't have to pay.",
+      "it": "Certo. Mio fratello l'ha fatto l'anno scorso e non ha dovuto pagare.",
+      "speaker": "A"
+    },
+    {
+      "en": "How did he do it?",
+      "it": "Come ha fatto?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "He took photos of the sign and sent them to the city with a written explanation.",
+      "it": "Ha fatto delle foto al cartello e le ha mandate al comune con una spiegazione scritta.",
+      "speaker": "A"
+    },
+    {
+      "en": "You can do it all online now.",
+      "it": "Adesso si può fare tutto online.",
+      "speaker": "A"
+    },
+    {
+      "en": "Okay, let's take some pictures before it gets dark.",
+      "it": "Va bene, facciamo qualche foto prima che faccia buio.",
+      "speaker": "B"
+    },
+    {
+      "en": "Take one from where you parked, so they can see the sign isn't visible from the car.",
+      "it": "Fanne una da dove hai parcheggiato, così vedono che il cartello non si vede dalla macchina.",
+      "speaker": "A"
+    },
+    {
+      "en": "Good thinking. And one up close, to show the branches covering it.",
+      "it": "Buona idea. E una da vicino, per mostrare i rami che lo coprono.",
+      "speaker": "B"
+    },
+    {
+      "en": "Exactly. And take a picture of the ticket, too.",
+      "it": "Esatto. E fai una foto anche alla multa.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "How long does it take for them to decide?",
+      "it": "Quanto ci mettono a decidere?",
+      "speaker": "B"
+    },
+    {
+      "en": "My brother waited about a month.",
+      "it": "Mio fratello ha aspettato circa un mese.",
+      "speaker": "A"
+    },
+    {
+      "en": "But be careful: you have to contest it within twenty-one days, or the fine goes up.",
+      "it": "Ma attento: devi contestarla entro ventuno giorni, altrimenti la multa aumenta.",
+      "speaker": "A"
+    },
+    {
+      "en": "I'll do it tonight. If it works, dinner's on me.",
+      "it": "Lo faccio stasera. Se funziona, la cena la offro io.",
+      "speaker": "B"
+    },
+    {
+      "en": "And if it doesn't?",
+      "it": "E se non funziona?",
+      "speaker": "A"
+    },
+    {
+      "en": "Then we're taking the bus next time!",
+      "it": "Allora la prossima volta prendiamo l'autobus!",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "come on",
+      "it": "ma dai"
+    },
+    {
+      "en": "on my windshield",
+      "it": "sul parabrezza"
+    },
+    {
+      "en": "we were only gone for forty minutes",
+      "it": "siamo stati via solo quaranta minuti"
+    },
+    {
+      "en": "let me see",
+      "it": "fammi vedere"
+    },
+    {
+      "en": "parking in a loading zone",
+      "it": "sosta in zona di carico e scarico"
+    },
+    {
+      "en": "loading zone",
+      "it": "zona di carico e scarico"
+    },
+    {
+      "en": "seventy-five dollars",
+      "it": "settantacinque dollari"
+    },
+    {
+      "en": "there's no sign here",
+      "it": "qui non c'è nessun cartello"
+    },
+    {
+      "en": "a small sign",
+      "it": "un cartellino"
+    },
+    {
+      "en": "on that pole",
+      "it": "su quel palo"
+    },
+    {
+      "en": "behind the tree",
+      "it": "dietro l'albero"
+    },
+    {
+      "en": "you can barely see it",
+      "it": "si vede a malapena"
+    },
+    {
+      "en": "that's not fair",
+      "it": "non è giusto"
+    },
+    {
+      "en": "seven a.m. to six p.m.",
+      "it": "dalle sette alle diciotto"
+    },
+    {
+      "en": "Monday to Saturday",
+      "it": "dal lunedì al sabato"
+    },
+    {
+      "en": "what time is it now",
+      "it": "che ore sono adesso"
+    },
+    {
+      "en": "five thirty",
+      "it": "le cinque e mezza"
+    },
+    {
+      "en": "they're right",
+      "it": "hanno ragione"
+    },
+    {
+      "en": "is hidden by the branches",
+      "it": "è nascosto dai rami"
+    },
+    {
+      "en": "contest the ticket",
+      "it": "contestare la multa"
+    },
+    {
+      "en": "is that even possible",
+      "it": "si può fare"
+    },
+    {
+      "en": "last year",
+      "it": "l'anno scorso"
+    },
+    {
+      "en": "he didn't have to pay",
+      "it": "non ha dovuto pagare"
+    },
+    {
+      "en": "how did he do it",
+      "it": "come ha fatto"
+    },
+    {
+      "en": "took photos of the sign",
+      "it": "ha fatto delle foto al cartello"
+    },
+    {
+      "en": "sent them to the city",
+      "it": "le ha mandate al comune"
+    },
+    {
+      "en": "a written explanation",
+      "it": "una spiegazione scritta"
+    },
+    {
+      "en": "do it all online",
+      "it": "fare tutto online"
+    },
+    {
+      "en": "take some pictures",
+      "it": "facciamo qualche foto"
+    },
+    {
+      "en": "before it gets dark",
+      "it": "prima che faccia buio"
+    },
+    {
+      "en": "from where you parked",
+      "it": "da dove hai parcheggiato"
+    },
+    {
+      "en": "isn't visible from the car",
+      "it": "non si vede dalla macchina"
+    },
+    {
+      "en": "good thinking",
+      "it": "buona idea"
+    },
+    {
+      "en": "up close",
+      "it": "da vicino"
+    },
+    {
+      "en": "the branches covering it",
+      "it": "i rami che lo coprono"
+    },
+    {
+      "en": "how long does it take",
+      "it": "quanto ci mettono"
+    },
+    {
+      "en": "about a month",
+      "it": "circa un mese"
+    },
+    {
+      "en": "be careful",
+      "it": "attento"
+    },
+    {
+      "en": "within twenty-one days",
+      "it": "entro ventuno giorni"
+    },
+    {
+      "en": "the fine goes up",
+      "it": "la multa aumenta"
+    },
+    {
+      "en": "if it works",
+      "it": "se funziona"
+    },
+    {
+      "en": "dinner's on me",
+      "it": "la cena la offro io"
+    },
+    {
+      "en": "we're taking the bus",
+      "it": "prendiamo l'autobus"
+    },
+    {
+      "en": "next time",
+      "it": "la prossima volta"
+    },
+    {
+      "en": "parking",
+      "it": "sosta, parcheggio"
+    },
+    {
+      "en": "ticket",
+      "it": "multa"
+    },
+    {
+      "en": "Olivia",
+      "it": "Olivia (nome)"
+    },
+    {
+      "en": "Marcus",
+      "it": "Marcus (nome)"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "come",
+      "it": "dai (come on)"
+    },
+    {
+      "en": "windshield",
+      "it": "parabrezza"
+    },
+    {
+      "en": "gone",
+      "it": "via"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "loading",
+      "it": "carico"
+    },
+    {
+      "en": "zone",
+      "it": "zona"
+    },
+    {
+      "en": "fine",
+      "it": "multa"
+    },
+    {
+      "en": "seventy-five",
+      "it": "settantacinque"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "sign",
+      "it": "cartello"
+    },
+    {
+      "en": "wait",
+      "it": "aspetta"
+    },
+    {
+      "en": "look",
+      "it": "guarda"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "pole",
+      "it": "palo"
+    },
+    {
+      "en": "tree",
+      "it": "albero"
+    },
+    {
+      "en": "barely",
+      "it": "a malapena"
+    },
+    {
+      "en": "fair",
+      "it": "giusto"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "a.m.",
+      "it": "di mattina"
+    },
+    {
+      "en": "p.m.",
+      "it": "di pomeriggio"
+    },
+    {
+      "en": "Monday",
+      "it": "lunedì"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "time",
+      "it": "ora"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "technically",
+      "it": "tecnicamente"
+    },
+    {
+      "en": "right",
+      "it": "ragione"
+    },
+    {
+      "en": "hidden",
+      "it": "nascosto"
+    },
+    {
+      "en": "branches",
+      "it": "rami"
+    },
+    {
+      "en": "contest",
+      "it": "contestare"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "pay",
+      "it": "pagare"
+    },
+    {
+      "en": "took",
+      "it": "fece"
+    },
+    {
+      "en": "photos",
+      "it": "foto"
+    },
+    {
+      "en": "sent",
+      "it": "mandò"
+    },
+    {
+      "en": "city",
+      "it": "comune, città"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "explanation",
+      "it": "spiegazione"
+    },
+    {
+      "en": "online",
+      "it": "online"
+    },
+    {
+      "en": "take",
+      "it": "fare"
+    },
+    {
+      "en": "pictures",
+      "it": "foto"
+    },
+    {
+      "en": "gets",
+      "it": "diventa"
+    },
+    {
+      "en": "dark",
+      "it": "buio"
+    },
+    {
+      "en": "parked",
+      "it": "parcheggiato"
+    },
+    {
+      "en": "visible",
+      "it": "visibile"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "thinking",
+      "it": "pensata, idea"
+    },
+    {
+      "en": "close",
+      "it": "vicino (up close: da vicino)"
+    },
+    {
+      "en": "show",
+      "it": "mostrare"
+    },
+    {
+      "en": "covering",
+      "it": "che coprono"
+    },
+    {
+      "en": "exactly",
+      "it": "esatto"
+    },
+    {
+      "en": "long",
+      "it": "a lungo (how long: quanto tempo)"
+    },
+    {
+      "en": "decide",
+      "it": "decidere"
+    },
+    {
+      "en": "waited",
+      "it": "aspettò"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "careful",
+      "it": "attento"
+    },
+    {
+      "en": "twenty-one",
+      "it": "ventuno"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "goes",
+      "it": "va (goes up: aumenta)"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "works",
+      "it": "funziona"
+    },
+    {
+      "en": "dinner's",
+      "it": "la cena è"
+    },
+    {
+      "en": "taking",
+      "it": "prendendo"
+    },
+    {
+      "en": "bus",
+      "it": "autobus"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "doesn't",
+      "it": "non (lui, lei)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "within",
+      "it": "entro, nel giro di"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "picture",
+      "it": "foto, immagine"
+    }
+  ]
+}

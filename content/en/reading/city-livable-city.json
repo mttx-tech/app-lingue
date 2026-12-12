@@ -1,0 +1,730 @@
+{
+  "id": "en.reading.city-livable-city",
+  "level": "B1",
+  "topic": "city",
+  "title": "What Makes a City Great to Live In?",
+  "titleIt": "Che cosa rende una città bella da vivere?",
+  "sentences": [
+    {
+      "en": "Every year, several magazines publish lists of the \"most livable cities\" in the world.",
+      "it": "Ogni anno diverse riviste pubblicano classifiche delle città «più vivibili» del mondo."
+    },
+    {
+      "en": "Cities like Vienna, Copenhagen, Melbourne, and Vancouver are often near the top.",
+      "it": "Città come Vienna, Copenaghen, Melbourne e Vancouver sono spesso ai primi posti."
+    },
+    {
+      "en": "But what exactly makes a city a good place to live?",
+      "it": "Ma che cosa rende esattamente una città un buon posto in cui vivere?"
+    },
+    {
+      "en": "The experts who create these lists usually look at the same things.",
+      "it": "Gli esperti che compilano queste classifiche di solito guardano alle stesse cose.",
+      "p": true
+    },
+    {
+      "en": "Safety is one of the most important: people want to feel comfortable walking home at night.",
+      "it": "La sicurezza è una delle più importanti: la gente vuole sentirsi tranquilla quando torna a casa a piedi la sera."
+    },
+    {
+      "en": "Good healthcare and education are also essential, especially for families with children.",
+      "it": "Anche una buona sanità e una buona istruzione sono essenziali, soprattutto per le famiglie con figli."
+    },
+    {
+      "en": "Public transportation is another key factor.",
+      "it": "Anche i trasporti pubblici sono un fattore chiave."
+    },
+    {
+      "en": "In the best cities, you can get almost anywhere quickly and cheaply without a car.",
+      "it": "Nelle città migliori si può arrivare quasi ovunque in fretta e spendendo poco, senza macchina."
+    },
+    {
+      "en": "Green spaces matter a lot too.",
+      "it": "Anche gli spazi verdi contano molto.",
+      "p": true
+    },
+    {
+      "en": "Studies show that people who live near parks are healthier and happier.",
+      "it": "Gli studi dimostrano che chi vive vicino a un parco è più sano e più felice."
+    },
+    {
+      "en": "Culture is important as well: museums, theaters, restaurants, and festivals give a city its personality.",
+      "it": "Anche la cultura è importante: musei, teatri, ristoranti e festival danno a una città la sua personalità."
+    },
+    {
+      "en": "However, these lists have one big weakness: they don't always consider the cost of living.",
+      "it": "Però queste classifiche hanno un grosso punto debole: non sempre considerano il costo della vita.",
+      "p": true
+    },
+    {
+      "en": "A beautiful, safe city isn't very livable if you can't afford to pay the rent.",
+      "it": "Una città bella e sicura non è molto vivibile se non puoi permetterti di pagare l'affitto."
+    },
+    {
+      "en": "In the end, the best city to live in depends on who you are.",
+      "it": "Alla fine la città migliore in cui vivere dipende da chi sei."
+    },
+    {
+      "en": "A young musician and a retired couple will probably give very different answers.",
+      "it": "Un giovane musicista e una coppia di pensionati daranno probabilmente risposte molto diverse."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "every year",
+      "it": "ogni anno"
+    },
+    {
+      "en": "several magazines",
+      "it": "diverse riviste"
+    },
+    {
+      "en": "publish lists of",
+      "it": "pubblicano classifiche di"
+    },
+    {
+      "en": "the most livable cities",
+      "it": "le città più vivibili"
+    },
+    {
+      "en": "in the world",
+      "it": "del mondo"
+    },
+    {
+      "en": "near the top",
+      "it": "ai primi posti"
+    },
+    {
+      "en": "what exactly makes",
+      "it": "che cosa rende esattamente"
+    },
+    {
+      "en": "a good place to live",
+      "it": "un buon posto in cui vivere"
+    },
+    {
+      "en": "the experts who create these lists",
+      "it": "gli esperti che compilano queste classifiche"
+    },
+    {
+      "en": "look at the same things",
+      "it": "guardano alle stesse cose"
+    },
+    {
+      "en": "one of the most important",
+      "it": "una delle più importanti"
+    },
+    {
+      "en": "feel comfortable",
+      "it": "sentirsi tranquilla"
+    },
+    {
+      "en": "walking home at night",
+      "it": "tornare a casa a piedi la sera"
+    },
+    {
+      "en": "good healthcare and education",
+      "it": "una buona sanità e una buona istruzione"
+    },
+    {
+      "en": "families with children",
+      "it": "famiglie con figli"
+    },
+    {
+      "en": "public transportation",
+      "it": "trasporti pubblici"
+    },
+    {
+      "en": "another key factor",
+      "it": "un altro fattore chiave"
+    },
+    {
+      "en": "get almost anywhere",
+      "it": "arrivare quasi ovunque"
+    },
+    {
+      "en": "quickly and cheaply",
+      "it": "in fretta e spendendo poco"
+    },
+    {
+      "en": "without a car",
+      "it": "senza macchina"
+    },
+    {
+      "en": "green spaces",
+      "it": "spazi verdi"
+    },
+    {
+      "en": "matter a lot too",
+      "it": "contano molto anche"
+    },
+    {
+      "en": "studies show that",
+      "it": "gli studi dimostrano che"
+    },
+    {
+      "en": "near parks",
+      "it": "vicino a un parco"
+    },
+    {
+      "en": "healthier and happier",
+      "it": "più sani e più felici"
+    },
+    {
+      "en": "as well",
+      "it": "anche"
+    },
+    {
+      "en": "give a city its personality",
+      "it": "danno a una città la sua personalità"
+    },
+    {
+      "en": "one big weakness",
+      "it": "un grosso punto debole"
+    },
+    {
+      "en": "consider the cost of living",
+      "it": "considerano il costo della vita"
+    },
+    {
+      "en": "cost of living",
+      "it": "costo della vita"
+    },
+    {
+      "en": "if you can't afford to pay the rent",
+      "it": "se non puoi permetterti di pagare l'affitto"
+    },
+    {
+      "en": "in the end",
+      "it": "alla fine"
+    },
+    {
+      "en": "depends on who you are",
+      "it": "dipende da chi sei"
+    },
+    {
+      "en": "a young musician",
+      "it": "un giovane musicista"
+    },
+    {
+      "en": "a retired couple",
+      "it": "una coppia di pensionati"
+    },
+    {
+      "en": "very different answers",
+      "it": "risposte molto diverse"
+    },
+    {
+      "en": "makes",
+      "it": "rende"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "live",
+      "it": "vivere"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "magazines",
+      "it": "riviste"
+    },
+    {
+      "en": "publish",
+      "it": "pubblicano"
+    },
+    {
+      "en": "lists",
+      "it": "classifiche, liste"
+    },
+    {
+      "en": "livable",
+      "it": "vivibile"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "Vienna",
+      "it": "Vienna"
+    },
+    {
+      "en": "Copenhagen",
+      "it": "Copenaghen"
+    },
+    {
+      "en": "Melbourne",
+      "it": "Melbourne"
+    },
+    {
+      "en": "Vancouver",
+      "it": "Vancouver"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "top",
+      "it": "cima"
+    },
+    {
+      "en": "exactly",
+      "it": "esattamente"
+    },
+    {
+      "en": "place",
+      "it": "posto"
+    },
+    {
+      "en": "experts",
+      "it": "esperti"
+    },
+    {
+      "en": "create",
+      "it": "creano, compilano"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "look",
+      "it": "guardano"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "safety",
+      "it": "sicurezza"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "people",
+      "it": "gente, persone"
+    },
+    {
+      "en": "want",
+      "it": "vuole"
+    },
+    {
+      "en": "feel",
+      "it": "sentirsi"
+    },
+    {
+      "en": "comfortable",
+      "it": "a proprio agio, tranquillo"
+    },
+    {
+      "en": "walking",
+      "it": "camminare"
+    },
+    {
+      "en": "home",
+      "it": "a casa"
+    },
+    {
+      "en": "night",
+      "it": "sera, notte"
+    },
+    {
+      "en": "healthcare",
+      "it": "sanità"
+    },
+    {
+      "en": "education",
+      "it": "istruzione"
+    },
+    {
+      "en": "essential",
+      "it": "essenziale"
+    },
+    {
+      "en": "especially",
+      "it": "soprattutto"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "children",
+      "it": "figli, bambini"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "transportation",
+      "it": "trasporti"
+    },
+    {
+      "en": "key",
+      "it": "chiave"
+    },
+    {
+      "en": "factor",
+      "it": "fattore"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "get",
+      "it": "arrivare"
+    },
+    {
+      "en": "anywhere",
+      "it": "ovunque"
+    },
+    {
+      "en": "quickly",
+      "it": "in fretta"
+    },
+    {
+      "en": "cheaply",
+      "it": "a poco prezzo"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "green",
+      "it": "verde"
+    },
+    {
+      "en": "spaces",
+      "it": "spazi"
+    },
+    {
+      "en": "matter",
+      "it": "contano"
+    },
+    {
+      "en": "studies",
+      "it": "studi"
+    },
+    {
+      "en": "show",
+      "it": "dimostrano"
+    },
+    {
+      "en": "parks",
+      "it": "parchi"
+    },
+    {
+      "en": "healthier",
+      "it": "più sano"
+    },
+    {
+      "en": "happier",
+      "it": "più felice"
+    },
+    {
+      "en": "culture",
+      "it": "cultura"
+    },
+    {
+      "en": "museums",
+      "it": "musei"
+    },
+    {
+      "en": "theaters",
+      "it": "teatri"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "festivals",
+      "it": "festival"
+    },
+    {
+      "en": "give",
+      "it": "danno"
+    },
+    {
+      "en": "personality",
+      "it": "personalità"
+    },
+    {
+      "en": "weakness",
+      "it": "punto debole"
+    },
+    {
+      "en": "consider",
+      "it": "considerano"
+    },
+    {
+      "en": "cost",
+      "it": "costo"
+    },
+    {
+      "en": "living",
+      "it": "vita"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "safe",
+      "it": "sicuro"
+    },
+    {
+      "en": "afford",
+      "it": "permettersi"
+    },
+    {
+      "en": "pay",
+      "it": "pagare"
+    },
+    {
+      "en": "rent",
+      "it": "affitto"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "depends",
+      "it": "dipende"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "musician",
+      "it": "musicista"
+    },
+    {
+      "en": "retired",
+      "it": "in pensione"
+    },
+    {
+      "en": "couple",
+      "it": "coppia"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "answers",
+      "it": "risposte"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    }
+  ]
+}

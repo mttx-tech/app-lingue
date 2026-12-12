@@ -1,0 +1,758 @@
+{
+  "id": "en.reading.travel-volunteering-peru",
+  "level": "B1",
+  "topic": "travel",
+  "title": "A Summer Volunteering in Peru",
+  "titleIt": "Un'estate da volontario in Perù",
+  "sentences": [
+    {
+      "en": "After I graduated from college, I wasn't ready to start working in an office.",
+      "it": "Dopo la laurea non ero pronto a cominciare a lavorare in un ufficio."
+    },
+    {
+      "en": "I wanted to travel, but I also wanted to do something useful.",
+      "it": "Volevo viaggiare, ma volevo anche fare qualcosa di utile."
+    },
+    {
+      "en": "So I signed up for a volunteer program and spent three months in a small village in the mountains of Peru.",
+      "it": "Così mi sono iscritto a un programma di volontariato e ho passato tre mesi in un piccolo villaggio sulle montagne del Perù."
+    },
+    {
+      "en": "The village was at almost four thousand meters above sea level.",
+      "it": "Il villaggio era a quasi quattromila metri sul livello del mare.",
+      "p": true
+    },
+    {
+      "en": "For the first week, I had terrible headaches and got out of breath just walking up the stairs.",
+      "it": "La prima settimana avevo mal di testa terribili e restavo senza fiato solo a salire le scale."
+    },
+    {
+      "en": "I lived with a local family who didn't speak any English.",
+      "it": "Vivevo con una famiglia del posto che non parlava una parola d'inglese."
+    },
+    {
+      "en": "My Spanish was very basic, so at first we communicated mostly with gestures and smiles.",
+      "it": "Il mio spagnolo era molto elementare, quindi all'inizio comunicavamo soprattutto a gesti e sorrisi."
+    },
+    {
+      "en": "During the day, I helped build a new classroom for the village school.",
+      "it": "Di giorno aiutavo a costruire una nuova aula per la scuola del villaggio.",
+      "p": true
+    },
+    {
+      "en": "In the afternoons, I taught English to the children, who were always curious and full of energy.",
+      "it": "Il pomeriggio insegnavo inglese ai bambini, che erano sempre curiosi e pieni di energia."
+    },
+    {
+      "en": "Life there was simple: there was electricity for only a few hours a day, and hot water was a luxury.",
+      "it": "La vita lì era semplice: la corrente c'era solo per qualche ora al giorno e l'acqua calda era un lusso."
+    },
+    {
+      "en": "At first, I missed my phone and my comfortable bed.",
+      "it": "All'inizio mi mancavano il telefono e il mio letto comodo.",
+      "p": true
+    },
+    {
+      "en": "But after a few weeks, I stopped thinking about them.",
+      "it": "Ma dopo qualche settimana ho smesso di pensarci."
+    },
+    {
+      "en": "When it was time to leave, my host family organized a party, and the whole village came to say goodbye.",
+      "it": "Quando è arrivato il momento di partire, la famiglia che mi ospitava ha organizzato una festa e tutto il villaggio è venuto a salutarmi."
+    },
+    {
+      "en": "I came home with better Spanish, a lot of friends, and a completely different idea of what people really need to be happy.",
+      "it": "Sono tornato a casa con uno spagnolo migliore, tanti amici e un'idea completamente diversa di ciò di cui le persone hanno davvero bisogno per essere felici."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "graduated from college",
+      "it": "mi sono laureato"
+    },
+    {
+      "en": "I wasn't ready to",
+      "it": "non ero pronto a"
+    },
+    {
+      "en": "start working",
+      "it": "cominciare a lavorare"
+    },
+    {
+      "en": "something useful",
+      "it": "qualcosa di utile"
+    },
+    {
+      "en": "signed up for",
+      "it": "mi sono iscritto a"
+    },
+    {
+      "en": "a volunteer program",
+      "it": "un programma di volontariato"
+    },
+    {
+      "en": "spent three months",
+      "it": "ho passato tre mesi"
+    },
+    {
+      "en": "a small village",
+      "it": "un piccolo villaggio"
+    },
+    {
+      "en": "in the mountains",
+      "it": "sulle montagne"
+    },
+    {
+      "en": "four thousand meters",
+      "it": "quattromila metri"
+    },
+    {
+      "en": "above sea level",
+      "it": "sul livello del mare"
+    },
+    {
+      "en": "the first week",
+      "it": "la prima settimana"
+    },
+    {
+      "en": "terrible headaches",
+      "it": "mal di testa terribili"
+    },
+    {
+      "en": "got out of breath",
+      "it": "restavo senza fiato"
+    },
+    {
+      "en": "walking up the stairs",
+      "it": "salire le scale"
+    },
+    {
+      "en": "a local family",
+      "it": "una famiglia del posto"
+    },
+    {
+      "en": "didn't speak any English",
+      "it": "non parlava una parola d'inglese"
+    },
+    {
+      "en": "very basic",
+      "it": "molto elementare"
+    },
+    {
+      "en": "at first",
+      "it": "all'inizio"
+    },
+    {
+      "en": "with gestures and smiles",
+      "it": "a gesti e sorrisi"
+    },
+    {
+      "en": "during the day",
+      "it": "di giorno"
+    },
+    {
+      "en": "helped build",
+      "it": "aiutavo a costruire"
+    },
+    {
+      "en": "a new classroom",
+      "it": "una nuova aula"
+    },
+    {
+      "en": "in the afternoons",
+      "it": "il pomeriggio"
+    },
+    {
+      "en": "full of energy",
+      "it": "pieni di energia"
+    },
+    {
+      "en": "for only a few hours a day",
+      "it": "solo per qualche ora al giorno"
+    },
+    {
+      "en": "hot water",
+      "it": "acqua calda"
+    },
+    {
+      "en": "a luxury",
+      "it": "un lusso"
+    },
+    {
+      "en": "a few weeks",
+      "it": "qualche settimana"
+    },
+    {
+      "en": "stopped thinking about them",
+      "it": "ho smesso di pensarci"
+    },
+    {
+      "en": "time to leave",
+      "it": "il momento di partire"
+    },
+    {
+      "en": "host family",
+      "it": "famiglia che mi ospitava"
+    },
+    {
+      "en": "the whole village",
+      "it": "tutto il villaggio"
+    },
+    {
+      "en": "came to say goodbye",
+      "it": "è venuto a salutarmi"
+    },
+    {
+      "en": "came home",
+      "it": "sono tornato a casa"
+    },
+    {
+      "en": "a lot of friends",
+      "it": "tanti amici"
+    },
+    {
+      "en": "completely different",
+      "it": "completamente diversa"
+    },
+    {
+      "en": "what people really need",
+      "it": "ciò di cui le persone hanno davvero bisogno"
+    },
+    {
+      "en": "to be happy",
+      "it": "per essere felici"
+    },
+    {
+      "en": "Peru",
+      "it": "Perù"
+    },
+    {
+      "en": "graduated",
+      "it": "mi laureai"
+    },
+    {
+      "en": "college",
+      "it": "università"
+    },
+    {
+      "en": "ready",
+      "it": "pronto"
+    },
+    {
+      "en": "start",
+      "it": "cominciare"
+    },
+    {
+      "en": "working",
+      "it": "lavorare"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "wanted",
+      "it": "volevo"
+    },
+    {
+      "en": "travel",
+      "it": "viaggiare"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "signed",
+      "it": "iscritto (signed up)"
+    },
+    {
+      "en": "volunteer",
+      "it": "volontario"
+    },
+    {
+      "en": "program",
+      "it": "programma"
+    },
+    {
+      "en": "spent",
+      "it": "passai"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "village",
+      "it": "villaggio"
+    },
+    {
+      "en": "mountains",
+      "it": "montagne"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "meters",
+      "it": "metri"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "sea",
+      "it": "mare"
+    },
+    {
+      "en": "level",
+      "it": "livello"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "terrible",
+      "it": "terribile"
+    },
+    {
+      "en": "headaches",
+      "it": "mal di testa"
+    },
+    {
+      "en": "breath",
+      "it": "fiato"
+    },
+    {
+      "en": "walking",
+      "it": "salire, camminare"
+    },
+    {
+      "en": "stairs",
+      "it": "scale"
+    },
+    {
+      "en": "lived",
+      "it": "vivevo"
+    },
+    {
+      "en": "local",
+      "it": "del posto"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "speak",
+      "it": "parlare"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "Spanish",
+      "it": "spagnolo"
+    },
+    {
+      "en": "basic",
+      "it": "elementare"
+    },
+    {
+      "en": "communicated",
+      "it": "comunicavamo"
+    },
+    {
+      "en": "mostly",
+      "it": "soprattutto"
+    },
+    {
+      "en": "gestures",
+      "it": "gesti"
+    },
+    {
+      "en": "smiles",
+      "it": "sorrisi"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "helped",
+      "it": "aiutavo"
+    },
+    {
+      "en": "build",
+      "it": "costruire"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "classroom",
+      "it": "aula"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "afternoons",
+      "it": "pomeriggi"
+    },
+    {
+      "en": "taught",
+      "it": "insegnavo"
+    },
+    {
+      "en": "children",
+      "it": "bambini"
+    },
+    {
+      "en": "curious",
+      "it": "curioso"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "energy",
+      "it": "energia"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "electricity",
+      "it": "elettricità, corrente"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "hot",
+      "it": "caldo"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "luxury",
+      "it": "lusso"
+    },
+    {
+      "en": "missed",
+      "it": "mi mancava"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "comfortable",
+      "it": "comodo"
+    },
+    {
+      "en": "bed",
+      "it": "letto"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "stopped",
+      "it": "smisi"
+    },
+    {
+      "en": "thinking",
+      "it": "pensare"
+    },
+    {
+      "en": "time",
+      "it": "momento"
+    },
+    {
+      "en": "leave",
+      "it": "partire"
+    },
+    {
+      "en": "host",
+      "it": "ospite (chi ospita)"
+    },
+    {
+      "en": "organized",
+      "it": "organizzò"
+    },
+    {
+      "en": "party",
+      "it": "festa"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "came",
+      "it": "venne, tornai"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "goodbye",
+      "it": "arrivederci"
+    },
+    {
+      "en": "home",
+      "it": "a casa"
+    },
+    {
+      "en": "better",
+      "it": "migliore"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "completely",
+      "it": "completamente"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "really",
+      "it": "davvero"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "happy",
+      "it": "felice"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "wasn't",
+      "it": "non era"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "got",
+      "it": "prese, ottenne, arrivò, diventò"
+    }
+  ]
+}

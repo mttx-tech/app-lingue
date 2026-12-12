@@ -1,0 +1,1032 @@
+{
+  "id": "en.reading.city-choosing-neighborhood",
+  "level": "B1",
+  "topic": "city",
+  "title": "Which Neighborhood Should I Choose?",
+  "titleIt": "Quale quartiere dovrei scegliere?",
+  "speakers": {
+    "A": "Priya",
+    "B": "Sam"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Sam, you've lived in Seattle for years. Can I ask your advice?",
+      "it": "Sam, tu vivi a Seattle da anni. Posso chiederti un consiglio?",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure. What's up?",
+      "it": "Certo. Che c'è?",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm starting my new job downtown next month, and I need to find an apartment.",
+      "it": "Il mese prossimo comincio il nuovo lavoro in centro e devo trovare un appartamento.",
+      "speaker": "A"
+    },
+    {
+      "en": "I've narrowed it down to three neighborhoods: Capitol Hill, Ballard, and West Seattle.",
+      "it": "Ho ristretto la scelta a tre quartieri: Capitol Hill, Ballard e West Seattle.",
+      "speaker": "A"
+    },
+    {
+      "en": "They're all great, but they're very different. What's most important to you?",
+      "it": "Sono tutti bellissimi, ma molto diversi. Cosa è più importante per te?",
+      "speaker": "B"
+    },
+    {
+      "en": "I'd like to be close to work, and I don't want to spend too much on rent.",
+      "it": "Vorrei stare vicino al lavoro e non voglio spendere troppo d'affitto.",
+      "speaker": "A"
+    },
+    {
+      "en": "Then Capitol Hill might be the best option for your commute.",
+      "it": "Allora Capitol Hill potrebbe essere la scelta migliore per il tragitto casa-lavoro.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "It's only ten minutes from downtown by light rail.",
+      "it": "È a soli dieci minuti dal centro con la metropolitana leggera.",
+      "speaker": "B"
+    },
+    {
+      "en": "What's it like to live there?",
+      "it": "Com'è viverci?",
+      "speaker": "A"
+    },
+    {
+      "en": "It's lively and young. There are lots of bars, restaurants, and music venues.",
+      "it": "È vivace e giovane. Ci sono tanti bar, ristoranti e locali con musica dal vivo.",
+      "speaker": "B"
+    },
+    {
+      "en": "But it can be noisy on weekends, and rents have gone up a lot recently.",
+      "it": "Ma nel fine settimana può essere rumoroso e gli affitti sono aumentati molto di recente.",
+      "speaker": "B"
+    },
+    {
+      "en": "Hmm. And Ballard?",
+      "it": "Mmm. E Ballard?",
+      "speaker": "A"
+    },
+    {
+      "en": "Ballard used to be a fishing village, so it has a lot of character.",
+      "it": "Ballard una volta era un villaggio di pescatori, quindi ha molto carattere.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "There's a great farmers market on Sundays, and it's a bit quieter than Capitol Hill.",
+      "it": "La domenica c'è un ottimo mercato dei contadini ed è un po' più tranquillo di Capitol Hill.",
+      "speaker": "B"
+    },
+    {
+      "en": "How long would it take me to get downtown from there?",
+      "it": "Quanto ci metterei ad arrivare in centro da lì?",
+      "speaker": "A"
+    },
+    {
+      "en": "About thirty-five minutes by bus, or longer in rush hour.",
+      "it": "Circa trentacinque minuti in autobus, o di più all'ora di punta.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's not ideal. What about West Seattle?",
+      "it": "Non è l'ideale. E West Seattle?",
+      "speaker": "A"
+    },
+    {
+      "en": "It feels like a small town, with beaches and amazing views of the city.",
+      "it": "Sembra un paesino, con spiagge e viste stupende sulla città.",
+      "speaker": "B"
+    },
+    {
+      "en": "Rents are lower there, but it's across the water, so you depend on one bridge or the water taxi.",
+      "it": "Gli affitti sono più bassi, ma è dall'altra parte dell'acqua, quindi dipendi da un solo ponte o dal taxi d'acqua.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "A water taxi? That sounds fun!",
+      "it": "Un taxi d'acqua? Sembra divertente!",
+      "speaker": "A"
+    },
+    {
+      "en": "It is, on a sunny day. Less so when it's raining sideways in November.",
+      "it": "Lo è, nelle giornate di sole. Un po' meno quando a novembre la pioggia arriva di traverso.",
+      "speaker": "B"
+    },
+    {
+      "en": "Ha! So what would you do in my place?",
+      "it": "Ah! Allora tu cosa faresti al mio posto?",
+      "speaker": "A"
+    },
+    {
+      "en": "Honestly, I'd start in Capitol Hill for the first year. It's easy to meet people there.",
+      "it": "Sinceramente, il primo anno starei a Capitol Hill. Lì è facile conoscere gente.",
+      "speaker": "B"
+    },
+    {
+      "en": "Once you know the city better, you can always move.",
+      "it": "Quando conoscerai meglio la città, potrai sempre cambiare casa.",
+      "speaker": "B"
+    },
+    {
+      "en": "That makes sense. Thanks, Sam. Coffee's on me next time!",
+      "it": "Ha senso. Grazie, Sam. La prossima volta il caffè lo offro io!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "you've lived in Seattle for years",
+      "it": "vivi a Seattle da anni"
+    },
+    {
+      "en": "can I ask your advice",
+      "it": "posso chiederti un consiglio"
+    },
+    {
+      "en": "what's up",
+      "it": "che c'è"
+    },
+    {
+      "en": "I'm starting my new job",
+      "it": "comincio il nuovo lavoro"
+    },
+    {
+      "en": "next month",
+      "it": "il mese prossimo"
+    },
+    {
+      "en": "find an apartment",
+      "it": "trovare un appartamento"
+    },
+    {
+      "en": "I've narrowed it down to",
+      "it": "ho ristretto la scelta a"
+    },
+    {
+      "en": "Capitol Hill",
+      "it": "Capitol Hill (quartiere di Seattle)"
+    },
+    {
+      "en": "West Seattle",
+      "it": "West Seattle (quartiere di Seattle)"
+    },
+    {
+      "en": "what's most important to you",
+      "it": "cosa è più importante per te"
+    },
+    {
+      "en": "close to work",
+      "it": "vicino al lavoro"
+    },
+    {
+      "en": "spend too much on rent",
+      "it": "spendere troppo d'affitto"
+    },
+    {
+      "en": "the best option",
+      "it": "la scelta migliore"
+    },
+    {
+      "en": "your commute",
+      "it": "il tragitto casa-lavoro"
+    },
+    {
+      "en": "ten minutes from downtown",
+      "it": "dieci minuti dal centro"
+    },
+    {
+      "en": "by light rail",
+      "it": "con la metropolitana leggera"
+    },
+    {
+      "en": "what's it like to live there",
+      "it": "com'è viverci"
+    },
+    {
+      "en": "lively and young",
+      "it": "vivace e giovane"
+    },
+    {
+      "en": "lots of bars",
+      "it": "tanti bar"
+    },
+    {
+      "en": "music venues",
+      "it": "locali con musica dal vivo"
+    },
+    {
+      "en": "on weekends",
+      "it": "nel fine settimana"
+    },
+    {
+      "en": "rents have gone up a lot recently",
+      "it": "gli affitti sono aumentati molto di recente"
+    },
+    {
+      "en": "used to be a fishing village",
+      "it": "una volta era un villaggio di pescatori"
+    },
+    {
+      "en": "a lot of character",
+      "it": "molto carattere"
+    },
+    {
+      "en": "farmers market",
+      "it": "mercato dei contadini"
+    },
+    {
+      "en": "on Sundays",
+      "it": "la domenica"
+    },
+    {
+      "en": "a bit quieter than",
+      "it": "un po' più tranquillo di"
+    },
+    {
+      "en": "how long would it take me",
+      "it": "quanto ci metterei"
+    },
+    {
+      "en": "get downtown",
+      "it": "arrivare in centro"
+    },
+    {
+      "en": "thirty-five minutes by bus",
+      "it": "trentacinque minuti in autobus"
+    },
+    {
+      "en": "in rush hour",
+      "it": "all'ora di punta"
+    },
+    {
+      "en": "that's not ideal",
+      "it": "non è l'ideale"
+    },
+    {
+      "en": "what about",
+      "it": "e (per quanto riguarda)"
+    },
+    {
+      "en": "it feels like a small town",
+      "it": "sembra un paesino"
+    },
+    {
+      "en": "amazing views of the city",
+      "it": "viste stupende sulla città"
+    },
+    {
+      "en": "rents are lower",
+      "it": "gli affitti sono più bassi"
+    },
+    {
+      "en": "across the water",
+      "it": "dall'altra parte dell'acqua"
+    },
+    {
+      "en": "you depend on",
+      "it": "dipendi da"
+    },
+    {
+      "en": "water taxi",
+      "it": "taxi d'acqua (battello navetta)"
+    },
+    {
+      "en": "that sounds fun",
+      "it": "sembra divertente"
+    },
+    {
+      "en": "on a sunny day",
+      "it": "nelle giornate di sole"
+    },
+    {
+      "en": "less so",
+      "it": "un po' meno"
+    },
+    {
+      "en": "raining sideways",
+      "it": "la pioggia arriva di traverso"
+    },
+    {
+      "en": "in November",
+      "it": "a novembre"
+    },
+    {
+      "en": "in my place",
+      "it": "al mio posto"
+    },
+    {
+      "en": "for the first year",
+      "it": "il primo anno"
+    },
+    {
+      "en": "meet people",
+      "it": "conoscere gente"
+    },
+    {
+      "en": "once you know the city better",
+      "it": "quando conoscerai meglio la città"
+    },
+    {
+      "en": "that makes sense",
+      "it": "ha senso"
+    },
+    {
+      "en": "coffee's on me",
+      "it": "il caffè lo offro io"
+    },
+    {
+      "en": "next time",
+      "it": "la prossima volta"
+    },
+    {
+      "en": "Priya",
+      "it": "Priya (nome)"
+    },
+    {
+      "en": "Sam",
+      "it": "Sam (nome)"
+    },
+    {
+      "en": "lived",
+      "it": "vissuto"
+    },
+    {
+      "en": "Seattle",
+      "it": "Seattle"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "advice",
+      "it": "consiglio"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "starting",
+      "it": "cominciando"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "downtown",
+      "it": "in centro"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "need",
+      "it": "devo"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "narrowed",
+      "it": "ristretto"
+    },
+    {
+      "en": "neighborhoods",
+      "it": "quartieri"
+    },
+    {
+      "en": "Capitol",
+      "it": "Campidoglio"
+    },
+    {
+      "en": "Hill",
+      "it": "collina"
+    },
+    {
+      "en": "Ballard",
+      "it": "Ballard (quartiere di Seattle)"
+    },
+    {
+      "en": "West",
+      "it": "ovest"
+    },
+    {
+      "en": "great",
+      "it": "bellissimo, ottimo"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "close",
+      "it": "vicino"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "want",
+      "it": "voglio"
+    },
+    {
+      "en": "spend",
+      "it": "spendere"
+    },
+    {
+      "en": "rent",
+      "it": "affitto"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "option",
+      "it": "scelta, opzione"
+    },
+    {
+      "en": "commute",
+      "it": "tragitto casa-lavoro"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "light",
+      "it": "leggero"
+    },
+    {
+      "en": "rail",
+      "it": "ferrovia"
+    },
+    {
+      "en": "live",
+      "it": "vivere"
+    },
+    {
+      "en": "lively",
+      "it": "vivace"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "lots",
+      "it": "tanti"
+    },
+    {
+      "en": "bars",
+      "it": "bar"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "venues",
+      "it": "locali"
+    },
+    {
+      "en": "noisy",
+      "it": "rumoroso"
+    },
+    {
+      "en": "weekends",
+      "it": "fine settimana"
+    },
+    {
+      "en": "rents",
+      "it": "affitti"
+    },
+    {
+      "en": "gone",
+      "it": "andati (gone up: aumentati)"
+    },
+    {
+      "en": "recently",
+      "it": "di recente"
+    },
+    {
+      "en": "used",
+      "it": "solevo (used to: abitudine passata)"
+    },
+    {
+      "en": "fishing",
+      "it": "pesca"
+    },
+    {
+      "en": "village",
+      "it": "villaggio"
+    },
+    {
+      "en": "character",
+      "it": "carattere"
+    },
+    {
+      "en": "farmers",
+      "it": "contadini"
+    },
+    {
+      "en": "market",
+      "it": "mercato"
+    },
+    {
+      "en": "Sundays",
+      "it": "domenica"
+    },
+    {
+      "en": "bit",
+      "it": "pezzetto (a bit: un po')"
+    },
+    {
+      "en": "quieter",
+      "it": "più tranquillo"
+    },
+    {
+      "en": "long",
+      "it": "a lungo (how long: quanto tempo)"
+    },
+    {
+      "en": "take",
+      "it": "metterci"
+    },
+    {
+      "en": "get",
+      "it": "arrivare"
+    },
+    {
+      "en": "thirty-five",
+      "it": "trentacinque"
+    },
+    {
+      "en": "bus",
+      "it": "autobus"
+    },
+    {
+      "en": "longer",
+      "it": "di più"
+    },
+    {
+      "en": "rush",
+      "it": "fretta (rush hour: ora di punta)"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "ideal",
+      "it": "ideale"
+    },
+    {
+      "en": "feels",
+      "it": "sembra"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "town",
+      "it": "paese"
+    },
+    {
+      "en": "beaches",
+      "it": "spiagge"
+    },
+    {
+      "en": "amazing",
+      "it": "stupendo"
+    },
+    {
+      "en": "views",
+      "it": "viste"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "lower",
+      "it": "più basso"
+    },
+    {
+      "en": "across",
+      "it": "dall'altra parte di"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "depend",
+      "it": "dipendere"
+    },
+    {
+      "en": "bridge",
+      "it": "ponte"
+    },
+    {
+      "en": "taxi",
+      "it": "taxi"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "fun",
+      "it": "divertente"
+    },
+    {
+      "en": "sunny",
+      "it": "di sole"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "raining",
+      "it": "piovere"
+    },
+    {
+      "en": "sideways",
+      "it": "di lato, di traverso"
+    },
+    {
+      "en": "November",
+      "it": "novembre"
+    },
+    {
+      "en": "ha",
+      "it": "ah"
+    },
+    {
+      "en": "place",
+      "it": "posto"
+    },
+    {
+      "en": "honestly",
+      "it": "sinceramente"
+    },
+    {
+      "en": "start",
+      "it": "cominciare"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "easy",
+      "it": "facile"
+    },
+    {
+      "en": "meet",
+      "it": "conoscere"
+    },
+    {
+      "en": "people",
+      "it": "gente"
+    },
+    {
+      "en": "know",
+      "it": "conosci"
+    },
+    {
+      "en": "better",
+      "it": "meglio"
+    },
+    {
+      "en": "move",
+      "it": "traslocare"
+    },
+    {
+      "en": "makes",
+      "it": "ha (makes sense: ha senso)"
+    },
+    {
+      "en": "sense",
+      "it": "senso"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "coffee's",
+      "it": "il caffè è"
+    },
+    {
+      "en": "time",
+      "it": "volta"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "hmm",
+      "it": "mmm"
+    }
+  ]
+}

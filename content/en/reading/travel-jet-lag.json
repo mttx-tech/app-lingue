@@ -1,0 +1,806 @@
+{
+  "id": "en.reading.travel-jet-lag",
+  "level": "B1",
+  "topic": "travel",
+  "title": "How to Beat Jet Lag",
+  "titleIt": "Come sconfiggere il jet lag",
+  "sentences": [
+    {
+      "en": "If you've ever flown across several time zones, you probably know the feeling.",
+      "it": "Se hai mai volato attraverso diversi fusi orari, probabilmente conosci la sensazione."
+    },
+    {
+      "en": "You arrive at your destination, and it's the middle of the afternoon, but your body thinks it's three in the morning.",
+      "it": "Arrivi a destinazione ed è metà pomeriggio, ma il tuo corpo pensa che siano le tre di notte."
+    },
+    {
+      "en": "You feel tired, confused, and sometimes even hungry at strange times.",
+      "it": "Ti senti stanco, confuso e a volte hai perfino fame in orari strani."
+    },
+    {
+      "en": "This is called jet lag, and it happens because your internal clock hasn't adjusted to the new time zone yet.",
+      "it": "Si chiama jet lag e succede perché il tuo orologio interno non si è ancora adattato al nuovo fuso orario."
+    },
+    {
+      "en": "Experts say that it takes about one day to recover for every time zone you cross.",
+      "it": "Gli esperti dicono che serve circa un giorno per riprendersi per ogni fuso orario che attraversi.",
+      "p": true
+    },
+    {
+      "en": "So if you fly from Los Angeles to Rome, which is nine hours ahead, you might feel bad for more than a week.",
+      "it": "Quindi se voli da Los Angeles a Roma, che è nove ore avanti, potresti stare male per più di una settimana."
+    },
+    {
+      "en": "Fortunately, there are a few things you can do to feel better faster.",
+      "it": "Per fortuna ci sono alcune cose che puoi fare per sentirti meglio più in fretta."
+    },
+    {
+      "en": "First, start changing your sleep schedule a few days before you leave.",
+      "it": "Primo, comincia a cambiare gli orari del sonno qualche giorno prima di partire.",
+      "p": true
+    },
+    {
+      "en": "If you're flying east, go to bed an hour earlier each night.",
+      "it": "Se voli verso est, vai a letto un'ora prima ogni sera."
+    },
+    {
+      "en": "Second, drink plenty of water during the flight and avoid alcohol and too much coffee.",
+      "it": "Secondo, bevi molta acqua durante il volo ed evita l'alcol e troppo caffè."
+    },
+    {
+      "en": "Third, when you arrive, try to follow the local schedule immediately.",
+      "it": "Terzo, quando arrivi, cerca di seguire subito gli orari del posto."
+    },
+    {
+      "en": "Even if you're exhausted, don't go to bed until the evening.",
+      "it": "Anche se sei sfinito, non andare a letto prima di sera."
+    },
+    {
+      "en": "Finally, spend as much time outside in the daylight as you can.",
+      "it": "Infine, passa all'aperto, alla luce del giorno, più tempo che puoi.",
+      "p": true
+    },
+    {
+      "en": "Sunlight is the most powerful signal that tells your brain what time it is.",
+      "it": "La luce del sole è il segnale più potente che dice al cervello che ora è."
+    },
+    {
+      "en": "A long walk on your first morning can make a big difference.",
+      "it": "Una lunga passeggiata la prima mattina può fare una grande differenza."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "jet lag",
+      "it": "jet lag (disturbo da fuso orario)"
+    },
+    {
+      "en": "if you've ever flown",
+      "it": "se hai mai volato"
+    },
+    {
+      "en": "across several time zones",
+      "it": "attraverso diversi fusi orari"
+    },
+    {
+      "en": "time zones",
+      "it": "fusi orari"
+    },
+    {
+      "en": "you probably know the feeling",
+      "it": "probabilmente conosci la sensazione"
+    },
+    {
+      "en": "at your destination",
+      "it": "a destinazione"
+    },
+    {
+      "en": "the middle of the afternoon",
+      "it": "metà pomeriggio"
+    },
+    {
+      "en": "three in the morning",
+      "it": "le tre di notte"
+    },
+    {
+      "en": "at strange times",
+      "it": "in orari strani"
+    },
+    {
+      "en": "this is called",
+      "it": "si chiama"
+    },
+    {
+      "en": "your internal clock",
+      "it": "il tuo orologio interno"
+    },
+    {
+      "en": "hasn't adjusted to",
+      "it": "non si è adattato a"
+    },
+    {
+      "en": "the new time zone",
+      "it": "il nuovo fuso orario"
+    },
+    {
+      "en": "it takes about one day to recover",
+      "it": "serve circa un giorno per riprendersi"
+    },
+    {
+      "en": "for every time zone you cross",
+      "it": "per ogni fuso orario che attraversi"
+    },
+    {
+      "en": "Los Angeles",
+      "it": "Los Angeles (città)"
+    },
+    {
+      "en": "nine hours ahead",
+      "it": "nove ore avanti"
+    },
+    {
+      "en": "you might feel bad",
+      "it": "potresti stare male"
+    },
+    {
+      "en": "for more than a week",
+      "it": "per più di una settimana"
+    },
+    {
+      "en": "feel better faster",
+      "it": "sentirti meglio più in fretta"
+    },
+    {
+      "en": "start changing your sleep schedule",
+      "it": "comincia a cambiare gli orari del sonno"
+    },
+    {
+      "en": "a few days before you leave",
+      "it": "qualche giorno prima di partire"
+    },
+    {
+      "en": "flying east",
+      "it": "voli verso est"
+    },
+    {
+      "en": "go to bed an hour earlier",
+      "it": "vai a letto un'ora prima"
+    },
+    {
+      "en": "each night",
+      "it": "ogni sera"
+    },
+    {
+      "en": "drink plenty of water",
+      "it": "bevi molta acqua"
+    },
+    {
+      "en": "during the flight",
+      "it": "durante il volo"
+    },
+    {
+      "en": "follow the local schedule",
+      "it": "seguire gli orari del posto"
+    },
+    {
+      "en": "even if you're exhausted",
+      "it": "anche se sei sfinito"
+    },
+    {
+      "en": "until the evening",
+      "it": "prima di sera"
+    },
+    {
+      "en": "spend as much time outside",
+      "it": "passa all'aperto più tempo"
+    },
+    {
+      "en": "in the daylight",
+      "it": "alla luce del giorno"
+    },
+    {
+      "en": "as you can",
+      "it": "che puoi"
+    },
+    {
+      "en": "the most powerful signal",
+      "it": "il segnale più potente"
+    },
+    {
+      "en": "what time it is",
+      "it": "che ora è"
+    },
+    {
+      "en": "a long walk",
+      "it": "una lunga passeggiata"
+    },
+    {
+      "en": "on your first morning",
+      "it": "la prima mattina"
+    },
+    {
+      "en": "make a big difference",
+      "it": "fare una grande differenza"
+    },
+    {
+      "en": "jet",
+      "it": "aereo a reazione"
+    },
+    {
+      "en": "lag",
+      "it": "ritardo"
+    },
+    {
+      "en": "flown",
+      "it": "volato"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "time",
+      "it": "tempo, ora"
+    },
+    {
+      "en": "zones",
+      "it": "zone, fusi"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "feeling",
+      "it": "sensazione"
+    },
+    {
+      "en": "arrive",
+      "it": "arrivi"
+    },
+    {
+      "en": "destination",
+      "it": "destinazione"
+    },
+    {
+      "en": "middle",
+      "it": "metà, mezzo"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "body",
+      "it": "corpo"
+    },
+    {
+      "en": "thinks",
+      "it": "pensa"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "feel",
+      "it": "sentirsi"
+    },
+    {
+      "en": "tired",
+      "it": "stanco"
+    },
+    {
+      "en": "confused",
+      "it": "confuso"
+    },
+    {
+      "en": "hungry",
+      "it": "affamato"
+    },
+    {
+      "en": "strange",
+      "it": "strano"
+    },
+    {
+      "en": "times",
+      "it": "orari"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "happens",
+      "it": "succede"
+    },
+    {
+      "en": "internal",
+      "it": "interno"
+    },
+    {
+      "en": "clock",
+      "it": "orologio"
+    },
+    {
+      "en": "adjusted",
+      "it": "adattato"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "zone",
+      "it": "fuso, zona"
+    },
+    {
+      "en": "experts",
+      "it": "esperti"
+    },
+    {
+      "en": "takes",
+      "it": "ci vuole"
+    },
+    {
+      "en": "recover",
+      "it": "riprendersi"
+    },
+    {
+      "en": "cross",
+      "it": "attraversi"
+    },
+    {
+      "en": "fly",
+      "it": "voli"
+    },
+    {
+      "en": "Los",
+      "it": "Los (in Los Angeles)"
+    },
+    {
+      "en": "Angeles",
+      "it": "Angeles (in Los Angeles)"
+    },
+    {
+      "en": "Rome",
+      "it": "Roma"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "ahead",
+      "it": "avanti"
+    },
+    {
+      "en": "bad",
+      "it": "male"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "fortunately",
+      "it": "per fortuna"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "better",
+      "it": "meglio"
+    },
+    {
+      "en": "faster",
+      "it": "più in fretta"
+    },
+    {
+      "en": "start",
+      "it": "comincia"
+    },
+    {
+      "en": "changing",
+      "it": "cambiare"
+    },
+    {
+      "en": "sleep",
+      "it": "sonno"
+    },
+    {
+      "en": "schedule",
+      "it": "orari, programma"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "leave",
+      "it": "partire"
+    },
+    {
+      "en": "flying",
+      "it": "volando"
+    },
+    {
+      "en": "east",
+      "it": "est"
+    },
+    {
+      "en": "bed",
+      "it": "letto"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "earlier",
+      "it": "prima"
+    },
+    {
+      "en": "night",
+      "it": "sera, notte"
+    },
+    {
+      "en": "drink",
+      "it": "bevi"
+    },
+    {
+      "en": "plenty",
+      "it": "molto"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "flight",
+      "it": "volo"
+    },
+    {
+      "en": "avoid",
+      "it": "evita"
+    },
+    {
+      "en": "alcohol",
+      "it": "alcol"
+    },
+    {
+      "en": "coffee",
+      "it": "caffè"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "try",
+      "it": "cerca"
+    },
+    {
+      "en": "follow",
+      "it": "seguire"
+    },
+    {
+      "en": "local",
+      "it": "locale"
+    },
+    {
+      "en": "immediately",
+      "it": "subito"
+    },
+    {
+      "en": "exhausted",
+      "it": "sfinito"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "finally",
+      "it": "infine"
+    },
+    {
+      "en": "spend",
+      "it": "passa"
+    },
+    {
+      "en": "outside",
+      "it": "fuori, all'aperto"
+    },
+    {
+      "en": "daylight",
+      "it": "luce del giorno"
+    },
+    {
+      "en": "sunlight",
+      "it": "luce del sole"
+    },
+    {
+      "en": "powerful",
+      "it": "potente"
+    },
+    {
+      "en": "signal",
+      "it": "segnale"
+    },
+    {
+      "en": "tells",
+      "it": "dice"
+    },
+    {
+      "en": "brain",
+      "it": "cervello"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "walk",
+      "it": "passeggiata"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "difference",
+      "it": "differenza"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "hasn't",
+      "it": "non ha"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "across",
+      "it": "attraverso, dall'altra parte"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "nine",
+      "it": "nove"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    }
+  ]
+}

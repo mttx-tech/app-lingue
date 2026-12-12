@@ -1,0 +1,842 @@
+{
+  "id": "en.reading.city-bus-tour",
+  "level": "A2",
+  "topic": "city",
+  "title": "On the City Tour",
+  "titleIt": "Sul giro turistico della città",
+  "speakers": {
+    "A": "Guide",
+    "B": "Tourist"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Good morning, everyone, and welcome to the Washington, D.C. city tour!",
+      "it": "Buongiorno a tutti e benvenuti al giro turistico di Washington!",
+      "speaker": "A"
+    },
+    {
+      "en": "My name is Linda, and I'll be your guide today.",
+      "it": "Mi chiamo Linda e oggi sarò la vostra guida.",
+      "speaker": "A"
+    },
+    {
+      "en": "On your right, you can see the White House, where the president lives and works.",
+      "it": "Alla vostra destra potete vedere la Casa Bianca, dove il presidente vive e lavora.",
+      "speaker": "A"
+    },
+    {
+      "en": "Excuse me, can we go inside?",
+      "it": "Mi scusi, possiamo entrare?",
+      "speaker": "B"
+    },
+    {
+      "en": "Visitors can take a tour inside, but you have to book it months in advance.",
+      "it": "I visitatori possono fare una visita all'interno, ma bisogna prenotarla con mesi di anticipo.",
+      "speaker": "A"
+    },
+    {
+      "en": "Oh, that's a shame.",
+      "it": "Ah, peccato.",
+      "speaker": "B"
+    },
+    {
+      "en": "Now we're driving along the National Mall.",
+      "it": "Adesso stiamo percorrendo il National Mall.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "It's a long park with many important monuments and museums.",
+      "it": "È un lungo parco con molti monumenti e musei importanti.",
+      "speaker": "A"
+    },
+    {
+      "en": "That tall white tower is the Washington Monument. It's one hundred and sixty-nine meters tall.",
+      "it": "Quell'alta torre bianca è il Washington Monument. È alta centosessantanove metri.",
+      "speaker": "A"
+    },
+    {
+      "en": "Can we go to the top?",
+      "it": "Si può salire in cima?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, there's an elevator. The view of the city is amazing.",
+      "it": "Sì, c'è un ascensore. La vista sulla città è stupenda.",
+      "speaker": "A"
+    },
+    {
+      "en": "Great! How much is a ticket?",
+      "it": "Fantastico! Quanto costa il biglietto?",
+      "speaker": "B"
+    },
+    {
+      "en": "It's free, like most museums in Washington.",
+      "it": "È gratis, come quasi tutti i musei di Washington.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Really? Even the big museums?",
+      "it": "Davvero? Anche i grandi musei?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes. The Smithsonian museums are all free.",
+      "it": "Sì. I musei Smithsonian sono tutti gratuiti.",
+      "speaker": "A"
+    },
+    {
+      "en": "On your left is the National Air and Space Museum. You can see real airplanes and rockets.",
+      "it": "Alla vostra sinistra c'è il National Air and Space Museum. Si possono vedere aerei e razzi veri.",
+      "speaker": "A"
+    },
+    {
+      "en": "My son loves airplanes. We're definitely going there tomorrow.",
+      "it": "Mio figlio adora gli aerei. Domani ci andiamo di sicuro.",
+      "speaker": "B"
+    },
+    {
+      "en": "And at the end of the Mall, you can see the Lincoln Memorial.",
+      "it": "E in fondo al Mall potete vedere il Lincoln Memorial.",
+      "speaker": "A"
+    },
+    {
+      "en": "Martin Luther King gave his famous \"I Have a Dream\" speech on its steps in 1963.",
+      "it": "Martin Luther King ha pronunciato il famoso discorso «I Have a Dream» sui suoi gradini nel 1963.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Will we stop there?",
+      "it": "Ci fermeremo lì?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, we're stopping for thirty minutes, so you can take pictures.",
+      "it": "Sì, ci fermiamo trenta minuti, così potete fare foto.",
+      "speaker": "A"
+    },
+    {
+      "en": "Please be back on the bus at eleven fifteen.",
+      "it": "Per favore, tornate sull'autobus alle undici e un quarto.",
+      "speaker": "A"
+    },
+    {
+      "en": "Eleven fifteen. Got it.",
+      "it": "Undici e un quarto. Capito.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "good morning, everyone",
+      "it": "buongiorno a tutti"
+    },
+    {
+      "en": "welcome to",
+      "it": "benvenuti a"
+    },
+    {
+      "en": "Washington, D.C.",
+      "it": "Washington (capitale degli Stati Uniti)"
+    },
+    {
+      "en": "my name is Linda",
+      "it": "mi chiamo Linda"
+    },
+    {
+      "en": "I'll be your guide today",
+      "it": "oggi sarò la vostra guida"
+    },
+    {
+      "en": "on your right",
+      "it": "alla vostra destra"
+    },
+    {
+      "en": "the White House",
+      "it": "la Casa Bianca"
+    },
+    {
+      "en": "the president lives and works",
+      "it": "il presidente vive e lavora"
+    },
+    {
+      "en": "can we go inside",
+      "it": "possiamo entrare"
+    },
+    {
+      "en": "take a tour inside",
+      "it": "fare una visita all'interno"
+    },
+    {
+      "en": "months in advance",
+      "it": "con mesi di anticipo"
+    },
+    {
+      "en": "that's a shame",
+      "it": "peccato"
+    },
+    {
+      "en": "we're driving along",
+      "it": "stiamo percorrendo"
+    },
+    {
+      "en": "the National Mall",
+      "it": "il National Mall (grande viale-parco di Washington)"
+    },
+    {
+      "en": "a long park",
+      "it": "un lungo parco"
+    },
+    {
+      "en": "many important monuments and museums",
+      "it": "molti monumenti e musei importanti"
+    },
+    {
+      "en": "Washington Monument",
+      "it": "Washington Monument (obelisco di Washington)"
+    },
+    {
+      "en": "one hundred and sixty-nine meters tall",
+      "it": "alta centosessantanove metri"
+    },
+    {
+      "en": "go to the top",
+      "it": "salire in cima"
+    },
+    {
+      "en": "the view of the city",
+      "it": "la vista sulla città"
+    },
+    {
+      "en": "how much is a ticket",
+      "it": "quanto costa il biglietto"
+    },
+    {
+      "en": "it's free",
+      "it": "è gratis"
+    },
+    {
+      "en": "like most museums",
+      "it": "come quasi tutti i musei"
+    },
+    {
+      "en": "the Smithsonian museums",
+      "it": "i musei Smithsonian"
+    },
+    {
+      "en": "on your left",
+      "it": "alla vostra sinistra"
+    },
+    {
+      "en": "National Air and Space Museum",
+      "it": "museo nazionale dell'aria e dello spazio"
+    },
+    {
+      "en": "real airplanes and rockets",
+      "it": "aerei e razzi veri"
+    },
+    {
+      "en": "we're definitely going there",
+      "it": "ci andiamo di sicuro"
+    },
+    {
+      "en": "at the end of the Mall",
+      "it": "in fondo al Mall"
+    },
+    {
+      "en": "the Lincoln Memorial",
+      "it": "il Lincoln Memorial (monumento ad Abraham Lincoln)"
+    },
+    {
+      "en": "Martin Luther King",
+      "it": "Martin Luther King (attivista per i diritti civili)"
+    },
+    {
+      "en": "gave his famous",
+      "it": "ha pronunciato il famoso"
+    },
+    {
+      "en": "I Have a Dream",
+      "it": "I Have a Dream (Ho un sogno)"
+    },
+    {
+      "en": "on its steps",
+      "it": "sui suoi gradini"
+    },
+    {
+      "en": "in 1963",
+      "it": "nel 1963"
+    },
+    {
+      "en": "will we stop there",
+      "it": "ci fermeremo lì"
+    },
+    {
+      "en": "for thirty minutes",
+      "it": "trenta minuti"
+    },
+    {
+      "en": "take pictures",
+      "it": "fare foto"
+    },
+    {
+      "en": "be back on the bus",
+      "it": "tornate sull'autobus"
+    },
+    {
+      "en": "at eleven fifteen",
+      "it": "alle undici e un quarto"
+    },
+    {
+      "en": "got it",
+      "it": "capito"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "tour",
+      "it": "giro, visita"
+    },
+    {
+      "en": "Guide",
+      "it": "guida"
+    },
+    {
+      "en": "Tourist",
+      "it": "turista"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto"
+    },
+    {
+      "en": "Washington",
+      "it": "Washington"
+    },
+    {
+      "en": "D.C.",
+      "it": "D.C. (Distretto di Columbia)"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Linda",
+      "it": "Linda (nome)"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "right",
+      "it": "destra"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "White",
+      "it": "bianco"
+    },
+    {
+      "en": "House",
+      "it": "casa"
+    },
+    {
+      "en": "president",
+      "it": "presidente"
+    },
+    {
+      "en": "lives",
+      "it": "vive"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "excuse",
+      "it": "scusare"
+    },
+    {
+      "en": "inside",
+      "it": "dentro"
+    },
+    {
+      "en": "visitors",
+      "it": "visitatori"
+    },
+    {
+      "en": "book",
+      "it": "prenotare"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "advance",
+      "it": "anticipo"
+    },
+    {
+      "en": "oh",
+      "it": "ah"
+    },
+    {
+      "en": "shame",
+      "it": "peccato"
+    },
+    {
+      "en": "driving",
+      "it": "percorrendo in auto"
+    },
+    {
+      "en": "National",
+      "it": "nazionale"
+    },
+    {
+      "en": "Mall",
+      "it": "viale (National Mall)"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "park",
+      "it": "parco"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "monuments",
+      "it": "monumenti"
+    },
+    {
+      "en": "museums",
+      "it": "musei"
+    },
+    {
+      "en": "tall",
+      "it": "alto"
+    },
+    {
+      "en": "tower",
+      "it": "torre"
+    },
+    {
+      "en": "Monument",
+      "it": "monumento"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "sixty-nine",
+      "it": "sessantanove"
+    },
+    {
+      "en": "meters",
+      "it": "metri"
+    },
+    {
+      "en": "top",
+      "it": "cima"
+    },
+    {
+      "en": "elevator",
+      "it": "ascensore"
+    },
+    {
+      "en": "view",
+      "it": "vista"
+    },
+    {
+      "en": "amazing",
+      "it": "stupendo"
+    },
+    {
+      "en": "great",
+      "it": "fantastico"
+    },
+    {
+      "en": "ticket",
+      "it": "biglietto"
+    },
+    {
+      "en": "free",
+      "it": "gratuito"
+    },
+    {
+      "en": "really",
+      "it": "davvero"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "Smithsonian",
+      "it": "Smithsonian (istituto che gestisce i musei)"
+    },
+    {
+      "en": "left",
+      "it": "sinistra"
+    },
+    {
+      "en": "Air",
+      "it": "aria"
+    },
+    {
+      "en": "Space",
+      "it": "spazio"
+    },
+    {
+      "en": "Museum",
+      "it": "museo"
+    },
+    {
+      "en": "real",
+      "it": "vero"
+    },
+    {
+      "en": "airplanes",
+      "it": "aerei"
+    },
+    {
+      "en": "rockets",
+      "it": "razzi"
+    },
+    {
+      "en": "son",
+      "it": "figlio"
+    },
+    {
+      "en": "loves",
+      "it": "adora"
+    },
+    {
+      "en": "definitely",
+      "it": "di sicuro"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "tomorrow",
+      "it": "domani"
+    },
+    {
+      "en": "end",
+      "it": "fondo"
+    },
+    {
+      "en": "Lincoln",
+      "it": "Lincoln (presidente americano)"
+    },
+    {
+      "en": "Memorial",
+      "it": "monumento commemorativo"
+    },
+    {
+      "en": "Martin",
+      "it": "Martin (nome)"
+    },
+    {
+      "en": "Luther",
+      "it": "Luther (nome)"
+    },
+    {
+      "en": "King",
+      "it": "King (cognome)"
+    },
+    {
+      "en": "gave",
+      "it": "pronunciò"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "Dream",
+      "it": "sogno"
+    },
+    {
+      "en": "speech",
+      "it": "discorso"
+    },
+    {
+      "en": "steps",
+      "it": "gradini"
+    },
+    {
+      "en": "1963",
+      "it": "1963"
+    },
+    {
+      "en": "stop",
+      "it": "fermarsi"
+    },
+    {
+      "en": "stopping",
+      "it": "fermandosi"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "take",
+      "it": "fare"
+    },
+    {
+      "en": "pictures",
+      "it": "foto"
+    },
+    {
+      "en": "back",
+      "it": "di ritorno"
+    },
+    {
+      "en": "bus",
+      "it": "autobus"
+    },
+    {
+      "en": "eleven",
+      "it": "undici"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "got",
+      "it": "capito (got it)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "along",
+      "it": "lungo"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    }
+  ]
+}

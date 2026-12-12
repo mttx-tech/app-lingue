@@ -1,0 +1,942 @@
+{
+  "id": "en.reading.city-urban-heat",
+  "level": "B2",
+  "topic": "city",
+  "title": "Why Cities Are Getting Hotter",
+  "titleIt": "Perché le città sono sempre più calde",
+  "sentences": [
+    {
+      "en": "On a summer afternoon, the center of a large city can be up to ten degrees Celsius hotter than the countryside just a few kilometers away.",
+      "it": "In un pomeriggio d'estate il centro di una grande città può essere fino a dieci gradi più caldo della campagna a pochi chilometri di distanza."
+    },
+    {
+      "en": "Scientists call this phenomenon the urban heat island effect.",
+      "it": "Gli scienziati chiamano questo fenomeno «effetto isola di calore urbana»."
+    },
+    {
+      "en": "The causes lie in the materials cities are made of.",
+      "it": "Le cause stanno nei materiali di cui sono fatte le città.",
+      "p": true
+    },
+    {
+      "en": "Asphalt, concrete, and dark rooftops absorb sunlight during the day and slowly release the heat at night, which means that cities often stay warm long after sunset.",
+      "it": "L'asfalto, il cemento e i tetti scuri assorbono la luce del sole di giorno e rilasciano lentamente il calore di notte, il che significa che le città restano spesso calde ben dopo il tramonto."
+    },
+    {
+      "en": "Tall buildings trap hot air and block cooling winds.",
+      "it": "Gli edifici alti intrappolano l'aria calda e bloccano i venti che rinfrescano."
+    },
+    {
+      "en": "Cars, air conditioners, and factories add even more heat.",
+      "it": "Auto, condizionatori e fabbriche aggiungono altro calore."
+    },
+    {
+      "en": "Meanwhile, cities have far fewer trees and plants, which naturally cool the air by providing shade and releasing moisture.",
+      "it": "Nel frattempo le città hanno molti meno alberi e piante, che rinfrescano naturalmente l'aria facendo ombra e rilasciando umidità."
+    },
+    {
+      "en": "As climate change makes heat waves more frequent and intense, the consequences are becoming increasingly serious.",
+      "it": "Man mano che il cambiamento climatico rende le ondate di calore più frequenti e intense, le conseguenze diventano sempre più gravi.",
+      "p": true
+    },
+    {
+      "en": "Extreme heat kills more Americans every year than hurricanes, floods, and tornadoes combined.",
+      "it": "Il caldo estremo uccide ogni anno più americani di uragani, alluvioni e tornado messi insieme."
+    },
+    {
+      "en": "The elderly, young children, and outdoor workers are the most vulnerable.",
+      "it": "Gli anziani, i bambini piccoli e chi lavora all'aperto sono i più vulnerabili."
+    },
+    {
+      "en": "Poorer neighborhoods tend to suffer the most, because they often have fewer parks and trees, and many residents can't afford air conditioning.",
+      "it": "I quartieri più poveri tendono a soffrire di più, perché spesso hanno meno parchi e alberi e molti abitanti non possono permettersi l'aria condizionata."
+    },
+    {
+      "en": "Cities are experimenting with a range of solutions.",
+      "it": "Le città stanno sperimentando una serie di soluzioni.",
+      "p": true
+    },
+    {
+      "en": "Los Angeles has painted some streets with a light gray coating that reflects sunlight, reducing surface temperatures significantly.",
+      "it": "Los Angeles ha dipinto alcune strade con un rivestimento grigio chiaro che riflette la luce del sole, riducendo sensibilmente la temperatura della superficie."
+    },
+    {
+      "en": "New York has painted millions of square meters of rooftops white.",
+      "it": "New York ha dipinto di bianco milioni di metri quadrati di tetti."
+    },
+    {
+      "en": "Many cities have launched ambitious tree-planting programs.",
+      "it": "Molte città hanno avviato ambiziosi programmi per piantare alberi."
+    },
+    {
+      "en": "Trees take years to grow, however, so the cities that start planting now will be the ones that stay cool in the summers to come.",
+      "it": "Gli alberi però impiegano anni a crescere, quindi le città che cominciano a piantarli adesso saranno quelle che resteranno fresche nelle estati future."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "on a summer afternoon",
+      "it": "in un pomeriggio d'estate"
+    },
+    {
+      "en": "up to ten degrees Celsius hotter than",
+      "it": "fino a dieci gradi più caldo di"
+    },
+    {
+      "en": "just a few kilometers away",
+      "it": "a pochi chilometri di distanza"
+    },
+    {
+      "en": "scientists call this phenomenon",
+      "it": "gli scienziati chiamano questo fenomeno"
+    },
+    {
+      "en": "the urban heat island effect",
+      "it": "l'effetto isola di calore urbana"
+    },
+    {
+      "en": "the causes lie in",
+      "it": "le cause stanno in"
+    },
+    {
+      "en": "the materials cities are made of",
+      "it": "i materiali di cui sono fatte le città"
+    },
+    {
+      "en": "asphalt, concrete, and dark rooftops",
+      "it": "l'asfalto, il cemento e i tetti scuri"
+    },
+    {
+      "en": "absorb sunlight",
+      "it": "assorbono la luce del sole"
+    },
+    {
+      "en": "during the day",
+      "it": "di giorno"
+    },
+    {
+      "en": "slowly release the heat",
+      "it": "rilasciano lentamente il calore"
+    },
+    {
+      "en": "at night",
+      "it": "di notte"
+    },
+    {
+      "en": "which means that",
+      "it": "il che significa che"
+    },
+    {
+      "en": "stay warm long after sunset",
+      "it": "restano calde ben dopo il tramonto"
+    },
+    {
+      "en": "trap hot air",
+      "it": "intrappolano l'aria calda"
+    },
+    {
+      "en": "block cooling winds",
+      "it": "bloccano i venti che rinfrescano"
+    },
+    {
+      "en": "air conditioners",
+      "it": "condizionatori"
+    },
+    {
+      "en": "add even more heat",
+      "it": "aggiungono altro calore"
+    },
+    {
+      "en": "far fewer trees and plants",
+      "it": "molti meno alberi e piante"
+    },
+    {
+      "en": "naturally cool the air",
+      "it": "rinfrescano naturalmente l'aria"
+    },
+    {
+      "en": "by providing shade",
+      "it": "facendo ombra"
+    },
+    {
+      "en": "releasing moisture",
+      "it": "rilasciando umidità"
+    },
+    {
+      "en": "as climate change makes",
+      "it": "man mano che il cambiamento climatico rende"
+    },
+    {
+      "en": "climate change",
+      "it": "cambiamento climatico"
+    },
+    {
+      "en": "heat waves",
+      "it": "ondate di calore"
+    },
+    {
+      "en": "more frequent and intense",
+      "it": "più frequenti e intense"
+    },
+    {
+      "en": "are becoming increasingly serious",
+      "it": "diventano sempre più gravi"
+    },
+    {
+      "en": "extreme heat",
+      "it": "caldo estremo"
+    },
+    {
+      "en": "hurricanes, floods, and tornadoes combined",
+      "it": "uragani, alluvioni e tornado messi insieme"
+    },
+    {
+      "en": "the elderly",
+      "it": "gli anziani"
+    },
+    {
+      "en": "young children",
+      "it": "bambini piccoli"
+    },
+    {
+      "en": "outdoor workers",
+      "it": "chi lavora all'aperto"
+    },
+    {
+      "en": "the most vulnerable",
+      "it": "i più vulnerabili"
+    },
+    {
+      "en": "poorer neighborhoods",
+      "it": "quartieri più poveri"
+    },
+    {
+      "en": "tend to suffer the most",
+      "it": "tendono a soffrire di più"
+    },
+    {
+      "en": "can't afford air conditioning",
+      "it": "non possono permettersi l'aria condizionata"
+    },
+    {
+      "en": "air conditioning",
+      "it": "aria condizionata"
+    },
+    {
+      "en": "are experimenting with",
+      "it": "stanno sperimentando"
+    },
+    {
+      "en": "a range of solutions",
+      "it": "una serie di soluzioni"
+    },
+    {
+      "en": "Los Angeles",
+      "it": "Los Angeles (città)"
+    },
+    {
+      "en": "a light gray coating",
+      "it": "un rivestimento grigio chiaro"
+    },
+    {
+      "en": "that reflects sunlight",
+      "it": "che riflette la luce del sole"
+    },
+    {
+      "en": "reducing surface temperatures significantly",
+      "it": "riducendo sensibilmente la temperatura della superficie"
+    },
+    {
+      "en": "New York",
+      "it": "New York (città)"
+    },
+    {
+      "en": "millions of square meters",
+      "it": "milioni di metri quadrati"
+    },
+    {
+      "en": "have launched ambitious tree-planting programs",
+      "it": "hanno avviato ambiziosi programmi per piantare alberi"
+    },
+    {
+      "en": "take years to grow",
+      "it": "impiegano anni a crescere"
+    },
+    {
+      "en": "start planting now",
+      "it": "cominciano a piantare adesso"
+    },
+    {
+      "en": "stay cool",
+      "it": "resteranno fresche"
+    },
+    {
+      "en": "in the summers to come",
+      "it": "nelle estati future"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "hotter",
+      "it": "più caldo"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "center",
+      "it": "centro"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "degrees",
+      "it": "gradi"
+    },
+    {
+      "en": "Celsius",
+      "it": "Celsius"
+    },
+    {
+      "en": "countryside",
+      "it": "campagna"
+    },
+    {
+      "en": "kilometers",
+      "it": "chilometri"
+    },
+    {
+      "en": "scientists",
+      "it": "scienziati"
+    },
+    {
+      "en": "call",
+      "it": "chiamano"
+    },
+    {
+      "en": "phenomenon",
+      "it": "fenomeno"
+    },
+    {
+      "en": "urban",
+      "it": "urbano"
+    },
+    {
+      "en": "heat",
+      "it": "calore, caldo"
+    },
+    {
+      "en": "island",
+      "it": "isola"
+    },
+    {
+      "en": "effect",
+      "it": "effetto"
+    },
+    {
+      "en": "causes",
+      "it": "cause"
+    },
+    {
+      "en": "lie",
+      "it": "stanno, si trovano"
+    },
+    {
+      "en": "materials",
+      "it": "materiali"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "asphalt",
+      "it": "asfalto"
+    },
+    {
+      "en": "concrete",
+      "it": "cemento"
+    },
+    {
+      "en": "dark",
+      "it": "scuro"
+    },
+    {
+      "en": "rooftops",
+      "it": "tetti"
+    },
+    {
+      "en": "absorb",
+      "it": "assorbono"
+    },
+    {
+      "en": "sunlight",
+      "it": "luce del sole"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "release",
+      "it": "rilasciano"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "means",
+      "it": "significa"
+    },
+    {
+      "en": "stay",
+      "it": "restano"
+    },
+    {
+      "en": "warm",
+      "it": "caldo"
+    },
+    {
+      "en": "long",
+      "it": "a lungo"
+    },
+    {
+      "en": "sunset",
+      "it": "tramonto"
+    },
+    {
+      "en": "tall",
+      "it": "alto"
+    },
+    {
+      "en": "buildings",
+      "it": "edifici"
+    },
+    {
+      "en": "trap",
+      "it": "intrappolano"
+    },
+    {
+      "en": "hot",
+      "it": "caldo"
+    },
+    {
+      "en": "air",
+      "it": "aria"
+    },
+    {
+      "en": "block",
+      "it": "bloccano"
+    },
+    {
+      "en": "cooling",
+      "it": "che rinfresca"
+    },
+    {
+      "en": "winds",
+      "it": "venti"
+    },
+    {
+      "en": "cars",
+      "it": "auto"
+    },
+    {
+      "en": "conditioners",
+      "it": "condizionatori"
+    },
+    {
+      "en": "factories",
+      "it": "fabbriche"
+    },
+    {
+      "en": "add",
+      "it": "aggiungono"
+    },
+    {
+      "en": "meanwhile",
+      "it": "nel frattempo"
+    },
+    {
+      "en": "fewer",
+      "it": "meno"
+    },
+    {
+      "en": "trees",
+      "it": "alberi"
+    },
+    {
+      "en": "plants",
+      "it": "piante"
+    },
+    {
+      "en": "naturally",
+      "it": "naturalmente"
+    },
+    {
+      "en": "cool",
+      "it": "rinfrescare, fresco"
+    },
+    {
+      "en": "providing",
+      "it": "fornendo"
+    },
+    {
+      "en": "shade",
+      "it": "ombra"
+    },
+    {
+      "en": "releasing",
+      "it": "rilasciando"
+    },
+    {
+      "en": "moisture",
+      "it": "umidità"
+    },
+    {
+      "en": "climate",
+      "it": "clima"
+    },
+    {
+      "en": "change",
+      "it": "cambiamento"
+    },
+    {
+      "en": "makes",
+      "it": "rende"
+    },
+    {
+      "en": "waves",
+      "it": "onde"
+    },
+    {
+      "en": "frequent",
+      "it": "frequente"
+    },
+    {
+      "en": "intense",
+      "it": "intenso"
+    },
+    {
+      "en": "consequences",
+      "it": "conseguenze"
+    },
+    {
+      "en": "becoming",
+      "it": "diventando"
+    },
+    {
+      "en": "increasingly",
+      "it": "sempre più"
+    },
+    {
+      "en": "serious",
+      "it": "grave"
+    },
+    {
+      "en": "extreme",
+      "it": "estremo"
+    },
+    {
+      "en": "kills",
+      "it": "uccide"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "hurricanes",
+      "it": "uragani"
+    },
+    {
+      "en": "floods",
+      "it": "alluvioni"
+    },
+    {
+      "en": "tornadoes",
+      "it": "tornado"
+    },
+    {
+      "en": "combined",
+      "it": "messi insieme"
+    },
+    {
+      "en": "elderly",
+      "it": "anziani"
+    },
+    {
+      "en": "young",
+      "it": "piccolo, giovane"
+    },
+    {
+      "en": "children",
+      "it": "bambini"
+    },
+    {
+      "en": "outdoor",
+      "it": "all'aperto"
+    },
+    {
+      "en": "workers",
+      "it": "lavoratori"
+    },
+    {
+      "en": "vulnerable",
+      "it": "vulnerabile"
+    },
+    {
+      "en": "poorer",
+      "it": "più povero"
+    },
+    {
+      "en": "neighborhoods",
+      "it": "quartieri"
+    },
+    {
+      "en": "tend",
+      "it": "tendono"
+    },
+    {
+      "en": "suffer",
+      "it": "soffrire"
+    },
+    {
+      "en": "parks",
+      "it": "parchi"
+    },
+    {
+      "en": "residents",
+      "it": "abitanti"
+    },
+    {
+      "en": "afford",
+      "it": "permettersi"
+    },
+    {
+      "en": "conditioning",
+      "it": "condizionamento"
+    },
+    {
+      "en": "experimenting",
+      "it": "sperimentando"
+    },
+    {
+      "en": "range",
+      "it": "serie, gamma"
+    },
+    {
+      "en": "solutions",
+      "it": "soluzioni"
+    },
+    {
+      "en": "Los",
+      "it": "Los (in Los Angeles)"
+    },
+    {
+      "en": "Angeles",
+      "it": "Angeles (in Los Angeles)"
+    },
+    {
+      "en": "painted",
+      "it": "dipinto"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "light",
+      "it": "chiaro"
+    },
+    {
+      "en": "gray",
+      "it": "grigio"
+    },
+    {
+      "en": "coating",
+      "it": "rivestimento"
+    },
+    {
+      "en": "reflects",
+      "it": "riflette"
+    },
+    {
+      "en": "reducing",
+      "it": "riducendo"
+    },
+    {
+      "en": "surface",
+      "it": "superficie"
+    },
+    {
+      "en": "temperatures",
+      "it": "temperature"
+    },
+    {
+      "en": "significantly",
+      "it": "sensibilmente"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "square",
+      "it": "quadrato"
+    },
+    {
+      "en": "meters",
+      "it": "metri"
+    },
+    {
+      "en": "white",
+      "it": "bianco"
+    },
+    {
+      "en": "launched",
+      "it": "avviato"
+    },
+    {
+      "en": "ambitious",
+      "it": "ambizioso"
+    },
+    {
+      "en": "tree-planting",
+      "it": "di piantagione di alberi"
+    },
+    {
+      "en": "programs",
+      "it": "programmi"
+    },
+    {
+      "en": "take",
+      "it": "impiegano"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "grow",
+      "it": "crescere"
+    },
+    {
+      "en": "start",
+      "it": "cominciano"
+    },
+    {
+      "en": "planting",
+      "it": "piantare"
+    },
+    {
+      "en": "summers",
+      "it": "estati"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "ones",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    }
+  ]
+}

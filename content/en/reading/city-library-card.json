@@ -1,0 +1,809 @@
+{
+  "id": "en.reading.city-library-card",
+  "level": "A2",
+  "topic": "city",
+  "title": "Getting a Library Card",
+  "titleIt": "Fare la tessera della biblioteca",
+  "speakers": {
+    "A": "Librarian",
+    "B": "Ahmed"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Hi there. How can I help you?",
+      "it": "Salve. Come posso aiutarla?",
+      "speaker": "A"
+    },
+    {
+      "en": "Hi. I just moved to the city, and I'd like to get a library card.",
+      "it": "Salve. Mi sono appena trasferito in città e vorrei fare la tessera della biblioteca.",
+      "speaker": "B"
+    },
+    {
+      "en": "Welcome! It's free for all city residents.",
+      "it": "Benvenuto! È gratuita per tutti i residenti.",
+      "speaker": "A"
+    },
+    {
+      "en": "Do you have a photo ID and something with your new address on it?",
+      "it": "Ha un documento con foto e qualcosa con il suo nuovo indirizzo?",
+      "speaker": "A"
+    },
+    {
+      "en": "I have my passport and my lease. Is that okay?",
+      "it": "Ho il passaporto e il contratto d'affitto. Va bene?",
+      "speaker": "B"
+    },
+    {
+      "en": "That's perfect. Please fill out this form.",
+      "it": "Perfetto. Compili questo modulo, per favore.",
+      "speaker": "A"
+    },
+    {
+      "en": "Here you go. How many books can I borrow?",
+      "it": "Ecco qui. Quanti libri posso prendere in prestito?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "You can borrow up to twenty items at a time, for three weeks.",
+      "it": "Può prendere fino a venti titoli alla volta, per tre settimane.",
+      "speaker": "A"
+    },
+    {
+      "en": "And what happens if I return them late?",
+      "it": "E cosa succede se li restituisco in ritardo?",
+      "speaker": "B"
+    },
+    {
+      "en": "There are no late fees anymore.",
+      "it": "Non ci sono più multe per il ritardo.",
+      "speaker": "A"
+    },
+    {
+      "en": "But if you lose a book, you have to pay for it.",
+      "it": "Ma se perde un libro, deve ripagarlo.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's fair. Do you only have books?",
+      "it": "Mi sembra giusto. Avete solo libri?",
+      "speaker": "B"
+    },
+    {
+      "en": "Not at all. We have movies, music, magazines, and even board games.",
+      "it": "Per niente. Abbiamo film, musica, riviste e perfino giochi da tavolo.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "You can also borrow e-books on your phone with our free app.",
+      "it": "Può anche prendere in prestito e-book sul telefono con la nostra app gratuita.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's great. Is there anywhere I can study quietly?",
+      "it": "Fantastico. C'è un posto dove posso studiare in silenzio?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, there's a quiet study room on the second floor.",
+      "it": "Sì, c'è una sala studio silenziosa al primo piano.",
+      "speaker": "A"
+    },
+    {
+      "en": "There's free Wi-Fi in the whole building, too.",
+      "it": "C'è anche il Wi-Fi gratuito in tutto l'edificio.",
+      "speaker": "A"
+    },
+    {
+      "en": "What are your opening hours?",
+      "it": "Che orari di apertura avete?",
+      "speaker": "B"
+    },
+    {
+      "en": "We're open from nine to eight, Monday to Saturday, and from noon to five on Sundays.",
+      "it": "Siamo aperti dalle nove alle otto dal lunedì al sabato e da mezzogiorno alle cinque la domenica.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Here's your card. Welcome to the library!",
+      "it": "Ecco la sua tessera. Benvenuto in biblioteca!",
+      "speaker": "A"
+    },
+    {
+      "en": "Thank you! Where can I find books for learning English?",
+      "it": "Grazie! Dove trovo i libri per imparare l'inglese?",
+      "speaker": "B"
+    },
+    {
+      "en": "The language section is upstairs, next to the elevator.",
+      "it": "La sezione lingue è al piano di sopra, accanto all'ascensore.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "library card",
+      "it": "tessera della biblioteca"
+    },
+    {
+      "en": "hi there",
+      "it": "salve"
+    },
+    {
+      "en": "how can I help you",
+      "it": "come posso aiutarla"
+    },
+    {
+      "en": "I just moved to the city",
+      "it": "mi sono appena trasferito in città"
+    },
+    {
+      "en": "I'd like to get",
+      "it": "vorrei fare"
+    },
+    {
+      "en": "it's free for all city residents",
+      "it": "è gratuita per tutti i residenti"
+    },
+    {
+      "en": "a photo ID",
+      "it": "un documento con foto"
+    },
+    {
+      "en": "something with your new address on it",
+      "it": "qualcosa con il suo nuovo indirizzo"
+    },
+    {
+      "en": "my lease",
+      "it": "il contratto d'affitto"
+    },
+    {
+      "en": "fill out this form",
+      "it": "compili questo modulo"
+    },
+    {
+      "en": "here you go",
+      "it": "ecco qui"
+    },
+    {
+      "en": "how many books can I borrow",
+      "it": "quanti libri posso prendere in prestito"
+    },
+    {
+      "en": "up to twenty items",
+      "it": "fino a venti titoli"
+    },
+    {
+      "en": "at a time",
+      "it": "alla volta"
+    },
+    {
+      "en": "for three weeks",
+      "it": "per tre settimane"
+    },
+    {
+      "en": "what happens if",
+      "it": "cosa succede se"
+    },
+    {
+      "en": "return them late",
+      "it": "li restituisco in ritardo"
+    },
+    {
+      "en": "late fees",
+      "it": "multe per il ritardo"
+    },
+    {
+      "en": "no late fees anymore",
+      "it": "non ci sono più multe per il ritardo"
+    },
+    {
+      "en": "pay for it",
+      "it": "ripagarlo"
+    },
+    {
+      "en": "that's fair",
+      "it": "mi sembra giusto"
+    },
+    {
+      "en": "not at all",
+      "it": "per niente"
+    },
+    {
+      "en": "board games",
+      "it": "giochi da tavolo"
+    },
+    {
+      "en": "borrow e-books",
+      "it": "prendere in prestito e-book"
+    },
+    {
+      "en": "on your phone",
+      "it": "sul telefono"
+    },
+    {
+      "en": "our free app",
+      "it": "la nostra app gratuita"
+    },
+    {
+      "en": "study quietly",
+      "it": "studiare in silenzio"
+    },
+    {
+      "en": "quiet study room",
+      "it": "sala studio silenziosa"
+    },
+    {
+      "en": "on the second floor",
+      "it": "al primo piano (negli Stati Uniti si conta da terra)"
+    },
+    {
+      "en": "the whole building",
+      "it": "tutto l'edificio"
+    },
+    {
+      "en": "opening hours",
+      "it": "orari di apertura"
+    },
+    {
+      "en": "from nine to eight",
+      "it": "dalle nove alle otto"
+    },
+    {
+      "en": "Monday to Saturday",
+      "it": "dal lunedì al sabato"
+    },
+    {
+      "en": "from noon to five",
+      "it": "da mezzogiorno alle cinque"
+    },
+    {
+      "en": "on Sundays",
+      "it": "la domenica"
+    },
+    {
+      "en": "here's your card",
+      "it": "ecco la sua tessera"
+    },
+    {
+      "en": "welcome to the library",
+      "it": "benvenuto in biblioteca"
+    },
+    {
+      "en": "books for learning English",
+      "it": "libri per imparare l'inglese"
+    },
+    {
+      "en": "the language section",
+      "it": "la sezione lingue"
+    },
+    {
+      "en": "next to the elevator",
+      "it": "accanto all'ascensore"
+    },
+    {
+      "en": "library",
+      "it": "biblioteca"
+    },
+    {
+      "en": "card",
+      "it": "tessera"
+    },
+    {
+      "en": "Librarian",
+      "it": "bibliotecaria"
+    },
+    {
+      "en": "Ahmed",
+      "it": "Ahmed (nome)"
+    },
+    {
+      "en": "help",
+      "it": "aiutare"
+    },
+    {
+      "en": "moved",
+      "it": "mi trasferii"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "get",
+      "it": "fare, ottenere"
+    },
+    {
+      "en": "welcome",
+      "it": "benvenuto"
+    },
+    {
+      "en": "free",
+      "it": "gratuito"
+    },
+    {
+      "en": "residents",
+      "it": "residenti"
+    },
+    {
+      "en": "photo",
+      "it": "foto"
+    },
+    {
+      "en": "ID",
+      "it": "documento"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "address",
+      "it": "indirizzo"
+    },
+    {
+      "en": "passport",
+      "it": "passaporto"
+    },
+    {
+      "en": "lease",
+      "it": "contratto d'affitto"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "fill",
+      "it": "compilare (fill out)"
+    },
+    {
+      "en": "form",
+      "it": "modulo"
+    },
+    {
+      "en": "go",
+      "it": "ecco (here you go)"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "borrow",
+      "it": "prendere in prestito"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "items",
+      "it": "titoli, oggetti"
+    },
+    {
+      "en": "time",
+      "it": "volta"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "happens",
+      "it": "succede"
+    },
+    {
+      "en": "return",
+      "it": "restituire"
+    },
+    {
+      "en": "late",
+      "it": "in ritardo"
+    },
+    {
+      "en": "fees",
+      "it": "multe, tariffe"
+    },
+    {
+      "en": "anymore",
+      "it": "più (non più)"
+    },
+    {
+      "en": "lose",
+      "it": "perdere"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "pay",
+      "it": "pagare"
+    },
+    {
+      "en": "fair",
+      "it": "giusto"
+    },
+    {
+      "en": "movies",
+      "it": "film"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "magazines",
+      "it": "riviste"
+    },
+    {
+      "en": "board",
+      "it": "tavola"
+    },
+    {
+      "en": "games",
+      "it": "giochi"
+    },
+    {
+      "en": "e-books",
+      "it": "e-book"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "app",
+      "it": "app"
+    },
+    {
+      "en": "great",
+      "it": "fantastico"
+    },
+    {
+      "en": "anywhere",
+      "it": "un posto"
+    },
+    {
+      "en": "study",
+      "it": "studiare, studio"
+    },
+    {
+      "en": "quietly",
+      "it": "in silenzio"
+    },
+    {
+      "en": "quiet",
+      "it": "silenzioso"
+    },
+    {
+      "en": "room",
+      "it": "sala"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "floor",
+      "it": "piano"
+    },
+    {
+      "en": "Wi-Fi",
+      "it": "Wi-Fi"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "building",
+      "it": "edificio"
+    },
+    {
+      "en": "opening",
+      "it": "apertura"
+    },
+    {
+      "en": "hours",
+      "it": "orari"
+    },
+    {
+      "en": "open",
+      "it": "aperto"
+    },
+    {
+      "en": "nine",
+      "it": "nove"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "Monday",
+      "it": "lunedì"
+    },
+    {
+      "en": "Saturday",
+      "it": "sabato"
+    },
+    {
+      "en": "noon",
+      "it": "mezzogiorno"
+    },
+    {
+      "en": "Sundays",
+      "it": "domenica"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "learning",
+      "it": "imparare"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "language",
+      "it": "lingua"
+    },
+    {
+      "en": "section",
+      "it": "sezione"
+    },
+    {
+      "en": "upstairs",
+      "it": "al piano di sopra"
+    },
+    {
+      "en": "elevator",
+      "it": "ascensore"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "hi",
+      "it": "ciao"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    }
+  ]
+}

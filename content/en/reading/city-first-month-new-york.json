@@ -1,0 +1,614 @@
+{
+  "id": "en.reading.city-first-month-new-york",
+  "level": "A2",
+  "topic": "city",
+  "title": "My First Month in New York",
+  "titleIt": "Il mio primo mese a New York",
+  "sentences": [
+    {
+      "en": "A month ago, I moved from a small town in Ohio to New York City.",
+      "it": "Un mese fa mi sono trasferita da un paesino dell'Ohio a New York."
+    },
+    {
+      "en": "I had visited the city before as a tourist, but living here is completely different.",
+      "it": "Avevo già visitato la città da turista, ma viverci è completamente diverso."
+    },
+    {
+      "en": "The first thing I noticed was the noise.",
+      "it": "La prima cosa che ho notato è stato il rumore.",
+      "p": true
+    },
+    {
+      "en": "There are always cars, sirens, and people talking, even at three in the morning.",
+      "it": "Ci sono sempre macchine, sirene e gente che parla, anche alle tre di notte."
+    },
+    {
+      "en": "For the first week, I couldn't sleep at all.",
+      "it": "La prima settimana non riuscivo proprio a dormire."
+    },
+    {
+      "en": "Now I hardly notice it.",
+      "it": "Adesso quasi non me ne accorgo."
+    },
+    {
+      "en": "Getting around was difficult at first.",
+      "it": "All'inizio spostarsi era difficile.",
+      "p": true
+    },
+    {
+      "en": "The subway map looked like a plate of colorful spaghetti!",
+      "it": "La mappa della metropolitana sembrava un piatto di spaghetti colorati!"
+    },
+    {
+      "en": "Once, I took the express train by mistake and ended up in the Bronx instead of Brooklyn.",
+      "it": "Una volta ho preso il treno espresso per sbaglio e sono finita nel Bronx invece che a Brooklyn."
+    },
+    {
+      "en": "But Manhattan is actually easy, because most streets are numbered.",
+      "it": "Ma Manhattan in realtà è facile, perché la maggior parte delle strade è numerata."
+    },
+    {
+      "en": "Everything is more expensive than in Ohio, especially rent.",
+      "it": "Tutto costa di più che in Ohio, soprattutto l'affitto.",
+      "p": true
+    },
+    {
+      "en": "I share a small apartment in Queens with two roommates.",
+      "it": "Divido un piccolo appartamento nel Queens con due coinquiline."
+    },
+    {
+      "en": "But there is always something to do: free concerts in the park, museums, and food from every country in the world.",
+      "it": "Ma c'è sempre qualcosa da fare: concerti gratuiti nel parco, musei e cibo di ogni paese del mondo."
+    },
+    {
+      "en": "I'm tired, but I'm not bored for a second.",
+      "it": "Sono stanca, ma non mi annoio neanche per un secondo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "a month ago",
+      "it": "un mese fa"
+    },
+    {
+      "en": "moved from a small town",
+      "it": "mi sono trasferita da un paesino"
+    },
+    {
+      "en": "New York City",
+      "it": "New York (la città)"
+    },
+    {
+      "en": "as a tourist",
+      "it": "da turista"
+    },
+    {
+      "en": "completely different",
+      "it": "completamente diverso"
+    },
+    {
+      "en": "the first thing I noticed",
+      "it": "la prima cosa che ho notato"
+    },
+    {
+      "en": "people talking",
+      "it": "gente che parla"
+    },
+    {
+      "en": "three in the morning",
+      "it": "le tre di notte"
+    },
+    {
+      "en": "the first week",
+      "it": "la prima settimana"
+    },
+    {
+      "en": "I couldn't sleep at all",
+      "it": "non riuscivo proprio a dormire"
+    },
+    {
+      "en": "I hardly notice it",
+      "it": "quasi non me ne accorgo"
+    },
+    {
+      "en": "getting around",
+      "it": "spostarsi"
+    },
+    {
+      "en": "at first",
+      "it": "all'inizio"
+    },
+    {
+      "en": "the subway map",
+      "it": "la mappa della metropolitana"
+    },
+    {
+      "en": "looked like",
+      "it": "sembrava"
+    },
+    {
+      "en": "a plate of colorful spaghetti",
+      "it": "un piatto di spaghetti colorati"
+    },
+    {
+      "en": "the express train",
+      "it": "il treno espresso"
+    },
+    {
+      "en": "by mistake",
+      "it": "per sbaglio"
+    },
+    {
+      "en": "ended up in",
+      "it": "sono finita in"
+    },
+    {
+      "en": "the Bronx",
+      "it": "il Bronx (quartiere di New York)"
+    },
+    {
+      "en": "instead of",
+      "it": "invece di"
+    },
+    {
+      "en": "most streets are numbered",
+      "it": "la maggior parte delle strade è numerata"
+    },
+    {
+      "en": "more expensive than",
+      "it": "più caro di"
+    },
+    {
+      "en": "especially rent",
+      "it": "soprattutto l'affitto"
+    },
+    {
+      "en": "I share a small apartment",
+      "it": "divido un piccolo appartamento"
+    },
+    {
+      "en": "free concerts",
+      "it": "concerti gratuiti"
+    },
+    {
+      "en": "from every country in the world",
+      "it": "di ogni paese del mondo"
+    },
+    {
+      "en": "I'm not bored for a second",
+      "it": "non mi annoio neanche per un secondo"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "moved",
+      "it": "mi trasferii"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "town",
+      "it": "paese"
+    },
+    {
+      "en": "Ohio",
+      "it": "Ohio (stato americano)"
+    },
+    {
+      "en": "City",
+      "it": "città"
+    },
+    {
+      "en": "visited",
+      "it": "visitato"
+    },
+    {
+      "en": "tourist",
+      "it": "turista"
+    },
+    {
+      "en": "living",
+      "it": "vivere"
+    },
+    {
+      "en": "completely",
+      "it": "completamente"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "noticed",
+      "it": "notai"
+    },
+    {
+      "en": "noise",
+      "it": "rumore"
+    },
+    {
+      "en": "cars",
+      "it": "macchine"
+    },
+    {
+      "en": "sirens",
+      "it": "sirene"
+    },
+    {
+      "en": "people",
+      "it": "gente, persone"
+    },
+    {
+      "en": "talking",
+      "it": "parlare"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "sleep",
+      "it": "dormire"
+    },
+    {
+      "en": "hardly",
+      "it": "a malapena, quasi non"
+    },
+    {
+      "en": "notice",
+      "it": "accorgersi"
+    },
+    {
+      "en": "getting",
+      "it": "spostarsi (getting around)"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "subway",
+      "it": "metropolitana"
+    },
+    {
+      "en": "map",
+      "it": "mappa"
+    },
+    {
+      "en": "looked",
+      "it": "sembrava"
+    },
+    {
+      "en": "plate",
+      "it": "piatto"
+    },
+    {
+      "en": "colorful",
+      "it": "colorato"
+    },
+    {
+      "en": "spaghetti",
+      "it": "spaghetti"
+    },
+    {
+      "en": "took",
+      "it": "presi"
+    },
+    {
+      "en": "express",
+      "it": "espresso"
+    },
+    {
+      "en": "train",
+      "it": "treno"
+    },
+    {
+      "en": "mistake",
+      "it": "sbaglio"
+    },
+    {
+      "en": "ended",
+      "it": "finii (ended up)"
+    },
+    {
+      "en": "Bronx",
+      "it": "Bronx"
+    },
+    {
+      "en": "Brooklyn",
+      "it": "Brooklyn (quartiere di New York)"
+    },
+    {
+      "en": "Manhattan",
+      "it": "Manhattan (quartiere di New York)"
+    },
+    {
+      "en": "actually",
+      "it": "in realtà"
+    },
+    {
+      "en": "easy",
+      "it": "facile"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "numbered",
+      "it": "numerato"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "especially",
+      "it": "soprattutto"
+    },
+    {
+      "en": "rent",
+      "it": "affitto"
+    },
+    {
+      "en": "share",
+      "it": "divido"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "Queens",
+      "it": "Queens (quartiere di New York)"
+    },
+    {
+      "en": "roommates",
+      "it": "coinquiline"
+    },
+    {
+      "en": "free",
+      "it": "gratuito"
+    },
+    {
+      "en": "concerts",
+      "it": "concerti"
+    },
+    {
+      "en": "park",
+      "it": "parco"
+    },
+    {
+      "en": "museums",
+      "it": "musei"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "tired",
+      "it": "stanco"
+    },
+    {
+      "en": "bored",
+      "it": "annoiato"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "around",
+      "it": "intorno, circa"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    }
+  ]
+}

@@ -1,0 +1,786 @@
+{
+  "id": "en.reading.travel-minor-accident",
+  "level": "B1",
+  "topic": "travel",
+  "title": "A Minor Accident",
+  "titleIt": "Un piccolo incidente",
+  "speakers": {
+    "A": "Nina",
+    "B": "Greg"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Are you okay? I'm so sorry, I didn't see you stop!",
+      "it": "Sta bene? Mi dispiace tanto, non l'ho vista fermarsi!",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm fine, I think. Just a little shaken.",
+      "it": "Sto bene, credo. Solo un po' scossa.",
+      "speaker": "A"
+    },
+    {
+      "en": "The light turned red, so I braked.",
+      "it": "Il semaforo è diventato rosso, quindi ho frenato.",
+      "speaker": "A"
+    },
+    {
+      "en": "I know. I was looking at my GPS for a second. It was completely my fault.",
+      "it": "Lo so. Stavo guardando il navigatore per un secondo. È stata tutta colpa mia.",
+      "speaker": "B"
+    },
+    {
+      "en": "Let's move our cars to the side of the road. We're blocking traffic.",
+      "it": "Spostiamo le macchine sul lato della strada. Stiamo bloccando il traffico.",
+      "speaker": "A"
+    },
+    {
+      "en": "Good idea.",
+      "it": "Buona idea.",
+      "speaker": "B"
+    },
+    {
+      "en": "Okay, let's look at the damage.",
+      "it": "Va bene, vediamo i danni.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "My back bumper is dented, and one of the lights is broken.",
+      "it": "Il mio paraurti posteriore è ammaccato e uno dei fanali è rotto.",
+      "speaker": "A"
+    },
+    {
+      "en": "My car only has a few scratches.",
+      "it": "La mia macchina ha solo qualche graffio.",
+      "speaker": "B"
+    },
+    {
+      "en": "Do you think we need to call the police?",
+      "it": "Pensa che dobbiamo chiamare la polizia?",
+      "speaker": "B"
+    },
+    {
+      "en": "Nobody is hurt, and it's not a serious accident.",
+      "it": "Nessuno si è fatto male e non è un incidente grave.",
+      "speaker": "A"
+    },
+    {
+      "en": "I think we can just exchange information.",
+      "it": "Credo che possiamo semplicemente scambiarci i dati.",
+      "speaker": "A"
+    },
+    {
+      "en": "Sure. Here's my driver's license and my insurance card.",
+      "it": "Certo. Ecco la mia patente e la tessera dell'assicurazione.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Thanks. Can I take a photo of them?",
+      "it": "Grazie. Posso fotografarle?",
+      "speaker": "A"
+    },
+    {
+      "en": "Of course. And can I have your phone number?",
+      "it": "Certo. E posso avere il suo numero di telefono?",
+      "speaker": "B"
+    },
+    {
+      "en": "Yes, it's 555-0142. I'm also going to take some pictures of the cars.",
+      "it": "Sì, è 555-0142. Faccio anche qualche foto alle macchine.",
+      "speaker": "A"
+    },
+    {
+      "en": "That's a good idea, for the insurance company.",
+      "it": "Buona idea, per l'assicurazione.",
+      "speaker": "B"
+    },
+    {
+      "en": "Will you call your insurance company today?",
+      "it": "Chiamerà la sua assicurazione oggi?",
+      "speaker": "A"
+    },
+    {
+      "en": "Yes, as soon as I get home. They'll pay for your repairs.",
+      "it": "Sì, appena arrivo a casa. Pagheranno loro le sue riparazioni.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "If there's any problem, just call me.",
+      "it": "Se c'è qualche problema, mi chiami pure.",
+      "speaker": "B"
+    },
+    {
+      "en": "Okay. Thank you for being so honest about it.",
+      "it": "Va bene. Grazie di essere stato così onesto.",
+      "speaker": "A"
+    },
+    {
+      "en": "It's the least I can do. And I've learned my lesson: no more GPS while driving!",
+      "it": "È il minimo che possa fare. E ho imparato la lezione: niente più navigatore mentre guido!",
+      "speaker": "B"
+    },
+    {
+      "en": "Drive safely!",
+      "it": "Guidi con prudenza!",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "are you okay",
+      "it": "sta bene"
+    },
+    {
+      "en": "I'm so sorry",
+      "it": "mi dispiace tanto"
+    },
+    {
+      "en": "I didn't see you stop",
+      "it": "non l'ho vista fermarsi"
+    },
+    {
+      "en": "I'm fine",
+      "it": "sto bene"
+    },
+    {
+      "en": "just a little shaken",
+      "it": "solo un po' scossa"
+    },
+    {
+      "en": "the light turned red",
+      "it": "il semaforo è diventato rosso"
+    },
+    {
+      "en": "looking at my GPS",
+      "it": "guardando il navigatore"
+    },
+    {
+      "en": "for a second",
+      "it": "per un secondo"
+    },
+    {
+      "en": "it was completely my fault",
+      "it": "è stata tutta colpa mia"
+    },
+    {
+      "en": "move our cars to the side of the road",
+      "it": "spostiamo le macchine sul lato della strada"
+    },
+    {
+      "en": "we're blocking traffic",
+      "it": "stiamo bloccando il traffico"
+    },
+    {
+      "en": "good idea",
+      "it": "buona idea"
+    },
+    {
+      "en": "look at the damage",
+      "it": "vediamo i danni"
+    },
+    {
+      "en": "back bumper",
+      "it": "paraurti posteriore"
+    },
+    {
+      "en": "is dented",
+      "it": "è ammaccato"
+    },
+    {
+      "en": "one of the lights",
+      "it": "uno dei fanali"
+    },
+    {
+      "en": "a few scratches",
+      "it": "qualche graffio"
+    },
+    {
+      "en": "call the police",
+      "it": "chiamare la polizia"
+    },
+    {
+      "en": "nobody is hurt",
+      "it": "nessuno si è fatto male"
+    },
+    {
+      "en": "not a serious accident",
+      "it": "non è un incidente grave"
+    },
+    {
+      "en": "exchange information",
+      "it": "scambiarci i dati"
+    },
+    {
+      "en": "driver's license",
+      "it": "patente di guida"
+    },
+    {
+      "en": "insurance card",
+      "it": "tessera dell'assicurazione"
+    },
+    {
+      "en": "take a photo of them",
+      "it": "fotografarle"
+    },
+    {
+      "en": "of course",
+      "it": "certo"
+    },
+    {
+      "en": "phone number",
+      "it": "numero di telefono"
+    },
+    {
+      "en": "take some pictures of",
+      "it": "fare qualche foto a"
+    },
+    {
+      "en": "insurance company",
+      "it": "compagnia di assicurazione"
+    },
+    {
+      "en": "as soon as I get home",
+      "it": "appena arrivo a casa"
+    },
+    {
+      "en": "pay for your repairs",
+      "it": "pagare le sue riparazioni"
+    },
+    {
+      "en": "just call me",
+      "it": "mi chiami pure"
+    },
+    {
+      "en": "thank you for being so honest",
+      "it": "grazie di essere stato così onesto"
+    },
+    {
+      "en": "it's the least I can do",
+      "it": "è il minimo che possa fare"
+    },
+    {
+      "en": "I've learned my lesson",
+      "it": "ho imparato la lezione"
+    },
+    {
+      "en": "no more GPS while driving",
+      "it": "niente più navigatore mentre guido"
+    },
+    {
+      "en": "drive safely",
+      "it": "guidi con prudenza"
+    },
+    {
+      "en": "accident",
+      "it": "incidente"
+    },
+    {
+      "en": "Nina",
+      "it": "Nina (nome)"
+    },
+    {
+      "en": "Greg",
+      "it": "Greg (nome)"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "stop",
+      "it": "fermarsi"
+    },
+    {
+      "en": "fine",
+      "it": "bene"
+    },
+    {
+      "en": "think",
+      "it": "credo"
+    },
+    {
+      "en": "little",
+      "it": "poco"
+    },
+    {
+      "en": "shaken",
+      "it": "scosso"
+    },
+    {
+      "en": "light",
+      "it": "semaforo, luce"
+    },
+    {
+      "en": "turned",
+      "it": "diventò"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "braked",
+      "it": "frenai"
+    },
+    {
+      "en": "looking",
+      "it": "guardando"
+    },
+    {
+      "en": "GPS",
+      "it": "navigatore"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "completely",
+      "it": "completamente"
+    },
+    {
+      "en": "fault",
+      "it": "colpa"
+    },
+    {
+      "en": "move",
+      "it": "spostare"
+    },
+    {
+      "en": "cars",
+      "it": "macchine"
+    },
+    {
+      "en": "side",
+      "it": "lato"
+    },
+    {
+      "en": "road",
+      "it": "strada"
+    },
+    {
+      "en": "blocking",
+      "it": "bloccando"
+    },
+    {
+      "en": "traffic",
+      "it": "traffico"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "damage",
+      "it": "danno, danni"
+    },
+    {
+      "en": "back",
+      "it": "posteriore"
+    },
+    {
+      "en": "bumper",
+      "it": "paraurti"
+    },
+    {
+      "en": "dented",
+      "it": "ammaccato"
+    },
+    {
+      "en": "lights",
+      "it": "fanali, luci"
+    },
+    {
+      "en": "broken",
+      "it": "rotto"
+    },
+    {
+      "en": "car",
+      "it": "macchina"
+    },
+    {
+      "en": "scratches",
+      "it": "graffi"
+    },
+    {
+      "en": "need",
+      "it": "dobbiamo"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "police",
+      "it": "polizia"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "hurt",
+      "it": "ferito"
+    },
+    {
+      "en": "serious",
+      "it": "grave"
+    },
+    {
+      "en": "exchange",
+      "it": "scambiare"
+    },
+    {
+      "en": "information",
+      "it": "informazioni, dati"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "driver's",
+      "it": "del conducente"
+    },
+    {
+      "en": "license",
+      "it": "patente"
+    },
+    {
+      "en": "insurance",
+      "it": "assicurazione"
+    },
+    {
+      "en": "card",
+      "it": "tessera"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "take",
+      "it": "fare"
+    },
+    {
+      "en": "photo",
+      "it": "foto"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "555-0142",
+      "it": "555-0142"
+    },
+    {
+      "en": "going",
+      "it": "andando"
+    },
+    {
+      "en": "pictures",
+      "it": "foto"
+    },
+    {
+      "en": "company",
+      "it": "compagnia"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "soon",
+      "it": "presto (as soon as: appena)"
+    },
+    {
+      "en": "home",
+      "it": "a casa"
+    },
+    {
+      "en": "pay",
+      "it": "pagare"
+    },
+    {
+      "en": "repairs",
+      "it": "riparazioni"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare (thank you: grazie)"
+    },
+    {
+      "en": "honest",
+      "it": "onesto"
+    },
+    {
+      "en": "least",
+      "it": "minimo"
+    },
+    {
+      "en": "learned",
+      "it": "imparato"
+    },
+    {
+      "en": "lesson",
+      "it": "lezione"
+    },
+    {
+      "en": "driving",
+      "it": "guidare"
+    },
+    {
+      "en": "drive",
+      "it": "guidi"
+    },
+    {
+      "en": "safely",
+      "it": "con prudenza"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "here's",
+      "it": "ecco"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "they'll",
+      "it": "loro + futuro"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "yes",
+      "it": "sì"
+    },
+    {
+      "en": "okay",
+      "it": "va bene"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "look",
+      "it": "guardare, sembrare"
+    }
+  ]
+}

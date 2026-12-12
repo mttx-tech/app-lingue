@@ -1,0 +1,934 @@
+{
+  "id": "en.reading.travel-driverless-cars",
+  "level": "B2",
+  "topic": "travel",
+  "title": "The Road to Driverless Cars",
+  "titleIt": "La strada verso le auto senza conducente",
+  "sentences": [
+    {
+      "en": "In several American cities, you can now open an app, order a taxi, and be picked up by a car with nobody behind the wheel.",
+      "it": "In diverse città americane oggi si può aprire un'app, chiamare un taxi ed essere presi a bordo da un'auto senza nessuno al volante."
+    },
+    {
+      "en": "For many passengers, the first ride feels strange, even a little frightening.",
+      "it": "Per molti passeggeri la prima corsa è una sensazione strana, perfino un po' spaventosa."
+    },
+    {
+      "en": "By the third or fourth trip, however, most say they barely notice the empty driver's seat.",
+      "it": "Dalla terza o quarta corsa, però, quasi tutti dicono di accorgersi a malapena del sedile del conducente vuoto."
+    },
+    {
+      "en": "Supporters of self-driving technology argue that it could save thousands of lives.",
+      "it": "I sostenitori della guida autonoma sostengono che potrebbe salvare migliaia di vite.",
+      "p": true
+    },
+    {
+      "en": "More than forty thousand people die on American roads every year, and the vast majority of accidents are caused by human error: drivers who are tired, distracted, or drunk.",
+      "it": "Ogni anno sulle strade americane muoiono più di quarantamila persone e la stragrande maggioranza degli incidenti è causata da errori umani: conducenti stanchi, distratti o ubriachi."
+    },
+    {
+      "en": "A computer never gets sleepy or checks its messages while driving.",
+      "it": "Un computer non ha mai sonno e non controlla i messaggi mentre guida."
+    },
+    {
+      "en": "Autonomous vehicles could also give independence to elderly and disabled people who are unable to drive.",
+      "it": "I veicoli autonomi potrebbero anche dare indipendenza agli anziani e alle persone con disabilità che non possono guidare."
+    },
+    {
+      "en": "However, the technology still faces serious challenges.",
+      "it": "Tuttavia la tecnologia deve ancora affrontare sfide serie.",
+      "p": true
+    },
+    {
+      "en": "Self-driving cars struggle in heavy snow and rain, and they can be confused by unusual situations, such as a police officer directing traffic by hand.",
+      "it": "Le auto a guida autonoma hanno difficoltà con neve e pioggia forti e possono essere confuse da situazioni insolite, come un vigile che dirige il traffico a mano."
+    },
+    {
+      "en": "Several high-profile accidents have also raised difficult questions about responsibility.",
+      "it": "Diversi incidenti molto noti hanno anche sollevato domande difficili sulla responsabilità."
+    },
+    {
+      "en": "If a driverless car hits a pedestrian, who is to blame: the owner, the manufacturer, or the programmer who wrote the software?",
+      "it": "Se un'auto senza conducente investe un pedone, di chi è la colpa: del proprietario, del produttore o del programmatore che ha scritto il software?"
+    },
+    {
+      "en": "There are also economic concerns.",
+      "it": "Ci sono anche preoccupazioni economiche.",
+      "p": true
+    },
+    {
+      "en": "Millions of Americans earn their living as truck, taxi, and delivery drivers, and many of these jobs could disappear within the next twenty years.",
+      "it": "Milioni di americani si guadagnano da vivere come camionisti, tassisti e fattorini, e molti di questi posti di lavoro potrebbero sparire entro i prossimi vent'anni."
+    },
+    {
+      "en": "Whether driverless cars become a part of everyday life will depend not only on engineers, but also on lawmakers and on the public's willingness to trust a machine with their lives.",
+      "it": "Che le auto senza conducente entrino nella vita di tutti i giorni dipenderà non solo dagli ingegneri, ma anche dai legislatori e dalla disponibilità del pubblico ad affidare la propria vita a una macchina."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "driverless cars",
+      "it": "auto senza conducente"
+    },
+    {
+      "en": "in several American cities",
+      "it": "in diverse città americane"
+    },
+    {
+      "en": "open an app",
+      "it": "aprire un'app"
+    },
+    {
+      "en": "order a taxi",
+      "it": "chiamare un taxi"
+    },
+    {
+      "en": "be picked up by",
+      "it": "essere presi a bordo da"
+    },
+    {
+      "en": "nobody behind the wheel",
+      "it": "nessuno al volante"
+    },
+    {
+      "en": "the first ride",
+      "it": "la prima corsa"
+    },
+    {
+      "en": "feels strange",
+      "it": "è una sensazione strana"
+    },
+    {
+      "en": "even a little frightening",
+      "it": "perfino un po' spaventosa"
+    },
+    {
+      "en": "by the third or fourth trip",
+      "it": "dalla terza o quarta corsa"
+    },
+    {
+      "en": "they barely notice",
+      "it": "si accorgono a malapena di"
+    },
+    {
+      "en": "the empty driver's seat",
+      "it": "il sedile del conducente vuoto"
+    },
+    {
+      "en": "self-driving technology",
+      "it": "tecnologia di guida autonoma"
+    },
+    {
+      "en": "it could save thousands of lives",
+      "it": "potrebbe salvare migliaia di vite"
+    },
+    {
+      "en": "forty thousand people",
+      "it": "quarantamila persone"
+    },
+    {
+      "en": "on American roads",
+      "it": "sulle strade americane"
+    },
+    {
+      "en": "every year",
+      "it": "ogni anno"
+    },
+    {
+      "en": "the vast majority of accidents",
+      "it": "la stragrande maggioranza degli incidenti"
+    },
+    {
+      "en": "are caused by human error",
+      "it": "sono causati da errori umani"
+    },
+    {
+      "en": "tired, distracted, or drunk",
+      "it": "stanchi, distratti o ubriachi"
+    },
+    {
+      "en": "never gets sleepy",
+      "it": "non ha mai sonno"
+    },
+    {
+      "en": "checks its messages",
+      "it": "controlla i messaggi"
+    },
+    {
+      "en": "while driving",
+      "it": "mentre guida"
+    },
+    {
+      "en": "autonomous vehicles",
+      "it": "veicoli autonomi"
+    },
+    {
+      "en": "give independence to",
+      "it": "dare indipendenza a"
+    },
+    {
+      "en": "elderly and disabled people",
+      "it": "anziani e persone con disabilità"
+    },
+    {
+      "en": "are unable to drive",
+      "it": "non possono guidare"
+    },
+    {
+      "en": "still faces serious challenges",
+      "it": "deve ancora affrontare sfide serie"
+    },
+    {
+      "en": "self-driving cars",
+      "it": "auto a guida autonoma"
+    },
+    {
+      "en": "struggle in heavy snow and rain",
+      "it": "hanno difficoltà con neve e pioggia forti"
+    },
+    {
+      "en": "unusual situations",
+      "it": "situazioni insolite"
+    },
+    {
+      "en": "such as",
+      "it": "come"
+    },
+    {
+      "en": "police officer",
+      "it": "vigile, poliziotto"
+    },
+    {
+      "en": "directing traffic by hand",
+      "it": "che dirige il traffico a mano"
+    },
+    {
+      "en": "high-profile accidents",
+      "it": "incidenti molto noti"
+    },
+    {
+      "en": "raised difficult questions",
+      "it": "sollevato domande difficili"
+    },
+    {
+      "en": "hits a pedestrian",
+      "it": "investe un pedone"
+    },
+    {
+      "en": "who is to blame",
+      "it": "di chi è la colpa"
+    },
+    {
+      "en": "economic concerns",
+      "it": "preoccupazioni economiche"
+    },
+    {
+      "en": "earn their living",
+      "it": "si guadagnano da vivere"
+    },
+    {
+      "en": "truck, taxi, and delivery drivers",
+      "it": "camionisti, tassisti e fattorini"
+    },
+    {
+      "en": "could disappear",
+      "it": "potrebbero sparire"
+    },
+    {
+      "en": "within the next twenty years",
+      "it": "entro i prossimi vent'anni"
+    },
+    {
+      "en": "a part of everyday life",
+      "it": "parte della vita di tutti i giorni"
+    },
+    {
+      "en": "will depend not only on",
+      "it": "dipenderà non solo da"
+    },
+    {
+      "en": "the public's willingness",
+      "it": "la disponibilità del pubblico"
+    },
+    {
+      "en": "trust a machine with their lives",
+      "it": "affidare la propria vita a una macchina"
+    },
+    {
+      "en": "driverless",
+      "it": "senza conducente"
+    },
+    {
+      "en": "cars",
+      "it": "auto"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "app",
+      "it": "app"
+    },
+    {
+      "en": "order",
+      "it": "chiamare, ordinare"
+    },
+    {
+      "en": "taxi",
+      "it": "taxi"
+    },
+    {
+      "en": "picked",
+      "it": "preso (picked up)"
+    },
+    {
+      "en": "car",
+      "it": "auto"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "wheel",
+      "it": "volante"
+    },
+    {
+      "en": "passengers",
+      "it": "passeggeri"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "ride",
+      "it": "corsa"
+    },
+    {
+      "en": "feels",
+      "it": "sembra"
+    },
+    {
+      "en": "strange",
+      "it": "strano"
+    },
+    {
+      "en": "frightening",
+      "it": "spaventoso"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "fourth",
+      "it": "quarto"
+    },
+    {
+      "en": "trip",
+      "it": "corsa, viaggio"
+    },
+    {
+      "en": "barely",
+      "it": "a malapena"
+    },
+    {
+      "en": "notice",
+      "it": "notare"
+    },
+    {
+      "en": "empty",
+      "it": "vuoto"
+    },
+    {
+      "en": "driver's",
+      "it": "del conducente"
+    },
+    {
+      "en": "seat",
+      "it": "sedile"
+    },
+    {
+      "en": "supporters",
+      "it": "sostenitori"
+    },
+    {
+      "en": "self-driving",
+      "it": "a guida autonoma"
+    },
+    {
+      "en": "technology",
+      "it": "tecnologia"
+    },
+    {
+      "en": "argue",
+      "it": "sostengono"
+    },
+    {
+      "en": "save",
+      "it": "salvare"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "lives",
+      "it": "vite"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "die",
+      "it": "muoiono"
+    },
+    {
+      "en": "roads",
+      "it": "strade"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "vast",
+      "it": "enorme"
+    },
+    {
+      "en": "majority",
+      "it": "maggioranza"
+    },
+    {
+      "en": "accidents",
+      "it": "incidenti"
+    },
+    {
+      "en": "caused",
+      "it": "causato"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "error",
+      "it": "errore"
+    },
+    {
+      "en": "drivers",
+      "it": "conducenti, autisti"
+    },
+    {
+      "en": "tired",
+      "it": "stanco"
+    },
+    {
+      "en": "distracted",
+      "it": "distratto"
+    },
+    {
+      "en": "drunk",
+      "it": "ubriaco"
+    },
+    {
+      "en": "computer",
+      "it": "computer"
+    },
+    {
+      "en": "sleepy",
+      "it": "assonnato"
+    },
+    {
+      "en": "checks",
+      "it": "controlla"
+    },
+    {
+      "en": "messages",
+      "it": "messaggi"
+    },
+    {
+      "en": "driving",
+      "it": "guidare"
+    },
+    {
+      "en": "autonomous",
+      "it": "autonomo"
+    },
+    {
+      "en": "vehicles",
+      "it": "veicoli"
+    },
+    {
+      "en": "independence",
+      "it": "indipendenza"
+    },
+    {
+      "en": "elderly",
+      "it": "anziani"
+    },
+    {
+      "en": "disabled",
+      "it": "disabile"
+    },
+    {
+      "en": "unable",
+      "it": "incapace"
+    },
+    {
+      "en": "drive",
+      "it": "guidare"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "faces",
+      "it": "affronta"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "challenges",
+      "it": "sfide"
+    },
+    {
+      "en": "struggle",
+      "it": "hanno difficoltà"
+    },
+    {
+      "en": "heavy",
+      "it": "forte, pesante"
+    },
+    {
+      "en": "snow",
+      "it": "neve"
+    },
+    {
+      "en": "rain",
+      "it": "pioggia"
+    },
+    {
+      "en": "confused",
+      "it": "confuso"
+    },
+    {
+      "en": "unusual",
+      "it": "insolito"
+    },
+    {
+      "en": "situations",
+      "it": "situazioni"
+    },
+    {
+      "en": "police",
+      "it": "polizia"
+    },
+    {
+      "en": "officer",
+      "it": "agente"
+    },
+    {
+      "en": "directing",
+      "it": "dirigendo"
+    },
+    {
+      "en": "traffic",
+      "it": "traffico"
+    },
+    {
+      "en": "hand",
+      "it": "mano"
+    },
+    {
+      "en": "high-profile",
+      "it": "molto noto"
+    },
+    {
+      "en": "raised",
+      "it": "sollevato"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "questions",
+      "it": "domande"
+    },
+    {
+      "en": "responsibility",
+      "it": "responsabilità"
+    },
+    {
+      "en": "hits",
+      "it": "investe"
+    },
+    {
+      "en": "pedestrian",
+      "it": "pedone"
+    },
+    {
+      "en": "blame",
+      "it": "colpa, incolpare"
+    },
+    {
+      "en": "owner",
+      "it": "proprietario"
+    },
+    {
+      "en": "manufacturer",
+      "it": "produttore"
+    },
+    {
+      "en": "programmer",
+      "it": "programmatore"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "software",
+      "it": "software"
+    },
+    {
+      "en": "economic",
+      "it": "economico"
+    },
+    {
+      "en": "concerns",
+      "it": "preoccupazioni"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    },
+    {
+      "en": "earn",
+      "it": "guadagnano"
+    },
+    {
+      "en": "living",
+      "it": "da vivere"
+    },
+    {
+      "en": "truck",
+      "it": "camion"
+    },
+    {
+      "en": "delivery",
+      "it": "consegne"
+    },
+    {
+      "en": "jobs",
+      "it": "posti di lavoro"
+    },
+    {
+      "en": "disappear",
+      "it": "sparire"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "everyday",
+      "it": "quotidiano"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "depend",
+      "it": "dipendere"
+    },
+    {
+      "en": "engineers",
+      "it": "ingegneri"
+    },
+    {
+      "en": "lawmakers",
+      "it": "legislatori"
+    },
+    {
+      "en": "public's",
+      "it": "del pubblico"
+    },
+    {
+      "en": "willingness",
+      "it": "disponibilità"
+    },
+    {
+      "en": "trust",
+      "it": "affidare, fidarsi"
+    },
+    {
+      "en": "machine",
+      "it": "macchina"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "within",
+      "it": "entro, nel giro di"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "gets",
+      "it": "prende, ottiene, arriva"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "open",
+      "it": "aprire, aperto"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    }
+  ]
+}

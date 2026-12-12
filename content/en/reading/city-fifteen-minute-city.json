@@ -1,0 +1,906 @@
+{
+  "id": "en.reading.city-fifteen-minute-city",
+  "level": "B2",
+  "topic": "city",
+  "title": "The Fifteen-Minute City",
+  "titleIt": "La città dei quindici minuti",
+  "sentences": [
+    {
+      "en": "Imagine being able to reach everything you need in daily life, from your job and your doctor to a park, a grocery store, and your children's school, within a fifteen-minute walk or bike ride from your home.",
+      "it": "Immagina di poter raggiungere tutto ciò che ti serve nella vita quotidiana, dal lavoro al medico, da un parco a un negozio di alimentari fino alla scuola dei tuoi figli, con quindici minuti a piedi o in bici da casa."
+    },
+    {
+      "en": "This is the idea behind the \"fifteen-minute city,\" a concept developed by the French-Colombian urban planner Carlos Moreno.",
+      "it": "È questa l'idea alla base della «città dei quindici minuti», un concetto sviluppato dall'urbanista franco-colombiano Carlos Moreno."
+    },
+    {
+      "en": "The concept gained international attention when the mayor of Paris, Anne Hidalgo, made it a central part of her plans for the city.",
+      "it": "Il concetto ha attirato l'attenzione internazionale quando la sindaca di Parigi, Anne Hidalgo, ne ha fatto un punto centrale dei suoi progetti per la città.",
+      "p": true
+    },
+    {
+      "en": "Parking spaces were turned into bike lanes and small parks, and school playgrounds were opened to the public on weekends.",
+      "it": "I parcheggi sono stati trasformati in piste ciclabili e piccoli parchi e i cortili delle scuole sono stati aperti al pubblico nel fine settimana."
+    },
+    {
+      "en": "Other cities, including Melbourne, Barcelona, and Portland, have introduced similar ideas.",
+      "it": "Altre città, tra cui Melbourne, Barcellona e Portland, hanno introdotto idee simili."
+    },
+    {
+      "en": "Supporters argue that the benefits are enormous.",
+      "it": "I sostenitori sostengono che i benefici siano enormi.",
+      "p": true
+    },
+    {
+      "en": "Fewer car trips mean less pollution and less traffic.",
+      "it": "Meno spostamenti in auto significano meno inquinamento e meno traffico."
+    },
+    {
+      "en": "People who walk and cycle more tend to be healthier.",
+      "it": "Chi cammina e va in bici di più tende a essere più sano."
+    },
+    {
+      "en": "And spending less time commuting leaves more time for family, friends, and community life.",
+      "it": "E passare meno tempo negli spostamenti casa-lavoro lascia più tempo per la famiglia, gli amici e la vita di quartiere."
+    },
+    {
+      "en": "Yet the idea has also become surprisingly controversial.",
+      "it": "Eppure l'idea è diventata anche sorprendentemente controversa.",
+      "p": true
+    },
+    {
+      "en": "Some critics fear that it is a way to restrict people's freedom of movement, although planners insist that nobody will be prevented from leaving their neighborhood.",
+      "it": "Alcuni critici temono che sia un modo per limitare la libertà di movimento delle persone, anche se gli urbanisti insistono che a nessuno sarà impedito di uscire dal proprio quartiere."
+    },
+    {
+      "en": "A more serious concern is that the model works best in dense European cities.",
+      "it": "Una preoccupazione più seria è che il modello funzioni meglio nelle città europee densamente popolate."
+    },
+    {
+      "en": "In sprawling American suburbs, where homes, shops, and offices are often kilometers apart, achieving it would require decades of rebuilding.",
+      "it": "Nelle periferie americane sparse sul territorio, dove case, negozi e uffici sono spesso a chilometri di distanza, realizzarlo richiederebbe decenni di ricostruzione."
+    },
+    {
+      "en": "Even so, the question it asks is worth considering: what if cities were designed for people rather than for cars?",
+      "it": "Anche così, la domanda che pone merita una riflessione: e se le città fossero progettate per le persone anziché per le auto?"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the fifteen-minute city",
+      "it": "la città dei quindici minuti"
+    },
+    {
+      "en": "imagine being able to reach",
+      "it": "immagina di poter raggiungere"
+    },
+    {
+      "en": "everything you need",
+      "it": "tutto ciò che ti serve"
+    },
+    {
+      "en": "in daily life",
+      "it": "nella vita quotidiana"
+    },
+    {
+      "en": "your children's school",
+      "it": "la scuola dei tuoi figli"
+    },
+    {
+      "en": "within a fifteen-minute walk or bike ride",
+      "it": "con quindici minuti a piedi o in bici"
+    },
+    {
+      "en": "the idea behind",
+      "it": "l'idea alla base di"
+    },
+    {
+      "en": "a concept developed by",
+      "it": "un concetto sviluppato da"
+    },
+    {
+      "en": "French-Colombian",
+      "it": "franco-colombiano"
+    },
+    {
+      "en": "urban planner",
+      "it": "urbanista"
+    },
+    {
+      "en": "Carlos Moreno",
+      "it": "Carlos Moreno (urbanista)"
+    },
+    {
+      "en": "gained international attention",
+      "it": "ha attirato l'attenzione internazionale"
+    },
+    {
+      "en": "the mayor of Paris",
+      "it": "la sindaca di Parigi"
+    },
+    {
+      "en": "Anne Hidalgo",
+      "it": "Anne Hidalgo (sindaca di Parigi)"
+    },
+    {
+      "en": "made it a central part of",
+      "it": "ne ha fatto un punto centrale di"
+    },
+    {
+      "en": "parking spaces",
+      "it": "parcheggi, posti auto"
+    },
+    {
+      "en": "were turned into",
+      "it": "sono stati trasformati in"
+    },
+    {
+      "en": "bike lanes",
+      "it": "piste ciclabili"
+    },
+    {
+      "en": "school playgrounds",
+      "it": "cortili delle scuole"
+    },
+    {
+      "en": "were opened to the public",
+      "it": "sono stati aperti al pubblico"
+    },
+    {
+      "en": "on weekends",
+      "it": "nel fine settimana"
+    },
+    {
+      "en": "similar ideas",
+      "it": "idee simili"
+    },
+    {
+      "en": "the benefits are enormous",
+      "it": "i benefici sono enormi"
+    },
+    {
+      "en": "fewer car trips",
+      "it": "meno spostamenti in auto"
+    },
+    {
+      "en": "less pollution and less traffic",
+      "it": "meno inquinamento e meno traffico"
+    },
+    {
+      "en": "tend to be healthier",
+      "it": "tende a essere più sano"
+    },
+    {
+      "en": "spending less time commuting",
+      "it": "passare meno tempo negli spostamenti casa-lavoro"
+    },
+    {
+      "en": "community life",
+      "it": "vita di quartiere"
+    },
+    {
+      "en": "has also become surprisingly controversial",
+      "it": "è diventata anche sorprendentemente controversa"
+    },
+    {
+      "en": "some critics fear that",
+      "it": "alcuni critici temono che"
+    },
+    {
+      "en": "restrict people's freedom of movement",
+      "it": "limitare la libertà di movimento delle persone"
+    },
+    {
+      "en": "nobody will be prevented from",
+      "it": "a nessuno sarà impedito di"
+    },
+    {
+      "en": "leaving their neighborhood",
+      "it": "uscire dal proprio quartiere"
+    },
+    {
+      "en": "a more serious concern",
+      "it": "una preoccupazione più seria"
+    },
+    {
+      "en": "works best",
+      "it": "funziona meglio"
+    },
+    {
+      "en": "dense European cities",
+      "it": "città europee densamente popolate"
+    },
+    {
+      "en": "sprawling American suburbs",
+      "it": "periferie americane sparse sul territorio"
+    },
+    {
+      "en": "kilometers apart",
+      "it": "a chilometri di distanza"
+    },
+    {
+      "en": "achieving it would require",
+      "it": "realizzarlo richiederebbe"
+    },
+    {
+      "en": "decades of rebuilding",
+      "it": "decenni di ricostruzione"
+    },
+    {
+      "en": "even so",
+      "it": "anche così"
+    },
+    {
+      "en": "is worth considering",
+      "it": "merita una riflessione"
+    },
+    {
+      "en": "what if",
+      "it": "e se"
+    },
+    {
+      "en": "rather than",
+      "it": "anziché"
+    },
+    {
+      "en": "fifteen-minute",
+      "it": "di quindici minuti"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "imagine",
+      "it": "immagina"
+    },
+    {
+      "en": "able",
+      "it": "capace (be able to: potere)"
+    },
+    {
+      "en": "reach",
+      "it": "raggiungere"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno"
+    },
+    {
+      "en": "daily",
+      "it": "quotidiano"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "doctor",
+      "it": "medico"
+    },
+    {
+      "en": "park",
+      "it": "parco"
+    },
+    {
+      "en": "grocery",
+      "it": "alimentari"
+    },
+    {
+      "en": "store",
+      "it": "negozio"
+    },
+    {
+      "en": "children's",
+      "it": "dei figli"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "walk",
+      "it": "camminata"
+    },
+    {
+      "en": "bike",
+      "it": "bici"
+    },
+    {
+      "en": "ride",
+      "it": "giro, corsa"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "concept",
+      "it": "concetto"
+    },
+    {
+      "en": "developed",
+      "it": "sviluppato"
+    },
+    {
+      "en": "urban",
+      "it": "urbano"
+    },
+    {
+      "en": "planner",
+      "it": "pianificatore"
+    },
+    {
+      "en": "Carlos",
+      "it": "Carlos (nome)"
+    },
+    {
+      "en": "Moreno",
+      "it": "Moreno (cognome)"
+    },
+    {
+      "en": "gained",
+      "it": "ottenne"
+    },
+    {
+      "en": "international",
+      "it": "internazionale"
+    },
+    {
+      "en": "attention",
+      "it": "attenzione"
+    },
+    {
+      "en": "mayor",
+      "it": "sindaco"
+    },
+    {
+      "en": "Paris",
+      "it": "Parigi"
+    },
+    {
+      "en": "Anne",
+      "it": "Anne (nome)"
+    },
+    {
+      "en": "Hidalgo",
+      "it": "Hidalgo (cognome)"
+    },
+    {
+      "en": "made",
+      "it": "fece"
+    },
+    {
+      "en": "central",
+      "it": "centrale"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "plans",
+      "it": "progetti"
+    },
+    {
+      "en": "parking",
+      "it": "parcheggio"
+    },
+    {
+      "en": "spaces",
+      "it": "posti, spazi"
+    },
+    {
+      "en": "turned",
+      "it": "trasformato"
+    },
+    {
+      "en": "lanes",
+      "it": "corsie"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "parks",
+      "it": "parchi"
+    },
+    {
+      "en": "playgrounds",
+      "it": "cortili, parchi giochi"
+    },
+    {
+      "en": "opened",
+      "it": "aperto"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "weekends",
+      "it": "fine settimana"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "including",
+      "it": "tra cui"
+    },
+    {
+      "en": "Melbourne",
+      "it": "Melbourne"
+    },
+    {
+      "en": "Barcelona",
+      "it": "Barcellona"
+    },
+    {
+      "en": "Portland",
+      "it": "Portland"
+    },
+    {
+      "en": "introduced",
+      "it": "introdotto"
+    },
+    {
+      "en": "similar",
+      "it": "simile"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "supporters",
+      "it": "sostenitori"
+    },
+    {
+      "en": "argue",
+      "it": "sostengono"
+    },
+    {
+      "en": "benefits",
+      "it": "benefici"
+    },
+    {
+      "en": "enormous",
+      "it": "enorme"
+    },
+    {
+      "en": "fewer",
+      "it": "meno"
+    },
+    {
+      "en": "car",
+      "it": "auto"
+    },
+    {
+      "en": "trips",
+      "it": "spostamenti, viaggi"
+    },
+    {
+      "en": "mean",
+      "it": "significano"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "pollution",
+      "it": "inquinamento"
+    },
+    {
+      "en": "traffic",
+      "it": "traffico"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "cycle",
+      "it": "andare in bici"
+    },
+    {
+      "en": "tend",
+      "it": "tendono"
+    },
+    {
+      "en": "healthier",
+      "it": "più sano"
+    },
+    {
+      "en": "spending",
+      "it": "passare"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "commuting",
+      "it": "fare il pendolare"
+    },
+    {
+      "en": "leaves",
+      "it": "lascia"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "community",
+      "it": "comunità"
+    },
+    {
+      "en": "yet",
+      "it": "eppure"
+    },
+    {
+      "en": "become",
+      "it": "diventato"
+    },
+    {
+      "en": "surprisingly",
+      "it": "sorprendentemente"
+    },
+    {
+      "en": "controversial",
+      "it": "controverso"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "fear",
+      "it": "temono"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "restrict",
+      "it": "limitare"
+    },
+    {
+      "en": "people's",
+      "it": "delle persone"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "movement",
+      "it": "movimento"
+    },
+    {
+      "en": "although",
+      "it": "anche se"
+    },
+    {
+      "en": "planners",
+      "it": "urbanisti"
+    },
+    {
+      "en": "insist",
+      "it": "insistono"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "prevented",
+      "it": "impedito"
+    },
+    {
+      "en": "leaving",
+      "it": "uscire da"
+    },
+    {
+      "en": "neighborhood",
+      "it": "quartiere"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "concern",
+      "it": "preoccupazione"
+    },
+    {
+      "en": "model",
+      "it": "modello"
+    },
+    {
+      "en": "works",
+      "it": "funziona"
+    },
+    {
+      "en": "best",
+      "it": "meglio"
+    },
+    {
+      "en": "dense",
+      "it": "denso"
+    },
+    {
+      "en": "European",
+      "it": "europeo"
+    },
+    {
+      "en": "sprawling",
+      "it": "esteso, sparso"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "suburbs",
+      "it": "periferie"
+    },
+    {
+      "en": "homes",
+      "it": "case"
+    },
+    {
+      "en": "shops",
+      "it": "negozi"
+    },
+    {
+      "en": "offices",
+      "it": "uffici"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "kilometers",
+      "it": "chilometri"
+    },
+    {
+      "en": "apart",
+      "it": "di distanza"
+    },
+    {
+      "en": "achieving",
+      "it": "realizzare"
+    },
+    {
+      "en": "require",
+      "it": "richiedere"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "rebuilding",
+      "it": "ricostruzione"
+    },
+    {
+      "en": "question",
+      "it": "domanda"
+    },
+    {
+      "en": "asks",
+      "it": "pone"
+    },
+    {
+      "en": "worth",
+      "it": "valere la pena"
+    },
+    {
+      "en": "considering",
+      "it": "considerare"
+    },
+    {
+      "en": "designed",
+      "it": "progettato"
+    },
+    {
+      "en": "cars",
+      "it": "auto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "within",
+      "it": "entro, nel giro di"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    }
+  ]
+}

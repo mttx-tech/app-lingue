@@ -1,0 +1,818 @@
+{
+  "id": "en.reading.travel-solo-travel",
+  "level": "B1",
+  "topic": "travel",
+  "title": "Traveling Alone",
+  "titleIt": "Viaggiare da sola",
+  "sentences": [
+    {
+      "en": "Three years ago, I did something that I had never done before: I went on vacation by myself.",
+      "it": "Tre anni fa ho fatto una cosa che non avevo mai fatto: sono andata in vacanza da sola."
+    },
+    {
+      "en": "My friends were all busy that summer, and I didn't want to wait another year to see Portugal.",
+      "it": "Quell'estate i miei amici erano tutti impegnati e non volevo aspettare un altro anno per vedere il Portogallo."
+    },
+    {
+      "en": "My parents were worried, and to be honest, so was I.",
+      "it": "I miei genitori erano preoccupati e, a dire il vero, anch'io."
+    },
+    {
+      "en": "The first few days were harder than I had expected.",
+      "it": "I primi giorni sono stati più difficili di quanto mi aspettassi.",
+      "p": true
+    },
+    {
+      "en": "Eating alone in restaurants felt strange, and I spent too much time looking at my phone.",
+      "it": "Mangiare da sola al ristorante mi sembrava strano e passavo troppo tempo a guardare il telefono."
+    },
+    {
+      "en": "But slowly, I started to enjoy the freedom.",
+      "it": "Ma piano piano ho cominciato a godermi la libertà."
+    },
+    {
+      "en": "I could get up whenever I wanted, change my plans at the last minute, and spend a whole afternoon in a museum without anyone complaining.",
+      "it": "Potevo alzarmi quando volevo, cambiare programma all'ultimo momento e passare un pomeriggio intero in un museo senza che nessuno si lamentasse."
+    },
+    {
+      "en": "Traveling alone also made me more open to other people.",
+      "it": "Viaggiare da sola mi ha anche resa più aperta verso gli altri.",
+      "p": true
+    },
+    {
+      "en": "In Lisbon, I stayed in a hostel and met travelers from all over the world.",
+      "it": "A Lisbona ho alloggiato in un ostello e ho conosciuto viaggiatori di tutto il mondo."
+    },
+    {
+      "en": "In Porto, an old man at a café taught me a few words of Portuguese and told me about his life as a fisherman.",
+      "it": "A Porto un anziano in un caffè mi ha insegnato qualche parola di portoghese e mi ha raccontato la sua vita da pescatore."
+    },
+    {
+      "en": "If I had been with friends, I probably would never have talked to him.",
+      "it": "Se fossi stata con gli amici, probabilmente non gli avrei mai parlato."
+    },
+    {
+      "en": "Of course, solo travel requires some extra care.",
+      "it": "Naturalmente viaggiare da soli richiede qualche attenzione in più.",
+      "p": true
+    },
+    {
+      "en": "I always told my family where I was staying, and I avoided walking alone late at night.",
+      "it": "Dicevo sempre alla mia famiglia dove alloggiavo ed evitavo di camminare da sola a tarda notte."
+    },
+    {
+      "en": "Since then, I've traveled alone four more times.",
+      "it": "Da allora ho viaggiato da sola altre quattro volte."
+    },
+    {
+      "en": "It's not always easy, but it has taught me that I'm braver than I thought.",
+      "it": "Non è sempre facile, ma mi ha insegnato che sono più coraggiosa di quanto pensassi."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "traveling alone",
+      "it": "viaggiare da sola"
+    },
+    {
+      "en": "three years ago",
+      "it": "tre anni fa"
+    },
+    {
+      "en": "something that I had never done before",
+      "it": "una cosa che non avevo mai fatto"
+    },
+    {
+      "en": "went on vacation by myself",
+      "it": "sono andata in vacanza da sola"
+    },
+    {
+      "en": "by myself",
+      "it": "da sola"
+    },
+    {
+      "en": "that summer",
+      "it": "quell'estate"
+    },
+    {
+      "en": "wait another year",
+      "it": "aspettare un altro anno"
+    },
+    {
+      "en": "to be honest",
+      "it": "a dire il vero"
+    },
+    {
+      "en": "so was I",
+      "it": "anch'io"
+    },
+    {
+      "en": "the first few days",
+      "it": "i primi giorni"
+    },
+    {
+      "en": "harder than I had expected",
+      "it": "più difficili di quanto mi aspettassi"
+    },
+    {
+      "en": "felt strange",
+      "it": "mi sembrava strano"
+    },
+    {
+      "en": "spent too much time",
+      "it": "passavo troppo tempo"
+    },
+    {
+      "en": "looking at my phone",
+      "it": "guardare il telefono"
+    },
+    {
+      "en": "slowly, I started to",
+      "it": "piano piano ho cominciato a"
+    },
+    {
+      "en": "enjoy the freedom",
+      "it": "godermi la libertà"
+    },
+    {
+      "en": "whenever I wanted",
+      "it": "quando volevo"
+    },
+    {
+      "en": "change my plans",
+      "it": "cambiare programma"
+    },
+    {
+      "en": "at the last minute",
+      "it": "all'ultimo momento"
+    },
+    {
+      "en": "a whole afternoon",
+      "it": "un pomeriggio intero"
+    },
+    {
+      "en": "without anyone complaining",
+      "it": "senza che nessuno si lamentasse"
+    },
+    {
+      "en": "made me more open to",
+      "it": "mi ha resa più aperta verso"
+    },
+    {
+      "en": "other people",
+      "it": "gli altri"
+    },
+    {
+      "en": "stayed in a hostel",
+      "it": "ho alloggiato in un ostello"
+    },
+    {
+      "en": "from all over the world",
+      "it": "di tutto il mondo"
+    },
+    {
+      "en": "a few words of Portuguese",
+      "it": "qualche parola di portoghese"
+    },
+    {
+      "en": "told me about his life",
+      "it": "mi ha raccontato la sua vita"
+    },
+    {
+      "en": "as a fisherman",
+      "it": "da pescatore"
+    },
+    {
+      "en": "if I had been with friends",
+      "it": "se fossi stata con gli amici"
+    },
+    {
+      "en": "would never have talked to him",
+      "it": "non gli avrei mai parlato"
+    },
+    {
+      "en": "of course",
+      "it": "naturalmente"
+    },
+    {
+      "en": "solo travel",
+      "it": "viaggiare da soli"
+    },
+    {
+      "en": "requires some extra care",
+      "it": "richiede qualche attenzione in più"
+    },
+    {
+      "en": "where I was staying",
+      "it": "dove alloggiavo"
+    },
+    {
+      "en": "avoided walking alone",
+      "it": "evitavo di camminare da sola"
+    },
+    {
+      "en": "late at night",
+      "it": "a tarda notte"
+    },
+    {
+      "en": "since then",
+      "it": "da allora"
+    },
+    {
+      "en": "four more times",
+      "it": "altre quattro volte"
+    },
+    {
+      "en": "braver than I thought",
+      "it": "più coraggiosa di quanto pensassi"
+    },
+    {
+      "en": "traveling",
+      "it": "viaggiare"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "done",
+      "it": "fatto"
+    },
+    {
+      "en": "went",
+      "it": "andai"
+    },
+    {
+      "en": "vacation",
+      "it": "vacanza"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "busy",
+      "it": "impegnato"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "wait",
+      "it": "aspettare"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "Portugal",
+      "it": "Portogallo"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "worried",
+      "it": "preoccupato"
+    },
+    {
+      "en": "honest",
+      "it": "sincero"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "harder",
+      "it": "più difficile"
+    },
+    {
+      "en": "expected",
+      "it": "aspettato"
+    },
+    {
+      "en": "eating",
+      "it": "mangiare"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "felt",
+      "it": "sembrava"
+    },
+    {
+      "en": "strange",
+      "it": "strano"
+    },
+    {
+      "en": "spent",
+      "it": "passai"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "looking",
+      "it": "guardare"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "started",
+      "it": "cominciai"
+    },
+    {
+      "en": "enjoy",
+      "it": "godersi"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "whenever",
+      "it": "ogni volta che"
+    },
+    {
+      "en": "wanted",
+      "it": "volevo"
+    },
+    {
+      "en": "change",
+      "it": "cambiare"
+    },
+    {
+      "en": "plans",
+      "it": "programmi"
+    },
+    {
+      "en": "last",
+      "it": "ultimo"
+    },
+    {
+      "en": "minute",
+      "it": "minuto"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "museum",
+      "it": "museo"
+    },
+    {
+      "en": "anyone",
+      "it": "nessuno, chiunque"
+    },
+    {
+      "en": "complaining",
+      "it": "lamentarsi"
+    },
+    {
+      "en": "open",
+      "it": "aperto"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "Lisbon",
+      "it": "Lisbona"
+    },
+    {
+      "en": "stayed",
+      "it": "alloggiai"
+    },
+    {
+      "en": "hostel",
+      "it": "ostello"
+    },
+    {
+      "en": "met",
+      "it": "conobbi"
+    },
+    {
+      "en": "travelers",
+      "it": "viaggiatori"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "Porto",
+      "it": "Porto (città portoghese)"
+    },
+    {
+      "en": "old",
+      "it": "anziano, vecchio"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "café",
+      "it": "caffè (locale)"
+    },
+    {
+      "en": "taught",
+      "it": "insegnò"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "Portuguese",
+      "it": "portoghese"
+    },
+    {
+      "en": "told",
+      "it": "raccontò, dissi"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "fisherman",
+      "it": "pescatore"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "talked",
+      "it": "parlato"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: naturalmente)"
+    },
+    {
+      "en": "solo",
+      "it": "da solo"
+    },
+    {
+      "en": "travel",
+      "it": "viaggiare, viaggio"
+    },
+    {
+      "en": "requires",
+      "it": "richiede"
+    },
+    {
+      "en": "extra",
+      "it": "in più"
+    },
+    {
+      "en": "care",
+      "it": "attenzione"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "staying",
+      "it": "alloggiando"
+    },
+    {
+      "en": "avoided",
+      "it": "evitavo"
+    },
+    {
+      "en": "walking",
+      "it": "camminare"
+    },
+    {
+      "en": "late",
+      "it": "tardi"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "traveled",
+      "it": "viaggiato"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "easy",
+      "it": "facile"
+    },
+    {
+      "en": "braver",
+      "it": "più coraggioso"
+    },
+    {
+      "en": "thought",
+      "it": "pensavo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "myself",
+      "it": "me stesso, io stesso"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "spend",
+      "it": "spendere, passare (tempo)"
+    }
+  ]
+}

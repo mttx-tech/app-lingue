@@ -1,0 +1,786 @@
+{
+  "id": "en.reading.city-philadelphia-murals",
+  "level": "B1",
+  "topic": "city",
+  "title": "The City of Murals",
+  "titleIt": "La città dei murales",
+  "sentences": [
+    {
+      "en": "Philadelphia has more murals than any other city in the United States: more than four thousand of them.",
+      "it": "Filadelfia ha più murales di qualsiasi altra città degli Stati Uniti: più di quattromila."
+    },
+    {
+      "en": "You can find them everywhere, on the walls of schools, shops, apartment buildings, and even prisons.",
+      "it": "Si trovano dappertutto, sui muri di scuole, negozi, condomini e perfino prigioni."
+    },
+    {
+      "en": "Some are small, but others cover the entire side of a five-story building.",
+      "it": "Alcuni sono piccoli, ma altri coprono l'intera facciata di un palazzo di cinque piani."
+    },
+    {
+      "en": "It all started in 1984, when the city had a serious problem with graffiti.",
+      "it": "Tutto è cominciato nel 1984, quando la città aveva un grave problema di graffiti.",
+      "p": true
+    },
+    {
+      "en": "Instead of only punishing the young people who were painting on walls, the city hired an artist named Jane Golden to work with them.",
+      "it": "Invece di punire soltanto i ragazzi che dipingevano sui muri, la città ha assunto un'artista di nome Jane Golden perché lavorasse con loro."
+    },
+    {
+      "en": "Her idea was simple: if these teenagers loved painting, why not teach them to create real art?",
+      "it": "La sua idea era semplice: se a questi ragazzi piaceva tanto dipingere, perché non insegnargli a creare vera arte?"
+    },
+    {
+      "en": "The program was a huge success.",
+      "it": "Il programma è stato un enorme successo.",
+      "p": true
+    },
+    {
+      "en": "Over the years, thousands of young people have learned to paint through the Mural Arts program, and many of them found jobs as a result.",
+      "it": "Nel corso degli anni migliaia di giovani hanno imparato a dipingere grazie al programma Mural Arts, e molti di loro hanno trovato lavoro proprio per questo."
+    },
+    {
+      "en": "Today, local residents help decide what each new mural will show.",
+      "it": "Oggi gli abitanti del quartiere aiutano a decidere cosa raffigurerà ogni nuovo murale."
+    },
+    {
+      "en": "Some murals celebrate famous people from the neighborhood, while others tell stories about the community's history.",
+      "it": "Alcuni murales celebrano persone famose del quartiere, mentre altri raccontano la storia della comunità."
+    },
+    {
+      "en": "The murals have also become a tourist attraction.",
+      "it": "I murales sono diventati anche un'attrazione turistica.",
+      "p": true
+    },
+    {
+      "en": "Visitors can take walking tours, or even a train tour, to see the most famous ones.",
+      "it": "I visitatori possono fare visite guidate a piedi, o perfino in treno, per vedere i più famosi."
+    },
+    {
+      "en": "Many people say that the murals have made their neighborhoods more beautiful and safer.",
+      "it": "Molte persone dicono che i murales hanno reso i loro quartieri più belli e più sicuri."
+    },
+    {
+      "en": "Not bad for a project that began as a way to fight graffiti!",
+      "it": "Niente male per un progetto nato per combattere i graffiti!"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "more murals than any other city",
+      "it": "più murales di qualsiasi altra città"
+    },
+    {
+      "en": "the United States",
+      "it": "gli Stati Uniti"
+    },
+    {
+      "en": "more than four thousand of them",
+      "it": "più di quattromila"
+    },
+    {
+      "en": "on the walls of schools",
+      "it": "sui muri delle scuole"
+    },
+    {
+      "en": "apartment buildings",
+      "it": "condomini"
+    },
+    {
+      "en": "cover the entire side",
+      "it": "coprono l'intera facciata"
+    },
+    {
+      "en": "a five-story building",
+      "it": "un palazzo di cinque piani"
+    },
+    {
+      "en": "it all started in 1984",
+      "it": "tutto è cominciato nel 1984"
+    },
+    {
+      "en": "a serious problem with graffiti",
+      "it": "un grave problema di graffiti"
+    },
+    {
+      "en": "instead of only punishing",
+      "it": "invece di punire soltanto"
+    },
+    {
+      "en": "painting on walls",
+      "it": "dipingevano sui muri"
+    },
+    {
+      "en": "hired an artist",
+      "it": "ha assunto un'artista"
+    },
+    {
+      "en": "named Jane Golden",
+      "it": "di nome Jane Golden"
+    },
+    {
+      "en": "work with them",
+      "it": "lavorare con loro"
+    },
+    {
+      "en": "why not teach them",
+      "it": "perché non insegnargli"
+    },
+    {
+      "en": "create real art",
+      "it": "creare vera arte"
+    },
+    {
+      "en": "a huge success",
+      "it": "un enorme successo"
+    },
+    {
+      "en": "over the years",
+      "it": "nel corso degli anni"
+    },
+    {
+      "en": "thousands of young people",
+      "it": "migliaia di giovani"
+    },
+    {
+      "en": "Mural Arts",
+      "it": "Mural Arts (programma artistico di Filadelfia)"
+    },
+    {
+      "en": "found jobs",
+      "it": "hanno trovato lavoro"
+    },
+    {
+      "en": "as a result",
+      "it": "proprio per questo"
+    },
+    {
+      "en": "local residents",
+      "it": "gli abitanti del quartiere"
+    },
+    {
+      "en": "help decide",
+      "it": "aiutano a decidere"
+    },
+    {
+      "en": "what each new mural will show",
+      "it": "cosa raffigurerà ogni nuovo murale"
+    },
+    {
+      "en": "famous people from the neighborhood",
+      "it": "persone famose del quartiere"
+    },
+    {
+      "en": "tell stories about",
+      "it": "raccontano storie su"
+    },
+    {
+      "en": "the community's history",
+      "it": "la storia della comunità"
+    },
+    {
+      "en": "a tourist attraction",
+      "it": "un'attrazione turistica"
+    },
+    {
+      "en": "take walking tours",
+      "it": "fare visite guidate a piedi"
+    },
+    {
+      "en": "a train tour",
+      "it": "una visita in treno"
+    },
+    {
+      "en": "the most famous ones",
+      "it": "i più famosi"
+    },
+    {
+      "en": "more beautiful and safer",
+      "it": "più belli e più sicuri"
+    },
+    {
+      "en": "not bad for",
+      "it": "niente male per"
+    },
+    {
+      "en": "began as a way to fight graffiti",
+      "it": "nato per combattere i graffiti"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "murals",
+      "it": "murales"
+    },
+    {
+      "en": "Philadelphia",
+      "it": "Filadelfia"
+    },
+    {
+      "en": "United",
+      "it": "uniti"
+    },
+    {
+      "en": "States",
+      "it": "stati"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "everywhere",
+      "it": "dappertutto"
+    },
+    {
+      "en": "walls",
+      "it": "muri"
+    },
+    {
+      "en": "schools",
+      "it": "scuole"
+    },
+    {
+      "en": "shops",
+      "it": "negozi"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "buildings",
+      "it": "edifici"
+    },
+    {
+      "en": "prisons",
+      "it": "prigioni"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "cover",
+      "it": "coprono"
+    },
+    {
+      "en": "entire",
+      "it": "intero"
+    },
+    {
+      "en": "side",
+      "it": "lato, facciata"
+    },
+    {
+      "en": "five-story",
+      "it": "di cinque piani"
+    },
+    {
+      "en": "building",
+      "it": "edificio, palazzo"
+    },
+    {
+      "en": "started",
+      "it": "cominciò"
+    },
+    {
+      "en": "1984",
+      "it": "1984"
+    },
+    {
+      "en": "serious",
+      "it": "grave"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "graffiti",
+      "it": "graffiti"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "punishing",
+      "it": "punire"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "painting",
+      "it": "dipingere"
+    },
+    {
+      "en": "hired",
+      "it": "assunse"
+    },
+    {
+      "en": "artist",
+      "it": "artista"
+    },
+    {
+      "en": "named",
+      "it": "di nome"
+    },
+    {
+      "en": "Jane",
+      "it": "Jane (nome)"
+    },
+    {
+      "en": "Golden",
+      "it": "Golden (cognome)"
+    },
+    {
+      "en": "work",
+      "it": "lavorare"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "teenagers",
+      "it": "ragazzi"
+    },
+    {
+      "en": "loved",
+      "it": "amavano"
+    },
+    {
+      "en": "teach",
+      "it": "insegnare"
+    },
+    {
+      "en": "create",
+      "it": "creare"
+    },
+    {
+      "en": "real",
+      "it": "vero"
+    },
+    {
+      "en": "art",
+      "it": "arte"
+    },
+    {
+      "en": "program",
+      "it": "programma"
+    },
+    {
+      "en": "huge",
+      "it": "enorme"
+    },
+    {
+      "en": "success",
+      "it": "successo"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "learned",
+      "it": "imparato"
+    },
+    {
+      "en": "paint",
+      "it": "dipingere"
+    },
+    {
+      "en": "Mural",
+      "it": "murale"
+    },
+    {
+      "en": "Arts",
+      "it": "arti"
+    },
+    {
+      "en": "found",
+      "it": "trovarono"
+    },
+    {
+      "en": "jobs",
+      "it": "lavori"
+    },
+    {
+      "en": "result",
+      "it": "risultato"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "local",
+      "it": "del posto"
+    },
+    {
+      "en": "residents",
+      "it": "abitanti"
+    },
+    {
+      "en": "help",
+      "it": "aiutano"
+    },
+    {
+      "en": "decide",
+      "it": "decidere"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "show",
+      "it": "raffigurare, mostrare"
+    },
+    {
+      "en": "celebrate",
+      "it": "celebrano"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "neighborhood",
+      "it": "quartiere"
+    },
+    {
+      "en": "tell",
+      "it": "raccontano"
+    },
+    {
+      "en": "stories",
+      "it": "storie"
+    },
+    {
+      "en": "community's",
+      "it": "della comunità"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "become",
+      "it": "diventato"
+    },
+    {
+      "en": "tourist",
+      "it": "turistico"
+    },
+    {
+      "en": "attraction",
+      "it": "attrazione"
+    },
+    {
+      "en": "visitors",
+      "it": "visitatori"
+    },
+    {
+      "en": "take",
+      "it": "fare"
+    },
+    {
+      "en": "walking",
+      "it": "a piedi"
+    },
+    {
+      "en": "tours",
+      "it": "visite guidate"
+    },
+    {
+      "en": "train",
+      "it": "treno"
+    },
+    {
+      "en": "tour",
+      "it": "visita"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "made",
+      "it": "reso"
+    },
+    {
+      "en": "neighborhoods",
+      "it": "quartieri"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "safer",
+      "it": "più sicuro"
+    },
+    {
+      "en": "bad",
+      "it": "male"
+    },
+    {
+      "en": "project",
+      "it": "progetto"
+    },
+    {
+      "en": "began",
+      "it": "cominciò"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "fight",
+      "it": "combattere"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "ones",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    }
+  ]
+}
