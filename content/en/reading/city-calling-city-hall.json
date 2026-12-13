@@ -52,7 +52,7 @@
       "speaker": "A"
     },
     {
-      "en": "About one meter wide and quite deep.",
+      "en": "About three feet wide and quite deep.",
       "it": "Circa un metro di larghezza e piuttosto profonda.",
       "speaker": "B"
     },
@@ -212,7 +212,7 @@
       "it": "quanto direbbe che è grande"
     },
     {
-      "en": "about one meter wide",
+      "en": "about three feet wide",
       "it": "circa un metro di larghezza"
     },
     {
@@ -456,8 +456,8 @@
       "it": "dire"
     },
     {
-      "en": "meter",
-      "it": "metro"
+      "en": "feet",
+      "it": "piedi"
     },
     {
       "en": "wide",
@@ -914,6 +914,10 @@
     {
       "en": "two",
       "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
     },
     {
       "en": "five",

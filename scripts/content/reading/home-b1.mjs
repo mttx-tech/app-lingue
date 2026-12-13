@@ -8,7 +8,7 @@ export default [
     titleIt: 'La vita in una casa minuscola',
     body: `
 Two years ago, Jake and Mia sold most of their belongings and moved into a house that is smaller than many hotel rooms. | Due anni fa Jake e Mia hanno venduto quasi tutto ciò che possedevano e si sono trasferiti in una casa più piccola di molte camere d'albergo.
-Their tiny house measures just twenty square meters, and it sits on wheels, so they can move it wherever they want. | La loro casa minuscola misura appena venti metri quadrati e poggia su ruote, quindi possono spostarla dove vogliono.
+Their tiny house measures just two hundred square feet, and it sits on wheels, so they can move it wherever they want. | La loro casa minuscola misura appena duecento piedi quadrati (circa venti metri quadrati) e poggia su ruote, quindi possono spostarla dove vogliono.
 They're part of a growing movement of Americans who have decided that less is more. | Fanno parte di un movimento crescente di americani che hanno deciso che meno è meglio.
 
 Every inch of space is used cleverly. | Ogni centimetro di spazio è usato in modo intelligente.
@@ -27,16 +27,17 @@ But for Jake and Mia, the benefits are worth it. | Ma per Jake e Mia ne vale la 
 "We have less stuff," Jake says, "but a much richer life." | «Abbiamo meno cose», dice Jake, «ma una vita molto più ricca.»
 `,
     glossary: `
-tiny house=casa minuscola; two years ago=due anni fa; sold most of their belongings=hanno venduto quasi tutto ciò che possedevano; moved into=si sono trasferiti in; smaller than many hotel rooms=più piccola di molte camere d'albergo; twenty square meters=venti metri quadrati; sits on wheels=poggia su ruote; wherever they want=dove vogliono
+tiny house=casa minuscola; two years ago=due anni fa; sold most of their belongings=hanno venduto quasi tutto ciò che possedevano; moved into=si sono trasferiti in; smaller than many hotel rooms=più piccola di molte camere d'albergo; two hundred square feet=duecento piedi quadrati; sits on wheels=poggia su ruote; wherever they want=dove vogliono
 part of a growing movement=parte di un movimento crescente; have decided that=hanno deciso che; less is more=meno è meglio
 every inch of space=ogni centimetro di spazio; is used cleverly=è usato in modo intelligente; the sleeping area=la zona notte; double as drawers=fanno anche da cassetti; dining table=tavolo da pranzo; folds down from the wall=si apre ribaltandolo dalla parete; two-burner stove=fornello a due fuochi; compact shower=doccia compatta; turns into a guest bed=diventa un letto per gli ospiti
 the biggest advantage=il vantaggio più grande; financial freedom=libertà economica; they don't have a mortgage=non hanno un mutuo; they've been able to=sono riusciti a; save money=risparmiare; work fewer hours=lavorare meno ore; we used to spend=passavamo; cleaning and fixing=a pulire e aggiustare; go hiking=fare escursioni; visit friends=andare a trovare gli amici
 of course=naturalmente; tiny house living=vivere in una casa minuscola; isn't for everyone=non è per tutti; almost no privacy=quasi nessuna privacy; think carefully=pensarci bene; anything new=qualcosa di nuovo; it's even illegal=è perfino illegale; live permanently=vivere stabilmente; the benefits are worth it=ne vale la pena; less stuff=meno cose; a much richer life=una vita molto più ricca
-tiny=minuscolo; Jake=Jake (nome); Mia=Mia (nome); sold=venduto; belongings=averi, cose possedute; moved=trasferiti; smaller=più piccolo; hotel=albergo; rooms=camere; measures=misura; twenty=venti; square=quadrato; meters=metri; sits=poggia; wheels=ruote; move=spostare; wherever=dovunque; want=vogliono
+tiny=minuscolo; Jake=Jake (nome); Mia=Mia (nome); sold=venduto; belongings=averi, cose possedute; moved=trasferiti; smaller=più piccolo; hotel=albergo; rooms=camere; measures=misura; square=quadrato; sits=poggia; wheels=ruote; move=spostare; wherever=dovunque; want=vogliono
 part=parte; growing=crescente; movement=movimento; Americans=americani; decided=deciso; less=meno
 inch=pollice (circa 2.5 cm), centimetro; space=spazio; used=usato; cleverly=in modo intelligente; stairs=scale; sleeping=dormire; area=zona; double=fare anche da; drawers=cassetti; dining=pranzo; table=tavolo; folds=si ripiega; wall=parete; small=piccolo; kitchen=cucina; two-burner=a due fuochi; stove=fornello; bathroom=bagno; compact=compatto; shower=doccia; sofa=divano; turns=diventa; guest=ospite; bed=letto
 couple=coppia; says=dice; biggest=il più grande; advantage=vantaggio; financial=economico, finanziario; freedom=libertà; mortgage=mutuo; able=capace (be able to: riuscire); save=risparmiare; money=soldi; fewer=meno; hours=ore; spend=passare; cleaning=pulire; fixing=aggiustare; old=vecchio; hiking=escursioni; visit=andare a trovare; friends=amici; instead=invece
 course=corso (of course: naturalmente); living=vivere; privacy=privacy, intimità; think=pensare; carefully=con attenzione; buying=comprare; new=nuovo; towns=città, paesi; illegal=illegale; permanently=stabilmente; benefits=benefici; worth=valere la pena; stuff=cose, roba; richer=più ricco
+feet=piedi (unità di misura)
 `,
   },
   {
@@ -243,7 +244,7 @@ o'clock=in punto (ora); gone=sparito, andato; earned=guadagnato; hundred=cento; 
 B: Good morning! You must be Olivia. I'm Greg from City Homes. | Buongiorno! Lei dev'essere Olivia. Sono Greg di City Homes.
 A: Nice to meet you. Thanks for showing me the apartment. | Piacere. Grazie di mostrarmi l'appartamento.
 B: My pleasure. As you can see, the building was renovated two years ago. | Si figuri. Come vede, l'edificio è stato ristrutturato due anni fa.
-B: Let's take the elevator. The apartment is on the sixth floor. | Prendiamo l'ascensore. L'appartamento è al sesto piano.
+B: Let's take the elevator. The apartment is on the sixth floor. | Prendiamo l'ascensore. L'appartamento è al quinto piano.
 A: Oh, I like the entrance. It looks very clean. | Oh, mi piace l'ingresso. Sembra molto pulito.
 B: Yes, there's a cleaning service every day, and a doorman at night. | Sì, c'è un servizio di pulizia tutti i giorni e un portiere di notte.
 
@@ -253,7 +254,7 @@ B: The living room faces south, so you get sunlight all day. | Il soggiorno è e
 A: Is the kitchen new? | La cucina è nuova?
 B: Everything was replaced last year: the stove, the fridge, and the dishwasher. | È stato sostituito tutto l'anno scorso: il fornello, il frigo e la lavastoviglie.
 A: Great. And how big is the bedroom? | Ottimo. E quanto è grande la camera da letto?
-B: It's about twelve square meters, with a built-in closet. | Circa dodici metri quadrati, con un armadio a muro.
+B: It's about a hundred and thirty square feet, with a built-in closet. | Circa centotrenta piedi quadrati (dodici metri quadrati), con un armadio a muro.
 
 A: I have a few questions. Are utilities included in the rent? | Ho qualche domanda. Le utenze sono comprese nell'affitto?
 B: Water and heating are included, but electricity and internet aren't. | Acqua e riscaldamento sono compresi, ma elettricità e internet no.
@@ -267,14 +268,15 @@ B: But I should tell you that two other people are interested. | Ma devo dirle c
 A: In that case, I'd like to apply today. What documents do you need? | In tal caso vorrei fare domanda oggi. Di quali documenti ha bisogno?
 `,
     glossary: `
-viewing an apartment=visitare un appartamento; good morning=buongiorno; you must be Olivia=lei dev'essere Olivia; City Homes=City Homes (nome dell'agenzia); nice to meet you=piacere; thanks for showing me=grazie di mostrarmi; my pleasure=si figuri; as you can see=come vede; was renovated two years ago=è stato ristrutturato due anni fa; take the elevator=prendere l'ascensore; on the sixth floor=al sesto piano; cleaning service=servizio di pulizia; at night=di notte
-here we are=eccoci; come in=entri pure; brighter than it looked=più luminoso di come sembrava; in the photos=nelle foto; living room=soggiorno; faces south=è esposto a sud; you get sunlight all day=c'è luce tutto il giorno; was replaced last year=è stato sostituito l'anno scorso; how big=quanto grande; twelve square meters=dodici metri quadrati; built-in closet=armadio a muro
+viewing an apartment=visitare un appartamento; good morning=buongiorno; you must be Olivia=lei dev'essere Olivia; City Homes=City Homes (nome dell'agenzia); nice to meet you=piacere; thanks for showing me=grazie di mostrarmi; my pleasure=si figuri; as you can see=come vede; was renovated two years ago=è stato ristrutturato due anni fa; take the elevator=prendere l'ascensore; on the sixth floor=al quinto piano; cleaning service=servizio di pulizia; at night=di notte
+here we are=eccoci; come in=entri pure; brighter than it looked=più luminoso di come sembrava; in the photos=nelle foto; living room=soggiorno; faces south=è esposto a sud; you get sunlight all day=c'è luce tutto il giorno; was replaced last year=è stato sostituito l'anno scorso; how big=quanto grande; a hundred and thirty square feet=centotrenta piedi quadrati; built-in closet=armadio a muro
 a few questions=qualche domanda; are utilities included in the rent=le utenze sono comprese nell'affitto; are pets allowed=sono ammessi gli animali; how long is the lease=quanto dura il contratto; one-year lease=contratto di un anno; you'd need to pay a deposit=dovrebbe versare un deposito; equal to one month's rent=pari a un mese di affitto; would it be available=sarebbe disponibile; from the first of March=dal primo marzo
 I should tell you=devo dirle; two other people are interested=ci sono altre due persone interessate; in that case=in tal caso; I'd like to apply=vorrei fare domanda; what documents do you need=di quali documenti ha bisogno
 viewing=visitare; apartment=appartamento; Olivia=Olivia (nome); Agent=agente immobiliare; morning=mattina; must=deve (deduzione); Greg=Greg (nome); City=città; Homes=case; nice=piacevole; meet=conoscere; showing=mostrare; pleasure=piacere; see=vedere; building=edificio; renovated=ristrutturato; elevator=ascensore; sixth=sesto; floor=piano; entrance=ingresso; looks=sembra; clean=pulito; cleaning=pulizia; service=servizio; doorman=portiere; night=notte
-come=entri; wow=wow; brighter=più luminoso; looked=sembrava; photos=foto; living=vivere (living room: soggiorno); room=stanza; faces=è rivolto verso; south=sud; sunlight=luce del sole; kitchen=cucina; new=nuovo; replaced=sostituito; stove=fornello; fridge=frigo; dishwasher=lavastoviglie; great=ottimo; bedroom=camera da letto; twelve=dodici; square=quadrato; meters=metri; built-in=incassato, a muro; closet=armadio
+come=entri; wow=wow; brighter=più luminoso; looked=sembrava; photos=foto; living=vivere (living room: soggiorno); room=stanza; faces=è rivolto verso; south=sud; sunlight=luce del sole; kitchen=cucina; new=nuovo; replaced=sostituito; stove=fornello; fridge=frigo; dishwasher=lavastoviglie; great=ottimo; bedroom=camera da letto; square=quadrato; built-in=incassato, a muro; closet=armadio
 questions=domande; utilities=utenze (acqua, luce, gas); included=compreso; rent=affitto; water=acqua; heating=riscaldamento; electricity=elettricità; internet=internet; pets=animali domestici; allowed=ammesso, permesso; cat=gatto; cats=gatti; fine=bene; dogs=cani
 lease=contratto d'affitto; one-year=di un anno; you'd=lei + condizionale; need=dovere, avere bisogno; pay=pagare, versare; deposit=deposito cauzionale; equal=pari; month's=di un mese; available=disponibile; March=marzo; tell=dire; interested=interessato; case=caso; apply=fare domanda; documents=documenti
+feet=piedi (unità di misura)
 `,
   },
   {

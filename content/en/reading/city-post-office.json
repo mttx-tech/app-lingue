@@ -26,8 +26,8 @@
       "speaker": "B"
     },
     {
-      "en": "It's two kilos. What's in it?",
-      "it": "Sono due chili. Cosa c'è dentro?",
+      "en": "It's about four pounds. What's in it?",
+      "it": "Sono circa quattro libbre (due chili). Cosa c'è dentro?",
       "speaker": "B"
     },
     {
@@ -36,34 +36,34 @@
       "speaker": "A"
     },
     {
-      "en": "Do you want to send it by air or by sea?",
-      "it": "Vuole spedirlo per via aerea o via mare?",
+      "en": "Do you want express or standard shipping?",
+      "it": "Vuole la spedizione espressa o quella standard?",
       "speaker": "B"
     },
     {
-      "en": "How long does it take by air?",
-      "it": "Quanto ci mette per via aerea?",
+      "en": "How long does express take?",
+      "it": "Quanto ci mette quella espressa?",
       "speaker": "A",
       "p": true
     },
     {
-      "en": "About one week.",
-      "it": "Circa una settimana.",
+      "en": "About five days.",
+      "it": "Circa cinque giorni.",
       "speaker": "B"
     },
     {
-      "en": "And by sea?",
-      "it": "E via mare?",
+      "en": "And standard?",
+      "it": "E quella standard?",
       "speaker": "A"
     },
     {
-      "en": "About two months.",
-      "it": "Circa due mesi.",
+      "en": "Two or three weeks.",
+      "it": "Due o tre settimane.",
       "speaker": "B"
     },
     {
-      "en": "Two months? That's too long. By air, please. How much is it?",
-      "it": "Due mesi? È troppo. Per via aerea, per favore. Quanto costa?",
+      "en": "Three weeks? That's too long. Express, please. How much is it?",
+      "it": "Tre settimane? È troppo. Espressa, per favore. Quanto costa?",
       "speaker": "A"
     },
     {
@@ -117,8 +117,8 @@
       "it": "lo metta sulla bilancia"
     },
     {
-      "en": "two kilos",
-      "it": "due chili"
+      "en": "about four pounds",
+      "it": "circa quattro libbre"
     },
     {
       "en": "what's in it",
@@ -129,20 +129,16 @@
       "it": "dei libri e un maglione"
     },
     {
-      "en": "by air or by sea",
-      "it": "per via aerea o via mare"
+      "en": "express or standard shipping",
+      "it": "spedizione espressa o standard"
     },
     {
-      "en": "how long does it take",
-      "it": "quanto ci mette"
+      "en": "about five days",
+      "it": "circa cinque giorni"
     },
     {
-      "en": "about one week",
-      "it": "circa una settimana"
-    },
-    {
-      "en": "about two months",
-      "it": "circa due mesi"
+      "en": "two or three weeks",
+      "it": "due o tre settimane"
     },
     {
       "en": "that's too long",
@@ -225,8 +221,8 @@
       "it": "bilancia"
     },
     {
-      "en": "kilos",
-      "it": "chili"
+      "en": "pounds",
+      "it": "libbre"
     },
     {
       "en": "books",
@@ -241,12 +237,12 @@
       "it": "sorella"
     },
     {
-      "en": "air",
-      "it": "aria (by air: per via aerea)"
+      "en": "express",
+      "it": "espressa"
     },
     {
-      "en": "sea",
-      "it": "mare"
+      "en": "standard",
+      "it": "standard"
     },
     {
       "en": "long",
@@ -255,14 +251,6 @@
     {
       "en": "take",
       "it": "metterci"
-    },
-    {
-      "en": "week",
-      "it": "settimana"
-    },
-    {
-      "en": "months",
-      "it": "mesi"
     },
     {
       "en": "forty-five",
@@ -337,6 +325,14 @@
       "it": "ringraziare"
     },
     {
+      "en": "shipping",
+      "it": "spedizione"
+    },
+    {
+      "en": "how long does",
+      "it": "quanto ci mette"
+    },
+    {
       "en": "a",
       "it": "un, uno, una"
     },
@@ -367,10 +363,6 @@
     {
       "en": "it",
       "it": "esso, lo, la (cose e animali)"
-    },
-    {
-      "en": "one",
-      "it": "uno, una"
     },
     {
       "en": "how",
@@ -457,10 +449,6 @@
       "it": "di, su, circa"
     },
     {
-      "en": "by",
-      "it": "da, vicino a, entro"
-    },
-    {
       "en": "out",
       "it": "fuori"
     },
@@ -481,8 +469,24 @@
       "it": "due"
     },
     {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
       "en": "five",
       "it": "cinque"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
     }
   ]
 }

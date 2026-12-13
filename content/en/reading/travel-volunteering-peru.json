@@ -18,7 +18,7 @@
       "it": "Così mi sono iscritto a un programma di volontariato e ho passato tre mesi in un piccolo villaggio sulle montagne del Perù."
     },
     {
-      "en": "The village was at almost four thousand meters above sea level.",
+      "en": "The village was at almost thirteen thousand feet above sea level.",
       "it": "Il villaggio era a quasi quattromila metri sul livello del mare.",
       "p": true
     },
@@ -103,8 +103,8 @@
       "it": "sulle montagne"
     },
     {
-      "en": "four thousand meters",
-      "it": "quattromila metri"
+      "en": "thirteen thousand feet",
+      "it": "tredicimila piedi (circa quattromila metri)"
     },
     {
       "en": "above sea level",
@@ -299,8 +299,8 @@
       "it": "mille"
     },
     {
-      "en": "meters",
-      "it": "metri"
+      "en": "feet",
+      "it": "piedi"
     },
     {
       "en": "above",
@@ -563,6 +563,10 @@
       "it": "felice"
     },
     {
+      "en": "thirteen",
+      "it": "tredici"
+    },
+    {
       "en": "a",
       "it": "un, uno, una"
     },
@@ -741,10 +745,6 @@
     {
       "en": "three",
       "it": "tre"
-    },
-    {
-      "en": "four",
-      "it": "quattro"
     },
     {
       "en": "day",

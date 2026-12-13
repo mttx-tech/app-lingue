@@ -2,7 +2,7 @@
   "id": "en.reading.home-looking-for-apartment",
   "level": "A1",
   "topic": "home",
-  "title": "Is the Apartment Still Free?",
+  "title": "Is the Apartment Still Available?",
   "titleIt": "L'appartamento è ancora libero?",
   "speakers": {
     "A": "Julia",
@@ -21,8 +21,8 @@
       "speaker": "A"
     },
     {
-      "en": "Is it still free?",
-      "it": "È ancora libero?",
+      "en": "Is it still available?",
+      "it": "È ancora disponibile?",
       "speaker": "A"
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "en": "The second floor.",
-      "it": "Al secondo piano.",
+      "it": "Al primo piano.",
       "speaker": "B"
     },
     {
@@ -117,8 +117,8 @@
       "it": "Pine Street (nome di strada)"
     },
     {
-      "en": "is it still free",
-      "it": "è ancora libero"
+      "en": "is it still available",
+      "it": "è ancora disponibile"
     },
     {
       "en": "how many rooms",
@@ -134,7 +134,7 @@
     },
     {
       "en": "the second floor",
-      "it": "il secondo piano"
+      "it": "il primo piano (negli Stati Uniti si conta anche il pianterreno)"
     },
     {
       "en": "washing machine",
@@ -203,10 +203,6 @@
     {
       "en": "Street",
       "it": "strada"
-    },
-    {
-      "en": "free",
-      "it": "libero"
     },
     {
       "en": "great",
@@ -307,6 +303,10 @@
     {
       "en": "welcome",
       "it": "benvenuto (you're welcome: prego)"
+    },
+    {
+      "en": "available",
+      "it": "disponibile"
     },
     {
       "en": "a",

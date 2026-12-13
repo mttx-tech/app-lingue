@@ -3,7 +3,7 @@
   "level": "A2",
   "topic": "city",
   "title": "On the City Tour",
-  "titleIt": "Sul giro turistico della città",
+  "titleIt": "Durante il giro turistico della città",
   "speakers": {
     "A": "Guide",
     "B": "Tourist"
@@ -52,8 +52,8 @@
       "speaker": "A"
     },
     {
-      "en": "That tall white tower is the Washington Monument. It's one hundred and sixty-nine meters tall.",
-      "it": "Quell'alta torre bianca è il Washington Monument. È alta centosessantanove metri.",
+      "en": "That tall white tower is the Washington Monument. It's five hundred and fifty-five feet tall.",
+      "it": "Quell'alta torre bianca è il Washington Monument. È alta cinquecentocinquantacinque piedi (centosessantanove metri).",
       "speaker": "A"
     },
     {
@@ -199,8 +199,8 @@
       "it": "Washington Monument (obelisco di Washington)"
     },
     {
-      "en": "one hundred and sixty-nine meters tall",
-      "it": "alta centosessantanove metri"
+      "en": "five hundred and fifty-five feet tall",
+      "it": "alta cinquecentocinquantacinque piedi"
     },
     {
       "en": "go to the top",
@@ -451,12 +451,8 @@
       "it": "cento"
     },
     {
-      "en": "sixty-nine",
-      "it": "sessantanove"
-    },
-    {
-      "en": "meters",
-      "it": "metri"
+      "en": "feet",
+      "it": "piedi"
     },
     {
       "en": "top",
@@ -639,6 +635,10 @@
       "it": "capito (got it)"
     },
     {
+      "en": "fifty-five",
+      "it": "cinquantacinque"
+    },
+    {
       "en": "a",
       "it": "un, uno, una"
     },
@@ -693,10 +693,6 @@
     {
       "en": "we",
       "it": "noi"
-    },
-    {
-      "en": "one",
-      "it": "uno, una"
     },
     {
       "en": "where",
@@ -833,6 +829,10 @@
     {
       "en": "even",
       "it": "perfino, anche"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
     },
     {
       "en": "go",

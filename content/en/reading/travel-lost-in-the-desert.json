@@ -10,7 +10,7 @@
       "it": "Doveva essere una facile escursione di un giorno."
     },
     {
-      "en": "My brother Matt and I had driven out to Joshua Tree National Park early in the morning, planning to walk a ten-kilometer loop and be back at the car by lunchtime.",
+      "en": "My brother Matt and I had driven out to Joshua Tree National Park early in the morning, planning to walk a six-mile loop and be back at the car by lunchtime.",
       "it": "Io e mio fratello Matt eravamo andati in macchina al parco nazionale di Joshua Tree di prima mattina, con l'idea di fare un percorso ad anello di dieci chilometri e tornare alla macchina per pranzo."
     },
     {
@@ -39,8 +39,8 @@
       "it": "I telefoni non avevano campo."
     },
     {
-      "en": "By noon, the temperature had climbed above forty degrees, and we had almost finished our water.",
-      "it": "A mezzogiorno la temperatura era salita oltre i quaranta gradi e avevamo quasi finito l'acqua.",
+      "en": "By noon, the temperature had climbed above a hundred and five degrees, and we had almost finished our water.",
+      "it": "A mezzogiorno la temperatura era salita oltre i centocinque gradi Fahrenheit (più di quaranta Celsius) e avevamo quasi finito l'acqua.",
       "p": true
     },
     {
@@ -99,7 +99,7 @@
       "it": "di prima mattina"
     },
     {
-      "en": "a ten-kilometer loop",
+      "en": "a six-mile loop",
       "it": "un percorso ad anello di dieci chilometri"
     },
     {
@@ -167,8 +167,8 @@
       "it": "a mezzogiorno"
     },
     {
-      "en": "had climbed above forty degrees",
-      "it": "era salita oltre i quaranta gradi"
+      "en": "had climbed above a hundred and five degrees",
+      "it": "era salita oltre i centocinque gradi Fahrenheit (più di quaranta Celsius)"
     },
     {
       "en": "keep walking",
@@ -319,8 +319,8 @@
       "it": "camminare, percorrere"
     },
     {
-      "en": "ten-kilometer",
-      "it": "di dieci chilometri"
+      "en": "six-mile",
+      "it": "di sei miglia"
     },
     {
       "en": "loop",
@@ -469,10 +469,6 @@
     {
       "en": "climbed",
       "it": "salita"
-    },
-    {
-      "en": "forty",
-      "it": "quaranta"
     },
     {
       "en": "degrees",
@@ -869,6 +865,14 @@
     {
       "en": "two",
       "it": "due"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
     },
     {
       "en": "time",

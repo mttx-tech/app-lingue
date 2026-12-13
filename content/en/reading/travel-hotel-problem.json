@@ -52,12 +52,12 @@
       "speaker": "B"
     },
     {
-      "en": "And when I booked, I asked for a room with a view of the sea.",
+      "en": "And when I booked, I asked for a room with a view of the ocean.",
       "it": "E quando ho prenotato avevo chiesto una camera con vista sul mare.",
       "speaker": "A"
     },
     {
-      "en": "But my window looks at the parking lot.",
+      "en": "But my window looks out on the parking lot.",
       "it": "Ma la mia finestra dà sul parcheggio.",
       "speaker": "A"
     },
@@ -67,7 +67,7 @@
       "speaker": "B"
     },
     {
-      "en": "You're right. You booked a sea-view room. That was our mistake.",
+      "en": "You're right. You booked an ocean-view room. That was our mistake.",
       "it": "Ha ragione. Ha prenotato una camera vista mare. È stato un nostro errore.",
       "speaker": "B"
     },
@@ -78,8 +78,8 @@
       "p": true
     },
     {
-      "en": "Of course. We have a sea-view room on the eighth floor.",
-      "it": "Certo. Abbiamo una camera vista mare all'ottavo piano.",
+      "en": "Of course. We have an ocean-view room on the eighth floor.",
+      "it": "Certo. Abbiamo una camera vista mare al settimo piano.",
       "speaker": "B"
     },
     {
@@ -195,11 +195,11 @@
       "it": "avevo chiesto"
     },
     {
-      "en": "a view of the sea",
+      "en": "a view of the ocean",
       "it": "vista sul mare"
     },
     {
-      "en": "looks at the parking lot",
+      "en": "looks out on the parking lot",
       "it": "dà sul parcheggio"
     },
     {
@@ -215,7 +215,7 @@
       "it": "ha ragione"
     },
     {
-      "en": "sea-view room",
+      "en": "ocean-view room",
       "it": "camera vista mare"
     },
     {
@@ -232,7 +232,7 @@
     },
     {
       "en": "on the eighth floor",
-      "it": "all'ottavo piano"
+      "it": "al settimo piano"
     },
     {
       "en": "works perfectly",
@@ -403,10 +403,6 @@
       "it": "vista"
     },
     {
-      "en": "sea",
-      "it": "mare"
-    },
-    {
       "en": "window",
       "it": "finestra"
     },
@@ -431,7 +427,7 @@
       "it": "prenotazione"
     },
     {
-      "en": "sea-view",
+      "en": "ocean-view",
       "it": "vista mare"
     },
     {
@@ -543,7 +539,15 @@
       "it": "disagio"
     },
     {
+      "en": "ocean",
+      "it": "oceano, mare"
+    },
+    {
       "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
       "it": "un, uno, una"
     },
     {
@@ -715,10 +719,6 @@
       "it": "su, sopra, di (giorni)"
     },
     {
-      "en": "at",
-      "it": "a, da, presso"
-    },
-    {
       "en": "to",
       "it": "a, verso, per (davanti ai verbi: forma base)"
     },
@@ -733,6 +733,10 @@
     {
       "en": "with",
       "it": "con"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
     },
     {
       "en": "like",

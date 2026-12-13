@@ -46,7 +46,7 @@ I walk to the bus stop near my house. | Vado a piedi alla fermata dell'autobus v
 The bus takes me to the train station in ten minutes. | L'autobus mi porta alla stazione in dieci minuti.
 
 Then I take the train to the city. | Poi prendo il treno per la città.
-The trip is forty minutes, so I read a book or listen to music. | Il viaggio dura quaranta minuti, quindi leggo un libro o ascolto musica.
+The trip takes forty minutes, so I read a book or listen to music. | Il viaggio dura quaranta minuti, quindi leggo un libro o ascolto musica.
 From the station, I walk to my office. | Dalla stazione vado a piedi in ufficio.
 
 I don't have a car, and I don't want one. | Non ho la macchina e non la voglio.
@@ -199,7 +199,7 @@ B: There's a train at ten fifteen and one at eleven thirty. | C'è un treno alle
 
 A: Ten fifteen, please. How long is the trip? | Alle dieci e un quarto, per favore. Quanto dura il viaggio?
 B: About four hours. | Circa quattro ore.
-A: And when do you want to come back? | E quando vuole tornare?
+B: And when do you want to come back? | E quando vuole tornare?
 A: On Sunday evening. | Domenica sera.
 B: Okay. That's eighty-five dollars. | Va bene. Sono ottantacinque dollari.
 A: Can I pay by card? | Posso pagare con la carta?
@@ -237,7 +237,7 @@ A: Thank you. Do you have any bags to check? | Grazie. Ha bagagli da imbarcare?
 B: Yes, this suitcase. | Sì, questa valigia.
 
 A: Please put it on the scale. | La metta sulla bilancia, per favore.
-A: It's twenty-two kilos. That's fine. | Sono ventidue chili. Va bene.
+A: It's forty-eight pounds. That's fine. | Sono quarantotto libbre (circa ventidue chili). Va bene.
 B: Can I have a window seat? | Posso avere un posto al finestrino?
 A: Sorry, the window seats are all taken. | Mi dispiace, i posti al finestrino sono tutti occupati.
 A: Is an aisle seat okay? | Va bene un posto sul corridoio?
@@ -251,10 +251,10 @@ A: Yes, it is. Have a nice flight! | Sì. Buon volo!
 `,
     glossary: `
 check-in desk=banco dell'accettazione; good morning=buongiorno; where are you flying today=dove vola oggi; can I see your passport=posso vedere il passaporto; here you are=ecco a lei; bags to check=bagagli da imbarcare
-put it on the scale=la metta sulla bilancia; twenty-two kilos=ventidue chili; that's fine=va bene; window seat=posto al finestrino; window seats=posti al finestrino; are all taken=sono tutti occupati; aisle seat=posto sul corridoio
+put it on the scale=la metta sulla bilancia; forty-eight pounds=quarantotto libbre; that's fine=va bene; window seat=posto al finestrino; window seats=posti al finestrino; are all taken=sono tutti occupati; aisle seat=posto sul corridoio
 boarding pass=carta d'imbarco; leaves from gate twelve=parte dal gate dodici; boarding starts=l'imbarco comincia; at nine forty=alle nove e quaranta; on time=in orario; have a nice flight=buon volo
 Agent=addetto; Passenger=passeggero; morning=mattina; flying=volando; today=oggi; Denver=Denver (città); see=vedere; passport=passaporto; thank=ringraziare (thank you: grazie); bags=bagagli, borse; check=imbarcare (il bagaglio), controllare; suitcase=valigia
-put=mettere; scale=bilancia; twenty-two=ventidue; kilos=chili; fine=bene; window=finestrino; seat=posto; sorry=mi dispiace; seats=posti; taken=occupato; aisle=corridoio
+put=mettere; scale=bilancia; forty-eight=quarantotto; pounds=libbre; fine=bene; window=finestrino; seat=posto; sorry=mi dispiace; seats=posti; taken=occupato; aisle=corridoio
 boarding=imbarco; pass=lasciapassare (boarding pass: carta d'imbarco); flight=volo; leaves=parte; gate=uscita d'imbarco; twelve=dodici; starts=comincia; forty=quaranta; time=orario, tempo; nice=bello
 `,
   },
@@ -274,7 +274,7 @@ B: That's right. | Esatto.
 A: Can I see your ID, please? | Posso vedere un documento, per favore?
 B: Sure, here's my driver's license. | Certo, ecco la mia patente.
 
-A: Thank you. Your room is on the fifth floor, room 512. | Grazie. La sua camera è al quinto piano, la 512.
+A: Thank you. Your room is on the fifth floor, room 512. | Grazie. La sua camera è al quarto piano, la 512.
 A: Here's your key card. | Ecco la sua tessera magnetica.
 B: What time is breakfast? | A che ora è la colazione?
 A: From seven to ten, in the restaurant on the first floor. | Dalle sette alle dieci, nel ristorante al pianterreno.
@@ -289,7 +289,7 @@ A: Enjoy your stay, Mr. Lee! | Buon soggiorno, signor Lee!
 `,
     glossary: `
 good evening=buonasera; welcome to=benvenuto a; Ocean View Hotel=Ocean View Hotel (nome dell'albergo); I have a reservation=ho una prenotazione; my name is=mi chiamo; let me check=controllo; a single room=una camera singola; for three nights=per tre notti; that's right=esatto; can I see your ID=posso vedere un documento; driver's license=patente di guida
-on the fifth floor=al quinto piano; room 512=la camera 512; key card=tessera magnetica (chiave); what time is breakfast=a che ora è la colazione; from seven to ten=dalle sette alle dieci; on the first floor=al pianterreno (negli Stati Uniti si conta da terra); it's free=è gratuito
+on the fifth floor=al quarto piano; room 512=la camera 512; key card=tessera magnetica (chiave); what time is breakfast=a che ora è la colazione; from seven to ten=dalle sette alle dieci; on the first floor=al pianterreno (negli Stati Uniti si conta da terra); it's free=è gratuito
 over there=laggiù; on the right=a destra; do you need help with your bags=le serve aiuto con i bagagli; no, thanks=no, grazie; enjoy your stay=buon soggiorno
 Receptionist=receptionist, addetto alla reception; Mr=signor; Lee=Lee (cognome); evening=sera; welcome=benvenuto; Ocean=oceano; View=vista; Hotel=albergo; reservation=prenotazione; name=nome; David=David (nome); check=controllare; single=singolo; room=camera; nights=notti; right=giusto, destra; see=vedere; ID=documento d'identità; sure=certo; driver's=del conducente; license=patente
 thank=ringraziare (thank you: grazie); fifth=quinto; floor=piano; 512=512; key=chiave; card=tessera; time=ora; breakfast=colazione; restaurant=ristorante; first=primo; Wi-Fi=Wi-Fi; free=gratuito; password=password

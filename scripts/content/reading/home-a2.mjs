@@ -239,7 +239,7 @@ A: Since this afternoon, I think. | Da oggi pomeriggio, credo.
 A: When I came home from work, the apartment was freezing. | Quando sono tornata dal lavoro, l'appartamento era gelido.
 B: I'm very sorry about that. | Mi dispiace molto.
 B: Did you check the thermostat? | Ha controllato il termostato?
-A: Yes, I did. It's on twenty-two degrees, but nothing is happening. | Sì. È su ventidue gradi, ma non succede niente.
+A: Yes, I did. It's set to seventy-two degrees, but nothing is happening. | Sì. È impostato su settantadue gradi (Fahrenheit, circa ventidue Celsius), ma non succede niente.
 B: Okay. It's probably a problem with the boiler. | Va bene. Probabilmente è un problema della caldaia.
 
 A: Can someone come and fix it tonight? | Può venire qualcuno ad aggiustarlo stasera?
@@ -253,13 +253,14 @@ B: No problem. And sorry again for the trouble. | Nessun problema. E mi scusi an
 `,
     glossary: `
 calling the landlord=chiamare il padrone di casa; this is Raj Patel=sono Raj Patel; it's Emma Clark=sono Emma Clark; from apartment 5B=dell'appartamento 5B; how can I help you=come posso aiutarla; I'm sorry to call so late=mi scusi se chiamo così tardi; the heating isn't working=il riscaldamento non funziona; completely cold=completamente freddi; since when=da quando
-since this afternoon=da oggi pomeriggio; came home from work=sono tornata dal lavoro; was freezing=era gelido; I'm very sorry about that=mi dispiace molto; did you check=ha controllato; twenty-two degrees=ventidue gradi; nothing is happening=non succede niente; a problem with the boiler=un problema della caldaia
+since this afternoon=da oggi pomeriggio; came home from work=sono tornata dal lavoro; was freezing=era gelido; I'm very sorry about that=mi dispiace molto; did you check=ha controllato; seventy-two degrees=settantadue gradi (Fahrenheit); nothing is happening=non succede niente; a problem with the boiler=un problema della caldaia
 come and fix it=venire ad aggiustarlo; I'm afraid=temo; too late tonight=troppo tardi stasera; first thing tomorrow morning=domattina come prima cosa; it's really cold here=fa davvero freddo qui; electric heater=stufetta elettrica; in the basement=in cantina; bring it up=portarglielo su; in ten minutes=fra dieci minuti
 that would be great=sarebbe perfetto; thank you so much=grazie mille; no problem=nessun problema; sorry again for the trouble=mi scusi ancora per il disagio
 Emma=Emma (nome); Mr=signor; Patel=Patel (cognome); Raj=Raj (nome); Clark=Clark (cognome); apartment=appartamento; 5B=5B; help=aiutare; sorry=dispiaciuto; call=chiamare; late=tardi; heating=riscaldamento; working=funzionando; radiators=termosifoni; completely=completamente; cold=freddo
-afternoon=pomeriggio; think=credo; came=tornai; freezing=gelido; check=controllare; thermostat=termostato; twenty-two=ventidue; degrees=gradi; happening=succedendo; probably=probabilmente; problem=problema; boiler=caldaia
+afternoon=pomeriggio; think=credo; came=tornai; freezing=gelido; check=controllare; thermostat=termostato; seventy-two=settantadue; degrees=gradi; happening=succedendo; probably=probabilmente; problem=problema; boiler=caldaia
 come=venire; fix=aggiustare; tonight=stasera; afraid=temo; call=chiamare; repairman=tecnico; thing=cosa; tomorrow=domani; morning=mattina; really=davvero; electric=elettrico; heater=stufa; basement=cantina, seminterrato; bring=portare; minutes=minuti
 great=perfetto, ottimo; thank=ringraziare (thank you: grazie); trouble=disturbo, disagio
+set=impostato
 `,
   },
   {

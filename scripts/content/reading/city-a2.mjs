@@ -45,10 +45,10 @@ expensive=caro; especially=soprattutto; rent=affitto; share=divido; apartment=ap
     body: `
 In most American cities, people drive everywhere. | Nella maggior parte delle città americane la gente va dappertutto in macchina.
 But in Portland, Oregon, many people choose to live without a car. | Ma a Portland, nell'Oregon, molte persone scelgono di vivere senza macchina.
-Daniel is one of them. | Daniel è una di loro.
+Daniel is one of them. | Daniel è uno di loro.
 
 Every morning, Daniel rides his bike to work. | Ogni mattina Daniel va al lavoro in bici.
-Portland has more than five hundred kilometers of bike lanes, so it's safe and easy. | Portland ha più di cinquecento chilometri di piste ciclabili, quindi è sicuro e facile.
+Portland has more than three hundred miles of bike lanes, so it's safe and easy. | Portland ha più di cinquecento chilometri di piste ciclabili, quindi è sicuro e facile.
 When it rains, which happens a lot in Portland, he takes the light rail. | Quando piove, cosa che a Portland succede spesso, prende la metropolitana leggera.
 The trains are clean, and they come every ten minutes. | I treni sono puliti e passano ogni dieci minuti.
 
@@ -62,11 +62,11 @@ He's also healthier, because he exercises every day without going to the gym. | 
 `,
     glossary: `
 getting around without a car=spostarsi senza macchina; in most American cities=nella maggior parte delle città americane; drive everywhere=va dappertutto in macchina; Portland, Oregon=Portland, nell'Oregon; choose to live=scelgono di vivere; one of them=una di loro
-every morning=ogni mattina; rides his bike to work=va al lavoro in bici; five hundred kilometers=cinquecento chilometri; bike lanes=piste ciclabili; safe and easy=sicuro e facile; which happens a lot=cosa che succede spesso; light rail=metropolitana leggera; every ten minutes=ogni dieci minuti
+every morning=ogni mattina; rides his bike to work=va al lavoro in bici; three hundred miles=trecento miglia (circa cinquecento chilometri); bike lanes=piste ciclabili; safe and easy=sicuro e facile; which happens a lot=cosa che succede spesso; light rail=metropolitana leggera; every ten minutes=ogni dieci minuti
 on weekends=nel fine settimana; farmers market=mercato dei contadini; in his neighborhood=del suo quartiere; go somewhere far=andare in un posto lontano; rents a car=noleggia un'auto; for a few hours=per qualche ora; with an app=con un'app
 saves him almost ten thousand dollars a year=gli fa risparmiare quasi diecimila dollari all'anno; pay for gas, insurance, or parking=pagare benzina, assicurazione o parcheggio; he exercises every day=fa movimento tutti i giorni; without going to the gym=senza andare in palestra; the only problem=l'unico problema; carry a new sofa home=portare a casa un divano nuovo
 getting=spostarsi (getting around); car=macchina, auto; American=americano; cities=città; people=gente, persone; drive=andare in macchina; everywhere=dappertutto; Portland=Portland (città); Oregon=Oregon (stato americano); choose=scelgono; Daniel=Daniel (nome)
-morning=mattina; rides=va (in bici); bike=bici; work=lavoro; hundred=cento; kilometers=chilometri; lanes=corsie; safe=sicuro; easy=facile; rains=piove; happens=succede; takes=prende; light=leggero; rail=ferrovia; trains=treni; clean=pulito; come=passano; minutes=minuti
+morning=mattina; rides=va (in bici); bike=bici; work=lavoro; hundred=cento; miles=miglia; lanes=corsie; safe=sicuro; easy=facile; rains=piove; happens=succede; takes=prende; light=leggero; rail=ferrovia; trains=treni; clean=pulito; come=passano; minutes=minuti
 weekends=fine settimana; walks=va a piedi; farmers=contadini; market=mercato; shops=negozi; neighborhood=quartiere; needs=deve; somewhere=da qualche parte; far=lontano; rents=noleggia; hours=ore; app=app
 says=dice; living=vivere; saves=fa risparmiare; thousand=mille; dollars=dollari; year=anno; pay=pagare; gas=benzina; insurance=assicurazione; parking=parcheggio; healthier=più in salute; exercises=fa movimento; going=andare; gym=palestra; problem=problema; carry=portare; new=nuovo; sofa=divano; home=a casa
 `,
@@ -315,7 +315,7 @@ called=chiamato; Bean=chicco (di caffè); building=palazzo; number=numero; 42=42
     level: 'A2',
     topic: 'city',
     title: 'On the City Tour',
-    titleIt: 'Sul giro turistico della città',
+    titleIt: 'Durante il giro turistico della città',
     speakers: { A: 'Guide', B: 'Tourist' },
     male: 'B',
     body: `
@@ -328,7 +328,7 @@ B: Oh, that's a shame. | Ah, peccato.
 
 A: Now we're driving along the National Mall. | Adesso stiamo percorrendo il National Mall.
 A: It's a long park with many important monuments and museums. | È un lungo parco con molti monumenti e musei importanti.
-A: That tall white tower is the Washington Monument. It's one hundred and sixty-nine meters tall. | Quell'alta torre bianca è il Washington Monument. È alta centosessantanove metri.
+A: That tall white tower is the Washington Monument. It's five hundred and fifty-five feet tall. | Quell'alta torre bianca è il Washington Monument. È alta cinquecentocinquantacinque piedi (centosessantanove metri).
 B: Can we go to the top? | Si può salire in cima?
 A: Yes, there's an elevator. The view of the city is amazing. | Sì, c'è un ascensore. La vista sulla città è stupenda.
 B: Great! How much is a ticket? | Fantastico! Quanto costa il biglietto?
@@ -348,13 +348,14 @@ B: Eleven fifteen. Got it. | Undici e un quarto. Capito.
 `,
     glossary: `
 on the city tour=sul giro turistico della città; good morning, everyone=buongiorno a tutti; welcome to=benvenuti a; Washington, D.C.=Washington (capitale degli Stati Uniti); my name is Linda=mi chiamo Linda; I'll be your guide today=oggi sarò la vostra guida; on your right=alla vostra destra; the White House=la Casa Bianca; the president lives and works=il presidente vive e lavora; can we go inside=possiamo entrare; take a tour inside=fare una visita all'interno; months in advance=con mesi di anticipo; that's a shame=peccato
-we're driving along=stiamo percorrendo; the National Mall=il National Mall (grande viale-parco di Washington); a long park=un lungo parco; many important monuments and museums=molti monumenti e musei importanti; Washington Monument=Washington Monument (obelisco di Washington); one hundred and sixty-nine meters tall=alta centosessantanove metri; go to the top=salire in cima; the view of the city=la vista sulla città; how much is a ticket=quanto costa il biglietto
+we're driving along=stiamo percorrendo; the National Mall=il National Mall (grande viale-parco di Washington); a long park=un lungo parco; many important monuments and museums=molti monumenti e musei importanti; Washington Monument=Washington Monument (obelisco di Washington); five hundred and fifty-five feet tall=alta cinquecentocinquantacinque piedi; go to the top=salire in cima; the view of the city=la vista sulla città; how much is a ticket=quanto costa il biglietto
 it's free=è gratis; like most museums=come quasi tutti i musei; the Smithsonian museums=i musei Smithsonian; on your left=alla vostra sinistra; National Air and Space Museum=museo nazionale dell'aria e dello spazio; real airplanes and rockets=aerei e razzi veri; we're definitely going there=ci andiamo di sicuro; at the end of the Mall=in fondo al Mall; the Lincoln Memorial=il Lincoln Memorial (monumento ad Abraham Lincoln)
 Martin Luther King=Martin Luther King (attivista per i diritti civili); gave his famous=ha pronunciato il famoso; I Have a Dream=I Have a Dream (Ho un sogno); on its steps=sui suoi gradini; in 1963=nel 1963; will we stop there=ci fermeremo lì; for thirty minutes=trenta minuti; take pictures=fare foto; be back on the bus=tornate sull'autobus; at eleven fifteen=alle undici e un quarto; got it=capito
 city=città; tour=giro, visita; Guide=guida; Tourist=turista; morning=mattina; everyone=tutti; welcome=benvenuto; Washington=Washington; D.C.=D.C. (Distretto di Columbia); name=nome; Linda=Linda (nome); guide=guida; today=oggi; right=destra; see=vedere; White=bianco; House=casa; president=presidente; lives=vive; works=lavora; excuse=scusare; inside=dentro; visitors=visitatori; book=prenotare; months=mesi; advance=anticipo; oh=ah; shame=peccato
-driving=percorrendo in auto; National=nazionale; Mall=viale (National Mall); long=lungo; park=parco; important=importante; monuments=monumenti; museums=musei; tall=alto; white=bianco; tower=torre; Monument=monumento; hundred=cento; sixty-nine=sessantanove; meters=metri; top=cima; elevator=ascensore; view=vista; amazing=stupendo; great=fantastico; ticket=biglietto
+driving=percorrendo in auto; National=nazionale; Mall=viale (National Mall); long=lungo; park=parco; important=importante; monuments=monumenti; museums=musei; tall=alto; white=bianco; tower=torre; Monument=monumento; hundred=cento; feet=piedi; top=cima; elevator=ascensore; view=vista; amazing=stupendo; great=fantastico; ticket=biglietto
 free=gratuito; really=davvero; big=grande; Smithsonian=Smithsonian (istituto che gestisce i musei); left=sinistra; Air=aria; Space=spazio; Museum=museo; real=vero; airplanes=aerei; rockets=razzi; son=figlio; loves=adora; definitely=di sicuro; going=andando; tomorrow=domani; end=fondo; Lincoln=Lincoln (presidente americano); Memorial=monumento commemorativo
 Martin=Martin (nome); Luther=Luther (nome); King=King (cognome); gave=pronunciò; famous=famoso; Dream=sogno; speech=discorso; steps=gradini; 1963=1963; stop=fermarsi; stopping=fermandosi; thirty=trenta; minutes=minuti; take=fare; pictures=foto; back=di ritorno; bus=autobus; eleven=undici; fifteen=quindici; got=capito (got it)
+fifty-five=cinquantacinque
 `,
   },
   {

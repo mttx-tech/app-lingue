@@ -6,8 +6,8 @@
   "titleIt": "Dovremmo smettere di volare?",
   "sentences": [
     {
-      "en": "A single round-trip flight from New York to London produces roughly the same amount of carbon dioxide as an average person in India emits in an entire year.",
-      "it": "Un solo volo di andata e ritorno da New York a Londra produce all'incirca la stessa quantità di anidride carbonica che una persona media in India emette in un anno intero."
+      "en": "For each passenger, a single round-trip flight from New York to London produces roughly as much carbon dioxide as an average person in India emits in an entire year.",
+      "it": "Per ogni passeggero, un solo volo di andata e ritorno da New York a Londra produce all'incirca tanta anidride carbonica quanta una persona media in India emette in un anno intero."
     },
     {
       "en": "Statistics like this have led some people to question whether flying for pleasure can still be justified.",
@@ -73,10 +73,6 @@
     {
       "en": "New York",
       "it": "New York (città)"
-    },
-    {
-      "en": "roughly the same amount of",
-      "it": "all'incirca la stessa quantità di"
     },
     {
       "en": "carbon dioxide",
@@ -301,14 +297,6 @@
     {
       "en": "roughly",
       "it": "all'incirca"
-    },
-    {
-      "en": "same",
-      "it": "stesso"
-    },
-    {
-      "en": "amount",
-      "it": "quantità"
     },
     {
       "en": "carbon",
@@ -755,6 +743,10 @@
       "it": "un po' di, alcuni"
     },
     {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
       "en": "its",
       "it": "suo, sua (di una cosa)"
     },
@@ -843,6 +835,10 @@
       "it": "molto"
     },
     {
+      "en": "much",
+      "it": "molto"
+    },
+    {
       "en": "more",
       "it": "più, di più"
     },
@@ -881,10 +877,6 @@
     {
       "en": "from",
       "it": "da"
-    },
-    {
-      "en": "of",
-      "it": "di"
     },
     {
       "en": "for",

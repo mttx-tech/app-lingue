@@ -9,7 +9,7 @@ export default [
     body: `
 I live in Burlington, a small city in Vermont. | Vivo a Burlington, una piccola città del Vermont.
 It's near a big lake called Lake Champlain. | È vicino a un grande lago che si chiama lago Champlain.
-About forty thousand people live here. | Ci vivono circa quarantamila persone.
+About forty-five thousand people live here. | Ci vivono circa quarantacinquemila persone.
 
 The center of town is very nice. | Il centro della città è molto bello.
 There is a long street with no cars, only people. | C'è una lunga strada senza macchine, solo persone.
@@ -24,11 +24,12 @@ In winter, it's very cold and there is a lot of snow. | D'inverno fa molto fredd
 But I love my town in every season. | Ma adoro la mia città in ogni stagione.
 `,
     glossary: `
-a small city=una piccola città; near a big lake=vicino a un grande lago; called Lake Champlain=che si chiama lago Champlain; about forty thousand people=circa quarantamila persone; the center of town=il centro della città; very nice=molto bello; a long street=una lunga strada; with no cars=senza macchine; many small shops=tanti piccoli negozi; in summer=d'estate; every evening=ogni sera
+a small city=una piccola città; near a big lake=vicino a un grande lago; called Lake Champlain=che si chiama lago Champlain; about forty-five thousand people=circa quarantacinquemila persone; the center of town=il centro della città; very nice=molto bello; a long street=una lunga strada; with no cars=senza macchine; many small shops=tanti piccoli negozi; in summer=d'estate; every evening=ogni sera
 a lot of young people=tanti giovani; my favorite place=il mio posto preferito; the park by the lake=il parco sul lago; on Sundays=la domenica; look at the sunset=guardare il tramonto; in winter=d'inverno; a lot of snow=tanta neve; in every season=in ogni stagione
-town=città, cittadina; Burlington=Burlington (città); small=piccolo; city=città; Vermont=Vermont (stato americano); big=grande; lake=lago; called=chiamato; Lake=lago; Champlain=Champlain (nome del lago); forty=quaranta; thousand=mille; people=persone
+town=città, cittadina; Burlington=Burlington (città); small=piccolo; city=città; Vermont=Vermont (stato americano); big=grande; lake=lago; called=chiamato; Lake=lago; Champlain=Champlain (nome del lago); thousand=mille; people=persone
 center=centro; nice=bello; long=lungo; street=strada; cars=macchine; cafés=caffè (locali); restaurants=ristoranti; shops=negozi; summer=estate; musicians=musicisti; play=suonano; evening=sera
 university=università; young=giovane; favorite=preferito; place=posto; park=parco; Sundays=domenica; walk=passeggiare; look=guardare; sunset=tramonto; winter=inverno; cold=freddo; snow=neve; season=stagione
+forty-five=quarantacinque
 `,
   },
   {
@@ -306,15 +307,15 @@ great=ottimo; going=andando; walk=andare a piedi; eat=mangiare; pizza=pizza; pla
 B: Next, please! | Il prossimo, prego!
 A: Hi. I want to send this package to Italy. | Salve. Voglio spedire questo pacco in Italia.
 B: Okay. Please put it on the scale. | Va bene. Lo metta sulla bilancia, per favore.
-B: It's two kilos. What's in it? | Sono due chili. Cosa c'è dentro?
+B: It's about four pounds. What's in it? | Sono circa quattro libbre (due chili). Cosa c'è dentro?
 A: Some books and a sweater for my sister. | Dei libri e un maglione per mia sorella.
-B: Do you want to send it by air or by sea? | Vuole spedirlo per via aerea o via mare?
+B: Do you want express or standard shipping? | Vuole la spedizione espressa o quella standard?
 
-A: How long does it take by air? | Quanto ci mette per via aerea?
-B: About one week. | Circa una settimana.
-A: And by sea? | E via mare?
-B: About two months. | Circa due mesi.
-A: Two months? That's too long. By air, please. How much is it? | Due mesi? È troppo. Per via aerea, per favore. Quanto costa?
+A: How long does express take? | Quanto ci mette quella espressa?
+B: About five days. | Circa cinque giorni.
+A: And standard? | E quella standard?
+B: Two or three weeks. | Due o tre settimane.
+A: Three weeks? That's too long. Express, please. How much is it? | Tre settimane? È troppo. Espressa, per favore. Quanto costa?
 B: It's forty-five dollars. | Sono quarantacinque dollari.
 
 A: Wow, that's expensive. | Wow, è caro.
@@ -325,12 +326,13 @@ B: Sure. That's eight dollars more. | Certo. Sono otto dollari in più.
 A: Here you are. Thank you! | Ecco a lei. Grazie!
 `,
     glossary: `
-at the post office=all'ufficio postale; post office=ufficio postale; next, please=il prossimo, prego; send this package to Italy=spedire questo pacco in Italia; put it on the scale=lo metta sulla bilancia; two kilos=due chili; what's in it=cosa c'è dentro; some books and a sweater=dei libri e un maglione; by air or by sea=per via aerea o via mare
-how long does it take=quanto ci mette; about one week=circa una settimana; about two months=circa due mesi; that's too long=è troppo; how much is it=quanto costa; forty-five dollars=quarantacinque dollari
+at the post office=all'ufficio postale; post office=ufficio postale; next, please=il prossimo, prego; send this package to Italy=spedire questo pacco in Italia; put it on the scale=lo metta sulla bilancia; about four pounds=circa quattro libbre; what's in it=cosa c'è dentro; some books and a sweater=dei libri e un maglione; express or standard shipping=spedizione espressa o standard
+about five days=circa cinque giorni; two or three weeks=due o tre settimane; that's too long=è troppo; how much is it=quanto costa; forty-five dollars=quarantacinque dollari
 that's expensive=è caro; sending packages abroad=spedire pacchi all'estero; write the address=scriva l'indirizzo; fill out this form=compili questo modulo; five stamps for postcards=cinque francobolli per cartoline; eight dollars more=otto dollari in più; here you are=ecco a lei; thank you=grazie
-post=posta; office=ufficio; Customer=cliente; Clerk=impiegato; next=prossimo; want=voglio; send=spedire; package=pacco; Italy=Italia; put=mettere; scale=bilancia; kilos=chili; books=libri; sweater=maglione; sister=sorella; air=aria (by air: per via aerea); sea=mare
-long=a lungo (how long: quanto tempo); take=metterci; week=settimana; months=mesi; forty-five=quarantacinque; dollars=dollari
+post=posta; office=ufficio; Customer=cliente; Clerk=impiegato; next=prossimo; want=voglio; send=spedire; package=pacco; Italy=Italia; put=mettere; scale=bilancia; pounds=libbre; books=libri; sweater=maglione; sister=sorella; express=espressa; standard=standard
+long=a lungo (how long: quanto tempo); take=metterci; forty-five=quarantacinque; dollars=dollari
 wow=wow; expensive=caro; sorry=mi dispiace; sending=spedire; packages=pacchi; abroad=all'estero; write=scrivere; address=indirizzo; fill=compilare (fill out); form=modulo; buy=comprare; stamps=francobolli; postcards=cartoline; sure=certo; eight=otto; thank=ringraziare
+shipping=spedizione; how long does=quanto ci mette
 `,
   },
 ];

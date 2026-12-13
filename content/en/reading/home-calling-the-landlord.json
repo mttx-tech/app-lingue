@@ -62,8 +62,8 @@
       "speaker": "B"
     },
     {
-      "en": "Yes, I did. It's on twenty-two degrees, but nothing is happening.",
-      "it": "Sì. È su ventidue gradi, ma non succede niente.",
+      "en": "Yes, I did. It's set to seventy-two degrees, but nothing is happening.",
+      "it": "Sì. È impostato su settantadue gradi (Fahrenheit, circa ventidue Celsius), ma non succede niente.",
       "speaker": "A"
     },
     {
@@ -167,8 +167,8 @@
       "it": "ha controllato"
     },
     {
-      "en": "twenty-two degrees",
-      "it": "ventidue gradi"
+      "en": "seventy-two degrees",
+      "it": "settantadue gradi (Fahrenheit)"
     },
     {
       "en": "nothing is happening",
@@ -319,8 +319,8 @@
       "it": "termostato"
     },
     {
-      "en": "twenty-two",
-      "it": "ventidue"
+      "en": "seventy-two",
+      "it": "settantadue"
     },
     {
       "en": "degrees",
@@ -409,6 +409,10 @@
     {
       "en": "trouble",
       "it": "disturbo, disagio"
+    },
+    {
+      "en": "set",
+      "it": "impostato"
     },
     {
       "en": "a",
@@ -549,10 +553,6 @@
     {
       "en": "in",
       "it": "in, a, dentro"
-    },
-    {
-      "en": "on",
-      "it": "su, sopra, di (giorni)"
     },
     {
       "en": "to",

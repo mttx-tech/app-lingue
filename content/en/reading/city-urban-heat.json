@@ -6,8 +6,8 @@
   "titleIt": "Perché le città sono sempre più calde",
   "sentences": [
     {
-      "en": "On a summer afternoon, the center of a large city can be up to ten degrees Celsius hotter than the countryside just a few kilometers away.",
-      "it": "In un pomeriggio d'estate il centro di una grande città può essere fino a dieci gradi più caldo della campagna a pochi chilometri di distanza."
+      "en": "On a summer afternoon, the center of a large city can be up to fifteen degrees Fahrenheit hotter than the countryside just a few miles away.",
+      "it": "In un pomeriggio d'estate il centro di una grande città può essere fino a otto gradi più caldo della campagna a pochi chilometri di distanza."
     },
     {
       "en": "Scientists call this phenomenon the urban heat island effect.",
@@ -61,8 +61,8 @@
       "it": "Los Angeles ha dipinto alcune strade con un rivestimento grigio chiaro che riflette la luce del sole, riducendo sensibilmente la temperatura della superficie."
     },
     {
-      "en": "New York has painted millions of square meters of rooftops white.",
-      "it": "New York ha dipinto di bianco milioni di metri quadrati di tetti."
+      "en": "New York has painted millions of square feet of rooftops white.",
+      "it": "New York ha dipinto di bianco milioni di piedi quadrati di tetti (centinaia di migliaia di metri quadrati)."
     },
     {
       "en": "Many cities have launched ambitious tree-planting programs.",
@@ -79,11 +79,11 @@
       "it": "in un pomeriggio d'estate"
     },
     {
-      "en": "up to ten degrees Celsius hotter than",
-      "it": "fino a dieci gradi più caldo di"
+      "en": "up to fifteen degrees Fahrenheit hotter than",
+      "it": "fino a otto gradi più caldo di"
     },
     {
-      "en": "just a few kilometers away",
+      "en": "just a few miles away",
       "it": "a pochi chilometri di distanza"
     },
     {
@@ -251,7 +251,7 @@
       "it": "New York (città)"
     },
     {
-      "en": "millions of square meters",
+      "en": "millions of square feet",
       "it": "milioni di metri quadrati"
     },
     {
@@ -307,16 +307,16 @@
       "it": "gradi"
     },
     {
-      "en": "Celsius",
-      "it": "Celsius"
+      "en": "Fahrenheit",
+      "it": "Fahrenheit"
     },
     {
       "en": "countryside",
       "it": "campagna"
     },
     {
-      "en": "kilometers",
-      "it": "chilometri"
+      "en": "miles",
+      "it": "miglia"
     },
     {
       "en": "scientists",
@@ -719,8 +719,8 @@
       "it": "quadrato"
     },
     {
-      "en": "meters",
-      "it": "metri"
+      "en": "feet",
+      "it": "piedi"
     },
     {
       "en": "white",
@@ -769,6 +769,10 @@
     {
       "en": "come",
       "it": "venire"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
     },
     {
       "en": "a",
@@ -925,10 +929,6 @@
     {
       "en": "even",
       "it": "perfino, anche"
-    },
-    {
-      "en": "ten",
-      "it": "dieci"
     },
     {
       "en": "ones",

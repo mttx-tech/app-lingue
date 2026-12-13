@@ -8,7 +8,7 @@ export default [
     titleIt: 'Il mio appartamento',
     body: `
 I live in a small apartment in Brooklyn, New York. | Vivo in un piccolo appartamento a Brooklyn, New York.
-It is on the fourth floor, and there is no elevator. | È al quarto piano e non c'è l'ascensore.
+It is on the fourth floor, and there is no elevator. | È al terzo piano e non c'è l'ascensore.
 My apartment has a living room, a bedroom, a kitchen, and a bathroom. | Il mio appartamento ha un soggiorno, una camera da letto, una cucina e un bagno.
 
 The living room is my favorite room. | Il soggiorno è la mia stanza preferita.
@@ -23,7 +23,7 @@ My apartment isn't big, and the rent is expensive. | Il mio appartamento non è 
 But it is warm and quiet, and I love it. | Ma è caldo e tranquillo, e lo adoro.
 `,
     glossary: `
-New York=New York (città); on the fourth floor=al quarto piano; there is no elevator=non c'è l'ascensore; living room=soggiorno; my favorite room=la mia stanza preferita; a lot of plants=tante piante; looks out on=dà su
+New York=New York (città); on the fourth floor=al terzo piano; there is no elevator=non c'è l'ascensore; living room=soggiorno; my favorite room=la mia stanza preferita; a lot of plants=tante piante; looks out on=dà su
 for two people=per due persone; the rent is expensive=l'affitto è caro; warm and quiet=caldo e tranquillo
 apartment=appartamento; Brooklyn=Brooklyn (quartiere di New York); New=New (in New York); York=York (in New York); fourth=quarto; floor=piano; elevator=ascensore; living=vivere (living room: soggiorno); room=stanza; bedroom=camera da letto; kitchen=cucina; bathroom=bagno
 favorite=preferito; blue=blu; sofa=divano; TV=televisione; plants=piante; window=finestra; looks=dà (con out on); park=parco
@@ -197,14 +197,14 @@ stressed=stressato; hears=sente; sound=suono; ringing=squillando; hand=mano; bos
     slug: 'home-looking-for-apartment',
     level: 'A1',
     topic: 'home',
-    title: 'Is the Apartment Still Free?',
+    title: 'Is the Apartment Still Available?',
     titleIt: "L'appartamento è ancora libero?",
     speakers: { A: 'Julia', B: 'Mr. Brown' },
     male: 'B',
     body: `
 B: Hello, Brown Apartments. | Pronto, Brown Apartments.
 A: Hi, I'm calling about the apartment on Pine Street. | Salve, chiamo per l'appartamento su Pine Street.
-A: Is it still free? | È ancora libero?
+A: Is it still available? | È ancora disponibile?
 B: Yes, it is. | Sì.
 A: Great! How many rooms does it have? | Ottimo! Quante stanze ha?
 B: It has one bedroom, a living room, a kitchen, and a bathroom. | Ha una camera da letto, un soggiorno, una cucina e un bagno.
@@ -212,7 +212,7 @@ B: It has one bedroom, a living room, a kitchen, and a bathroom. | Ha una camera
 A: Is it big? | È grande?
 B: It's not very big, but it's very bright. | Non è molto grande, ma è molto luminoso.
 A: What floor is it on? | A che piano è?
-B: The second floor. | Al secondo piano.
+B: The second floor. | Al primo piano.
 A: Is there a washing machine? | C'è la lavatrice?
 B: No, but there's a laundry room in the basement. | No, ma c'è una lavanderia nel seminterrato.
 
@@ -224,12 +224,13 @@ A: Yes, perfect. Thank you! | Sì, perfetto. Grazie!
 B: You're welcome. See you on Thursday. | Prego. Ci vediamo giovedì.
 `,
     glossary: `
-Brown Apartments=Brown Apartments (nome dell'agenzia); I'm calling about=chiamo per; Pine Street=Pine Street (nome di strada); is it still free=è ancora libero; how many rooms=quante stanze; living room=soggiorno
-what floor is it on=a che piano è; the second floor=il secondo piano; washing machine=lavatrice; laundry room=lavanderia; in the basement=nel seminterrato
+Brown Apartments=Brown Apartments (nome dell'agenzia); I'm calling about=chiamo per; Pine Street=Pine Street (nome di strada); is it still available=è ancora disponibile; how many rooms=quante stanze; living room=soggiorno
+what floor is it on=a che piano è; the second floor=il primo piano (negli Stati Uniti si conta anche il pianterreno); washing machine=lavatrice; laundry room=lavanderia; in the basement=nel seminterrato
 how much is the rent=quanto è l'affitto; one thousand two hundred dollars=milleduecento dollari; a month=al mese; this week=questa settimana; is Thursday at five okay=giovedì alle cinque va bene; you're welcome=prego; see you on Thursday=ci vediamo giovedì
-Julia=Julia (nome); Brown=Brown (cognome); Apartments=appartamenti; calling=chiamando; apartment=appartamento; Pine=pino (nome di strada); Street=strada; free=libero; great=ottimo; rooms=stanze
+Julia=Julia (nome); Brown=Brown (cognome); Apartments=appartamenti; calling=chiamando; apartment=appartamento; Pine=pino (nome di strada); Street=strada; great=ottimo; rooms=stanze
 bedroom=camera da letto; living=vivere (living room: soggiorno); room=stanza; kitchen=cucina; bathroom=bagno; bright=luminoso; floor=piano; washing=lavare; machine=macchina; laundry=lavanderia, bucato; basement=seminterrato
 rent=affitto; thousand=mille; hundred=cento; dollars=dollari; month=mese; see=vedere; week=settimana; sure=certo; Thursday=giovedì; perfect=perfetto; thank=ringraziare (thank you: grazie); welcome=benvenuto (you're welcome: prego)
+available=disponibile
 `,
   },
   {

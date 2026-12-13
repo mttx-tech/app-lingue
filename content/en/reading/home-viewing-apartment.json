@@ -27,7 +27,7 @@
     },
     {
       "en": "Let's take the elevator. The apartment is on the sixth floor.",
-      "it": "Prendiamo l'ascensore. L'appartamento è al sesto piano.",
+      "it": "Prendiamo l'ascensore. L'appartamento è al quinto piano.",
       "speaker": "B"
     },
     {
@@ -72,8 +72,8 @@
       "speaker": "A"
     },
     {
-      "en": "It's about twelve square meters, with a built-in closet.",
-      "it": "Circa dodici metri quadrati, con un armadio a muro.",
+      "en": "It's about a hundred and thirty square feet, with a built-in closet.",
+      "it": "Circa centotrenta piedi quadrati (dodici metri quadrati), con un armadio a muro.",
       "speaker": "B"
     },
     {
@@ -167,7 +167,7 @@
     },
     {
       "en": "on the sixth floor",
-      "it": "al sesto piano"
+      "it": "al quinto piano"
     },
     {
       "en": "cleaning service",
@@ -214,8 +214,8 @@
       "it": "quanto grande"
     },
     {
-      "en": "twelve square meters",
-      "it": "dodici metri quadrati"
+      "en": "a hundred and thirty square feet",
+      "it": "centotrenta piedi quadrati"
     },
     {
       "en": "built-in closet",
@@ -450,16 +450,8 @@
       "it": "camera da letto"
     },
     {
-      "en": "twelve",
-      "it": "dodici"
-    },
-    {
       "en": "square",
       "it": "quadrato"
-    },
-    {
-      "en": "meters",
-      "it": "metri"
     },
     {
       "en": "built-in",
@@ -584,6 +576,10 @@
     {
       "en": "documents",
       "it": "documenti"
+    },
+    {
+      "en": "feet",
+      "it": "piedi (unità di misura)"
     },
     {
       "en": "a",
@@ -832,6 +828,14 @@
     {
       "en": "two",
       "it": "due"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
     },
     {
       "en": "day",

@@ -42,7 +42,7 @@
     },
     {
       "en": "Our reservation is at seven thirty, and it's already seven fifteen.",
-      "it": "La prenotazione è alle sette e mezza ed è già il sette e un quarto.",
+      "it": "La prenotazione è alle sette e mezza e sono già le sette e un quarto.",
       "speaker": "A",
       "p": true
     },
@@ -78,7 +78,7 @@
       "p": true
     },
     {
-      "en": "Give me a second... We're on Industrial Avenue, about six kilometers east of downtown.",
+      "en": "Give me a second... We're on Industrial Avenue, about four miles east of downtown.",
       "it": "Dammi un secondo... Siamo su Industrial Avenue, circa sei chilometri a est del centro.",
       "speaker": "A"
     },
@@ -261,7 +261,7 @@
       "it": "Industrial Avenue (nome di strada)"
     },
     {
-      "en": "six kilometers east of downtown",
+      "en": "four miles east of downtown",
       "it": "sei chilometri a est del centro"
     },
     {
@@ -585,8 +585,8 @@
       "it": "viale"
     },
     {
-      "en": "kilometers",
-      "it": "chilometri"
+      "en": "miles",
+      "it": "miglia"
     },
     {
       "en": "east",
@@ -961,8 +961,8 @@
       "it": "oh"
     },
     {
-      "en": "six",
-      "it": "sei"
+      "en": "four",
+      "it": "quattro"
     },
     {
       "en": "seven",

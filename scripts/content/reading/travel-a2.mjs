@@ -42,7 +42,7 @@ hotel=albergo; days=giorni; later=dopo; airline=compagnia aerea; paid=pagò; clo
     titleIt: 'Un viaggio in macchina sulla Route 66',
     body: `
 Route 66 is one of the most famous roads in America. | La Route 66 è una delle strade più famose d'America.
-It goes from Chicago to Los Angeles, and it's almost four thousand kilometers long. | Va da Chicago a Los Angeles ed è lunga quasi quattromila chilometri.
+It goes from Chicago to Los Angeles, and it's almost two thousand five hundred miles long. | Va da Chicago a Los Angeles ed è lunga quasi quattromila chilometri.
 Two summers ago, my sister and I decided to drive the whole thing. | Due estati fa io e mia sorella abbiamo deciso di percorrerla tutta in macchina.
 
 We rented a red convertible in Chicago and started our trip on a Monday morning. | Abbiamo noleggiato una decappottabile rossa a Chicago e abbiamo cominciato il viaggio un lunedì mattina.
@@ -60,11 +60,11 @@ But after two weeks, we finally saw the Pacific Ocean in Santa Monica. | Ma dopo
 It was the best vacation of my life. | È stata la vacanza più bella della mia vita.
 `,
     glossary: `
-road trip=viaggio in macchina; Route 66=Route 66 (strada storica americana); one of the most famous roads=una delle strade più famose; Los Angeles=Los Angeles (città); four thousand kilometers long=lunga quattromila chilometri; two summers ago=due estati fa; my sister and I=io e mia sorella; drive the whole thing=percorrerla tutta in macchina
+road trip=viaggio in macchina; Route 66=Route 66 (strada storica americana); one of the most famous roads=una delle strade più famose; Los Angeles=Los Angeles (città); two thousand five hundred miles long=lunga duemilacinquecento miglia; two summers ago=due estati fa; my sister and I=io e mia sorella; drive the whole thing=percorrerla tutta in macchina
 rented a red convertible=abbiamo noleggiato una decappottabile rossa; on a Monday morning=un lunedì mattina; for five or six hours=per cinque o sei ore; small towns=piccoli paesi; neon signs=insegne al neon; classic diners=diner classici (tavole calde americane)
 changed a lot=è cambiato molto; during the trip=durante il viaggio; green fields and farms=campi verdi e fattorie; red rocks=rocce rosse; Grand Canyon=Grand Canyon (canyon in Arizona); the most beautiful part=la parte più bella
 not everything was perfect=non è andato tutto alla perfezione; broke down=si è guastata; in the middle of nowhere=in mezzo al nulla; waited three hours for help=abbiamo aspettato tre ore che arrivasse aiuto; after two weeks=dopo due settimane; the Pacific Ocean=l'oceano Pacifico; Santa Monica=Santa Monica (città in California); the best vacation of my life=la vacanza più bella della mia vita
-road=strada; trip=viaggio; Route=strada, percorso; 66=66; famous=famoso; roads=strade; America=America; goes=va; Chicago=Chicago (città); Los=Los (in Los Angeles); Angeles=Angeles (in Los Angeles); thousand=mille; kilometers=chilometri; long=lungo; summers=estati; sister=sorella; decided=decidemmo; drive=percorrere in macchina; whole=intero; thing=cosa
+road=strada; trip=viaggio; Route=strada, percorso; 66=66; famous=famoso; roads=strade; America=America; goes=va; Chicago=Chicago (città); Los=Los (in Los Angeles); Angeles=Angeles (in Los Angeles); thousand=mille; miles=miglia; long=lungo; summers=estati; sister=sorella; decided=decidemmo; drive=percorrere in macchina; whole=intero; thing=cosa
 rented=noleggiammo; red=rosso; convertible=decappottabile; started=cominciammo; Monday=lunedì; morning=mattina; drove=guidavamo; hours=ore; stopped=ci fermavamo; small=piccolo; towns=paesi; slept=dormivamo; old=vecchio; motels=motel; neon=neon; signs=insegne; ate=mangiavamo; classic=classico; diners=tavole calde
 landscape=paesaggio; changed=cambiò; during=durante; Illinois=Illinois (stato americano); Missouri=Missouri (stato americano); green=verde; fields=campi; farms=fattorie; Arizona=Arizona (stato americano); saw=vedemmo; rocks=rocce; deserts=deserti; Grand=grande; Canyon=canyon; beautiful=bello; part=parte
 perfect=perfetto; Texas=Texas (stato americano); car=macchina; broke=si ruppe (broke down: si guastò); middle=mezzo; nowhere=nessun luogo; waited=aspettammo; help=aiuto; weeks=settimane; finally=finalmente; Pacific=Pacifico; Ocean=oceano; Santa=Santa (in Santa Monica); Monica=Monica (in Santa Monica); best=migliore; vacation=vacanza
@@ -250,7 +250,7 @@ A: And I'll check the flights. When do you want to go? | E io controllo i voli. 
 
 B: The end of July? | Alla fine di luglio?
 A: That's hurricane season, isn't it? | È la stagione degli uragani, no?
-B: Hmm, you're right. What about the beginning of June? | Mmm, hai ragione. E all'inizio di giugno?
+B: Hmm, you're right. What about the beginning of May? | Mmm, hai ragione. E all'inizio di maggio?
 A: Perfect. Let's book everything this weekend. | Perfetto. Prenotiamo tutto questo fine settimana.
 B: I can't wait! | Non vedo l'ora!
 `,
@@ -258,11 +258,11 @@ B: I can't wait! | Non vedo l'ora!
 planning a vacation=organizzare una vacanza; we need to decide=dobbiamo decidere; where we're going=dove andiamo; this summer=quest'estate; I was thinking about=pensavo a; really expensive=carissimo; the flights alone=solo i voli; a thousand dollars each=mille dollari a testa; you're right=hai ragione; what about=e (per quanto riguarda); closer and cheaper=più vicino e costa meno; sounds good=mi piace
 last year=l'anno scorso; he loved it=gli è piaciuto tantissimo; beautiful beaches=spiagge bellissime; old Mayan ruins=antiche rovine maya; that sounds perfect=sembra perfetto; relax on the beach=rilassarmi in spiaggia; go snorkeling=fare snorkeling (nuotare con maschera e boccaglio); we can do both=possiamo fare tutte e due le cose; how long should we stay=quanto dovremmo restare; how about=che ne dici di
 take one week off work=prendere una settimana di ferie; one week then=allora una settimana; rent an apartment=affittiamo un appartamento; cook breakfast=farci la colazione; save some money=risparmiare un po'; good idea=buona idea; look online=guardare online; check the flights=controllare i voli
-the end of July=la fine di luglio; hurricane season=la stagione degli uragani; isn't it=no?, vero?; the beginning of June=l'inizio di giugno; let's book everything=prenotiamo tutto; this weekend=questo fine settimana; I can't wait=non vedo l'ora
+the end of July=la fine di luglio; hurricane season=la stagione degli uragani; isn't it=no?, vero?; the beginning of May=l'inizio di maggio; let's book everything=prenotiamo tutto; this weekend=questo fine settimana; I can't wait=non vedo l'ora
 Kate=Kate (nome); Ben=Ben (nome); planning=organizzare; vacation=vacanza; need=dobbiamo; decide=decidere; going=andando; summer=estate; thinking=pensando; Hawaii=Hawaii; expensive=caro; flights=voli; alone=da solo; cost=costano; thousand=mille; dollars=dollari; each=ciascuno; right=ragione; Mexico=Messico; closer=più vicino; cheaper=più economico; sounds=sembra
 friend=amico; Diego=Diego (nome); went=andò; Tulum=Tulum (località in Messico); year=anno; loved=gli è piaciuto; beautiful=bellissimo; beaches=spiagge; old=antico; Mayan=maya; ruins=rovine; perfect=perfetto; want=voglio; relax=rilassarsi; beach=spiaggia; visit=visitare; snorkeling=snorkeling; both=entrambi; long=a lungo (how long: quanto tempo); stay=restare, alloggiare; days=giorni
 take=prendere; week=settimana; work=lavoro; hotel=albergo; rent=affittare; apartment=appartamento; better=meglio; cook=preparare; breakfast=colazione; save=risparmiare; money=soldi; idea=idea; look=guardare; online=online; tonight=stasera; check=controllare
-end=fine; July=luglio; hurricane=uragano; season=stagione; hmm=mmm; beginning=inizio; June=giugno; book=prenotare; everything=tutto; weekend=fine settimana; wait=aspettare
+end=fine; July=luglio; hurricane=uragano; season=stagione; hmm=mmm; beginning=inizio; book=prenotare; everything=tutto; weekend=fine settimana; wait=aspettare
 `,
   },
   {
@@ -378,13 +378,13 @@ A: Also, the room is right above the bar. | Inoltre la camera è proprio sopra i
 
 A: Last night, the music was so loud that I couldn't sleep. | Ieri sera la musica era così alta che non sono riuscita a dormire.
 B: Yes, the bar is open until one in the morning on weekends. | Sì, nel fine settimana il bar è aperto fino all'una di notte.
-A: And when I booked, I asked for a room with a view of the sea. | E quando ho prenotato avevo chiesto una camera con vista sul mare.
-A: But my window looks at the parking lot. | Ma la mia finestra dà sul parcheggio.
+A: And when I booked, I asked for a room with a view of the ocean. | E quando ho prenotato avevo chiesto una camera con vista sul mare.
+A: But my window looks out on the parking lot. | Ma la mia finestra dà sul parcheggio.
 B: Let me check your reservation. | Mi lasci controllare la sua prenotazione.
-B: You're right. You booked a sea-view room. That was our mistake. | Ha ragione. Ha prenotato una camera vista mare. È stato un nostro errore.
+B: You're right. You booked an ocean-view room. That was our mistake. | Ha ragione. Ha prenotato una camera vista mare. È stato un nostro errore.
 
 A: So, can I change rooms? | Allora, posso cambiare camera?
-B: Of course. We have a sea-view room on the eighth floor. | Certo. Abbiamo una camera vista mare all'ottavo piano.
+B: Of course. We have an ocean-view room on the eighth floor. | Certo. Abbiamo una camera vista mare al settimo piano.
 B: It's very quiet, and the air conditioning works perfectly. | È molto tranquilla e l'aria condizionata funziona benissimo.
 A: That sounds much better. | Mi sembra molto meglio.
 B: I'll also give you free breakfast for the rest of your stay. | Le offro anche la colazione gratis per il resto del soggiorno.
@@ -398,13 +398,14 @@ A: No problem. Thank you for your help. | Nessun problema. Grazie dell'aiuto.
 `,
     glossary: `
 a problem with the room=un problema con la camera; excuse me=mi scusi; room 304=la camera 304; I'm sorry to hear that=mi dispiace; a few problems=un po' di problemi; the air conditioning doesn't work=l'aria condizionata non funziona; air conditioning=aria condizionata; very hot=molto caldo; I'll send someone to fix it=mando qualcuno ad aggiustarla; right away=subito; right above the bar=proprio sopra il bar
-last night=ieri sera; so loud that=così alta che; I couldn't sleep=non sono riuscita a dormire; until one in the morning=fino all'una di notte; on weekends=nel fine settimana; I asked for=avevo chiesto; a view of the sea=vista sul mare; looks at the parking lot=dà sul parcheggio; parking lot=parcheggio; let me check=mi lasci controllare; you're right=ha ragione; sea-view room=camera vista mare; that was our mistake=è stato un nostro errore
-change rooms=cambiare camera; of course=certo; on the eighth floor=all'ottavo piano; works perfectly=funziona benissimo; that sounds much better=mi sembra molto meglio; free breakfast=colazione gratis; for the rest of your stay=per il resto del soggiorno; that's very kind of you=è molto gentile da parte sua
+last night=ieri sera; so loud that=così alta che; I couldn't sleep=non sono riuscita a dormire; until one in the morning=fino all'una di notte; on weekends=nel fine settimana; I asked for=avevo chiesto; a view of the ocean=vista sul mare; looks out on the parking lot=dà sul parcheggio; parking lot=parcheggio; let me check=mi lasci controllare; you're right=ha ragione; ocean-view room=camera vista mare; that was our mistake=è stato un nostro errore
+change rooms=cambiare camera; of course=certo; on the eighth floor=al settimo piano; works perfectly=funziona benissimo; that sounds much better=mi sembra molto meglio; free breakfast=colazione gratis; for the rest of your stay=per il resto del soggiorno; that's very kind of you=è molto gentile da parte sua
 would you like someone to help you=vuole che qualcuno l'aiuti; move your bags=spostare i bagagli; that would be great=sarebbe perfetto; here's your new key=ecco la nuova chiave; the room number=il numero della camera; I apologize for the trouble=mi scuso per il disagio; no problem=nessun problema; thank you for your help=grazie dell'aiuto
 Guest=ospite, cliente; Manager=direttore; excuse=scusare; room=camera; 304=304; problem=problema; sorry=dispiaciuto; hear=sentire; actually=in realtà; problems=problemi; air=aria; conditioning=condizionamento; work=funziona; hot=caldo; send=mandare; fix=aggiustare; right=proprio, subito; above=sopra; bar=bar
-night=sera, notte; music=musica; loud=alto, forte (di suono); sleep=dormire; open=aperto; morning=mattina; weekends=fine settimana; booked=prenotai; asked=chiesi; view=vista; sea=mare; window=finestra; looks=dà su; parking=parcheggio; lot=area; check=controllare; reservation=prenotazione; sea-view=vista mare; mistake=errore
+night=sera, notte; music=musica; loud=alto, forte (di suono); sleep=dormire; open=aperto; morning=mattina; weekends=fine settimana; booked=prenotai; asked=chiesi; view=vista; window=finestra; looks=dà su; parking=parcheggio; lot=area; check=controllare; reservation=prenotazione; ocean-view=vista mare; mistake=errore
 change=cambiare; rooms=camere; course=corso (of course: certo); eighth=ottavo; floor=piano; quiet=tranquillo; works=funziona; perfectly=perfettamente; sounds=sembra; better=meglio; give=dare, offrire; free=gratuito; breakfast=colazione; rest=resto; stay=soggiorno; kind=gentile
 help=aiutare, aiuto; move=spostare; bags=bagagli; great=perfetto; new=nuovo; key=chiave; number=numero; 815=815; apologize=mi scuso; trouble=disagio
+ocean=oceano, mare
 `,
   },
 ];
