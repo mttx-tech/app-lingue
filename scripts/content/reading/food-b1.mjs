@@ -213,7 +213,7 @@ love=amo; atmosphere=atmosfera; playing=suonando; music=musica; run=corrono; sta
     title: 'Learning to Cook',
     titleIt: 'Imparare a cucinare',
     body: `
-When I was at college, I used to live on frozen pizza and instant noodles. | Quando ero all'università, vivevo di pizza surgelata e noodles istantanei.
+When I was in college, I used to live on frozen pizza and instant noodles. | Quando ero all'università, vivevo di pizza surgelata e noodles istantanei.
 I didn't use to cook at all, and I didn't even own a frying pan. | Non cucinavo affatto e non avevo nemmeno una padella.
 My idea of a home-cooked meal was a sandwich with cheese and ham. | La mia idea di pasto fatto in casa era un panino con formaggio e prosciutto.
 
@@ -231,7 +231,7 @@ But I've never enjoyed food as much as I do now. | Ma non mi sono mai goduto il 
 Now I cook dinner at least four times a week, and Hana says my curry is almost as good as hers. | Ora preparo la cena almeno quattro volte alla settimana, e Hana dice che il mio curry è buono quasi quanto il suo.
 `,
     glossary: `
-at college=all'università; I used to live on=vivevo di; frozen pizza=pizza surgelata; instant noodles=noodles istantanei; didn't use to cook at all=non cucinavo affatto; at all=affatto; didn't even own=non avevo nemmeno; frying pan=padella; home-cooked meal=pasto fatto in casa; cheese and ham=formaggio e prosciutto
+in college=all'università; I used to live on=vivevo di; frozen pizza=pizza surgelata; instant noodles=noodles istantanei; didn't use to cook at all=non cucinavo affatto; at all=affatto; didn't even own=non avevo nemmeno; frying pan=padella; home-cooked meal=pasto fatto in casa; cheese and ham=formaggio e prosciutto
 moved in with=sono andato a vivere con; my girlfriend=la mia ragazza; grew up=è cresciuta; taught her to cook=le ha insegnato a cucinare; when she was a child=quando era bambina; the first time=la prima volta; couldn't stop laughing=non riusciva a smettere di ridere
 since then=da allora; I've learned a lot=ho imparato molto; how to use=a usare, come usare; properly=come si deve; without burning it=senza bruciarlo; tomato sauce=sugo di pomodoro; I've also discovered=ho anche scoperto; much easier=molto più facile
 of course=naturalmente; I've made plenty of mistakes=ho fatto un sacco di errori; plenty of=un sacco di; instead of=invece di; another time=un'altra volta; set off the smoke alarm=ho fatto scattare l'allarme antifumo; smoke alarm=allarme antifumo; was frying fish=friggevo il pesce
@@ -276,7 +276,7 @@ B: While you wait, I'll bring you some garlic bread and a plate of fries on the 
 A: That's very kind of you, thank you. | È molto gentile da parte sua, grazie.
 B: And of course, your desserts will be free tonight. | E naturalmente stasera i dolci sono gratis.
 A: Oh, the kids will be happy to hear that! | Oh, i bambini saranno felici di sentirlo!
-B: Again, I'm very sorry for the delay. | Ancora, mi scusi molto per il ritardo.
+B: Again, I'm very sorry for the delay. | Di nuovo, mi scusi molto per il ritardo.
 B: If you need anything else, just ask for me. | Se le serve qualcos'altro, chieda pure di me.
 A: Thank you, Kevin. I appreciate it. | Grazie, Kevin. Lo apprezzo.
 `,

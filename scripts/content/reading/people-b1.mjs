@@ -127,7 +127,7 @@ However, after a few months, I started chatting regularly with a small group of 
 One of them was Marco, a software engineer from Milan, and another was Kim, a teacher from Toronto. | Uno di loro era Marco, un ingegnere informatico di Milano, e un'altra era Kim, un'insegnante di Toronto.
 We discussed books at first, but soon we were talking about our jobs, our families, and our problems. | All'inizio parlavamo di libri, ma presto abbiamo cominciato a parlare dei nostri lavori, delle nostre famiglie e dei nostri problemi.
 
-Some people say that online friendships aren't real because you've never met the person face to face. | Alcuni dicono che le amicizie online non sono vere perché non hai mai incontrato la persona di persona.
+Some people say that online friendships aren't real because you've never met the person face to face. | Alcuni dicono che le amicizie online non sono vere perché non hai mai incontrato l’altro faccia a faccia.
 I disagree. | Io non sono d'accordo.
 When my father died, Kim called me every day for a week, even though we lived in different countries. | Quando è morto mio padre, Kim mi ha chiamato ogni giorno per una settimana, anche se vivevamo in paesi diversi.
 Marco helped me find my current job by recommending me to his company. | Marco mi ha aiutato a trovare il mio lavoro attuale raccomandandomi alla sua azienda.
@@ -253,7 +253,7 @@ B: And what should I wear? A suit? | E cosa mi metto? Un completo?
 A: No, that's too formal. A nice shirt is fine. | No, è troppo formale. Una bella camicia va bene.
 A: Oh, and one more thing. | Ah, e un'altra cosa.
 A: My grandmother will be there too, and she's a bit deaf. | Ci sarà anche mia nonna, ed è un po' sorda.
-A: You'll need to speak slowly and loudly. | Dovrai parlare piano e a voce alta.
+A: You'll need to speak slowly and loudly. | Dovrai parlare lentamente e a voce alta.
 B: Anything else? Maybe a test I need to pass? | Altro? Magari un esame da superare?
 A: Ha! Just be yourself. That's why I love you. | Ah! Sii te stesso e basta. È per questo che ti amo.
 `,
@@ -261,7 +261,7 @@ A: Ha! Just be yourself. That's why I love you. | Ah! Sii te stesso e basta. È 
 meeting the parents=conoscere i genitori; I'm really nervous about Sunday=sono davvero nervoso per domenica; what if=e se; your parents don't like me=non piaccio ai tuoi genitori; don't be silly=non dire sciocchezze; they're going to love you=ti adoreranno; I've told them so much about you=gli ho parlato tantissimo di te; that's what worries me=è proprio questo che mi preoccupa; only good things=solo cose belle; I promise=te lo prometto
 is there anything I should know=c'è qualcosa che dovrei sapere; topics I should avoid=argomenti da evitare; a big football fan=un grande tifoso di football; the Packers=i Packers (squadra di football); he'll talk for hours=parlerà per ore; strong opinions=opinioni decise; got it=capito; what about=e (per quanto riguarda); compliment her food=farle i complimenti per il cibo; she'll like you immediately=le piacerai subito
 a bottle of wine=una bottiglia di vino; would be lovely=sarebbero perfetti; what should I wear=cosa mi metto; too formal=troppo formale; a nice shirt=una bella camicia; is fine=va bene; one more thing=un'altra cosa; a bit deaf=un po' sorda
-speak slowly and loudly=parlare piano e a voce alta; anything else=altro; a test I need to pass=un esame da superare; just be yourself=sii te stesso e basta; that's why=è per questo che
+speak slowly and loudly=parlare lentamente e a voce alta; anything else=altro; a test I need to pass=un esame da superare; just be yourself=sii te stesso e basta; that's why=è per questo che
 Chloe=Chloe (nome); Andrew=Andrew (nome); nervous=nervoso; parents=genitori; silly=sciocco; told=detto, parlato; worries=preoccupa; tell=dire; things=cose; promise=prometto
 avoid=evitare; topics=argomenti; dad=papà; football=football americano; fan=tifoso; mention=nominare; Packers=Packers (squadra di Green Bay); talk=parlare; hours=ore; politics=politica; strong=deciso, forte; opinions=opinioni; got=capito (got it); mom=mamma; teacher=insegnante; gardening=giardinaggio; cooking=cucina, cucinare; compliment=fare i complimenti a; food=cibo; immediately=subito
 bring=portare; flowers=fiori; bottle=bottiglia; wine=vino; lovely=perfetto, delizioso; drink=bere; wear=indossare; suit=completo (giacca e pantaloni); formal=formale; nice=bello; shirt=camicia; fine=bene

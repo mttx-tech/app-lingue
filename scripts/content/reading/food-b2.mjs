@@ -64,7 +64,7 @@ Large packages and "buy one, get one free" offers encourage us to buy more than 
 
 The consequences go far beyond our wallets. | Le conseguenze vanno ben oltre il nostro portafoglio.
 When food ends up in a landfill, it produces methane, a gas that contributes to climate change. | Quando il cibo finisce in discarica produce metano, un gas che contribuisce al cambiamento climatico.
-Moreover, all the water, energy, and work that went into growing and transporting it are wasted as well. | Inoltre, va sprecata anche tutta l'acqua, l'energia e il lavoro che sono serviti a coltivarlo e trasportarlo.
+Moreover, all the water, energy, and work that went into growing and transporting it are wasted as well. | Inoltre, si sprecano anche tutta l'acqua, l'energia e il lavoro che sono serviti a coltivarlo e trasportarlo.
 
 Fortunately, there are simple ways to make a difference. | Per fortuna ci sono modi semplici per fare la differenza.
 Planning meals for the week, checking the fridge before going shopping, and freezing leftovers can significantly reduce waste. | Programmare i pasti della settimana, controllare il frigo prima di fare la spesa e congelare gli avanzi possono ridurre molto lo spreco.
@@ -76,7 +76,7 @@ it is estimated that=si stima che; thirty and forty percent=il trenta e il quara
 some of it=una parte; is lost=va perso; a large part=gran parte; is thrown away=viene buttato via; ordinary families=famiglie comuni; the average household=la famiglia media; hundreds of dollars' worth of groceries=centinaia di dollari di spesa; without realizing it=senza rendersene conto
 one of the main causes=una delle cause principali; expiration dates=date di scadenza; best by=da consumarsi preferibilmente entro; sell by=vendere entro; refer to=si riferiscono a; throw food away=buttano via il cibo; as soon as=appena; the date has passed=la data è passata
 another cause=un'altra causa; the way we shop=il modo in cui facciamo la spesa; buy one, get one free=prendi due, paghi uno; encourage us to=ci spingono a; more than we actually need=più di quanto ci serva davvero
-go far beyond=vanno ben oltre; ends up in a landfill=finisce in discarica; contributes to=contribuisce a; climate change=cambiamento climatico; went into growing and transporting it=sono serviti a coltivarlo e trasportarlo; are wasted as well=vanno sprecati anche
+go far beyond=vanno ben oltre; ends up in a landfill=finisce in discarica; contributes to=contribuisce a; climate change=cambiamento climatico; went into growing and transporting it=sono serviti a coltivarlo e trasportarlo; are wasted as well=si sprecano anche
 make a difference=fare la differenza; planning meals=programmare i pasti; going shopping=fare la spesa; freezing leftovers=congelare gli avanzi; can significantly reduce=possono ridurre molto
 composting programs=programmi di compostaggio; allow restaurants to=permettono ai ristoranti di; unsold meals=pasti invenduti; at a discount=a prezzo scontato; at the end of the day=a fine giornata; none of these solutions=nessuna di queste soluzioni; on its own=da solo; change is possible=il cambiamento è possibile
 food=cibo; waste=spreco; estimated=stimato; thirty=trenta; forty=quaranta; percent=per cento; produced=prodotto; United=Uniti; States=Stati; eaten=mangiato

@@ -227,7 +227,7 @@ I'm writing anyway, because there are a few things I wish someone had told me at
 
 First, call your grandfather more often. | Primo, chiama il nonno più spesso.
 Right now, you think he'll always be around, and you find his long stories about the war a little boring. | In questo momento pensi che ci sarà sempre e trovi un po' noiose le sue lunghe storie sulla guerra.
-Believe me, you'll give anything to hear one of those stories again. | Credimi, daresti qualsiasi cosa per sentire di nuovo una di quelle storie.
+Believe me, one day you'd give anything to hear one of those stories again. | Credimi, un giorno daresti qualsiasi cosa per sentire di nuovo una di quelle storie.
 Ask him questions, and write down his answers. | Fagli delle domande e scrivi le sue risposte.
 
 Second, stop worrying so much about what other people think of you. | Secondo, smettila di preoccuparti così tanto di cosa pensano gli altri di te.
@@ -244,7 +244,7 @@ With love and a little more wisdom, your forty-five-year-old self. | Con affetto
 `,
     glossary: `
 dear=caro; eighteen-year-old=di diciotto anni; you've got life figured out=hai capito tutto della vita; you probably won't listen to a word I say=probabilmente non ascolterai una parola di quello che dico; I'm writing anyway=ti scrivo comunque; I wish someone had told me=vorrei che qualcuno mi avesse detto; at your age=alla tua età
-call your grandfather more often=chiama il nonno più spesso; right now=in questo momento; he'll always be around=ci sarà sempre; his long stories about the war=le sue lunghe storie sulla guerra; a little boring=un po' noiose; believe me=credimi; you'll give anything=daresti qualsiasi cosa; write down his answers=scrivi le sue risposte
+call your grandfather more often=chiama il nonno più spesso; right now=in questo momento; he'll always be around=ci sarà sempre; his long stories about the war=le sue lunghe storie sulla guerra; a little boring=un po' noiose; believe me=credimi; one day you'd give anything=un giorno daresti qualsiasi cosa; write down his answers=scrivi le sue risposte
 stop worrying so much about=smettila di preoccuparti così tanto di; what other people think of you=cosa pensano gli altri di te; half the kids=metà dei ragazzi; you're trying to impress=stai cercando di impressionare; won't even remember your name=non ricorderanno nemmeno il tuo nome; in ten years=tra dieci anni; accept you as you are=ti accettano come sei; the ones worth keeping=quelli che vale la pena tenersi
 it's okay not to know=va bene non sapere; what you want to do with your life=cosa vuoi fare della tua vita; change your major twice=cambiare indirizzo di studi due volte; end up in a career=finire a fare un lavoro; you've never even heard of=di cui non hai mai nemmeno sentito parlare; make some terrible decisions=prendere delle decisioni terribili; along the way=lungo la strada; learn more from them than from your successes=imparare di più da quelle che dai tuoi successi
 be kinder to=sii più gentile con; Mom and Dad=mamma e papà; they're doing their best=stanno facendo del loro meglio; one day=un giorno; how much they sacrificed for you=quanto hanno sacrificato per te; with love=con affetto; a little more wisdom=un po' più di saggezza; your forty-five-year-old self=il te stesso di quarantacinque anni
@@ -278,7 +278,7 @@ A: When people disagree, they usually start by trying to win rather than trying 
 B: So what do you suggest? That we all just smile and talk about the weather? | Quindi cosa suggerisci? Che sorridiamo tutti e parliamo del tempo?
 A: No. I suggest that we listen to each other first, and ask questions instead of making accusations. | No. Suggerisco di ascoltarci prima a vicenda e di fare domande invece di lanciare accuse.
 
-B: That sounds nice in theory, but in practice, people get emotional. | Sembra bello in teoria, ma in pratica le persone si emozionano.
+B: That sounds nice in theory, but in practice, people get emotional. | Sembra bello in teoria, ma in pratica le persone si fanno prendere dalle emozioni.
 A: Which is exactly why it's worth trying. | Ed è proprio per questo che vale la pena provarci.
 A: For example, have you ever asked Dad why he feels so strongly about healthcare? | Per esempio, hai mai chiesto a papà perché tiene così tanto alla sanità?
 B: Not really. I assumed he'd just read it somewhere. | Non proprio. Davo per scontato che l'avesse letto da qualche parte.
@@ -295,7 +295,7 @@ I'm just saying=dico solo; stopped wasting money=smettesse di sprecare soldi; ta
 that's exactly what you said=è esattamente quello che hai detto; last Thanksgiving=lo scorso Thanksgiving; right before=poco prima che; stopped speaking=smetteste di parlarvi; for three months=per tre mesi; your father overreacted=tuo padre ha esagerato; expressing my opinion=esprimendo la mia opinione; completely ridiculous=completamente ridicole; in front of the whole family=davanti a tutta la famiglia
 I could have put it more politely=avrei potuto dirlo in modo più educato; don't you think=non pensi; should be able to discuss=dovrebbero poter discutere; important issues=questioni importanti; actually, I do=in realtà sì; a difference between=una differenza tra; when people disagree=quando le persone non sono d'accordo; start by trying to win=cominciano cercando di vincere; rather than=invece di, piuttosto che
 what do you suggest=cosa suggerisci; talk about the weather=parlare del tempo; listen to each other=ascoltarci a vicenda; ask questions=fare domande; instead of making accusations=invece di lanciare accuse
-that sounds nice in theory=sembra bello in teoria; in practice=in pratica; people get emotional=le persone si emozionano; which is exactly why=ed è proprio per questo che; it's worth trying=vale la pena provarci; for example=per esempio; have you ever asked=hai mai chiesto; feels so strongly about=tiene così tanto a; not really=non proprio; I assumed=davo per scontato; read it somewhere=l'avesse letto da qualche parte
+that sounds nice in theory=sembra bello in teoria; in practice=in pratica; people get emotional=le persone si fanno prendere dalle emozioni; which is exactly why=ed è proprio per questo che; it's worth trying=vale la pena provarci; for example=per esempio; have you ever asked=hai mai chiesto; feels so strongly about=tiene così tanto a; not really=non proprio; I assumed=davo per scontato; read it somewhere=l'avesse letto da qualche parte
 it's because of Grandma=è per via della nonna; got sick=si è ammalata; hospital bills=conti dell'ospedale; nearly bankrupted them=li hanno quasi mandati in rovina; I didn't know that=non lo sapevo; never gave him the chance=non gli hai mai dato l'occasione; you might have a point there=forse non hai tutti i torti; after dinner=dopo cena
 if it gets heated=se la cosa si scalda; wash the dishes=lavare i piatti; deal=affare fatto; could you pass=mi passeresti; mashed potatoes=purè di patate
 Rebecca=Rebecca (nome); Uncle=zio; Frank=Frank (nome); saying=dicendo; government=governo; stopped=smesso; wasting=sprecare; money=soldi; taxes=tasse; high=alto; agreed=d'accordo; talk=parlare; politics=politica; year=anno; remember=ricordi; talking=parlando; common=comune; sense=senso
@@ -422,7 +422,7 @@ sounds=sembra; thought=riflettuto (thought through); pretend=fingere; disappoint
     body: `
 A: Ben? Ben Walker? I can't believe it! | Ben? Ben Walker? Non ci posso credere!
 B: Laura! Wow, it must have been... what, fifteen years? | Laura! Wow, saranno passati... quanto, quindici anni?
-A: At least! The last time I saw you was at our graduation party. | Almeno! L'ultima volta che ti ho visto è stato alla nostra festa di diploma.
+A: At least! The last time I saw you was at our graduation party. | Almeno! L'ultima volta che ti ho visto è stato alla nostra festa di laurea.
 B: You haven't changed a bit. What are you doing in Denver? | Non sei cambiata per niente. Cosa ci fai a Denver?
 A: I moved here five years ago for work. I'm an architect now. | Mi sono trasferita qui cinque anni fa per lavoro. Adesso faccio l'architetta.
 A: What about you? Last I heard, you were living in Europe. | E tu? Per quel che sapevo, vivevi in Europa.
@@ -449,7 +449,7 @@ B: Here. And this time, I promise I won't disappear. | Ecco. E stavolta prometto
 A: You'd better not! | Sarà meglio!
 `,
     glossary: `
-I can't believe it=non ci posso credere; it must have been=saranno passati; fifteen years=quindici anni; at least=almeno; the last time I saw you=l'ultima volta che ti ho visto; graduation party=festa di diploma; you haven't changed a bit=non sei cambiata per niente; what are you doing in Denver=cosa ci fai a Denver
+I can't believe it=non ci posso credere; it must have been=saranno passati; fifteen years=quindici anni; at least=almeno; the last time I saw you=l'ultima volta che ti ho visto; graduation party=festa di laurea; you haven't changed a bit=non sei cambiata per niente; what are you doing in Denver=cosa ci fai a Denver
 moved here=mi sono trasferita qui; five years ago=cinque anni fa; for work=per lavoro; I'm an architect=faccio l'architetta; what about you=e tu; last I heard=per quel che sapevo; you were living in Europe=vivevi in Europa
 I was=sì (lo ero); for almost ten years=per quasi dieci anni; taught English=ho insegnato inglese; came back=sono tornato; last year=l'anno scorso; got sick=si è ammalata; I'm sorry to hear that=mi dispiace saperlo; how is she now=come sta ora; much better=molto meglio; fully recovered=si è ripresa del tutto
 I'm so glad=ne sono felice; I always wondered=mi sono sempre chiesta; what happened to you=che fine avessi fatto; after college=dopo l'università; I'm sorry about that=mi dispiace

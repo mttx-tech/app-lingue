@@ -91,7 +91,7 @@ For an appetizer, we shared a plate of fried zucchini. | Come antipasto dividemm
 They were light and crispy. | Erano leggere e croccanti.
 
 Then I ordered spaghetti with clams, and my husband ordered lasagna. | Poi io ordinai spaghetti alle vongole e mio marito ordinò le lasagne.
-My spaghetti were perfect, but the lasagna was a bit too salty. | I miei spaghetti erano perfetti, ma le lasagne erano un po' troppo salate.
+My spaghetti was perfect, but the lasagna was a bit too salty. | I miei spaghetti erano perfetti, ma le lasagne erano un po' troppo salate.
 For dessert, we had tiramisu, and it was amazing. | Come dolce prendemmo il tiramisù, ed era fantastico.
 
 The meal was more expensive than in other places in town. | La cena era più cara che in altri locali della città.
@@ -375,11 +375,11 @@ A: Sure! It's really easy. | Certo! È facilissima.
 A: Do you have a pen? | Hai una penna?
 B: Yes, I'm ready. | Sì, sono pronto.
 
-A: First, you need one cup of flour, a spoon of sugar, and a little salt. | Prima ti servono una tazza di farina, un cucchiaio di zucchero e un po' di sale.
+A: First, you need one cup of flour, a tablespoon of sugar, and a little salt. | Prima ti servono una tazza di farina, un cucchiaio di zucchero e un po' di sale.
 A: Mix them in a big bowl. | Mescolali in una ciotola grande.
 B: What about baking powder? | E il lievito?
 A: Yes, two teaspoons of baking powder. | Sì, due cucchiaini di lievito.
-A: Then add one egg, a cup of milk, and two spoons of melted butter. | Poi aggiungi un uovo, una tazza di latte e due cucchiai di burro fuso.
+A: Then add one egg, a cup of milk, and two tablespoons of melted butter. | Poi aggiungi un uovo, una tazza di latte e due cucchiai di burro fuso.
 B: Do I mix everything together? | Mescolo tutto insieme?
 A: Yes, but don't mix it too much. | Sì, ma non mescolare troppo.
 A: A few small lumps are fine. | Qualche grumo piccolo va bene.
@@ -395,12 +395,12 @@ A: You're welcome. Send me a photo of your pancakes! | Prego. Mandami una foto d
 `,
     glossary: `
 do you have a minute=hai un minuto; of course=certo; what's up=che succede; tomorrow morning=domattina; give me your recipe=dammi la tua ricetta; it's really easy=è facilissima; I'm ready=sono pronto
-one cup of flour=una tazza di farina; a spoon of sugar=un cucchiaio di zucchero; a little salt=un po' di sale; what about=e (per quanto riguarda); baking powder=lievito in polvere; two teaspoons of=due cucchiaini di; melted butter=burro fuso; mix everything together=mescolare tutto insieme; too much=troppo
+one cup of flour=una tazza di farina; a tablespoon of sugar=un cucchiaio di zucchero; a little salt=un po' di sale; what about=e (per quanto riguarda); baking powder=lievito in polvere; two teaspoons of=due cucchiaini di; melted butter=burro fuso; mix everything together=mescolare tutto insieme; too much=troppo
 a few small lumps=qualche grumo piccolo; are fine=vanno bene; and then=e poi; a little oil=un filo d'olio; a small amount of batter=un po' di pastella; bubbles on top=bolle in superficie; turn the pancake over=gira il pancake
 how long does it take=quanto ci vuole; on each side=per lato; that sounds easy=sembra facile; you're welcome=prego; send me a photo=mandami una foto
 Mom=mamma; Ryan=Ryan (nome); minute=minuto; course=corso (of course: certo); honey=tesoro (affettuoso), miele; what's=che cosa è; roommates=coinquilini; want=vogliono; pancakes=pancake (frittelle dolci); give=dare; recipe=ricetta; easy=facile; pen=penna; ready=pronto
-need=ti serve, avere bisogno; cup=tazza; flour=farina; spoon=cucchiaio; sugar=zucchero; salt=sale; mix=mescolare; bowl=ciotola; baking=cottura al forno; powder=polvere; teaspoons=cucchiaini
-add=aggiungi; egg=uovo; milk=latte; spoons=cucchiai; melted=fuso; butter=burro; together=insieme; lumps=grumi; fine=bene
+need=ti serve, avere bisogno; cup=tazza; flour=farina; tablespoon=cucchiaio; sugar=zucchero; salt=sale; mix=mescolare; bowl=ciotola; baking=cottura al forno; powder=polvere; teaspoons=cucchiaini
+add=aggiungi; egg=uovo; milk=latte; tablespoons=cucchiai; melted=fuso; butter=burro; together=insieme; lumps=grumi; fine=bene
 heat=scaldare; pan=padella; oil=olio; pour=versa; amount=quantità; batter=pastella; see=vedi; bubbles=bolle; top=sopra, superficie; turn=girare; pancake=pancake (frittella dolce)
 take=metterci (tempo); side=lato; sounds=sembra; welcome=benvenuto (you're welcome: prego); send=mandare; photo=foto
 `,
