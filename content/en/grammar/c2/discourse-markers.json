@@ -1,0 +1,199 @@
+{
+  "id": "en.c2.discourse-markers",
+  "level": "C2",
+  "title": "Connettivi raffinati: that said, hence, whereby",
+  "rule": "A livello C2 i connettivi danno al discorso sfumature precise. Per limitare o correggere ciò che si è appena detto: *That said* o *Having said that* («detto questo»), *Admittedly* («bisogna ammettere che»), *Mind you* (colloquiale, «però, bada»). Per aggiungere un argomento parallelo: *By the same token* («per lo stesso motivo»), *Equally*, *not to mention* («per non parlare di»).\n\nPer le conseguenze, nello stile formale: *hence* («da cui, perciò»), spesso seguito solo da un nome (*hence the delay*); *thus*; *thereby* + *-ing* («in tal modo»): *The company cut costs, thereby increasing its profits*. Per limitare la validità di un'affermazione: *insofar as* («nella misura in cui»), *to the extent that*, *as far as... is concerned*.\n\nPer i contrasti e le eccezioni: *whereas* («mentre invece») confronta due fatti; *on the contrary* serve solo a contraddire («al contrario, niente affatto»), mentre per confrontare si usa *on the other hand*. *Notwithstanding* significa «nonostante» e può seguire il nome: *these difficulties notwithstanding*. *Whereby* («per cui, in base al quale») descrive un meccanismo: *a system whereby users pay monthly*.",
+  "table": {
+    "headers": [
+      "Connettivo",
+      "Significato"
+    ],
+    "rows": [
+      [
+        "That said / Having said that",
+        "Detto questo"
+      ],
+      [
+        "By the same token",
+        "Per lo stesso motivo"
+      ],
+      [
+        "Hence",
+        "Da cui, perciò"
+      ],
+      [
+        "Thereby + -ing",
+        "In tal modo"
+      ],
+      [
+        "Insofar as",
+        "Nella misura in cui"
+      ],
+      [
+        "Whereby",
+        "Per cui, in base al quale"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "The hotel was expensive. That said, the service was excellent.",
+      "it": "L'albergo era caro. Detto questo, il servizio era eccellente."
+    },
+    {
+      "en": "The road was closed, hence the delay.",
+      "it": "La strada era chiusa, da cui il ritardo."
+    },
+    {
+      "en": "They introduced a scheme whereby employees can work from home.",
+      "it": "Hanno introdotto un sistema in base al quale i dipendenti possono lavorare da casa."
+    },
+    {
+      "en": "The new law is fair insofar as it treats everyone equally.",
+      "it": "La nuova legge è giusta nella misura in cui tratta tutti allo stesso modo."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Cats are independent; on the contrary, dogs need company.",
+      "right": "Cats are independent; on the other hand, dogs need company.",
+      "why": "On the contrary serve a contraddire, non a confrontare."
+    },
+    {
+      "wrong": "She trained every day, thereby she improved quickly.",
+      "right": "She trained every day, thereby improving quickly.",
+      "why": "Thereby è seguito da un verbo in -ing, non da una frase completa."
+    },
+    {
+      "wrong": "Notwithstanding of the risks, they went ahead.",
+      "right": "Notwithstanding the risks, they went ahead.",
+      "why": "Notwithstanding non vuole of."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c2.discourse-markers.ex01",
+      "type": "fill",
+      "prompt": "The flight was canceled, ___ the long line at the desk.",
+      "answers": [
+        "hence"
+      ]
+    },
+    {
+      "id": "en.c2.discourse-markers.ex02",
+      "type": "fill",
+      "prompt": "The company merged with its rival, ___ becoming the largest in Europe.",
+      "answers": [
+        "thereby",
+        "thus"
+      ]
+    },
+    {
+      "id": "en.c2.discourse-markers.ex03",
+      "type": "fill",
+      "prompt": "Prices are high. That ___, the quality is excellent.",
+      "answers": [
+        "said"
+      ]
+    },
+    {
+      "id": "en.c2.discourse-markers.ex04",
+      "type": "choice",
+      "prompt": "We introduced a system ___ customers can return items free of charge.",
+      "options": [
+        "whereby",
+        "whereas",
+        "hence"
+      ],
+      "answer": "whereby"
+    },
+    {
+      "id": "en.c2.discourse-markers.ex05",
+      "type": "choice",
+      "prompt": "Anna loves the city, ___ her husband prefers the countryside.",
+      "options": [
+        "whereas",
+        "whereby",
+        "hence"
+      ],
+      "answer": "whereas"
+    },
+    {
+      "id": "en.c2.discourse-markers.ex06",
+      "type": "choice",
+      "prompt": "The report is useful ___ it identifies the main risks.",
+      "options": [
+        "insofar as",
+        "notwithstanding",
+        "by the same token"
+      ],
+      "answer": "insofar as"
+    },
+    {
+      "id": "en.c2.discourse-markers.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con «hence»: There was a strike, and that is why the trains are late.",
+      "answers": [
+        "There was a strike, hence the late trains.",
+        "There was a strike, hence the delays.",
+        "There was a strike, hence the train delays."
+      ]
+    },
+    {
+      "id": "en.c2.discourse-markers.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «thereby»: She paid in cash, and in this way she avoided the fees.",
+      "answers": [
+        "She paid in cash, thereby avoiding the fees."
+      ]
+    },
+    {
+      "id": "en.c2.discourse-markers.ex09",
+      "type": "fix",
+      "prompt": "Notwithstanding of the bad weather, the event was a success.",
+      "answers": [
+        "Notwithstanding the bad weather, the event was a success.",
+        "The bad weather notwithstanding, the event was a success."
+      ]
+    },
+    {
+      "id": "en.c2.discourse-markers.ex10",
+      "type": "fix",
+      "prompt": "He is shy; on the contrary, his sister is very outgoing.",
+      "answers": [
+        "He is shy; on the other hand, his sister is very outgoing.",
+        "He's shy; on the other hand, his sister is very outgoing.",
+        "He is shy, whereas his sister is very outgoing.",
+        "He's shy, whereas his sister is very outgoing."
+      ]
+    },
+    {
+      "id": "en.c2.discourse-markers.ex11",
+      "type": "translate",
+      "prompt": "Detto questo, il piano ha dei vantaggi.",
+      "answers": [
+        "That said, the plan has some advantages.",
+        "That said, the plan has advantages.",
+        "Having said that, the plan has some advantages.",
+        "Having said that, the plan has advantages.",
+        "That being said, the plan has some advantages.",
+        "That being said, the plan has advantages.",
+        "That said, the plan has some benefits.",
+        "Having said that, the plan has some benefits."
+      ]
+    },
+    {
+      "id": "en.c2.discourse-markers.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Scrivi una recensione: il ristorante era rumoroso, ma vuoi riconoscere che il cibo era ottimo.",
+      "options": [
+        "The restaurant was noisy. That said, the food was superb.",
+        "The restaurant was noisy. On the contrary, the food was superb.",
+        "The restaurant was noisy. Hence the food was superb.",
+        "The restaurant was noisy. Whereby the food was superb."
+      ],
+      "answer": "The restaurant was noisy. That said, the food was superb."
+    }
+  ]
+}

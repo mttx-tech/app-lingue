@@ -1,0 +1,910 @@
+{
+  "id": "en.reading.home-selling-the-family-house",
+  "level": "C2",
+  "topic": "home",
+  "title": "Selling the Family House",
+  "titleIt": "Vendere la casa di famiglia",
+  "speakers": {
+    "A": "Claire",
+    "B": "Ben"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "I've been dreading this conversation, but we can't put it off any longer. The agent says the market won't stay this strong forever.",
+      "it": "Temevo questa conversazione, ma non possiamo rimandarla oltre. L'agente dice che il mercato non resterà così favorevole per sempre.",
+      "speaker": "A"
+    },
+    {
+      "en": "I know. It's just that every time I picture strangers in Mom's kitchen, something in me digs its heels in.",
+      "it": "Lo so. È che ogni volta che immagino degli estranei nella cucina della mamma, qualcosa in me si impunta.",
+      "speaker": "B"
+    },
+    {
+      "en": "Believe me, I feel it too. But keeping it empty for sentimental reasons is costing us a small fortune in taxes and maintenance.",
+      "it": "Credimi, lo sento anch'io. Ma tenerla vuota per motivi sentimentali ci costa una piccola fortuna in tasse e manutenzione.",
+      "speaker": "A"
+    },
+    {
+      "en": "What if one of us moved in? It seems a shame to let it go when it's been in the family for three generations.",
+      "it": "E se ci trasferissimo uno di noi? Mi sembra un peccato lasciarla andare quando è in famiglia da tre generazioni.",
+      "speaker": "B"
+    },
+    {
+      "en": "Be realistic, Ben. My job's two hundred miles away, and you've said yourself you'd go stir-crazy in a village that size.",
+      "it": "Sii realista, Ben. Il mio lavoro è a duecento miglia, e l'hai detto tu stesso che impazziresti in un paese così piccolo.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Fair enough. I suppose what I'm really afraid of is that selling it will feel like burying her all over again.",
+      "it": "Giusto. Credo che quello di cui ho davvero paura è che venderla sarà come seppellirla di nuovo.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's understandable. But the house isn't her, and it isn't our childhood either. Those we get to keep, whoever ends up living there.",
+      "it": "È comprensibile. Ma la casa non è lei, e non è nemmeno la nostra infanzia. Quelle ce le teniamo, chiunque finisca per abitarci.",
+      "speaker": "A"
+    },
+    {
+      "en": "You're right, of course. You always were the sensible one.",
+      "it": "Hai ragione, naturalmente. Sei sempre stata tu quella assennata.",
+      "speaker": "B"
+    },
+    {
+      "en": "Someone had to be. Look, how about this: before we list it, we spend a weekend there together, sort through her things properly, and decide what each of us wants to keep.",
+      "it": "Qualcuno doveva esserlo. Senti, che ne dici di questo: prima di metterla in vendita, passiamo un fine settimana lì insieme, sistemiamo per bene le sue cose e decidiamo che cosa vuole tenere ciascuno di noi.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "I'd like that. And I'd like the old oak table, if you don't object. We did all our homework at it.",
+      "it": "Mi piacerebbe. E vorrei il vecchio tavolo di quercia, se non hai obiezioni. Ci abbiamo fatto tutti i compiti.",
+      "speaker": "B"
+    },
+    {
+      "en": "It's yours. I'll take the piano, though heaven knows where I'll fit it.",
+      "it": "È tuo. Io prendo il pianoforte, anche se sa il cielo dove lo metterò.",
+      "speaker": "A"
+    },
+    {
+      "en": "Then it's settled. A weekend to say goodbye properly, and then we let it go.",
+      "it": "Allora è deciso. Un fine settimana per salutarla come si deve, e poi la lasciamo andare.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I've been dreading this conversation",
+      "it": "temevo questa conversazione"
+    },
+    {
+      "en": "put it off",
+      "it": "rimandarla"
+    },
+    {
+      "en": "any longer",
+      "it": "oltre"
+    },
+    {
+      "en": "won't stay this strong forever",
+      "it": "non resterà così favorevole per sempre"
+    },
+    {
+      "en": "it's just that",
+      "it": "è che"
+    },
+    {
+      "en": "every time I picture",
+      "it": "ogni volta che immagino"
+    },
+    {
+      "en": "Mom's kitchen",
+      "it": "la cucina della mamma"
+    },
+    {
+      "en": "digs its heels in",
+      "it": "si impunta"
+    },
+    {
+      "en": "believe me",
+      "it": "credimi"
+    },
+    {
+      "en": "I feel it too",
+      "it": "lo sento anch'io"
+    },
+    {
+      "en": "for sentimental reasons",
+      "it": "per motivi sentimentali"
+    },
+    {
+      "en": "is costing us",
+      "it": "ci costa"
+    },
+    {
+      "en": "a small fortune",
+      "it": "una piccola fortuna"
+    },
+    {
+      "en": "what if one of us moved in",
+      "it": "e se ci trasferissimo uno di noi"
+    },
+    {
+      "en": "it seems a shame",
+      "it": "mi sembra un peccato"
+    },
+    {
+      "en": "let it go",
+      "it": "lasciarla andare"
+    },
+    {
+      "en": "for three generations",
+      "it": "da tre generazioni"
+    },
+    {
+      "en": "be realistic",
+      "it": "sii realista"
+    },
+    {
+      "en": "two hundred miles away",
+      "it": "a duecento miglia"
+    },
+    {
+      "en": "you've said yourself",
+      "it": "l'hai detto tu stesso"
+    },
+    {
+      "en": "go stir-crazy",
+      "it": "impazzire (per la noia o la reclusione)"
+    },
+    {
+      "en": "a village that size",
+      "it": "un paese così piccolo"
+    },
+    {
+      "en": "fair enough",
+      "it": "giusto"
+    },
+    {
+      "en": "what I'm really afraid of",
+      "it": "quello di cui ho davvero paura"
+    },
+    {
+      "en": "will feel like",
+      "it": "sarà come"
+    },
+    {
+      "en": "burying her all over again",
+      "it": "seppellirla di nuovo"
+    },
+    {
+      "en": "that's understandable",
+      "it": "è comprensibile"
+    },
+    {
+      "en": "isn't our childhood either",
+      "it": "non è nemmeno la nostra infanzia"
+    },
+    {
+      "en": "we get to keep",
+      "it": "ce le teniamo"
+    },
+    {
+      "en": "whoever ends up living there",
+      "it": "chiunque finisca per abitarci"
+    },
+    {
+      "en": "you're right",
+      "it": "hai ragione"
+    },
+    {
+      "en": "of course",
+      "it": "naturalmente"
+    },
+    {
+      "en": "the sensible one",
+      "it": "quella assennata"
+    },
+    {
+      "en": "someone had to be",
+      "it": "qualcuno doveva esserlo"
+    },
+    {
+      "en": "how about this",
+      "it": "che ne dici di questo"
+    },
+    {
+      "en": "before we list it",
+      "it": "prima di metterla in vendita"
+    },
+    {
+      "en": "sort through her things",
+      "it": "sistemiamo le sue cose"
+    },
+    {
+      "en": "each of us",
+      "it": "ciascuno di noi"
+    },
+    {
+      "en": "I'd like that",
+      "it": "mi piacerebbe"
+    },
+    {
+      "en": "oak table",
+      "it": "tavolo di quercia"
+    },
+    {
+      "en": "if you don't object",
+      "it": "se non hai obiezioni"
+    },
+    {
+      "en": "did all our homework at it",
+      "it": "ci abbiamo fatto tutti i compiti"
+    },
+    {
+      "en": "it's yours",
+      "it": "è tuo"
+    },
+    {
+      "en": "heaven knows",
+      "it": "sa il cielo"
+    },
+    {
+      "en": "where I'll fit it",
+      "it": "dove lo metterò"
+    },
+    {
+      "en": "it's settled",
+      "it": "è deciso"
+    },
+    {
+      "en": "say goodbye properly",
+      "it": "salutarla come si deve"
+    },
+    {
+      "en": "Claire",
+      "it": "Claire (nome)"
+    },
+    {
+      "en": "longer",
+      "it": "più (any longer: oltre)"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: naturalmente)"
+    },
+    {
+      "en": "Ben",
+      "it": "Ben (nome)"
+    },
+    {
+      "en": "selling",
+      "it": "vendere"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "dreading",
+      "it": "temere"
+    },
+    {
+      "en": "conversation",
+      "it": "conversazione"
+    },
+    {
+      "en": "agent",
+      "it": "agente immobiliare"
+    },
+    {
+      "en": "market",
+      "it": "mercato"
+    },
+    {
+      "en": "stay",
+      "it": "restare"
+    },
+    {
+      "en": "strong",
+      "it": "forte, favorevole"
+    },
+    {
+      "en": "forever",
+      "it": "per sempre"
+    },
+    {
+      "en": "picture",
+      "it": "immagino"
+    },
+    {
+      "en": "strangers",
+      "it": "estranei"
+    },
+    {
+      "en": "Mom's",
+      "it": "della mamma"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "digs",
+      "it": "pianta"
+    },
+    {
+      "en": "heels",
+      "it": "talloni"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "keeping",
+      "it": "tenere"
+    },
+    {
+      "en": "empty",
+      "it": "vuota"
+    },
+    {
+      "en": "sentimental",
+      "it": "sentimentali"
+    },
+    {
+      "en": "reasons",
+      "it": "motivi"
+    },
+    {
+      "en": "costing",
+      "it": "costando"
+    },
+    {
+      "en": "fortune",
+      "it": "fortuna"
+    },
+    {
+      "en": "taxes",
+      "it": "tasse"
+    },
+    {
+      "en": "maintenance",
+      "it": "manutenzione"
+    },
+    {
+      "en": "moved",
+      "it": "trasferito"
+    },
+    {
+      "en": "seems",
+      "it": "sembra"
+    },
+    {
+      "en": "shame",
+      "it": "peccato"
+    },
+    {
+      "en": "generations",
+      "it": "generazioni"
+    },
+    {
+      "en": "realistic",
+      "it": "realista"
+    },
+    {
+      "en": "job's",
+      "it": "il lavoro è"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "miles",
+      "it": "miglia"
+    },
+    {
+      "en": "yourself",
+      "it": "tu stesso"
+    },
+    {
+      "en": "stir-crazy",
+      "it": "impazzito per la reclusione"
+    },
+    {
+      "en": "village",
+      "it": "paese"
+    },
+    {
+      "en": "size",
+      "it": "dimensione"
+    },
+    {
+      "en": "fair",
+      "it": "giusto"
+    },
+    {
+      "en": "suppose",
+      "it": "suppongo"
+    },
+    {
+      "en": "afraid",
+      "it": "impaurito (be afraid of: avere paura di)"
+    },
+    {
+      "en": "burying",
+      "it": "seppellire"
+    },
+    {
+      "en": "understandable",
+      "it": "comprensibile"
+    },
+    {
+      "en": "childhood",
+      "it": "infanzia"
+    },
+    {
+      "en": "whoever",
+      "it": "chiunque"
+    },
+    {
+      "en": "ends",
+      "it": "finisce"
+    },
+    {
+      "en": "living",
+      "it": "abitare"
+    },
+    {
+      "en": "sensible",
+      "it": "assennato"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "list",
+      "it": "mettere in vendita"
+    },
+    {
+      "en": "spend",
+      "it": "passiamo"
+    },
+    {
+      "en": "weekend",
+      "it": "fine settimana"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    },
+    {
+      "en": "sort",
+      "it": "sistemare"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "properly",
+      "it": "come si deve"
+    },
+    {
+      "en": "decide",
+      "it": "decidiamo"
+    },
+    {
+      "en": "keep",
+      "it": "tenere"
+    },
+    {
+      "en": "oak",
+      "it": "quercia"
+    },
+    {
+      "en": "table",
+      "it": "tavolo"
+    },
+    {
+      "en": "object",
+      "it": "avere obiezioni"
+    },
+    {
+      "en": "homework",
+      "it": "compiti"
+    },
+    {
+      "en": "piano",
+      "it": "pianoforte"
+    },
+    {
+      "en": "heaven",
+      "it": "cielo"
+    },
+    {
+      "en": "fit",
+      "it": "far stare"
+    },
+    {
+      "en": "settled",
+      "it": "deciso"
+    },
+    {
+      "en": "goodbye",
+      "it": "addio, arrivederci"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "yours",
+      "it": "il tuo"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "won't",
+      "it": "non (al futuro)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "you'd",
+      "it": "tu + condizionale"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "either",
+      "it": "nemmeno, o"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "said",
+      "it": "disse, ha detto"
+    },
+    {
+      "en": "knows",
+      "it": "sa, conosce"
+    },
+    {
+      "en": "wants",
+      "it": "vuole"
+    },
+    {
+      "en": "look",
+      "it": "guardare, sembrare"
+    },
+    {
+      "en": "put",
+      "it": "mettere, messo"
+    },
+    {
+      "en": "feel",
+      "it": "sentire, sentirsi"
+    }
+  ]
+}

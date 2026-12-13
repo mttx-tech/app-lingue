@@ -1164,6 +1164,342 @@
           }
         ]
       ]
+    },
+    {
+      "id": "en.mp.aw-oh",
+      "level": "C1",
+      "title": "caught o coat: /ɔ/ e /oʊ/",
+      "sounds": [
+        "/ɔ/",
+        "/oʊ/"
+      ],
+      "tip": "/oʊ/ (coat) è un dittongo: la bocca parte da una o e si chiude verso una u, arrotondando le labbra. /ɔ/ (caught) è una vocale sola, aperta, senza movimento. In molte zone degli Stati Uniti /ɔ/ si avvicina ad /ɑ/, ma la differenza con /oʊ/ resta sempre netta.",
+      "pairs": [
+        [
+          {
+            "en": "caught",
+            "ipa": "/kɔt/",
+            "it": "preso"
+          },
+          {
+            "en": "coat",
+            "ipa": "/koʊt/",
+            "it": "cappotto"
+          }
+        ],
+        [
+          {
+            "en": "bought",
+            "ipa": "/bɔt/",
+            "it": "comprato"
+          },
+          {
+            "en": "boat",
+            "ipa": "/boʊt/",
+            "it": "barca"
+          }
+        ],
+        [
+          {
+            "en": "law",
+            "ipa": "/lɔ/",
+            "it": "legge"
+          },
+          {
+            "en": "low",
+            "ipa": "/loʊ/",
+            "it": "basso"
+          }
+        ],
+        [
+          {
+            "en": "called",
+            "ipa": "/kɔld/",
+            "it": "chiamato"
+          },
+          {
+            "en": "cold",
+            "ipa": "/koʊld/",
+            "it": "freddo"
+          }
+        ],
+        [
+          {
+            "en": "saw",
+            "ipa": "/sɔ/",
+            "it": "ha visto"
+          },
+          {
+            "en": "so",
+            "ipa": "/soʊ/",
+            "it": "così"
+          }
+        ],
+        [
+          {
+            "en": "walk",
+            "ipa": "/wɔk/",
+            "it": "camminare"
+          },
+          {
+            "en": "woke",
+            "ipa": "/woʊk/",
+            "it": "si è svegliato"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.j-y",
+      "level": "C1",
+      "title": "jet o yet: /dʒ/ e /j/",
+      "sounds": [
+        "/dʒ/",
+        "/j/"
+      ],
+      "tip": "/dʒ/ (jet) è come la g di «gelato». /j/ (yet) è come la i di «ieri»: la lingua si avvicina al palato senza toccarlo. Chi legge la y come una g dolce trasforma yes in «jes» e year in «jeer».",
+      "pairs": [
+        [
+          {
+            "en": "jet",
+            "ipa": "/dʒɛt/",
+            "it": "getto; aereo a reazione"
+          },
+          {
+            "en": "yet",
+            "ipa": "/jɛt/",
+            "it": "ancora; eppure"
+          }
+        ],
+        [
+          {
+            "en": "jam",
+            "ipa": "/dʒæm/",
+            "it": "marmellata; ingorgo"
+          },
+          {
+            "en": "yam",
+            "ipa": "/jæm/",
+            "it": "patata dolce"
+          }
+        ],
+        [
+          {
+            "en": "joke",
+            "ipa": "/dʒoʊk/",
+            "it": "barzelletta"
+          },
+          {
+            "en": "yolk",
+            "ipa": "/joʊk/",
+            "it": "tuorlo"
+          }
+        ],
+        [
+          {
+            "en": "jeer",
+            "ipa": "/dʒɪr/",
+            "it": "deridere"
+          },
+          {
+            "en": "year",
+            "ipa": "/jɪr/",
+            "it": "anno"
+          }
+        ],
+        [
+          {
+            "en": "juice",
+            "ipa": "/dʒus/",
+            "it": "succo"
+          },
+          {
+            "en": "use",
+            "ipa": "/jus/",
+            "it": "uso"
+          }
+        ],
+        [
+          {
+            "en": "jello",
+            "ipa": "/ˈdʒɛloʊ/",
+            "it": "gelatina"
+          },
+          {
+            "en": "yellow",
+            "ipa": "/ˈjɛloʊ/",
+            "it": "giallo"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.th-s",
+      "level": "C2",
+      "title": "think o sink: /θ/ e /s/",
+      "sounds": [
+        "/θ/",
+        "/s/"
+      ],
+      "tip": "Molti italiani sostituiscono /θ/ con /s/ o con /t/. Per /θ/ la punta della lingua sta tra i denti e l'aria passa sopra la lingua; per /s/ la lingua resta dietro i denti e l'aria esce con un sibilo. Il significato cambia: think (pensare) diventa sink (lavandino).",
+      "pairs": [
+        [
+          {
+            "en": "think",
+            "ipa": "/θɪŋk/",
+            "it": "pensare"
+          },
+          {
+            "en": "sink",
+            "ipa": "/sɪŋk/",
+            "it": "lavandino; affondare"
+          }
+        ],
+        [
+          {
+            "en": "thick",
+            "ipa": "/θɪk/",
+            "it": "spesso, denso"
+          },
+          {
+            "en": "sick",
+            "ipa": "/sɪk/",
+            "it": "malato"
+          }
+        ],
+        [
+          {
+            "en": "thumb",
+            "ipa": "/θʌm/",
+            "it": "pollice"
+          },
+          {
+            "en": "some",
+            "ipa": "/sʌm/",
+            "it": "alcuni, un po' di"
+          }
+        ],
+        [
+          {
+            "en": "mouth",
+            "ipa": "/maʊθ/",
+            "it": "bocca"
+          },
+          {
+            "en": "mouse",
+            "ipa": "/maʊs/",
+            "it": "topo"
+          }
+        ],
+        [
+          {
+            "en": "path",
+            "ipa": "/pæθ/",
+            "it": "sentiero"
+          },
+          {
+            "en": "pass",
+            "ipa": "/pæs/",
+            "it": "passare"
+          }
+        ],
+        [
+          {
+            "en": "faith",
+            "ipa": "/feɪθ/",
+            "it": "fede"
+          },
+          {
+            "en": "face",
+            "ipa": "/feɪs/",
+            "it": "viso"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "en.mp.dh-z",
+      "level": "C2",
+      "title": "breathe o breeze: /ð/ e /z/",
+      "sounds": [
+        "/ð/",
+        "/z/"
+      ],
+      "tip": "/ð/ è la versione sonora di /θ/: lingua tra i denti, con le corde vocali che vibrano. /z/ è la s sonora di «rosa», con la lingua dietro i denti. Prova ad allungare il suono: con /ð/ senti un ronzio morbido sulla punta della lingua, con /z/ un sibilo.",
+      "pairs": [
+        [
+          {
+            "en": "breathe",
+            "ipa": "/brið/",
+            "it": "respirare"
+          },
+          {
+            "en": "breeze",
+            "ipa": "/briz/",
+            "it": "brezza"
+          }
+        ],
+        [
+          {
+            "en": "clothing",
+            "ipa": "/ˈkloʊðɪŋ/",
+            "it": "abbigliamento"
+          },
+          {
+            "en": "closing",
+            "ipa": "/ˈkloʊzɪŋ/",
+            "it": "chiusura"
+          }
+        ],
+        [
+          {
+            "en": "bathe",
+            "ipa": "/beɪð/",
+            "it": "fare il bagno"
+          },
+          {
+            "en": "bays",
+            "ipa": "/beɪz/",
+            "it": "baie"
+          }
+        ],
+        [
+          {
+            "en": "then",
+            "ipa": "/ðɛn/",
+            "it": "poi, allora"
+          },
+          {
+            "en": "Zen",
+            "ipa": "/zɛn/",
+            "it": "zen"
+          }
+        ],
+        [
+          {
+            "en": "seethe",
+            "ipa": "/sið/",
+            "it": "ribollire"
+          },
+          {
+            "en": "seas",
+            "ipa": "/siz/",
+            "it": "mari"
+          }
+        ],
+        [
+          {
+            "en": "teethe",
+            "ipa": "/tið/",
+            "it": "mettere i denti"
+          },
+          {
+            "en": "tease",
+            "ipa": "/tiz/",
+            "it": "prendere in giro"
+          }
+        ]
+      ]
     }
   ]
 }

@@ -1,0 +1,829 @@
+{
+  "id": "en.reading.home-tiny-houses",
+  "level": "C1",
+  "topic": "home",
+  "title": "Living Small",
+  "titleIt": "Vivere in piccolo",
+  "sentences": [
+    {
+      "en": "Over the past two decades, a growing number of Americans have chosen to trade spacious homes for houses no bigger than a large garage.",
+      "it": "Negli ultimi vent'anni un numero crescente di americani ha scelto di scambiare case spaziose con abitazioni non più grandi di un garage ampio."
+    },
+    {
+      "en": "The so-called tiny house movement began partly as a reaction to the 2008 financial crisis, when millions of families discovered that the homes they had stretched themselves to buy were worth less than their mortgages.",
+      "it": "Il cosiddetto movimento delle tiny house è nato in parte come reazione alla crisi finanziaria del 2008, quando milioni di famiglie scoprirono che le case per cui si erano indebitate fino al limite valevano meno dei loro mutui."
+    },
+    {
+      "en": "For its supporters, living small is as much a philosophy as a housing choice.",
+      "it": "Per i suoi sostenitori, vivere in piccolo è tanto una filosofia quanto una scelta abitativa.",
+      "p": true
+    },
+    {
+      "en": "With no room for clutter, they argue, you are forced to decide what you genuinely value, and the money saved on rent or mortgage payments can be spent on experiences rather than possessions.",
+      "it": "Senza spazio per le cose inutili, sostengono, si è costretti a decidere a che cosa si tiene davvero, e i soldi risparmiati su affitto o rate del mutuo si possono spendere in esperienze anziché in oggetti."
+    },
+    {
+      "en": "Many tiny houses are built on wheels, which allows their owners to move whenever they please and, in some cases, to sidestep local building regulations.",
+      "it": "Molte tiny house sono costruite su ruote, il che permette ai proprietari di spostarsi quando vogliono e, in alcuni casi, di aggirare i regolamenti edilizi locali."
+    },
+    {
+      "en": "The reality, though, is not always as idyllic as the photographs on social media suggest.",
+      "it": "La realtà, però, non è sempre idilliaca come suggeriscono le foto sui social.",
+      "p": true
+    },
+    {
+      "en": "Finding a legal place to park a house on wheels can be surprisingly difficult, since many towns prohibit people from living permanently in such structures.",
+      "it": "Trovare un posto legale dove parcheggiare una casa su ruote può essere sorprendentemente difficile, dato che molti comuni vietano di viverci in modo permanente."
+    },
+    {
+      "en": "Couples who were enchanted by the idea often discover that sharing twenty square meters puts considerable strain on a relationship, especially in winter.",
+      "it": "Le coppie entusiaste dell'idea scoprono spesso che condividere venti metri quadrati mette a dura prova la relazione, soprattutto d'inverno."
+    },
+    {
+      "en": "For some, the experiment proves liberating; for others, it is a valuable lesson in how much space they actually need.",
+      "it": "Per alcuni l'esperimento si rivela liberatorio; per altri è una lezione preziosa su quanto spazio servisse loro davvero."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "living small",
+      "it": "vivere in piccolo"
+    },
+    {
+      "en": "over the past two decades",
+      "it": "negli ultimi vent'anni"
+    },
+    {
+      "en": "a growing number of",
+      "it": "un numero crescente di"
+    },
+    {
+      "en": "have chosen to",
+      "it": "hanno scelto di"
+    },
+    {
+      "en": "trade spacious homes for",
+      "it": "scambiare case spaziose con"
+    },
+    {
+      "en": "no bigger than",
+      "it": "non più grandi di"
+    },
+    {
+      "en": "a large garage",
+      "it": "un garage ampio"
+    },
+    {
+      "en": "the so-called",
+      "it": "il cosiddetto"
+    },
+    {
+      "en": "tiny house movement",
+      "it": "movimento delle tiny house (case minuscole)"
+    },
+    {
+      "en": "began partly as",
+      "it": "è nato in parte come"
+    },
+    {
+      "en": "a reaction to",
+      "it": "una reazione a"
+    },
+    {
+      "en": "the 2008 financial crisis",
+      "it": "la crisi finanziaria del 2008"
+    },
+    {
+      "en": "millions of families",
+      "it": "milioni di famiglie"
+    },
+    {
+      "en": "they had stretched themselves to buy",
+      "it": "per comprare le quali si erano indebitati fino al limite"
+    },
+    {
+      "en": "were worth less than",
+      "it": "valevano meno di"
+    },
+    {
+      "en": "as much a philosophy as",
+      "it": "tanto una filosofia quanto"
+    },
+    {
+      "en": "a housing choice",
+      "it": "una scelta abitativa"
+    },
+    {
+      "en": "no room for clutter",
+      "it": "nessuno spazio per le cose inutili"
+    },
+    {
+      "en": "you are forced to",
+      "it": "si è costretti a"
+    },
+    {
+      "en": "what you genuinely value",
+      "it": "a che cosa si tiene davvero"
+    },
+    {
+      "en": "the money saved",
+      "it": "i soldi risparmiati"
+    },
+    {
+      "en": "mortgage payments",
+      "it": "rate del mutuo"
+    },
+    {
+      "en": "can be spent on",
+      "it": "si possono spendere in"
+    },
+    {
+      "en": "rather than",
+      "it": "anziché"
+    },
+    {
+      "en": "tiny houses",
+      "it": "tiny house, case minuscole"
+    },
+    {
+      "en": "built on wheels",
+      "it": "costruite su ruote"
+    },
+    {
+      "en": "whenever they please",
+      "it": "quando vogliono"
+    },
+    {
+      "en": "in some cases",
+      "it": "in alcuni casi"
+    },
+    {
+      "en": "to sidestep",
+      "it": "aggirare"
+    },
+    {
+      "en": "local building regulations",
+      "it": "regolamenti edilizi locali"
+    },
+    {
+      "en": "not always as idyllic as",
+      "it": "non sempre idilliaca come"
+    },
+    {
+      "en": "on social media",
+      "it": "sui social"
+    },
+    {
+      "en": "a legal place",
+      "it": "un posto legale"
+    },
+    {
+      "en": "a house on wheels",
+      "it": "una casa su ruote"
+    },
+    {
+      "en": "surprisingly difficult",
+      "it": "sorprendentemente difficile"
+    },
+    {
+      "en": "prohibit people from living",
+      "it": "vietano alle persone di vivere"
+    },
+    {
+      "en": "such structures",
+      "it": "strutture del genere"
+    },
+    {
+      "en": "were enchanted by",
+      "it": "erano entusiaste di"
+    },
+    {
+      "en": "twenty square meters",
+      "it": "venti metri quadrati"
+    },
+    {
+      "en": "puts considerable strain on",
+      "it": "mette a dura prova"
+    },
+    {
+      "en": "in winter",
+      "it": "d'inverno"
+    },
+    {
+      "en": "proves liberating",
+      "it": "si rivela liberatorio"
+    },
+    {
+      "en": "a valuable lesson",
+      "it": "una lezione preziosa"
+    },
+    {
+      "en": "how much space",
+      "it": "quanto spazio"
+    },
+    {
+      "en": "they actually need",
+      "it": "serve loro davvero"
+    },
+    {
+      "en": "living",
+      "it": "vivere"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "whenever",
+      "it": "ogni volta che, quando"
+    },
+    {
+      "en": "past",
+      "it": "ultimi, passati"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "growing",
+      "it": "crescente"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    },
+    {
+      "en": "chosen",
+      "it": "scelto"
+    },
+    {
+      "en": "trade",
+      "it": "scambiare"
+    },
+    {
+      "en": "spacious",
+      "it": "spaziose"
+    },
+    {
+      "en": "homes",
+      "it": "case"
+    },
+    {
+      "en": "houses",
+      "it": "case"
+    },
+    {
+      "en": "bigger",
+      "it": "più grandi"
+    },
+    {
+      "en": "large",
+      "it": "ampio"
+    },
+    {
+      "en": "garage",
+      "it": "garage"
+    },
+    {
+      "en": "so-called",
+      "it": "cosiddetto"
+    },
+    {
+      "en": "tiny",
+      "it": "minuscola"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "movement",
+      "it": "movimento"
+    },
+    {
+      "en": "began",
+      "it": "cominciò"
+    },
+    {
+      "en": "partly",
+      "it": "in parte"
+    },
+    {
+      "en": "reaction",
+      "it": "reazione"
+    },
+    {
+      "en": "2008",
+      "it": "2008"
+    },
+    {
+      "en": "financial",
+      "it": "finanziaria"
+    },
+    {
+      "en": "crisis",
+      "it": "crisi"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "discovered",
+      "it": "scoprirono"
+    },
+    {
+      "en": "stretched",
+      "it": "tirato, indebitato"
+    },
+    {
+      "en": "worth",
+      "it": "di valore (be worth: valere)"
+    },
+    {
+      "en": "mortgages",
+      "it": "mutui"
+    },
+    {
+      "en": "supporters",
+      "it": "sostenitori"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "housing",
+      "it": "abitativa"
+    },
+    {
+      "en": "choice",
+      "it": "scelta"
+    },
+    {
+      "en": "room",
+      "it": "spazio"
+    },
+    {
+      "en": "clutter",
+      "it": "cose inutili, disordine"
+    },
+    {
+      "en": "argue",
+      "it": "sostengono"
+    },
+    {
+      "en": "forced",
+      "it": "costretti"
+    },
+    {
+      "en": "decide",
+      "it": "decidere"
+    },
+    {
+      "en": "genuinely",
+      "it": "davvero"
+    },
+    {
+      "en": "value",
+      "it": "tenere a, valutare"
+    },
+    {
+      "en": "saved",
+      "it": "risparmiati"
+    },
+    {
+      "en": "rent",
+      "it": "affitto"
+    },
+    {
+      "en": "mortgage",
+      "it": "mutuo"
+    },
+    {
+      "en": "payments",
+      "it": "rate, pagamenti"
+    },
+    {
+      "en": "spent",
+      "it": "spesi"
+    },
+    {
+      "en": "experiences",
+      "it": "esperienze"
+    },
+    {
+      "en": "possessions",
+      "it": "oggetti, beni"
+    },
+    {
+      "en": "built",
+      "it": "costruite"
+    },
+    {
+      "en": "wheels",
+      "it": "ruote"
+    },
+    {
+      "en": "allows",
+      "it": "permette"
+    },
+    {
+      "en": "owners",
+      "it": "proprietari"
+    },
+    {
+      "en": "please",
+      "it": "piace (whenever they please: quando vogliono)"
+    },
+    {
+      "en": "cases",
+      "it": "casi"
+    },
+    {
+      "en": "sidestep",
+      "it": "aggirare"
+    },
+    {
+      "en": "local",
+      "it": "locali"
+    },
+    {
+      "en": "building",
+      "it": "edilizi"
+    },
+    {
+      "en": "regulations",
+      "it": "regolamenti"
+    },
+    {
+      "en": "reality",
+      "it": "realtà"
+    },
+    {
+      "en": "idyllic",
+      "it": "idilliaca"
+    },
+    {
+      "en": "photographs",
+      "it": "foto"
+    },
+    {
+      "en": "social",
+      "it": "sociali"
+    },
+    {
+      "en": "media",
+      "it": "media"
+    },
+    {
+      "en": "suggest",
+      "it": "suggeriscono"
+    },
+    {
+      "en": "finding",
+      "it": "trovare"
+    },
+    {
+      "en": "legal",
+      "it": "legale"
+    },
+    {
+      "en": "park",
+      "it": "parcheggiare"
+    },
+    {
+      "en": "surprisingly",
+      "it": "sorprendentemente"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "towns",
+      "it": "comuni, cittadine"
+    },
+    {
+      "en": "prohibit",
+      "it": "vietano"
+    },
+    {
+      "en": "permanently",
+      "it": "in modo permanente"
+    },
+    {
+      "en": "structures",
+      "it": "strutture"
+    },
+    {
+      "en": "couples",
+      "it": "coppie"
+    },
+    {
+      "en": "enchanted",
+      "it": "incantate"
+    },
+    {
+      "en": "discover",
+      "it": "scoprono"
+    },
+    {
+      "en": "sharing",
+      "it": "condividere"
+    },
+    {
+      "en": "square",
+      "it": "quadrati"
+    },
+    {
+      "en": "meters",
+      "it": "metri"
+    },
+    {
+      "en": "puts",
+      "it": "mette"
+    },
+    {
+      "en": "considerable",
+      "it": "notevole"
+    },
+    {
+      "en": "strain",
+      "it": "tensione"
+    },
+    {
+      "en": "relationship",
+      "it": "relazione"
+    },
+    {
+      "en": "especially",
+      "it": "soprattutto"
+    },
+    {
+      "en": "winter",
+      "it": "inverno"
+    },
+    {
+      "en": "experiment",
+      "it": "esperimento"
+    },
+    {
+      "en": "proves",
+      "it": "si rivela"
+    },
+    {
+      "en": "liberating",
+      "it": "liberatorio"
+    },
+    {
+      "en": "valuable",
+      "it": "preziosa"
+    },
+    {
+      "en": "lesson",
+      "it": "lezione"
+    },
+    {
+      "en": "space",
+      "it": "spazio"
+    },
+    {
+      "en": "actually",
+      "it": "davvero"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "themselves",
+      "it": "se stessi (loro)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "place",
+      "it": "posto, luogo"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "move",
+      "it": "trasferirsi, muovere"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    }
+  ]
+}

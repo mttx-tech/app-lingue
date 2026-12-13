@@ -1,0 +1,809 @@
+{
+  "id": "en.reading.travel-slow-travel",
+  "level": "C1",
+  "topic": "travel",
+  "title": "The Case for Slow Travel",
+  "titleIt": "In difesa del viaggio lento",
+  "sentences": [
+    {
+      "en": "There is a particular kind of exhaustion that comes from trying to see six European capitals in ten days.",
+      "it": "Esiste un tipo particolare di sfinimento che deriva dal cercare di vedere sei capitali europee in dieci giorni."
+    },
+    {
+      "en": "The trains are caught, the landmarks are photographed, and the traveler returns home with a camera full of pictures and surprisingly few memories.",
+      "it": "I treni vengono presi, i monumenti fotografati, e il viaggiatore torna a casa con la macchina fotografica piena di immagini e sorprendentemente pochi ricordi."
+    },
+    {
+      "en": "Slow travel emerged partly in reaction to this way of seeing the world, which treats destinations as items to be ticked off a list.",
+      "it": "Il viaggio lento è nato in parte come reazione a questo modo di vedere il mondo, che tratta le mete come voci da spuntare su una lista."
+    },
+    {
+      "en": "Its principle is simple: stay longer in fewer places.",
+      "it": "Il suo principio è semplice: restare più a lungo in meno posti.",
+      "p": true
+    },
+    {
+      "en": "Rather than spending a single night in a town, the slow traveler might rent an apartment for a month, shop at the local market, and learn enough of the language to exchange a few words with the neighbors.",
+      "it": "Invece di passare una sola notte in una città, chi viaggia lentamente potrebbe affittare un appartamento per un mese, fare la spesa al mercato del posto e imparare abbastanza della lingua da scambiare qualche parola con i vicini."
+    },
+    {
+      "en": "Whenever possible, the journey itself becomes part of the experience, so that trains, ferries and even bicycles are preferred to planes.",
+      "it": "Quando è possibile, il tragitto stesso diventa parte dell'esperienza, per cui si preferiscono treni, traghetti e perfino biciclette all'aereo."
+    },
+    {
+      "en": "The benefits go beyond personal enjoyment.",
+      "it": "I benefici vanno oltre il piacere personale.",
+      "p": true
+    },
+    {
+      "en": "Travelers who stay longer tend to spend their money in small local businesses rather than international chains, and overland journeys produce a fraction of the emissions of short-haul flights.",
+      "it": "I viaggiatori che si fermano più a lungo tendono a spendere i loro soldi nelle piccole attività locali anziché nelle catene internazionali, e i viaggi via terra producono una frazione delle emissioni dei voli a corto raggio."
+    },
+    {
+      "en": "Of course, not everyone has the luxury of several free weeks, and slow travel is sometimes dismissed as a hobby for those who can afford it.",
+      "it": "Naturalmente non tutti possono permettersi il lusso di diverse settimane libere, e il viaggio lento viene talvolta liquidato come un passatempo per chi se lo può permettere."
+    },
+    {
+      "en": "Its spirit, however, can be applied to even the shortest trip: see less, notice more, and resist the urge to be everywhere at once.",
+      "it": "Il suo spirito, però, si può applicare anche al viaggio più breve: vedere meno, notare di più e resistere alla tentazione di essere dappertutto nello stesso momento."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "slow travel",
+      "it": "viaggio lento"
+    },
+    {
+      "en": "a particular kind of exhaustion",
+      "it": "un tipo particolare di sfinimento"
+    },
+    {
+      "en": "comes from",
+      "it": "deriva da"
+    },
+    {
+      "en": "trying to see",
+      "it": "cercare di vedere"
+    },
+    {
+      "en": "European capitals",
+      "it": "capitali europee"
+    },
+    {
+      "en": "in ten days",
+      "it": "in dieci giorni"
+    },
+    {
+      "en": "the trains are caught",
+      "it": "i treni vengono presi"
+    },
+    {
+      "en": "returns home",
+      "it": "torna a casa"
+    },
+    {
+      "en": "a camera full of pictures",
+      "it": "la macchina fotografica piena di immagini"
+    },
+    {
+      "en": "surprisingly few memories",
+      "it": "sorprendentemente pochi ricordi"
+    },
+    {
+      "en": "emerged partly in reaction to",
+      "it": "è nato in parte come reazione a"
+    },
+    {
+      "en": "this way of seeing the world",
+      "it": "questo modo di vedere il mondo"
+    },
+    {
+      "en": "to be ticked off a list",
+      "it": "da spuntare su una lista"
+    },
+    {
+      "en": "stay longer",
+      "it": "restare più a lungo"
+    },
+    {
+      "en": "fewer places",
+      "it": "meno posti"
+    },
+    {
+      "en": "rather than",
+      "it": "invece di"
+    },
+    {
+      "en": "a single night",
+      "it": "una sola notte"
+    },
+    {
+      "en": "the slow traveler",
+      "it": "chi viaggia lentamente"
+    },
+    {
+      "en": "for a month",
+      "it": "per un mese"
+    },
+    {
+      "en": "shop at the local market",
+      "it": "fare la spesa al mercato del posto"
+    },
+    {
+      "en": "enough of the language",
+      "it": "abbastanza della lingua"
+    },
+    {
+      "en": "exchange a few words",
+      "it": "scambiare qualche parola"
+    },
+    {
+      "en": "whenever possible",
+      "it": "quando è possibile"
+    },
+    {
+      "en": "the journey itself",
+      "it": "il tragitto stesso"
+    },
+    {
+      "en": "part of the experience",
+      "it": "parte dell'esperienza"
+    },
+    {
+      "en": "so that",
+      "it": "per cui"
+    },
+    {
+      "en": "are preferred to",
+      "it": "si preferiscono a"
+    },
+    {
+      "en": "go beyond",
+      "it": "vanno oltre"
+    },
+    {
+      "en": "personal enjoyment",
+      "it": "piacere personale"
+    },
+    {
+      "en": "small local businesses",
+      "it": "piccole attività locali"
+    },
+    {
+      "en": "international chains",
+      "it": "catene internazionali"
+    },
+    {
+      "en": "overland journeys",
+      "it": "viaggi via terra"
+    },
+    {
+      "en": "a fraction of",
+      "it": "una frazione di"
+    },
+    {
+      "en": "short-haul flights",
+      "it": "voli a corto raggio"
+    },
+    {
+      "en": "of course",
+      "it": "naturalmente"
+    },
+    {
+      "en": "the luxury of",
+      "it": "il lusso di"
+    },
+    {
+      "en": "several free weeks",
+      "it": "diverse settimane libere"
+    },
+    {
+      "en": "is sometimes dismissed as",
+      "it": "viene talvolta liquidato come"
+    },
+    {
+      "en": "those who can afford it",
+      "it": "chi se lo può permettere"
+    },
+    {
+      "en": "can be applied to",
+      "it": "si può applicare a"
+    },
+    {
+      "en": "the shortest trip",
+      "it": "il viaggio più breve"
+    },
+    {
+      "en": "notice more",
+      "it": "notare di più"
+    },
+    {
+      "en": "resist the urge",
+      "it": "resistere alla tentazione"
+    },
+    {
+      "en": "everywhere at once",
+      "it": "dappertutto nello stesso momento"
+    },
+    {
+      "en": "becomes",
+      "it": "diventa"
+    },
+    {
+      "en": "slow",
+      "it": "lento"
+    },
+    {
+      "en": "travel",
+      "it": "viaggio, viaggiare"
+    },
+    {
+      "en": "particular",
+      "it": "particolare"
+    },
+    {
+      "en": "kind",
+      "it": "tipo"
+    },
+    {
+      "en": "exhaustion",
+      "it": "sfinimento"
+    },
+    {
+      "en": "trying",
+      "it": "cercando"
+    },
+    {
+      "en": "European",
+      "it": "europee"
+    },
+    {
+      "en": "capitals",
+      "it": "capitali"
+    },
+    {
+      "en": "trains",
+      "it": "treni"
+    },
+    {
+      "en": "caught",
+      "it": "presi"
+    },
+    {
+      "en": "landmarks",
+      "it": "monumenti"
+    },
+    {
+      "en": "photographed",
+      "it": "fotografati"
+    },
+    {
+      "en": "traveler",
+      "it": "viaggiatore"
+    },
+    {
+      "en": "returns",
+      "it": "torna"
+    },
+    {
+      "en": "camera",
+      "it": "macchina fotografica"
+    },
+    {
+      "en": "full",
+      "it": "piena"
+    },
+    {
+      "en": "pictures",
+      "it": "immagini"
+    },
+    {
+      "en": "surprisingly",
+      "it": "sorprendentemente"
+    },
+    {
+      "en": "memories",
+      "it": "ricordi"
+    },
+    {
+      "en": "emerged",
+      "it": "nacque"
+    },
+    {
+      "en": "partly",
+      "it": "in parte"
+    },
+    {
+      "en": "reaction",
+      "it": "reazione"
+    },
+    {
+      "en": "seeing",
+      "it": "vedere"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "treats",
+      "it": "tratta"
+    },
+    {
+      "en": "destinations",
+      "it": "mete"
+    },
+    {
+      "en": "items",
+      "it": "voci"
+    },
+    {
+      "en": "ticked",
+      "it": "spuntate"
+    },
+    {
+      "en": "list",
+      "it": "lista"
+    },
+    {
+      "en": "principle",
+      "it": "principio"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "longer",
+      "it": "più a lungo"
+    },
+    {
+      "en": "fewer",
+      "it": "meno"
+    },
+    {
+      "en": "places",
+      "it": "posti"
+    },
+    {
+      "en": "spending",
+      "it": "passare"
+    },
+    {
+      "en": "single",
+      "it": "sola"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "town",
+      "it": "città, cittadina"
+    },
+    {
+      "en": "rent",
+      "it": "affittare"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "shop",
+      "it": "fare la spesa"
+    },
+    {
+      "en": "local",
+      "it": "locale"
+    },
+    {
+      "en": "market",
+      "it": "mercato"
+    },
+    {
+      "en": "learn",
+      "it": "imparare"
+    },
+    {
+      "en": "language",
+      "it": "lingua"
+    },
+    {
+      "en": "exchange",
+      "it": "scambiare"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "neighbors",
+      "it": "vicini"
+    },
+    {
+      "en": "whenever",
+      "it": "quando"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "journey",
+      "it": "tragitto, viaggio"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "ferries",
+      "it": "traghetti"
+    },
+    {
+      "en": "bicycles",
+      "it": "biciclette"
+    },
+    {
+      "en": "preferred",
+      "it": "preferiti"
+    },
+    {
+      "en": "planes",
+      "it": "aerei"
+    },
+    {
+      "en": "benefits",
+      "it": "benefici"
+    },
+    {
+      "en": "personal",
+      "it": "personale"
+    },
+    {
+      "en": "enjoyment",
+      "it": "piacere"
+    },
+    {
+      "en": "travelers",
+      "it": "viaggiatori"
+    },
+    {
+      "en": "tend",
+      "it": "tendono"
+    },
+    {
+      "en": "spend",
+      "it": "spendere"
+    },
+    {
+      "en": "businesses",
+      "it": "attività"
+    },
+    {
+      "en": "international",
+      "it": "internazionali"
+    },
+    {
+      "en": "chains",
+      "it": "catene"
+    },
+    {
+      "en": "overland",
+      "it": "via terra"
+    },
+    {
+      "en": "journeys",
+      "it": "viaggi"
+    },
+    {
+      "en": "produce",
+      "it": "producono"
+    },
+    {
+      "en": "fraction",
+      "it": "frazione"
+    },
+    {
+      "en": "emissions",
+      "it": "emissioni"
+    },
+    {
+      "en": "short-haul",
+      "it": "a corto raggio"
+    },
+    {
+      "en": "flights",
+      "it": "voli"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: naturalmente)"
+    },
+    {
+      "en": "luxury",
+      "it": "lusso"
+    },
+    {
+      "en": "several",
+      "it": "diverse"
+    },
+    {
+      "en": "free",
+      "it": "libere"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "dismissed",
+      "it": "liquidato"
+    },
+    {
+      "en": "hobby",
+      "it": "passatempo"
+    },
+    {
+      "en": "afford",
+      "it": "permettersi"
+    },
+    {
+      "en": "spirit",
+      "it": "spirito"
+    },
+    {
+      "en": "applied",
+      "it": "applicato"
+    },
+    {
+      "en": "shortest",
+      "it": "più breve"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    },
+    {
+      "en": "notice",
+      "it": "notare"
+    },
+    {
+      "en": "resist",
+      "it": "resistere"
+    },
+    {
+      "en": "urge",
+      "it": "tentazione, impulso"
+    },
+    {
+      "en": "everywhere",
+      "it": "dappertutto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "stay",
+      "it": "restare"
+    },
+    {
+      "en": "beyond",
+      "it": "oltre"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    }
+  ]
+}

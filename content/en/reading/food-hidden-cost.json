@@ -1,0 +1,817 @@
+{
+  "id": "en.reading.food-hidden-cost",
+  "level": "C1",
+  "topic": "food",
+  "title": "The Hidden Cost of Cheap Food",
+  "titleIt": "Il costo nascosto del cibo a buon mercato",
+  "sentences": [
+    {
+      "en": "Never before have so many people been able to buy so much food for so little money.",
+      "it": "Mai prima d'ora così tante persone hanno potuto comprare così tanto cibo con così pochi soldi."
+    },
+    {
+      "en": "In most wealthy countries, households now spend a far smaller share of their income on groceries than their grandparents did, a change that is rightly celebrated as one of the great achievements of modern agriculture.",
+      "it": "Nella maggior parte dei paesi ricchi le famiglie spendono oggi in alimentari una quota del reddito molto più piccola di quella dei loro nonni, un cambiamento giustamente celebrato come una delle grandi conquiste dell'agricoltura moderna."
+    },
+    {
+      "en": "Economists, however, warn that the price on the label rarely reflects what a product really costs.",
+      "it": "Gli economisti, però, avvertono che il prezzo sull'etichetta raramente rispecchia quanto costa davvero un prodotto.",
+      "p": true
+    },
+    {
+      "en": "Intensive farming depletes the soil, pollutes rivers with fertilizer and contributes significantly to greenhouse gas emissions.",
+      "it": "L'agricoltura intensiva impoverisce il suolo, inquina i fiumi con i fertilizzanti e contribuisce in modo significativo alle emissioni di gas serra."
+    },
+    {
+      "en": "Diets built around cheap, highly processed products are linked to obesity and diabetes, whose treatment is paid for not at the checkout but through taxes and health insurance.",
+      "it": "Le diete basate su prodotti economici e ultraprocessati sono legate all'obesità e al diabete, le cui cure non si pagano alla cassa ma attraverso le tasse e l'assicurazione sanitaria."
+    },
+    {
+      "en": "These are what economists call \"externalities\": costs borne by society as a whole rather than by the producer or the consumer.",
+      "it": "Sono quelle che gli economisti chiamano «esternalità»: costi sostenuti dalla società nel suo insieme anziché dal produttore o dal consumatore."
+    },
+    {
+      "en": "Some researchers have attempted to calculate the true cost of food once these factors are taken into account, and their estimates suggest it may be roughly double the amount we actually pay.",
+      "it": "Alcuni ricercatori hanno cercato di calcolare il vero costo del cibo una volta tenuto conto di questi fattori, e le loro stime indicano che potrebbe essere all'incirca il doppio di quanto paghiamo effettivamente.",
+      "p": true
+    },
+    {
+      "en": "The obvious remedy, making food more expensive, is politically unthinkable and would hit the poorest families hardest.",
+      "it": "Il rimedio ovvio, cioè rendere il cibo più caro, è politicamente impensabile e colpirebbe soprattutto le famiglie più povere."
+    },
+    {
+      "en": "The challenge, then, is not simply to raise prices but to redirect subsidies, so that the healthiest and most sustainable choice also becomes the most affordable one.",
+      "it": "La sfida, quindi, non è semplicemente alzare i prezzi, ma riorientare i sussidi, in modo che la scelta più sana e sostenibile diventi anche la più conveniente."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "never before have",
+      "it": "mai prima d'ora hanno"
+    },
+    {
+      "en": "been able to",
+      "it": "potuto"
+    },
+    {
+      "en": "so much food",
+      "it": "così tanto cibo"
+    },
+    {
+      "en": "so little money",
+      "it": "così pochi soldi"
+    },
+    {
+      "en": "in most wealthy countries",
+      "it": "nella maggior parte dei paesi ricchi"
+    },
+    {
+      "en": "a far smaller share of",
+      "it": "una quota molto più piccola di"
+    },
+    {
+      "en": "their income",
+      "it": "il loro reddito"
+    },
+    {
+      "en": "their grandparents did",
+      "it": "facevano i loro nonni"
+    },
+    {
+      "en": "is rightly celebrated as",
+      "it": "è giustamente celebrato come"
+    },
+    {
+      "en": "one of the great achievements",
+      "it": "una delle grandi conquiste"
+    },
+    {
+      "en": "modern agriculture",
+      "it": "agricoltura moderna"
+    },
+    {
+      "en": "the price on the label",
+      "it": "il prezzo sull'etichetta"
+    },
+    {
+      "en": "rarely reflects",
+      "it": "raramente rispecchia"
+    },
+    {
+      "en": "intensive farming",
+      "it": "agricoltura intensiva"
+    },
+    {
+      "en": "depletes the soil",
+      "it": "impoverisce il suolo"
+    },
+    {
+      "en": "contributes significantly to",
+      "it": "contribuisce in modo significativo a"
+    },
+    {
+      "en": "greenhouse gas emissions",
+      "it": "emissioni di gas serra"
+    },
+    {
+      "en": "built around",
+      "it": "basate su"
+    },
+    {
+      "en": "highly processed products",
+      "it": "prodotti ultraprocessati"
+    },
+    {
+      "en": "are linked to",
+      "it": "sono legate a"
+    },
+    {
+      "en": "whose treatment",
+      "it": "le cui cure"
+    },
+    {
+      "en": "is paid for",
+      "it": "si paga"
+    },
+    {
+      "en": "at the checkout",
+      "it": "alla cassa"
+    },
+    {
+      "en": "health insurance",
+      "it": "assicurazione sanitaria"
+    },
+    {
+      "en": "costs borne by",
+      "it": "costi sostenuti da"
+    },
+    {
+      "en": "society as a whole",
+      "it": "la società nel suo insieme"
+    },
+    {
+      "en": "rather than",
+      "it": "anziché"
+    },
+    {
+      "en": "have attempted to",
+      "it": "hanno cercato di"
+    },
+    {
+      "en": "the true cost",
+      "it": "il vero costo"
+    },
+    {
+      "en": "once these factors are taken into account",
+      "it": "una volta tenuto conto di questi fattori"
+    },
+    {
+      "en": "their estimates suggest",
+      "it": "le loro stime indicano"
+    },
+    {
+      "en": "roughly double",
+      "it": "all'incirca il doppio"
+    },
+    {
+      "en": "the amount we actually pay",
+      "it": "quanto paghiamo effettivamente"
+    },
+    {
+      "en": "the obvious remedy",
+      "it": "il rimedio ovvio"
+    },
+    {
+      "en": "politically unthinkable",
+      "it": "politicamente impensabile"
+    },
+    {
+      "en": "would hit the poorest families hardest",
+      "it": "colpirebbe soprattutto le famiglie più povere"
+    },
+    {
+      "en": "not simply",
+      "it": "non semplicemente"
+    },
+    {
+      "en": "to raise prices",
+      "it": "alzare i prezzi"
+    },
+    {
+      "en": "to redirect subsidies",
+      "it": "riorientare i sussidi"
+    },
+    {
+      "en": "so that",
+      "it": "in modo che"
+    },
+    {
+      "en": "the most affordable one",
+      "it": "la più conveniente"
+    },
+    {
+      "en": "cost",
+      "it": "costo"
+    },
+    {
+      "en": "costs",
+      "it": "costi"
+    },
+    {
+      "en": "cheap",
+      "it": "economico, a buon mercato"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "able",
+      "it": "capace (be able to: potere)"
+    },
+    {
+      "en": "wealthy",
+      "it": "ricchi"
+    },
+    {
+      "en": "countries",
+      "it": "paesi"
+    },
+    {
+      "en": "households",
+      "it": "famiglie, nuclei familiari"
+    },
+    {
+      "en": "spend",
+      "it": "spendono"
+    },
+    {
+      "en": "smaller",
+      "it": "più piccola"
+    },
+    {
+      "en": "share",
+      "it": "quota"
+    },
+    {
+      "en": "income",
+      "it": "reddito"
+    },
+    {
+      "en": "groceries",
+      "it": "alimentari, spesa"
+    },
+    {
+      "en": "grandparents",
+      "it": "nonni"
+    },
+    {
+      "en": "change",
+      "it": "cambiamento"
+    },
+    {
+      "en": "rightly",
+      "it": "giustamente"
+    },
+    {
+      "en": "celebrated",
+      "it": "celebrato"
+    },
+    {
+      "en": "great",
+      "it": "grandi"
+    },
+    {
+      "en": "achievements",
+      "it": "conquiste"
+    },
+    {
+      "en": "modern",
+      "it": "moderna"
+    },
+    {
+      "en": "agriculture",
+      "it": "agricoltura"
+    },
+    {
+      "en": "economists",
+      "it": "economisti"
+    },
+    {
+      "en": "warn",
+      "it": "avvertono"
+    },
+    {
+      "en": "price",
+      "it": "prezzo"
+    },
+    {
+      "en": "label",
+      "it": "etichetta"
+    },
+    {
+      "en": "rarely",
+      "it": "raramente"
+    },
+    {
+      "en": "reflects",
+      "it": "rispecchia"
+    },
+    {
+      "en": "product",
+      "it": "prodotto"
+    },
+    {
+      "en": "intensive",
+      "it": "intensiva"
+    },
+    {
+      "en": "farming",
+      "it": "agricoltura"
+    },
+    {
+      "en": "depletes",
+      "it": "impoverisce"
+    },
+    {
+      "en": "soil",
+      "it": "suolo"
+    },
+    {
+      "en": "pollutes",
+      "it": "inquina"
+    },
+    {
+      "en": "rivers",
+      "it": "fiumi"
+    },
+    {
+      "en": "fertilizer",
+      "it": "fertilizzanti"
+    },
+    {
+      "en": "contributes",
+      "it": "contribuisce"
+    },
+    {
+      "en": "significantly",
+      "it": "in modo significativo"
+    },
+    {
+      "en": "greenhouse",
+      "it": "serra"
+    },
+    {
+      "en": "gas",
+      "it": "gas"
+    },
+    {
+      "en": "emissions",
+      "it": "emissioni"
+    },
+    {
+      "en": "diets",
+      "it": "diete"
+    },
+    {
+      "en": "built",
+      "it": "costruite"
+    },
+    {
+      "en": "highly",
+      "it": "altamente"
+    },
+    {
+      "en": "processed",
+      "it": "lavorati"
+    },
+    {
+      "en": "products",
+      "it": "prodotti"
+    },
+    {
+      "en": "linked",
+      "it": "legate"
+    },
+    {
+      "en": "obesity",
+      "it": "obesità"
+    },
+    {
+      "en": "diabetes",
+      "it": "diabete"
+    },
+    {
+      "en": "whose",
+      "it": "le cui"
+    },
+    {
+      "en": "treatment",
+      "it": "cure, trattamento"
+    },
+    {
+      "en": "paid",
+      "it": "pagato"
+    },
+    {
+      "en": "checkout",
+      "it": "cassa"
+    },
+    {
+      "en": "taxes",
+      "it": "tasse"
+    },
+    {
+      "en": "health",
+      "it": "salute"
+    },
+    {
+      "en": "insurance",
+      "it": "assicurazione"
+    },
+    {
+      "en": "call",
+      "it": "chiamano"
+    },
+    {
+      "en": "externalities",
+      "it": "esternalità"
+    },
+    {
+      "en": "borne",
+      "it": "sostenuti"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "whole",
+      "it": "insieme (as a whole)"
+    },
+    {
+      "en": "producer",
+      "it": "produttore"
+    },
+    {
+      "en": "consumer",
+      "it": "consumatore"
+    },
+    {
+      "en": "researchers",
+      "it": "ricercatori"
+    },
+    {
+      "en": "attempted",
+      "it": "cercato"
+    },
+    {
+      "en": "calculate",
+      "it": "calcolare"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "factors",
+      "it": "fattori"
+    },
+    {
+      "en": "taken",
+      "it": "preso"
+    },
+    {
+      "en": "account",
+      "it": "conto (take into account: tenere conto)"
+    },
+    {
+      "en": "estimates",
+      "it": "stime"
+    },
+    {
+      "en": "suggest",
+      "it": "indicano"
+    },
+    {
+      "en": "roughly",
+      "it": "all'incirca"
+    },
+    {
+      "en": "double",
+      "it": "doppio"
+    },
+    {
+      "en": "amount",
+      "it": "quantità, somma"
+    },
+    {
+      "en": "actually",
+      "it": "effettivamente"
+    },
+    {
+      "en": "pay",
+      "it": "paghiamo"
+    },
+    {
+      "en": "obvious",
+      "it": "ovvio"
+    },
+    {
+      "en": "remedy",
+      "it": "rimedio"
+    },
+    {
+      "en": "making",
+      "it": "rendere"
+    },
+    {
+      "en": "expensive",
+      "it": "caro"
+    },
+    {
+      "en": "politically",
+      "it": "politicamente"
+    },
+    {
+      "en": "unthinkable",
+      "it": "impensabile"
+    },
+    {
+      "en": "hit",
+      "it": "colpire"
+    },
+    {
+      "en": "poorest",
+      "it": "più povere"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "hardest",
+      "it": "più duramente"
+    },
+    {
+      "en": "challenge",
+      "it": "sfida"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "raise",
+      "it": "alzare"
+    },
+    {
+      "en": "prices",
+      "it": "prezzi"
+    },
+    {
+      "en": "redirect",
+      "it": "riorientare"
+    },
+    {
+      "en": "subsidies",
+      "it": "sussidi"
+    },
+    {
+      "en": "healthiest",
+      "it": "più sana"
+    },
+    {
+      "en": "sustainable",
+      "it": "sostenibile"
+    },
+    {
+      "en": "choice",
+      "it": "scelta"
+    },
+    {
+      "en": "becomes",
+      "it": "diventa"
+    },
+    {
+      "en": "affordable",
+      "it": "conveniente, accessibile"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "around",
+      "it": "intorno, circa"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    }
+  ]
+}

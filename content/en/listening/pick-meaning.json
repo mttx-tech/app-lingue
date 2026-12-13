@@ -601,6 +601,306 @@
         "Non era un errore."
       ],
       "answer": "Si è rivelato un errore."
+    },
+    {
+      "id": "en.pick.c1-01",
+      "level": "C1",
+      "mode": "heard",
+      "en": "Had I known, I'd have helped.",
+      "it": "Se l'avessi saputo, avrei aiutato.",
+      "options": [
+        "Had I known, I'd have helped.",
+        "Had I known, I'd help."
+      ],
+      "answer": "Had I known, I'd have helped."
+    },
+    {
+      "id": "en.pick.c1-02",
+      "level": "C1",
+      "mode": "heard",
+      "en": "You needn't have bothered.",
+      "it": "Non c'era bisogno che ti disturbassi.",
+      "options": [
+        "You needn't have bothered.",
+        "You needn't bother."
+      ],
+      "answer": "You needn't have bothered."
+    },
+    {
+      "id": "en.pick.c1-03",
+      "level": "C1",
+      "mode": "heard",
+      "en": "Hardly had we arrived when it started raining.",
+      "it": "Eravamo appena arrivati quando cominciò a piovere.",
+      "options": [
+        "Hardly had we arrived when it started raining.",
+        "Hardly anyone arrived when it started raining."
+      ],
+      "answer": "Hardly had we arrived when it started raining."
+    },
+    {
+      "id": "en.pick.c1-04",
+      "level": "C1",
+      "mode": "heard",
+      "en": "It's high time we left.",
+      "it": "È ora che ce ne andiamo.",
+      "options": [
+        "It's high time we left.",
+        "It's high time to leave."
+      ],
+      "answer": "It's high time we left."
+    },
+    {
+      "id": "en.pick.c1-05",
+      "level": "C1",
+      "mode": "heard",
+      "en": "She can't have meant it.",
+      "it": "Non può averlo detto sul serio.",
+      "options": [
+        "She can't have meant it.",
+        "She can't mean it."
+      ],
+      "answer": "She can't have meant it."
+    },
+    {
+      "id": "en.pick.c1-06",
+      "level": "C1",
+      "mode": "heard",
+      "en": "I'd rather you hadn't told him.",
+      "it": "Avrei preferito che non glielo dicessi.",
+      "options": [
+        "I'd rather you hadn't told him.",
+        "I'd rather you didn't tell him."
+      ],
+      "answer": "I'd rather you hadn't told him."
+    },
+    {
+      "id": "en.pick.c1-07",
+      "level": "C1",
+      "mode": "meaning",
+      "en": "I'll take it with a grain of salt.",
+      "it": "Lo prenderò con le pinze.",
+      "options": [
+        "Lo prenderò con le pinze.",
+        "Ci metterò un po' di sale.",
+        "Lo accetterò volentieri."
+      ],
+      "answer": "Lo prenderò con le pinze."
+    },
+    {
+      "id": "en.pick.c1-08",
+      "level": "C1",
+      "mode": "meaning",
+      "en": "He's still on the fence about it.",
+      "it": "È ancora indeciso.",
+      "options": [
+        "È ancora indeciso.",
+        "È decisamente contrario.",
+        "È seduto sul recinto."
+      ],
+      "answer": "È ancora indeciso."
+    },
+    {
+      "id": "en.pick.c1-09",
+      "level": "C1",
+      "mode": "meaning",
+      "en": "That was a close call.",
+      "it": "C'è mancato poco.",
+      "options": [
+        "C'è mancato poco.",
+        "È stata una telefonata breve.",
+        "È stata una decisione facile."
+      ],
+      "answer": "C'è mancato poco."
+    },
+    {
+      "id": "en.pick.c1-10",
+      "level": "C1",
+      "mode": "meaning",
+      "en": "Let's not jump to conclusions.",
+      "it": "Non traiamo conclusioni affrettate.",
+      "options": [
+        "Non traiamo conclusioni affrettate.",
+        "Arriviamo subito alla conclusione.",
+        "Saltiamo la parte finale."
+      ],
+      "answer": "Non traiamo conclusioni affrettate."
+    },
+    {
+      "id": "en.pick.c1-11",
+      "level": "C1",
+      "mode": "meaning",
+      "en": "She's bending over backwards to help.",
+      "it": "Si sta facendo in quattro per aiutare.",
+      "options": [
+        "Si sta facendo in quattro per aiutare.",
+        "Si sta chinando per raccogliere qualcosa.",
+        "Non ha nessuna voglia di aiutare."
+      ],
+      "answer": "Si sta facendo in quattro per aiutare."
+    },
+    {
+      "id": "en.pick.c1-12",
+      "level": "C1",
+      "mode": "meaning",
+      "en": "I'm in two minds about it.",
+      "it": "Non so decidermi.",
+      "options": [
+        "Non so decidermi.",
+        "Ci ho pensato due volte.",
+        "Sono assolutamente sicuro."
+      ],
+      "answer": "Non so decidermi."
+    },
+    {
+      "id": "en.pick.c2-01",
+      "level": "C2",
+      "mode": "heard",
+      "en": "Were it not for you, I'd have given up.",
+      "it": "Se non fosse stato per te, avrei rinunciato.",
+      "options": [
+        "Were it not for you, I'd have given up.",
+        "Were it not for you, I'd give up."
+      ],
+      "answer": "Were it not for you, I'd have given up."
+    },
+    {
+      "id": "en.pick.c2-02",
+      "level": "C2",
+      "mode": "heard",
+      "en": "Little did she know.",
+      "it": "Non ne aveva la minima idea.",
+      "options": [
+        "Little did she know.",
+        "Little did she show."
+      ],
+      "answer": "Little did she know."
+    },
+    {
+      "id": "en.pick.c2-03",
+      "level": "C2",
+      "mode": "heard",
+      "en": "He might well have been right.",
+      "it": "Poteva benissimo avere ragione.",
+      "options": [
+        "He might well have been right.",
+        "He might as well have been right."
+      ],
+      "answer": "He might well have been right."
+    },
+    {
+      "id": "en.pick.c2-04",
+      "level": "C2",
+      "mode": "heard",
+      "en": "Not once did he thank us.",
+      "it": "Non ci ha ringraziato neanche una volta.",
+      "options": [
+        "Not once did he thank us.",
+        "Not once did he think of us."
+      ],
+      "answer": "Not once did he thank us."
+    },
+    {
+      "id": "en.pick.c2-05",
+      "level": "C2",
+      "mode": "heard",
+      "en": "She'd have had to leave.",
+      "it": "Sarebbe dovuta partire.",
+      "options": [
+        "She'd have had to leave.",
+        "She'd had to leave."
+      ],
+      "answer": "She'd have had to leave."
+    },
+    {
+      "id": "en.pick.c2-06",
+      "level": "C2",
+      "mode": "heard",
+      "en": "I'd sooner have stayed at home.",
+      "it": "Avrei preferito restare a casa.",
+      "options": [
+        "I'd sooner have stayed at home.",
+        "I'll soon have to stay at home."
+      ],
+      "answer": "I'd sooner have stayed at home."
+    },
+    {
+      "id": "en.pick.c2-07",
+      "level": "C2",
+      "mode": "meaning",
+      "en": "It's a double-edged sword.",
+      "it": "È un'arma a doppio taglio.",
+      "options": [
+        "È un'arma a doppio taglio.",
+        "È una spada antica.",
+        "È una scelta facile."
+      ],
+      "answer": "È un'arma a doppio taglio."
+    },
+    {
+      "id": "en.pick.c2-08",
+      "level": "C2",
+      "mode": "meaning",
+      "en": "She let the cat out of the bag.",
+      "it": "Si è lasciata sfuggire il segreto.",
+      "options": [
+        "Si è lasciata sfuggire il segreto.",
+        "Ha liberato il gatto.",
+        "Ha perso la borsa."
+      ],
+      "answer": "Si è lasciata sfuggire il segreto."
+    },
+    {
+      "id": "en.pick.c2-09",
+      "level": "C2",
+      "mode": "meaning",
+      "en": "We're not out of the woods yet.",
+      "it": "Non siamo ancora fuori pericolo.",
+      "options": [
+        "Non siamo ancora fuori pericolo.",
+        "Siamo ancora nel bosco.",
+        "Abbiamo appena cominciato."
+      ],
+      "answer": "Non siamo ancora fuori pericolo."
+    },
+    {
+      "id": "en.pick.c2-10",
+      "level": "C2",
+      "mode": "meaning",
+      "en": "He's barking up the wrong tree.",
+      "it": "Sta cercando nel posto sbagliato.",
+      "options": [
+        "Sta cercando nel posto sbagliato.",
+        "Sta urlando contro qualcuno.",
+        "Ha sbagliato albero."
+      ],
+      "answer": "Sta cercando nel posto sbagliato."
+    },
+    {
+      "id": "en.pick.c2-11",
+      "level": "C2",
+      "mode": "meaning",
+      "en": "I'll just have to bite the bullet.",
+      "it": "Dovrò stringere i denti e farlo.",
+      "options": [
+        "Dovrò stringere i denti e farlo.",
+        "Dovrò rinunciare.",
+        "Dovrò arrabbiarmi."
+      ],
+      "answer": "Dovrò stringere i denti e farlo."
+    },
+    {
+      "id": "en.pick.c2-12",
+      "level": "C2",
+      "mode": "meaning",
+      "en": "That ship has sailed.",
+      "it": "Ormai è troppo tardi.",
+      "options": [
+        "Ormai è troppo tardi.",
+        "La nave è partita in orario.",
+        "Abbiamo ancora tempo."
+      ],
+      "answer": "Ormai è troppo tardi."
     }
   ]
 }

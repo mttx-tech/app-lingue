@@ -1,0 +1,921 @@
+{
+  "id": "en.reading.city-scars",
+  "level": "C2",
+  "topic": "city",
+  "title": "What Cities Do with Their Scars",
+  "titleIt": "Che cosa fanno le città con le loro cicatrici",
+  "sentences": [
+    {
+      "en": "Every city carries the marks of the disasters it has survived, though not every city chooses to display them.",
+      "it": "Ogni città porta i segni dei disastri a cui è sopravvissuta, anche se non tutte scelgono di mostrarli."
+    },
+    {
+      "en": "After a fire, a war or an earthquake, the instinct to rebuild exactly what was lost is understandable: familiar streets offer the comfort of continuity, as if nothing had happened.",
+      "it": "Dopo un incendio, una guerra o un terremoto, l'istinto di ricostruire esattamente ciò che è andato perduto è comprensibile: le strade familiari offrono il conforto della continuità, come se nulla fosse successo."
+    },
+    {
+      "en": "Yet a faithful copy can also amount to a kind of forgetting, erasing precisely the evidence that later generations might need in order to understand what took place.",
+      "it": "Eppure una copia fedele può anche equivalere a una forma di oblio, cancellando proprio le prove di cui le generazioni future potrebbero aver bisogno per capire che cosa è accaduto."
+    },
+    {
+      "en": "Berlin offers perhaps the most deliberate counterexample.",
+      "it": "Berlino offre forse il controesempio più deliberato.",
+      "p": true
+    },
+    {
+      "en": "Rather than smoothing over its twentieth-century history, the city has left fragments of it exposed: a bombed church tower preserved as a ruin beside its modern replacement, stretches of the Wall still standing, bullet holes visible on the facades of apartment buildings.",
+      "it": "Invece di cancellare la propria storia novecentesca, la città ne ha lasciato esposti dei frammenti: il campanile di una chiesa bombardata conservato come rudere accanto alla chiesa moderna che l'ha sostituito, tratti del Muro ancora in piedi, fori di proiettile visibili sulle facciate dei condomini."
+    },
+    {
+      "en": "Strolling through such a city, one is reminded at every turn that the present is built on top of the past, and not always on its ruins alone.",
+      "it": "Passeggiando per una città del genere, ci si ricorda a ogni angolo che il presente è costruito sopra il passato, e non sempre soltanto sulle sue rovine."
+    },
+    {
+      "en": "Not that remembrance is without its pitfalls.",
+      "it": "Non che la memoria sia priva di insidie.",
+      "p": true
+    },
+    {
+      "en": "Scars can harden into monuments, and monuments, once they have been photographed by a million tourists, risk becoming mere backdrops, stripped of the very meaning they were meant to convey.",
+      "it": "Le cicatrici possono irrigidirsi in monumenti, e i monumenti, una volta fotografati da un milione di turisti, rischiano di diventare semplici fondali, privati proprio del significato che dovevano trasmettere."
+    },
+    {
+      "en": "Moreover, deciding which wounds deserve to be preserved is itself a political act; some histories are commemorated in bronze while others are quietly paved over.",
+      "it": "Inoltre, decidere quali ferite meritino di essere conservate è di per sé un atto politico; alcune storie vengono commemorate nel bronzo mentre altre vengono silenziosamente asfaltate."
+    },
+    {
+      "en": "A city that wishes to remember honestly must therefore keep asking not only what happened here, but also whose memories it has chosen to keep.",
+      "it": "Una città che voglia ricordare con onestà deve quindi continuare a chiedersi non solo che cosa sia successo lì, ma anche di chi siano i ricordi che ha scelto di conservare."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "carries the marks of",
+      "it": "porta i segni di"
+    },
+    {
+      "en": "it has survived",
+      "it": "a cui è sopravvissuta"
+    },
+    {
+      "en": "chooses to display them",
+      "it": "sceglie di mostrarli"
+    },
+    {
+      "en": "the instinct to rebuild",
+      "it": "l'istinto di ricostruire"
+    },
+    {
+      "en": "what was lost",
+      "it": "ciò che è andato perduto"
+    },
+    {
+      "en": "the comfort of continuity",
+      "it": "il conforto della continuità"
+    },
+    {
+      "en": "as if nothing had happened",
+      "it": "come se nulla fosse successo"
+    },
+    {
+      "en": "a faithful copy",
+      "it": "una copia fedele"
+    },
+    {
+      "en": "amount to",
+      "it": "equivalere a"
+    },
+    {
+      "en": "a kind of forgetting",
+      "it": "una forma di oblio"
+    },
+    {
+      "en": "later generations",
+      "it": "le generazioni future"
+    },
+    {
+      "en": "in order to",
+      "it": "per"
+    },
+    {
+      "en": "took place",
+      "it": "è accaduto"
+    },
+    {
+      "en": "the most deliberate counterexample",
+      "it": "il controesempio più deliberato"
+    },
+    {
+      "en": "rather than",
+      "it": "invece di"
+    },
+    {
+      "en": "smoothing over",
+      "it": "cancellare, appianare"
+    },
+    {
+      "en": "twentieth-century history",
+      "it": "storia del Novecento"
+    },
+    {
+      "en": "left fragments of it exposed",
+      "it": "ne ha lasciato esposti dei frammenti"
+    },
+    {
+      "en": "church tower",
+      "it": "campanile"
+    },
+    {
+      "en": "preserved as a ruin",
+      "it": "conservato come rudere"
+    },
+    {
+      "en": "modern replacement",
+      "it": "chiesa moderna che l'ha sostituito"
+    },
+    {
+      "en": "stretches of the Wall",
+      "it": "tratti del Muro (di Berlino)"
+    },
+    {
+      "en": "still standing",
+      "it": "ancora in piedi"
+    },
+    {
+      "en": "bullet holes",
+      "it": "fori di proiettile"
+    },
+    {
+      "en": "apartment buildings",
+      "it": "condomini, palazzi"
+    },
+    {
+      "en": "one is reminded",
+      "it": "ci si ricorda"
+    },
+    {
+      "en": "at every turn",
+      "it": "a ogni angolo"
+    },
+    {
+      "en": "built on top of",
+      "it": "costruito sopra"
+    },
+    {
+      "en": "on its ruins alone",
+      "it": "soltanto sulle sue rovine"
+    },
+    {
+      "en": "not that",
+      "it": "non che"
+    },
+    {
+      "en": "without its pitfalls",
+      "it": "privo di insidie"
+    },
+    {
+      "en": "harden into",
+      "it": "irrigidirsi in"
+    },
+    {
+      "en": "once they have been photographed",
+      "it": "una volta che sono stati fotografati"
+    },
+    {
+      "en": "a million tourists",
+      "it": "un milione di turisti"
+    },
+    {
+      "en": "risk becoming",
+      "it": "rischiano di diventare"
+    },
+    {
+      "en": "mere backdrops",
+      "it": "semplici fondali"
+    },
+    {
+      "en": "stripped of",
+      "it": "privati di"
+    },
+    {
+      "en": "the very meaning",
+      "it": "proprio il significato"
+    },
+    {
+      "en": "were meant to convey",
+      "it": "dovevano trasmettere"
+    },
+    {
+      "en": "deserve to be preserved",
+      "it": "meritino di essere conservate"
+    },
+    {
+      "en": "is itself",
+      "it": "è di per sé"
+    },
+    {
+      "en": "a political act",
+      "it": "un atto politico"
+    },
+    {
+      "en": "in bronze",
+      "it": "nel bronzo"
+    },
+    {
+      "en": "are quietly paved over",
+      "it": "vengono silenziosamente asfaltate"
+    },
+    {
+      "en": "wishes to remember",
+      "it": "voglia ricordare"
+    },
+    {
+      "en": "keep asking",
+      "it": "continuare a chiedersi"
+    },
+    {
+      "en": "not only",
+      "it": "non solo"
+    },
+    {
+      "en": "whose memories",
+      "it": "di chi siano i ricordi"
+    },
+    {
+      "en": "has chosen to keep",
+      "it": "ha scelto di conservare"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "scars",
+      "it": "cicatrici"
+    },
+    {
+      "en": "carries",
+      "it": "porta"
+    },
+    {
+      "en": "marks",
+      "it": "segni"
+    },
+    {
+      "en": "disasters",
+      "it": "disastri"
+    },
+    {
+      "en": "survived",
+      "it": "sopravvissuta"
+    },
+    {
+      "en": "chooses",
+      "it": "sceglie"
+    },
+    {
+      "en": "display",
+      "it": "mostrare"
+    },
+    {
+      "en": "fire",
+      "it": "incendio"
+    },
+    {
+      "en": "war",
+      "it": "guerra"
+    },
+    {
+      "en": "earthquake",
+      "it": "terremoto"
+    },
+    {
+      "en": "instinct",
+      "it": "istinto"
+    },
+    {
+      "en": "rebuild",
+      "it": "ricostruire"
+    },
+    {
+      "en": "exactly",
+      "it": "esattamente"
+    },
+    {
+      "en": "lost",
+      "it": "perduto"
+    },
+    {
+      "en": "understandable",
+      "it": "comprensibile"
+    },
+    {
+      "en": "familiar",
+      "it": "familiari"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "offer",
+      "it": "offrono"
+    },
+    {
+      "en": "comfort",
+      "it": "conforto"
+    },
+    {
+      "en": "continuity",
+      "it": "continuità"
+    },
+    {
+      "en": "happened",
+      "it": "successo"
+    },
+    {
+      "en": "faithful",
+      "it": "fedele"
+    },
+    {
+      "en": "copy",
+      "it": "copia"
+    },
+    {
+      "en": "amount",
+      "it": "equivalere"
+    },
+    {
+      "en": "forgetting",
+      "it": "oblio, dimenticare"
+    },
+    {
+      "en": "erasing",
+      "it": "cancellando"
+    },
+    {
+      "en": "precisely",
+      "it": "proprio, precisamente"
+    },
+    {
+      "en": "evidence",
+      "it": "prove"
+    },
+    {
+      "en": "later",
+      "it": "successive"
+    },
+    {
+      "en": "generations",
+      "it": "generazioni"
+    },
+    {
+      "en": "order",
+      "it": "ordine (in order to: per)"
+    },
+    {
+      "en": "understand",
+      "it": "capire"
+    },
+    {
+      "en": "took",
+      "it": "prese (took place: accadde)"
+    },
+    {
+      "en": "place",
+      "it": "luogo"
+    },
+    {
+      "en": "Berlin",
+      "it": "Berlino"
+    },
+    {
+      "en": "offers",
+      "it": "offre"
+    },
+    {
+      "en": "deliberate",
+      "it": "deliberato"
+    },
+    {
+      "en": "counterexample",
+      "it": "controesempio"
+    },
+    {
+      "en": "smoothing",
+      "it": "appianando"
+    },
+    {
+      "en": "twentieth-century",
+      "it": "del Novecento"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "left",
+      "it": "lasciato"
+    },
+    {
+      "en": "fragments",
+      "it": "frammenti"
+    },
+    {
+      "en": "exposed",
+      "it": "esposti"
+    },
+    {
+      "en": "bombed",
+      "it": "bombardata"
+    },
+    {
+      "en": "church",
+      "it": "chiesa"
+    },
+    {
+      "en": "tower",
+      "it": "torre"
+    },
+    {
+      "en": "preserved",
+      "it": "conservato"
+    },
+    {
+      "en": "ruin",
+      "it": "rudere, rovina"
+    },
+    {
+      "en": "beside",
+      "it": "accanto a"
+    },
+    {
+      "en": "modern",
+      "it": "moderna"
+    },
+    {
+      "en": "replacement",
+      "it": "sostituto"
+    },
+    {
+      "en": "stretches",
+      "it": "tratti"
+    },
+    {
+      "en": "Wall",
+      "it": "Muro"
+    },
+    {
+      "en": "standing",
+      "it": "in piedi"
+    },
+    {
+      "en": "bullet",
+      "it": "proiettile"
+    },
+    {
+      "en": "holes",
+      "it": "fori"
+    },
+    {
+      "en": "visible",
+      "it": "visibili"
+    },
+    {
+      "en": "facades",
+      "it": "facciate"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "buildings",
+      "it": "edifici"
+    },
+    {
+      "en": "strolling",
+      "it": "passeggiando"
+    },
+    {
+      "en": "reminded",
+      "it": "ricordato"
+    },
+    {
+      "en": "turn",
+      "it": "angolo, svolta"
+    },
+    {
+      "en": "present",
+      "it": "presente"
+    },
+    {
+      "en": "built",
+      "it": "costruito"
+    },
+    {
+      "en": "top",
+      "it": "cima (on top of: sopra)"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "ruins",
+      "it": "rovine"
+    },
+    {
+      "en": "remembrance",
+      "it": "memoria, ricordo"
+    },
+    {
+      "en": "keep",
+      "it": "continuare, conservare"
+    },
+    {
+      "en": "pitfalls",
+      "it": "insidie"
+    },
+    {
+      "en": "harden",
+      "it": "indurirsi"
+    },
+    {
+      "en": "monuments",
+      "it": "monumenti"
+    },
+    {
+      "en": "photographed",
+      "it": "fotografati"
+    },
+    {
+      "en": "million",
+      "it": "milione"
+    },
+    {
+      "en": "tourists",
+      "it": "turisti"
+    },
+    {
+      "en": "risk",
+      "it": "rischiano"
+    },
+    {
+      "en": "becoming",
+      "it": "diventare"
+    },
+    {
+      "en": "mere",
+      "it": "semplici"
+    },
+    {
+      "en": "backdrops",
+      "it": "fondali"
+    },
+    {
+      "en": "stripped",
+      "it": "privati"
+    },
+    {
+      "en": "meaning",
+      "it": "significato"
+    },
+    {
+      "en": "meant",
+      "it": "destinati (be meant to: dovere)"
+    },
+    {
+      "en": "convey",
+      "it": "trasmettere"
+    },
+    {
+      "en": "moreover",
+      "it": "inoltre"
+    },
+    {
+      "en": "deciding",
+      "it": "decidere"
+    },
+    {
+      "en": "wounds",
+      "it": "ferite"
+    },
+    {
+      "en": "deserve",
+      "it": "meritano"
+    },
+    {
+      "en": "political",
+      "it": "politico"
+    },
+    {
+      "en": "act",
+      "it": "atto"
+    },
+    {
+      "en": "histories",
+      "it": "storie"
+    },
+    {
+      "en": "commemorated",
+      "it": "commemorate"
+    },
+    {
+      "en": "bronze",
+      "it": "bronzo"
+    },
+    {
+      "en": "quietly",
+      "it": "silenziosamente"
+    },
+    {
+      "en": "paved",
+      "it": "asfaltate"
+    },
+    {
+      "en": "wishes",
+      "it": "desidera"
+    },
+    {
+      "en": "remember",
+      "it": "ricordare"
+    },
+    {
+      "en": "honestly",
+      "it": "con onestà"
+    },
+    {
+      "en": "therefore",
+      "it": "quindi"
+    },
+    {
+      "en": "asking",
+      "it": "chiedere"
+    },
+    {
+      "en": "memories",
+      "it": "ricordi"
+    },
+    {
+      "en": "chosen",
+      "it": "scelto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "whose",
+      "it": "di chi, il cui"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

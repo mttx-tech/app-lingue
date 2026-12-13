@@ -1,0 +1,938 @@
+{
+  "id": "en.reading.city-tower-too-far",
+  "level": "C2",
+  "topic": "city",
+  "title": "A Tower Too Far",
+  "titleIt": "Una torre di troppo",
+  "speakers": {
+    "A": "Helen",
+    "B": "Marcus"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "I take it you've seen the renderings for the tower they want to put up next to the old customs house.",
+      "it": "Immagino che tu abbia visto i rendering della torre che vogliono costruire accanto alla vecchia dogana.",
+      "speaker": "A"
+    },
+    {
+      "en": "I have, and I'll admit my first reaction was something close to horror. Forty stories of mirrored glass looming over a building from 1840.",
+      "it": "Sì, e ammetto che la mia prima reazione è stata qualcosa di simile all'orrore. Quaranta piani di vetro a specchio che incombono su un edificio del 1840.",
+      "speaker": "B"
+    },
+    {
+      "en": "Funny, I thought it was rather elegant. The contrast is the whole point, surely.",
+      "it": "Strano, a me è sembrata piuttosto elegante. Il contrasto è proprio il punto, no?",
+      "speaker": "A"
+    },
+    {
+      "en": "Contrast is one thing; being dwarfed is another. The customs house was designed to be seen from the harbor. Once the tower's up, you'll barely notice it.",
+      "it": "Il contrasto è una cosa; essere schiacciati è un'altra. La dogana è stata progettata per essere vista dal porto. Una volta su la torre, la noterai a malapena.",
+      "speaker": "B"
+    },
+    {
+      "en": "With respect, Marcus, that argument could have been used against every building you now consider part of the city's character.",
+      "it": "Con tutto il rispetto, Marcus, quell'argomento si sarebbe potuto usare contro ogni edificio che oggi consideri parte del carattere della città.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Half the \"historic\" skyline was denounced as an eyesore when it went up.",
+      "it": "Metà dello skyline «storico» fu bollata come un pugno nell'occhio quando venne costruita.",
+      "speaker": "A"
+    },
+    {
+      "en": "Granted, but that cuts both ways. For every Eiffel Tower that people came to love, there are dozens of towers everyone quietly wishes had never been built.",
+      "it": "D'accordo, ma vale in entrambi i sensi. Per ogni Torre Eiffel che la gente ha imparato ad amare, ci sono decine di torri che tutti, in silenzio, vorrebbero non fossero mai state costruite.",
+      "speaker": "B"
+    },
+    {
+      "en": "True. Still, a city that refuses to build anything new for fear of spoiling the view ends up as a museum, and museums are expensive places to live.",
+      "it": "Vero. Eppure una città che si rifiuta di costruire qualsiasi cosa di nuovo per paura di rovinare il panorama finisce per diventare un museo, e i musei sono posti cari in cui vivere.",
+      "speaker": "A"
+    },
+    {
+      "en": "That I don't dispute. My objection isn't to height as such, it's to the lack of any conversation with what's already there.",
+      "it": "Questo non lo contesto. La mia obiezione non è all'altezza in sé, ma alla mancanza di qualsiasi dialogo con ciò che c'è già.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "The architect could have stepped the building back, picked up the cornice line, used stone at street level. Instead, it simply ignores its neighbor.",
+      "it": "L'architetto avrebbe potuto arretrare l'edificio, riprendere la linea del cornicione, usare la pietra al piano strada. Invece, ignora semplicemente il suo vicino.",
+      "speaker": "B"
+    },
+    {
+      "en": "So it's a question of manners rather than principle.",
+      "it": "Quindi è una questione di buone maniere più che di principio.",
+      "speaker": "A"
+    },
+    {
+      "en": "Exactly. A city is a conversation that's been going on for centuries. I don't mind newcomers raising their voices, as long as they don't drown everyone else out.",
+      "it": "Esatto. Una città è una conversazione che va avanti da secoli. Non mi dispiace che i nuovi arrivati alzino la voce, purché non coprano quella di tutti gli altri.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I take it",
+      "it": "immagino, suppongo"
+    },
+    {
+      "en": "put up",
+      "it": "costruire, erigere"
+    },
+    {
+      "en": "next to",
+      "it": "accanto a"
+    },
+    {
+      "en": "customs house",
+      "it": "dogana"
+    },
+    {
+      "en": "I'll admit",
+      "it": "ammetto"
+    },
+    {
+      "en": "first reaction",
+      "it": "prima reazione"
+    },
+    {
+      "en": "close to",
+      "it": "vicino a, simile a"
+    },
+    {
+      "en": "forty stories",
+      "it": "quaranta piani"
+    },
+    {
+      "en": "mirrored glass",
+      "it": "vetro a specchio"
+    },
+    {
+      "en": "looming over",
+      "it": "che incombono su"
+    },
+    {
+      "en": "from 1840",
+      "it": "del 1840"
+    },
+    {
+      "en": "the whole point",
+      "it": "proprio il punto"
+    },
+    {
+      "en": "is one thing",
+      "it": "è una cosa"
+    },
+    {
+      "en": "is another",
+      "it": "è un'altra"
+    },
+    {
+      "en": "being dwarfed",
+      "it": "essere schiacciati, sembrare minuscoli"
+    },
+    {
+      "en": "designed to be seen",
+      "it": "progettata per essere vista"
+    },
+    {
+      "en": "once the tower's up",
+      "it": "una volta su la torre"
+    },
+    {
+      "en": "you'll barely notice it",
+      "it": "la noterai a malapena"
+    },
+    {
+      "en": "with respect",
+      "it": "con tutto il rispetto"
+    },
+    {
+      "en": "could have been used against",
+      "it": "si sarebbe potuto usare contro"
+    },
+    {
+      "en": "the city's character",
+      "it": "il carattere della città"
+    },
+    {
+      "en": "denounced as an eyesore",
+      "it": "bollato come un pugno nell'occhio"
+    },
+    {
+      "en": "went up",
+      "it": "venne costruito"
+    },
+    {
+      "en": "granted",
+      "it": "d'accordo, ammesso"
+    },
+    {
+      "en": "cuts both ways",
+      "it": "vale in entrambi i sensi"
+    },
+    {
+      "en": "Eiffel Tower",
+      "it": "Torre Eiffel"
+    },
+    {
+      "en": "came to love",
+      "it": "ha imparato ad amare"
+    },
+    {
+      "en": "dozens of",
+      "it": "decine di"
+    },
+    {
+      "en": "quietly wishes had never been built",
+      "it": "in silenzio vorrebbe non fossero mai state costruite"
+    },
+    {
+      "en": "refuses to build",
+      "it": "si rifiuta di costruire"
+    },
+    {
+      "en": "for fear of",
+      "it": "per paura di"
+    },
+    {
+      "en": "spoiling the view",
+      "it": "rovinare il panorama"
+    },
+    {
+      "en": "ends up as",
+      "it": "finisce per diventare"
+    },
+    {
+      "en": "that I don't dispute",
+      "it": "questo non lo contesto"
+    },
+    {
+      "en": "as such",
+      "it": "in sé"
+    },
+    {
+      "en": "the lack of",
+      "it": "la mancanza di"
+    },
+    {
+      "en": "what's already there",
+      "it": "ciò che c'è già"
+    },
+    {
+      "en": "could have stepped the building back",
+      "it": "avrebbe potuto arretrare l'edificio"
+    },
+    {
+      "en": "picked up the cornice line",
+      "it": "riprendere la linea del cornicione"
+    },
+    {
+      "en": "at street level",
+      "it": "al piano strada"
+    },
+    {
+      "en": "a question of manners",
+      "it": "una questione di buone maniere"
+    },
+    {
+      "en": "rather than principle",
+      "it": "più che di principio"
+    },
+    {
+      "en": "been going on for centuries",
+      "it": "va avanti da secoli"
+    },
+    {
+      "en": "I don't mind",
+      "it": "non mi dispiace"
+    },
+    {
+      "en": "raising their voices",
+      "it": "alzare la voce"
+    },
+    {
+      "en": "as long as",
+      "it": "purché"
+    },
+    {
+      "en": "drown everyone else out",
+      "it": "coprire la voce di tutti gli altri"
+    },
+    {
+      "en": "Helen",
+      "it": "Helen (nome)"
+    },
+    {
+      "en": "1840",
+      "it": "1840"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "Marcus",
+      "it": "Marcus (nome)"
+    },
+    {
+      "en": "tower",
+      "it": "torre"
+    },
+    {
+      "en": "towers",
+      "it": "torri"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "renderings",
+      "it": "rendering, immagini di progetto"
+    },
+    {
+      "en": "old",
+      "it": "vecchia"
+    },
+    {
+      "en": "customs",
+      "it": "dogana"
+    },
+    {
+      "en": "house",
+      "it": "casa, edificio"
+    },
+    {
+      "en": "admit",
+      "it": "ammettere"
+    },
+    {
+      "en": "reaction",
+      "it": "reazione"
+    },
+    {
+      "en": "horror",
+      "it": "orrore"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "stories",
+      "it": "piani"
+    },
+    {
+      "en": "mirrored",
+      "it": "a specchio"
+    },
+    {
+      "en": "glass",
+      "it": "vetro"
+    },
+    {
+      "en": "looming",
+      "it": "incombenti"
+    },
+    {
+      "en": "building",
+      "it": "edificio"
+    },
+    {
+      "en": "funny",
+      "it": "strano, buffo"
+    },
+    {
+      "en": "thought",
+      "it": "pensavo"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "elegant",
+      "it": "elegante"
+    },
+    {
+      "en": "contrast",
+      "it": "contrasto"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "point",
+      "it": "punto"
+    },
+    {
+      "en": "surely",
+      "it": "di sicuro, no?"
+    },
+    {
+      "en": "dwarfed",
+      "it": "fatto sembrare minuscolo"
+    },
+    {
+      "en": "designed",
+      "it": "progettato"
+    },
+    {
+      "en": "harbor",
+      "it": "porto"
+    },
+    {
+      "en": "tower's",
+      "it": "la torre è"
+    },
+    {
+      "en": "barely",
+      "it": "a malapena"
+    },
+    {
+      "en": "notice",
+      "it": "notare"
+    },
+    {
+      "en": "respect",
+      "it": "rispetto"
+    },
+    {
+      "en": "argument",
+      "it": "argomento"
+    },
+    {
+      "en": "used",
+      "it": "usato"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "consider",
+      "it": "consideri"
+    },
+    {
+      "en": "city's",
+      "it": "della città"
+    },
+    {
+      "en": "character",
+      "it": "carattere"
+    },
+    {
+      "en": "half",
+      "it": "metà"
+    },
+    {
+      "en": "historic",
+      "it": "storico"
+    },
+    {
+      "en": "skyline",
+      "it": "skyline, profilo della città"
+    },
+    {
+      "en": "denounced",
+      "it": "bollato, denunciato"
+    },
+    {
+      "en": "eyesore",
+      "it": "pugno nell'occhio"
+    },
+    {
+      "en": "cuts",
+      "it": "taglia"
+    },
+    {
+      "en": "ways",
+      "it": "sensi, modi"
+    },
+    {
+      "en": "Eiffel",
+      "it": "Eiffel"
+    },
+    {
+      "en": "dozens",
+      "it": "decine"
+    },
+    {
+      "en": "quietly",
+      "it": "in silenzio"
+    },
+    {
+      "en": "wishes",
+      "it": "desidera"
+    },
+    {
+      "en": "built",
+      "it": "costruite"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "refuses",
+      "it": "si rifiuta"
+    },
+    {
+      "en": "build",
+      "it": "costruire"
+    },
+    {
+      "en": "fear",
+      "it": "paura"
+    },
+    {
+      "en": "spoiling",
+      "it": "rovinare"
+    },
+    {
+      "en": "view",
+      "it": "panorama, vista"
+    },
+    {
+      "en": "ends",
+      "it": "finisce"
+    },
+    {
+      "en": "museum",
+      "it": "museo"
+    },
+    {
+      "en": "museums",
+      "it": "musei"
+    },
+    {
+      "en": "expensive",
+      "it": "cari"
+    },
+    {
+      "en": "places",
+      "it": "posti"
+    },
+    {
+      "en": "dispute",
+      "it": "contestare"
+    },
+    {
+      "en": "objection",
+      "it": "obiezione"
+    },
+    {
+      "en": "height",
+      "it": "altezza"
+    },
+    {
+      "en": "lack",
+      "it": "mancanza"
+    },
+    {
+      "en": "conversation",
+      "it": "dialogo, conversazione"
+    },
+    {
+      "en": "what's",
+      "it": "ciò che è"
+    },
+    {
+      "en": "architect",
+      "it": "architetto"
+    },
+    {
+      "en": "stepped",
+      "it": "arretrato, fatto a gradoni"
+    },
+    {
+      "en": "picked",
+      "it": "ripreso"
+    },
+    {
+      "en": "cornice",
+      "it": "cornicione"
+    },
+    {
+      "en": "line",
+      "it": "linea"
+    },
+    {
+      "en": "stone",
+      "it": "pietra"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "level",
+      "it": "livello"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "ignores",
+      "it": "ignora"
+    },
+    {
+      "en": "neighbor",
+      "it": "vicino"
+    },
+    {
+      "en": "manners",
+      "it": "buone maniere"
+    },
+    {
+      "en": "principle",
+      "it": "principio"
+    },
+    {
+      "en": "exactly",
+      "it": "esatto"
+    },
+    {
+      "en": "centuries",
+      "it": "secoli"
+    },
+    {
+      "en": "mind",
+      "it": "dispiacere (I don't mind: non mi dispiace)"
+    },
+    {
+      "en": "newcomers",
+      "it": "nuovi arrivati"
+    },
+    {
+      "en": "raising",
+      "it": "alzare"
+    },
+    {
+      "en": "voices",
+      "it": "voci"
+    },
+    {
+      "en": "drown",
+      "it": "coprire, sommergere"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "you'll",
+      "it": "tu + futuro"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "went",
+      "it": "andò, sono andato"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "question",
+      "it": "domanda"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    },
+    {
+      "en": "came",
+      "it": "venne, è venuto"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    },
+    {
+      "en": "put",
+      "it": "mettere, messo"
+    },
+    {
+      "en": "close",
+      "it": "chiudere, vicino"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    }
+  ]
+}

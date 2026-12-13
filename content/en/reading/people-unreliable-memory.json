@@ -1,0 +1,933 @@
+{
+  "id": "en.reading.people-unreliable-memory",
+  "level": "C2",
+  "topic": "people",
+  "title": "The Unreliable Witness Within",
+  "titleIt": "Il testimone inaffidabile che è in noi",
+  "sentences": [
+    {
+      "en": "We tend to think of memory as a kind of archive: experiences are recorded, stored and, when needed, retrieved more or less intact.",
+      "it": "Tendiamo a pensare alla memoria come a una sorta di archivio: le esperienze vengono registrate, conservate e, all'occorrenza, recuperate più o meno intatte."
+    },
+    {
+      "en": "Decades of research suggest that nothing could be further from the truth.",
+      "it": "Decenni di ricerche indicano che niente potrebbe essere più lontano dal vero."
+    },
+    {
+      "en": "Each time we recall an event, we do not so much replay it as rebuild it, drawing on fragments of the original experience, on what we have since learned, and on what we would like to have happened.",
+      "it": "Ogni volta che ricordiamo un evento, non lo riproduciamo tanto quanto lo ricostruiamo, attingendo a frammenti dell'esperienza originale, a ciò che abbiamo imparato da allora e a ciò che vorremmo fosse successo."
+    },
+    {
+      "en": "The psychologist Elizabeth Loftus demonstrated just how malleable this process can be.",
+      "it": "La psicologa Elizabeth Loftus ha dimostrato quanto possa essere malleabile questo processo.",
+      "p": true
+    },
+    {
+      "en": "In one celebrated series of experiments, participants who were gently encouraged to \"remember\" being lost in a shopping mall as children came, in a significant number of cases, to describe the entirely fictitious episode in vivid detail.",
+      "it": "In una celebre serie di esperimenti, alcuni partecipanti, incoraggiati con delicatezza a «ricordare» di essersi persi da bambini in un centro commerciale, finirono, in un numero significativo di casi, per descrivere l'episodio del tutto inventato con dettagli vividi."
+    },
+    {
+      "en": "Her work has had profound consequences for the legal system, casting doubt on the eyewitness testimony that courts had long treated as among the most persuasive forms of evidence.",
+      "it": "Il suo lavoro ha avuto conseguenze profonde per il sistema giudiziario, gettando dubbi sulla testimonianza oculare che i tribunali avevano a lungo considerato tra le forme di prova più convincenti."
+    },
+    {
+      "en": "The implications extend well beyond the courtroom.",
+      "it": "Le implicazioni vanno ben oltre l'aula di tribunale.",
+      "p": true
+    },
+    {
+      "en": "Family quarrels about who said what at a wedding twenty years ago are rarely resolved, partly because each party is sincerely convinced of a version that has been quietly edited by countless retellings.",
+      "it": "Le liti familiari su chi abbia detto che cosa a un matrimonio di vent'anni fa si risolvono di rado, anche perché ciascuna delle parti è sinceramente convinta di una versione che è stata silenziosamente ritoccata da innumerevoli racconti."
+    },
+    {
+      "en": "It is a humbling thought that the past we carry with us, the very foundation of our sense of self, may be as much an act of imagination as of record.",
+      "it": "Fa riflettere, e rende più umili, pensare che il passato che portiamo con noi, fondamento stesso del nostro senso di sé, possa essere tanto un atto di immaginazione quanto una registrazione."
+    },
+    {
+      "en": "Perhaps the appropriate response is not to distrust our memories altogether, but to hold them with a little less certainty, and to extend the same generosity to those of others.",
+      "it": "Forse la reazione giusta non è diffidare del tutto dei nostri ricordi, ma tenerli con un po' meno di certezza, ed estendere la stessa generosità a quelli degli altri."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "we tend to think of",
+      "it": "tendiamo a pensare a"
+    },
+    {
+      "en": "a kind of archive",
+      "it": "una sorta di archivio"
+    },
+    {
+      "en": "when needed",
+      "it": "all'occorrenza"
+    },
+    {
+      "en": "more or less intact",
+      "it": "più o meno intatte"
+    },
+    {
+      "en": "decades of research",
+      "it": "decenni di ricerche"
+    },
+    {
+      "en": "nothing could be further from the truth",
+      "it": "niente potrebbe essere più lontano dal vero"
+    },
+    {
+      "en": "each time",
+      "it": "ogni volta che"
+    },
+    {
+      "en": "we do not so much replay it as rebuild it",
+      "it": "non lo riproduciamo tanto quanto lo ricostruiamo"
+    },
+    {
+      "en": "drawing on",
+      "it": "attingendo a"
+    },
+    {
+      "en": "we have since learned",
+      "it": "abbiamo imparato da allora"
+    },
+    {
+      "en": "we would like to have happened",
+      "it": "vorremmo fosse successo"
+    },
+    {
+      "en": "the psychologist",
+      "it": "la psicologa"
+    },
+    {
+      "en": "Elizabeth Loftus",
+      "it": "Elizabeth Loftus (psicologa statunitense, nata nel 1944)"
+    },
+    {
+      "en": "just how malleable",
+      "it": "quanto sia malleabile"
+    },
+    {
+      "en": "one celebrated series of experiments",
+      "it": "una celebre serie di esperimenti"
+    },
+    {
+      "en": "were gently encouraged to",
+      "it": "furono incoraggiati con delicatezza a"
+    },
+    {
+      "en": "being lost",
+      "it": "essersi persi"
+    },
+    {
+      "en": "shopping mall",
+      "it": "centro commerciale"
+    },
+    {
+      "en": "as children",
+      "it": "da bambini"
+    },
+    {
+      "en": "in a significant number of cases",
+      "it": "in un numero significativo di casi"
+    },
+    {
+      "en": "the entirely fictitious episode",
+      "it": "l'episodio del tutto inventato"
+    },
+    {
+      "en": "in vivid detail",
+      "it": "con dettagli vividi"
+    },
+    {
+      "en": "profound consequences",
+      "it": "conseguenze profonde"
+    },
+    {
+      "en": "the legal system",
+      "it": "il sistema giudiziario"
+    },
+    {
+      "en": "casting doubt on",
+      "it": "gettando dubbi su"
+    },
+    {
+      "en": "eyewitness testimony",
+      "it": "testimonianza oculare"
+    },
+    {
+      "en": "had long treated as",
+      "it": "avevano a lungo considerato"
+    },
+    {
+      "en": "forms of evidence",
+      "it": "forme di prova"
+    },
+    {
+      "en": "extend well beyond",
+      "it": "vanno ben oltre"
+    },
+    {
+      "en": "the courtroom",
+      "it": "l'aula di tribunale"
+    },
+    {
+      "en": "family quarrels",
+      "it": "liti familiari"
+    },
+    {
+      "en": "who said what",
+      "it": "chi abbia detto che cosa"
+    },
+    {
+      "en": "twenty years ago",
+      "it": "vent'anni fa"
+    },
+    {
+      "en": "are rarely resolved",
+      "it": "si risolvono di rado"
+    },
+    {
+      "en": "each party",
+      "it": "ciascuna delle parti"
+    },
+    {
+      "en": "sincerely convinced of",
+      "it": "sinceramente convinta di"
+    },
+    {
+      "en": "has been quietly edited",
+      "it": "è stata silenziosamente ritoccata"
+    },
+    {
+      "en": "countless retellings",
+      "it": "innumerevoli racconti"
+    },
+    {
+      "en": "a humbling thought",
+      "it": "un pensiero che rende umili"
+    },
+    {
+      "en": "we carry with us",
+      "it": "portiamo con noi"
+    },
+    {
+      "en": "the very foundation of",
+      "it": "il fondamento stesso di"
+    },
+    {
+      "en": "our sense of self",
+      "it": "il nostro senso di sé"
+    },
+    {
+      "en": "as much an act of imagination as of record",
+      "it": "tanto un atto di immaginazione quanto una registrazione"
+    },
+    {
+      "en": "the appropriate response",
+      "it": "la reazione giusta"
+    },
+    {
+      "en": "to distrust our memories altogether",
+      "it": "diffidare del tutto dei nostri ricordi"
+    },
+    {
+      "en": "a little less certainty",
+      "it": "un po' meno di certezza"
+    },
+    {
+      "en": "those of others",
+      "it": "quelli degli altri"
+    },
+    {
+      "en": "tend",
+      "it": "tendiamo"
+    },
+    {
+      "en": "memory",
+      "it": "memoria"
+    },
+    {
+      "en": "kind",
+      "it": "sorta"
+    },
+    {
+      "en": "archive",
+      "it": "archivio"
+    },
+    {
+      "en": "experiences",
+      "it": "esperienze"
+    },
+    {
+      "en": "recorded",
+      "it": "registrate"
+    },
+    {
+      "en": "stored",
+      "it": "conservate"
+    },
+    {
+      "en": "needed",
+      "it": "necessario"
+    },
+    {
+      "en": "retrieved",
+      "it": "recuperate"
+    },
+    {
+      "en": "intact",
+      "it": "intatte"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "research",
+      "it": "ricerca"
+    },
+    {
+      "en": "suggest",
+      "it": "indicano"
+    },
+    {
+      "en": "further",
+      "it": "più lontano"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "recall",
+      "it": "ricordiamo"
+    },
+    {
+      "en": "event",
+      "it": "evento"
+    },
+    {
+      "en": "replay",
+      "it": "riproduciamo"
+    },
+    {
+      "en": "rebuild",
+      "it": "ricostruiamo"
+    },
+    {
+      "en": "drawing",
+      "it": "attingendo"
+    },
+    {
+      "en": "fragments",
+      "it": "frammenti"
+    },
+    {
+      "en": "original",
+      "it": "originale"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "since",
+      "it": "da allora"
+    },
+    {
+      "en": "learned",
+      "it": "imparato"
+    },
+    {
+      "en": "happened",
+      "it": "successo"
+    },
+    {
+      "en": "psychologist",
+      "it": "psicologa"
+    },
+    {
+      "en": "Elizabeth",
+      "it": "Elizabeth"
+    },
+    {
+      "en": "Loftus",
+      "it": "Loftus"
+    },
+    {
+      "en": "demonstrated",
+      "it": "dimostrò"
+    },
+    {
+      "en": "malleable",
+      "it": "malleabile"
+    },
+    {
+      "en": "process",
+      "it": "processo"
+    },
+    {
+      "en": "celebrated",
+      "it": "celebre"
+    },
+    {
+      "en": "series",
+      "it": "serie"
+    },
+    {
+      "en": "experiments",
+      "it": "esperimenti"
+    },
+    {
+      "en": "participants",
+      "it": "partecipanti"
+    },
+    {
+      "en": "gently",
+      "it": "con delicatezza"
+    },
+    {
+      "en": "encouraged",
+      "it": "incoraggiati"
+    },
+    {
+      "en": "remember",
+      "it": "ricordare"
+    },
+    {
+      "en": "lost",
+      "it": "perso"
+    },
+    {
+      "en": "shopping",
+      "it": "acquisti"
+    },
+    {
+      "en": "mall",
+      "it": "centro commerciale"
+    },
+    {
+      "en": "children",
+      "it": "bambini"
+    },
+    {
+      "en": "came",
+      "it": "arrivarono (came to: finirono per)"
+    },
+    {
+      "en": "significant",
+      "it": "significativo"
+    },
+    {
+      "en": "cases",
+      "it": "casi"
+    },
+    {
+      "en": "describe",
+      "it": "descrivere"
+    },
+    {
+      "en": "entirely",
+      "it": "del tutto"
+    },
+    {
+      "en": "fictitious",
+      "it": "inventato"
+    },
+    {
+      "en": "episode",
+      "it": "episodio"
+    },
+    {
+      "en": "vivid",
+      "it": "vividi"
+    },
+    {
+      "en": "detail",
+      "it": "dettaglio"
+    },
+    {
+      "en": "profound",
+      "it": "profonde"
+    },
+    {
+      "en": "consequences",
+      "it": "conseguenze"
+    },
+    {
+      "en": "legal",
+      "it": "giudiziario"
+    },
+    {
+      "en": "system",
+      "it": "sistema"
+    },
+    {
+      "en": "casting",
+      "it": "gettando"
+    },
+    {
+      "en": "doubt",
+      "it": "dubbio"
+    },
+    {
+      "en": "eyewitness",
+      "it": "testimone oculare"
+    },
+    {
+      "en": "testimony",
+      "it": "testimonianza"
+    },
+    {
+      "en": "courts",
+      "it": "tribunali"
+    },
+    {
+      "en": "treated",
+      "it": "considerato"
+    },
+    {
+      "en": "persuasive",
+      "it": "convincenti"
+    },
+    {
+      "en": "forms",
+      "it": "forme"
+    },
+    {
+      "en": "evidence",
+      "it": "prove"
+    },
+    {
+      "en": "implications",
+      "it": "implicazioni"
+    },
+    {
+      "en": "extend",
+      "it": "vanno, si estendono"
+    },
+    {
+      "en": "courtroom",
+      "it": "aula di tribunale"
+    },
+    {
+      "en": "quarrels",
+      "it": "liti"
+    },
+    {
+      "en": "wedding",
+      "it": "matrimonio"
+    },
+    {
+      "en": "rarely",
+      "it": "di rado"
+    },
+    {
+      "en": "resolved",
+      "it": "risolte"
+    },
+    {
+      "en": "partly",
+      "it": "in parte"
+    },
+    {
+      "en": "party",
+      "it": "parte"
+    },
+    {
+      "en": "sincerely",
+      "it": "sinceramente"
+    },
+    {
+      "en": "convinced",
+      "it": "convinta"
+    },
+    {
+      "en": "version",
+      "it": "versione"
+    },
+    {
+      "en": "quietly",
+      "it": "silenziosamente"
+    },
+    {
+      "en": "edited",
+      "it": "ritoccata"
+    },
+    {
+      "en": "countless",
+      "it": "innumerevoli"
+    },
+    {
+      "en": "retellings",
+      "it": "racconti ripetuti"
+    },
+    {
+      "en": "humbling",
+      "it": "che rende umili"
+    },
+    {
+      "en": "thought",
+      "it": "pensiero"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "carry",
+      "it": "portiamo"
+    },
+    {
+      "en": "foundation",
+      "it": "fondamento"
+    },
+    {
+      "en": "sense",
+      "it": "senso"
+    },
+    {
+      "en": "self",
+      "it": "sé"
+    },
+    {
+      "en": "act",
+      "it": "atto"
+    },
+    {
+      "en": "imagination",
+      "it": "immaginazione"
+    },
+    {
+      "en": "record",
+      "it": "registrazione"
+    },
+    {
+      "en": "appropriate",
+      "it": "giusta, appropriata"
+    },
+    {
+      "en": "response",
+      "it": "reazione"
+    },
+    {
+      "en": "distrust",
+      "it": "diffidare di"
+    },
+    {
+      "en": "memories",
+      "it": "ricordi"
+    },
+    {
+      "en": "altogether",
+      "it": "del tutto"
+    },
+    {
+      "en": "hold",
+      "it": "tenere"
+    },
+    {
+      "en": "certainty",
+      "it": "certezza"
+    },
+    {
+      "en": "generosity",
+      "it": "generosità"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "among",
+      "it": "tra (più di due)"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "said",
+      "it": "disse, ha detto"
+    },
+    {
+      "en": "think",
+      "it": "pensare, credere"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "beyond",
+      "it": "oltre"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": "en.c2.future-in-the-past",
+  "level": "C2",
+  "title": "Il futuro nel passato: was about to, was to, was to have",
+  "rule": "Per raccontare ciò che nel passato era ancora futuro l'inglese ha diverse forme. *Would* è la più semplice: *She knew she would see him again* («sapeva che l'avrebbe rivisto»). *Was/were going to* indica un'intenzione o un piano, spesso non realizzato: *I was going to call you, but I forgot* («avevo intenzione di chiamarti»).\n\n*Was/were about to* + forma base e *was/were on the point of* + *-ing* indicano un'azione imminente: *We were about to leave when the phone rang* («stavamo per uscire quando...»). *Was/were due to* indica un orario o una data prevista: *The train was due to arrive at six*.\n\n*Was/were to* + forma base, tipico della narrazione e delle biografie, indica un destino che poi si è compiuto: *He was to become one of the greatest writers of his time* («sarebbe diventato»). *Was/were to have* + participio passato indica invece un piano che non si è realizzato: *The wedding was to have taken place in June* («si sarebbe dovuto celebrare a giugno»).",
+  "table": {
+    "headers": [
+      "Forma",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "would",
+        "I knew it would rain."
+      ],
+      [
+        "was going to",
+        "I was going to tell you, but..."
+      ],
+      [
+        "was about to",
+        "She was about to leave."
+      ],
+      [
+        "was on the point of + -ing",
+        "He was on the point of giving up."
+      ],
+      [
+        "was due to",
+        "The meeting was due to start at nine."
+      ],
+      [
+        "was to / was to have",
+        "They were to meet again in Paris. / The bridge was to have opened last year."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "Little did they know that they were to spend the rest of their lives together.",
+      "it": "Non immaginavano che avrebbero passato il resto della vita insieme."
+    },
+    {
+      "en": "I was just about to call you.",
+      "it": "Stavo proprio per chiamarti."
+    },
+    {
+      "en": "The concert was to have been held outdoors, but it rained.",
+      "it": "Il concerto si sarebbe dovuto tenere all'aperto, ma piovve."
+    },
+    {
+      "en": "The new hospital was due to open in March.",
+      "it": "Il nuovo ospedale doveva aprire a marzo."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "We were about leaving when it started to rain.",
+      "right": "We were about to leave when it started to rain.",
+      "why": "About to vuole la forma base del verbo."
+    },
+    {
+      "wrong": "She was on the point to resign.",
+      "right": "She was on the point of resigning.",
+      "why": "On the point of vuole -ing."
+    },
+    {
+      "wrong": "The meeting was to have take place yesterday.",
+      "right": "The meeting was to have taken place yesterday.",
+      "why": "Dopo to have serve il participio passato."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c2.future-in-the-past.ex01",
+      "type": "fill",
+      "prompt": "We were ___ to go out when the storm began.",
+      "answers": [
+        "about"
+      ]
+    },
+    {
+      "id": "en.c2.future-in-the-past.ex02",
+      "type": "fill",
+      "prompt": "He was on the point of ___ (give) up when he finally found a job.",
+      "answers": [
+        "giving"
+      ]
+    },
+    {
+      "id": "en.c2.future-in-the-past.ex03",
+      "type": "fill",
+      "prompt": "The flight was ___ to land at 10:30, but it was delayed.",
+      "answers": [
+        "due",
+        "scheduled",
+        "supposed",
+        "expected"
+      ]
+    },
+    {
+      "id": "en.c2.future-in-the-past.ex04",
+      "type": "choice",
+      "prompt": "At that time, nobody knew that she ___ become president.",
+      "options": [
+        "was to",
+        "was about",
+        "was due"
+      ],
+      "answer": "was to"
+    },
+    {
+      "id": "en.c2.future-in-the-past.ex05",
+      "type": "choice",
+      "prompt": "The match was to have ___ yesterday, but it was postponed.",
+      "options": [
+        "been played",
+        "played",
+        "be played"
+      ],
+      "answer": "been played"
+    },
+    {
+      "id": "en.c2.future-in-the-past.ex06",
+      "type": "choice",
+      "prompt": "I ___ tell you, but I forgot.",
+      "options": [
+        "was going to",
+        "was to have",
+        "was on the point to"
+      ],
+      "answer": "was going to"
+    },
+    {
+      "id": "en.c2.future-in-the-past.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con «about to»: The film was going to start in a moment when the power went off.",
+      "answers": [
+        "The film was about to start when the power went off.",
+        "The film was just about to start when the power went off."
+      ]
+    },
+    {
+      "id": "en.c2.future-in-the-past.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «was to have»: The new stadium should have opened in 2020, but it didn't.",
+      "answers": [
+        "The new stadium was to have opened in 2020.",
+        "The new stadium was to have opened in 2020, but it didn't.",
+        "The new stadium was to have been opened in 2020."
+      ]
+    },
+    {
+      "id": "en.c2.future-in-the-past.ex09",
+      "type": "fix",
+      "prompt": "We were about leaving when the guests arrived.",
+      "answers": [
+        "We were about to leave when the guests arrived."
+      ]
+    },
+    {
+      "id": "en.c2.future-in-the-past.ex10",
+      "type": "fix",
+      "prompt": "The ceremony was to have take place in the garden.",
+      "answers": [
+        "The ceremony was to have taken place in the garden."
+      ]
+    },
+    {
+      "id": "en.c2.future-in-the-past.ex11",
+      "type": "translate",
+      "prompt": "Stavo per uscire quando hai chiamato.",
+      "answers": [
+        "I was about to go out when you called.",
+        "I was about to leave when you called.",
+        "I was just about to go out when you called.",
+        "I was just about to leave when you called.",
+        "I was on the point of going out when you called.",
+        "I was on the point of leaving when you called.",
+        "I was about to go out when you phoned.",
+        "I was about to leave when you phoned."
+      ]
+    },
+    {
+      "id": "en.c2.future-in-the-past.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Racconti la biografia di una scrittrice: da giovane faceva la cameriera, e solo in seguito sarebbe diventata famosa in tutto il mondo.",
+      "options": [
+        "As a young woman she worked as a waitress; she was later to become world-famous.",
+        "As a young woman she worked as a waitress; she was later about to become world-famous.",
+        "As a young woman she worked as a waitress; she was later due to become world-famous.",
+        "As a young woman she worked as a waitress; she was later to became world-famous."
+      ],
+      "answer": "As a young woman she worked as a waitress; she was later to become world-famous."
+    }
+  ]
+}

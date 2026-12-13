@@ -42,7 +42,7 @@ test('lezione completata: esercizi, ripasso e progressi restano dopo il ricarica
 
   await page.reload();
   await open(page, '#/progress');
-  await expect(page.locator('.stats')).toContainText('1 / 58');
+  await expect(page.locator('.stats')).toContainText('1 / 68');
 
   await open(page, '#/game/review');
   await expect(page.locator('main')).toContainText('Scheda 1 di 1');

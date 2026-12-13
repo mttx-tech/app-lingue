@@ -1,0 +1,765 @@
+{
+  "id": "en.reading.people-on-forgiveness",
+  "level": "C2",
+  "topic": "people",
+  "title": "On Forgiveness",
+  "titleIt": "Sul perdono",
+  "sentences": [
+    {
+      "en": "Forgiveness is among the most praised and least understood of human virtues.",
+      "it": "Il perdono è tra le virtù umane più lodate e meno comprese."
+    },
+    {
+      "en": "It is often mistaken for forgetting, for excusing, or for reconciliation, though it need be none of these.",
+      "it": "Viene spesso scambiato per dimenticanza, per giustificazione o per riconciliazione, anche se non deve essere necessariamente nessuna di queste cose."
+    },
+    {
+      "en": "To forgive someone is not to pretend that the harm never occurred, nor to concede that it was somehow acceptable; on the contrary, it presupposes that a genuine wrong has been done.",
+      "it": "Perdonare qualcuno non significa fingere che il torto non sia mai avvenuto, né ammettere che fosse in qualche modo accettabile; al contrario, presuppone che sia stato commesso un torto reale."
+    },
+    {
+      "en": "One cannot forgive what one does not first acknowledge as unforgivable.",
+      "it": "Non si può perdonare ciò che prima non si riconosce come imperdonabile."
+    },
+    {
+      "en": "What forgiveness does involve is a decision, often taken slowly and repeatedly, to relinquish the claim that resentment makes upon us.",
+      "it": "Ciò che il perdono implica davvero è una decisione, spesso presa lentamente e ripetutamente, di rinunciare alla presa che il risentimento esercita su di noi.",
+      "p": true
+    },
+    {
+      "en": "Resentment has its uses: it signals that our dignity matters and that we expect to be treated with respect.",
+      "it": "Il risentimento ha le sue funzioni: segnala che la nostra dignità conta e che ci aspettiamo di essere trattati con rispetto."
+    },
+    {
+      "en": "Nurtured for too long, however, it binds us to the very person who wronged us, so that the injury continues to shape our days long after the offender has moved on.",
+      "it": "Coltivato troppo a lungo, però, ci lega proprio alla persona che ci ha fatto un torto, così che la ferita continua a modellare le nostre giornate molto dopo che il colpevole è andato avanti."
+    },
+    {
+      "en": "This is why forgiveness is frequently described as a gift one gives oneself rather than the wrongdoer.",
+      "it": "Ecco perché il perdono viene spesso descritto come un dono che si fa a sé stessi più che a chi ha sbagliato.",
+      "p": true
+    },
+    {
+      "en": "The phrase, though comforting, risks making it sound easy, or even obligatory.",
+      "it": "L'espressione, per quanto consolante, rischia di farlo sembrare facile, o perfino obbligatorio."
+    },
+    {
+      "en": "It is neither.",
+      "it": "Non è né l'una né l'altra cosa."
+    },
+    {
+      "en": "There are wounds that some people will never be able to forgive, and it would be a strange kind of morality that blamed them for it.",
+      "it": "Ci sono ferite che alcune persone non riusciranno mai a perdonare, e sarebbe una strana morale quella che gliene facesse una colpa."
+    },
+    {
+      "en": "Forgiveness, when it comes, cannot be demanded; it can only be offered, and perhaps that is precisely what gives it its worth.",
+      "it": "Il perdono, quando arriva, non si può pretendere; si può solo offrire, e forse è proprio questo a dargli il suo valore."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the most praised and least understood",
+      "it": "le più lodate e meno comprese"
+    },
+    {
+      "en": "human virtues",
+      "it": "virtù umane"
+    },
+    {
+      "en": "is often mistaken for",
+      "it": "viene spesso scambiato per"
+    },
+    {
+      "en": "it need be none of these",
+      "it": "non deve essere necessariamente nessuna di queste cose"
+    },
+    {
+      "en": "to pretend that",
+      "it": "fingere che"
+    },
+    {
+      "en": "the harm never occurred",
+      "it": "il torto non sia mai avvenuto"
+    },
+    {
+      "en": "to concede that",
+      "it": "ammettere che"
+    },
+    {
+      "en": "was somehow acceptable",
+      "it": "fosse in qualche modo accettabile"
+    },
+    {
+      "en": "on the contrary",
+      "it": "al contrario"
+    },
+    {
+      "en": "a genuine wrong has been done",
+      "it": "è stato commesso un torto reale"
+    },
+    {
+      "en": "one cannot forgive",
+      "it": "non si può perdonare"
+    },
+    {
+      "en": "what one does not first acknowledge",
+      "it": "ciò che prima non si riconosce"
+    },
+    {
+      "en": "what forgiveness does involve",
+      "it": "ciò che il perdono implica davvero"
+    },
+    {
+      "en": "taken slowly and repeatedly",
+      "it": "presa lentamente e ripetutamente"
+    },
+    {
+      "en": "to relinquish the claim",
+      "it": "rinunciare alla presa"
+    },
+    {
+      "en": "makes upon us",
+      "it": "esercita su di noi"
+    },
+    {
+      "en": "has its uses",
+      "it": "ha le sue funzioni"
+    },
+    {
+      "en": "our dignity matters",
+      "it": "la nostra dignità conta"
+    },
+    {
+      "en": "we expect to be treated with respect",
+      "it": "ci aspettiamo di essere trattati con rispetto"
+    },
+    {
+      "en": "nurtured for too long",
+      "it": "coltivato troppo a lungo"
+    },
+    {
+      "en": "binds us to",
+      "it": "ci lega a"
+    },
+    {
+      "en": "the very person",
+      "it": "proprio la persona"
+    },
+    {
+      "en": "who wronged us",
+      "it": "che ci ha fatto un torto"
+    },
+    {
+      "en": "continues to shape",
+      "it": "continua a modellare"
+    },
+    {
+      "en": "long after",
+      "it": "molto dopo"
+    },
+    {
+      "en": "has moved on",
+      "it": "è andato avanti"
+    },
+    {
+      "en": "is frequently described as",
+      "it": "viene spesso descritto come"
+    },
+    {
+      "en": "a gift one gives oneself",
+      "it": "un dono che si fa a sé stessi"
+    },
+    {
+      "en": "rather than",
+      "it": "più che a"
+    },
+    {
+      "en": "the wrongdoer",
+      "it": "chi ha sbagliato"
+    },
+    {
+      "en": "though comforting",
+      "it": "per quanto consolante"
+    },
+    {
+      "en": "risks making it sound easy",
+      "it": "rischia di farlo sembrare facile"
+    },
+    {
+      "en": "it is neither",
+      "it": "non è né l'una né l'altra cosa"
+    },
+    {
+      "en": "will never be able to forgive",
+      "it": "non riusciranno mai a perdonare"
+    },
+    {
+      "en": "a strange kind of morality",
+      "it": "una strana morale"
+    },
+    {
+      "en": "blamed them for it",
+      "it": "gliene facesse una colpa"
+    },
+    {
+      "en": "when it comes",
+      "it": "quando arriva"
+    },
+    {
+      "en": "cannot be demanded",
+      "it": "non si può pretendere"
+    },
+    {
+      "en": "can only be offered",
+      "it": "si può solo offrire"
+    },
+    {
+      "en": "what gives it its worth",
+      "it": "ciò che gli dà il suo valore"
+    },
+    {
+      "en": "forgiveness",
+      "it": "perdono"
+    },
+    {
+      "en": "none",
+      "it": "nessuna"
+    },
+    {
+      "en": "praised",
+      "it": "lodate"
+    },
+    {
+      "en": "understood",
+      "it": "comprese"
+    },
+    {
+      "en": "human",
+      "it": "umane"
+    },
+    {
+      "en": "virtues",
+      "it": "virtù"
+    },
+    {
+      "en": "mistaken",
+      "it": "scambiato"
+    },
+    {
+      "en": "forgetting",
+      "it": "dimenticare"
+    },
+    {
+      "en": "excusing",
+      "it": "giustificare"
+    },
+    {
+      "en": "reconciliation",
+      "it": "riconciliazione"
+    },
+    {
+      "en": "need",
+      "it": "deve, bisogna"
+    },
+    {
+      "en": "forgive",
+      "it": "perdonare"
+    },
+    {
+      "en": "pretend",
+      "it": "fingere"
+    },
+    {
+      "en": "harm",
+      "it": "torto, danno"
+    },
+    {
+      "en": "occurred",
+      "it": "avvenuto"
+    },
+    {
+      "en": "concede",
+      "it": "ammettere"
+    },
+    {
+      "en": "somehow",
+      "it": "in qualche modo"
+    },
+    {
+      "en": "acceptable",
+      "it": "accettabile"
+    },
+    {
+      "en": "contrary",
+      "it": "contrario"
+    },
+    {
+      "en": "presupposes",
+      "it": "presuppone"
+    },
+    {
+      "en": "genuine",
+      "it": "reale, autentico"
+    },
+    {
+      "en": "wrong",
+      "it": "torto"
+    },
+    {
+      "en": "acknowledge",
+      "it": "riconoscere"
+    },
+    {
+      "en": "unforgivable",
+      "it": "imperdonabile"
+    },
+    {
+      "en": "involve",
+      "it": "implica"
+    },
+    {
+      "en": "decision",
+      "it": "decisione"
+    },
+    {
+      "en": "taken",
+      "it": "presa"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "repeatedly",
+      "it": "ripetutamente"
+    },
+    {
+      "en": "relinquish",
+      "it": "rinunciare a"
+    },
+    {
+      "en": "claim",
+      "it": "presa, pretesa"
+    },
+    {
+      "en": "resentment",
+      "it": "risentimento"
+    },
+    {
+      "en": "upon",
+      "it": "su"
+    },
+    {
+      "en": "uses",
+      "it": "usi, funzioni"
+    },
+    {
+      "en": "signals",
+      "it": "segnala"
+    },
+    {
+      "en": "dignity",
+      "it": "dignità"
+    },
+    {
+      "en": "matters",
+      "it": "conta"
+    },
+    {
+      "en": "expect",
+      "it": "aspettiamo"
+    },
+    {
+      "en": "treated",
+      "it": "trattati"
+    },
+    {
+      "en": "respect",
+      "it": "rispetto"
+    },
+    {
+      "en": "nurtured",
+      "it": "coltivato"
+    },
+    {
+      "en": "binds",
+      "it": "lega"
+    },
+    {
+      "en": "wronged",
+      "it": "fece un torto a"
+    },
+    {
+      "en": "injury",
+      "it": "ferita, offesa"
+    },
+    {
+      "en": "continues",
+      "it": "continua"
+    },
+    {
+      "en": "shape",
+      "it": "modellare"
+    },
+    {
+      "en": "offender",
+      "it": "colpevole"
+    },
+    {
+      "en": "moved",
+      "it": "andato (moved on: andato avanti)"
+    },
+    {
+      "en": "frequently",
+      "it": "spesso"
+    },
+    {
+      "en": "described",
+      "it": "descritto"
+    },
+    {
+      "en": "gift",
+      "it": "dono"
+    },
+    {
+      "en": "gives",
+      "it": "dà"
+    },
+    {
+      "en": "oneself",
+      "it": "sé stessi"
+    },
+    {
+      "en": "wrongdoer",
+      "it": "chi ha sbagliato"
+    },
+    {
+      "en": "phrase",
+      "it": "espressione"
+    },
+    {
+      "en": "comforting",
+      "it": "consolante"
+    },
+    {
+      "en": "risks",
+      "it": "rischia"
+    },
+    {
+      "en": "sound",
+      "it": "sembrare"
+    },
+    {
+      "en": "easy",
+      "it": "facile"
+    },
+    {
+      "en": "obligatory",
+      "it": "obbligatorio"
+    },
+    {
+      "en": "neither",
+      "it": "né l'uno né l'altro"
+    },
+    {
+      "en": "wounds",
+      "it": "ferite"
+    },
+    {
+      "en": "able",
+      "it": "capaci (be able to: riuscire a)"
+    },
+    {
+      "en": "strange",
+      "it": "strana"
+    },
+    {
+      "en": "morality",
+      "it": "morale"
+    },
+    {
+      "en": "blamed",
+      "it": "incolpasse"
+    },
+    {
+      "en": "comes",
+      "it": "arriva"
+    },
+    {
+      "en": "demanded",
+      "it": "preteso"
+    },
+    {
+      "en": "offered",
+      "it": "offerto"
+    },
+    {
+      "en": "precisely",
+      "it": "proprio"
+    },
+    {
+      "en": "worth",
+      "it": "valore"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "done",
+      "it": "fatto"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "nor",
+      "it": "né"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "least",
+      "it": "il meno"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "among",
+      "it": "tra (più di due)"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "makes",
+      "it": "fa, prepara"
+    },
+    {
+      "en": "making",
+      "it": "facendo"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    }
+  ]
+}

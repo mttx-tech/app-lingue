@@ -1,0 +1,205 @@
+{
+  "id": "en.c2.concession",
+  "level": "C2",
+  "title": "Concessione avanzata: however, much as, albeit",
+  "rule": "A livello C2 la concessione («anche se», «per quanto») va oltre *although* e *despite*. *However* + aggettivo o avverbio significa «per quanto»: *However hard I try, I can't remember her name*. Con lo stesso senso si usano *no matter how / what / who*: *No matter what you say, I won't change my mind*. *Whatever*, *whoever*, *wherever* significano «qualunque cosa», «chiunque», «dovunque»: *Whatever happens, call me*. In queste frasi il futuro si esprime con il presente, non con *will*.\n\nUna costruzione più letteraria: aggettivo o avverbio + *as* o *though* + soggetto + verbo. *Strange as it may seem, I enjoyed the exam* («per quanto strano possa sembrare»); *Tired though she was, she kept working*. Con un verbo si usa *much as* («per quanto»): *Much as I like him, I don't trust him*. La frase principale non comincia con *but*.\n\nNello stile formale: *albeit* («sebbene, anche se») si mette davanti a un aggettivo, un avverbio o un complemento, senza verbo: *a small, albeit important, change*; *It worked, albeit slowly*. *Be that as it may* («comunque sia») ammette un punto e passa oltre; *even so* e *all the same* («ciò nonostante») aprono la frase dopo un'obiezione.",
+  "table": {
+    "headers": [
+      "Espressione",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "however + aggettivo/avverbio",
+        "However hard I try, I fail."
+      ],
+      [
+        "no matter what / how",
+        "No matter what happens, stay calm."
+      ],
+      [
+        "aggettivo + as / though",
+        "Strange as it may seem, it is true."
+      ],
+      [
+        "much as",
+        "Much as I'd like to, I can't come."
+      ],
+      [
+        "albeit",
+        "It was a success, albeit a limited one."
+      ],
+      [
+        "be that as it may",
+        "Be that as it may, we must decide."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "However tired you are, you must finish the report.",
+      "it": "Per quanto tu sia stanco, devi finire la relazione."
+    },
+    {
+      "en": "Much as I admire her work, I disagree with her conclusions.",
+      "it": "Per quanto ammiri il suo lavoro, non sono d'accordo con le sue conclusioni."
+    },
+    {
+      "en": "Expensive though it was, the trip was worth every penny.",
+      "it": "Per quanto fosse caro, il viaggio valeva ogni centesimo."
+    },
+    {
+      "en": "The plan worked, albeit more slowly than expected.",
+      "it": "Il piano ha funzionato, anche se più lentamente del previsto."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "However I try hard, I can't sleep.",
+      "right": "However hard I try, I can't sleep.",
+      "why": "However va subito prima dell'aggettivo o dell'avverbio."
+    },
+    {
+      "wrong": "No matter what you will say, I won't change my mind.",
+      "right": "No matter what you say, I won't change my mind.",
+      "why": "Dopo no matter e however si usa il presente, non will."
+    },
+    {
+      "wrong": "Much as I like him, but I don't trust him.",
+      "right": "Much as I like him, I don't trust him.",
+      "why": "La frase principale non vuole but."
+    },
+    {
+      "wrong": "It was a success, albeit it was limited.",
+      "right": "It was a success, albeit a limited one.",
+      "why": "Albeit si usa senza verbo; davanti a una frase completa si usa although."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c2.concession.ex01",
+      "type": "fill",
+      "prompt": "___ hard she works, her boss is never satisfied.",
+      "answers": [
+        "However",
+        "No matter how"
+      ]
+    },
+    {
+      "id": "en.c2.concession.ex02",
+      "type": "fill",
+      "prompt": "Strange ___ it may sound, I actually enjoy exams.",
+      "answers": [
+        "as",
+        "though"
+      ]
+    },
+    {
+      "id": "en.c2.concession.ex03",
+      "type": "fill",
+      "prompt": "___ as I'd love to help, I simply don't have the time.",
+      "answers": [
+        "Much"
+      ]
+    },
+    {
+      "id": "en.c2.concession.ex04",
+      "type": "choice",
+      "prompt": "The results were positive, ___ not as good as we'd hoped.",
+      "options": [
+        "albeit",
+        "despite",
+        "however"
+      ],
+      "answer": "albeit"
+    },
+    {
+      "id": "en.c2.concession.ex05",
+      "type": "choice",
+      "prompt": "___ you do, don't tell her I told you.",
+      "options": [
+        "Whatever",
+        "However",
+        "Although"
+      ],
+      "answer": "Whatever"
+    },
+    {
+      "id": "en.c2.concession.ex06",
+      "type": "choice",
+      "prompt": "Quale frase è corretta?",
+      "options": [
+        "Tired though he was, he kept walking.",
+        "Though tired he was, he kept walking.",
+        "Tired though was he, he kept walking."
+      ],
+      "answer": "Tired though he was, he kept walking."
+    },
+    {
+      "id": "en.c2.concession.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con «However»: It doesn't matter how much you pay; you won't get a better seat.",
+      "answers": [
+        "However much you pay, you won't get a better seat."
+      ]
+    },
+    {
+      "id": "en.c2.concession.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «as»: Although it was cold, we went swimming.",
+      "answers": [
+        "Cold as it was, we went swimming.",
+        "Cold though it was, we went swimming."
+      ]
+    },
+    {
+      "id": "en.c2.concession.ex09",
+      "type": "fix",
+      "prompt": "No matter how you will try, you won't convince him.",
+      "answers": [
+        "No matter how you try, you won't convince him.",
+        "No matter how hard you try, you won't convince him."
+      ]
+    },
+    {
+      "id": "en.c2.concession.ex10",
+      "type": "fix",
+      "prompt": "However I run fast, I'm always last.",
+      "answers": [
+        "However fast I run, I'm always last."
+      ]
+    },
+    {
+      "id": "en.c2.concession.ex11",
+      "type": "translate",
+      "prompt": "Per quanto strano possa sembrare, è vero.",
+      "answers": [
+        "Strange as it may seem, it's true.",
+        "Strange as it may seem, it is true.",
+        "Strange as it might seem, it's true.",
+        "Strange as it might seem, it is true.",
+        "Strange though it may seem, it's true.",
+        "Strange though it may seem, it is true.",
+        "Strange as it may sound, it's true.",
+        "Strange as it may sound, it is true.",
+        "However strange it may seem, it's true.",
+        "However strange it may seem, it is true.",
+        "As strange as it may seem, it's true.",
+        "As strange as it may seem, it is true."
+      ]
+    },
+    {
+      "id": "en.c2.concession.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un amico ti invita a una festa. Ti piacerebbe molto andarci, ma quella sera lavori. Declini con eleganza.",
+      "options": [
+        "Much as I'd love to come, I have to work that night.",
+        "Much as I'd love to come, but I have to work that night.",
+        "As much I'd love to come, I have to work that night.",
+        "However I'd love to come, I have to work that night."
+      ],
+      "answer": "Much as I'd love to come, I have to work that night."
+    }
+  ]
+}

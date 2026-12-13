@@ -1,0 +1,773 @@
+{
+  "id": "en.reading.home-house-and-home",
+  "level": "C2",
+  "topic": "home",
+  "title": "What Makes a House a Home",
+  "titleIt": "Che cosa trasforma una casa in un focolare",
+  "sentences": [
+    {
+      "en": "English draws a distinction that many languages blur: a house is a building, whereas a home is something altogether harder to pin down.",
+      "it": "L'inglese fa una distinzione che molte lingue confondono: house è un edificio, mentre home è qualcosa di molto più difficile da definire."
+    },
+    {
+      "en": "One can own a house without ever feeling at home in it, and feel entirely at home in a rented room, a friend's kitchen or a city one has only recently moved to.",
+      "it": "Si può possedere una casa senza mai sentirvisi a casa, e sentirsi del tutto a casa in una stanza in affitto, nella cucina di un amico o in una città in cui ci si è trasferiti da poco."
+    },
+    {
+      "en": "The French philosopher Gaston Bachelard, in The Poetics of Space, suggested that the houses we inhabit, above all those of our childhood, shape the very way in which we dream.",
+      "it": "Il filosofo francese Gaston Bachelard, nella Poetica dello spazio, suggerì che le case che abitiamo, soprattutto quelle della nostra infanzia, plasmino il modo stesso in cui sogniamo.",
+      "p": true
+    },
+    {
+      "en": "The attic, the cellar, the drawer that was never to be opened: these places, he argued, become the architecture of memory, rooms we go on visiting long after the building itself has been sold or demolished.",
+      "it": "La soffitta, la cantina, il cassetto che non si doveva mai aprire: questi luoghi, sosteneva, diventano l'architettura della memoria, stanze che continuiamo a visitare molto tempo dopo che l'edificio è stato venduto o demolito."
+    },
+    {
+      "en": "Seen in this light, a home is less a place than a set of relationships: with the objects we have gathered, the routines we have settled into, and the people with whom we share them.",
+      "it": "Vista in questa luce, una casa è meno un luogo che un insieme di relazioni: con gli oggetti che abbiamo raccolto, con le abitudini in cui ci siamo assestati, e con le persone con cui le condividiamo.",
+      "p": true
+    },
+    {
+      "en": "This is why moving house ranks so high among life's most stressful events, often above changing jobs.",
+      "it": "Ecco perché il trasloco si colloca così in alto tra gli eventi più stressanti della vita, spesso al di sopra del cambio di lavoro."
+    },
+    {
+      "en": "It is also why those forced to flee their homes, whether by war, disaster or poverty, so often describe the loss not as the loss of property but as the loss of a part of themselves.",
+      "it": "Ed è anche per questo che chi è costretto a fuggire dalla propria casa, che sia per una guerra, un disastro o la povertà, descrive così spesso la perdita non come la perdita di un bene, ma come la perdita di una parte di sé."
+    },
+    {
+      "en": "A house can be rebuilt in a matter of months; a home, if it can be rebuilt at all, takes considerably longer.",
+      "it": "Una casa si può ricostruire in pochi mesi; un focolare, ammesso che si possa ricostruire, richiede molto più tempo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "draws a distinction",
+      "it": "fa una distinzione"
+    },
+    {
+      "en": "many languages blur",
+      "it": "molte lingue confondono"
+    },
+    {
+      "en": "altogether harder to pin down",
+      "it": "molto più difficile da definire"
+    },
+    {
+      "en": "feeling at home",
+      "it": "sentirsi a casa"
+    },
+    {
+      "en": "feel entirely at home",
+      "it": "sentirsi del tutto a casa"
+    },
+    {
+      "en": "a rented room",
+      "it": "una stanza in affitto"
+    },
+    {
+      "en": "a friend's kitchen",
+      "it": "la cucina di un amico"
+    },
+    {
+      "en": "has only recently moved to",
+      "it": "in cui ci si è trasferiti da poco"
+    },
+    {
+      "en": "the French philosopher",
+      "it": "il filosofo francese"
+    },
+    {
+      "en": "Gaston Bachelard",
+      "it": "Gaston Bachelard (filosofo francese, 1884-1962)"
+    },
+    {
+      "en": "The Poetics of Space",
+      "it": "La poetica dello spazio (saggio del 1957)"
+    },
+    {
+      "en": "the houses we inhabit",
+      "it": "le case che abitiamo"
+    },
+    {
+      "en": "above all",
+      "it": "soprattutto"
+    },
+    {
+      "en": "those of our childhood",
+      "it": "quelle della nostra infanzia"
+    },
+    {
+      "en": "shape the very way",
+      "it": "plasmano il modo stesso"
+    },
+    {
+      "en": "was never to be opened",
+      "it": "non si doveva mai aprire"
+    },
+    {
+      "en": "he argued",
+      "it": "sosteneva"
+    },
+    {
+      "en": "the architecture of memory",
+      "it": "l'architettura della memoria"
+    },
+    {
+      "en": "we go on visiting",
+      "it": "continuiamo a visitare"
+    },
+    {
+      "en": "long after",
+      "it": "molto tempo dopo"
+    },
+    {
+      "en": "has been sold or demolished",
+      "it": "è stato venduto o demolito"
+    },
+    {
+      "en": "seen in this light",
+      "it": "vista in questa luce"
+    },
+    {
+      "en": "less a place than",
+      "it": "meno un luogo che"
+    },
+    {
+      "en": "a set of relationships",
+      "it": "un insieme di relazioni"
+    },
+    {
+      "en": "we have gathered",
+      "it": "abbiamo raccolto"
+    },
+    {
+      "en": "we have settled into",
+      "it": "in cui ci siamo assestati"
+    },
+    {
+      "en": "with whom we share them",
+      "it": "con cui le condividiamo"
+    },
+    {
+      "en": "moving house",
+      "it": "il trasloco"
+    },
+    {
+      "en": "ranks so high among",
+      "it": "si colloca così in alto tra"
+    },
+    {
+      "en": "life's most stressful events",
+      "it": "gli eventi più stressanti della vita"
+    },
+    {
+      "en": "changing jobs",
+      "it": "il cambio di lavoro"
+    },
+    {
+      "en": "those forced to flee",
+      "it": "chi è costretto a fuggire"
+    },
+    {
+      "en": "whether by war",
+      "it": "che sia per una guerra"
+    },
+    {
+      "en": "the loss of property",
+      "it": "la perdita di un bene"
+    },
+    {
+      "en": "a part of themselves",
+      "it": "una parte di sé"
+    },
+    {
+      "en": "in a matter of months",
+      "it": "in pochi mesi"
+    },
+    {
+      "en": "if it can be rebuilt at all",
+      "it": "ammesso che si possa ricostruire"
+    },
+    {
+      "en": "takes considerably longer",
+      "it": "richiede molto più tempo"
+    },
+    {
+      "en": "house",
+      "it": "casa (edificio)"
+    },
+    {
+      "en": "whom",
+      "it": "cui, chi (complemento)"
+    },
+    {
+      "en": "home",
+      "it": "casa, focolare"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "draws",
+      "it": "traccia"
+    },
+    {
+      "en": "distinction",
+      "it": "distinzione"
+    },
+    {
+      "en": "languages",
+      "it": "lingue"
+    },
+    {
+      "en": "blur",
+      "it": "confondono"
+    },
+    {
+      "en": "building",
+      "it": "edificio"
+    },
+    {
+      "en": "whereas",
+      "it": "mentre"
+    },
+    {
+      "en": "altogether",
+      "it": "del tutto"
+    },
+    {
+      "en": "harder",
+      "it": "più difficile"
+    },
+    {
+      "en": "pin",
+      "it": "fissare (pin down: definire)"
+    },
+    {
+      "en": "own",
+      "it": "possedere"
+    },
+    {
+      "en": "feeling",
+      "it": "sentirsi"
+    },
+    {
+      "en": "entirely",
+      "it": "del tutto"
+    },
+    {
+      "en": "rented",
+      "it": "in affitto"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "friend's",
+      "it": "di un amico"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "recently",
+      "it": "di recente"
+    },
+    {
+      "en": "moved",
+      "it": "trasferito"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "philosopher",
+      "it": "filosofo"
+    },
+    {
+      "en": "Gaston",
+      "it": "Gaston"
+    },
+    {
+      "en": "Bachelard",
+      "it": "Bachelard"
+    },
+    {
+      "en": "Poetics",
+      "it": "poetica"
+    },
+    {
+      "en": "Space",
+      "it": "spazio"
+    },
+    {
+      "en": "suggested",
+      "it": "suggerì"
+    },
+    {
+      "en": "houses",
+      "it": "case"
+    },
+    {
+      "en": "inhabit",
+      "it": "abitiamo"
+    },
+    {
+      "en": "childhood",
+      "it": "infanzia"
+    },
+    {
+      "en": "shape",
+      "it": "plasmano"
+    },
+    {
+      "en": "dream",
+      "it": "sogniamo"
+    },
+    {
+      "en": "attic",
+      "it": "soffitta"
+    },
+    {
+      "en": "cellar",
+      "it": "cantina"
+    },
+    {
+      "en": "drawer",
+      "it": "cassetto"
+    },
+    {
+      "en": "opened",
+      "it": "aperto"
+    },
+    {
+      "en": "places",
+      "it": "luoghi"
+    },
+    {
+      "en": "argued",
+      "it": "sosteneva"
+    },
+    {
+      "en": "architecture",
+      "it": "architettura"
+    },
+    {
+      "en": "memory",
+      "it": "memoria"
+    },
+    {
+      "en": "rooms",
+      "it": "stanze"
+    },
+    {
+      "en": "visiting",
+      "it": "visitare"
+    },
+    {
+      "en": "sold",
+      "it": "venduto"
+    },
+    {
+      "en": "demolished",
+      "it": "demolito"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "light",
+      "it": "luce"
+    },
+    {
+      "en": "set",
+      "it": "insieme"
+    },
+    {
+      "en": "relationships",
+      "it": "relazioni"
+    },
+    {
+      "en": "objects",
+      "it": "oggetti"
+    },
+    {
+      "en": "gathered",
+      "it": "raccolto"
+    },
+    {
+      "en": "routines",
+      "it": "abitudini"
+    },
+    {
+      "en": "settled",
+      "it": "assestati"
+    },
+    {
+      "en": "share",
+      "it": "condividiamo"
+    },
+    {
+      "en": "moving",
+      "it": "traslocare"
+    },
+    {
+      "en": "ranks",
+      "it": "si colloca"
+    },
+    {
+      "en": "life's",
+      "it": "della vita"
+    },
+    {
+      "en": "stressful",
+      "it": "stressanti"
+    },
+    {
+      "en": "events",
+      "it": "eventi"
+    },
+    {
+      "en": "changing",
+      "it": "cambiare"
+    },
+    {
+      "en": "jobs",
+      "it": "lavoro"
+    },
+    {
+      "en": "forced",
+      "it": "costretto"
+    },
+    {
+      "en": "flee",
+      "it": "fuggire"
+    },
+    {
+      "en": "homes",
+      "it": "case"
+    },
+    {
+      "en": "war",
+      "it": "guerra"
+    },
+    {
+      "en": "disaster",
+      "it": "disastro"
+    },
+    {
+      "en": "poverty",
+      "it": "povertà"
+    },
+    {
+      "en": "describe",
+      "it": "descrivono"
+    },
+    {
+      "en": "loss",
+      "it": "perdita"
+    },
+    {
+      "en": "property",
+      "it": "proprietà, bene"
+    },
+    {
+      "en": "rebuilt",
+      "it": "ricostruito"
+    },
+    {
+      "en": "matter",
+      "it": "questione (a matter of: questione di)"
+    },
+    {
+      "en": "considerably",
+      "it": "molto, notevolmente"
+    },
+    {
+      "en": "longer",
+      "it": "più a lungo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "themselves",
+      "it": "se stessi (loro)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "among",
+      "it": "tra (più di due)"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "high",
+      "it": "alto"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "place",
+      "it": "posto, luogo"
+    },
+    {
+      "en": "takes",
+      "it": "prende, porta"
+    },
+    {
+      "en": "feel",
+      "it": "sentire, sentirsi"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    }
+  ]
+}

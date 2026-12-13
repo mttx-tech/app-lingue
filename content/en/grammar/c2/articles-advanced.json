@@ -1,0 +1,199 @@
+{
+  "id": "en.c2.articles-advanced",
+  "level": "C2",
+  "title": "Gli articoli: usi avanzati",
+  "rule": "Per parlare di una categoria in generale l'inglese usa di solito il plurale senza articolo: *Dolphins are intelligent*. Nello stile formale o scientifico si usa anche *the* + singolare, che indica la specie o l'invenzione nel suo insieme: *The dolphin is an intelligent animal*; *The smartphone has changed our lives*. *The* + aggettivo indica un gruppo di persone e vuole il verbo al plurale: *the rich*, *the elderly*, *the unemployed* (*The rich are getting richer*).\n\nCon *school*, *college*, *prison*, *jail*, *church*, *court* non si usa l'articolo quando si parla della loro funzione: *He was sent to prison* (come detenuto), *She's in college*. Con l'articolo si parla dell'edificio: *I went to the prison to visit him*. Con *hospital* l'inglese americano usa l'articolo (*She's in the hospital*), il britannico no (*She's in hospital*).\n\nUsi più raffinati: *a/an* davanti a un nome proprio significa «un certo»: *A Mr. Rossi called for you*. I nomi astratti in senso generale non vogliono l'articolo (*Life is short*; *History repeats itself*), ma lo vogliono quando sono specificati: *the life of a soldier*, *the history of Rome*. Pronunciato con enfasi (/ðiː/), *the* davanti a un nome significa «proprio quello, il famoso»: *You met THE Bob Dylan?*",
+  "table": {
+    "headers": [
+      "Uso",
+      "Esempio"
+    ],
+    "rows": [
+      [
+        "Categoria in generale",
+        "Tigers are endangered. / The tiger is endangered."
+      ],
+      [
+        "The + aggettivo",
+        "The poor need more help."
+      ],
+      [
+        "Istituzione (funzione)",
+        "He was sent to prison."
+      ],
+      [
+        "Istituzione (edificio)",
+        "She went to the prison to visit him."
+      ],
+      [
+        "A + nome proprio",
+        "A Ms. Lee is waiting for you."
+      ],
+      [
+        "Nome astratto in generale",
+        "Life is full of surprises."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "The elderly are particularly at risk in hot weather.",
+      "it": "Gli anziani sono particolarmente a rischio quando fa caldo."
+    },
+    {
+      "en": "The smartphone has transformed the way we communicate.",
+      "it": "Lo smartphone ha trasformato il modo in cui comunichiamo."
+    },
+    {
+      "en": "He was sent to prison for fraud.",
+      "it": "Fu mandato in prigione per frode."
+    },
+    {
+      "en": "History is full of forgotten heroes.",
+      "it": "La storia è piena di eroi dimenticati."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "The life is short.",
+      "right": "Life is short.",
+      "why": "I nomi astratti in senso generale non vogliono l'articolo."
+    },
+    {
+      "wrong": "The rich is getting richer.",
+      "right": "The rich are getting richer.",
+      "why": "The + aggettivo indica un gruppo: verbo al plurale."
+    },
+    {
+      "wrong": "The dogs are loyal animals.",
+      "right": "Dogs are loyal animals.",
+      "why": "Per una categoria in generale si usa il plurale senza articolo."
+    },
+    {
+      "wrong": "The poors need help.",
+      "right": "The poor need help.",
+      "why": "Dopo the l'aggettivo resta invariato: niente -s."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c2.articles-advanced.ex01",
+      "type": "fill",
+      "prompt": "___ unemployed often find it hard to get a loan.",
+      "answers": [
+        "The"
+      ]
+    },
+    {
+      "id": "en.c2.articles-advanced.ex02",
+      "type": "fill",
+      "prompt": "Her brother was sent to ___ for five years.",
+      "answers": [
+        "prison",
+        "jail"
+      ]
+    },
+    {
+      "id": "en.c2.articles-advanced.ex03",
+      "type": "fill",
+      "prompt": "___ Mr. Patel phoned while you were out; he didn't leave a number.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "en.c2.articles-advanced.ex04",
+      "type": "choice",
+      "prompt": "___ is the greatest gift of all.",
+      "options": [
+        "Health",
+        "The health",
+        "A health"
+      ],
+      "answer": "Health"
+    },
+    {
+      "id": "en.c2.articles-advanced.ex05",
+      "type": "choice",
+      "prompt": "___ tiger is in danger of extinction.",
+      "options": [
+        "The",
+        "A",
+        "Some"
+      ],
+      "answer": "The"
+    },
+    {
+      "id": "en.c2.articles-advanced.ex06",
+      "type": "choice",
+      "prompt": "Quale frase è corretta?",
+      "options": [
+        "The poor are often ignored by politicians.",
+        "The poors are often ignored by politicians.",
+        "The poor is often ignored by politicians."
+      ],
+      "answer": "The poor are often ignored by politicians."
+    },
+    {
+      "id": "en.c2.articles-advanced.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con the + aggettivo: Homeless people need shelter in winter.",
+      "answers": [
+        "The homeless need shelter in winter."
+      ]
+    },
+    {
+      "id": "en.c2.articles-advanced.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con the + singolare (stile scientifico): Whales are mammals.",
+      "answers": [
+        "The whale is a mammal."
+      ]
+    },
+    {
+      "id": "en.c2.articles-advanced.ex09",
+      "type": "fix",
+      "prompt": "The love is more important than the money.",
+      "answers": [
+        "Love is more important than money."
+      ]
+    },
+    {
+      "id": "en.c2.articles-advanced.ex10",
+      "type": "fix",
+      "prompt": "The elderly is more vulnerable to the flu.",
+      "answers": [
+        "The elderly are more vulnerable to the flu.",
+        "The elderly are more vulnerable to flu."
+      ]
+    },
+    {
+      "id": "en.c2.articles-advanced.ex11",
+      "type": "translate",
+      "prompt": "I ricchi pagano meno tasse.",
+      "answers": [
+        "The rich pay less tax.",
+        "The rich pay less taxes.",
+        "The rich pay fewer taxes.",
+        "The rich pay lower taxes.",
+        "Rich people pay less tax.",
+        "Rich people pay less taxes.",
+        "Rich people pay fewer taxes.",
+        "Rich people pay lower taxes."
+      ]
+    },
+    {
+      "id": "en.c2.articles-advanced.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Lavori alla reception. Devi dire a una collega che l'ha cercata una persona che non conosci, di cognome Rossi.",
+      "options": [
+        "A Mr. Rossi was here looking for you.",
+        "The Mr. Rossi was here looking for you.",
+        "One Mr. Rossi he was here looking for you.",
+        "Some Mr. Rossi he was here looking for you."
+      ],
+      "answer": "A Mr. Rossi was here looking for you."
+    }
+  ]
+}

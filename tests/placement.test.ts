@@ -10,7 +10,7 @@ import { levels, type Level } from '../src/schema/content.ts';
 
 /** Risposte finte: `right[level]` risposte giuste su 4 per ogni livello. */
 const answers = (right: Partial<Record<Level, number>>) =>
-  levels.flatMap((level) => [0, 1, 2, 3].map((i) => ({ level, correct: i < (right[level] ?? 0) })));
+  levels.filter((l) => l !== 'C2').flatMap((level) => [0, 1, 2, 3].map((i) => ({ level, correct: i < (right[level] ?? 0) })));
 
 describe('calcolo del livello', () => {
   it('nessun livello superato: si parte da A1', () => {
@@ -26,7 +26,7 @@ describe('calcolo del livello', () => {
     expect(placementResult(answers({ A1: 4, A2: 4, B1: 4, B2: 4, C1: 4 }))).toMatchObject({ mastered: 'C1', start: 'C1' });
   });
   it('il test vero ha 4 domande per livello', () => {
-    for (const level of levels) expect(placementQuestions.filter((q) => q.level === level)).toHaveLength(4);
+    for (const level of levels.filter((l) => l !== 'C2')) expect(placementQuestions.filter((q) => q.level === level)).toHaveLength(4);
   });
 });
 

@@ -192,6 +192,102 @@
           "focus": "Pausa dopo THERE; had è debole; accento su -READ- di already e CLOSED."
         }
       ]
+    },
+    {
+      "id": "en.shadow.c1",
+      "level": "C1",
+      "title": "Accento contrastivo e ritmo",
+      "tip": "Nell'inglese avanzato l'accento della frase cade sulle parole che portano l'informazione nuova o il contrasto, e il resto si alleggerisce. Ripeti esagerando un po' le parole in maiuscolo nella nota, poi riprova con naturalezza.",
+      "sentences": [
+        {
+          "en": "I didn't say she took it; I said she borrowed it.",
+          "it": "Non ho detto che l'ha preso; ho detto che l'ha preso in prestito.",
+          "focus": "Contrasto: accento forte su TOOK e BORROWED, il resto più leggero."
+        },
+        {
+          "en": "Not only did he apologize, but he also paid for the damage.",
+          "it": "Non solo si è scusato, ma ha anche pagato i danni.",
+          "focus": "Pausa dopo apoLOGIZE; accento su NOT ONLY e PAID."
+        },
+        {
+          "en": "Had I known, I would have said something.",
+          "it": "Se l'avessi saputo, avrei detto qualcosa.",
+          "focus": "Had I si lega (/ˈhædaɪ/); pausa dopo KNOWN; would have diventa «would've»."
+        },
+        {
+          "en": "What worries me isn't the cost; it's the time.",
+          "it": "Quello che mi preoccupa non è il costo, è il tempo.",
+          "focus": "Contrasto: accento forte su COST e TIME; breve pausa dopo COST."
+        },
+        {
+          "en": "It's not that I don't want to; it's that I can't.",
+          "it": "Non è che non voglia; è che non posso.",
+          "focus": "Accento su WANT e CAN'T: la t di can't quasi non si sente, ma la a è lunga."
+        },
+        {
+          "en": "The more you practice, the easier it gets.",
+          "it": "Più ti eserciti, più diventa facile.",
+          "focus": "Due gruppi simmetrici: accento su MORE ed EAS-; pausa dopo PRACTICE."
+        },
+        {
+          "en": "I'd rather you didn't mention it to anyone.",
+          "it": "Preferirei che non lo dicessi a nessuno.",
+          "focus": "I'd rather si lega; accento su MEN- e AN-; tono cortese ma fermo."
+        },
+        {
+          "en": "She's been working on it for weeks, and it shows.",
+          "it": "Ci lavora da settimane, e si vede.",
+          "focus": "She's been è debole e veloce; pausa dopo WEEKS; accento finale su SHOWS."
+        }
+      ]
+    },
+    {
+      "id": "en.shadow.c2",
+      "level": "C2",
+      "title": "Ironia, enfasi e frasi formali",
+      "tip": "A livello C2 l'intonazione dice quanto le parole: la stessa frase può essere sincera o ironica. Nelle strutture formali (inversioni, concessive) la pausa al punto giusto rende la frase chiara. Ascolta il tono prima di ripetere.",
+      "sentences": [
+        {
+          "en": "Oh, that's just what I needed.",
+          "it": "Oh, proprio quello che mi serviva.",
+          "focus": "Ironia: tono piatto e discendente, accento esagerato su JUST."
+        },
+        {
+          "en": "Little did they know what was about to happen.",
+          "it": "Non immaginavano minimamente che cosa stesse per succedere.",
+          "focus": "Inversione: accento su LITTLE e KNOW; about to si riduce a /əˈbaʊtə/."
+        },
+        {
+          "en": "Be that as it may, the decision has already been made.",
+          "it": "Comunque sia, la decisione è già stata presa.",
+          "focus": "Pausa dopo MAY; has already been è veloce; accento su -CI- e MADE."
+        },
+        {
+          "en": "Much as I'd like to help, my hands are tied.",
+          "it": "Per quanto vorrei aiutare, ho le mani legate.",
+          "focus": "Pausa dopo HELP; accento su HANDS e TIED."
+        },
+        {
+          "en": "So convincing was her argument that nobody objected.",
+          "it": "La sua argomentazione era così convincente che nessuno obiettò.",
+          "focus": "Inversione dopo SO: accento su -VINC- e NO-; breve pausa prima di THAT."
+        },
+        {
+          "en": "It's not so much what he said as the way he said it.",
+          "it": "Non è tanto quello che ha detto, quanto il modo in cui l'ha detto.",
+          "focus": "Contrasto tra SAID e WAY; breve pausa prima di AS."
+        },
+        {
+          "en": "You could have at least told me you weren't coming.",
+          "it": "Avresti potuto almeno dirmi che non venivi.",
+          "focus": "Rimprovero: could have diventa «could've»; accento forte su LEAST."
+        },
+        {
+          "en": "Were it not for her help, we would never have finished in time.",
+          "it": "Se non fosse stato per il suo aiuto, non avremmo mai finito in tempo.",
+          "focus": "Pausa dopo HELP; accento su NEV- e TIME."
+        }
+      ]
     }
   ]
 }

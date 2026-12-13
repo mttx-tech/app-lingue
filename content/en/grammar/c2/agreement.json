@@ -1,0 +1,208 @@
+{
+  "id": "en.c2.agreement",
+  "level": "C2",
+  "title": "L'accordo tra soggetto e verbo: i casi difficili",
+  "rule": "In alcuni casi non è ovvio se il verbo vada al singolare o al plurale. *A number of* + plurale vuole il plurale (*A number of people have complained*, «diverse persone»), mentre *the number of* vuole il singolare (*The number of complaints has risen*, «il numero»). Con *a lot of*, *plenty of*, *a majority of* conta il nome che segue: *A lot of money was wasted*; *A lot of people were there*.\n\n*Each*, *every*, *either*, *neither* e i composti in *-one*, *-body*, *-thing* vogliono il singolare: *Every student has a locker*; *Each of the rooms has a view*. Nel parlato *neither of* e *none of* + plurale si trovano anche con il verbo al plurale (*None of them are ready*), ma nello scritto formale si preferisce il singolare: *None of the candidates was suitable*. Con *either... or* e *neither... nor* il verbo concorda con l'elemento più vicino: *Neither the manager nor the employees were informed*.\n\nI nomi collettivi (*team*, *government*, *staff*, *family*, *committee*) in inglese americano vogliono di solito il singolare: *The team is playing well*. *Police*, *people* e *cattle* sono sempre plurali: *The police are investigating*. Somme di denaro, distanze e periodi di tempo si considerano un'unica quantità: *Ten dollars is too much*; *Three weeks is a long time*. Alcuni nomi in *-s* sono singolari: *news*, *physics*, *economics*, *athletics* (*The news is good*).",
+  "table": {
+    "headers": [
+      "Soggetto",
+      "Verbo"
+    ],
+    "rows": [
+      [
+        "A number of students...",
+        "plurale: have arrived"
+      ],
+      [
+        "The number of students...",
+        "singolare: has increased"
+      ],
+      [
+        "Each of the rooms...",
+        "singolare: has a balcony"
+      ],
+      [
+        "Neither Tom nor his parents...",
+        "plurale (il più vicino): were at home"
+      ],
+      [
+        "The police...",
+        "plurale: are searching"
+      ],
+      [
+        "Ten miles...",
+        "singolare: is a long way"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "A number of problems have emerged since the launch.",
+      "it": "Dal lancio sono emersi diversi problemi."
+    },
+    {
+      "en": "The number of tourists has doubled in ten years.",
+      "it": "Il numero di turisti è raddoppiato in dieci anni."
+    },
+    {
+      "en": "Neither of the proposals was accepted.",
+      "it": "Nessuna delle due proposte fu accettata."
+    },
+    {
+      "en": "Twenty dollars is a lot for a sandwich.",
+      "it": "Venti dollari sono tanti per un panino."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "The news are not good.",
+      "right": "The news is not good.",
+      "why": "News è singolare."
+    },
+    {
+      "wrong": "The number of accidents have fallen.",
+      "right": "The number of accidents has fallen.",
+      "why": "The number of vuole il singolare."
+    },
+    {
+      "wrong": "The police is looking for him.",
+      "right": "The police are looking for him.",
+      "why": "Police è sempre plurale."
+    },
+    {
+      "wrong": "Every one of the students have passed.",
+      "right": "Every one of the students has passed.",
+      "why": "Every one vuole il singolare."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c2.agreement.ex01",
+      "type": "fill",
+      "prompt": "Economics ___ (be) my favorite subject in college.",
+      "answers": [
+        "is",
+        "was"
+      ]
+    },
+    {
+      "id": "en.c2.agreement.ex02",
+      "type": "fill",
+      "prompt": "A number of employees ___ (complain) about the new rules.",
+      "answers": [
+        "have complained",
+        "complained",
+        "are complaining",
+        "complain",
+        "have been complaining"
+      ]
+    },
+    {
+      "id": "en.c2.agreement.ex03",
+      "type": "fill",
+      "prompt": "Neither the teacher nor the students ___ (be) aware of the change.",
+      "answers": [
+        "were",
+        "are"
+      ]
+    },
+    {
+      "id": "en.c2.agreement.ex04",
+      "type": "choice",
+      "prompt": "The police ___ questioning two suspects.",
+      "options": [
+        "are",
+        "is",
+        "has"
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "en.c2.agreement.ex05",
+      "type": "choice",
+      "prompt": "Each of the candidates ___ given ten minutes to speak.",
+      "options": [
+        "was",
+        "were",
+        "have been"
+      ],
+      "answer": "was"
+    },
+    {
+      "id": "en.c2.agreement.ex06",
+      "type": "choice",
+      "prompt": "Three years ___ a long time to wait.",
+      "options": [
+        "is",
+        "are",
+        "have"
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "en.c2.agreement.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con «The number of»: More and more people are working from home.",
+      "answers": [
+        "The number of people working from home is increasing.",
+        "The number of people working from home is rising.",
+        "The number of people working from home is growing.",
+        "The number of people who work from home is increasing.",
+        "The number of people who work from home is rising.",
+        "The number of people who work from home is growing.",
+        "The number of people working from home has increased.",
+        "The number of people working from home has risen.",
+        "The number of people working from home has grown."
+      ]
+    },
+    {
+      "id": "en.c2.agreement.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «Neither... nor»: My brother didn't come, and my parents didn't come either.",
+      "answers": [
+        "Neither my brother nor my parents came."
+      ]
+    },
+    {
+      "id": "en.c2.agreement.ex09",
+      "type": "fix",
+      "prompt": "The number of students have doubled.",
+      "answers": [
+        "The number of students has doubled."
+      ]
+    },
+    {
+      "id": "en.c2.agreement.ex10",
+      "type": "fix",
+      "prompt": "The news were broadcast at nine.",
+      "answers": [
+        "The news was broadcast at nine."
+      ]
+    },
+    {
+      "id": "en.c2.agreement.ex11",
+      "type": "translate",
+      "prompt": "Nessuno dei due ristoranti era aperto.",
+      "answers": [
+        "Neither of the restaurants was open.",
+        "Neither restaurant was open.",
+        "Neither of the two restaurants was open.",
+        "Neither of the restaurants were open.",
+        "Neither of the two restaurants were open."
+      ]
+    },
+    {
+      "id": "en.c2.agreement.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Scrivi un report formale: devi dire che diversi clienti hanno chiesto un rimborso.",
+      "options": [
+        "A number of customers have requested a refund.",
+        "A number of customers has requested a refund.",
+        "The number of customers have requested a refund.",
+        "A number of customer has requested a refund."
+      ],
+      "answer": "A number of customers have requested a refund."
+    }
+  ]
+}

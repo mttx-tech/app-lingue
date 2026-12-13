@@ -1,0 +1,190 @@
+{
+  "id": "en.c2.fronting",
+  "level": "C2",
+  "title": "Anteposizione: on the hill stood, so strong was",
+  "rule": "Nello stile letterario o enfatico si porta all'inizio della frase un elemento che di solito sta dopo (*fronting*). Con un'espressione di luogo e un verbo di posizione o di movimento (*be*, *stand*, *lie*, *sit*, *come*, *go*) il verbo passa davanti al soggetto: *On the hill stood an old castle* («sulla collina sorgeva un vecchio castello»); *Here comes the bus*. Se il soggetto è un pronome l'inversione non avviene: *Here it comes*, non *Here comes it*.\n\nCon *so* + aggettivo o avverbio e con *such* + *be* l'anteposizione mette in risalto l'intensità, e la conseguenza segue con *that*: *So strong was the wind that trees fell* («il vento era così forte che...»); *Such was the demand that tickets sold out in an hour* («la richiesta fu tale che...»). Dopo *so* + avverbio serve un ausiliare, come nelle domande: *So quickly did she speak that nobody understood*.\n\nSi antepone anche un participio o un aggettivo, con *be* davanti al soggetto: *Gone are the days when phones were only for calls* («sono finiti i tempi in cui...»); *Equally important is the question of cost*. Per contrasto si può anteporre l'oggetto, ma senza inversione: *This I can accept; that I cannot*.",
+  "table": {
+    "headers": [
+      "Ordine normale",
+      "Con anteposizione"
+    ],
+    "rows": [
+      [
+        "An old castle stood on the hill.",
+        "On the hill stood an old castle."
+      ],
+      [
+        "The bus is coming.",
+        "Here comes the bus."
+      ],
+      [
+        "The wind was so strong that...",
+        "So strong was the wind that..."
+      ],
+      [
+        "The demand was such that...",
+        "Such was the demand that..."
+      ],
+      [
+        "The days when... are gone.",
+        "Gone are the days when..."
+      ],
+      [
+        "I can accept this.",
+        "This I can accept."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "At the end of the corridor was a small wooden door.",
+      "it": "In fondo al corridoio c'era una porticina di legno."
+    },
+    {
+      "en": "So loud was the music that we couldn't hear each other.",
+      "it": "La musica era così alta che non riuscivamo a sentirci."
+    },
+    {
+      "en": "Such was his anger that he left without a word.",
+      "it": "Era tale la sua rabbia che se ne andò senza dire una parola."
+    },
+    {
+      "en": "Gone are the days when everyone knew their neighbors.",
+      "it": "Sono finiti i tempi in cui tutti conoscevano i vicini."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Here comes she.",
+      "right": "Here she comes.",
+      "why": "Con un pronome soggetto non c'è inversione."
+    },
+    {
+      "wrong": "So strong the wind was that trees fell.",
+      "right": "So strong was the wind that trees fell.",
+      "why": "Dopo so + aggettivo il verbo va prima del soggetto."
+    },
+    {
+      "wrong": "Such the demand was that tickets sold out.",
+      "right": "Such was the demand that tickets sold out.",
+      "why": "Such va in testa e be passa davanti al soggetto."
+    },
+    {
+      "wrong": "So fast she ran that nobody caught her.",
+      "right": "So fast did she run that nobody caught her.",
+      "why": "Senza ausiliare serve did, come nelle domande."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c2.fronting.ex01",
+      "type": "fill",
+      "prompt": "Into the room ___ (walk) a tall man in a black coat.",
+      "answers": [
+        "walked"
+      ]
+    },
+    {
+      "id": "en.c2.fronting.ex02",
+      "type": "fill",
+      "prompt": "So difficult ___ the exam that half the students failed.",
+      "answers": [
+        "was"
+      ]
+    },
+    {
+      "id": "en.c2.fronting.ex03",
+      "type": "fill",
+      "prompt": "So quickly ___ he speak that I missed half of what he said.",
+      "answers": [
+        "did"
+      ]
+    },
+    {
+      "id": "en.c2.fronting.ex04",
+      "type": "choice",
+      "prompt": "Look, here ___!",
+      "options": [
+        "she comes",
+        "comes she",
+        "does she come"
+      ],
+      "answer": "she comes"
+    },
+    {
+      "id": "en.c2.fronting.ex05",
+      "type": "choice",
+      "prompt": "___ was the noise that nobody could sleep.",
+      "options": [
+        "Such",
+        "So",
+        "Too"
+      ],
+      "answer": "Such"
+    },
+    {
+      "id": "en.c2.fronting.ex06",
+      "type": "choice",
+      "prompt": "Gone ___ the days of cheap flights.",
+      "options": [
+        "are",
+        "is",
+        "have"
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "en.c2.fronting.ex07",
+      "type": "transform",
+      "prompt": "Comincia con «So»: The film was so boring that I fell asleep.",
+      "answers": [
+        "So boring was the film that I fell asleep."
+      ]
+    },
+    {
+      "id": "en.c2.fronting.ex08",
+      "type": "transform",
+      "prompt": "Comincia con «In the middle of the square»: A huge statue stood in the middle of the square.",
+      "answers": [
+        "In the middle of the square stood a huge statue."
+      ]
+    },
+    {
+      "id": "en.c2.fronting.ex09",
+      "type": "fix",
+      "prompt": "So tired I was that I went straight to bed.",
+      "answers": [
+        "So tired was I that I went straight to bed."
+      ]
+    },
+    {
+      "id": "en.c2.fronting.ex10",
+      "type": "fix",
+      "prompt": "Such the pressure was that he resigned.",
+      "answers": [
+        "Such was the pressure that he resigned."
+      ]
+    },
+    {
+      "id": "en.c2.fronting.ex11",
+      "type": "translate",
+      "prompt": "Ecco che arriva il treno.",
+      "answers": [
+        "Here comes the train."
+      ]
+    },
+    {
+      "id": "en.c2.fronting.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Stai scrivendo un racconto e vuoi descrivere, con uno stile letterario, la vecchia casa di pietra in fondo al viottolo.",
+      "options": [
+        "At the end of the lane stood an old stone house.",
+        "At the end of the lane an old stone house it stood.",
+        "At the end of the lane stood it, an old stone house.",
+        "At the end of the lane did stand an old stone house."
+      ],
+      "answer": "At the end of the lane stood an old stone house."
+    }
+  ]
+}

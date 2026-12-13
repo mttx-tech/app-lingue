@@ -1,0 +1,837 @@
+{
+  "id": "en.reading.home-blurred-lines",
+  "level": "C1",
+  "topic": "home",
+  "title": "When Home Became the Office",
+  "titleIt": "Quando la casa è diventata l'ufficio",
+  "sentences": [
+    {
+      "en": "For most of modern history, home and work occupied separate worlds.",
+      "it": "Per gran parte della storia moderna, casa e lavoro hanno occupato mondi separati."
+    },
+    {
+      "en": "The daily commute, however tedious, served as a kind of threshold: a period of transition in which one role was set aside and another taken up.",
+      "it": "Il tragitto quotidiano, per quanto noioso, fungeva da soglia: un momento di passaggio in cui si metteva da parte un ruolo e se ne assumeva un altro."
+    },
+    {
+      "en": "When millions of people began working remotely, almost overnight, that threshold vanished, and many discovered how much they had relied on it.",
+      "it": "Quando milioni di persone hanno cominciato a lavorare da remoto, quasi da un giorno all'altro, quella soglia è scomparsa, e molti hanno scoperto quanto vi facessero affidamento."
+    },
+    {
+      "en": "The advantages are real and, for many workers, decisive.",
+      "it": "I vantaggi sono reali e, per molti lavoratori, decisivi.",
+      "p": true
+    },
+    {
+      "en": "Hours that once disappeared on crowded trains can now be devoted to family, exercise or sleep, and parents are able to be present in ways that a traditional office job rarely permitted.",
+      "it": "Le ore che un tempo sparivano su treni affollati si possono ora dedicare alla famiglia, all'attività fisica o al sonno, e i genitori possono essere presenti in modi che un lavoro tradizionale in ufficio raramente consentiva."
+    },
+    {
+      "en": "Yet surveys consistently show that remote employees work longer hours, not shorter ones, partly because there is no longer an obvious moment at which the working day ends.",
+      "it": "Eppure i sondaggi mostrano costantemente che chi lavora da remoto fa orari più lunghi, non più corti, anche perché non c'è più un momento evidente in cui la giornata lavorativa finisce."
+    },
+    {
+      "en": "The home itself has had to adapt.",
+      "it": "La casa stessa ha dovuto adattarsi.",
+      "p": true
+    },
+    {
+      "en": "Kitchen tables have turned into desks, spare bedrooms into studios, and in smaller apartments, the laptop follows its owner from sofa to bed and back again.",
+      "it": "I tavoli della cucina si sono trasformati in scrivanie, le camere degli ospiti in studi, e negli appartamenti più piccoli il portatile segue il suo proprietario dal divano al letto e ritorno."
+    },
+    {
+      "en": "Psychologists recommend recreating the lost boundary artificially: a dedicated workspace, a fixed finishing time, even a short walk around the block to mark the end of the day.",
+      "it": "Gli psicologi consigliano di ricreare artificialmente il confine perduto: uno spazio dedicato al lavoro, un orario fisso per staccare, perfino una breve passeggiata intorno all'isolato per segnare la fine della giornata."
+    },
+    {
+      "en": "It may seem absurd to commute to nowhere, but the mind, it turns out, needs a door to close.",
+      "it": "Può sembrare assurdo fare il pendolare verso il nulla, ma la mente, a quanto pare, ha bisogno di una porta da chiudere."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "for most of",
+      "it": "per gran parte di"
+    },
+    {
+      "en": "modern history",
+      "it": "storia moderna"
+    },
+    {
+      "en": "separate worlds",
+      "it": "mondi separati"
+    },
+    {
+      "en": "the daily commute",
+      "it": "il tragitto quotidiano"
+    },
+    {
+      "en": "however tedious",
+      "it": "per quanto noioso"
+    },
+    {
+      "en": "served as",
+      "it": "fungeva da"
+    },
+    {
+      "en": "a kind of threshold",
+      "it": "una specie di soglia"
+    },
+    {
+      "en": "a period of transition",
+      "it": "un momento di passaggio"
+    },
+    {
+      "en": "was set aside",
+      "it": "si metteva da parte"
+    },
+    {
+      "en": "taken up",
+      "it": "assunto"
+    },
+    {
+      "en": "working remotely",
+      "it": "lavorare da remoto"
+    },
+    {
+      "en": "almost overnight",
+      "it": "quasi da un giorno all'altro"
+    },
+    {
+      "en": "how much they had relied on it",
+      "it": "quanto vi facessero affidamento"
+    },
+    {
+      "en": "the advantages are real",
+      "it": "i vantaggi sono reali"
+    },
+    {
+      "en": "once disappeared",
+      "it": "un tempo sparivano"
+    },
+    {
+      "en": "crowded trains",
+      "it": "treni affollati"
+    },
+    {
+      "en": "can now be devoted to",
+      "it": "si possono ora dedicare a"
+    },
+    {
+      "en": "are able to be present",
+      "it": "possono essere presenti"
+    },
+    {
+      "en": "a traditional office job",
+      "it": "un lavoro tradizionale in ufficio"
+    },
+    {
+      "en": "rarely permitted",
+      "it": "raramente consentiva"
+    },
+    {
+      "en": "surveys consistently show",
+      "it": "i sondaggi mostrano costantemente"
+    },
+    {
+      "en": "remote employees",
+      "it": "chi lavora da remoto"
+    },
+    {
+      "en": "work longer hours",
+      "it": "fa orari più lunghi"
+    },
+    {
+      "en": "not shorter ones",
+      "it": "non più corti"
+    },
+    {
+      "en": "no longer",
+      "it": "non più"
+    },
+    {
+      "en": "an obvious moment",
+      "it": "un momento evidente"
+    },
+    {
+      "en": "the working day",
+      "it": "la giornata lavorativa"
+    },
+    {
+      "en": "has had to adapt",
+      "it": "ha dovuto adattarsi"
+    },
+    {
+      "en": "kitchen tables",
+      "it": "tavoli della cucina"
+    },
+    {
+      "en": "have turned into",
+      "it": "si sono trasformati in"
+    },
+    {
+      "en": "spare bedrooms",
+      "it": "camere degli ospiti"
+    },
+    {
+      "en": "smaller apartments",
+      "it": "appartamenti più piccoli"
+    },
+    {
+      "en": "from sofa to bed and back again",
+      "it": "dal divano al letto e ritorno"
+    },
+    {
+      "en": "recreating the lost boundary",
+      "it": "ricreare il confine perduto"
+    },
+    {
+      "en": "a dedicated workspace",
+      "it": "uno spazio dedicato al lavoro"
+    },
+    {
+      "en": "a fixed finishing time",
+      "it": "un orario fisso per staccare"
+    },
+    {
+      "en": "a short walk",
+      "it": "una breve passeggiata"
+    },
+    {
+      "en": "around the block",
+      "it": "intorno all'isolato"
+    },
+    {
+      "en": "to mark the end of the day",
+      "it": "per segnare la fine della giornata"
+    },
+    {
+      "en": "it may seem absurd",
+      "it": "può sembrare assurdo"
+    },
+    {
+      "en": "to commute to nowhere",
+      "it": "fare il pendolare verso il nulla"
+    },
+    {
+      "en": "it turns out",
+      "it": "a quanto pare"
+    },
+    {
+      "en": "a door to close",
+      "it": "una porta da chiudere"
+    },
+    {
+      "en": "able",
+      "it": "capaci (be able to: potere)"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "modern",
+      "it": "moderna"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "occupied",
+      "it": "occupato"
+    },
+    {
+      "en": "separate",
+      "it": "separati"
+    },
+    {
+      "en": "worlds",
+      "it": "mondi"
+    },
+    {
+      "en": "daily",
+      "it": "quotidiano"
+    },
+    {
+      "en": "commute",
+      "it": "tragitto casa-lavoro"
+    },
+    {
+      "en": "tedious",
+      "it": "noioso"
+    },
+    {
+      "en": "served",
+      "it": "servito, fungeva"
+    },
+    {
+      "en": "kind",
+      "it": "specie"
+    },
+    {
+      "en": "threshold",
+      "it": "soglia"
+    },
+    {
+      "en": "period",
+      "it": "momento, periodo"
+    },
+    {
+      "en": "transition",
+      "it": "passaggio"
+    },
+    {
+      "en": "role",
+      "it": "ruolo"
+    },
+    {
+      "en": "set",
+      "it": "messo"
+    },
+    {
+      "en": "aside",
+      "it": "da parte"
+    },
+    {
+      "en": "taken",
+      "it": "preso"
+    },
+    {
+      "en": "began",
+      "it": "cominciarono"
+    },
+    {
+      "en": "working",
+      "it": "lavorando, lavorativa"
+    },
+    {
+      "en": "remotely",
+      "it": "a distanza"
+    },
+    {
+      "en": "overnight",
+      "it": "da un giorno all'altro"
+    },
+    {
+      "en": "vanished",
+      "it": "scomparve"
+    },
+    {
+      "en": "discovered",
+      "it": "scoprirono"
+    },
+    {
+      "en": "relied",
+      "it": "fatto affidamento"
+    },
+    {
+      "en": "advantages",
+      "it": "vantaggi"
+    },
+    {
+      "en": "real",
+      "it": "reali"
+    },
+    {
+      "en": "workers",
+      "it": "lavoratori"
+    },
+    {
+      "en": "decisive",
+      "it": "decisivi"
+    },
+    {
+      "en": "once",
+      "it": "un tempo"
+    },
+    {
+      "en": "disappeared",
+      "it": "sparivano"
+    },
+    {
+      "en": "crowded",
+      "it": "affollati"
+    },
+    {
+      "en": "trains",
+      "it": "treni"
+    },
+    {
+      "en": "devoted",
+      "it": "dedicate"
+    },
+    {
+      "en": "exercise",
+      "it": "attività fisica"
+    },
+    {
+      "en": "present",
+      "it": "presenti"
+    },
+    {
+      "en": "ways",
+      "it": "modi"
+    },
+    {
+      "en": "traditional",
+      "it": "tradizionale"
+    },
+    {
+      "en": "rarely",
+      "it": "raramente"
+    },
+    {
+      "en": "permitted",
+      "it": "consentiva"
+    },
+    {
+      "en": "surveys",
+      "it": "sondaggi"
+    },
+    {
+      "en": "consistently",
+      "it": "costantemente"
+    },
+    {
+      "en": "show",
+      "it": "mostrano"
+    },
+    {
+      "en": "remote",
+      "it": "a distanza"
+    },
+    {
+      "en": "employees",
+      "it": "dipendenti"
+    },
+    {
+      "en": "longer",
+      "it": "più lunghi, più (no longer)"
+    },
+    {
+      "en": "shorter",
+      "it": "più corti"
+    },
+    {
+      "en": "partly",
+      "it": "in parte"
+    },
+    {
+      "en": "obvious",
+      "it": "evidente"
+    },
+    {
+      "en": "moment",
+      "it": "momento"
+    },
+    {
+      "en": "ends",
+      "it": "finisce"
+    },
+    {
+      "en": "adapt",
+      "it": "adattarsi"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "tables",
+      "it": "tavoli"
+    },
+    {
+      "en": "turned",
+      "it": "trasformati"
+    },
+    {
+      "en": "desks",
+      "it": "scrivanie"
+    },
+    {
+      "en": "spare",
+      "it": "libere, in più"
+    },
+    {
+      "en": "bedrooms",
+      "it": "camere da letto"
+    },
+    {
+      "en": "studios",
+      "it": "studi"
+    },
+    {
+      "en": "smaller",
+      "it": "più piccoli"
+    },
+    {
+      "en": "apartments",
+      "it": "appartamenti"
+    },
+    {
+      "en": "laptop",
+      "it": "portatile"
+    },
+    {
+      "en": "follows",
+      "it": "segue"
+    },
+    {
+      "en": "owner",
+      "it": "proprietario"
+    },
+    {
+      "en": "sofa",
+      "it": "divano"
+    },
+    {
+      "en": "bed",
+      "it": "letto"
+    },
+    {
+      "en": "psychologists",
+      "it": "psicologi"
+    },
+    {
+      "en": "recommend",
+      "it": "consigliano"
+    },
+    {
+      "en": "recreating",
+      "it": "ricreare"
+    },
+    {
+      "en": "lost",
+      "it": "perduto"
+    },
+    {
+      "en": "boundary",
+      "it": "confine"
+    },
+    {
+      "en": "artificially",
+      "it": "artificialmente"
+    },
+    {
+      "en": "dedicated",
+      "it": "dedicato"
+    },
+    {
+      "en": "workspace",
+      "it": "spazio di lavoro"
+    },
+    {
+      "en": "fixed",
+      "it": "fisso"
+    },
+    {
+      "en": "finishing",
+      "it": "fine"
+    },
+    {
+      "en": "walk",
+      "it": "passeggiata"
+    },
+    {
+      "en": "block",
+      "it": "isolato"
+    },
+    {
+      "en": "mark",
+      "it": "segnare"
+    },
+    {
+      "en": "seem",
+      "it": "sembrare"
+    },
+    {
+      "en": "absurd",
+      "it": "assurdo"
+    },
+    {
+      "en": "nowhere",
+      "it": "da nessuna parte, il nulla"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "turns",
+      "it": "risulta (it turns out)"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "close",
+      "it": "chiudere"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "around",
+      "it": "intorno, circa"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "short",
+      "it": "corto, breve"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "needs",
+      "it": "ha bisogno di"
+    },
+    {
+      "en": "sleep",
+      "it": "dormire"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "ones",
+      "it": "quelli, quelle"
+    }
+  ]
+}

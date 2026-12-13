@@ -1,0 +1,913 @@
+{
+  "id": "en.reading.food-authenticity",
+  "level": "C2",
+  "topic": "food",
+  "title": "The Myth of the Authentic Recipe",
+  "titleIt": "Il mito della ricetta autentica",
+  "sentences": [
+    {
+      "en": "Few accusations sting an Italian cook quite like being told that a dish is not authentic.",
+      "it": "Poche accuse feriscono un cuoco italiano quanto sentirsi dire che un piatto non è autentico."
+    },
+    {
+      "en": "Cream in a carbonara, chicken on a pizza, garlic in a ragù: each is liable to provoke the kind of outrage normally reserved for acts of vandalism.",
+      "it": "La panna nella carbonara, il pollo sulla pizza, l'aglio nel ragù: ognuna di queste cose rischia di suscitare un'indignazione di solito riservata agli atti di vandalismo."
+    },
+    {
+      "en": "Yet the notion of a fixed, original recipe handed down unchanged through the centuries does not survive much historical scrutiny.",
+      "it": "Eppure l'idea di una ricetta fissa e originale, tramandata immutata attraverso i secoli, non regge a un esame storico appena attento."
+    },
+    {
+      "en": "Consider the tomato, without which it is hard to imagine Italian cooking at all.",
+      "it": "Si pensi al pomodoro, senza il quale è difficile perfino immaginare la cucina italiana.",
+      "p": true
+    },
+    {
+      "en": "It arrived from the Americas in the sixteenth century and was regarded with suspicion for generations, grown more as an ornamental curiosity than as food.",
+      "it": "Arrivò dalle Americhe nel Cinquecento e per generazioni fu guardato con sospetto, coltivato più come curiosità ornamentale che come alimento."
+    },
+    {
+      "en": "Carbonara itself, far from being an ancient peasant dish, first appears in print only after the Second World War, and some historians suspect that the rations of American soldiers, rich in bacon and powdered egg, played a part in its invention.",
+      "it": "La carbonara stessa, lungi dall'essere un antico piatto contadino, compare per iscritto solo dopo la Seconda guerra mondiale, e alcuni storici sospettano che le razioni dei soldati americani, ricche di pancetta e uova in polvere, abbiano avuto un ruolo nella sua invenzione."
+    },
+    {
+      "en": "None of this is to say that tradition is meaningless.",
+      "it": "Niente di tutto questo significa che la tradizione non abbia senso.",
+      "p": true
+    },
+    {
+      "en": "Recipes are a form of collective memory, and the insistence on doing things \"properly\" can be a way of resisting a globalized food industry that flattens every cuisine into the same bland compromise.",
+      "it": "Le ricette sono una forma di memoria collettiva, e l'insistenza nel fare le cose «come si deve» può essere un modo per resistere a un'industria alimentare globalizzata che appiattisce ogni cucina nello stesso compromesso insipido."
+    },
+    {
+      "en": "But authenticity is better understood as a living conversation than as a museum exhibit.",
+      "it": "Ma l'autenticità si comprende meglio come una conversazione viva che come un pezzo da museo."
+    },
+    {
+      "en": "The grandmothers so often invoked as the guardians of tradition were, after all, improvisers who cooked with whatever was cheap, local and in season, and who would doubtless have been baffled by the reverence now accorded to their every gesture.",
+      "it": "Le nonne così spesso invocate come custodi della tradizione erano, dopotutto, delle improvvisatrici che cucinavano con quello che era economico, locale e di stagione, e che senza dubbio sarebbero rimaste sconcertate dalla venerazione oggi riservata a ogni loro gesto."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "few accusations sting",
+      "it": "poche accuse feriscono"
+    },
+    {
+      "en": "quite like",
+      "it": "quanto"
+    },
+    {
+      "en": "being told",
+      "it": "sentirsi dire"
+    },
+    {
+      "en": "is liable to provoke",
+      "it": "rischia di suscitare"
+    },
+    {
+      "en": "the kind of outrage",
+      "it": "il tipo di indignazione"
+    },
+    {
+      "en": "normally reserved for",
+      "it": "di solito riservata a"
+    },
+    {
+      "en": "acts of vandalism",
+      "it": "atti di vandalismo"
+    },
+    {
+      "en": "the notion of",
+      "it": "l'idea di"
+    },
+    {
+      "en": "handed down",
+      "it": "tramandata"
+    },
+    {
+      "en": "through the centuries",
+      "it": "attraverso i secoli"
+    },
+    {
+      "en": "does not survive much historical scrutiny",
+      "it": "non regge a un esame storico appena attento"
+    },
+    {
+      "en": "consider the tomato",
+      "it": "si pensi al pomodoro"
+    },
+    {
+      "en": "without which",
+      "it": "senza il quale"
+    },
+    {
+      "en": "it is hard to imagine",
+      "it": "è difficile immaginare"
+    },
+    {
+      "en": "at all",
+      "it": "perfino"
+    },
+    {
+      "en": "from the Americas",
+      "it": "dalle Americhe"
+    },
+    {
+      "en": "in the sixteenth century",
+      "it": "nel Cinquecento"
+    },
+    {
+      "en": "was regarded with suspicion",
+      "it": "fu guardato con sospetto"
+    },
+    {
+      "en": "for generations",
+      "it": "per generazioni"
+    },
+    {
+      "en": "more as",
+      "it": "più come"
+    },
+    {
+      "en": "ornamental curiosity",
+      "it": "curiosità ornamentale"
+    },
+    {
+      "en": "than as food",
+      "it": "che come alimento"
+    },
+    {
+      "en": "far from being",
+      "it": "lungi dall'essere"
+    },
+    {
+      "en": "peasant dish",
+      "it": "piatto contadino"
+    },
+    {
+      "en": "appears in print",
+      "it": "compare per iscritto"
+    },
+    {
+      "en": "the Second World War",
+      "it": "la Seconda guerra mondiale"
+    },
+    {
+      "en": "some historians suspect",
+      "it": "alcuni storici sospettano"
+    },
+    {
+      "en": "American soldiers",
+      "it": "soldati americani"
+    },
+    {
+      "en": "rich in",
+      "it": "ricche di"
+    },
+    {
+      "en": "powdered egg",
+      "it": "uova in polvere"
+    },
+    {
+      "en": "played a part in",
+      "it": "ha avuto un ruolo in"
+    },
+    {
+      "en": "none of this is to say",
+      "it": "niente di tutto questo significa"
+    },
+    {
+      "en": "is meaningless",
+      "it": "non ha senso"
+    },
+    {
+      "en": "a form of collective memory",
+      "it": "una forma di memoria collettiva"
+    },
+    {
+      "en": "the insistence on",
+      "it": "l'insistenza nel"
+    },
+    {
+      "en": "doing things properly",
+      "it": "fare le cose come si deve"
+    },
+    {
+      "en": "a way of resisting",
+      "it": "un modo per resistere"
+    },
+    {
+      "en": "a globalized food industry",
+      "it": "un'industria alimentare globalizzata"
+    },
+    {
+      "en": "flattens every cuisine into",
+      "it": "appiattisce ogni cucina in"
+    },
+    {
+      "en": "bland compromise",
+      "it": "compromesso insipido"
+    },
+    {
+      "en": "is better understood as",
+      "it": "si comprende meglio come"
+    },
+    {
+      "en": "a living conversation",
+      "it": "una conversazione viva"
+    },
+    {
+      "en": "a museum exhibit",
+      "it": "un pezzo da museo"
+    },
+    {
+      "en": "so often invoked as",
+      "it": "così spesso invocate come"
+    },
+    {
+      "en": "the guardians of tradition",
+      "it": "le custodi della tradizione"
+    },
+    {
+      "en": "after all",
+      "it": "dopotutto"
+    },
+    {
+      "en": "in season",
+      "it": "di stagione"
+    },
+    {
+      "en": "would doubtless have been baffled",
+      "it": "sarebbero senza dubbio rimaste sconcertate"
+    },
+    {
+      "en": "the reverence now accorded to",
+      "it": "la venerazione oggi riservata a"
+    },
+    {
+      "en": "their every gesture",
+      "it": "ogni loro gesto"
+    },
+    {
+      "en": "authentic",
+      "it": "autentica, autentico"
+    },
+    {
+      "en": "recipe",
+      "it": "ricetta"
+    },
+    {
+      "en": "recipes",
+      "it": "ricette"
+    },
+    {
+      "en": "few",
+      "it": "poche"
+    },
+    {
+      "en": "accusations",
+      "it": "accuse"
+    },
+    {
+      "en": "sting",
+      "it": "feriscono, pungono"
+    },
+    {
+      "en": "Italian",
+      "it": "italiano"
+    },
+    {
+      "en": "cook",
+      "it": "cuoco"
+    },
+    {
+      "en": "quite",
+      "it": "del tutto"
+    },
+    {
+      "en": "told",
+      "it": "detto"
+    },
+    {
+      "en": "dish",
+      "it": "piatto"
+    },
+    {
+      "en": "cream",
+      "it": "panna"
+    },
+    {
+      "en": "carbonara",
+      "it": "carbonara"
+    },
+    {
+      "en": "chicken",
+      "it": "pollo"
+    },
+    {
+      "en": "pizza",
+      "it": "pizza"
+    },
+    {
+      "en": "garlic",
+      "it": "aglio"
+    },
+    {
+      "en": "ragù",
+      "it": "ragù"
+    },
+    {
+      "en": "liable",
+      "it": "propenso (be liable to: rischiare di)"
+    },
+    {
+      "en": "provoke",
+      "it": "suscitare"
+    },
+    {
+      "en": "kind",
+      "it": "tipo"
+    },
+    {
+      "en": "outrage",
+      "it": "indignazione"
+    },
+    {
+      "en": "normally",
+      "it": "di solito"
+    },
+    {
+      "en": "reserved",
+      "it": "riservata"
+    },
+    {
+      "en": "acts",
+      "it": "atti"
+    },
+    {
+      "en": "vandalism",
+      "it": "vandalismo"
+    },
+    {
+      "en": "notion",
+      "it": "idea, nozione"
+    },
+    {
+      "en": "fixed",
+      "it": "fissa"
+    },
+    {
+      "en": "original",
+      "it": "originale"
+    },
+    {
+      "en": "handed",
+      "it": "passata (handed down: tramandata)"
+    },
+    {
+      "en": "unchanged",
+      "it": "immutata"
+    },
+    {
+      "en": "centuries",
+      "it": "secoli"
+    },
+    {
+      "en": "survive",
+      "it": "sopravvivere, reggere"
+    },
+    {
+      "en": "historical",
+      "it": "storico"
+    },
+    {
+      "en": "scrutiny",
+      "it": "esame attento"
+    },
+    {
+      "en": "consider",
+      "it": "si consideri"
+    },
+    {
+      "en": "tomato",
+      "it": "pomodoro"
+    },
+    {
+      "en": "imagine",
+      "it": "immaginare"
+    },
+    {
+      "en": "cooking",
+      "it": "cucina"
+    },
+    {
+      "en": "arrived",
+      "it": "arrivò"
+    },
+    {
+      "en": "Americas",
+      "it": "Americhe"
+    },
+    {
+      "en": "sixteenth",
+      "it": "sedicesimo"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "regarded",
+      "it": "considerato"
+    },
+    {
+      "en": "suspicion",
+      "it": "sospetto"
+    },
+    {
+      "en": "generations",
+      "it": "generazioni"
+    },
+    {
+      "en": "grown",
+      "it": "coltivato"
+    },
+    {
+      "en": "ornamental",
+      "it": "ornamentale"
+    },
+    {
+      "en": "curiosity",
+      "it": "curiosità"
+    },
+    {
+      "en": "food",
+      "it": "cibo, alimento"
+    },
+    {
+      "en": "itself",
+      "it": "stessa"
+    },
+    {
+      "en": "far",
+      "it": "lontano (far from: lungi da)"
+    },
+    {
+      "en": "ancient",
+      "it": "antico"
+    },
+    {
+      "en": "peasant",
+      "it": "contadino"
+    },
+    {
+      "en": "appears",
+      "it": "compare"
+    },
+    {
+      "en": "print",
+      "it": "stampa"
+    },
+    {
+      "en": "Second",
+      "it": "seconda"
+    },
+    {
+      "en": "World",
+      "it": "mondo, mondiale"
+    },
+    {
+      "en": "War",
+      "it": "guerra"
+    },
+    {
+      "en": "historians",
+      "it": "storici"
+    },
+    {
+      "en": "suspect",
+      "it": "sospettano"
+    },
+    {
+      "en": "rations",
+      "it": "razioni"
+    },
+    {
+      "en": "American",
+      "it": "americani"
+    },
+    {
+      "en": "soldiers",
+      "it": "soldati"
+    },
+    {
+      "en": "rich",
+      "it": "ricche"
+    },
+    {
+      "en": "bacon",
+      "it": "pancetta"
+    },
+    {
+      "en": "powdered",
+      "it": "in polvere"
+    },
+    {
+      "en": "egg",
+      "it": "uova"
+    },
+    {
+      "en": "played",
+      "it": "giocato (play a part: avere un ruolo)"
+    },
+    {
+      "en": "invention",
+      "it": "invenzione"
+    },
+    {
+      "en": "none",
+      "it": "niente, nessuno"
+    },
+    {
+      "en": "tradition",
+      "it": "tradizione"
+    },
+    {
+      "en": "meaningless",
+      "it": "privo di senso"
+    },
+    {
+      "en": "form",
+      "it": "forma"
+    },
+    {
+      "en": "collective",
+      "it": "collettiva"
+    },
+    {
+      "en": "memory",
+      "it": "memoria"
+    },
+    {
+      "en": "insistence",
+      "it": "insistenza"
+    },
+    {
+      "en": "properly",
+      "it": "come si deve"
+    },
+    {
+      "en": "resisting",
+      "it": "resistere"
+    },
+    {
+      "en": "globalized",
+      "it": "globalizzata"
+    },
+    {
+      "en": "industry",
+      "it": "industria"
+    },
+    {
+      "en": "flattens",
+      "it": "appiattisce"
+    },
+    {
+      "en": "cuisine",
+      "it": "cucina"
+    },
+    {
+      "en": "bland",
+      "it": "insipido"
+    },
+    {
+      "en": "compromise",
+      "it": "compromesso"
+    },
+    {
+      "en": "authenticity",
+      "it": "autenticità"
+    },
+    {
+      "en": "understood",
+      "it": "compresa"
+    },
+    {
+      "en": "living",
+      "it": "viva"
+    },
+    {
+      "en": "conversation",
+      "it": "conversazione"
+    },
+    {
+      "en": "museum",
+      "it": "museo"
+    },
+    {
+      "en": "exhibit",
+      "it": "oggetto esposto"
+    },
+    {
+      "en": "grandmothers",
+      "it": "nonne"
+    },
+    {
+      "en": "invoked",
+      "it": "invocate"
+    },
+    {
+      "en": "guardians",
+      "it": "custodi"
+    },
+    {
+      "en": "improvisers",
+      "it": "improvvisatrici"
+    },
+    {
+      "en": "cooked",
+      "it": "cucinavano"
+    },
+    {
+      "en": "whatever",
+      "it": "qualunque cosa"
+    },
+    {
+      "en": "cheap",
+      "it": "economico"
+    },
+    {
+      "en": "local",
+      "it": "locale"
+    },
+    {
+      "en": "season",
+      "it": "stagione"
+    },
+    {
+      "en": "doubtless",
+      "it": "senza dubbio"
+    },
+    {
+      "en": "baffled",
+      "it": "sconcertate"
+    },
+    {
+      "en": "reverence",
+      "it": "venerazione"
+    },
+    {
+      "en": "accorded",
+      "it": "riservata"
+    },
+    {
+      "en": "gesture",
+      "it": "gesto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "doing",
+      "it": "facendo"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "hard",
+      "it": "difficile, duro"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    }
+  ]
+}

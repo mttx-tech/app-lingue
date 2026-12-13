@@ -2,7 +2,7 @@
 import { z } from 'zod';
 
 const id = z.string().regex(/^[a-z]{2}(\.[a-z0-9-]+)+$/, 'id non valido (es. en.a2.past-simple)');
-const level = z.enum(['A1', 'A2', 'B1', 'B2', 'C1']);
+const level = z.enum(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
 const text = z.string().min(1);
 const example = z.strictObject({ en: text, it: text });
 

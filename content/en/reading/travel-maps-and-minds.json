@@ -1,0 +1,897 @@
+{
+  "id": "en.reading.travel-maps-and-minds",
+  "level": "C2",
+  "topic": "travel",
+  "title": "Lost Without the Blue Dot",
+  "titleIt": "Persi senza il puntino blu",
+  "sentences": [
+    {
+      "en": "For most of human history, finding one's way was a skill that had to be learned, practiced and passed on.",
+      "it": "Per gran parte della storia umana, orientarsi è stata un'abilità da imparare, esercitare e tramandare."
+    },
+    {
+      "en": "Sailors read the stars, shepherds read the hills, and city dwellers built up intricate mental maps of streets they had walked a thousand times.",
+      "it": "I marinai leggevano le stelle, i pastori leggevano le colline, e gli abitanti delle città si costruivano intricate mappe mentali di strade percorse mille volte."
+    },
+    {
+      "en": "Within little more than a decade, the smartphone has rendered much of this knowledge obsolete: a blue dot on a screen now tells us where we are, and a calm voice tells us where to turn.",
+      "it": "In poco più di un decennio lo smartphone ha reso obsoleta gran parte di questo sapere: un puntino blu su uno schermo ora ci dice dove siamo, e una voce calma ci dice dove svoltare."
+    },
+    {
+      "en": "The convenience is undeniable, but some researchers suspect it comes at a cost.",
+      "it": "La comodità è innegabile, ma alcuni ricercatori sospettano che abbia un prezzo.",
+      "p": true
+    },
+    {
+      "en": "Studies of London taxi drivers, who must memorize the city's labyrinth of some twenty-five thousand streets to obtain their license, found that the hippocampus, a region of the brain associated with spatial memory, was measurably larger in experienced drivers than in the general population.",
+      "it": "Alcuni studi sui tassisti di Londra, che per ottenere la licenza devono memorizzare il labirinto di circa venticinquemila strade della città, hanno rilevato che l'ippocampo, una regione del cervello associata alla memoria spaziale, era sensibilmente più grande nei tassisti esperti che nella popolazione generale."
+    },
+    {
+      "en": "If the brain strengthens what it uses, it is reasonable to wonder what happens to the capacities we have handed over to our devices.",
+      "it": "Se il cervello rafforza ciò che usa, è ragionevole chiedersi che cosa succeda alle capacità che abbiamo delegato ai nostri dispositivi."
+    },
+    {
+      "en": "The loss may be more than cognitive.",
+      "it": "La perdita potrebbe essere più che cognitiva.",
+      "p": true
+    },
+    {
+      "en": "Navigating by one's own wits forces a kind of attentiveness to the landscape, to landmarks, slopes and the angle of the sun, that turn-by-turn directions make unnecessary.",
+      "it": "Orientarsi con le proprie forze impone una specie di attenzione al paesaggio, ai punti di riferimento, ai pendii e all'angolazione del sole, che le indicazioni passo passo rendono superflua."
+    },
+    {
+      "en": "Travelers who follow the blue dot arrive more efficiently, but they often cannot say afterwards how they got there, or what they passed on the way.",
+      "it": "I viaggiatori che seguono il puntino blu arrivano in modo più efficiente, ma spesso dopo non sanno dire come ci sono arrivati, né che cosa hanno incontrato lungo la strada."
+    },
+    {
+      "en": "There is a case, then, for occasionally switching the phone off and allowing ourselves to get a little lost, not out of nostalgia, but because getting lost is how places, and perhaps we ourselves, become known.",
+      "it": "C'è quindi un buon motivo per spegnere ogni tanto il telefono e concederci di perderci un po', non per nostalgia, ma perché è perdendosi che i luoghi, e forse noi stessi, si fanno conoscere."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the blue dot",
+      "it": "il puntino blu"
+    },
+    {
+      "en": "a blue dot",
+      "it": "un puntino blu"
+    },
+    {
+      "en": "for most of human history",
+      "it": "per gran parte della storia umana"
+    },
+    {
+      "en": "finding one's way",
+      "it": "orientarsi"
+    },
+    {
+      "en": "had to be learned",
+      "it": "doveva essere imparata"
+    },
+    {
+      "en": "passed on",
+      "it": "tramandata"
+    },
+    {
+      "en": "read the stars",
+      "it": "leggevano le stelle"
+    },
+    {
+      "en": "city dwellers",
+      "it": "abitanti delle città"
+    },
+    {
+      "en": "built up",
+      "it": "si costruivano"
+    },
+    {
+      "en": "intricate mental maps",
+      "it": "intricate mappe mentali"
+    },
+    {
+      "en": "a thousand times",
+      "it": "mille volte"
+    },
+    {
+      "en": "within little more than a decade",
+      "it": "in poco più di un decennio"
+    },
+    {
+      "en": "has rendered much of this knowledge obsolete",
+      "it": "ha reso obsoleta gran parte di questo sapere"
+    },
+    {
+      "en": "on a screen",
+      "it": "su uno schermo"
+    },
+    {
+      "en": "where to turn",
+      "it": "dove svoltare"
+    },
+    {
+      "en": "the convenience is undeniable",
+      "it": "la comodità è innegabile"
+    },
+    {
+      "en": "comes at a cost",
+      "it": "ha un prezzo"
+    },
+    {
+      "en": "London taxi drivers",
+      "it": "tassisti di Londra"
+    },
+    {
+      "en": "must memorize",
+      "it": "devono memorizzare"
+    },
+    {
+      "en": "the city's labyrinth",
+      "it": "il labirinto della città"
+    },
+    {
+      "en": "some twenty-five thousand streets",
+      "it": "circa venticinquemila strade"
+    },
+    {
+      "en": "to obtain their license",
+      "it": "per ottenere la licenza"
+    },
+    {
+      "en": "a region of the brain",
+      "it": "una regione del cervello"
+    },
+    {
+      "en": "associated with",
+      "it": "associata a"
+    },
+    {
+      "en": "spatial memory",
+      "it": "memoria spaziale"
+    },
+    {
+      "en": "was measurably larger",
+      "it": "era sensibilmente più grande"
+    },
+    {
+      "en": "experienced drivers",
+      "it": "tassisti esperti"
+    },
+    {
+      "en": "the general population",
+      "it": "la popolazione generale"
+    },
+    {
+      "en": "it is reasonable to wonder",
+      "it": "è ragionevole chiedersi"
+    },
+    {
+      "en": "have handed over to",
+      "it": "abbiamo delegato a"
+    },
+    {
+      "en": "our devices",
+      "it": "i nostri dispositivi"
+    },
+    {
+      "en": "more than cognitive",
+      "it": "più che cognitiva"
+    },
+    {
+      "en": "by one's own wits",
+      "it": "con le proprie forze"
+    },
+    {
+      "en": "a kind of attentiveness",
+      "it": "una specie di attenzione"
+    },
+    {
+      "en": "the angle of the sun",
+      "it": "l'angolazione del sole"
+    },
+    {
+      "en": "turn-by-turn directions",
+      "it": "indicazioni passo passo"
+    },
+    {
+      "en": "make unnecessary",
+      "it": "rendono superflua"
+    },
+    {
+      "en": "follow the blue dot",
+      "it": "seguono il puntino blu"
+    },
+    {
+      "en": "how they got there",
+      "it": "come ci sono arrivati"
+    },
+    {
+      "en": "on the way",
+      "it": "lungo la strada"
+    },
+    {
+      "en": "there is a case",
+      "it": "c'è un buon motivo"
+    },
+    {
+      "en": "switching the phone off",
+      "it": "spegnere il telefono"
+    },
+    {
+      "en": "allowing ourselves",
+      "it": "concederci"
+    },
+    {
+      "en": "get a little lost",
+      "it": "perderci un po'"
+    },
+    {
+      "en": "out of nostalgia",
+      "it": "per nostalgia"
+    },
+    {
+      "en": "getting lost",
+      "it": "perdersi"
+    },
+    {
+      "en": "we ourselves",
+      "it": "noi stessi"
+    },
+    {
+      "en": "become known",
+      "it": "si fanno conoscere"
+    },
+    {
+      "en": "lost",
+      "it": "persi"
+    },
+    {
+      "en": "blue",
+      "it": "blu"
+    },
+    {
+      "en": "dot",
+      "it": "puntino"
+    },
+    {
+      "en": "human",
+      "it": "umana"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "finding",
+      "it": "trovare"
+    },
+    {
+      "en": "one's",
+      "it": "proprio"
+    },
+    {
+      "en": "skill",
+      "it": "abilità"
+    },
+    {
+      "en": "learned",
+      "it": "imparata"
+    },
+    {
+      "en": "practiced",
+      "it": "esercitata"
+    },
+    {
+      "en": "passed",
+      "it": "tramandata"
+    },
+    {
+      "en": "sailors",
+      "it": "marinai"
+    },
+    {
+      "en": "stars",
+      "it": "stelle"
+    },
+    {
+      "en": "shepherds",
+      "it": "pastori"
+    },
+    {
+      "en": "hills",
+      "it": "colline"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "dwellers",
+      "it": "abitanti"
+    },
+    {
+      "en": "built",
+      "it": "costruito"
+    },
+    {
+      "en": "intricate",
+      "it": "intricate"
+    },
+    {
+      "en": "mental",
+      "it": "mentali"
+    },
+    {
+      "en": "maps",
+      "it": "mappe"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "walked",
+      "it": "percorso a piedi"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "decade",
+      "it": "decennio"
+    },
+    {
+      "en": "smartphone",
+      "it": "smartphone"
+    },
+    {
+      "en": "rendered",
+      "it": "reso"
+    },
+    {
+      "en": "knowledge",
+      "it": "sapere"
+    },
+    {
+      "en": "obsolete",
+      "it": "obsoleto"
+    },
+    {
+      "en": "screen",
+      "it": "schermo"
+    },
+    {
+      "en": "calm",
+      "it": "calma"
+    },
+    {
+      "en": "voice",
+      "it": "voce"
+    },
+    {
+      "en": "turn",
+      "it": "svoltare"
+    },
+    {
+      "en": "convenience",
+      "it": "comodità"
+    },
+    {
+      "en": "undeniable",
+      "it": "innegabile"
+    },
+    {
+      "en": "researchers",
+      "it": "ricercatori"
+    },
+    {
+      "en": "suspect",
+      "it": "sospettano"
+    },
+    {
+      "en": "cost",
+      "it": "costo"
+    },
+    {
+      "en": "studies",
+      "it": "studi"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "taxi",
+      "it": "taxi"
+    },
+    {
+      "en": "drivers",
+      "it": "tassisti, conducenti"
+    },
+    {
+      "en": "memorize",
+      "it": "memorizzare"
+    },
+    {
+      "en": "city's",
+      "it": "della città"
+    },
+    {
+      "en": "labyrinth",
+      "it": "labirinto"
+    },
+    {
+      "en": "twenty-five",
+      "it": "venticinque"
+    },
+    {
+      "en": "obtain",
+      "it": "ottenere"
+    },
+    {
+      "en": "license",
+      "it": "licenza"
+    },
+    {
+      "en": "found",
+      "it": "rilevato"
+    },
+    {
+      "en": "hippocampus",
+      "it": "ippocampo"
+    },
+    {
+      "en": "region",
+      "it": "regione"
+    },
+    {
+      "en": "brain",
+      "it": "cervello"
+    },
+    {
+      "en": "associated",
+      "it": "associata"
+    },
+    {
+      "en": "spatial",
+      "it": "spaziale"
+    },
+    {
+      "en": "memory",
+      "it": "memoria"
+    },
+    {
+      "en": "measurably",
+      "it": "in modo misurabile"
+    },
+    {
+      "en": "larger",
+      "it": "più grande"
+    },
+    {
+      "en": "experienced",
+      "it": "esperti"
+    },
+    {
+      "en": "general",
+      "it": "generale"
+    },
+    {
+      "en": "population",
+      "it": "popolazione"
+    },
+    {
+      "en": "strengthens",
+      "it": "rafforza"
+    },
+    {
+      "en": "uses",
+      "it": "usa"
+    },
+    {
+      "en": "reasonable",
+      "it": "ragionevole"
+    },
+    {
+      "en": "wonder",
+      "it": "chiedersi"
+    },
+    {
+      "en": "happens",
+      "it": "succede"
+    },
+    {
+      "en": "capacities",
+      "it": "capacità"
+    },
+    {
+      "en": "handed",
+      "it": "consegnato (hand over: delegare)"
+    },
+    {
+      "en": "devices",
+      "it": "dispositivi"
+    },
+    {
+      "en": "loss",
+      "it": "perdita"
+    },
+    {
+      "en": "cognitive",
+      "it": "cognitiva"
+    },
+    {
+      "en": "navigating",
+      "it": "orientarsi"
+    },
+    {
+      "en": "wits",
+      "it": "ingegno, forze"
+    },
+    {
+      "en": "forces",
+      "it": "impone"
+    },
+    {
+      "en": "kind",
+      "it": "specie"
+    },
+    {
+      "en": "attentiveness",
+      "it": "attenzione"
+    },
+    {
+      "en": "landscape",
+      "it": "paesaggio"
+    },
+    {
+      "en": "landmarks",
+      "it": "punti di riferimento"
+    },
+    {
+      "en": "slopes",
+      "it": "pendii"
+    },
+    {
+      "en": "angle",
+      "it": "angolazione"
+    },
+    {
+      "en": "sun",
+      "it": "sole"
+    },
+    {
+      "en": "turn-by-turn",
+      "it": "passo passo"
+    },
+    {
+      "en": "directions",
+      "it": "indicazioni"
+    },
+    {
+      "en": "unnecessary",
+      "it": "superflue"
+    },
+    {
+      "en": "travelers",
+      "it": "viaggiatori"
+    },
+    {
+      "en": "follow",
+      "it": "seguono"
+    },
+    {
+      "en": "arrive",
+      "it": "arrivano"
+    },
+    {
+      "en": "efficiently",
+      "it": "in modo efficiente"
+    },
+    {
+      "en": "afterwards",
+      "it": "dopo"
+    },
+    {
+      "en": "case",
+      "it": "buona ragione"
+    },
+    {
+      "en": "occasionally",
+      "it": "ogni tanto"
+    },
+    {
+      "en": "switching",
+      "it": "spegnere (switch off)"
+    },
+    {
+      "en": "phone",
+      "it": "telefono"
+    },
+    {
+      "en": "allowing",
+      "it": "concedere"
+    },
+    {
+      "en": "nostalgia",
+      "it": "nostalgia"
+    },
+    {
+      "en": "getting",
+      "it": "diventare (get lost: perdersi)"
+    },
+    {
+      "en": "places",
+      "it": "luoghi"
+    },
+    {
+      "en": "ourselves",
+      "it": "noi stessi"
+    },
+    {
+      "en": "known",
+      "it": "conosciuto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "within",
+      "it": "entro, nel giro di"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "got",
+      "it": "prese, ottenne, arrivò, diventò"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "tells",
+      "it": "dice, racconta"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    }
+  ]
+}

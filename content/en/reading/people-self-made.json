@@ -1,0 +1,797 @@
+{
+  "id": "en.reading.people-self-made",
+  "level": "C1",
+  "topic": "people",
+  "title": "The Myth of the Self-Made Success",
+  "titleIt": "Il mito di chi si è fatto da sé",
+  "sentences": [
+    {
+      "en": "Few stories are as appealing as that of the self-made individual who rises from nothing through sheer talent and determination.",
+      "it": "Poche storie sono affascinanti quanto quella dell'individuo che si è fatto da sé e parte dal nulla grazie solo al talento e alla determinazione."
+    },
+    {
+      "en": "It flatters those who have succeeded, reassures those who are still trying, and fits neatly into a culture that prizes individual effort above almost everything else.",
+      "it": "Lusinga chi ce l'ha fatta, rassicura chi ci sta ancora provando e si adatta perfettamente a una cultura che apprezza lo sforzo individuale sopra quasi ogni altra cosa."
+    },
+    {
+      "en": "Look more closely at almost any success story, however, and the picture becomes more complicated.",
+      "it": "Se si guarda più da vicino quasi ogni storia di successo, però, il quadro si complica.",
+      "p": true
+    },
+    {
+      "en": "Behind the founder working alone in a garage, there is usually a family that could afford to support an unpaid venture, a good education, or a chance meeting with the right investor.",
+      "it": "Dietro il fondatore che lavora da solo in un garage c'è di solito una famiglia che poteva permettersi di sostenere un'impresa non retribuita, una buona istruzione o un incontro fortunato con l'investitore giusto."
+    },
+    {
+      "en": "Research on social mobility consistently finds that the circumstances of one's birth, from parental income to the neighborhood one grows up in, remain among the strongest predictors of how far one will go.",
+      "it": "Le ricerche sulla mobilità sociale rilevano costantemente che le circostanze della nascita, dal reddito dei genitori al quartiere in cui si cresce, restano tra i fattori che meglio prevedono quanto lontano si arriverà."
+    },
+    {
+      "en": "None of this means that effort is irrelevant.",
+      "it": "Niente di tutto questo significa che l'impegno sia irrilevante.",
+      "p": true
+    },
+    {
+      "en": "Plenty of people with every advantage achieve very little, and some with almost none achieve a great deal.",
+      "it": "Molte persone con ogni vantaggio ottengono pochissimo, e alcune che non ne hanno quasi nessuno ottengono moltissimo."
+    },
+    {
+      "en": "The point is rather that hard work and luck are not opposites but partners, and that the myth becomes harmful when it leads us to conclude that those who have not succeeded simply did not try hard enough.",
+      "it": "Il punto è piuttosto che il duro lavoro e la fortuna non sono opposti ma alleati, e che il mito diventa dannoso quando ci porta a concludere che chi non ce l'ha fatta semplicemente non si è impegnato abbastanza."
+    },
+    {
+      "en": "Acknowledging the role of fortune does not diminish anyone's achievements; if anything, it makes us more generous towards those whose luck has run out.",
+      "it": "Riconoscere il ruolo della fortuna non sminuisce i risultati di nessuno; semmai, ci rende più generosi verso coloro a cui la fortuna ha voltato le spalle."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "few stories are as appealing as",
+      "it": "poche storie sono affascinanti quanto"
+    },
+    {
+      "en": "the self-made individual",
+      "it": "l'individuo che si è fatto da sé"
+    },
+    {
+      "en": "rises from nothing",
+      "it": "parte dal nulla"
+    },
+    {
+      "en": "through sheer talent",
+      "it": "grazie solo al talento"
+    },
+    {
+      "en": "those who have succeeded",
+      "it": "chi ce l'ha fatta"
+    },
+    {
+      "en": "those who are still trying",
+      "it": "chi ci sta ancora provando"
+    },
+    {
+      "en": "fits neatly into",
+      "it": "si adatta perfettamente a"
+    },
+    {
+      "en": "prizes individual effort",
+      "it": "apprezza lo sforzo individuale"
+    },
+    {
+      "en": "above almost everything else",
+      "it": "sopra quasi ogni altra cosa"
+    },
+    {
+      "en": "look more closely at",
+      "it": "se si guarda più da vicino"
+    },
+    {
+      "en": "success story",
+      "it": "storia di successo"
+    },
+    {
+      "en": "the picture becomes more complicated",
+      "it": "il quadro si complica"
+    },
+    {
+      "en": "working alone",
+      "it": "che lavora da solo"
+    },
+    {
+      "en": "could afford to",
+      "it": "poteva permettersi di"
+    },
+    {
+      "en": "an unpaid venture",
+      "it": "un'impresa non retribuita"
+    },
+    {
+      "en": "a good education",
+      "it": "una buona istruzione"
+    },
+    {
+      "en": "a chance meeting",
+      "it": "un incontro fortunato"
+    },
+    {
+      "en": "the right investor",
+      "it": "l'investitore giusto"
+    },
+    {
+      "en": "social mobility",
+      "it": "mobilità sociale"
+    },
+    {
+      "en": "consistently finds",
+      "it": "rileva costantemente"
+    },
+    {
+      "en": "one's birth",
+      "it": "la propria nascita"
+    },
+    {
+      "en": "parental income",
+      "it": "il reddito dei genitori"
+    },
+    {
+      "en": "one grows up in",
+      "it": "in cui si cresce"
+    },
+    {
+      "en": "the strongest predictors of",
+      "it": "i fattori che meglio prevedono"
+    },
+    {
+      "en": "how far one will go",
+      "it": "quanto lontano si arriverà"
+    },
+    {
+      "en": "none of this means",
+      "it": "niente di tutto questo significa"
+    },
+    {
+      "en": "is irrelevant",
+      "it": "sia irrilevante"
+    },
+    {
+      "en": "plenty of people",
+      "it": "molte persone"
+    },
+    {
+      "en": "every advantage",
+      "it": "ogni vantaggio"
+    },
+    {
+      "en": "achieve very little",
+      "it": "ottengono pochissimo"
+    },
+    {
+      "en": "almost none",
+      "it": "quasi nessuno"
+    },
+    {
+      "en": "a great deal",
+      "it": "moltissimo"
+    },
+    {
+      "en": "the point is rather that",
+      "it": "il punto è piuttosto che"
+    },
+    {
+      "en": "hard work",
+      "it": "duro lavoro"
+    },
+    {
+      "en": "not opposites but partners",
+      "it": "non opposti ma alleati"
+    },
+    {
+      "en": "leads us to conclude",
+      "it": "ci porta a concludere"
+    },
+    {
+      "en": "did not try hard enough",
+      "it": "non si è impegnato abbastanza"
+    },
+    {
+      "en": "acknowledging the role of fortune",
+      "it": "riconoscere il ruolo della fortuna"
+    },
+    {
+      "en": "anyone's achievements",
+      "it": "i risultati di chiunque"
+    },
+    {
+      "en": "if anything",
+      "it": "semmai"
+    },
+    {
+      "en": "whose luck has run out",
+      "it": "a cui la fortuna ha voltato le spalle"
+    },
+    {
+      "en": "myth",
+      "it": "mito"
+    },
+    {
+      "en": "self-made",
+      "it": "che si è fatto da sé"
+    },
+    {
+      "en": "success",
+      "it": "successo"
+    },
+    {
+      "en": "stories",
+      "it": "storie"
+    },
+    {
+      "en": "appealing",
+      "it": "affascinanti"
+    },
+    {
+      "en": "individual",
+      "it": "individuo, individuale"
+    },
+    {
+      "en": "rises",
+      "it": "sale, si eleva"
+    },
+    {
+      "en": "sheer",
+      "it": "puro"
+    },
+    {
+      "en": "talent",
+      "it": "talento"
+    },
+    {
+      "en": "determination",
+      "it": "determinazione"
+    },
+    {
+      "en": "flatters",
+      "it": "lusinga"
+    },
+    {
+      "en": "succeeded",
+      "it": "riuscito"
+    },
+    {
+      "en": "reassures",
+      "it": "rassicura"
+    },
+    {
+      "en": "trying",
+      "it": "provando"
+    },
+    {
+      "en": "fits",
+      "it": "si adatta"
+    },
+    {
+      "en": "neatly",
+      "it": "perfettamente"
+    },
+    {
+      "en": "culture",
+      "it": "cultura"
+    },
+    {
+      "en": "prizes",
+      "it": "apprezza"
+    },
+    {
+      "en": "effort",
+      "it": "sforzo, impegno"
+    },
+    {
+      "en": "closely",
+      "it": "da vicino"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "picture",
+      "it": "quadro"
+    },
+    {
+      "en": "becomes",
+      "it": "diventa"
+    },
+    {
+      "en": "complicated",
+      "it": "complicato"
+    },
+    {
+      "en": "founder",
+      "it": "fondatore"
+    },
+    {
+      "en": "working",
+      "it": "lavorando"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    },
+    {
+      "en": "garage",
+      "it": "garage"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "afford",
+      "it": "permettersi"
+    },
+    {
+      "en": "support",
+      "it": "sostenere"
+    },
+    {
+      "en": "unpaid",
+      "it": "non retribuita"
+    },
+    {
+      "en": "venture",
+      "it": "impresa"
+    },
+    {
+      "en": "education",
+      "it": "istruzione"
+    },
+    {
+      "en": "chance",
+      "it": "casuale, fortuito"
+    },
+    {
+      "en": "meeting",
+      "it": "incontro"
+    },
+    {
+      "en": "investor",
+      "it": "investitore"
+    },
+    {
+      "en": "research",
+      "it": "ricerca"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "mobility",
+      "it": "mobilità"
+    },
+    {
+      "en": "consistently",
+      "it": "costantemente"
+    },
+    {
+      "en": "finds",
+      "it": "rileva"
+    },
+    {
+      "en": "circumstances",
+      "it": "circostanze"
+    },
+    {
+      "en": "one's",
+      "it": "di una persona, proprio"
+    },
+    {
+      "en": "birth",
+      "it": "nascita"
+    },
+    {
+      "en": "parental",
+      "it": "dei genitori"
+    },
+    {
+      "en": "income",
+      "it": "reddito"
+    },
+    {
+      "en": "neighborhood",
+      "it": "quartiere"
+    },
+    {
+      "en": "grows",
+      "it": "cresce"
+    },
+    {
+      "en": "remain",
+      "it": "restano"
+    },
+    {
+      "en": "strongest",
+      "it": "più forti"
+    },
+    {
+      "en": "predictors",
+      "it": "fattori predittivi"
+    },
+    {
+      "en": "means",
+      "it": "significa"
+    },
+    {
+      "en": "none",
+      "it": "niente, nessuno"
+    },
+    {
+      "en": "irrelevant",
+      "it": "irrilevante"
+    },
+    {
+      "en": "plenty",
+      "it": "molti (plenty of)"
+    },
+    {
+      "en": "advantage",
+      "it": "vantaggio"
+    },
+    {
+      "en": "achieve",
+      "it": "ottengono"
+    },
+    {
+      "en": "deal",
+      "it": "quantità (a great deal: moltissimo)"
+    },
+    {
+      "en": "point",
+      "it": "punto"
+    },
+    {
+      "en": "hard",
+      "it": "duro"
+    },
+    {
+      "en": "luck",
+      "it": "fortuna"
+    },
+    {
+      "en": "opposites",
+      "it": "opposti"
+    },
+    {
+      "en": "partners",
+      "it": "alleati, soci"
+    },
+    {
+      "en": "harmful",
+      "it": "dannoso"
+    },
+    {
+      "en": "leads",
+      "it": "porta"
+    },
+    {
+      "en": "conclude",
+      "it": "concludere"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "acknowledging",
+      "it": "riconoscere"
+    },
+    {
+      "en": "role",
+      "it": "ruolo"
+    },
+    {
+      "en": "fortune",
+      "it": "fortuna"
+    },
+    {
+      "en": "diminish",
+      "it": "sminuisce"
+    },
+    {
+      "en": "anyone's",
+      "it": "di chiunque"
+    },
+    {
+      "en": "achievements",
+      "it": "risultati, conquiste"
+    },
+    {
+      "en": "generous",
+      "it": "generosi"
+    },
+    {
+      "en": "towards",
+      "it": "verso"
+    },
+    {
+      "en": "whose",
+      "it": "il cui, a cui"
+    },
+    {
+      "en": "run",
+      "it": "finito (run out)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "among",
+      "it": "tra (più di due)"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "great",
+      "it": "ottimo, fantastico"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "makes",
+      "it": "fa, prepara"
+    },
+    {
+      "en": "look",
+      "it": "guardare, sembrare"
+    },
+    {
+      "en": "try",
+      "it": "provare, cercare di"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    }
+  ]
+}

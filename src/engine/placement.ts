@@ -21,15 +21,17 @@ export function nextLesson<T extends { id: string; level: Level }>(lessons: T[],
 }
 
 export function placementResult(answers: { level: Level; correct: boolean }[]): PlacementResult {
-  const scores = levels.map((level) => {
+  // Solo i livelli con domande: il C2 non fa parte del test.
+  const tested = levels.filter((level) => answers.some((a) => a.level === level));
+  const scores = tested.map((level) => {
     const items = answers.filter((a) => a.level === level);
     return { level, correct: items.filter((a) => a.correct).length, total: items.length };
   });
   let mastered: Level | undefined;
   for (const s of scores) {
-    if (s.total === 0 || s.correct / s.total < PASS) break;
+    if (s.correct / s.total < PASS) break;
     mastered = s.level;
   }
-  const start = mastered ? levels[Math.min(levelIndex(mastered) + 1, levels.length - 1)]! : 'A1';
+  const start = mastered ? tested[Math.min(tested.indexOf(mastered) + 1, tested.length - 1)]! : 'A1';
   return { scores, mastered, start };
 }

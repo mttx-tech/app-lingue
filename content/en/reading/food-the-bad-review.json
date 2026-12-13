@@ -1,0 +1,878 @@
+{
+  "id": "en.reading.food-the-bad-review",
+  "level": "C1",
+  "topic": "food",
+  "title": "The Bad Review",
+  "titleIt": "La recensione negativa",
+  "speakers": {
+    "A": "Chef Laura",
+    "B": "Daniel"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "I appreciate you agreeing to meet me. I'll be honest, I wasn't sure you would, after what I wrote on social media.",
+      "it": "Apprezzo che abbia accettato di incontrarmi. Sarò sincera: non ero sicura che l'avrebbe fatto, dopo quello che ho scritto sui social.",
+      "speaker": "A"
+    },
+    {
+      "en": "It was hardly the first angry post I've received. Occupational hazard, I'm afraid.",
+      "it": "Non era certo il primo post arrabbiato che ricevo. Rischi del mestiere, temo.",
+      "speaker": "B"
+    },
+    {
+      "en": "Still, I owe you an apology for the tone. Calling you a failed cook with a laptop was uncalled for.",
+      "it": "Comunque le devo delle scuse per il tono. Darle del cuoco fallito con un portatile è stato fuori luogo.",
+      "speaker": "A"
+    },
+    {
+      "en": "Apology accepted. Though, for the record, I did spend three years in professional kitchens before I started writing.",
+      "it": "Scuse accettate. Anche se, per la cronaca, ho passato tre anni in cucine professionali prima di cominciare a scrivere.",
+      "speaker": "B"
+    },
+    {
+      "en": "Then you'll understand why the review hurt. You described the risotto as \"gluey\" and the service as \"chaotic\".",
+      "it": "Allora capirà perché la recensione mi ha ferito. Ha descritto il risotto come «colloso» e il servizio come «caotico».",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "I stand by both words, I'm afraid. The rice was overcooked, and we waited forty minutes between courses without a word of explanation.",
+      "it": "Confermo entrambe le parole, temo. Il riso era scotto, e abbiamo aspettato quaranta minuti tra una portata e l'altra senza una parola di spiegazione.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's fair. Two of my cooks had walked out that week, and I was trying to run the kitchen with half a team.",
+      "it": "È giusto. Due dei miei cuochi se n'erano andati quella settimana, e cercavo di mandare avanti la cucina con mezza squadra.",
+      "speaker": "A"
+    },
+    {
+      "en": "I had no idea. Had someone told us, I'd have been far more forgiving. Diners will put up with a lot if they're kept informed.",
+      "it": "Non ne avevo idea. Se qualcuno ce l'avesse detto, sarei stato molto più indulgente. I clienti sopportano molto se vengono tenuti informati.",
+      "speaker": "B"
+    },
+    {
+      "en": "Lesson learned. We've rebuilt the team since then, and I've reworked the menu so that it's less ambitious and more consistent.",
+      "it": "Lezione imparata. Da allora abbiamo ricostruito la squadra, e ho rivisto il menù perché sia meno ambizioso e più costante.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Would you consider coming back, anonymously if you prefer, and judging us again?",
+      "it": "Prenderebbe in considerazione di tornare, in anonimo se preferisce, e giudicarci di nuovo?",
+      "speaker": "A"
+    },
+    {
+      "en": "I can't promise a better review, but I can promise a fair one. That's the deal I offer every restaurant.",
+      "it": "Non posso promettere una recensione migliore, ma posso promettere una recensione onesta. È il patto che offro a ogni ristorante.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's all I'm asking for. And I'll make sure the risotto is perfect.",
+      "it": "Non chiedo altro. E farò in modo che il risotto sia perfetto.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I appreciate you agreeing to meet me",
+      "it": "apprezzo che abbia accettato di incontrarmi"
+    },
+    {
+      "en": "I'll be honest",
+      "it": "sarò sincera"
+    },
+    {
+      "en": "I wasn't sure you would",
+      "it": "non ero sicura che l'avrebbe fatto"
+    },
+    {
+      "en": "on social media",
+      "it": "sui social"
+    },
+    {
+      "en": "it was hardly",
+      "it": "non era certo"
+    },
+    {
+      "en": "angry post",
+      "it": "post arrabbiato"
+    },
+    {
+      "en": "occupational hazard",
+      "it": "rischi del mestiere"
+    },
+    {
+      "en": "I'm afraid",
+      "it": "temo"
+    },
+    {
+      "en": "I owe you an apology",
+      "it": "le devo delle scuse"
+    },
+    {
+      "en": "calling you",
+      "it": "darle del"
+    },
+    {
+      "en": "failed cook",
+      "it": "cuoco fallito"
+    },
+    {
+      "en": "was uncalled for",
+      "it": "è stato fuori luogo"
+    },
+    {
+      "en": "apology accepted",
+      "it": "scuse accettate"
+    },
+    {
+      "en": "for the record",
+      "it": "per la cronaca"
+    },
+    {
+      "en": "I did spend",
+      "it": "ho passato davvero"
+    },
+    {
+      "en": "professional kitchens",
+      "it": "cucine professionali"
+    },
+    {
+      "en": "the review hurt",
+      "it": "la recensione mi ha ferito"
+    },
+    {
+      "en": "I stand by",
+      "it": "confermo, sostengo"
+    },
+    {
+      "en": "was overcooked",
+      "it": "era scotto"
+    },
+    {
+      "en": "between courses",
+      "it": "tra una portata e l'altra"
+    },
+    {
+      "en": "without a word of explanation",
+      "it": "senza una parola di spiegazione"
+    },
+    {
+      "en": "that's fair",
+      "it": "è giusto"
+    },
+    {
+      "en": "had walked out",
+      "it": "se n'erano andati"
+    },
+    {
+      "en": "run the kitchen",
+      "it": "mandare avanti la cucina"
+    },
+    {
+      "en": "half a team",
+      "it": "mezza squadra"
+    },
+    {
+      "en": "I had no idea",
+      "it": "non ne avevo idea"
+    },
+    {
+      "en": "had someone told us",
+      "it": "se qualcuno ce l'avesse detto"
+    },
+    {
+      "en": "far more forgiving",
+      "it": "molto più indulgente"
+    },
+    {
+      "en": "will put up with a lot",
+      "it": "sopportano molto"
+    },
+    {
+      "en": "kept informed",
+      "it": "tenuti informati"
+    },
+    {
+      "en": "lesson learned",
+      "it": "lezione imparata"
+    },
+    {
+      "en": "since then",
+      "it": "da allora"
+    },
+    {
+      "en": "reworked the menu",
+      "it": "ho rivisto il menù"
+    },
+    {
+      "en": "so that",
+      "it": "in modo che"
+    },
+    {
+      "en": "less ambitious",
+      "it": "meno ambizioso"
+    },
+    {
+      "en": "more consistent",
+      "it": "più costante"
+    },
+    {
+      "en": "would you consider coming back",
+      "it": "prenderebbe in considerazione di tornare"
+    },
+    {
+      "en": "if you prefer",
+      "it": "se preferisce"
+    },
+    {
+      "en": "a fair one",
+      "it": "una onesta"
+    },
+    {
+      "en": "the deal I offer",
+      "it": "il patto che offro"
+    },
+    {
+      "en": "that's all I'm asking for",
+      "it": "non chiedo altro"
+    },
+    {
+      "en": "I'll make sure",
+      "it": "farò in modo"
+    },
+    {
+      "en": "Chef Laura",
+      "it": "la chef Laura"
+    },
+    {
+      "en": "Daniel",
+      "it": "Daniel (nome)"
+    },
+    {
+      "en": "review",
+      "it": "recensione"
+    },
+    {
+      "en": "appreciate",
+      "it": "apprezzo"
+    },
+    {
+      "en": "agreeing",
+      "it": "accettare"
+    },
+    {
+      "en": "meet",
+      "it": "incontrare"
+    },
+    {
+      "en": "honest",
+      "it": "sincera"
+    },
+    {
+      "en": "sure",
+      "it": "sicura"
+    },
+    {
+      "en": "wrote",
+      "it": "scritto"
+    },
+    {
+      "en": "social",
+      "it": "sociali"
+    },
+    {
+      "en": "media",
+      "it": "media (social media: i social)"
+    },
+    {
+      "en": "hardly",
+      "it": "a malapena, non certo"
+    },
+    {
+      "en": "angry",
+      "it": "arrabbiato"
+    },
+    {
+      "en": "post",
+      "it": "post, messaggio"
+    },
+    {
+      "en": "received",
+      "it": "ricevuto"
+    },
+    {
+      "en": "occupational",
+      "it": "professionale"
+    },
+    {
+      "en": "hazard",
+      "it": "rischio"
+    },
+    {
+      "en": "afraid",
+      "it": "timoroso (I'm afraid: temo)"
+    },
+    {
+      "en": "owe",
+      "it": "devo"
+    },
+    {
+      "en": "apology",
+      "it": "scuse"
+    },
+    {
+      "en": "tone",
+      "it": "tono"
+    },
+    {
+      "en": "calling",
+      "it": "chiamare"
+    },
+    {
+      "en": "failed",
+      "it": "fallito"
+    },
+    {
+      "en": "cook",
+      "it": "cuoco"
+    },
+    {
+      "en": "laptop",
+      "it": "portatile"
+    },
+    {
+      "en": "uncalled",
+      "it": "fuori luogo (uncalled for)"
+    },
+    {
+      "en": "accepted",
+      "it": "accettate"
+    },
+    {
+      "en": "record",
+      "it": "cronaca, registrazione"
+    },
+    {
+      "en": "spend",
+      "it": "passare"
+    },
+    {
+      "en": "professional",
+      "it": "professionali"
+    },
+    {
+      "en": "kitchens",
+      "it": "cucine"
+    },
+    {
+      "en": "started",
+      "it": "cominciato"
+    },
+    {
+      "en": "writing",
+      "it": "scrivere"
+    },
+    {
+      "en": "understand",
+      "it": "capirà"
+    },
+    {
+      "en": "hurt",
+      "it": "ferito"
+    },
+    {
+      "en": "described",
+      "it": "descritto"
+    },
+    {
+      "en": "risotto",
+      "it": "risotto"
+    },
+    {
+      "en": "gluey",
+      "it": "colloso"
+    },
+    {
+      "en": "service",
+      "it": "servizio"
+    },
+    {
+      "en": "chaotic",
+      "it": "caotico"
+    },
+    {
+      "en": "stand",
+      "it": "sostenere (stand by)"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "rice",
+      "it": "riso"
+    },
+    {
+      "en": "overcooked",
+      "it": "scotto"
+    },
+    {
+      "en": "waited",
+      "it": "aspettato"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "courses",
+      "it": "portate"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "explanation",
+      "it": "spiegazione"
+    },
+    {
+      "en": "fair",
+      "it": "giusto, onesto"
+    },
+    {
+      "en": "cooks",
+      "it": "cuochi"
+    },
+    {
+      "en": "walked",
+      "it": "camminato (walk out: andarsene)"
+    },
+    {
+      "en": "trying",
+      "it": "cercando"
+    },
+    {
+      "en": "run",
+      "it": "mandare avanti"
+    },
+    {
+      "en": "kitchen",
+      "it": "cucina"
+    },
+    {
+      "en": "team",
+      "it": "squadra"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "told",
+      "it": "detto"
+    },
+    {
+      "en": "forgiving",
+      "it": "indulgente"
+    },
+    {
+      "en": "diners",
+      "it": "clienti di un ristorante"
+    },
+    {
+      "en": "put",
+      "it": "mettere (put up with: sopportare)"
+    },
+    {
+      "en": "kept",
+      "it": "tenuti"
+    },
+    {
+      "en": "informed",
+      "it": "informati"
+    },
+    {
+      "en": "lesson",
+      "it": "lezione"
+    },
+    {
+      "en": "learned",
+      "it": "imparata"
+    },
+    {
+      "en": "rebuilt",
+      "it": "ricostruito"
+    },
+    {
+      "en": "reworked",
+      "it": "rivisto"
+    },
+    {
+      "en": "menu",
+      "it": "menù"
+    },
+    {
+      "en": "ambitious",
+      "it": "ambizioso"
+    },
+    {
+      "en": "consistent",
+      "it": "costante"
+    },
+    {
+      "en": "consider",
+      "it": "considerare"
+    },
+    {
+      "en": "coming",
+      "it": "tornare (coming back)"
+    },
+    {
+      "en": "anonymously",
+      "it": "in anonimo"
+    },
+    {
+      "en": "prefer",
+      "it": "preferisce"
+    },
+    {
+      "en": "judging",
+      "it": "giudicare"
+    },
+    {
+      "en": "promise",
+      "it": "promettere"
+    },
+    {
+      "en": "deal",
+      "it": "patto, accordo"
+    },
+    {
+      "en": "offer",
+      "it": "offro"
+    },
+    {
+      "en": "restaurant",
+      "it": "ristorante"
+    },
+    {
+      "en": "asking",
+      "it": "chiedendo"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "they're",
+      "it": "loro sono"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "wasn't",
+      "it": "non era"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "we've",
+      "it": "noi abbiamo"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "you'll",
+      "it": "tu + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "lot",
+      "it": "sacco (a lot of: molto)"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "half",
+      "it": "mezzo, metà"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    }
+  ]
+}

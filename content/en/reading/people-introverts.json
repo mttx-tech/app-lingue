@@ -1,0 +1,761 @@
+{
+  "id": "en.reading.people-introverts",
+  "level": "C1",
+  "topic": "people",
+  "title": "Quiet in a Loud World",
+  "titleIt": "Silenziosi in un mondo rumoroso",
+  "sentences": [
+    {
+      "en": "Open-plan offices, group brainstorming sessions and networking events all rest on a shared assumption: that good ideas emerge from constant interaction.",
+      "it": "Uffici open space, sessioni di brainstorming di gruppo ed eventi di networking poggiano tutti su un presupposto comune: che le buone idee nascano dall'interazione continua."
+    },
+    {
+      "en": "For roughly a third of the population, however, such environments can be not merely uncomfortable but genuinely exhausting.",
+      "it": "Per circa un terzo della popolazione, però, ambienti del genere possono essere non solo scomodi ma davvero sfiancanti."
+    },
+    {
+      "en": "Introversion is frequently confused with shyness, yet the two are quite distinct.",
+      "it": "L'introversione viene spesso confusa con la timidezza, eppure le due cose sono ben distinte.",
+      "p": true
+    },
+    {
+      "en": "Shyness is a fear of social judgment; introversion has more to do with how people recharge their energy.",
+      "it": "La timidezza è la paura del giudizio altrui; l'introversione ha più a che fare con il modo in cui le persone ricaricano le energie."
+    },
+    {
+      "en": "An extrovert tends to come away from a lively party feeling energized, whereas an introvert, even one who has thoroughly enjoyed it, often needs time alone afterwards to recover.",
+      "it": "Un estroverso tende a uscire da una festa animata pieno di energia, mentre un introverso, anche se si è divertito moltissimo, ha spesso bisogno di stare da solo dopo per riprendersi."
+    },
+    {
+      "en": "Many introverts are perfectly sociable; they simply prefer deep conversations with a few people to small talk with many.",
+      "it": "Molti introversi sono perfettamente socievoli; semplicemente preferiscono conversazioni profonde con poche persone alle chiacchiere superficiali con molte."
+    },
+    {
+      "en": "In schools and workplaces that reward whoever speaks first and loudest, these qualities are easily overlooked.",
+      "it": "Nelle scuole e nei luoghi di lavoro che premiano chi parla per primo e più forte, queste qualità passano facilmente inosservate.",
+      "p": true
+    },
+    {
+      "en": "Yet introverts often bring precisely the strengths that noisy environments lack: the patience to listen, the capacity for sustained concentration, and a tendency to think before speaking.",
+      "it": "Eppure gli introversi portano spesso proprio i punti di forza che mancano agli ambienti rumorosi: la pazienza di ascoltare, la capacità di concentrarsi a lungo e la tendenza a riflettere prima di parlare."
+    },
+    {
+      "en": "A team made up entirely of extroverts may generate plenty of ideas, but it may also need someone quietly asking whether any of them actually work.",
+      "it": "Una squadra composta solo da estroversi può produrre molte idee, ma può anche aver bisogno di qualcuno che chieda, con calma, se qualcuna di esse funziona davvero."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "open-plan offices",
+      "it": "uffici open space"
+    },
+    {
+      "en": "group brainstorming sessions",
+      "it": "sessioni di brainstorming di gruppo"
+    },
+    {
+      "en": "networking events",
+      "it": "eventi di networking"
+    },
+    {
+      "en": "rest on",
+      "it": "poggiano su"
+    },
+    {
+      "en": "a shared assumption",
+      "it": "un presupposto comune"
+    },
+    {
+      "en": "emerge from",
+      "it": "nascono da"
+    },
+    {
+      "en": "constant interaction",
+      "it": "interazione continua"
+    },
+    {
+      "en": "roughly a third of the population",
+      "it": "circa un terzo della popolazione"
+    },
+    {
+      "en": "such environments",
+      "it": "ambienti del genere"
+    },
+    {
+      "en": "not merely",
+      "it": "non solo"
+    },
+    {
+      "en": "genuinely exhausting",
+      "it": "davvero sfiancanti"
+    },
+    {
+      "en": "is frequently confused with",
+      "it": "viene spesso confusa con"
+    },
+    {
+      "en": "quite distinct",
+      "it": "ben distinte"
+    },
+    {
+      "en": "a fear of social judgment",
+      "it": "la paura del giudizio altrui"
+    },
+    {
+      "en": "has more to do with",
+      "it": "ha più a che fare con"
+    },
+    {
+      "en": "recharge their energy",
+      "it": "ricaricano le energie"
+    },
+    {
+      "en": "come away from",
+      "it": "uscire da"
+    },
+    {
+      "en": "a lively party",
+      "it": "una festa animata"
+    },
+    {
+      "en": "feeling energized",
+      "it": "pieno di energia"
+    },
+    {
+      "en": "has thoroughly enjoyed it",
+      "it": "si è divertito moltissimo"
+    },
+    {
+      "en": "time alone",
+      "it": "tempo da solo"
+    },
+    {
+      "en": "to recover",
+      "it": "per riprendersi"
+    },
+    {
+      "en": "perfectly sociable",
+      "it": "perfettamente socievoli"
+    },
+    {
+      "en": "deep conversations",
+      "it": "conversazioni profonde"
+    },
+    {
+      "en": "a few people",
+      "it": "poche persone"
+    },
+    {
+      "en": "small talk",
+      "it": "chiacchiere superficiali"
+    },
+    {
+      "en": "whoever speaks first and loudest",
+      "it": "chi parla per primo e più forte"
+    },
+    {
+      "en": "are easily overlooked",
+      "it": "passano facilmente inosservate"
+    },
+    {
+      "en": "precisely the strengths",
+      "it": "proprio i punti di forza"
+    },
+    {
+      "en": "noisy environments lack",
+      "it": "mancano agli ambienti rumorosi"
+    },
+    {
+      "en": "the patience to listen",
+      "it": "la pazienza di ascoltare"
+    },
+    {
+      "en": "the capacity for sustained concentration",
+      "it": "la capacità di concentrarsi a lungo"
+    },
+    {
+      "en": "a tendency to think before speaking",
+      "it": "la tendenza a riflettere prima di parlare"
+    },
+    {
+      "en": "made up entirely of",
+      "it": "composta solo da"
+    },
+    {
+      "en": "plenty of ideas",
+      "it": "molte idee"
+    },
+    {
+      "en": "quietly asking",
+      "it": "che chieda con calma"
+    },
+    {
+      "en": "any of them",
+      "it": "qualcuna di esse"
+    },
+    {
+      "en": "actually work",
+      "it": "funzionano davvero"
+    },
+    {
+      "en": "plenty",
+      "it": "molte (plenty of)"
+    },
+    {
+      "en": "open-plan",
+      "it": "open space, senza pareti"
+    },
+    {
+      "en": "offices",
+      "it": "uffici"
+    },
+    {
+      "en": "group",
+      "it": "gruppo"
+    },
+    {
+      "en": "brainstorming",
+      "it": "brainstorming"
+    },
+    {
+      "en": "sessions",
+      "it": "sessioni"
+    },
+    {
+      "en": "networking",
+      "it": "networking, rete di contatti"
+    },
+    {
+      "en": "events",
+      "it": "eventi"
+    },
+    {
+      "en": "rest",
+      "it": "poggiano"
+    },
+    {
+      "en": "shared",
+      "it": "comune, condiviso"
+    },
+    {
+      "en": "assumption",
+      "it": "presupposto"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "emerge",
+      "it": "nascono, emergono"
+    },
+    {
+      "en": "constant",
+      "it": "continua"
+    },
+    {
+      "en": "interaction",
+      "it": "interazione"
+    },
+    {
+      "en": "roughly",
+      "it": "circa"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "population",
+      "it": "popolazione"
+    },
+    {
+      "en": "environments",
+      "it": "ambienti"
+    },
+    {
+      "en": "merely",
+      "it": "semplicemente"
+    },
+    {
+      "en": "uncomfortable",
+      "it": "scomodi"
+    },
+    {
+      "en": "genuinely",
+      "it": "davvero"
+    },
+    {
+      "en": "exhausting",
+      "it": "sfiancanti"
+    },
+    {
+      "en": "introversion",
+      "it": "introversione"
+    },
+    {
+      "en": "frequently",
+      "it": "spesso"
+    },
+    {
+      "en": "confused",
+      "it": "confusa"
+    },
+    {
+      "en": "shyness",
+      "it": "timidezza"
+    },
+    {
+      "en": "distinct",
+      "it": "distinte"
+    },
+    {
+      "en": "fear",
+      "it": "paura"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "judgment",
+      "it": "giudizio"
+    },
+    {
+      "en": "recharge",
+      "it": "ricaricano"
+    },
+    {
+      "en": "energy",
+      "it": "energia"
+    },
+    {
+      "en": "extrovert",
+      "it": "estroverso"
+    },
+    {
+      "en": "tends",
+      "it": "tende"
+    },
+    {
+      "en": "lively",
+      "it": "animata"
+    },
+    {
+      "en": "party",
+      "it": "festa"
+    },
+    {
+      "en": "feeling",
+      "it": "sentendosi"
+    },
+    {
+      "en": "energized",
+      "it": "pieno di energia"
+    },
+    {
+      "en": "whereas",
+      "it": "mentre"
+    },
+    {
+      "en": "introvert",
+      "it": "introverso"
+    },
+    {
+      "en": "thoroughly",
+      "it": "moltissimo, del tutto"
+    },
+    {
+      "en": "enjoyed",
+      "it": "divertito, goduto"
+    },
+    {
+      "en": "afterwards",
+      "it": "dopo"
+    },
+    {
+      "en": "recover",
+      "it": "riprendersi"
+    },
+    {
+      "en": "introverts",
+      "it": "introversi"
+    },
+    {
+      "en": "perfectly",
+      "it": "perfettamente"
+    },
+    {
+      "en": "sociable",
+      "it": "socievoli"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "prefer",
+      "it": "preferiscono"
+    },
+    {
+      "en": "deep",
+      "it": "profonde"
+    },
+    {
+      "en": "conversations",
+      "it": "conversazioni"
+    },
+    {
+      "en": "talk",
+      "it": "chiacchiere"
+    },
+    {
+      "en": "schools",
+      "it": "scuole"
+    },
+    {
+      "en": "workplaces",
+      "it": "luoghi di lavoro"
+    },
+    {
+      "en": "reward",
+      "it": "premiano"
+    },
+    {
+      "en": "whoever",
+      "it": "chiunque"
+    },
+    {
+      "en": "speaks",
+      "it": "parla"
+    },
+    {
+      "en": "loudest",
+      "it": "più forte"
+    },
+    {
+      "en": "qualities",
+      "it": "qualità"
+    },
+    {
+      "en": "easily",
+      "it": "facilmente"
+    },
+    {
+      "en": "overlooked",
+      "it": "trascurate"
+    },
+    {
+      "en": "bring",
+      "it": "portano"
+    },
+    {
+      "en": "precisely",
+      "it": "proprio"
+    },
+    {
+      "en": "strengths",
+      "it": "punti di forza"
+    },
+    {
+      "en": "noisy",
+      "it": "rumorosi"
+    },
+    {
+      "en": "lack",
+      "it": "mancano"
+    },
+    {
+      "en": "patience",
+      "it": "pazienza"
+    },
+    {
+      "en": "capacity",
+      "it": "capacità"
+    },
+    {
+      "en": "sustained",
+      "it": "prolungata"
+    },
+    {
+      "en": "concentration",
+      "it": "concentrazione"
+    },
+    {
+      "en": "tendency",
+      "it": "tendenza"
+    },
+    {
+      "en": "speaking",
+      "it": "parlare"
+    },
+    {
+      "en": "team",
+      "it": "squadra"
+    },
+    {
+      "en": "entirely",
+      "it": "interamente"
+    },
+    {
+      "en": "extroverts",
+      "it": "estroversi"
+    },
+    {
+      "en": "generate",
+      "it": "produrre"
+    },
+    {
+      "en": "quietly",
+      "it": "con calma"
+    },
+    {
+      "en": "asking",
+      "it": "chiedendo"
+    },
+    {
+      "en": "actually",
+      "it": "davvero"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "quite",
+      "it": "piuttosto, abbastanza"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "think",
+      "it": "pensare, credere"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    },
+    {
+      "en": "needs",
+      "it": "ha bisogno di"
+    },
+    {
+      "en": "listen",
+      "it": "ascoltare"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

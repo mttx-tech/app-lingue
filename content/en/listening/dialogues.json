@@ -647,6 +647,339 @@
           "answer": "Fa fatica a delegare"
         }
       ]
+    },
+    {
+      "id": "en.dlg.c1-raise",
+      "level": "C1",
+      "title": "Chiedere un aumento",
+      "situation": "Marta chiede al suo capo un aumento di stipendio.",
+      "speakers": {
+        "A": "Marta",
+        "B": "Mr. Hughes"
+      },
+      "male": "B",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Thanks for seeing me, Mr. Hughes. I wanted to discuss my salary.",
+          "it": "Grazie di avermi ricevuta, signor Hughes. Volevo parlare del mio stipendio."
+        },
+        {
+          "speaker": "B",
+          "en": "Of course. Go ahead, I'm listening.",
+          "it": "Certo. Dica pure, la ascolto."
+        },
+        {
+          "speaker": "A",
+          "en": "Over the past year I've taken on the training of new staff, on top of my usual responsibilities.",
+          "it": "Nell'ultimo anno mi sono occupata della formazione del nuovo personale, oltre alle mie solite responsabilità."
+        },
+        {
+          "speaker": "A",
+          "en": "I've also looked at what similar roles pay elsewhere, and I'm currently about ten percent below the market rate.",
+          "it": "Ho anche guardato quanto pagano altrove ruoli simili, e al momento sono circa il dieci per cento sotto la media del mercato."
+        },
+        {
+          "speaker": "B",
+          "en": "I appreciate you doing your homework. You're right that your role has grown considerably.",
+          "it": "Apprezzo che si sia documentata. Ha ragione: il suo ruolo è cresciuto parecchio."
+        },
+        {
+          "speaker": "B",
+          "en": "The difficulty is that budgets are frozen until the new financial year, which starts in April.",
+          "it": "Il problema è che i budget sono congelati fino al nuovo anno finanziario, che comincia ad aprile."
+        },
+        {
+          "speaker": "A",
+          "en": "I understand. Would it be possible to agree on the increase now, so that it takes effect in April?",
+          "it": "Capisco. Sarebbe possibile concordare l'aumento adesso, in modo che entri in vigore ad aprile?"
+        },
+        {
+          "speaker": "B",
+          "en": "That seems reasonable. I'll put it in writing, and in the meantime I'll see if we can offer you an extra day of leave.",
+          "it": "Mi sembra ragionevole. Lo metto per iscritto, e nel frattempo vedo se possiamo offrirle un giorno di ferie in più."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Perché Marta chiede un aumento?",
+          "options": [
+            "Ha più responsabilità ed è pagata meno della media",
+            "Vuole cambiare reparto",
+            "Ha ricevuto un'offerta da un'altra azienda"
+          ],
+          "answer": "Ha più responsabilità ed è pagata meno della media"
+        },
+        {
+          "prompt": "Perché non si può dare l'aumento subito?",
+          "options": [
+            "I budget sono congelati fino ad aprile",
+            "Il capo non è d'accordo",
+            "Marta lavora lì da poco"
+          ],
+          "answer": "I budget sono congelati fino ad aprile"
+        },
+        {
+          "prompt": "Cosa propone il signor Hughes nel frattempo?",
+          "options": [
+            "Un giorno di ferie in più",
+            "Un bonus in denaro",
+            "Un nuovo ufficio"
+          ],
+          "answer": "Un giorno di ferie in più"
+        }
+      ]
+    },
+    {
+      "id": "en.dlg.c1-insurance",
+      "level": "C1",
+      "title": "La denuncia all'assicurazione",
+      "situation": "Paolo telefona all'assicurazione dopo un piccolo incidente.",
+      "speakers": {
+        "A": "Operatrice",
+        "B": "Paolo"
+      },
+      "male": "B",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Good morning, claims department. How can I help you?",
+          "it": "Buongiorno, ufficio sinistri. Come posso aiutarla?"
+        },
+        {
+          "speaker": "B",
+          "en": "Hi, I'd like to report an accident. Someone backed into my car in a parking lot yesterday.",
+          "it": "Buongiorno, vorrei denunciare un incidente. Ieri qualcuno mi ha urtato la macchina in retromarcia in un parcheggio."
+        },
+        {
+          "speaker": "A",
+          "en": "I'm sorry to hear that. Was anyone injured?",
+          "it": "Mi dispiace. Qualcuno si è fatto male?"
+        },
+        {
+          "speaker": "B",
+          "en": "No, thankfully. But the rear bumper is badly dented and one of the lights is broken.",
+          "it": "No, per fortuna. Ma il paraurti posteriore è molto ammaccato e uno dei fanali è rotto."
+        },
+        {
+          "speaker": "A",
+          "en": "Did you manage to get the other driver's details?",
+          "it": "È riuscito a prendere i dati dell'altro conducente?"
+        },
+        {
+          "speaker": "B",
+          "en": "Yes, we exchanged insurance information, and I took photos of both cars.",
+          "it": "Sì, ci siamo scambiati i dati dell'assicurazione e ho fatto le foto a tutte e due le macchine."
+        },
+        {
+          "speaker": "A",
+          "en": "That's very helpful. I'll open a claim and email you a form. Once you send back the photos, an assessor will contact you within three working days.",
+          "it": "Molto utile. Apro una pratica e le mando un modulo per email. Quando ci rimanda le foto, un perito la contatterà entro tre giorni lavorativi."
+        },
+        {
+          "speaker": "B",
+          "en": "And will I be able to get a rental car in the meantime?",
+          "it": "E nel frattempo potrò avere un'auto sostitutiva?"
+        },
+        {
+          "speaker": "A",
+          "en": "Your policy covers a rental for up to ten days, provided the repair is done at one of our partner garages.",
+          "it": "La sua polizza copre un'auto a noleggio fino a dieci giorni, a condizione che la riparazione venga fatta in una delle nostre officine convenzionate."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Cosa è successo alla macchina di Paolo?",
+          "options": [
+            "Qualcuno l'ha urtata in un parcheggio",
+            "È stata rubata",
+            "Si è guastata in autostrada"
+          ],
+          "answer": "Qualcuno l'ha urtata in un parcheggio"
+        },
+        {
+          "prompt": "Cosa deve mandare Paolo all'assicurazione?",
+          "options": [
+            "Le foto delle macchine",
+            "Il libretto di circolazione",
+            "Una copia della patente"
+          ],
+          "answer": "Le foto delle macchine"
+        },
+        {
+          "prompt": "A quale condizione l'auto sostitutiva è coperta?",
+          "options": [
+            "Se la riparazione si fa in un'officina convenzionata",
+            "Se l'incidente è avvenuto in città",
+            "Se paga un supplemento"
+          ],
+          "answer": "Se la riparazione si fa in un'officina convenzionata"
+        }
+      ]
+    },
+    {
+      "id": "en.dlg.c2-radio-debate",
+      "level": "C2",
+      "title": "Un dibattito alla radio",
+      "situation": "Una conduttrice radiofonica intervista un economista sulla settimana lavorativa di quattro giorni.",
+      "speakers": {
+        "A": "Conduttrice",
+        "B": "David Marsh"
+      },
+      "male": "B",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Joining me now is the economist David Marsh. David, would a four-day working week actually work?",
+          "it": "È con me l'economista David Marsh. David, una settimana lavorativa di quattro giorni funzionerebbe davvero?"
+        },
+        {
+          "speaker": "B",
+          "en": "It depends entirely on how it's implemented. The trials so far have been encouraging, but they've largely involved office-based companies that volunteered to take part.",
+          "it": "Dipende interamente da come viene attuata. Le sperimentazioni finora sono state incoraggianti, ma hanno riguardato soprattutto aziende d'ufficio che si sono offerte volontarie."
+        },
+        {
+          "speaker": "A",
+          "en": "So you suspect the results might be somewhat flattering?",
+          "it": "Quindi sospetta che i risultati possano essere un po' troppo lusinghieri?"
+        },
+        {
+          "speaker": "B",
+          "en": "Inevitably. Firms that expect it to succeed are more likely to sign up, and more likely to make it work. Whether a hospital or a factory could do the same is another matter altogether.",
+          "it": "Inevitabilmente. Le aziende che si aspettano un successo sono più propense ad aderire, e a farlo funzionare. Se un ospedale o una fabbrica possano fare lo stesso è tutta un'altra questione."
+        },
+        {
+          "speaker": "A",
+          "en": "Supporters argue that productivity rises because people are less exhausted.",
+          "it": "I sostenitori affermano che la produttività aumenta perché le persone sono meno sfinite."
+        },
+        {
+          "speaker": "B",
+          "en": "There's some truth in that. Much of the working week, frankly, is taken up by meetings that could have been emails. Cutting a day forces companies to confront that.",
+          "it": "C'è del vero. Gran parte della settimana lavorativa, francamente, se ne va in riunioni che avrebbero potuto essere email. Togliere un giorno costringe le aziende ad affrontare il problema."
+        },
+        {
+          "speaker": "A",
+          "en": "And your overall verdict?",
+          "it": "E il suo giudizio complessivo?"
+        },
+        {
+          "speaker": "B",
+          "en": "Cautiously optimistic. I'd rather see it extended gradually, sector by sector, than imposed across the board by law.",
+          "it": "Cautamente ottimista. Preferirei vederla estesa gradualmente, settore per settore, piuttosto che imposta a tutti per legge."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Perché l'economista è prudente sui risultati delle sperimentazioni?",
+          "options": [
+            "Le aziende partecipanti si erano offerte volontarie",
+            "I dati sono stati falsificati",
+            "Le sperimentazioni sono durate pochi giorni"
+          ],
+          "answer": "Le aziende partecipanti si erano offerte volontarie"
+        },
+        {
+          "prompt": "Secondo lui, perché la settimana corta può aumentare la produttività?",
+          "options": [
+            "Costringe le aziende a eliminare le riunioni inutili",
+            "I dipendenti lavorano più ore al giorno",
+            "Gli stipendi aumentano"
+          ],
+          "answer": "Costringe le aziende a eliminare le riunioni inutili"
+        },
+        {
+          "prompt": "Come vorrebbe introdurre la settimana corta?",
+          "options": [
+            "Gradualmente, settore per settore",
+            "Subito, per legge",
+            "Solo negli ospedali"
+          ],
+          "answer": "Gradualmente, settore per settore"
+        }
+      ]
+    },
+    {
+      "id": "en.dlg.c2-bad-news",
+      "level": "C2",
+      "title": "Dare una cattiva notizia",
+      "situation": "Daniel deve dire a una cliente importante che il progetto è in ritardo.",
+      "speakers": {
+        "A": "Daniel",
+        "B": "Ms. Klein"
+      },
+      "male": "A",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Ms. Klein, I'll come straight to the point: we're not going to meet the March deadline.",
+          "it": "Signora Klein, vengo subito al punto: non riusciremo a rispettare la scadenza di marzo."
+        },
+        {
+          "speaker": "B",
+          "en": "I see. I can't pretend that's welcome news. How far behind are you?",
+          "it": "Capisco. Non posso fingere che sia una bella notizia. Quanto siete in ritardo?"
+        },
+        {
+          "speaker": "A",
+          "en": "About six weeks. One of our suppliers went bankrupt, and finding a replacement took longer than we'd anticipated.",
+          "it": "Circa sei settimane. Uno dei nostri fornitori è fallito, e trovare un sostituto ha richiesto più tempo del previsto."
+        },
+        {
+          "speaker": "B",
+          "en": "That's unfortunate, but surely it's precisely the kind of risk your contingency plan was meant to cover.",
+          "it": "È un peccato, ma di sicuro è proprio il tipo di rischio che il vostro piano di emergenza doveva coprire."
+        },
+        {
+          "speaker": "A",
+          "en": "It was, and I'll be the first to admit it fell short. That's why I'd like to propose some compensation rather than simply ask for your patience.",
+          "it": "Lo era, e sono il primo ad ammettere che non è stato all'altezza. Per questo vorrei proporre una compensazione, invece di chiederle semplicemente di avere pazienza."
+        },
+        {
+          "speaker": "B",
+          "en": "I'm listening.",
+          "it": "La ascolto."
+        },
+        {
+          "speaker": "A",
+          "en": "We'd waive our fees for the second phase and assign two additional engineers, so that the delay doesn't spill over into the rest of the schedule.",
+          "it": "Rinunceremmo ai nostri compensi per la seconda fase e assegneremmo due ingegneri in più, perché il ritardo non si ripercuota sul resto del calendario."
+        },
+        {
+          "speaker": "B",
+          "en": "That goes some way towards restoring my confidence. I'll need it all in writing by Friday, though, and weekly progress reports from now on.",
+          "it": "Questo mi restituisce in parte la fiducia. Però mi servirà tutto per iscritto entro venerdì, e da ora in poi delle relazioni settimanali sull'avanzamento."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Perché il progetto è in ritardo?",
+          "options": [
+            "Un fornitore è fallito e ci è voluto tempo per sostituirlo",
+            "Gli ingegneri erano in sciopero",
+            "La cliente ha cambiato i requisiti"
+          ],
+          "answer": "Un fornitore è fallito e ci è voluto tempo per sostituirlo"
+        },
+        {
+          "prompt": "Cosa rimprovera la signora Klein?",
+          "options": [
+            "Il piano di emergenza non ha funzionato",
+            "Daniel non l'ha avvisata prima",
+            "Il prezzo è troppo alto"
+          ],
+          "answer": "Il piano di emergenza non ha funzionato"
+        },
+        {
+          "prompt": "Cosa chiede la signora Klein alla fine?",
+          "options": [
+            "Tutto per iscritto e relazioni settimanali",
+            "Uno sconto della metà",
+            "Di cambiare fornitore"
+          ],
+          "answer": "Tutto per iscritto e relazioni settimanali"
+        }
+      ]
     }
   ]
 }

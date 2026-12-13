@@ -1,0 +1,850 @@
+{
+  "id": "en.reading.city-who-owns-the-sidewalk",
+  "level": "C1",
+  "topic": "city",
+  "title": "Who Owns the Sidewalk?",
+  "titleIt": "Di chi è il marciapiede?",
+  "sentences": [
+    {
+      "en": "For most of the twentieth century, the question of who the street belonged to had an obvious answer: the car.",
+      "it": "Per gran parte del Novecento, la domanda su a chi appartenesse la strada aveva una risposta ovvia: all'automobile."
+    },
+    {
+      "en": "Roads were widened, sidewalks were narrowed, and pedestrians were expected to keep out of the way.",
+      "it": "Le strade venivano allargate, i marciapiedi ristretti, e ci si aspettava che i pedoni si togliessero di mezzo."
+    },
+    {
+      "en": "Today, that consensus is breaking down, and the competition for every square foot of pavement has become surprisingly fierce.",
+      "it": "Oggi quel consenso si sta sgretolando, e la competizione per ogni centimetro di asfalto è diventata sorprendentemente accanita."
+    },
+    {
+      "en": "Restaurants want room for outdoor tables, a practice that spread rapidly during the pandemic and has proved difficult to reverse.",
+      "it": "I ristoranti vogliono spazio per i tavolini all'aperto, un'abitudine che si è diffusa rapidamente durante la pandemia e che si è rivelata difficile da invertire.",
+      "p": true
+    },
+    {
+      "en": "Delivery companies need somewhere to park their vans, if only for a few minutes.",
+      "it": "Le aziende di consegne hanno bisogno di un posto dove parcheggiare i furgoni, anche solo per pochi minuti."
+    },
+    {
+      "en": "Rental scooters, abandoned wherever their last rider happened to stop, block the path of wheelchair users and parents with strollers.",
+      "it": "I monopattini a noleggio, abbandonati dovunque l'ultimo utente si sia fermato, sbarrano la strada a chi è in sedia a rotelle e ai genitori con il passeggino."
+    },
+    {
+      "en": "Urban planners increasingly argue that the street should be treated as a shared resource rather than a highway with a few strips of concrete on either side.",
+      "it": "Gli urbanisti sostengono sempre più spesso che la strada debba essere trattata come una risorsa condivisa, anziché come un'autostrada con qualche striscia di cemento ai lati.",
+      "p": true
+    },
+    {
+      "en": "Some cities have responded by charging for curb space by the minute, much as they would for parking.",
+      "it": "Alcune città hanno reagito facendo pagare lo spazio lungo il marciapiede al minuto, un po' come si fa con il parcheggio."
+    },
+    {
+      "en": "Others have closed entire blocks to traffic on weekends, turning them into temporary plazas.",
+      "it": "Altre hanno chiuso al traffico interi isolati nei fine settimana, trasformandoli in piazze temporanee."
+    },
+    {
+      "en": "Critics, however, point out that every reallocation creates losers as well as winners.",
+      "it": "I critici, però, fanno notare che ogni redistribuzione crea dei perdenti oltre che dei vincitori.",
+      "p": true
+    },
+    {
+      "en": "A shopkeeper who depends on customers arriving by car may not share the enthusiasm for wider sidewalks.",
+      "it": "Un negoziante che dipende dai clienti che arrivano in macchina potrebbe non condividere l'entusiasmo per marciapiedi più larghi."
+    },
+    {
+      "en": "Ultimately, the debate is less about concrete than about values: whom a city is designed for, and who gets a say in deciding.",
+      "it": "In fin dei conti, il dibattito riguarda meno il cemento che i valori: per chi è progettata una città, e chi ha voce in capitolo nel deciderlo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "for most of",
+      "it": "per gran parte di"
+    },
+    {
+      "en": "the twentieth century",
+      "it": "il Novecento, il ventesimo secolo"
+    },
+    {
+      "en": "belonged to",
+      "it": "apparteneva a"
+    },
+    {
+      "en": "were widened",
+      "it": "venivano allargate"
+    },
+    {
+      "en": "were narrowed",
+      "it": "venivano ristretti"
+    },
+    {
+      "en": "were expected to",
+      "it": "ci si aspettava che"
+    },
+    {
+      "en": "keep out of the way",
+      "it": "togliersi di mezzo"
+    },
+    {
+      "en": "is breaking down",
+      "it": "si sta sgretolando"
+    },
+    {
+      "en": "every square foot of",
+      "it": "ogni piede quadrato di, ogni centimetro di"
+    },
+    {
+      "en": "has become",
+      "it": "è diventata"
+    },
+    {
+      "en": "room for",
+      "it": "spazio per"
+    },
+    {
+      "en": "outdoor tables",
+      "it": "tavolini all'aperto"
+    },
+    {
+      "en": "spread rapidly",
+      "it": "si è diffusa rapidamente"
+    },
+    {
+      "en": "has proved difficult to reverse",
+      "it": "si è rivelata difficile da invertire"
+    },
+    {
+      "en": "delivery companies",
+      "it": "aziende di consegne"
+    },
+    {
+      "en": "somewhere to park",
+      "it": "un posto dove parcheggiare"
+    },
+    {
+      "en": "if only for",
+      "it": "anche solo per"
+    },
+    {
+      "en": "a few minutes",
+      "it": "pochi minuti"
+    },
+    {
+      "en": "rental scooters",
+      "it": "monopattini a noleggio"
+    },
+    {
+      "en": "happened to stop",
+      "it": "si è fermato (per caso)"
+    },
+    {
+      "en": "block the path of",
+      "it": "sbarrano la strada a"
+    },
+    {
+      "en": "wheelchair users",
+      "it": "persone in sedia a rotelle"
+    },
+    {
+      "en": "urban planners",
+      "it": "urbanisti"
+    },
+    {
+      "en": "should be treated as",
+      "it": "debba essere trattata come"
+    },
+    {
+      "en": "a shared resource",
+      "it": "una risorsa condivisa"
+    },
+    {
+      "en": "rather than",
+      "it": "anziché, piuttosto che"
+    },
+    {
+      "en": "strips of concrete",
+      "it": "strisce di cemento"
+    },
+    {
+      "en": "on either side",
+      "it": "ai due lati"
+    },
+    {
+      "en": "have responded by",
+      "it": "hanno reagito"
+    },
+    {
+      "en": "charging for",
+      "it": "facendo pagare"
+    },
+    {
+      "en": "curb space",
+      "it": "lo spazio lungo il marciapiede"
+    },
+    {
+      "en": "by the minute",
+      "it": "al minuto"
+    },
+    {
+      "en": "much as",
+      "it": "un po' come"
+    },
+    {
+      "en": "closed entire blocks to traffic",
+      "it": "chiuso interi isolati al traffico"
+    },
+    {
+      "en": "on weekends",
+      "it": "nei fine settimana"
+    },
+    {
+      "en": "turning them into",
+      "it": "trasformandoli in"
+    },
+    {
+      "en": "point out",
+      "it": "fanno notare"
+    },
+    {
+      "en": "as well as",
+      "it": "oltre che"
+    },
+    {
+      "en": "depends on",
+      "it": "dipende da"
+    },
+    {
+      "en": "may not share",
+      "it": "potrebbe non condividere"
+    },
+    {
+      "en": "less about",
+      "it": "meno su"
+    },
+    {
+      "en": "than about",
+      "it": "che su"
+    },
+    {
+      "en": "is designed for",
+      "it": "è progettata per"
+    },
+    {
+      "en": "gets a say",
+      "it": "ha voce in capitolo"
+    },
+    {
+      "en": "sidewalks",
+      "it": "marciapiedi"
+    },
+    {
+      "en": "twentieth",
+      "it": "ventesimo"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "question",
+      "it": "domanda, questione"
+    },
+    {
+      "en": "street",
+      "it": "strada"
+    },
+    {
+      "en": "belonged",
+      "it": "apparteneva"
+    },
+    {
+      "en": "obvious",
+      "it": "ovvia"
+    },
+    {
+      "en": "answer",
+      "it": "risposta"
+    },
+    {
+      "en": "car",
+      "it": "automobile"
+    },
+    {
+      "en": "roads",
+      "it": "strade"
+    },
+    {
+      "en": "widened",
+      "it": "allargate"
+    },
+    {
+      "en": "narrowed",
+      "it": "ristretti"
+    },
+    {
+      "en": "pedestrians",
+      "it": "pedoni"
+    },
+    {
+      "en": "expected",
+      "it": "aspettato"
+    },
+    {
+      "en": "keep",
+      "it": "tenere"
+    },
+    {
+      "en": "consensus",
+      "it": "consenso"
+    },
+    {
+      "en": "breaking",
+      "it": "rompendosi"
+    },
+    {
+      "en": "competition",
+      "it": "competizione"
+    },
+    {
+      "en": "square",
+      "it": "quadrato"
+    },
+    {
+      "en": "foot",
+      "it": "piede (misura: circa 30 cm)"
+    },
+    {
+      "en": "pavement",
+      "it": "marciapiede, asfalto"
+    },
+    {
+      "en": "become",
+      "it": "diventata"
+    },
+    {
+      "en": "surprisingly",
+      "it": "sorprendentemente"
+    },
+    {
+      "en": "fierce",
+      "it": "accanita, feroce"
+    },
+    {
+      "en": "restaurants",
+      "it": "ristoranti"
+    },
+    {
+      "en": "room",
+      "it": "spazio"
+    },
+    {
+      "en": "outdoor",
+      "it": "all'aperto"
+    },
+    {
+      "en": "tables",
+      "it": "tavoli"
+    },
+    {
+      "en": "practice",
+      "it": "abitudine, pratica"
+    },
+    {
+      "en": "spread",
+      "it": "si diffuse"
+    },
+    {
+      "en": "rapidly",
+      "it": "rapidamente"
+    },
+    {
+      "en": "pandemic",
+      "it": "pandemia"
+    },
+    {
+      "en": "proved",
+      "it": "rivelata"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "reverse",
+      "it": "invertire"
+    },
+    {
+      "en": "delivery",
+      "it": "consegna"
+    },
+    {
+      "en": "companies",
+      "it": "aziende"
+    },
+    {
+      "en": "somewhere",
+      "it": "da qualche parte"
+    },
+    {
+      "en": "park",
+      "it": "parcheggiare"
+    },
+    {
+      "en": "vans",
+      "it": "furgoni"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "rental",
+      "it": "a noleggio"
+    },
+    {
+      "en": "scooters",
+      "it": "monopattini"
+    },
+    {
+      "en": "abandoned",
+      "it": "abbandonati"
+    },
+    {
+      "en": "wherever",
+      "it": "dovunque"
+    },
+    {
+      "en": "rider",
+      "it": "utente, chi lo guida"
+    },
+    {
+      "en": "happened",
+      "it": "capitò"
+    },
+    {
+      "en": "block",
+      "it": "bloccano"
+    },
+    {
+      "en": "path",
+      "it": "percorso"
+    },
+    {
+      "en": "wheelchair",
+      "it": "sedia a rotelle"
+    },
+    {
+      "en": "users",
+      "it": "utenti"
+    },
+    {
+      "en": "strollers",
+      "it": "passeggini"
+    },
+    {
+      "en": "urban",
+      "it": "urbano"
+    },
+    {
+      "en": "planners",
+      "it": "pianificatori"
+    },
+    {
+      "en": "increasingly",
+      "it": "sempre più"
+    },
+    {
+      "en": "argue",
+      "it": "sostengono"
+    },
+    {
+      "en": "treated",
+      "it": "trattata"
+    },
+    {
+      "en": "shared",
+      "it": "condivisa"
+    },
+    {
+      "en": "resource",
+      "it": "risorsa"
+    },
+    {
+      "en": "highway",
+      "it": "autostrada, superstrada"
+    },
+    {
+      "en": "strips",
+      "it": "strisce"
+    },
+    {
+      "en": "concrete",
+      "it": "cemento"
+    },
+    {
+      "en": "side",
+      "it": "lato"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "responded",
+      "it": "reagito"
+    },
+    {
+      "en": "charging",
+      "it": "facendo pagare"
+    },
+    {
+      "en": "curb",
+      "it": "bordo del marciapiede"
+    },
+    {
+      "en": "space",
+      "it": "spazio"
+    },
+    {
+      "en": "minute",
+      "it": "minuto"
+    },
+    {
+      "en": "parking",
+      "it": "parcheggio"
+    },
+    {
+      "en": "closed",
+      "it": "chiuso"
+    },
+    {
+      "en": "entire",
+      "it": "interi"
+    },
+    {
+      "en": "blocks",
+      "it": "isolati"
+    },
+    {
+      "en": "traffic",
+      "it": "traffico"
+    },
+    {
+      "en": "weekends",
+      "it": "fine settimana"
+    },
+    {
+      "en": "turning",
+      "it": "trasformando"
+    },
+    {
+      "en": "temporary",
+      "it": "temporanee"
+    },
+    {
+      "en": "plazas",
+      "it": "piazze"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "point",
+      "it": "puntare (point out: far notare)"
+    },
+    {
+      "en": "reallocation",
+      "it": "redistribuzione"
+    },
+    {
+      "en": "creates",
+      "it": "crea"
+    },
+    {
+      "en": "losers",
+      "it": "perdenti"
+    },
+    {
+      "en": "winners",
+      "it": "vincitori"
+    },
+    {
+      "en": "shopkeeper",
+      "it": "negoziante"
+    },
+    {
+      "en": "depends",
+      "it": "dipende"
+    },
+    {
+      "en": "customers",
+      "it": "clienti"
+    },
+    {
+      "en": "arriving",
+      "it": "che arrivano"
+    },
+    {
+      "en": "share",
+      "it": "condividere"
+    },
+    {
+      "en": "enthusiasm",
+      "it": "entusiasmo"
+    },
+    {
+      "en": "wider",
+      "it": "più larghi"
+    },
+    {
+      "en": "ultimately",
+      "it": "in fin dei conti"
+    },
+    {
+      "en": "debate",
+      "it": "dibattito"
+    },
+    {
+      "en": "values",
+      "it": "valori"
+    },
+    {
+      "en": "whom",
+      "it": "chi (complemento)"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "designed",
+      "it": "progettata"
+    },
+    {
+      "en": "say",
+      "it": "voce in capitolo, dire"
+    },
+    {
+      "en": "deciding",
+      "it": "decidere"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "either",
+      "it": "nemmeno, o"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "gets",
+      "it": "prende, ottiene, arriva"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    },
+    {
+      "en": "stop",
+      "it": "smettere, fermarsi"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    }
+  ]
+}

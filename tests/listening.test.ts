@@ -11,8 +11,8 @@ describe('contenuti di Ascolto', () => {
   it('ci sono tutti e cinque i tipi di attività', () => {
     expect(files.map((f) => f.type).sort()).toEqual(['dialogue', 'dictation', 'minimal-pair', 'pick-meaning', 'shadowing']);
   });
-  it('ogni livello da A1 a B2 ha ascolta e scegli, dettati, dialoghi e shadowing', () => {
-    for (const level of ['A1', 'A2', 'B1', 'B2']) {
+  it('ogni livello da A1 a C2 ha ascolta e scegli, dettati, dialoghi e shadowing', () => {
+    for (const level of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
       expect(byType('pick-meaning').items.filter((i) => i.level === level).length, level).toBeGreaterThanOrEqual(10);
       expect(byType('dictation').items.filter((i) => i.level === level).length, level).toBeGreaterThanOrEqual(10);
       expect(byType('dialogue').items.filter((i) => i.level === level).length, level).toBeGreaterThanOrEqual(2);
@@ -20,7 +20,7 @@ describe('contenuti di Ascolto', () => {
     }
   });
   it("in «ascolta e scegli» ogni livello ha almeno 5 domande per modalità", () => {
-    for (const level of ["A1", "A2", "B1", "B2"])
+    for (const level of ["A1", "A2", "B1", "B2", "C1", "C2"])
       for (const mode of ["heard", "meaning"])
         expect(byType("pick-meaning").items.filter((i) => i.level === level && i.mode === mode).length, `${level} ${mode}`).toBeGreaterThanOrEqual(5);
   });

@@ -4,14 +4,17 @@ import { useState } from 'react';
 import { getPlacement } from '../db/placement.ts';
 import { listening } from '../engine/content.ts';
 import { levelIndex } from '../engine/placement.ts';
-import type { Level } from '../schema/content.ts';
+import { levels, type Level } from '../schema/content.ts';
 import { Page, Row } from '../ui/components.tsx';
 import { Dialogue } from './listening/Dialogue.tsx';
 import { Dictation, PickMeaning } from './listening/Exercises.tsx';
 import { Pairs } from './listening/Pairs.tsx';
 import { Shadowing } from './listening/Shadowing.tsx';
 
-const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2'];
+/** Solo i livelli che hanno almeno un esercizio o un dialogo. */
+const LEVELS: Level[] = levels.filter((level) =>
+  (['pick-meaning', 'dictation', 'dialogue'] as const).some((type) => listening(type).items.some((i) => i.level === level)),
+);
 
 /** Livello scelto: ricordato finché l'app resta aperta; all'inizio quello del test di piazzamento. */
 let chosen: Level | undefined;
@@ -21,7 +24,8 @@ function Menu() {
   const [picked, setPicked] = useState(chosen);
   if (placement === undefined) return null;
   const start = placement?.start ?? 'A1';
-  const level = picked ?? (levelIndex(start) > levelIndex('B2') ? 'B2' : start);
+  // Se il livello di partenza non ha ascolti, il più alto disponibile sotto di esso.
+  const level = picked ?? LEVELS.filter((x) => levelIndex(x) <= levelIndex(start)).at(-1) ?? LEVELS[0]!;
   return (
     <Page title="Ascolto">
       <p className="muted">Ascolta quante volte vuoi, anche a velocità lenta.</p>

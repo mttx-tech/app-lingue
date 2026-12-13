@@ -1,0 +1,195 @@
+{
+  "id": "en.c2.fixed-expressions",
+  "level": "C2",
+  "title": "Espressioni fisse e binomi: by and large, sooner or later",
+  "rule": "L'inglese avanzato è ricco di espressioni fisse, che non si possono modificare né tradurre parola per parola. I *binomi* sono coppie di parole unite da *and* o *or* in un ordine che non cambia: *by and large* («nel complesso»), *sooner or later* («prima o poi»), *pros and cons*, *ups and downs* («alti e bassi»), *sick and tired* («stufo»), *safe and sound* («sano e salvo»), *odds and ends* («cianfrusaglie»). L'ordine non si inverte: *later or sooner* è sbagliato.\n\nMolte espressioni idiomatiche hanno un equivalente italiano con immagini diverse: *it's not my cup of tea* («non fa per me»), *to cost an arm and a leg* («costare un occhio della testa»), *to beat around the bush* («menare il can per l'aia»), *to hit the nail on the head* («centrare il punto»), *to get the hang of something* («prenderci la mano»).\n\nVanno usate nel registro giusto: *sick and tired* e *cost an arm and a leg* sono colloquiali, mentre *by and large* e *first and foremost* («innanzitutto») vanno bene anche in uno scritto formale. Il verbo si coniuga normalmente, ma il resto dell'espressione non cambia: *It cost me an arm and a leg*; *Stop beating around the bush*, non *the bushes*.",
+  "table": {
+    "headers": [
+      "Espressione",
+      "Significato"
+    ],
+    "rows": [
+      [
+        "by and large",
+        "nel complesso"
+      ],
+      [
+        "sooner or later",
+        "prima o poi"
+      ],
+      [
+        "first and foremost",
+        "innanzitutto"
+      ],
+      [
+        "safe and sound",
+        "sano e salvo"
+      ],
+      [
+        "cost an arm and a leg",
+        "costare un occhio della testa"
+      ],
+      [
+        "hit the nail on the head",
+        "centrare il punto"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "By and large, the project has been a success.",
+      "it": "Nel complesso, il progetto è stato un successo."
+    },
+    {
+      "en": "I'm sick and tired of your excuses.",
+      "it": "Sono stufo delle tue scuse."
+    },
+    {
+      "en": "Their new house must have cost an arm and a leg.",
+      "it": "La loro casa nuova deve essere costata un occhio della testa."
+    },
+    {
+      "en": "You've hit the nail on the head: the problem is money.",
+      "it": "Hai centrato il punto: il problema sono i soldi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "Later or sooner he'll find out.",
+      "right": "Sooner or later he'll find out.",
+      "why": "L'ordine dei binomi è fisso."
+    },
+    {
+      "wrong": "We arrived sound and safe.",
+      "right": "We arrived safe and sound.",
+      "why": "Si dice sempre safe and sound."
+    },
+    {
+      "wrong": "Stop beating around the bushes.",
+      "right": "Stop beating around the bush.",
+      "why": "Le parole delle espressioni fisse non cambiano: bush resta singolare."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c2.fixed-expressions.ex01",
+      "type": "fill",
+      "prompt": "Every relationship has its ups and ___.",
+      "answers": [
+        "downs"
+      ]
+    },
+    {
+      "id": "en.c2.fixed-expressions.ex02",
+      "type": "fill",
+      "prompt": "Before deciding, let's weigh up the pros and ___.",
+      "answers": [
+        "cons"
+      ]
+    },
+    {
+      "id": "en.c2.fixed-expressions.ex03",
+      "type": "fill",
+      "prompt": "After a long journey, the children got home safe and ___.",
+      "answers": [
+        "sound"
+      ]
+    },
+    {
+      "id": "en.c2.fixed-expressions.ex04",
+      "type": "choice",
+      "prompt": "Opera isn't really my cup of ___.",
+      "options": [
+        "tea",
+        "coffee",
+        "cake"
+      ],
+      "answer": "tea"
+    },
+    {
+      "id": "en.c2.fixed-expressions.ex05",
+      "type": "choice",
+      "prompt": "That car must have cost an arm and a ___.",
+      "options": [
+        "leg",
+        "hand",
+        "foot"
+      ],
+      "answer": "leg"
+    },
+    {
+      "id": "en.c2.fixed-expressions.ex06",
+      "type": "choice",
+      "prompt": "Cosa significa «I'm getting the hang of it»?",
+      "options": [
+        "Ci sto prendendo la mano.",
+        "Sto per arrendermi.",
+        "Mi sto annoiando."
+      ],
+      "answer": "Ci sto prendendo la mano."
+    },
+    {
+      "id": "en.c2.fixed-expressions.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con «by and large»: In general, the reviews were positive.",
+      "answers": [
+        "By and large, the reviews were positive.",
+        "The reviews were, by and large, positive."
+      ]
+    },
+    {
+      "id": "en.c2.fixed-expressions.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «sooner or later»: Eventually, someone will notice the mistake.",
+      "answers": [
+        "Sooner or later, someone will notice the mistake.",
+        "Someone will notice the mistake sooner or later."
+      ]
+    },
+    {
+      "id": "en.c2.fixed-expressions.ex09",
+      "type": "fix",
+      "prompt": "Stop beating around the bushes and tell me the truth.",
+      "answers": [
+        "Stop beating around the bush and tell me the truth.",
+        "Stop beating about the bush and tell me the truth."
+      ]
+    },
+    {
+      "id": "en.c2.fixed-expressions.ex10",
+      "type": "fix",
+      "prompt": "I'm tired and sick of waiting for him.",
+      "answers": [
+        "I'm sick and tired of waiting for him."
+      ]
+    },
+    {
+      "id": "en.c2.fixed-expressions.ex11",
+      "type": "translate",
+      "prompt": "Prima o poi lo scoprirà.",
+      "answers": [
+        "Sooner or later he'll find out.",
+        "Sooner or later she'll find out.",
+        "He'll find out sooner or later.",
+        "She'll find out sooner or later.",
+        "Sooner or later he'll find it out.",
+        "Sooner or later she'll find it out.",
+        "Sooner or later he'll discover it.",
+        "Sooner or later she'll discover it."
+      ]
+    },
+    {
+      "id": "en.c2.fixed-expressions.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "In riunione una collega riassume il problema in modo perfetto. Glielo riconosci.",
+      "options": [
+        "You've hit the nail on the head.",
+        "You've hit the head on the nail.",
+        "You've beaten the nail on the head.",
+        "You've hit the nails on the heads."
+      ],
+      "answer": "You've hit the nail on the head."
+    }
+  ]
+}

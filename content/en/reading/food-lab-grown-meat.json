@@ -1,0 +1,894 @@
+{
+  "id": "en.reading.food-lab-grown-meat",
+  "level": "C2",
+  "topic": "food",
+  "title": "Meat Without the Animal",
+  "titleIt": "La carne senza l'animale",
+  "speakers": {
+    "A": "Priya",
+    "B": "Tom"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "You're not seriously telling me you'd eat a burger grown in a laboratory.",
+      "it": "Non mi starai dicendo sul serio che mangeresti un hamburger coltivato in laboratorio.",
+      "speaker": "A"
+    },
+    {
+      "en": "Why on earth not? It's the same cells as a cow, minus the cow.",
+      "it": "E perché mai no? Sono le stesse cellule di una mucca, solo senza la mucca.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's precisely what unsettles me. There's something about food produced in a steel vat that strikes me as fundamentally unnatural.",
+      "it": "È proprio questo che mi turba. C'è qualcosa nel cibo prodotto in una vasca d'acciaio che mi sembra profondamente innaturale.",
+      "speaker": "A"
+    },
+    {
+      "en": "Unnatural compared with what? A chicken that has never seen daylight and reaches slaughter weight in six weeks isn't exactly a pastoral idyll.",
+      "it": "Innaturale rispetto a cosa? Un pollo che non ha mai visto la luce del giorno e raggiunge il peso da macello in sei settimane non è esattamente un idillio pastorale.",
+      "speaker": "B"
+    },
+    {
+      "en": "Fair point, but I'd rather eat less meat, and better, than hand the whole thing over to a handful of tech companies.",
+      "it": "Giusta osservazione, ma preferirei mangiare meno carne, e di qualità migliore, piuttosto che consegnare tutto a una manciata di aziende tecnologiche.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Once they've patented the process, who's to say what they'll charge, or what they'll put in it?",
+      "it": "Una volta che avranno brevettato il procedimento, chi può dire quanto faranno pagare, o che cosa ci metteranno dentro?",
+      "speaker": "A"
+    },
+    {
+      "en": "That's a legitimate worry, but it's an argument for regulation, not against the technology itself.",
+      "it": "È una preoccupazione legittima, ma è un argomento a favore delle regole, non contro la tecnologia in sé.",
+      "speaker": "B"
+    },
+    {
+      "en": "And let's be realistic: telling billions of people to eat less meat has been tried for decades, with fairly modest results.",
+      "it": "E siamo realisti: dire a miliardi di persone di mangiare meno carne è stato tentato per decenni, con risultati piuttosto modesti.",
+      "speaker": "B"
+    },
+    {
+      "en": "Perhaps. Though I'm not convinced the environmental case is as clear-cut as the companies claim. Those vats need an enormous amount of energy.",
+      "it": "Forse. Anche se non sono convinta che la questione ambientale sia così netta come sostengono le aziende. Quelle vasche richiedono un'enorme quantità di energia.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "Granted, and the honest answer is that nobody yet knows how it'll scale. But it seems a bit premature to rule it out before we've found out.",
+      "it": "D'accordo, e la risposta onesta è che nessuno sa ancora come funzionerà su larga scala. Ma mi sembra un po' prematuro escluderla prima di averlo scoperto.",
+      "speaker": "B"
+    },
+    {
+      "en": "All right, I'll make you a deal. If it ever reaches the shops at a reasonable price, I'll try it once, with an open mind.",
+      "it": "Va bene, facciamo un patto. Se mai arriverà nei negozi a un prezzo ragionevole, lo assaggerò una volta, senza pregiudizi.",
+      "speaker": "A"
+    },
+    {
+      "en": "An open mind and a side of fries. That's all I ask.",
+      "it": "Senza pregiudizi e con un contorno di patatine. Non chiedo altro.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "you're not seriously telling me",
+      "it": "non mi starai dicendo sul serio"
+    },
+    {
+      "en": "grown in a laboratory",
+      "it": "coltivato in laboratorio"
+    },
+    {
+      "en": "why on earth not",
+      "it": "e perché mai no"
+    },
+    {
+      "en": "minus the cow",
+      "it": "solo senza la mucca"
+    },
+    {
+      "en": "that's precisely what unsettles me",
+      "it": "è proprio questo che mi turba"
+    },
+    {
+      "en": "steel vat",
+      "it": "vasca d'acciaio"
+    },
+    {
+      "en": "strikes me as",
+      "it": "mi sembra"
+    },
+    {
+      "en": "fundamentally unnatural",
+      "it": "profondamente innaturale"
+    },
+    {
+      "en": "compared with",
+      "it": "rispetto a"
+    },
+    {
+      "en": "never seen daylight",
+      "it": "mai visto la luce del giorno"
+    },
+    {
+      "en": "slaughter weight",
+      "it": "peso da macello"
+    },
+    {
+      "en": "in six weeks",
+      "it": "in sei settimane"
+    },
+    {
+      "en": "isn't exactly",
+      "it": "non è esattamente"
+    },
+    {
+      "en": "a pastoral idyll",
+      "it": "un idillio pastorale"
+    },
+    {
+      "en": "fair point",
+      "it": "giusta osservazione"
+    },
+    {
+      "en": "I'd rather",
+      "it": "preferirei"
+    },
+    {
+      "en": "hand the whole thing over to",
+      "it": "consegnare tutto a"
+    },
+    {
+      "en": "a handful of",
+      "it": "una manciata di"
+    },
+    {
+      "en": "tech companies",
+      "it": "aziende tecnologiche"
+    },
+    {
+      "en": "once they've patented",
+      "it": "una volta che avranno brevettato"
+    },
+    {
+      "en": "who's to say",
+      "it": "chi può dire"
+    },
+    {
+      "en": "what they'll charge",
+      "it": "quanto faranno pagare"
+    },
+    {
+      "en": "a legitimate worry",
+      "it": "una preoccupazione legittima"
+    },
+    {
+      "en": "an argument for",
+      "it": "un argomento a favore di"
+    },
+    {
+      "en": "the technology itself",
+      "it": "la tecnologia in sé"
+    },
+    {
+      "en": "let's be realistic",
+      "it": "siamo realisti"
+    },
+    {
+      "en": "billions of people",
+      "it": "miliardi di persone"
+    },
+    {
+      "en": "has been tried",
+      "it": "è stato tentato"
+    },
+    {
+      "en": "for decades",
+      "it": "per decenni"
+    },
+    {
+      "en": "fairly modest results",
+      "it": "risultati piuttosto modesti"
+    },
+    {
+      "en": "I'm not convinced",
+      "it": "non sono convinta"
+    },
+    {
+      "en": "the environmental case",
+      "it": "la questione ambientale"
+    },
+    {
+      "en": "as clear-cut as",
+      "it": "così netta come"
+    },
+    {
+      "en": "an enormous amount of energy",
+      "it": "un'enorme quantità di energia"
+    },
+    {
+      "en": "the honest answer",
+      "it": "la risposta onesta"
+    },
+    {
+      "en": "nobody yet knows",
+      "it": "nessuno sa ancora"
+    },
+    {
+      "en": "how it'll scale",
+      "it": "come funzionerà su larga scala"
+    },
+    {
+      "en": "it seems a bit premature",
+      "it": "mi sembra un po' prematuro"
+    },
+    {
+      "en": "to rule it out",
+      "it": "escluderla"
+    },
+    {
+      "en": "we've found out",
+      "it": "l'abbiamo scoperto"
+    },
+    {
+      "en": "all right",
+      "it": "va bene"
+    },
+    {
+      "en": "I'll make you a deal",
+      "it": "facciamo un patto"
+    },
+    {
+      "en": "if it ever reaches the shops",
+      "it": "se mai arriverà nei negozi"
+    },
+    {
+      "en": "a reasonable price",
+      "it": "un prezzo ragionevole"
+    },
+    {
+      "en": "with an open mind",
+      "it": "senza pregiudizi"
+    },
+    {
+      "en": "an open mind",
+      "it": "una mente aperta"
+    },
+    {
+      "en": "a side of fries",
+      "it": "un contorno di patatine"
+    },
+    {
+      "en": "that's all I ask",
+      "it": "non chiedo altro"
+    },
+    {
+      "en": "meat",
+      "it": "carne"
+    },
+    {
+      "en": "Priya",
+      "it": "Priya (nome)"
+    },
+    {
+      "en": "Tom",
+      "it": "Tom (nome)"
+    },
+    {
+      "en": "seriously",
+      "it": "sul serio"
+    },
+    {
+      "en": "telling",
+      "it": "dicendo"
+    },
+    {
+      "en": "eat",
+      "it": "mangiare"
+    },
+    {
+      "en": "burger",
+      "it": "hamburger"
+    },
+    {
+      "en": "grown",
+      "it": "coltivato"
+    },
+    {
+      "en": "laboratory",
+      "it": "laboratorio"
+    },
+    {
+      "en": "earth",
+      "it": "terra (on earth: mai, diamine)"
+    },
+    {
+      "en": "cells",
+      "it": "cellule"
+    },
+    {
+      "en": "cow",
+      "it": "mucca"
+    },
+    {
+      "en": "minus",
+      "it": "meno, senza"
+    },
+    {
+      "en": "precisely",
+      "it": "proprio"
+    },
+    {
+      "en": "unsettles",
+      "it": "turba"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "produced",
+      "it": "prodotto"
+    },
+    {
+      "en": "steel",
+      "it": "acciaio"
+    },
+    {
+      "en": "vat",
+      "it": "vasca"
+    },
+    {
+      "en": "strikes",
+      "it": "colpisce"
+    },
+    {
+      "en": "fundamentally",
+      "it": "profondamente"
+    },
+    {
+      "en": "unnatural",
+      "it": "innaturale"
+    },
+    {
+      "en": "compared",
+      "it": "paragonato"
+    },
+    {
+      "en": "chicken",
+      "it": "pollo"
+    },
+    {
+      "en": "daylight",
+      "it": "luce del giorno"
+    },
+    {
+      "en": "reaches",
+      "it": "raggiunge"
+    },
+    {
+      "en": "slaughter",
+      "it": "macello"
+    },
+    {
+      "en": "weight",
+      "it": "peso"
+    },
+    {
+      "en": "exactly",
+      "it": "esattamente"
+    },
+    {
+      "en": "pastoral",
+      "it": "pastorale"
+    },
+    {
+      "en": "idyll",
+      "it": "idillio"
+    },
+    {
+      "en": "fair",
+      "it": "giusta"
+    },
+    {
+      "en": "point",
+      "it": "osservazione"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "hand",
+      "it": "consegnare"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "handful",
+      "it": "manciata"
+    },
+    {
+      "en": "tech",
+      "it": "tecnologiche"
+    },
+    {
+      "en": "companies",
+      "it": "aziende"
+    },
+    {
+      "en": "patented",
+      "it": "brevettato"
+    },
+    {
+      "en": "process",
+      "it": "procedimento"
+    },
+    {
+      "en": "who's",
+      "it": "chi è"
+    },
+    {
+      "en": "charge",
+      "it": "far pagare"
+    },
+    {
+      "en": "put",
+      "it": "mettere"
+    },
+    {
+      "en": "legitimate",
+      "it": "legittima"
+    },
+    {
+      "en": "worry",
+      "it": "preoccupazione"
+    },
+    {
+      "en": "argument",
+      "it": "argomento"
+    },
+    {
+      "en": "regulation",
+      "it": "regole, regolamentazione"
+    },
+    {
+      "en": "technology",
+      "it": "tecnologia"
+    },
+    {
+      "en": "realistic",
+      "it": "realisti"
+    },
+    {
+      "en": "billions",
+      "it": "miliardi"
+    },
+    {
+      "en": "tried",
+      "it": "tentato"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "fairly",
+      "it": "piuttosto"
+    },
+    {
+      "en": "modest",
+      "it": "modesti"
+    },
+    {
+      "en": "results",
+      "it": "risultati"
+    },
+    {
+      "en": "convinced",
+      "it": "convinta"
+    },
+    {
+      "en": "environmental",
+      "it": "ambientale"
+    },
+    {
+      "en": "case",
+      "it": "questione, argomentazione"
+    },
+    {
+      "en": "clear-cut",
+      "it": "netto"
+    },
+    {
+      "en": "claim",
+      "it": "sostengono"
+    },
+    {
+      "en": "vats",
+      "it": "vasche"
+    },
+    {
+      "en": "enormous",
+      "it": "enorme"
+    },
+    {
+      "en": "amount",
+      "it": "quantità"
+    },
+    {
+      "en": "energy",
+      "it": "energia"
+    },
+    {
+      "en": "granted",
+      "it": "d'accordo, ammesso"
+    },
+    {
+      "en": "seems",
+      "it": "sembra"
+    },
+    {
+      "en": "honest",
+      "it": "onesta"
+    },
+    {
+      "en": "knows",
+      "it": "sa"
+    },
+    {
+      "en": "scale",
+      "it": "crescere su larga scala"
+    },
+    {
+      "en": "premature",
+      "it": "prematuro"
+    },
+    {
+      "en": "rule",
+      "it": "escludere (rule out)"
+    },
+    {
+      "en": "found",
+      "it": "scoperto (find out)"
+    },
+    {
+      "en": "deal",
+      "it": "patto"
+    },
+    {
+      "en": "shops",
+      "it": "negozi"
+    },
+    {
+      "en": "reasonable",
+      "it": "ragionevole"
+    },
+    {
+      "en": "price",
+      "it": "prezzo"
+    },
+    {
+      "en": "open",
+      "it": "aperta"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "side",
+      "it": "contorno"
+    },
+    {
+      "en": "fries",
+      "it": "patatine fritte"
+    },
+    {
+      "en": "ask",
+      "it": "chiedo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "you're",
+      "it": "tu sei, voi siete"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "isn't",
+      "it": "non è"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "we've",
+      "it": "noi abbiamo"
+    },
+    {
+      "en": "they've",
+      "it": "loro hanno"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "it'll",
+      "it": "futuro (soggetto neutro)"
+    },
+    {
+      "en": "they'll",
+      "it": "loro + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "you'd",
+      "it": "tu + condizionale"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "answer",
+      "it": "risposta"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    },
+    {
+      "en": "try",
+      "it": "provare, cercare di"
+    },
+    {
+      "en": "bit",
+      "it": "pezzetto (a bit: un po')"
+    }
+  ]
+}

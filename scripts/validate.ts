@@ -44,7 +44,8 @@ for (const relative of files) {
         addId(q.id, file);
         if (!q.options.includes(q.answer)) fail(`${q.id}: la risposta non è tra le opzioni`);
       }
-      for (const level of levels) {
+      // Il test di piazzamento arriva al C1.
+      for (const level of levels.filter((l) => l !== 'C2')) {
         if (placement.questions.filter((q) => q.level === level).length < 2) fail(`servono almeno 2 domande di livello ${level}`);
       }
     } else if (kind === 'grammar') {

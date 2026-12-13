@@ -30,7 +30,7 @@ test('lezione, scheda parola e progressi si leggono bene', async ({ page }) => {
 test('grammatica: una tendina per livello, aperta quella in studio', async ({ page }) => {
   await open(page, '#/grammar');
   const levels = page.locator('details.level');
-  await expect(levels).toHaveCount(5);
+  await expect(levels).toHaveCount(6);
   await expect(levels.first()).toHaveAttribute('open', '');
   await expect(levels.first().locator('summary')).toContainText('0/12 completate');
   await expect(page.locator('details.level[open]')).toHaveCount(1);

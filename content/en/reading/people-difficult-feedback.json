@@ -1,0 +1,878 @@
+{
+  "id": "en.reading.people-difficult-feedback",
+  "level": "C1",
+  "topic": "people",
+  "title": "A Difficult Conversation",
+  "titleIt": "Una conversazione difficile",
+  "speakers": {
+    "A": "Rachel",
+    "B": "Sam"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Thanks for making time, Sam. I wanted to talk to you about the Henderson report, and I'd rather do it face to face than over email.",
+      "it": "Grazie per avermi dedicato del tempo, Sam. Volevo parlarti della relazione Henderson, e preferisco farlo di persona piuttosto che per email.",
+      "speaker": "A"
+    },
+    {
+      "en": "That sounds ominous. Was there a problem with it?",
+      "it": "Suona minaccioso. C'era qualche problema?",
+      "speaker": "B"
+    },
+    {
+      "en": "The analysis itself was excellent, honestly some of the sharpest work you've done. But it reached the client four days late, and they weren't pleased.",
+      "it": "L'analisi in sé era eccellente, onestamente uno dei lavori più acuti che tu abbia fatto. Ma è arrivata al cliente con quattro giorni di ritardo, e non erano contenti.",
+      "speaker": "A"
+    },
+    {
+      "en": "I know, and I'm sorry. I kept finding things I wanted to check one more time.",
+      "it": "Lo so, e mi dispiace. Continuavo a trovare cose che volevo controllare ancora una volta.",
+      "speaker": "B"
+    },
+    {
+      "en": "I appreciate the thoroughness, I really do. The trouble is that this is the third deadline in two months that's slipped, and it's starting to affect how the client sees the whole team.",
+      "it": "Apprezzo la scrupolosità, davvero. Il problema è che è la terza scadenza in due mesi che slitta, e comincia a influire su come il cliente vede tutta la squadra.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "I hadn't realized it had become a pattern. I suppose I've been telling myself each delay was a one-off.",
+      "it": "Non mi ero reso conto che fosse diventata un'abitudine. Credo di essermi detto che ogni ritardo fosse un caso isolato.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's quite common. Can I ask what's going on? Is it the workload, or something else?",
+      "it": "È piuttosto comune. Posso chiederti che cosa succede? È il carico di lavoro, o qualcos'altro?",
+      "speaker": "A"
+    },
+    {
+      "en": "Partly the workload. But if I'm being honest, I find it hard to hand something in until it's perfect.",
+      "it": "In parte il carico di lavoro. Ma se devo essere sincero, faccio fatica a consegnare qualcosa finché non è perfetto.",
+      "speaker": "B"
+    },
+    {
+      "en": "Perfectionism can be an asset, but at some point \"good enough on time\" beats \"perfect and late\".",
+      "it": "Il perfezionismo può essere una risorsa, ma a un certo punto «abbastanza buono e puntuale» batte «perfetto e in ritardo».",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "What if we agreed that you send me a draft two days before each deadline? That way we can decide together whether it's ready.",
+      "it": "E se ci accordassimo perché tu mi mandi una bozza due giorni prima di ogni scadenza? Così possiamo decidere insieme se è pronta.",
+      "speaker": "A"
+    },
+    {
+      "en": "That would actually take some pressure off. I wouldn't be the only one deciding when to stop.",
+      "it": "Questo mi toglierebbe davvero un po' di pressione. Non sarei l'unico a decidere quando fermarmi.",
+      "speaker": "B"
+    },
+    {
+      "en": "Exactly. Let's try it for the next couple of projects and see how it goes. And Sam, I meant what I said about the analysis. It was genuinely impressive.",
+      "it": "Esatto. Proviamo per i prossimi due progetti e vediamo come va. E Sam, dicevo sul serio a proposito dell'analisi. Era davvero notevole.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "thanks for making time",
+      "it": "grazie per avermi dedicato del tempo"
+    },
+    {
+      "en": "the Henderson report",
+      "it": "la relazione Henderson"
+    },
+    {
+      "en": "I'd rather",
+      "it": "preferisco"
+    },
+    {
+      "en": "face to face",
+      "it": "di persona"
+    },
+    {
+      "en": "over email",
+      "it": "per email"
+    },
+    {
+      "en": "that sounds ominous",
+      "it": "suona minaccioso"
+    },
+    {
+      "en": "the analysis itself",
+      "it": "l'analisi in sé"
+    },
+    {
+      "en": "some of the sharpest work",
+      "it": "uno dei lavori più acuti"
+    },
+    {
+      "en": "four days late",
+      "it": "con quattro giorni di ritardo"
+    },
+    {
+      "en": "weren't pleased",
+      "it": "non erano contenti"
+    },
+    {
+      "en": "I kept finding",
+      "it": "continuavo a trovare"
+    },
+    {
+      "en": "one more time",
+      "it": "ancora una volta"
+    },
+    {
+      "en": "I appreciate the thoroughness",
+      "it": "apprezzo la scrupolosità"
+    },
+    {
+      "en": "I really do",
+      "it": "davvero"
+    },
+    {
+      "en": "the trouble is that",
+      "it": "il problema è che"
+    },
+    {
+      "en": "the third deadline",
+      "it": "la terza scadenza"
+    },
+    {
+      "en": "in two months",
+      "it": "in due mesi"
+    },
+    {
+      "en": "that's slipped",
+      "it": "che slitta"
+    },
+    {
+      "en": "starting to affect",
+      "it": "comincia a influire su"
+    },
+    {
+      "en": "the whole team",
+      "it": "tutta la squadra"
+    },
+    {
+      "en": "I hadn't realized",
+      "it": "non mi ero reso conto"
+    },
+    {
+      "en": "had become a pattern",
+      "it": "fosse diventata un'abitudine"
+    },
+    {
+      "en": "I've been telling myself",
+      "it": "mi sono detto"
+    },
+    {
+      "en": "a one-off",
+      "it": "un caso isolato"
+    },
+    {
+      "en": "quite common",
+      "it": "piuttosto comune"
+    },
+    {
+      "en": "what's going on",
+      "it": "che cosa succede"
+    },
+    {
+      "en": "something else",
+      "it": "qualcos'altro"
+    },
+    {
+      "en": "if I'm being honest",
+      "it": "se devo essere sincero"
+    },
+    {
+      "en": "I find it hard to",
+      "it": "faccio fatica a"
+    },
+    {
+      "en": "hand something in",
+      "it": "consegnare qualcosa"
+    },
+    {
+      "en": "can be an asset",
+      "it": "può essere una risorsa"
+    },
+    {
+      "en": "at some point",
+      "it": "a un certo punto"
+    },
+    {
+      "en": "good enough on time",
+      "it": "abbastanza buono e puntuale"
+    },
+    {
+      "en": "perfect and late",
+      "it": "perfetto e in ritardo"
+    },
+    {
+      "en": "what if we agreed",
+      "it": "e se ci accordassimo"
+    },
+    {
+      "en": "two days before",
+      "it": "due giorni prima"
+    },
+    {
+      "en": "that way",
+      "it": "così"
+    },
+    {
+      "en": "take some pressure off",
+      "it": "togliere un po' di pressione"
+    },
+    {
+      "en": "the only one",
+      "it": "l'unico"
+    },
+    {
+      "en": "when to stop",
+      "it": "quando fermarmi"
+    },
+    {
+      "en": "the next couple of projects",
+      "it": "i prossimi due progetti"
+    },
+    {
+      "en": "see how it goes",
+      "it": "vediamo come va"
+    },
+    {
+      "en": "I meant what I said",
+      "it": "dicevo sul serio"
+    },
+    {
+      "en": "genuinely impressive",
+      "it": "davvero notevole"
+    },
+    {
+      "en": "Rachel",
+      "it": "Rachel (nome)"
+    },
+    {
+      "en": "Sam",
+      "it": "Sam (nome)"
+    },
+    {
+      "en": "making",
+      "it": "fare (make time: trovare tempo)"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "Henderson",
+      "it": "Henderson (nome del cliente)"
+    },
+    {
+      "en": "report",
+      "it": "relazione"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "face",
+      "it": "faccia"
+    },
+    {
+      "en": "email",
+      "it": "email"
+    },
+    {
+      "en": "sounds",
+      "it": "suona"
+    },
+    {
+      "en": "ominous",
+      "it": "minaccioso"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "analysis",
+      "it": "analisi"
+    },
+    {
+      "en": "itself",
+      "it": "in sé"
+    },
+    {
+      "en": "excellent",
+      "it": "eccellente"
+    },
+    {
+      "en": "honestly",
+      "it": "onestamente"
+    },
+    {
+      "en": "sharpest",
+      "it": "più acuti"
+    },
+    {
+      "en": "reached",
+      "it": "arrivata a"
+    },
+    {
+      "en": "client",
+      "it": "cliente"
+    },
+    {
+      "en": "late",
+      "it": "in ritardo"
+    },
+    {
+      "en": "pleased",
+      "it": "contenti"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "kept",
+      "it": "continuavo"
+    },
+    {
+      "en": "finding",
+      "it": "trovare"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "appreciate",
+      "it": "apprezzo"
+    },
+    {
+      "en": "thoroughness",
+      "it": "scrupolosità"
+    },
+    {
+      "en": "trouble",
+      "it": "problema"
+    },
+    {
+      "en": "third",
+      "it": "terza"
+    },
+    {
+      "en": "deadline",
+      "it": "scadenza"
+    },
+    {
+      "en": "slipped",
+      "it": "slittata"
+    },
+    {
+      "en": "starting",
+      "it": "cominciando"
+    },
+    {
+      "en": "affect",
+      "it": "influire"
+    },
+    {
+      "en": "sees",
+      "it": "vede"
+    },
+    {
+      "en": "whole",
+      "it": "intera"
+    },
+    {
+      "en": "team",
+      "it": "squadra"
+    },
+    {
+      "en": "realized",
+      "it": "reso conto"
+    },
+    {
+      "en": "pattern",
+      "it": "abitudine, schema"
+    },
+    {
+      "en": "suppose",
+      "it": "suppongo"
+    },
+    {
+      "en": "telling",
+      "it": "dicendo"
+    },
+    {
+      "en": "delay",
+      "it": "ritardo"
+    },
+    {
+      "en": "one-off",
+      "it": "caso isolato"
+    },
+    {
+      "en": "common",
+      "it": "comune"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "workload",
+      "it": "carico di lavoro"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "partly",
+      "it": "in parte"
+    },
+    {
+      "en": "honest",
+      "it": "sincero"
+    },
+    {
+      "en": "hand",
+      "it": "consegnare (hand in)"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "perfectionism",
+      "it": "perfezionismo"
+    },
+    {
+      "en": "asset",
+      "it": "risorsa"
+    },
+    {
+      "en": "point",
+      "it": "punto"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "beats",
+      "it": "batte"
+    },
+    {
+      "en": "agreed",
+      "it": "accordassimo"
+    },
+    {
+      "en": "send",
+      "it": "mandi"
+    },
+    {
+      "en": "draft",
+      "it": "bozza"
+    },
+    {
+      "en": "decide",
+      "it": "decidere"
+    },
+    {
+      "en": "ready",
+      "it": "pronta"
+    },
+    {
+      "en": "actually",
+      "it": "davvero"
+    },
+    {
+      "en": "pressure",
+      "it": "pressione"
+    },
+    {
+      "en": "deciding",
+      "it": "decidere"
+    },
+    {
+      "en": "stop",
+      "it": "fermarsi"
+    },
+    {
+      "en": "exactly",
+      "it": "esatto"
+    },
+    {
+      "en": "couple",
+      "it": "paio"
+    },
+    {
+      "en": "projects",
+      "it": "progetti"
+    },
+    {
+      "en": "meant",
+      "it": "intendevo"
+    },
+    {
+      "en": "genuinely",
+      "it": "davvero"
+    },
+    {
+      "en": "impressive",
+      "it": "notevole"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "myself",
+      "it": "me stesso, io stesso"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "what's",
+      "it": "che cos'è, qual è"
+    },
+    {
+      "en": "let's",
+      "it": "facciamo, andiamo (proposta)"
+    },
+    {
+      "en": "weren't",
+      "it": "non erano"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "hadn't",
+      "it": "non aveva"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "done",
+      "it": "fatto"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "wouldn't",
+      "it": "non (al condizionale)"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "quite",
+      "it": "piuttosto, abbastanza"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "thanks",
+      "it": "grazie"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "hard",
+      "it": "difficile, duro"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "said",
+      "it": "disse, ha detto"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva, volle"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "try",
+      "it": "provare, cercare di"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    }
+  ]
+}

@@ -1,0 +1,987 @@
+{
+  "id": "en.reading.city-bike-lane-dispute",
+  "level": "C1",
+  "topic": "city",
+  "title": "The Bike Lane Dispute",
+  "titleIt": "La disputa sulla pista ciclabile",
+  "speakers": {
+    "A": "Councilwoman Ortiz",
+    "B": "Mr. Brennan"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Mr. Brennan, thank you for coming. I understand you've got some concerns about the new bike lane on Elm Street.",
+      "it": "Signor Brennan, grazie di essere venuto. So che ha qualche preoccupazione per la nuova pista ciclabile di Elm Street.",
+      "speaker": "A"
+    },
+    {
+      "en": "Concerns is putting it mildly. I've run a hardware store on that street for twenty-two years, and since the parking spaces disappeared, my sales have dropped by almost a third.",
+      "it": "Preoccupazione è dire poco. Gestisco una ferramenta in quella strada da ventidue anni, e da quando sono spariti i parcheggi le mie vendite sono calate di quasi un terzo.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm sorry to hear that. May I ask how you've measured the drop?",
+      "it": "Mi dispiace sentirlo. Posso chiederle come ha misurato il calo?",
+      "speaker": "A"
+    },
+    {
+      "en": "I compared this spring with last spring. It's not rocket science.",
+      "it": "Ho confrontato questa primavera con quella scorsa. Non ci vuole un genio.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's fair, though the road was also closed for six weeks during construction, which I suspect accounts for part of it.",
+      "it": "È giusto, anche se la strada è stata anche chiusa per sei settimane durante i lavori, e sospetto che questo spieghi una parte del calo.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "In other cities, studies have generally found that businesses on streets with bike lanes end up doing as well or better, because people on foot and on bikes tend to stop more often.",
+      "it": "In altre città gli studi hanno in genere rilevato che i negozi sulle strade con piste ciclabili finiscono per andare altrettanto bene o meglio, perché chi va a piedi o in bici tende a fermarsi più spesso.",
+      "speaker": "A"
+    },
+    {
+      "en": "With respect, nobody carries a bag of cement home on a bicycle.",
+      "it": "Con tutto il rispetto, nessuno si porta a casa un sacco di cemento in bicicletta.",
+      "speaker": "B"
+    },
+    {
+      "en": "My customers are contractors and homeowners with heavy loads. They need to pull up right outside the door.",
+      "it": "I miei clienti sono imprese edili e proprietari di casa con carichi pesanti. Hanno bisogno di fermarsi proprio davanti alla porta.",
+      "speaker": "B"
+    },
+    {
+      "en": "That's a genuinely useful point, and it's the kind of thing we didn't hear enough about during the consultation.",
+      "it": "Questa è un'osservazione davvero utile, ed è il genere di cosa di cui non abbiamo sentito parlare abbastanza durante la consultazione.",
+      "speaker": "A",
+      "p": true
+    },
+    {
+      "en": "What if we created a loading zone in front of your store, with a fifteen-minute limit?",
+      "it": "E se creassimo una zona di carico e scarico davanti al suo negozio, con un limite di quindici minuti?",
+      "speaker": "A"
+    },
+    {
+      "en": "That would certainly help. But I'd want it in writing, not just a promise made in a meeting.",
+      "it": "Questo aiuterebbe di sicuro. Ma lo vorrei per iscritto, non solo una promessa fatta in una riunione.",
+      "speaker": "B"
+    },
+    {
+      "en": "Understood. I'll raise it at next month's transportation committee and copy you on the proposal.",
+      "it": "D'accordo. Lo porterò alla commissione trasporti del mese prossimo e le manderò una copia della proposta.",
+      "speaker": "A"
+    },
+    {
+      "en": "Fair enough. I'm not against bicycles, you know. I just don't want to be the one who pays for everyone else's good intentions.",
+      "it": "Mi sembra giusto. Non sono contro le biciclette, sa. Solo che non voglio essere io a pagare per le buone intenzioni di tutti gli altri.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "bike lane",
+      "it": "pista ciclabile"
+    },
+    {
+      "en": "bike lanes",
+      "it": "piste ciclabili"
+    },
+    {
+      "en": "thank you for coming",
+      "it": "grazie di essere venuto"
+    },
+    {
+      "en": "I understand",
+      "it": "so, mi risulta"
+    },
+    {
+      "en": "you've got some concerns about",
+      "it": "ha qualche preoccupazione per"
+    },
+    {
+      "en": "Elm Street",
+      "it": "Elm Street (nome di una via)"
+    },
+    {
+      "en": "is putting it mildly",
+      "it": "è dire poco"
+    },
+    {
+      "en": "I've run",
+      "it": "gestisco"
+    },
+    {
+      "en": "hardware store",
+      "it": "ferramenta"
+    },
+    {
+      "en": "for twenty-two years",
+      "it": "da ventidue anni"
+    },
+    {
+      "en": "parking spaces",
+      "it": "parcheggi, posti auto"
+    },
+    {
+      "en": "have dropped by",
+      "it": "sono calate di"
+    },
+    {
+      "en": "almost a third",
+      "it": "quasi un terzo"
+    },
+    {
+      "en": "I'm sorry to hear that",
+      "it": "mi dispiace sentirlo"
+    },
+    {
+      "en": "may I ask",
+      "it": "posso chiederle"
+    },
+    {
+      "en": "last spring",
+      "it": "la primavera scorsa"
+    },
+    {
+      "en": "it's not rocket science",
+      "it": "non ci vuole un genio"
+    },
+    {
+      "en": "that's fair",
+      "it": "è giusto"
+    },
+    {
+      "en": "was also closed",
+      "it": "è stata anche chiusa"
+    },
+    {
+      "en": "for six weeks",
+      "it": "per sei settimane"
+    },
+    {
+      "en": "accounts for part of it",
+      "it": "spiega una parte"
+    },
+    {
+      "en": "in other cities",
+      "it": "in altre città"
+    },
+    {
+      "en": "have generally found",
+      "it": "hanno in genere rilevato"
+    },
+    {
+      "en": "end up doing as well or better",
+      "it": "finiscono per andare altrettanto bene o meglio"
+    },
+    {
+      "en": "on foot",
+      "it": "a piedi"
+    },
+    {
+      "en": "on bikes",
+      "it": "in bici"
+    },
+    {
+      "en": "tend to stop",
+      "it": "tendono a fermarsi"
+    },
+    {
+      "en": "more often",
+      "it": "più spesso"
+    },
+    {
+      "en": "with respect",
+      "it": "con tutto il rispetto"
+    },
+    {
+      "en": "a bag of cement",
+      "it": "un sacco di cemento"
+    },
+    {
+      "en": "on a bicycle",
+      "it": "in bicicletta"
+    },
+    {
+      "en": "heavy loads",
+      "it": "carichi pesanti"
+    },
+    {
+      "en": "pull up",
+      "it": "fermarsi (con un veicolo)"
+    },
+    {
+      "en": "right outside the door",
+      "it": "proprio davanti alla porta"
+    },
+    {
+      "en": "a genuinely useful point",
+      "it": "un'osservazione davvero utile"
+    },
+    {
+      "en": "the kind of thing",
+      "it": "il genere di cosa"
+    },
+    {
+      "en": "didn't hear enough about",
+      "it": "non abbiamo sentito parlare abbastanza di"
+    },
+    {
+      "en": "what if we created",
+      "it": "e se creassimo"
+    },
+    {
+      "en": "loading zone",
+      "it": "zona di carico e scarico"
+    },
+    {
+      "en": "in front of",
+      "it": "davanti a"
+    },
+    {
+      "en": "a fifteen-minute limit",
+      "it": "un limite di quindici minuti"
+    },
+    {
+      "en": "that would certainly help",
+      "it": "questo aiuterebbe di sicuro"
+    },
+    {
+      "en": "in writing",
+      "it": "per iscritto"
+    },
+    {
+      "en": "not just",
+      "it": "non solo"
+    },
+    {
+      "en": "I'll raise it",
+      "it": "lo porterò, lo solleverò"
+    },
+    {
+      "en": "next month's",
+      "it": "del mese prossimo"
+    },
+    {
+      "en": "transportation committee",
+      "it": "commissione trasporti"
+    },
+    {
+      "en": "copy you on",
+      "it": "mandarle in copia"
+    },
+    {
+      "en": "fair enough",
+      "it": "mi sembra giusto"
+    },
+    {
+      "en": "you know",
+      "it": "sa"
+    },
+    {
+      "en": "I'm not against",
+      "it": "non sono contro"
+    },
+    {
+      "en": "everyone else's",
+      "it": "di tutti gli altri"
+    },
+    {
+      "en": "good intentions",
+      "it": "buone intenzioni"
+    },
+    {
+      "en": "Councilwoman Ortiz",
+      "it": "la consigliera comunale Ortiz"
+    },
+    {
+      "en": "lanes",
+      "it": "corsie"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Brennan",
+      "it": "Brennan (cognome)"
+    },
+    {
+      "en": "coming",
+      "it": "venire"
+    },
+    {
+      "en": "concerns",
+      "it": "preoccupazioni"
+    },
+    {
+      "en": "new",
+      "it": "nuova"
+    },
+    {
+      "en": "bike",
+      "it": "bici"
+    },
+    {
+      "en": "lane",
+      "it": "corsia"
+    },
+    {
+      "en": "Elm",
+      "it": "olmo"
+    },
+    {
+      "en": "street",
+      "it": "via, strada"
+    },
+    {
+      "en": "putting",
+      "it": "dire, mettere"
+    },
+    {
+      "en": "mildly",
+      "it": "con moderazione"
+    },
+    {
+      "en": "run",
+      "it": "gestito"
+    },
+    {
+      "en": "hardware",
+      "it": "ferramenta"
+    },
+    {
+      "en": "store",
+      "it": "negozio"
+    },
+    {
+      "en": "twenty-two",
+      "it": "ventidue"
+    },
+    {
+      "en": "since",
+      "it": "da quando"
+    },
+    {
+      "en": "parking",
+      "it": "parcheggio"
+    },
+    {
+      "en": "spaces",
+      "it": "posti"
+    },
+    {
+      "en": "disappeared",
+      "it": "spariti"
+    },
+    {
+      "en": "sales",
+      "it": "vendite"
+    },
+    {
+      "en": "dropped",
+      "it": "calate"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "hear",
+      "it": "sentire"
+    },
+    {
+      "en": "measured",
+      "it": "misurato"
+    },
+    {
+      "en": "drop",
+      "it": "calo"
+    },
+    {
+      "en": "compared",
+      "it": "confrontato"
+    },
+    {
+      "en": "spring",
+      "it": "primavera"
+    },
+    {
+      "en": "rocket",
+      "it": "razzo"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "fair",
+      "it": "giusto"
+    },
+    {
+      "en": "road",
+      "it": "strada"
+    },
+    {
+      "en": "closed",
+      "it": "chiusa"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "construction",
+      "it": "lavori, costruzione"
+    },
+    {
+      "en": "suspect",
+      "it": "sospetto"
+    },
+    {
+      "en": "accounts",
+      "it": "spiega"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "studies",
+      "it": "studi"
+    },
+    {
+      "en": "generally",
+      "it": "in genere"
+    },
+    {
+      "en": "found",
+      "it": "rilevato, trovato"
+    },
+    {
+      "en": "businesses",
+      "it": "attività, negozi"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "foot",
+      "it": "piede"
+    },
+    {
+      "en": "bikes",
+      "it": "bici"
+    },
+    {
+      "en": "tend",
+      "it": "tendono"
+    },
+    {
+      "en": "stop",
+      "it": "fermarsi"
+    },
+    {
+      "en": "respect",
+      "it": "rispetto"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "carries",
+      "it": "porta"
+    },
+    {
+      "en": "bag",
+      "it": "sacco"
+    },
+    {
+      "en": "cement",
+      "it": "cemento"
+    },
+    {
+      "en": "bicycle",
+      "it": "bicicletta"
+    },
+    {
+      "en": "customers",
+      "it": "clienti"
+    },
+    {
+      "en": "contractors",
+      "it": "imprese edili, appaltatori"
+    },
+    {
+      "en": "homeowners",
+      "it": "proprietari di casa"
+    },
+    {
+      "en": "heavy",
+      "it": "pesanti"
+    },
+    {
+      "en": "loads",
+      "it": "carichi"
+    },
+    {
+      "en": "pull",
+      "it": "tirare (pull up: fermarsi)"
+    },
+    {
+      "en": "outside",
+      "it": "fuori"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "genuinely",
+      "it": "davvero"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "kind",
+      "it": "genere, tipo"
+    },
+    {
+      "en": "consultation",
+      "it": "consultazione"
+    },
+    {
+      "en": "created",
+      "it": "creassimo"
+    },
+    {
+      "en": "loading",
+      "it": "carico"
+    },
+    {
+      "en": "zone",
+      "it": "zona"
+    },
+    {
+      "en": "front",
+      "it": "davanti (in front of)"
+    },
+    {
+      "en": "fifteen-minute",
+      "it": "di quindici minuti"
+    },
+    {
+      "en": "limit",
+      "it": "limite"
+    },
+    {
+      "en": "certainly",
+      "it": "di sicuro"
+    },
+    {
+      "en": "writing",
+      "it": "scritto"
+    },
+    {
+      "en": "promise",
+      "it": "promessa"
+    },
+    {
+      "en": "meeting",
+      "it": "riunione"
+    },
+    {
+      "en": "understood",
+      "it": "capito, d'accordo"
+    },
+    {
+      "en": "raise",
+      "it": "sollevare"
+    },
+    {
+      "en": "month's",
+      "it": "del mese"
+    },
+    {
+      "en": "transportation",
+      "it": "trasporti"
+    },
+    {
+      "en": "committee",
+      "it": "commissione"
+    },
+    {
+      "en": "copy",
+      "it": "mettere in copia"
+    },
+    {
+      "en": "proposal",
+      "it": "proposta"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "bicycles",
+      "it": "biciclette"
+    },
+    {
+      "en": "pays",
+      "it": "paga"
+    },
+    {
+      "en": "else's",
+      "it": "degli altri"
+    },
+    {
+      "en": "intentions",
+      "it": "intenzioni"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "that's",
+      "it": "questo è, è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "doing",
+      "it": "facendo"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "thank",
+      "it": "ringraziare"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "got",
+      "it": "prese, ottenne, arrivò, diventò"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "help",
+      "it": "aiutare, aiuto"
+    },
+    {
+      "en": "understand",
+      "it": "capire"
+    },
+    {
+      "en": "point",
+      "it": "punto"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    }
+  ]
+}

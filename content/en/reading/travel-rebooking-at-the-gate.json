@@ -1,0 +1,926 @@
+{
+  "id": "en.reading.travel-rebooking-at-the-gate",
+  "level": "C1",
+  "topic": "travel",
+  "title": "The Missed Connection",
+  "titleIt": "La coincidenza persa",
+  "speakers": {
+    "A": "Gate Agent",
+    "B": "Mr. Okafor"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "Excuse me, my flight from Chicago landed forty minutes late, and I've just been told my connection to Lisbon has already left.",
+      "it": "Mi scusi, il mio volo da Chicago è atterrato con quaranta minuti di ritardo, e mi hanno appena detto che la mia coincidenza per Lisbona è già partita.",
+      "speaker": "B"
+    },
+    {
+      "en": "I'm sorry, sir. Let me pull up your booking. May I see your boarding pass?",
+      "it": "Mi dispiace, signore. Lasci che recuperi la sua prenotazione. Posso vedere la sua carta d'imbarco?",
+      "speaker": "A"
+    },
+    {
+      "en": "Here you are. I have a meeting in Lisbon tomorrow at ten, so I really need to get there tonight if at all possible.",
+      "it": "Ecco a lei. Ho una riunione a Lisbona domani alle dieci, quindi ho davvero bisogno di arrivarci stasera, se possibile.",
+      "speaker": "B"
+    },
+    {
+      "en": "I understand. Unfortunately, that was our last direct flight today. The next one departs at seven fifteen tomorrow morning.",
+      "it": "Capisco. Purtroppo quello era il nostro ultimo volo diretto di oggi. Il prossimo parte domattina alle sette e un quarto.",
+      "speaker": "A"
+    },
+    {
+      "en": "That would get me in after ten. Is there really no other way? Perhaps via another city, or with a partner airline?",
+      "it": "Così arriverei dopo le dieci. Non c'è davvero nessun'altra soluzione? Magari passando per un'altra città, o con una compagnia partner?",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Let me check. There's a flight via Madrid leaving in an hour and a half, which would land in Lisbon just after midnight. It's operated by one of our partners.",
+      "it": "Controllo. C'è un volo via Madrid che parte tra un'ora e mezza e atterrerebbe a Lisbona poco dopo mezzanotte. È operato da una delle nostre compagnie partner.",
+      "speaker": "A"
+    },
+    {
+      "en": "That sounds far better. Are there seats available?",
+      "it": "Mi sembra molto meglio. Ci sono posti disponibili?",
+      "speaker": "B"
+    },
+    {
+      "en": "There's one left in economy. I can rebook you on it at no extra cost, since the delay was our responsibility.",
+      "it": "Ne è rimasto uno in economy. Posso riprenotarla su quel volo senza costi aggiuntivi, dato che il ritardo è stato di nostra responsabilità.",
+      "speaker": "A"
+    },
+    {
+      "en": "Wonderful, please go ahead. And what about my suitcase? It was checked through to Lisbon.",
+      "it": "Benissimo, proceda pure. E la mia valigia? Era registrata fino a Lisbona.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "I'll request that it be transferred to the new flight, but I can't guarantee it'll make such a tight connection. If it doesn't, it'll be delivered to your hotel tomorrow.",
+      "it": "Chiederò che venga trasferita sul nuovo volo, ma non posso garantire che riesca a fare una coincidenza così stretta. Se non ce la fa, le verrà consegnata in albergo domani.",
+      "speaker": "A"
+    },
+    {
+      "en": "I suppose I can live with that, as long as I make the meeting. Am I entitled to any compensation for the delay?",
+      "it": "Credo di poterlo accettare, purché arrivi in tempo per la riunione. Ho diritto a qualche risarcimento per il ritardo?",
+      "speaker": "B"
+    },
+    {
+      "en": "You may well be. I'd recommend filling in the claim form on our website once you've arrived; delays caused by technical problems are usually covered.",
+      "it": "Molto probabilmente sì. Le consiglio di compilare il modulo di reclamo sul nostro sito una volta arrivato; i ritardi dovuti a problemi tecnici sono di solito coperti.",
+      "speaker": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "excuse me",
+      "it": "mi scusi"
+    },
+    {
+      "en": "my flight from Chicago",
+      "it": "il mio volo da Chicago"
+    },
+    {
+      "en": "landed forty minutes late",
+      "it": "è atterrato con quaranta minuti di ritardo"
+    },
+    {
+      "en": "I've just been told",
+      "it": "mi hanno appena detto"
+    },
+    {
+      "en": "my connection to Lisbon",
+      "it": "la mia coincidenza per Lisbona"
+    },
+    {
+      "en": "has already left",
+      "it": "è già partita"
+    },
+    {
+      "en": "let me pull up your booking",
+      "it": "lasci che recuperi la sua prenotazione"
+    },
+    {
+      "en": "boarding pass",
+      "it": "carta d'imbarco"
+    },
+    {
+      "en": "here you are",
+      "it": "ecco a lei"
+    },
+    {
+      "en": "at ten",
+      "it": "alle dieci"
+    },
+    {
+      "en": "if at all possible",
+      "it": "se possibile"
+    },
+    {
+      "en": "our last direct flight",
+      "it": "il nostro ultimo volo diretto"
+    },
+    {
+      "en": "the next one",
+      "it": "il prossimo"
+    },
+    {
+      "en": "at seven fifteen",
+      "it": "alle sette e un quarto"
+    },
+    {
+      "en": "tomorrow morning",
+      "it": "domattina"
+    },
+    {
+      "en": "would get me in after ten",
+      "it": "così arriverei dopo le dieci"
+    },
+    {
+      "en": "no other way",
+      "it": "nessun'altra soluzione"
+    },
+    {
+      "en": "via another city",
+      "it": "passando per un'altra città"
+    },
+    {
+      "en": "partner airline",
+      "it": "compagnia partner"
+    },
+    {
+      "en": "let me check",
+      "it": "controllo"
+    },
+    {
+      "en": "via Madrid",
+      "it": "via Madrid"
+    },
+    {
+      "en": "in an hour and a half",
+      "it": "tra un'ora e mezza"
+    },
+    {
+      "en": "just after midnight",
+      "it": "poco dopo mezzanotte"
+    },
+    {
+      "en": "operated by",
+      "it": "operato da"
+    },
+    {
+      "en": "that sounds far better",
+      "it": "mi sembra molto meglio"
+    },
+    {
+      "en": "seats available",
+      "it": "posti disponibili"
+    },
+    {
+      "en": "one left",
+      "it": "ne è rimasto uno"
+    },
+    {
+      "en": "in economy",
+      "it": "in classe economica"
+    },
+    {
+      "en": "rebook you",
+      "it": "riprenotarla"
+    },
+    {
+      "en": "at no extra cost",
+      "it": "senza costi aggiuntivi"
+    },
+    {
+      "en": "our responsibility",
+      "it": "nostra responsabilità"
+    },
+    {
+      "en": "please go ahead",
+      "it": "proceda pure"
+    },
+    {
+      "en": "what about",
+      "it": "e"
+    },
+    {
+      "en": "was checked through to",
+      "it": "era registrata fino a"
+    },
+    {
+      "en": "I'll request that",
+      "it": "chiederò che"
+    },
+    {
+      "en": "be transferred",
+      "it": "venga trasferita"
+    },
+    {
+      "en": "such a tight connection",
+      "it": "una coincidenza così stretta"
+    },
+    {
+      "en": "be delivered to your hotel",
+      "it": "le verrà consegnata in albergo"
+    },
+    {
+      "en": "I can live with that",
+      "it": "posso accettarlo"
+    },
+    {
+      "en": "as long as",
+      "it": "purché"
+    },
+    {
+      "en": "make the meeting",
+      "it": "arrivare in tempo per la riunione"
+    },
+    {
+      "en": "am I entitled to",
+      "it": "ho diritto a"
+    },
+    {
+      "en": "any compensation",
+      "it": "qualche risarcimento"
+    },
+    {
+      "en": "you may well be",
+      "it": "molto probabilmente sì"
+    },
+    {
+      "en": "filling in the claim form",
+      "it": "compilare il modulo di reclamo"
+    },
+    {
+      "en": "on our website",
+      "it": "sul nostro sito"
+    },
+    {
+      "en": "once you've arrived",
+      "it": "una volta arrivato"
+    },
+    {
+      "en": "caused by technical problems",
+      "it": "dovuti a problemi tecnici"
+    },
+    {
+      "en": "are usually covered",
+      "it": "sono di solito coperti"
+    },
+    {
+      "en": "Gate Agent",
+      "it": "addetto al gate"
+    },
+    {
+      "en": "Mr. Okafor",
+      "it": "il signor Okafor"
+    },
+    {
+      "en": "connection",
+      "it": "coincidenza"
+    },
+    {
+      "en": "excuse",
+      "it": "scusare"
+    },
+    {
+      "en": "flight",
+      "it": "volo"
+    },
+    {
+      "en": "Chicago",
+      "it": "Chicago"
+    },
+    {
+      "en": "landed",
+      "it": "atterrato"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "minutes",
+      "it": "minuti"
+    },
+    {
+      "en": "late",
+      "it": "in ritardo"
+    },
+    {
+      "en": "told",
+      "it": "detto"
+    },
+    {
+      "en": "Lisbon",
+      "it": "Lisbona"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "left",
+      "it": "partita, rimasto"
+    },
+    {
+      "en": "sorry",
+      "it": "dispiaciuto"
+    },
+    {
+      "en": "sir",
+      "it": "signore"
+    },
+    {
+      "en": "pull",
+      "it": "recuperare (pull up)"
+    },
+    {
+      "en": "booking",
+      "it": "prenotazione"
+    },
+    {
+      "en": "boarding",
+      "it": "imbarco"
+    },
+    {
+      "en": "pass",
+      "it": "carta, lasciapassare"
+    },
+    {
+      "en": "meeting",
+      "it": "riunione"
+    },
+    {
+      "en": "tomorrow",
+      "it": "domani"
+    },
+    {
+      "en": "tonight",
+      "it": "stasera"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "understand",
+      "it": "capisco"
+    },
+    {
+      "en": "unfortunately",
+      "it": "purtroppo"
+    },
+    {
+      "en": "direct",
+      "it": "diretto"
+    },
+    {
+      "en": "departs",
+      "it": "parte"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "via",
+      "it": "passando per"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "partner",
+      "it": "partner, associata"
+    },
+    {
+      "en": "airline",
+      "it": "compagnia aerea"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "Madrid",
+      "it": "Madrid"
+    },
+    {
+      "en": "leaving",
+      "it": "che parte"
+    },
+    {
+      "en": "half",
+      "it": "mezza"
+    },
+    {
+      "en": "land",
+      "it": "atterrare"
+    },
+    {
+      "en": "midnight",
+      "it": "mezzanotte"
+    },
+    {
+      "en": "operated",
+      "it": "operato"
+    },
+    {
+      "en": "partners",
+      "it": "compagnie partner"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "far",
+      "it": "molto"
+    },
+    {
+      "en": "seats",
+      "it": "posti"
+    },
+    {
+      "en": "available",
+      "it": "disponibili"
+    },
+    {
+      "en": "economy",
+      "it": "classe economica"
+    },
+    {
+      "en": "rebook",
+      "it": "riprenotare"
+    },
+    {
+      "en": "extra",
+      "it": "aggiuntivo"
+    },
+    {
+      "en": "cost",
+      "it": "costo"
+    },
+    {
+      "en": "since",
+      "it": "dato che"
+    },
+    {
+      "en": "delay",
+      "it": "ritardo"
+    },
+    {
+      "en": "responsibility",
+      "it": "responsabilità"
+    },
+    {
+      "en": "wonderful",
+      "it": "benissimo"
+    },
+    {
+      "en": "ahead",
+      "it": "avanti (go ahead: procedere)"
+    },
+    {
+      "en": "suitcase",
+      "it": "valigia"
+    },
+    {
+      "en": "checked",
+      "it": "registrata"
+    },
+    {
+      "en": "request",
+      "it": "chiedere"
+    },
+    {
+      "en": "transferred",
+      "it": "trasferita"
+    },
+    {
+      "en": "guarantee",
+      "it": "garantire"
+    },
+    {
+      "en": "it'll",
+      "it": "riuscirà, sarà"
+    },
+    {
+      "en": "tight",
+      "it": "stretta"
+    },
+    {
+      "en": "delivered",
+      "it": "consegnata"
+    },
+    {
+      "en": "hotel",
+      "it": "albergo"
+    },
+    {
+      "en": "suppose",
+      "it": "credo"
+    },
+    {
+      "en": "live",
+      "it": "vivere (live with: accettare)"
+    },
+    {
+      "en": "entitled",
+      "it": "avere diritto"
+    },
+    {
+      "en": "compensation",
+      "it": "risarcimento"
+    },
+    {
+      "en": "recommend",
+      "it": "consiglio"
+    },
+    {
+      "en": "filling",
+      "it": "compilare (fill in)"
+    },
+    {
+      "en": "claim",
+      "it": "reclamo, richiesta"
+    },
+    {
+      "en": "form",
+      "it": "modulo"
+    },
+    {
+      "en": "website",
+      "it": "sito"
+    },
+    {
+      "en": "arrived",
+      "it": "arrivato"
+    },
+    {
+      "en": "delays",
+      "it": "ritardi"
+    },
+    {
+      "en": "caused",
+      "it": "causati"
+    },
+    {
+      "en": "technical",
+      "it": "tecnici"
+    },
+    {
+      "en": "problems",
+      "it": "problemi"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "covered",
+      "it": "coperti"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "am",
+      "it": "sono"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "you've",
+      "it": "tu hai"
+    },
+    {
+      "en": "doesn't",
+      "it": "non (lui, lei)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    }
+  ]
+}

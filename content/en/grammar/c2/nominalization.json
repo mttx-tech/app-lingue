@@ -1,0 +1,203 @@
+{
+  "id": "en.c2.nominalization",
+  "level": "C2",
+  "title": "Lo stile nominale (nominalizzazione)",
+  "rule": "Nei testi accademici, giuridici e giornalistici l'inglese trasforma spesso verbi e aggettivi in nomi: è la *nominalizzazione*. Invece di *The company expanded quickly, which surprised analysts* si scrive *The company's rapid expansion surprised analysts*. Il testo diventa più compatto, impersonale e astratto.\n\nQuando un verbo diventa nome, l'avverbio diventa aggettivo (*quickly* → *rapid*), il soggetto diventa un genitivo o un complemento con *of* (*the company's expansion*, *the expansion of the company*) e anche l'oggetto si introduce con *of* (*they analyzed the data* → *the analysis of the data*). Molti nomi reggono una preposizione fissa: *an increase in*, *a fall in*, *a reduction in*, *a demand for*, *an emphasis on*, *an effect on*.\n\nSuffissi frequenti: *-tion/-sion* (*decide* → *decision*), *-ment* (*improve* → *improvement*), *-ance/-ence* (*rely* → *reliance*), *-ity* (*able* → *ability*), *-ness* (*aware* → *awareness*), *-al* (*refuse* → *refusal*), *-ure* (*fail* → *failure*). Senza esagerare: una catena di nomi astratti rende il testo pesante e oscuro.",
+  "table": {
+    "headers": [
+      "Stile verbale",
+      "Stile nominale"
+    ],
+    "rows": [
+      [
+        "Prices increased sharply.",
+        "There was a sharp increase in prices."
+      ],
+      [
+        "They decided to close the factory.",
+        "Their decision to close the factory..."
+      ],
+      [
+        "The government refused to comment.",
+        "The government's refusal to comment..."
+      ],
+      [
+        "People are not aware of the risks.",
+        "There is a lack of awareness of the risks."
+      ],
+      [
+        "We analyzed the results carefully.",
+        "A careful analysis of the results..."
+      ],
+      [
+        "Sales fell dramatically.",
+        "There was a dramatic fall in sales."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "The rapid growth of the city created serious problems.",
+      "it": "La rapida crescita della città creò seri problemi."
+    },
+    {
+      "en": "His refusal to cooperate delayed the investigation.",
+      "it": "Il suo rifiuto di collaborare ritardò le indagini."
+    },
+    {
+      "en": "There has been a significant reduction in waste.",
+      "it": "C'è stata una significativa riduzione dei rifiuti."
+    },
+    {
+      "en": "The introduction of the new law led to widespread protests.",
+      "it": "L'introduzione della nuova legge provocò proteste diffuse."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "There was a sharp increase of prices.",
+      "right": "There was a sharp increase in prices.",
+      "why": "Increase, rise, fall, reduction reggono in per indicare ciò che cambia."
+    },
+    {
+      "wrong": "The government's refuse to comment angered voters.",
+      "right": "The government's refusal to comment angered voters.",
+      "why": "Il nome di refuse è refusal."
+    },
+    {
+      "wrong": "There is a big demand of skilled workers.",
+      "right": "There is a big demand for skilled workers.",
+      "why": "Demand regge for."
+    },
+    {
+      "wrong": "The careful analyze of the data took weeks.",
+      "right": "The careful analysis of the data took weeks.",
+      "why": "Analyze è il verbo; il nome è analysis."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c2.nominalization.ex01",
+      "type": "fill",
+      "prompt": "The ___ (decide) to raise taxes was unpopular.",
+      "answers": [
+        "decision"
+      ]
+    },
+    {
+      "id": "en.c2.nominalization.ex02",
+      "type": "fill",
+      "prompt": "There has been a steady ___ (improve) in the results.",
+      "answers": [
+        "improvement"
+      ]
+    },
+    {
+      "id": "en.c2.nominalization.ex03",
+      "type": "fill",
+      "prompt": "Their ___ (fail) to act made the crisis worse.",
+      "answers": [
+        "failure"
+      ]
+    },
+    {
+      "id": "en.c2.nominalization.ex04",
+      "type": "choice",
+      "prompt": "There has been a sharp rise ___ unemployment.",
+      "options": [
+        "in",
+        "of",
+        "at"
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "en.c2.nominalization.ex05",
+      "type": "choice",
+      "prompt": "Quale frase è in stile nominale?",
+      "options": [
+        "The closure of the plant led to job losses.",
+        "They closed the plant, so people lost their jobs.",
+        "Because they closed the plant, people lost jobs."
+      ],
+      "answer": "The closure of the plant led to job losses."
+    },
+    {
+      "id": "en.c2.nominalization.ex06",
+      "type": "choice",
+      "prompt": "There is growing demand ___ electric cars.",
+      "options": [
+        "for",
+        "of",
+        "to"
+      ],
+      "answer": "for"
+    },
+    {
+      "id": "en.c2.nominalization.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con il nome «arrival»: The guests arrived late, which delayed the dinner.",
+      "answers": [
+        "The guests' late arrival delayed the dinner.",
+        "The late arrival of the guests delayed the dinner."
+      ]
+    },
+    {
+      "id": "en.c2.nominalization.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «There was a ... in»: Sales dropped dramatically.",
+      "answers": [
+        "There was a dramatic drop in sales."
+      ]
+    },
+    {
+      "id": "en.c2.nominalization.ex09",
+      "type": "fix",
+      "prompt": "There was a significant decrease of crime last year.",
+      "answers": [
+        "There was a significant decrease in crime last year."
+      ]
+    },
+    {
+      "id": "en.c2.nominalization.ex10",
+      "type": "fix",
+      "prompt": "The government's decide to cut funding was criticized.",
+      "answers": [
+        "The government's decision to cut funding was criticized.",
+        "The government's decision to cut funding was criticised."
+      ]
+    },
+    {
+      "id": "en.c2.nominalization.ex11",
+      "type": "translate",
+      "prompt": "L'aumento dei prezzi preoccupa tutti.",
+      "answers": [
+        "The increase in prices worries everyone.",
+        "The increase in prices worries everybody.",
+        "The rise in prices worries everyone.",
+        "The rise in prices worries everybody.",
+        "The price increase worries everyone.",
+        "The price increase worries everybody.",
+        "The price rise worries everyone.",
+        "The price rise worries everybody.",
+        "The increase in prices concerns everyone.",
+        "The rise in prices concerns everyone.",
+        "Rising prices worry everyone.",
+        "Rising prices worry everybody."
+      ]
+    },
+    {
+      "id": "en.c2.nominalization.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Scrivi una relazione per l'università e vuoi dire in modo formale che in quel periodo la popolazione è cresciuta rapidamente.",
+      "options": [
+        "The period saw rapid growth in the population.",
+        "The period saw rapid grow in the population.",
+        "The period saw rapidly growth in the population.",
+        "The population got really big really fast."
+      ],
+      "answer": "The period saw rapid growth in the population."
+    }
+  ]
+}

@@ -1,0 +1,817 @@
+{
+  "id": "en.reading.food-plenty-and-waste",
+  "level": "C2",
+  "topic": "food",
+  "title": "Hunger in an Age of Plenty",
+  "titleIt": "La fame nell'epoca dell'abbondanza",
+  "sentences": [
+    {
+      "en": "The world currently produces more than enough food to feed every person on the planet, and yet hundreds of millions go to bed hungry.",
+      "it": "Il mondo produce attualmente cibo più che sufficiente a sfamare ogni persona del pianeta, eppure centinaia di milioni di persone vanno a letto affamate."
+    },
+    {
+      "en": "This is not, as is often assumed, primarily a problem of supply.",
+      "it": "Non si tratta, come spesso si presume, principalmente di un problema di produzione."
+    },
+    {
+      "en": "It is a problem of distribution, of purchasing power, and, to a degree that is only beginning to be appreciated, of waste.",
+      "it": "È un problema di distribuzione, di potere d'acquisto e, in una misura che si comincia solo ora a riconoscere, di spreco."
+    },
+    {
+      "en": "By most estimates, roughly a third of all the food produced is lost or thrown away before anyone eats it.",
+      "it": "Secondo la maggior parte delle stime, circa un terzo di tutto il cibo prodotto va perso o viene buttato prima che qualcuno lo mangi.",
+      "p": true
+    },
+    {
+      "en": "In poorer countries, the losses occur largely at the beginning of the chain: harvests rot for want of refrigeration, decent roads or adequate storage.",
+      "it": "Nei paesi più poveri le perdite avvengono soprattutto all'inizio della filiera: i raccolti marciscono per mancanza di refrigerazione, di strade decenti o di magazzini adeguati."
+    },
+    {
+      "en": "In wealthy ones, the waste is concentrated at the end, in supermarkets that reject misshapen vegetables and in households that discard perfectly edible food because of a date printed on the packaging.",
+      "it": "In quelli ricchi lo spreco si concentra alla fine, nei supermercati che scartano le verdure dalla forma irregolare e nelle case che buttano cibo perfettamente commestibile a causa di una data stampata sulla confezione."
+    },
+    {
+      "en": "What makes the issue so intractable is that no single actor bears responsibility for it.",
+      "it": "Ciò che rende la questione così difficile da risolvere è che nessun singolo attore ne porta la responsabilità.",
+      "p": true
+    },
+    {
+      "en": "Farmers overproduce to hedge against bad harvests; retailers overstock rather than risk empty shelves; consumers buy in bulk because it seems cheaper.",
+      "it": "Gli agricoltori producono in eccesso per tutelarsi dai cattivi raccolti; i rivenditori riempiono troppo i magazzini piuttosto che rischiare scaffali vuoti; i consumatori comprano in grandi quantità perché sembra più conveniente."
+    },
+    {
+      "en": "Each decision is perfectly rational in isolation, yet together they add up to a system of staggering inefficiency.",
+      "it": "Ogni decisione è perfettamente razionale presa da sola, eppure insieme danno vita a un sistema di un'inefficienza sbalorditiva."
+    },
+    {
+      "en": "Tackling it will require not a single heroic solution but a multitude of unglamorous ones: clearer labels, better cold chains, and perhaps, above all, a renewed respect for food as something other than a disposable commodity.",
+      "it": "Affrontarlo richiederà non un'unica soluzione eroica, ma una moltitudine di soluzioni poco appariscenti: etichette più chiare, catene del freddo migliori e forse, soprattutto, un rinnovato rispetto per il cibo come qualcosa di diverso da una merce usa e getta."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "more than enough food",
+      "it": "cibo più che sufficiente"
+    },
+    {
+      "en": "to feed",
+      "it": "a sfamare"
+    },
+    {
+      "en": "on the planet",
+      "it": "del pianeta"
+    },
+    {
+      "en": "and yet",
+      "it": "eppure"
+    },
+    {
+      "en": "hundreds of millions",
+      "it": "centinaia di milioni"
+    },
+    {
+      "en": "go to bed hungry",
+      "it": "vanno a letto affamati"
+    },
+    {
+      "en": "as is often assumed",
+      "it": "come spesso si presume"
+    },
+    {
+      "en": "a problem of supply",
+      "it": "un problema di offerta, di produzione"
+    },
+    {
+      "en": "purchasing power",
+      "it": "potere d'acquisto"
+    },
+    {
+      "en": "to a degree",
+      "it": "in una misura"
+    },
+    {
+      "en": "is only beginning to be appreciated",
+      "it": "si comincia solo ora a riconoscere"
+    },
+    {
+      "en": "by most estimates",
+      "it": "secondo la maggior parte delle stime"
+    },
+    {
+      "en": "roughly a third",
+      "it": "circa un terzo"
+    },
+    {
+      "en": "is lost or thrown away",
+      "it": "va perso o viene buttato"
+    },
+    {
+      "en": "in poorer countries",
+      "it": "nei paesi più poveri"
+    },
+    {
+      "en": "occur largely",
+      "it": "avvengono soprattutto"
+    },
+    {
+      "en": "the beginning of the chain",
+      "it": "l'inizio della filiera"
+    },
+    {
+      "en": "for want of",
+      "it": "per mancanza di"
+    },
+    {
+      "en": "decent roads",
+      "it": "strade decenti"
+    },
+    {
+      "en": "adequate storage",
+      "it": "magazzini adeguati"
+    },
+    {
+      "en": "wealthy ones",
+      "it": "quelli ricchi"
+    },
+    {
+      "en": "misshapen vegetables",
+      "it": "verdure dalla forma irregolare"
+    },
+    {
+      "en": "perfectly edible food",
+      "it": "cibo perfettamente commestibile"
+    },
+    {
+      "en": "because of",
+      "it": "a causa di"
+    },
+    {
+      "en": "printed on the packaging",
+      "it": "stampata sulla confezione"
+    },
+    {
+      "en": "what makes the issue so intractable",
+      "it": "ciò che rende la questione così difficile da risolvere"
+    },
+    {
+      "en": "no single actor",
+      "it": "nessun singolo attore"
+    },
+    {
+      "en": "bears responsibility for it",
+      "it": "ne porta la responsabilità"
+    },
+    {
+      "en": "to hedge against",
+      "it": "per tutelarsi da"
+    },
+    {
+      "en": "bad harvests",
+      "it": "cattivi raccolti"
+    },
+    {
+      "en": "rather than",
+      "it": "piuttosto che"
+    },
+    {
+      "en": "empty shelves",
+      "it": "scaffali vuoti"
+    },
+    {
+      "en": "in bulk",
+      "it": "in grandi quantità"
+    },
+    {
+      "en": "in isolation",
+      "it": "presa da sola"
+    },
+    {
+      "en": "add up to",
+      "it": "danno vita a, si sommano in"
+    },
+    {
+      "en": "staggering inefficiency",
+      "it": "un'inefficienza sbalorditiva"
+    },
+    {
+      "en": "will require",
+      "it": "richiederà"
+    },
+    {
+      "en": "a multitude of",
+      "it": "una moltitudine di"
+    },
+    {
+      "en": "unglamorous ones",
+      "it": "soluzioni poco appariscenti"
+    },
+    {
+      "en": "cold chains",
+      "it": "catene del freddo"
+    },
+    {
+      "en": "above all",
+      "it": "soprattutto"
+    },
+    {
+      "en": "something other than",
+      "it": "qualcosa di diverso da"
+    },
+    {
+      "en": "a disposable commodity",
+      "it": "una merce usa e getta"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "currently",
+      "it": "attualmente"
+    },
+    {
+      "en": "produces",
+      "it": "produce"
+    },
+    {
+      "en": "feed",
+      "it": "sfamare"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "planet",
+      "it": "pianeta"
+    },
+    {
+      "en": "hundreds",
+      "it": "centinaia"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "bed",
+      "it": "letto"
+    },
+    {
+      "en": "hungry",
+      "it": "affamati"
+    },
+    {
+      "en": "assumed",
+      "it": "presunto"
+    },
+    {
+      "en": "primarily",
+      "it": "principalmente"
+    },
+    {
+      "en": "supply",
+      "it": "offerta"
+    },
+    {
+      "en": "distribution",
+      "it": "distribuzione"
+    },
+    {
+      "en": "purchasing",
+      "it": "d'acquisto"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "degree",
+      "it": "misura, grado"
+    },
+    {
+      "en": "beginning",
+      "it": "cominciando, inizio"
+    },
+    {
+      "en": "appreciated",
+      "it": "riconosciuto, apprezzato"
+    },
+    {
+      "en": "waste",
+      "it": "spreco"
+    },
+    {
+      "en": "estimates",
+      "it": "stime"
+    },
+    {
+      "en": "roughly",
+      "it": "circa"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "produced",
+      "it": "prodotto"
+    },
+    {
+      "en": "lost",
+      "it": "perso"
+    },
+    {
+      "en": "thrown",
+      "it": "buttato"
+    },
+    {
+      "en": "anyone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "eats",
+      "it": "mangia"
+    },
+    {
+      "en": "poorer",
+      "it": "più poveri"
+    },
+    {
+      "en": "countries",
+      "it": "paesi"
+    },
+    {
+      "en": "losses",
+      "it": "perdite"
+    },
+    {
+      "en": "occur",
+      "it": "avvengono"
+    },
+    {
+      "en": "largely",
+      "it": "soprattutto"
+    },
+    {
+      "en": "chain",
+      "it": "catena, filiera"
+    },
+    {
+      "en": "harvests",
+      "it": "raccolti"
+    },
+    {
+      "en": "rot",
+      "it": "marciscono"
+    },
+    {
+      "en": "want",
+      "it": "mancanza (for want of)"
+    },
+    {
+      "en": "refrigeration",
+      "it": "refrigerazione"
+    },
+    {
+      "en": "decent",
+      "it": "decenti"
+    },
+    {
+      "en": "roads",
+      "it": "strade"
+    },
+    {
+      "en": "adequate",
+      "it": "adeguati"
+    },
+    {
+      "en": "storage",
+      "it": "magazzinaggio"
+    },
+    {
+      "en": "wealthy",
+      "it": "ricchi"
+    },
+    {
+      "en": "concentrated",
+      "it": "concentrato"
+    },
+    {
+      "en": "supermarkets",
+      "it": "supermercati"
+    },
+    {
+      "en": "reject",
+      "it": "scartano"
+    },
+    {
+      "en": "misshapen",
+      "it": "deformi"
+    },
+    {
+      "en": "vegetables",
+      "it": "verdure"
+    },
+    {
+      "en": "households",
+      "it": "famiglie, case"
+    },
+    {
+      "en": "discard",
+      "it": "buttano"
+    },
+    {
+      "en": "perfectly",
+      "it": "perfettamente"
+    },
+    {
+      "en": "edible",
+      "it": "commestibile"
+    },
+    {
+      "en": "date",
+      "it": "data"
+    },
+    {
+      "en": "printed",
+      "it": "stampata"
+    },
+    {
+      "en": "packaging",
+      "it": "confezione"
+    },
+    {
+      "en": "issue",
+      "it": "questione"
+    },
+    {
+      "en": "intractable",
+      "it": "difficile da risolvere"
+    },
+    {
+      "en": "single",
+      "it": "singolo"
+    },
+    {
+      "en": "actor",
+      "it": "attore, soggetto"
+    },
+    {
+      "en": "bears",
+      "it": "porta"
+    },
+    {
+      "en": "responsibility",
+      "it": "responsabilità"
+    },
+    {
+      "en": "farmers",
+      "it": "agricoltori"
+    },
+    {
+      "en": "overproduce",
+      "it": "producono in eccesso"
+    },
+    {
+      "en": "hedge",
+      "it": "tutelarsi"
+    },
+    {
+      "en": "retailers",
+      "it": "rivenditori"
+    },
+    {
+      "en": "overstock",
+      "it": "fanno scorte eccessive"
+    },
+    {
+      "en": "risk",
+      "it": "rischiare"
+    },
+    {
+      "en": "empty",
+      "it": "vuoti"
+    },
+    {
+      "en": "shelves",
+      "it": "scaffali"
+    },
+    {
+      "en": "consumers",
+      "it": "consumatori"
+    },
+    {
+      "en": "bulk",
+      "it": "grandi quantità"
+    },
+    {
+      "en": "seems",
+      "it": "sembra"
+    },
+    {
+      "en": "cheaper",
+      "it": "più conveniente"
+    },
+    {
+      "en": "decision",
+      "it": "decisione"
+    },
+    {
+      "en": "rational",
+      "it": "razionale"
+    },
+    {
+      "en": "isolation",
+      "it": "isolamento"
+    },
+    {
+      "en": "add",
+      "it": "sommare"
+    },
+    {
+      "en": "system",
+      "it": "sistema"
+    },
+    {
+      "en": "staggering",
+      "it": "sbalorditiva"
+    },
+    {
+      "en": "inefficiency",
+      "it": "inefficienza"
+    },
+    {
+      "en": "tackling",
+      "it": "affrontare"
+    },
+    {
+      "en": "require",
+      "it": "richiedere"
+    },
+    {
+      "en": "heroic",
+      "it": "eroica"
+    },
+    {
+      "en": "solution",
+      "it": "soluzione"
+    },
+    {
+      "en": "multitude",
+      "it": "moltitudine"
+    },
+    {
+      "en": "unglamorous",
+      "it": "poco appariscenti"
+    },
+    {
+      "en": "clearer",
+      "it": "più chiare"
+    },
+    {
+      "en": "labels",
+      "it": "etichette"
+    },
+    {
+      "en": "cold",
+      "it": "freddo"
+    },
+    {
+      "en": "chains",
+      "it": "catene"
+    },
+    {
+      "en": "renewed",
+      "it": "rinnovato"
+    },
+    {
+      "en": "respect",
+      "it": "rispetto"
+    },
+    {
+      "en": "disposable",
+      "it": "usa e getta"
+    },
+    {
+      "en": "commodity",
+      "it": "merce"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "bad",
+      "it": "cattivo, brutto"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "makes",
+      "it": "fa, prepara"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "ones",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    }
+  ]
+}

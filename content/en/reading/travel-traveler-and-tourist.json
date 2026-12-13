@@ -1,0 +1,849 @@
+{
+  "id": "en.reading.travel-traveler-and-tourist",
+  "level": "C2",
+  "topic": "travel",
+  "title": "Traveler or Tourist?",
+  "titleIt": "Viaggiatore o turista?",
+  "sentences": [
+    {
+      "en": "Few distinctions are drawn with quite as much self-satisfaction as the one between the traveler and the tourist.",
+      "it": "Poche distinzioni vengono tracciate con altrettanto compiacimento quanto quella tra il viaggiatore e il turista."
+    },
+    {
+      "en": "The traveler, so the story goes, seeks out the authentic, mingles with the locals and returns transformed; the tourist follows the crowd, stays in identical hotels and returns with a suntan and a fridge magnet.",
+      "it": "Il viaggiatore, così si racconta, va in cerca dell'autentico, si mescola alla gente del posto e torna trasformato; il turista segue la folla, alloggia in alberghi tutti uguali e torna con l'abbronzatura e una calamita da frigorifero."
+    },
+    {
+      "en": "Unsurprisingly, almost everyone who draws the distinction places themselves firmly in the first category.",
+      "it": "Non sorprende che quasi tutti quelli che fanno questa distinzione si collochino decisamente nella prima categoria."
+    },
+    {
+      "en": "The contrast has a long pedigree.",
+      "it": "La contrapposizione ha una lunga tradizione.",
+      "p": true
+    },
+    {
+      "en": "As early as the nineteenth century, when railways and organized tours first opened foreign travel to the middle classes, writers lamented that the noble art of travel had been cheapened into mere sightseeing.",
+      "it": "Già nell'Ottocento, quando le ferrovie e i viaggi organizzati aprirono per la prima volta i viaggi all'estero alla classe media, gli scrittori lamentavano che la nobile arte del viaggio fosse stata svilita a semplice giro turistico."
+    },
+    {
+      "en": "What these complaints often concealed was a snobbery about who deserved to see the world, a suspicion that places lost their value once they became accessible to ordinary people.",
+      "it": "Ciò che queste lamentele spesso nascondevano era uno snobismo su chi meritasse di vedere il mondo, il sospetto che i luoghi perdessero valore una volta diventati accessibili alla gente comune."
+    },
+    {
+      "en": "There is, admittedly, something worth preserving in the ideal of the traveler: curiosity, humility, a willingness to be unsettled by what one encounters.",
+      "it": "C'è, bisogna ammetterlo, qualcosa che vale la pena di preservare nell'ideale del viaggiatore: la curiosità, l'umiltà, la disponibilità a lasciarsi turbare da ciò che si incontra.",
+      "p": true
+    },
+    {
+      "en": "But these are dispositions of mind, not itineraries, and they are as available to the family on a package holiday as to the backpacker sleeping in a remote village.",
+      "it": "Ma queste sono disposizioni d'animo, non itinerari, e sono alla portata della famiglia in vacanza con un pacchetto tutto compreso quanto del giovane con lo zaino che dorme in un villaggio sperduto."
+    },
+    {
+      "en": "The self-styled traveler who sneers at the tour group may simply be a tourist with better marketing.",
+      "it": "Il sedicente viaggiatore che deride il gruppo organizzato potrebbe essere semplicemente un turista con un marketing migliore."
+    },
+    {
+      "en": "Perhaps the more honest admission is that, wherever we go, we are all visitors, passing briefly through other people's lives, and that the most we can hope for is to do so with a measure of grace.",
+      "it": "Forse l'ammissione più onesta è che, ovunque andiamo, siamo tutti di passaggio, attraversiamo per poco la vita degli altri, e il massimo a cui possiamo aspirare è farlo con un po' di garbo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "few distinctions are drawn",
+      "it": "poche distinzioni vengono tracciate"
+    },
+    {
+      "en": "with quite as much self-satisfaction as",
+      "it": "con altrettanto compiacimento quanto"
+    },
+    {
+      "en": "so the story goes",
+      "it": "così si racconta"
+    },
+    {
+      "en": "seeks out the authentic",
+      "it": "va in cerca dell'autentico"
+    },
+    {
+      "en": "mingles with the locals",
+      "it": "si mescola alla gente del posto"
+    },
+    {
+      "en": "returns transformed",
+      "it": "torna trasformato"
+    },
+    {
+      "en": "follows the crowd",
+      "it": "segue la folla"
+    },
+    {
+      "en": "identical hotels",
+      "it": "alberghi tutti uguali"
+    },
+    {
+      "en": "a suntan",
+      "it": "l'abbronzatura"
+    },
+    {
+      "en": "a fridge magnet",
+      "it": "una calamita da frigorifero"
+    },
+    {
+      "en": "draws the distinction",
+      "it": "fa questa distinzione"
+    },
+    {
+      "en": "places themselves firmly",
+      "it": "si collocano decisamente"
+    },
+    {
+      "en": "the first category",
+      "it": "la prima categoria"
+    },
+    {
+      "en": "has a long pedigree",
+      "it": "ha una lunga tradizione"
+    },
+    {
+      "en": "as early as",
+      "it": "già"
+    },
+    {
+      "en": "the nineteenth century",
+      "it": "l'Ottocento"
+    },
+    {
+      "en": "organized tours",
+      "it": "viaggi organizzati"
+    },
+    {
+      "en": "foreign travel",
+      "it": "viaggi all'estero"
+    },
+    {
+      "en": "the middle classes",
+      "it": "la classe media"
+    },
+    {
+      "en": "the noble art of travel",
+      "it": "la nobile arte del viaggio"
+    },
+    {
+      "en": "had been cheapened into",
+      "it": "fosse stata svilita a"
+    },
+    {
+      "en": "mere sightseeing",
+      "it": "semplice giro turistico"
+    },
+    {
+      "en": "what these complaints often concealed",
+      "it": "ciò che queste lamentele spesso nascondevano"
+    },
+    {
+      "en": "who deserved to see the world",
+      "it": "chi meritasse di vedere il mondo"
+    },
+    {
+      "en": "lost their value",
+      "it": "perdessero valore"
+    },
+    {
+      "en": "ordinary people",
+      "it": "la gente comune"
+    },
+    {
+      "en": "something worth preserving",
+      "it": "qualcosa che vale la pena di preservare"
+    },
+    {
+      "en": "a willingness to be unsettled",
+      "it": "la disponibilità a lasciarsi turbare"
+    },
+    {
+      "en": "what one encounters",
+      "it": "ciò che si incontra"
+    },
+    {
+      "en": "dispositions of mind",
+      "it": "disposizioni d'animo"
+    },
+    {
+      "en": "are as available to",
+      "it": "sono alla portata di"
+    },
+    {
+      "en": "package holiday",
+      "it": "vacanza con pacchetto tutto compreso"
+    },
+    {
+      "en": "a remote village",
+      "it": "un villaggio sperduto"
+    },
+    {
+      "en": "the self-styled traveler",
+      "it": "il sedicente viaggiatore"
+    },
+    {
+      "en": "sneers at",
+      "it": "deride"
+    },
+    {
+      "en": "the tour group",
+      "it": "il gruppo organizzato"
+    },
+    {
+      "en": "better marketing",
+      "it": "un marketing migliore"
+    },
+    {
+      "en": "the more honest admission",
+      "it": "l'ammissione più onesta"
+    },
+    {
+      "en": "wherever we go",
+      "it": "ovunque andiamo"
+    },
+    {
+      "en": "passing briefly through",
+      "it": "attraversando per poco"
+    },
+    {
+      "en": "other people's lives",
+      "it": "la vita degli altri"
+    },
+    {
+      "en": "the most we can hope for",
+      "it": "il massimo a cui possiamo aspirare"
+    },
+    {
+      "en": "to do so",
+      "it": "farlo"
+    },
+    {
+      "en": "a measure of grace",
+      "it": "un po' di garbo"
+    },
+    {
+      "en": "traveler",
+      "it": "viaggiatore"
+    },
+    {
+      "en": "tourist",
+      "it": "turista"
+    },
+    {
+      "en": "few",
+      "it": "poche"
+    },
+    {
+      "en": "distinctions",
+      "it": "distinzioni"
+    },
+    {
+      "en": "drawn",
+      "it": "tracciate"
+    },
+    {
+      "en": "self-satisfaction",
+      "it": "compiacimento"
+    },
+    {
+      "en": "distinction",
+      "it": "distinzione"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "goes",
+      "it": "va (so the story goes: così si racconta)"
+    },
+    {
+      "en": "seeks",
+      "it": "cerca"
+    },
+    {
+      "en": "authentic",
+      "it": "autentico"
+    },
+    {
+      "en": "mingles",
+      "it": "si mescola"
+    },
+    {
+      "en": "locals",
+      "it": "gente del posto"
+    },
+    {
+      "en": "returns",
+      "it": "torna"
+    },
+    {
+      "en": "transformed",
+      "it": "trasformato"
+    },
+    {
+      "en": "follows",
+      "it": "segue"
+    },
+    {
+      "en": "crowd",
+      "it": "folla"
+    },
+    {
+      "en": "stays",
+      "it": "alloggia"
+    },
+    {
+      "en": "identical",
+      "it": "identici"
+    },
+    {
+      "en": "hotels",
+      "it": "alberghi"
+    },
+    {
+      "en": "suntan",
+      "it": "abbronzatura"
+    },
+    {
+      "en": "fridge",
+      "it": "frigorifero"
+    },
+    {
+      "en": "magnet",
+      "it": "calamita"
+    },
+    {
+      "en": "unsurprisingly",
+      "it": "non sorprende che"
+    },
+    {
+      "en": "draws",
+      "it": "traccia"
+    },
+    {
+      "en": "places",
+      "it": "colloca, luoghi"
+    },
+    {
+      "en": "themselves",
+      "it": "sé stessi"
+    },
+    {
+      "en": "firmly",
+      "it": "decisamente"
+    },
+    {
+      "en": "category",
+      "it": "categoria"
+    },
+    {
+      "en": "contrast",
+      "it": "contrapposizione"
+    },
+    {
+      "en": "pedigree",
+      "it": "tradizione, pedigree"
+    },
+    {
+      "en": "early",
+      "it": "presto (as early as: già)"
+    },
+    {
+      "en": "nineteenth",
+      "it": "diciannovesimo"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "railways",
+      "it": "ferrovie"
+    },
+    {
+      "en": "organized",
+      "it": "organizzati"
+    },
+    {
+      "en": "tours",
+      "it": "viaggi, giri"
+    },
+    {
+      "en": "opened",
+      "it": "aprirono"
+    },
+    {
+      "en": "foreign",
+      "it": "estero"
+    },
+    {
+      "en": "travel",
+      "it": "viaggio, viaggi"
+    },
+    {
+      "en": "middle",
+      "it": "media"
+    },
+    {
+      "en": "classes",
+      "it": "classi"
+    },
+    {
+      "en": "writers",
+      "it": "scrittori"
+    },
+    {
+      "en": "lamented",
+      "it": "lamentavano"
+    },
+    {
+      "en": "noble",
+      "it": "nobile"
+    },
+    {
+      "en": "art",
+      "it": "arte"
+    },
+    {
+      "en": "cheapened",
+      "it": "svilita"
+    },
+    {
+      "en": "mere",
+      "it": "semplice"
+    },
+    {
+      "en": "sightseeing",
+      "it": "giro turistico"
+    },
+    {
+      "en": "complaints",
+      "it": "lamentele"
+    },
+    {
+      "en": "concealed",
+      "it": "nascondevano"
+    },
+    {
+      "en": "snobbery",
+      "it": "snobismo"
+    },
+    {
+      "en": "deserved",
+      "it": "meritasse"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "suspicion",
+      "it": "sospetto"
+    },
+    {
+      "en": "lost",
+      "it": "perdessero"
+    },
+    {
+      "en": "value",
+      "it": "valore"
+    },
+    {
+      "en": "became",
+      "it": "diventavano"
+    },
+    {
+      "en": "accessible",
+      "it": "accessibili"
+    },
+    {
+      "en": "ordinary",
+      "it": "comune"
+    },
+    {
+      "en": "admittedly",
+      "it": "bisogna ammetterlo"
+    },
+    {
+      "en": "worth",
+      "it": "valere la pena"
+    },
+    {
+      "en": "preserving",
+      "it": "preservare"
+    },
+    {
+      "en": "ideal",
+      "it": "ideale"
+    },
+    {
+      "en": "curiosity",
+      "it": "curiosità"
+    },
+    {
+      "en": "humility",
+      "it": "umiltà"
+    },
+    {
+      "en": "willingness",
+      "it": "disponibilità"
+    },
+    {
+      "en": "unsettled",
+      "it": "turbato"
+    },
+    {
+      "en": "encounters",
+      "it": "incontra"
+    },
+    {
+      "en": "dispositions",
+      "it": "disposizioni"
+    },
+    {
+      "en": "mind",
+      "it": "animo, mente"
+    },
+    {
+      "en": "itineraries",
+      "it": "itinerari"
+    },
+    {
+      "en": "available",
+      "it": "disponibili, alla portata"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "package",
+      "it": "pacchetto"
+    },
+    {
+      "en": "holiday",
+      "it": "vacanza"
+    },
+    {
+      "en": "backpacker",
+      "it": "viaggiatore con lo zaino"
+    },
+    {
+      "en": "sleeping",
+      "it": "dorme"
+    },
+    {
+      "en": "remote",
+      "it": "sperduto"
+    },
+    {
+      "en": "village",
+      "it": "villaggio"
+    },
+    {
+      "en": "self-styled",
+      "it": "sedicente"
+    },
+    {
+      "en": "sneers",
+      "it": "deride"
+    },
+    {
+      "en": "tour",
+      "it": "organizzato, giro"
+    },
+    {
+      "en": "group",
+      "it": "gruppo"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "marketing",
+      "it": "marketing"
+    },
+    {
+      "en": "honest",
+      "it": "onesta"
+    },
+    {
+      "en": "admission",
+      "it": "ammissione"
+    },
+    {
+      "en": "wherever",
+      "it": "ovunque"
+    },
+    {
+      "en": "visitors",
+      "it": "visitatori, di passaggio"
+    },
+    {
+      "en": "passing",
+      "it": "passando"
+    },
+    {
+      "en": "briefly",
+      "it": "per poco"
+    },
+    {
+      "en": "people's",
+      "it": "della gente"
+    },
+    {
+      "en": "lives",
+      "it": "vite"
+    },
+    {
+      "en": "hope",
+      "it": "sperare"
+    },
+    {
+      "en": "measure",
+      "it": "misura"
+    },
+    {
+      "en": "grace",
+      "it": "garbo, grazia"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "quite",
+      "it": "piuttosto, abbastanza"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    }
+  ]
+}

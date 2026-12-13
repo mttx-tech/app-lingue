@@ -16,11 +16,11 @@ test('backup: si esporta da un dispositivo e si importa su un altro', async ({ p
   const context = await browser.newContext({ baseURL: info.project.use.baseURL, locale: 'it-IT' });
   const other = await context.newPage();
   await open(other, '#/progress');
-  await expect(other.locator('.stats')).toContainText('0 / 58');
+  await expect(other.locator('.stats')).toContainText('0 / 68');
   other.on('dialog', (dialog) => void dialog.accept());
   await other.locator('input[type=file]').setInputFiles(file);
   await expect(other.getByText('Backup importato correttamente.')).toBeVisible();
-  await expect(other.locator('.stats')).toContainText('1 / 58');
+  await expect(other.locator('.stats')).toContainText('1 / 68');
   await context.close();
 });
 
@@ -28,5 +28,5 @@ test('un file che non è un backup viene rifiutato senza cambiare nulla', async 
   await open(page, '#/progress');
   await page.locator('input[type=file]').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{"a":1}') });
   await expect(page.getByText('non è un backup valido')).toBeVisible();
-  await expect(page.locator('.stats')).toContainText('0 / 58');
+  await expect(page.locator('.stats')).toContainText('0 / 68');
 });

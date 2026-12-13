@@ -31,7 +31,7 @@ test('a server spento: l’app si apre, si studia e i progressi restano', async 
   await noHorizontalScroll(page);
   await page.goto(`${url}/#/progress`);
   await page.reload();
-  await expect(page.locator('.stats')).toContainText('1 / 58');
+  await expect(page.locator('.stats')).toContainText('1 / 68');
 });
 
 test('audio: scaricato una volta, suona anche a server spento', async ({ page, context }) => {

@@ -1,6 +1,6 @@
 // Motore dei giochi: gradi, costruzione delle domande, punti e promozione.
 // I giochi non hanno contenuti propri: pescano da lezioni completate e parole messe nel ripasso.
-import type { Exercise, Lesson, Level, Word } from '../schema/content.ts';
+import { levels, type Exercise, type Lesson, type Level, type Word } from '../schema/content.ts';
 
 export type GradeId = 'beginner' | 'intermediate' | 'advanced' | 'expert';
 export type ModeId = 'order' | 'match' | 'hunt' | 'translate' | 'situations';
@@ -22,7 +22,7 @@ export const grades: Grade[] = [
   { id: 'beginner', name: 'Principiante', description: 'A1-A2: scelta multipla, senza tempo, con suggerimenti.', levels: ['A1', 'A2'], choices: true, hints: true, multiplier: 1 },
   { id: 'intermediate', name: 'Intermedio', description: 'B1: risposte scritte, senza tempo.', levels: ['B1'], choices: false, hints: false, multiplier: 1.5 },
   { id: 'advanced', name: 'Avanzato', description: 'B2: tempo limitato, frasi lunghe.', levels: ['B2'], choices: false, seconds: 45, hints: false, multiplier: 2 },
-  { id: 'expert', name: 'Esperto', description: 'C1: tempo limitato e nessun aiuto.', levels: ['C1'], choices: false, seconds: 45, hints: false, multiplier: 3 },
+  { id: 'expert', name: 'Esperto', description: 'C1-C2: tempo limitato e nessun aiuto.', levels: ['C1', 'C2'], choices: false, seconds: 45, hints: false, multiplier: 3 },
 ];
 
 /** Grado del Gioco adatto a un livello CEFR. */
@@ -68,16 +68,14 @@ export function shuffle<T>(items: readonly T[], rng: Rng = Math.random): T[] {
   return out;
 }
 
-const order: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1'];
-
 /**
  * Prima i contenuti dei livelli del grado; se non bastano, si completa con i livelli
  * precedenti. Mai con livelli superiori.
  */
 export function pickForGrade<T extends { level: Level }>(items: T[], grade: Grade, count: number, rng: Rng = Math.random): T[] {
-  const top = Math.max(...grade.levels.map((l) => order.indexOf(l)));
+  const top = Math.max(...grade.levels.map((l) => levels.indexOf(l)));
   const own = shuffle(items.filter((i) => grade.levels.includes(i.level)), rng);
-  const lower = shuffle(items.filter((i) => !grade.levels.includes(i.level) && order.indexOf(i.level) < top), rng);
+  const lower = shuffle(items.filter((i) => !grade.levels.includes(i.level) && levels.indexOf(i.level) < top), rng);
   return [...own, ...lower].slice(0, count);
 }
 

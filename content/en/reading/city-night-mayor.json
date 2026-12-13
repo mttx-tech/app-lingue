@@ -1,0 +1,882 @@
+{
+  "id": "en.reading.city-night-mayor",
+  "level": "C1",
+  "topic": "city",
+  "title": "The Mayor of the Night",
+  "titleIt": "Il sindaco della notte",
+  "sentences": [
+    {
+      "en": "When the sun goes down, a different city wakes up.",
+      "it": "Quando il sole tramonta, si sveglia una città diversa."
+    },
+    {
+      "en": "Bars and clubs fill up, nurses and bakers start their shifts, and cleaning crews move through empty office towers.",
+      "it": "Bar e locali si riempiono, infermieri e panettieri iniziano il turno, e le squadre delle pulizie si muovono tra i grattacieli di uffici vuoti."
+    },
+    {
+      "en": "For a long time, however, local governments treated the night mainly as a problem to be contained, a source of noise complaints, drunkenness and crime.",
+      "it": "Per molto tempo, però, le amministrazioni locali hanno trattato la notte soprattutto come un problema da contenere, una fonte di reclami per il rumore, ubriachezza e criminalità."
+    },
+    {
+      "en": "Amsterdam was among the first cities to take a different approach by appointing a \"night mayor\", an independent figure whose job is to act as a bridge between residents, venue owners and the authorities.",
+      "it": "Amsterdam è stata tra le prime città ad adottare un approccio diverso, nominando un «sindaco della notte», una figura indipendente il cui compito è fare da ponte tra residenti, gestori dei locali e autorità.",
+      "p": true
+    },
+    {
+      "en": "Since then, the idea has been taken up by dozens of cities, from London to New York, though the exact role varies considerably from place to place.",
+      "it": "Da allora l'idea è stata ripresa da decine di città, da Londra a New York, anche se il ruolo preciso varia parecchio da un posto all'altro."
+    },
+    {
+      "en": "The underlying insight is that nightlife is not merely entertainment but a significant part of the urban economy, employing thousands of people and attracting visitors.",
+      "it": "L'intuizione di fondo è che la vita notturna non è solo divertimento, ma una parte importante dell'economia urbana, che dà lavoro a migliaia di persone e attira visitatori.",
+      "p": true
+    },
+    {
+      "en": "Rather than simply imposing earlier closing times, night mayors have pushed for practical solutions: better late-night public transport, soundproofing grants for venues, and staff trained to calm tense situations before they escalate.",
+      "it": "Invece di limitarsi a imporre orari di chiusura anticipati, i sindaci della notte hanno spinto per soluzioni pratiche: trasporti pubblici notturni migliori, contributi per l'insonorizzazione dei locali e personale formato per calmare le situazioni tese prima che degenerino."
+    },
+    {
+      "en": "Not everyone is convinced.",
+      "it": "Non tutti sono convinti.",
+      "p": true
+    },
+    {
+      "en": "Residents who are kept awake until four in the morning tend to see the night mayor as a lobbyist for the industry rather than a neutral mediator.",
+      "it": "I residenti che restano svegli fino alle quattro del mattino tendono a vedere il sindaco della notte come un portavoce del settore più che come un mediatore neutrale."
+    },
+    {
+      "en": "Still, the very existence of the role marks a shift in thinking: the night is no longer seen as the city's dark side, but as a part of its life that deserves to be managed with care.",
+      "it": "Eppure l'esistenza stessa di questo ruolo segna un cambio di mentalità: la notte non è più vista come il lato oscuro della città, ma come una parte della sua vita che merita di essere gestita con cura."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "night mayor",
+      "it": "sindaco della notte"
+    },
+    {
+      "en": "night mayors",
+      "it": "sindaci della notte"
+    },
+    {
+      "en": "when the sun goes down",
+      "it": "quando il sole tramonta"
+    },
+    {
+      "en": "wakes up",
+      "it": "si sveglia"
+    },
+    {
+      "en": "fill up",
+      "it": "si riempiono"
+    },
+    {
+      "en": "start their shifts",
+      "it": "iniziano il turno"
+    },
+    {
+      "en": "cleaning crews",
+      "it": "squadre delle pulizie"
+    },
+    {
+      "en": "office towers",
+      "it": "grattacieli di uffici"
+    },
+    {
+      "en": "for a long time",
+      "it": "per molto tempo"
+    },
+    {
+      "en": "local governments",
+      "it": "amministrazioni locali"
+    },
+    {
+      "en": "to be contained",
+      "it": "da contenere"
+    },
+    {
+      "en": "noise complaints",
+      "it": "reclami per il rumore"
+    },
+    {
+      "en": "was among the first",
+      "it": "è stata tra le prime"
+    },
+    {
+      "en": "take a different approach",
+      "it": "adottare un approccio diverso"
+    },
+    {
+      "en": "by appointing",
+      "it": "nominando"
+    },
+    {
+      "en": "whose job is",
+      "it": "il cui compito è"
+    },
+    {
+      "en": "act as a bridge between",
+      "it": "fare da ponte tra"
+    },
+    {
+      "en": "venue owners",
+      "it": "gestori dei locali"
+    },
+    {
+      "en": "since then",
+      "it": "da allora"
+    },
+    {
+      "en": "has been taken up by",
+      "it": "è stata ripresa da"
+    },
+    {
+      "en": "dozens of",
+      "it": "decine di"
+    },
+    {
+      "en": "from place to place",
+      "it": "da un posto all'altro"
+    },
+    {
+      "en": "the underlying insight",
+      "it": "l'intuizione di fondo"
+    },
+    {
+      "en": "not merely",
+      "it": "non solo"
+    },
+    {
+      "en": "a significant part of",
+      "it": "una parte importante di"
+    },
+    {
+      "en": "thousands of",
+      "it": "migliaia di"
+    },
+    {
+      "en": "rather than",
+      "it": "invece di"
+    },
+    {
+      "en": "closing times",
+      "it": "orari di chiusura"
+    },
+    {
+      "en": "have pushed for",
+      "it": "hanno spinto per"
+    },
+    {
+      "en": "late-night public transport",
+      "it": "trasporti pubblici notturni"
+    },
+    {
+      "en": "soundproofing grants",
+      "it": "contributi per l'insonorizzazione"
+    },
+    {
+      "en": "trained to",
+      "it": "formato per"
+    },
+    {
+      "en": "before they escalate",
+      "it": "prima che degenerino"
+    },
+    {
+      "en": "not everyone is convinced",
+      "it": "non tutti sono convinti"
+    },
+    {
+      "en": "are kept awake",
+      "it": "restano svegli"
+    },
+    {
+      "en": "until four in the morning",
+      "it": "fino alle quattro del mattino"
+    },
+    {
+      "en": "tend to see",
+      "it": "tendono a vedere"
+    },
+    {
+      "en": "the very existence of",
+      "it": "l'esistenza stessa di"
+    },
+    {
+      "en": "marks a shift in thinking",
+      "it": "segna un cambio di mentalità"
+    },
+    {
+      "en": "no longer",
+      "it": "non più"
+    },
+    {
+      "en": "dark side",
+      "it": "lato oscuro"
+    },
+    {
+      "en": "deserves to be managed",
+      "it": "merita di essere gestita"
+    },
+    {
+      "en": "with care",
+      "it": "con cura"
+    },
+    {
+      "en": "mayor",
+      "it": "sindaco"
+    },
+    {
+      "en": "mayors",
+      "it": "sindaci"
+    },
+    {
+      "en": "fill",
+      "it": "riempire"
+    },
+    {
+      "en": "times",
+      "it": "orari, volte"
+    },
+    {
+      "en": "longer",
+      "it": "più (no longer: non più)"
+    },
+    {
+      "en": "city's",
+      "it": "della città"
+    },
+    {
+      "en": "sun",
+      "it": "sole"
+    },
+    {
+      "en": "different",
+      "it": "diversa"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "wakes",
+      "it": "si sveglia"
+    },
+    {
+      "en": "bars",
+      "it": "bar"
+    },
+    {
+      "en": "clubs",
+      "it": "locali notturni"
+    },
+    {
+      "en": "nurses",
+      "it": "infermieri"
+    },
+    {
+      "en": "bakers",
+      "it": "panettieri"
+    },
+    {
+      "en": "shifts",
+      "it": "turni"
+    },
+    {
+      "en": "cleaning",
+      "it": "pulizia"
+    },
+    {
+      "en": "crews",
+      "it": "squadre"
+    },
+    {
+      "en": "move",
+      "it": "si muovono"
+    },
+    {
+      "en": "empty",
+      "it": "vuoti"
+    },
+    {
+      "en": "office",
+      "it": "uffici"
+    },
+    {
+      "en": "towers",
+      "it": "torri"
+    },
+    {
+      "en": "local",
+      "it": "locali"
+    },
+    {
+      "en": "governments",
+      "it": "amministrazioni"
+    },
+    {
+      "en": "treated",
+      "it": "trattato"
+    },
+    {
+      "en": "mainly",
+      "it": "soprattutto"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "contained",
+      "it": "contenuto"
+    },
+    {
+      "en": "source",
+      "it": "fonte"
+    },
+    {
+      "en": "noise",
+      "it": "rumore"
+    },
+    {
+      "en": "complaints",
+      "it": "reclami"
+    },
+    {
+      "en": "drunkenness",
+      "it": "ubriachezza"
+    },
+    {
+      "en": "crime",
+      "it": "criminalità"
+    },
+    {
+      "en": "Amsterdam",
+      "it": "Amsterdam"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "approach",
+      "it": "approccio"
+    },
+    {
+      "en": "appointing",
+      "it": "nominando"
+    },
+    {
+      "en": "independent",
+      "it": "indipendente"
+    },
+    {
+      "en": "figure",
+      "it": "figura"
+    },
+    {
+      "en": "act",
+      "it": "agire"
+    },
+    {
+      "en": "bridge",
+      "it": "ponte"
+    },
+    {
+      "en": "residents",
+      "it": "residenti"
+    },
+    {
+      "en": "venue",
+      "it": "locale"
+    },
+    {
+      "en": "owners",
+      "it": "proprietari, gestori"
+    },
+    {
+      "en": "authorities",
+      "it": "autorità"
+    },
+    {
+      "en": "taken",
+      "it": "preso, ripreso"
+    },
+    {
+      "en": "dozens",
+      "it": "decine"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "New",
+      "it": "nuova (New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (New York)"
+    },
+    {
+      "en": "exact",
+      "it": "preciso"
+    },
+    {
+      "en": "role",
+      "it": "ruolo"
+    },
+    {
+      "en": "varies",
+      "it": "varia"
+    },
+    {
+      "en": "considerably",
+      "it": "parecchio, notevolmente"
+    },
+    {
+      "en": "underlying",
+      "it": "di fondo"
+    },
+    {
+      "en": "insight",
+      "it": "intuizione"
+    },
+    {
+      "en": "nightlife",
+      "it": "vita notturna"
+    },
+    {
+      "en": "merely",
+      "it": "semplicemente"
+    },
+    {
+      "en": "entertainment",
+      "it": "divertimento"
+    },
+    {
+      "en": "significant",
+      "it": "importante"
+    },
+    {
+      "en": "urban",
+      "it": "urbana"
+    },
+    {
+      "en": "economy",
+      "it": "economia"
+    },
+    {
+      "en": "employing",
+      "it": "che dà lavoro a"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "attracting",
+      "it": "attirando"
+    },
+    {
+      "en": "visitors",
+      "it": "visitatori"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "imposing",
+      "it": "imporre"
+    },
+    {
+      "en": "earlier",
+      "it": "anticipati, prima"
+    },
+    {
+      "en": "closing",
+      "it": "chiusura"
+    },
+    {
+      "en": "pushed",
+      "it": "spinto"
+    },
+    {
+      "en": "practical",
+      "it": "pratiche"
+    },
+    {
+      "en": "solutions",
+      "it": "soluzioni"
+    },
+    {
+      "en": "late-night",
+      "it": "notturno"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "transport",
+      "it": "trasporto"
+    },
+    {
+      "en": "soundproofing",
+      "it": "insonorizzazione"
+    },
+    {
+      "en": "grants",
+      "it": "contributi"
+    },
+    {
+      "en": "venues",
+      "it": "locali"
+    },
+    {
+      "en": "staff",
+      "it": "personale"
+    },
+    {
+      "en": "trained",
+      "it": "formato"
+    },
+    {
+      "en": "calm",
+      "it": "calmare"
+    },
+    {
+      "en": "tense",
+      "it": "tese"
+    },
+    {
+      "en": "situations",
+      "it": "situazioni"
+    },
+    {
+      "en": "escalate",
+      "it": "degenerare"
+    },
+    {
+      "en": "convinced",
+      "it": "convinto"
+    },
+    {
+      "en": "kept",
+      "it": "tenuto"
+    },
+    {
+      "en": "awake",
+      "it": "sveglio"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "tend",
+      "it": "tendono"
+    },
+    {
+      "en": "lobbyist",
+      "it": "lobbista, portavoce di interessi"
+    },
+    {
+      "en": "industry",
+      "it": "settore"
+    },
+    {
+      "en": "neutral",
+      "it": "neutrale"
+    },
+    {
+      "en": "mediator",
+      "it": "mediatore"
+    },
+    {
+      "en": "very",
+      "it": "stesso (the very)"
+    },
+    {
+      "en": "existence",
+      "it": "esistenza"
+    },
+    {
+      "en": "marks",
+      "it": "segna"
+    },
+    {
+      "en": "shift",
+      "it": "cambiamento"
+    },
+    {
+      "en": "thinking",
+      "it": "modo di pensare"
+    },
+    {
+      "en": "seen",
+      "it": "vista"
+    },
+    {
+      "en": "dark",
+      "it": "oscuro"
+    },
+    {
+      "en": "side",
+      "it": "lato"
+    },
+    {
+      "en": "deserves",
+      "it": "merita"
+    },
+    {
+      "en": "managed",
+      "it": "gestita"
+    },
+    {
+      "en": "care",
+      "it": "cura"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "whose",
+      "it": "di chi, il cui"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "among",
+      "it": "tra (più di due)"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    },
+    {
+      "en": "place",
+      "it": "posto, luogo"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "start",
+      "it": "cominciare"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    }
+  ]
+}

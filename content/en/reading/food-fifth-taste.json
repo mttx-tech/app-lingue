@@ -1,0 +1,725 @@
+{
+  "id": "en.reading.food-fifth-taste",
+  "level": "C1",
+  "topic": "food",
+  "title": "The Fifth Taste",
+  "titleIt": "Il quinto sapore",
+  "sentences": [
+    {
+      "en": "For centuries, Western science recognized four basic tastes: sweet, sour, salty and bitter.",
+      "it": "Per secoli la scienza occidentale ha riconosciuto quattro sapori fondamentali: dolce, aspro, salato e amaro."
+    },
+    {
+      "en": "In 1908, a Japanese chemist named Kikunae Ikeda set out to explain a flavor that fitted none of these categories.",
+      "it": "Nel 1908 un chimico giapponese di nome Kikunae Ikeda si propose di spiegare un sapore che non rientrava in nessuna di queste categorie."
+    },
+    {
+      "en": "He had noticed it in dashi, a broth made from seaweed, and suspected that it was responsible for the deep, savory quality of many traditional dishes.",
+      "it": "L'aveva notato nel dashi, un brodo a base di alghe, e sospettava che fosse responsabile del gusto intenso e sapido di molti piatti tradizionali."
+    },
+    {
+      "en": "After months of experiments, Ikeda isolated the substance behind it, glutamate, and gave the taste a name: umami, roughly \"delicious taste\" in Japanese.",
+      "it": "Dopo mesi di esperimenti Ikeda isolò la sostanza che lo produceva, il glutammato, e diede un nome al sapore: umami, più o meno «sapore delizioso» in giapponese.",
+      "p": true
+    },
+    {
+      "en": "Yet it took the rest of the world almost a century to take his discovery seriously.",
+      "it": "Eppure il resto del mondo ha impiegato quasi un secolo a prendere sul serio la sua scoperta."
+    },
+    {
+      "en": "Only in the early 2000s did researchers identify specific receptors on the tongue that respond to glutamate, finally confirming that umami is a basic taste in its own right.",
+      "it": "Solo all'inizio degli anni Duemila i ricercatori hanno individuato sulla lingua recettori specifici che reagiscono al glutammato, confermando finalmente che l'umami è un sapore fondamentale a tutti gli effetti."
+    },
+    {
+      "en": "Italian cooks, of course, had been exploiting it for generations without knowing its name.",
+      "it": "I cuochi italiani, naturalmente, lo sfruttavano da generazioni senza conoscerne il nome.",
+      "p": true
+    },
+    {
+      "en": "Aged Parmesan, ripe tomatoes, anchovies and slow-cooked meat sauces are all rich in glutamate, which goes a long way toward explaining why they make other ingredients taste fuller and more satisfying.",
+      "it": "Il parmigiano stagionato, i pomodori maturi, le acciughe e i sughi di carne cotti a lungo sono tutti ricchi di glutammato, il che spiega in buona parte perché rendano gli altri ingredienti più pieni e appaganti."
+    },
+    {
+      "en": "Umami, in other words, was never a Japanese invention; it was simply a Japanese discovery of something cooks everywhere had always known.",
+      "it": "L'umami, in altre parole, non è mai stato un'invenzione giapponese: è stata semplicemente la scoperta giapponese di qualcosa che i cuochi di tutto il mondo avevano sempre saputo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "for centuries",
+      "it": "per secoli"
+    },
+    {
+      "en": "Western science",
+      "it": "la scienza occidentale"
+    },
+    {
+      "en": "basic tastes",
+      "it": "sapori fondamentali"
+    },
+    {
+      "en": "in 1908",
+      "it": "nel 1908"
+    },
+    {
+      "en": "a Japanese chemist",
+      "it": "un chimico giapponese"
+    },
+    {
+      "en": "named",
+      "it": "di nome"
+    },
+    {
+      "en": "Kikunae Ikeda",
+      "it": "Kikunae Ikeda (chimico giapponese, 1864-1936)"
+    },
+    {
+      "en": "set out to",
+      "it": "si propose di"
+    },
+    {
+      "en": "fitted none of these categories",
+      "it": "non rientrava in nessuna di queste categorie"
+    },
+    {
+      "en": "made from seaweed",
+      "it": "a base di alghe"
+    },
+    {
+      "en": "was responsible for",
+      "it": "era responsabile di"
+    },
+    {
+      "en": "savory quality",
+      "it": "gusto sapido"
+    },
+    {
+      "en": "traditional dishes",
+      "it": "piatti tradizionali"
+    },
+    {
+      "en": "after months of experiments",
+      "it": "dopo mesi di esperimenti"
+    },
+    {
+      "en": "the substance behind it",
+      "it": "la sostanza che lo produceva"
+    },
+    {
+      "en": "gave the taste a name",
+      "it": "diede un nome al sapore"
+    },
+    {
+      "en": "in Japanese",
+      "it": "in giapponese"
+    },
+    {
+      "en": "it took the rest of the world",
+      "it": "il resto del mondo ha impiegato"
+    },
+    {
+      "en": "almost a century",
+      "it": "quasi un secolo"
+    },
+    {
+      "en": "to take his discovery seriously",
+      "it": "a prendere sul serio la sua scoperta"
+    },
+    {
+      "en": "only in the early 2000s did researchers identify",
+      "it": "solo all'inizio degli anni Duemila i ricercatori hanno individuato"
+    },
+    {
+      "en": "on the tongue",
+      "it": "sulla lingua"
+    },
+    {
+      "en": "respond to",
+      "it": "reagiscono a"
+    },
+    {
+      "en": "in its own right",
+      "it": "a tutti gli effetti"
+    },
+    {
+      "en": "Italian cooks",
+      "it": "i cuochi italiani"
+    },
+    {
+      "en": "of course",
+      "it": "naturalmente"
+    },
+    {
+      "en": "had been exploiting it",
+      "it": "lo sfruttavano"
+    },
+    {
+      "en": "for generations",
+      "it": "da generazioni"
+    },
+    {
+      "en": "without knowing its name",
+      "it": "senza conoscerne il nome"
+    },
+    {
+      "en": "aged Parmesan",
+      "it": "parmigiano stagionato"
+    },
+    {
+      "en": "ripe tomatoes",
+      "it": "pomodori maturi"
+    },
+    {
+      "en": "slow-cooked meat sauces",
+      "it": "sughi di carne cotti a lungo"
+    },
+    {
+      "en": "rich in",
+      "it": "ricchi di"
+    },
+    {
+      "en": "goes a long way toward explaining",
+      "it": "spiega in buona parte"
+    },
+    {
+      "en": "taste fuller",
+      "it": "avere un sapore più pieno"
+    },
+    {
+      "en": "in other words",
+      "it": "in altre parole"
+    },
+    {
+      "en": "cooks everywhere",
+      "it": "i cuochi di tutto il mondo"
+    },
+    {
+      "en": "had always known",
+      "it": "avevano sempre saputo"
+    },
+    {
+      "en": "taste",
+      "it": "sapore"
+    },
+    {
+      "en": "tastes",
+      "it": "sapori"
+    },
+    {
+      "en": "centuries",
+      "it": "secoli"
+    },
+    {
+      "en": "Western",
+      "it": "occidentale"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "recognized",
+      "it": "riconosciuto"
+    },
+    {
+      "en": "basic",
+      "it": "fondamentali"
+    },
+    {
+      "en": "sweet",
+      "it": "dolce"
+    },
+    {
+      "en": "sour",
+      "it": "aspro"
+    },
+    {
+      "en": "salty",
+      "it": "salato"
+    },
+    {
+      "en": "bitter",
+      "it": "amaro"
+    },
+    {
+      "en": "1908",
+      "it": "1908"
+    },
+    {
+      "en": "Japanese",
+      "it": "giapponese"
+    },
+    {
+      "en": "chemist",
+      "it": "chimico"
+    },
+    {
+      "en": "Kikunae",
+      "it": "Kikunae"
+    },
+    {
+      "en": "Ikeda",
+      "it": "Ikeda"
+    },
+    {
+      "en": "set",
+      "it": "si propose (set out)"
+    },
+    {
+      "en": "explain",
+      "it": "spiegare"
+    },
+    {
+      "en": "flavor",
+      "it": "sapore"
+    },
+    {
+      "en": "fitted",
+      "it": "rientrava"
+    },
+    {
+      "en": "none",
+      "it": "nessuna"
+    },
+    {
+      "en": "categories",
+      "it": "categorie"
+    },
+    {
+      "en": "noticed",
+      "it": "notato"
+    },
+    {
+      "en": "dashi",
+      "it": "dashi (brodo giapponese)"
+    },
+    {
+      "en": "broth",
+      "it": "brodo"
+    },
+    {
+      "en": "seaweed",
+      "it": "alghe"
+    },
+    {
+      "en": "suspected",
+      "it": "sospettava"
+    },
+    {
+      "en": "responsible",
+      "it": "responsabile"
+    },
+    {
+      "en": "deep",
+      "it": "intenso, profondo"
+    },
+    {
+      "en": "savory",
+      "it": "sapido"
+    },
+    {
+      "en": "quality",
+      "it": "qualità, gusto"
+    },
+    {
+      "en": "traditional",
+      "it": "tradizionali"
+    },
+    {
+      "en": "dishes",
+      "it": "piatti"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "experiments",
+      "it": "esperimenti"
+    },
+    {
+      "en": "isolated",
+      "it": "isolò"
+    },
+    {
+      "en": "substance",
+      "it": "sostanza"
+    },
+    {
+      "en": "glutamate",
+      "it": "glutammato"
+    },
+    {
+      "en": "gave",
+      "it": "diede"
+    },
+    {
+      "en": "umami",
+      "it": "umami"
+    },
+    {
+      "en": "roughly",
+      "it": "più o meno"
+    },
+    {
+      "en": "delicious",
+      "it": "delizioso"
+    },
+    {
+      "en": "rest",
+      "it": "resto"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "discovery",
+      "it": "scoperta"
+    },
+    {
+      "en": "seriously",
+      "it": "sul serio"
+    },
+    {
+      "en": "early",
+      "it": "inizio, primi"
+    },
+    {
+      "en": "2000s",
+      "it": "anni Duemila"
+    },
+    {
+      "en": "researchers",
+      "it": "ricercatori"
+    },
+    {
+      "en": "identify",
+      "it": "individuare"
+    },
+    {
+      "en": "specific",
+      "it": "specifici"
+    },
+    {
+      "en": "receptors",
+      "it": "recettori"
+    },
+    {
+      "en": "tongue",
+      "it": "lingua (organo)"
+    },
+    {
+      "en": "respond",
+      "it": "reagiscono"
+    },
+    {
+      "en": "finally",
+      "it": "finalmente"
+    },
+    {
+      "en": "confirming",
+      "it": "confermando"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "right",
+      "it": "diritto (in its own right: a tutti gli effetti)"
+    },
+    {
+      "en": "Italian",
+      "it": "italiani"
+    },
+    {
+      "en": "cooks",
+      "it": "cuochi"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: naturalmente)"
+    },
+    {
+      "en": "exploiting",
+      "it": "sfruttando"
+    },
+    {
+      "en": "generations",
+      "it": "generazioni"
+    },
+    {
+      "en": "knowing",
+      "it": "conoscere"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "aged",
+      "it": "stagionato"
+    },
+    {
+      "en": "Parmesan",
+      "it": "parmigiano"
+    },
+    {
+      "en": "ripe",
+      "it": "maturi"
+    },
+    {
+      "en": "tomatoes",
+      "it": "pomodori"
+    },
+    {
+      "en": "anchovies",
+      "it": "acciughe"
+    },
+    {
+      "en": "slow-cooked",
+      "it": "cotti a lungo"
+    },
+    {
+      "en": "meat",
+      "it": "carne"
+    },
+    {
+      "en": "sauces",
+      "it": "sughi"
+    },
+    {
+      "en": "rich",
+      "it": "ricchi"
+    },
+    {
+      "en": "toward",
+      "it": "verso"
+    },
+    {
+      "en": "explaining",
+      "it": "spiegare"
+    },
+    {
+      "en": "ingredients",
+      "it": "ingredienti"
+    },
+    {
+      "en": "fuller",
+      "it": "più pieno"
+    },
+    {
+      "en": "satisfying",
+      "it": "appaganti"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "invention",
+      "it": "invenzione"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "everywhere",
+      "it": "dappertutto"
+    },
+    {
+      "en": "known",
+      "it": "saputo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    },
+    {
+      "en": "took",
+      "it": "prese, portò"
+    }
+  ]
+}

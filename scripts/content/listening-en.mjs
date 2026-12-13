@@ -70,6 +70,22 @@ const minimalPairs = [
     "/ɜr/ (heard) è una vocale centrale «colorata» dalla r americana, con la lingua che si arriccia indietro: non è né una e né una u chiare. /ɑr/ (hard) è una a aperta seguita dalla r. Le parole scritte con er, ir, ur hanno quasi sempre /ɜr/.",
     [['heard|/hɜrd/|sentito', 'hard|/hɑrd/|duro, difficile'], ['firm|/fɜrm/|azienda; deciso', 'farm|/fɑrm/|fattoria'], ['hurt|/hɜrt/|fare male', 'heart|/hɑrt/|cuore'],
       ['burn|/bɜrn/|bruciare', 'barn|/bɑrn/|fienile'], ['stir|/stɜr/|mescolare', 'star|/stɑr/|stella'], ['bird|/bɜrd/|uccello', 'bard|/bɑrd/|poeta, bardo']]),
+  unit('aw-oh', 'C1', 'caught o coat: /ɔ/ e /oʊ/', ['/ɔ/', '/oʊ/'],
+    "/oʊ/ (coat) è un dittongo: la bocca parte da una o e si chiude verso una u, arrotondando le labbra. /ɔ/ (caught) è una vocale sola, aperta, senza movimento. In molte zone degli Stati Uniti /ɔ/ si avvicina ad /ɑ/, ma la differenza con /oʊ/ resta sempre netta.",
+    [['caught|/kɔt/|preso', 'coat|/koʊt/|cappotto'], ['bought|/bɔt/|comprato', 'boat|/boʊt/|barca'], ['law|/lɔ/|legge', 'low|/loʊ/|basso'],
+      ['called|/kɔld/|chiamato', 'cold|/koʊld/|freddo'], ['saw|/sɔ/|ha visto', 'so|/soʊ/|così'], ['walk|/wɔk/|camminare', 'woke|/woʊk/|si è svegliato']]),
+  unit('j-y', 'C1', 'jet o yet: /dʒ/ e /j/', ['/dʒ/', '/j/'],
+    "/dʒ/ (jet) è come la g di «gelato». /j/ (yet) è come la i di «ieri»: la lingua si avvicina al palato senza toccarlo. Chi legge la y come una g dolce trasforma yes in «jes» e year in «jeer».",
+    [['jet|/dʒɛt/|getto; aereo a reazione', 'yet|/jɛt/|ancora; eppure'], ['jam|/dʒæm/|marmellata; ingorgo', 'yam|/jæm/|patata dolce'], ['joke|/dʒoʊk/|barzelletta', 'yolk|/joʊk/|tuorlo'],
+      ['jeer|/dʒɪr/|deridere', 'year|/jɪr/|anno'], ['juice|/dʒus/|succo', 'use|/jus/|uso'], ['jello|/ˈdʒɛloʊ/|gelatina', 'yellow|/ˈjɛloʊ/|giallo']]),
+  unit('th-s', 'C2', 'think o sink: /θ/ e /s/', ['/θ/', '/s/'],
+    "Molti italiani sostituiscono /θ/ con /s/ o con /t/. Per /θ/ la punta della lingua sta tra i denti e l'aria passa sopra la lingua; per /s/ la lingua resta dietro i denti e l'aria esce con un sibilo. Il significato cambia: think (pensare) diventa sink (lavandino).",
+    [['think|/θɪŋk/|pensare', 'sink|/sɪŋk/|lavandino; affondare'], ['thick|/θɪk/|spesso, denso', 'sick|/sɪk/|malato'], ['thumb|/θʌm/|pollice', 'some|/sʌm/|alcuni, un po\' di'],
+      ['mouth|/maʊθ/|bocca', 'mouse|/maʊs/|topo'], ['path|/pæθ/|sentiero', 'pass|/pæs/|passare'], ['faith|/feɪθ/|fede', 'face|/feɪs/|viso']]),
+  unit('dh-z', 'C2', 'breathe o breeze: /ð/ e /z/', ['/ð/', '/z/'],
+    "/ð/ è la versione sonora di /θ/: lingua tra i denti, con le corde vocali che vibrano. /z/ è la s sonora di «rosa», con la lingua dietro i denti. Prova ad allungare il suono: con /ð/ senti un ronzio morbido sulla punta della lingua, con /z/ un sibilo.",
+    [['breathe|/brið/|respirare', 'breeze|/briz/|brezza'], ['clothing|/ˈkloʊðɪŋ/|abbigliamento', 'closing|/ˈkloʊzɪŋ/|chiusura'], ['bathe|/beɪð/|fare il bagno', 'bays|/beɪz/|baie'],
+      ['then|/ðɛn/|poi, allora', 'Zen|/zɛn/|zen'], ['seethe|/sið/|ribollire', 'seas|/siz/|mari'], ['teethe|/tið/|mettere i denti', 'tease|/tiz/|prendere in giro']]),
 ];
 
 // ---------------------------------------------------------------------------------------
@@ -120,6 +136,26 @@ const shadowing = [
       "I'm looking forward to hearing from you.|Resto in attesa di una tua risposta.|Forward to si lega; to è debole (/tə/); accento su HEAR-.",
       "To be honest, I'm not sure it's worth it.|A dire il vero, non sono sicuro che ne valga la pena.|Pausa dopo HONEST; accento su SURE e WORTH.",
       'By the time we got there, the store had already closed.|Quando siamo arrivati, il negozio aveva già chiuso.|Pausa dopo THERE; had è debole; accento su -READ- di already e CLOSED.']),
+  shadow('C1', 'Accento contrastivo e ritmo',
+    "Nell'inglese avanzato l'accento della frase cade sulle parole che portano l'informazione nuova o il contrasto, e il resto si alleggerisce. Ripeti esagerando un po' le parole in maiuscolo nella nota, poi riprova con naturalezza.",
+    ["I didn't say she took it; I said she borrowed it.|Non ho detto che l'ha preso; ho detto che l'ha preso in prestito.|Contrasto: accento forte su TOOK e BORROWED, il resto più leggero.",
+      'Not only did he apologize, but he also paid for the damage.|Non solo si è scusato, ma ha anche pagato i danni.|Pausa dopo apoLOGIZE; accento su NOT ONLY e PAID.',
+      'Had I known, I would have said something.|Se l\'avessi saputo, avrei detto qualcosa.|Had I si lega (/ˈhædaɪ/); pausa dopo KNOWN; would have diventa «would\'ve».',
+      "What worries me isn't the cost; it's the time.|Quello che mi preoccupa non è il costo, è il tempo.|Contrasto: accento forte su COST e TIME; breve pausa dopo COST.",
+      "It's not that I don't want to; it's that I can't.|Non è che non voglia; è che non posso.|Accento su WANT e CAN'T: la t di can't quasi non si sente, ma la a è lunga.",
+      'The more you practice, the easier it gets.|Più ti eserciti, più diventa facile.|Due gruppi simmetrici: accento su MORE ed EAS-; pausa dopo PRACTICE.',
+      "I'd rather you didn't mention it to anyone.|Preferirei che non lo dicessi a nessuno.|I'd rather si lega; accento su MEN- e AN-; tono cortese ma fermo.",
+      "She's been working on it for weeks, and it shows.|Ci lavora da settimane, e si vede.|She's been è debole e veloce; pausa dopo WEEKS; accento finale su SHOWS."]),
+  shadow('C2', 'Ironia, enfasi e frasi formali',
+    "A livello C2 l'intonazione dice quanto le parole: la stessa frase può essere sincera o ironica. Nelle strutture formali (inversioni, concessive) la pausa al punto giusto rende la frase chiara. Ascolta il tono prima di ripetere.",
+    ["Oh, that's just what I needed.|Oh, proprio quello che mi serviva.|Ironia: tono piatto e discendente, accento esagerato su JUST.",
+      'Little did they know what was about to happen.|Non immaginavano minimamente che cosa stesse per succedere.|Inversione: accento su LITTLE e KNOW; about to si riduce a /əˈbaʊtə/.',
+      'Be that as it may, the decision has already been made.|Comunque sia, la decisione è già stata presa.|Pausa dopo MAY; has already been è veloce; accento su -CI- e MADE.',
+      "Much as I'd like to help, my hands are tied.|Per quanto vorrei aiutare, ho le mani legate.|Pausa dopo HELP; accento su HANDS e TIED.",
+      'So convincing was her argument that nobody objected.|La sua argomentazione era così convincente che nessuno obiettò.|Inversione dopo SO: accento su -VINC- e NO-; breve pausa prima di THAT.',
+      "It's not so much what he said as the way he said it.|Non è tanto quello che ha detto, quanto il modo in cui l'ha detto.|Contrasto tra SAID e WAY; breve pausa prima di AS.",
+      "You could have at least told me you weren't coming.|Avresti potuto almeno dirmi che non venivi.|Rimprovero: could have diventa «could've»; accento forte su LEAST.",
+      'Were it not for her help, we would never have finished in time.|Se non fosse stato per il suo aiuto, non avremmo mai finito in tempo.|Pausa dopo HELP; accento su NEV- e TIME.']),
 ];
 
 // ---------------------------------------------------------------------------------------
@@ -185,6 +221,35 @@ pick('B2', [
   ['m', 'It turned out to be a mistake.', 'Si è rivelato un errore.', 'Si è rivelato un errore.', 'Ha corretto un errore.', 'Non era un errore.'],
 ]);
 
+pick('C1', [
+  ['h', "Had I known, I'd have helped.", "Se l'avessi saputo, avrei aiutato.", "Had I known, I'd have helped.", "Had I known, I'd help."],
+  ['h', "You needn't have bothered.", "Non c'era bisogno che ti disturbassi.", "You needn't have bothered.", "You needn't bother."],
+  ['h', 'Hardly had we arrived when it started raining.', 'Eravamo appena arrivati quando cominciò a piovere.', 'Hardly had we arrived when it started raining.', 'Hardly anyone arrived when it started raining.'],
+  ['h', "It's high time we left.", "È ora che ce ne andiamo.", "It's high time we left.", "It's high time to leave."],
+  ['h', "She can't have meant it.", 'Non può averlo detto sul serio.', "She can't have meant it.", "She can't mean it."],
+  ['h', "I'd rather you hadn't told him.", 'Avrei preferito che non glielo dicessi.', "I'd rather you hadn't told him.", "I'd rather you didn't tell him."],
+  ['m', "I'll take it with a grain of salt.", 'Lo prenderò con le pinze.', 'Lo prenderò con le pinze.', "Ci metterò un po' di sale.", 'Lo accetterò volentieri.'],
+  ['m', "He's still on the fence about it.", 'È ancora indeciso.', 'È ancora indeciso.', 'È decisamente contrario.', 'È seduto sul recinto.'],
+  ['m', 'That was a close call.', "C'è mancato poco.", "C'è mancato poco.", 'È stata una telefonata breve.', 'È stata una decisione facile.'],
+  ['m', "Let's not jump to conclusions.", 'Non traiamo conclusioni affrettate.', 'Non traiamo conclusioni affrettate.', 'Arriviamo subito alla conclusione.', 'Saltiamo la parte finale.'],
+  ['m', "She's bending over backwards to help.", 'Si sta facendo in quattro per aiutare.', 'Si sta facendo in quattro per aiutare.', 'Si sta chinando per raccogliere qualcosa.', 'Non ha nessuna voglia di aiutare.'],
+  ['m', "I'm in two minds about it.", 'Non so decidermi.', 'Non so decidermi.', 'Ci ho pensato due volte.', 'Sono assolutamente sicuro.'],
+]);
+pick('C2', [
+  ['h', "Were it not for you, I'd have given up.", "Se non fosse stato per te, avrei rinunciato.", "Were it not for you, I'd have given up.", "Were it not for you, I'd give up."],
+  ['h', 'Little did she know.', 'Non ne aveva la minima idea.', 'Little did she know.', 'Little did she show.'],
+  ['h', 'He might well have been right.', 'Poteva benissimo avere ragione.', 'He might well have been right.', 'He might as well have been right.'],
+  ['h', 'Not once did he thank us.', 'Non ci ha ringraziato neanche una volta.', 'Not once did he thank us.', 'Not once did he think of us.'],
+  ['h', "She'd have had to leave.", 'Sarebbe dovuta partire.', "She'd have had to leave.", "She'd had to leave."],
+  ['h', "I'd sooner have stayed at home.", 'Avrei preferito restare a casa.', "I'd sooner have stayed at home.", "I'll soon have to stay at home."],
+  ['m', "It's a double-edged sword.", "È un'arma a doppio taglio.", "È un'arma a doppio taglio.", 'È una spada antica.', 'È una scelta facile.'],
+  ['m', 'She let the cat out of the bag.', 'Si è lasciata sfuggire il segreto.', 'Si è lasciata sfuggire il segreto.', 'Ha liberato il gatto.', 'Ha perso la borsa.'],
+  ['m', "We're not out of the woods yet.", 'Non siamo ancora fuori pericolo.', 'Non siamo ancora fuori pericolo.', 'Siamo ancora nel bosco.', 'Abbiamo appena cominciato.'],
+  ['m', "He's barking up the wrong tree.", 'Sta cercando nel posto sbagliato.', 'Sta cercando nel posto sbagliato.', 'Sta urlando contro qualcuno.', 'Ha sbagliato albero.'],
+  ['m', "I'll just have to bite the bullet.", 'Dovrò stringere i denti e farlo.', 'Dovrò stringere i denti e farlo.', 'Dovrò rinunciare.', 'Dovrò arrabbiarmi.'],
+  ['m', 'That ship has sailed.', 'Ormai è troppo tardi.', 'Ormai è troppo tardi.', 'La nave è partita in orario.', 'Abbiamo ancora tempo.'],
+]);
+
 // ---------------------------------------------------------------------------------------
 // Dettato: «frase|traduzione|altre scritture accettate separate da ‖».
 const dictItems = [];
@@ -239,6 +304,31 @@ dict('B2', [
   "I'm having my car repaired this week.|Questa settimana faccio riparare la macchina.",
   "By the time you get here, we'll have finished.|Quando arriverai, avremo finito.",
   "It's said that the castle is haunted.|Si dice che il castello sia infestato dai fantasmi.|It is said that the castle is haunted.",
+]);
+
+dict('C1', [
+  'Hardly had we sat down when the phone rang.|Ci eravamo appena seduti quando squillò il telefono.',
+  "It's high time you started taking this seriously.|È ora che tu cominci a prenderlo sul serio.|It is high time you started taking this seriously.",
+  "You needn't have brought anything, but thank you.|Non c'era bisogno che portassi niente, ma grazie.",
+  'What surprised me most was how calm she remained.|Quello che mi ha sorpreso di più è quanto sia rimasta calma.',
+  'The proposal is likely to be approved next month.|È probabile che la proposta venga approvata il mese prossimo.',
+  'Having finished the report, she went home early.|Finita la relazione, è andata a casa presto.',
+  "I'd rather we discussed this in private.|Preferirei che ne parlassimo in privato.|I would rather we discussed this in private.",
+  "Not only is it expensive, but it's also inefficient.|Non solo è caro, ma è anche inefficiente.|Not only is it expensive, but it is also inefficient.",
+  'Should you have any questions, please contact us.|Per qualsiasi domanda, non esitate a contattarci.',
+  'The results seem to suggest a different explanation.|I risultati sembrano indicare una spiegazione diversa.',
+]);
+dict('C2', [
+  'Were it not for her persistence, the project would have failed.|Se non fosse stato per la sua tenacia, il progetto sarebbe fallito.',
+  'Little did we suspect that he had been lying all along.|Non sospettavamo minimamente che avesse mentito fin dall\'inizio.',
+  'So severe was the damage that the bridge had to be closed.|I danni erano così gravi che si è dovuto chiudere il ponte.',
+  'Much as I admire his work, I find his views troubling.|Per quanto ammiri il suo lavoro, trovo le sue opinioni preoccupanti.',
+  'The committee recommended that the policy be withdrawn.|La commissione raccomandò che la misura venisse ritirata.',
+  'Nowhere else in the country will you find such scenery.|In nessun\'altra parte del paese troverai paesaggi simili.',
+  "Be that as it may, we can't afford to ignore the risks.|Comunque sia, non possiamo permetterci di ignorare i rischi.",
+  'Strange though it may seem, I actually enjoyed the exam.|Per quanto strano possa sembrare, l\'esame mi è piaciuto davvero.',
+  'The decision was to have been announced last week.|La decisione si sarebbe dovuta annunciare la settimana scorsa.',
+  'Under no circumstances should the door be left unlocked.|In nessun caso la porta va lasciata senza chiudere a chiave.',
 ]);
 
 // ---------------------------------------------------------------------------------------
@@ -346,6 +436,55 @@ const dialogues = [
   ], ['Da quanto tempo Giulia lavora nell\'azienda attuale?|Da quattro anni|Da due anni|Da sei mesi',
     'Perché vuole cambiare lavoro?|Vuole più responsabilità e progetti più grandi|Vuole uno stipendio più alto|Non va d\'accordo con il suo capo',
     'Qual è il suo punto debole?|Fa fatica a delegare|Arriva spesso in ritardo|Non sa lavorare in gruppo']),
+  dialogue('C1', 'raise', 'Chiedere un aumento', 'Marta chiede al suo capo un aumento di stipendio.', { A: 'Marta', B: 'Mr. Hughes' }, 'B', [
+    "A|Thanks for seeing me, Mr. Hughes. I wanted to discuss my salary.|Grazie di avermi ricevuta, signor Hughes. Volevo parlare del mio stipendio.",
+    "B|Of course. Go ahead, I'm listening.|Certo. Dica pure, la ascolto.",
+    "A|Over the past year I've taken on the training of new staff, on top of my usual responsibilities.|Nell'ultimo anno mi sono occupata della formazione del nuovo personale, oltre alle mie solite responsabilità.",
+    "A|I've also looked at what similar roles pay elsewhere, and I'm currently about ten percent below the market rate.|Ho anche guardato quanto pagano altrove ruoli simili, e al momento sono circa il dieci per cento sotto la media del mercato.",
+    "B|I appreciate you doing your homework. You're right that your role has grown considerably.|Apprezzo che si sia documentata. Ha ragione: il suo ruolo è cresciuto parecchio.",
+    'B|The difficulty is that budgets are frozen until the new financial year, which starts in April.|Il problema è che i budget sono congelati fino al nuovo anno finanziario, che comincia ad aprile.',
+    'A|I understand. Would it be possible to agree on the increase now, so that it takes effect in April?|Capisco. Sarebbe possibile concordare l\'aumento adesso, in modo che entri in vigore ad aprile?',
+    "B|That seems reasonable. I'll put it in writing, and in the meantime I'll see if we can offer you an extra day of leave.|Mi sembra ragionevole. Lo metto per iscritto, e nel frattempo vedo se possiamo offrirle un giorno di ferie in più.",
+  ], ['Perché Marta chiede un aumento?|Ha più responsabilità ed è pagata meno della media|Vuole cambiare reparto|Ha ricevuto un\'offerta da un\'altra azienda',
+    'Perché non si può dare l\'aumento subito?|I budget sono congelati fino ad aprile|Il capo non è d\'accordo|Marta lavora lì da poco',
+    'Cosa propone il signor Hughes nel frattempo?|Un giorno di ferie in più|Un bonus in denaro|Un nuovo ufficio']),
+  dialogue('C1', 'insurance', 'La denuncia all\'assicurazione', 'Paolo telefona all\'assicurazione dopo un piccolo incidente.', { A: 'Operatrice', B: 'Paolo' }, 'B', [
+    'A|Good morning, claims department. How can I help you?|Buongiorno, ufficio sinistri. Come posso aiutarla?',
+    "B|Hi, I'd like to report an accident. Someone backed into my car in a parking lot yesterday.|Buongiorno, vorrei denunciare un incidente. Ieri qualcuno mi ha urtato la macchina in retromarcia in un parcheggio.",
+    "A|I'm sorry to hear that. Was anyone injured?|Mi dispiace. Qualcuno si è fatto male?",
+    'B|No, thankfully. But the rear bumper is badly dented and one of the lights is broken.|No, per fortuna. Ma il paraurti posteriore è molto ammaccato e uno dei fanali è rotto.',
+    "A|Did you manage to get the other driver's details?|È riuscito a prendere i dati dell'altro conducente?",
+    'B|Yes, we exchanged insurance information, and I took photos of both cars.|Sì, ci siamo scambiati i dati dell\'assicurazione e ho fatto le foto a tutte e due le macchine.',
+    "A|That's very helpful. I'll open a claim and email you a form. Once you send back the photos, an assessor will contact you within three working days.|Molto utile. Apro una pratica e le mando un modulo per email. Quando ci rimanda le foto, un perito la contatterà entro tre giorni lavorativi.",
+    'B|And will I be able to get a rental car in the meantime?|E nel frattempo potrò avere un\'auto sostitutiva?',
+    'A|Your policy covers a rental for up to ten days, provided the repair is done at one of our partner garages.|La sua polizza copre un\'auto a noleggio fino a dieci giorni, a condizione che la riparazione venga fatta in una delle nostre officine convenzionate.',
+  ], ['Cosa è successo alla macchina di Paolo?|Qualcuno l\'ha urtata in un parcheggio|È stata rubata|Si è guastata in autostrada',
+    'Cosa deve mandare Paolo all\'assicurazione?|Le foto delle macchine|Il libretto di circolazione|Una copia della patente',
+    'A quale condizione l\'auto sostitutiva è coperta?|Se la riparazione si fa in un\'officina convenzionata|Se l\'incidente è avvenuto in città|Se paga un supplemento']),
+  dialogue('C2', 'radio-debate', 'Un dibattito alla radio', 'Una conduttrice radiofonica intervista un economista sulla settimana lavorativa di quattro giorni.', { A: 'Conduttrice', B: 'David Marsh' }, 'B', [
+    'A|Joining me now is the economist David Marsh. David, would a four-day working week actually work?|È con me l\'economista David Marsh. David, una settimana lavorativa di quattro giorni funzionerebbe davvero?',
+    "B|It depends entirely on how it's implemented. The trials so far have been encouraging, but they've largely involved office-based companies that volunteered to take part.|Dipende interamente da come viene attuata. Le sperimentazioni finora sono state incoraggianti, ma hanno riguardato soprattutto aziende d'ufficio che si sono offerte volontarie.",
+    'A|So you suspect the results might be somewhat flattering?|Quindi sospetta che i risultati possano essere un po\' troppo lusinghieri?',
+    "B|Inevitably. Firms that expect it to succeed are more likely to sign up, and more likely to make it work. Whether a hospital or a factory could do the same is another matter altogether.|Inevitabilmente. Le aziende che si aspettano un successo sono più propense ad aderire, e a farlo funzionare. Se un ospedale o una fabbrica possano fare lo stesso è tutta un'altra questione.",
+    'A|Supporters argue that productivity rises because people are less exhausted.|I sostenitori affermano che la produttività aumenta perché le persone sono meno sfinite.',
+    "B|There's some truth in that. Much of the working week, frankly, is taken up by meetings that could have been emails. Cutting a day forces companies to confront that.|C'è del vero. Gran parte della settimana lavorativa, francamente, se ne va in riunioni che avrebbero potuto essere email. Togliere un giorno costringe le aziende ad affrontare il problema.",
+    'A|And your overall verdict?|E il suo giudizio complessivo?',
+    "B|Cautiously optimistic. I'd rather see it extended gradually, sector by sector, than imposed across the board by law.|Cautamente ottimista. Preferirei vederla estesa gradualmente, settore per settore, piuttosto che imposta a tutti per legge.",
+  ], ['Perché l\'economista è prudente sui risultati delle sperimentazioni?|Le aziende partecipanti si erano offerte volontarie|I dati sono stati falsificati|Le sperimentazioni sono durate pochi giorni',
+    'Secondo lui, perché la settimana corta può aumentare la produttività?|Costringe le aziende a eliminare le riunioni inutili|I dipendenti lavorano più ore al giorno|Gli stipendi aumentano',
+    'Come vorrebbe introdurre la settimana corta?|Gradualmente, settore per settore|Subito, per legge|Solo negli ospedali']),
+  dialogue('C2', 'bad-news', 'Dare una cattiva notizia', 'Daniel deve dire a una cliente importante che il progetto è in ritardo.', { A: 'Daniel', B: 'Ms. Klein' }, 'A', [
+    "A|Ms. Klein, I'll come straight to the point: we're not going to meet the March deadline.|Signora Klein, vengo subito al punto: non riusciremo a rispettare la scadenza di marzo.",
+    "B|I see. I can't pretend that's welcome news. How far behind are you?|Capisco. Non posso fingere che sia una bella notizia. Quanto siete in ritardo?",
+    "A|About six weeks. One of our suppliers went bankrupt, and finding a replacement took longer than we'd anticipated.|Circa sei settimane. Uno dei nostri fornitori è fallito, e trovare un sostituto ha richiesto più tempo del previsto.",
+    "B|That's unfortunate, but surely it's precisely the kind of risk your contingency plan was meant to cover.|È un peccato, ma di sicuro è proprio il tipo di rischio che il vostro piano di emergenza doveva coprire.",
+    "A|It was, and I'll be the first to admit it fell short. That's why I'd like to propose some compensation rather than simply ask for your patience.|Lo era, e sono il primo ad ammettere che non è stato all'altezza. Per questo vorrei proporre una compensazione, invece di chiederle semplicemente di avere pazienza.",
+    "B|I'm listening.|La ascolto.",
+    "A|We'd waive our fees for the second phase and assign two additional engineers, so that the delay doesn't spill over into the rest of the schedule.|Rinunceremmo ai nostri compensi per la seconda fase e assegneremmo due ingegneri in più, perché il ritardo non si ripercuota sul resto del calendario.",
+    "B|That goes some way towards restoring my confidence. I'll need it all in writing by Friday, though, and weekly progress reports from now on.|Questo mi restituisce in parte la fiducia. Però mi servirà tutto per iscritto entro venerdì, e da ora in poi delle relazioni settimanali sull'avanzamento.",
+  ], ['Perché il progetto è in ritardo?|Un fornitore è fallito e ci è voluto tempo per sostituirlo|Gli ingegneri erano in sciopero|La cliente ha cambiato i requisiti',
+    'Cosa rimprovera la signora Klein?|Il piano di emergenza non ha funzionato|Daniel non l\'ha avvisata prima|Il prezzo è troppo alto',
+    'Cosa chiede la signora Klein alla fine?|Tutto per iscritto e relazioni settimanali|Uno sconto della metà|Di cambiare fornitore']),
 ];
 
 mkdirSync(DIR, { recursive: true });

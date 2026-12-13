@@ -1,0 +1,911 @@
+{
+  "id": "en.reading.people-old-friends",
+  "level": "C2",
+  "topic": "people",
+  "title": "After Twelve Years of Silence",
+  "titleIt": "Dopo dodici anni di silenzio",
+  "speakers": {
+    "A": "Nora",
+    "B": "Elliot"
+  },
+  "male": "B",
+  "sentences": [
+    {
+      "en": "I nearly didn't come. I must have walked past the café three times before I plucked up the courage.",
+      "it": "Per poco non venivo. Devo essere passato davanti al bar tre volte prima di trovare il coraggio.",
+      "speaker": "B"
+    },
+    {
+      "en": "I nearly didn't send the message, so we're even. Twelve years is a long time to let something fester.",
+      "it": "Io per poco non mandavo il messaggio, quindi siamo pari. Dodici anni sono tanti per lasciar marcire una cosa.",
+      "speaker": "A"
+    },
+    {
+      "en": "It is. And for what it's worth, I've long since forgotten what half of that argument was even about.",
+      "it": "Lo sono. E, per quel che vale, ho dimenticato da tempo di cosa trattasse metà di quella lite.",
+      "speaker": "B"
+    },
+    {
+      "en": "I haven't, I'm afraid. You said I'd only ever been your friend when it suited me. That stung for years.",
+      "it": "Io no, temo. Hai detto che ero stata tua amica solo quando mi faceva comodo. Mi ha bruciato per anni.",
+      "speaker": "A"
+    },
+    {
+      "en": "I know. It was a cruel thing to say, and it wasn't even true. I was lashing out because my marriage was falling apart and you were the nearest target.",
+      "it": "Lo so. È stata una cosa crudele da dire, e non era nemmeno vera. Me la prendevo con tutti perché il mio matrimonio stava andando a pezzi e tu eri il bersaglio più vicino.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "I had no idea about the marriage. If I'd known, I might have been less quick to slam the door.",
+      "it": "Non sapevo niente del matrimonio. Se l'avessi saputo, forse sarei stata meno svelta a sbattere la porta.",
+      "speaker": "A"
+    },
+    {
+      "en": "You couldn't have known. I didn't tell anyone. Pride, mostly, and a ridiculous belief that if nobody knew, it wasn't really happening.",
+      "it": "Non potevi saperlo. Non l'avevo detto a nessuno. Orgoglio, soprattutto, e la convinzione ridicola che se nessuno lo sapeva, non stava succedendo davvero.",
+      "speaker": "B"
+    },
+    {
+      "en": "That sounds exactly like the Elliot I remember. You always did carry everything on your own.",
+      "it": "Questo è proprio l'Elliot che ricordo. Ti sei sempre portato tutto sulle spalle da solo.",
+      "speaker": "A"
+    },
+    {
+      "en": "Old habits. Though I'm trying to unlearn that one. Which, I suppose, is partly why I'm here.",
+      "it": "Vecchie abitudini. Anche se sto cercando di disimpararla. Il che, immagino, è in parte il motivo per cui sono qui.",
+      "speaker": "B",
+      "p": true
+    },
+    {
+      "en": "Then let me say something I should have said a decade ago: I missed you. Far more than I was willing to admit.",
+      "it": "Allora lascia che ti dica una cosa che avrei dovuto dirti dieci anni fa: mi sei mancato. Molto più di quanto fossi disposta ad ammettere.",
+      "speaker": "A"
+    },
+    {
+      "en": "Likewise. I'm not naive enough to think we can just pick up where we left off.",
+      "it": "Anche tu mi sei mancata. Non sono così ingenuo da pensare che possiamo semplicemente riprendere da dove ci eravamo interrotti.",
+      "speaker": "B"
+    },
+    {
+      "en": "No, but we could start somewhere new. Same time next month?",
+      "it": "No, ma potremmo ricominciare da un punto nuovo. Stessa ora il mese prossimo?",
+      "speaker": "A"
+    },
+    {
+      "en": "I'd like that very much. And this time, I promise, I'll walk straight in.",
+      "it": "Mi piacerebbe moltissimo. E stavolta, te lo prometto, entrerò subito.",
+      "speaker": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "I nearly didn't come",
+      "it": "per poco non venivo"
+    },
+    {
+      "en": "I must have walked past",
+      "it": "devo essere passato davanti a"
+    },
+    {
+      "en": "three times",
+      "it": "tre volte"
+    },
+    {
+      "en": "plucked up the courage",
+      "it": "trovato il coraggio"
+    },
+    {
+      "en": "I nearly didn't send the message",
+      "it": "per poco non mandavo il messaggio"
+    },
+    {
+      "en": "we're even",
+      "it": "siamo pari"
+    },
+    {
+      "en": "twelve years is a long time",
+      "it": "dodici anni sono tanti"
+    },
+    {
+      "en": "let something fester",
+      "it": "lasciar marcire una cosa"
+    },
+    {
+      "en": "for what it's worth",
+      "it": "per quel che vale"
+    },
+    {
+      "en": "I've long since forgotten",
+      "it": "ho dimenticato da tempo"
+    },
+    {
+      "en": "half of that argument",
+      "it": "metà di quella lite"
+    },
+    {
+      "en": "was even about",
+      "it": "riguardasse"
+    },
+    {
+      "en": "I'm afraid",
+      "it": "temo"
+    },
+    {
+      "en": "I'd only ever been your friend",
+      "it": "ero stata tua amica solo"
+    },
+    {
+      "en": "it suited me",
+      "it": "mi faceva comodo"
+    },
+    {
+      "en": "that stung for years",
+      "it": "mi ha bruciato per anni"
+    },
+    {
+      "en": "a cruel thing to say",
+      "it": "una cosa crudele da dire"
+    },
+    {
+      "en": "it wasn't even true",
+      "it": "non era nemmeno vera"
+    },
+    {
+      "en": "I was lashing out",
+      "it": "me la prendevo con tutti"
+    },
+    {
+      "en": "was falling apart",
+      "it": "stava andando a pezzi"
+    },
+    {
+      "en": "the nearest target",
+      "it": "il bersaglio più vicino"
+    },
+    {
+      "en": "I had no idea about",
+      "it": "non sapevo niente di"
+    },
+    {
+      "en": "if I'd known",
+      "it": "se l'avessi saputo"
+    },
+    {
+      "en": "I might have been",
+      "it": "forse sarei stata"
+    },
+    {
+      "en": "less quick to",
+      "it": "meno svelta a"
+    },
+    {
+      "en": "slam the door",
+      "it": "sbattere la porta"
+    },
+    {
+      "en": "you couldn't have known",
+      "it": "non potevi saperlo"
+    },
+    {
+      "en": "I didn't tell anyone",
+      "it": "non l'avevo detto a nessuno"
+    },
+    {
+      "en": "a ridiculous belief",
+      "it": "una convinzione ridicola"
+    },
+    {
+      "en": "it wasn't really happening",
+      "it": "non stava succedendo davvero"
+    },
+    {
+      "en": "that sounds exactly like",
+      "it": "questo è proprio"
+    },
+    {
+      "en": "you always did carry everything on your own",
+      "it": "ti sei sempre portato tutto sulle spalle da solo"
+    },
+    {
+      "en": "old habits",
+      "it": "vecchie abitudini"
+    },
+    {
+      "en": "I'm trying to unlearn that one",
+      "it": "sto cercando di disimpararla"
+    },
+    {
+      "en": "partly why I'm here",
+      "it": "in parte il motivo per cui sono qui"
+    },
+    {
+      "en": "let me say something",
+      "it": "lascia che ti dica una cosa"
+    },
+    {
+      "en": "I should have said",
+      "it": "avrei dovuto dire"
+    },
+    {
+      "en": "a decade ago",
+      "it": "dieci anni fa"
+    },
+    {
+      "en": "I missed you",
+      "it": "mi sei mancato"
+    },
+    {
+      "en": "far more than",
+      "it": "molto più di quanto"
+    },
+    {
+      "en": "I was willing to admit",
+      "it": "fossi disposta ad ammettere"
+    },
+    {
+      "en": "likewise",
+      "it": "anche tu, altrettanto"
+    },
+    {
+      "en": "naive enough to",
+      "it": "così ingenuo da"
+    },
+    {
+      "en": "pick up where we left off",
+      "it": "riprendere da dove ci eravamo interrotti"
+    },
+    {
+      "en": "start somewhere new",
+      "it": "ricominciare da un punto nuovo"
+    },
+    {
+      "en": "same time next month",
+      "it": "stessa ora il mese prossimo"
+    },
+    {
+      "en": "I'd like that very much",
+      "it": "mi piacerebbe moltissimo"
+    },
+    {
+      "en": "this time",
+      "it": "stavolta"
+    },
+    {
+      "en": "walk straight in",
+      "it": "entrare subito"
+    },
+    {
+      "en": "Nora",
+      "it": "Nora (nome)"
+    },
+    {
+      "en": "Elliot",
+      "it": "Elliot (nome)"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "nearly",
+      "it": "quasi, per poco"
+    },
+    {
+      "en": "walked",
+      "it": "passato"
+    },
+    {
+      "en": "past",
+      "it": "davanti a, oltre"
+    },
+    {
+      "en": "café",
+      "it": "bar, caffè"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "plucked",
+      "it": "trovato (pluck up: farsi coraggio)"
+    },
+    {
+      "en": "courage",
+      "it": "coraggio"
+    },
+    {
+      "en": "send",
+      "it": "mandare"
+    },
+    {
+      "en": "message",
+      "it": "messaggio"
+    },
+    {
+      "en": "even",
+      "it": "pari, perfino, nemmeno"
+    },
+    {
+      "en": "fester",
+      "it": "marcire, suppurare"
+    },
+    {
+      "en": "worth",
+      "it": "valore"
+    },
+    {
+      "en": "since",
+      "it": "da tempo (long since)"
+    },
+    {
+      "en": "forgotten",
+      "it": "dimenticato"
+    },
+    {
+      "en": "argument",
+      "it": "lite"
+    },
+    {
+      "en": "afraid",
+      "it": "timorosa (I'm afraid: temo)"
+    },
+    {
+      "en": "friend",
+      "it": "amica, amico"
+    },
+    {
+      "en": "suited",
+      "it": "faceva comodo"
+    },
+    {
+      "en": "stung",
+      "it": "punto, bruciato"
+    },
+    {
+      "en": "cruel",
+      "it": "crudele"
+    },
+    {
+      "en": "true",
+      "it": "vera"
+    },
+    {
+      "en": "lashing",
+      "it": "attaccando (lash out: prendersela con qualcuno)"
+    },
+    {
+      "en": "marriage",
+      "it": "matrimonio"
+    },
+    {
+      "en": "falling",
+      "it": "cadendo (fall apart: andare a pezzi)"
+    },
+    {
+      "en": "apart",
+      "it": "a pezzi"
+    },
+    {
+      "en": "nearest",
+      "it": "più vicino"
+    },
+    {
+      "en": "target",
+      "it": "bersaglio"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "known",
+      "it": "saputo"
+    },
+    {
+      "en": "quick",
+      "it": "svelta"
+    },
+    {
+      "en": "slam",
+      "it": "sbattere"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "tell",
+      "it": "dire"
+    },
+    {
+      "en": "anyone",
+      "it": "nessuno (nelle negazioni)"
+    },
+    {
+      "en": "pride",
+      "it": "orgoglio"
+    },
+    {
+      "en": "mostly",
+      "it": "soprattutto"
+    },
+    {
+      "en": "ridiculous",
+      "it": "ridicola"
+    },
+    {
+      "en": "belief",
+      "it": "convinzione"
+    },
+    {
+      "en": "happening",
+      "it": "succedendo"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "exactly",
+      "it": "proprio, esattamente"
+    },
+    {
+      "en": "remember",
+      "it": "ricordo"
+    },
+    {
+      "en": "carry",
+      "it": "portare"
+    },
+    {
+      "en": "own",
+      "it": "proprio (on your own: da solo)"
+    },
+    {
+      "en": "habits",
+      "it": "abitudini"
+    },
+    {
+      "en": "trying",
+      "it": "cercando"
+    },
+    {
+      "en": "unlearn",
+      "it": "disimparare"
+    },
+    {
+      "en": "suppose",
+      "it": "immagino"
+    },
+    {
+      "en": "partly",
+      "it": "in parte"
+    },
+    {
+      "en": "decade",
+      "it": "decennio"
+    },
+    {
+      "en": "missed",
+      "it": "mancato"
+    },
+    {
+      "en": "willing",
+      "it": "disposta"
+    },
+    {
+      "en": "admit",
+      "it": "ammettere"
+    },
+    {
+      "en": "naive",
+      "it": "ingenuo"
+    },
+    {
+      "en": "pick",
+      "it": "riprendere (pick up)"
+    },
+    {
+      "en": "left",
+      "it": "lasciato (left off: interrotto)"
+    },
+    {
+      "en": "start",
+      "it": "ricominciare"
+    },
+    {
+      "en": "somewhere",
+      "it": "da qualche parte"
+    },
+    {
+      "en": "month",
+      "it": "mese"
+    },
+    {
+      "en": "promise",
+      "it": "prometto"
+    },
+    {
+      "en": "straight",
+      "it": "diritto, subito"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "it's",
+      "it": "è (soggetto neutro)"
+    },
+    {
+      "en": "we're",
+      "it": "noi siamo"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "wasn't",
+      "it": "non era"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I've",
+      "it": "io ho"
+    },
+    {
+      "en": "haven't",
+      "it": "non ho, non hanno"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "I'd",
+      "it": "io + condizionale (o io avevo)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "couldn't",
+      "it": "non poteva, non potrebbe"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "ago",
+      "it": "fa"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "half",
+      "it": "mezzo, metà"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "knew",
+      "it": "sapeva, conosceva"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "said",
+      "it": "disse, ha detto"
+    },
+    {
+      "en": "think",
+      "it": "pensare, credere"
+    },
+    {
+      "en": "walk",
+      "it": "camminare"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    }
+  ]
+}

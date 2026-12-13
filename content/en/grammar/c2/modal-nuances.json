@@ -1,0 +1,199 @@
+{
+  "id": "en.c2.modal-nuances",
+  "level": "C2",
+  "title": "Sfumature dei modali: will, would, should, might well",
+  "rule": "Oltre ai significati di base, i modali esprimono sfumature sottili. *Will* indica una supposizione sicura sul presente, come il futuro italiano in «sarà il postino»: *That'll be the postman*; *Don't call now, he'll be asleep*. Indica anche un comportamento tipico o un'abitudine: *She'll sit there for hours reading*; *Accidents will happen* («gli incidenti capitano»).\n\n*Would* racconta abitudini del passato (*Every summer we would go to the lake*), ma solo con azioni, non con stati: *I used to live in Rome*, non *I would live in Rome*. Pronunciato con forza esprime fastidio per un comportamento tipico: *He would say that!* («figurati se non lo diceva!»). *Wouldn't* indica un rifiuto, anche di un oggetto: *The car wouldn't start* («non voleva saperne di partire»).\n\n*Should* dopo espressioni di sorpresa, rammarico o giudizio rende la frase più emotiva: *It's strange that he should leave without saying goodbye* («è strano che se ne sia andato...»). *May well* o *might well* significa «è molto probabile che»: *You may well be right*. *Might as well* o *may as well* significa «tanto vale»: *We've missed the bus, so we might as well walk*.",
+  "table": {
+    "headers": [
+      "Forma",
+      "Significato"
+    ],
+    "rows": [
+      [
+        "That'll be Tom.",
+        "Sarà Tom (supposizione)."
+      ],
+      [
+        "She'll talk for hours.",
+        "Ha l'abitudine di parlare per ore."
+      ],
+      [
+        "We would swim every day.",
+        "Nuotavamo ogni giorno (abitudine passata)."
+      ],
+      [
+        "The door wouldn't open.",
+        "La porta non voleva aprirsi."
+      ],
+      [
+        "It's odd that she should say that.",
+        "È strano che dica una cosa simile."
+      ],
+      [
+        "You might as well go home.",
+        "Tanto vale che tu vada a casa."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "Don't call him now; he'll be asleep.",
+      "it": "Non chiamarlo adesso: starà dormendo."
+    },
+    {
+      "en": "When we were kids, our grandmother would tell us stories every night.",
+      "it": "Da bambini, la nonna ci raccontava storie ogni sera."
+    },
+    {
+      "en": "I tried to explain, but she wouldn't listen.",
+      "it": "Ho provato a spiegare, ma lei non voleva sentire ragioni."
+    },
+    {
+      "en": "There's nothing on TV, so we might as well go to bed.",
+      "it": "Non c'è niente in TV, quindi tanto vale andare a letto."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "When I was young, I would have long hair.",
+      "right": "When I was young, I used to have long hair.",
+      "why": "Would per le abitudini passate non si usa con gli stati (have, be, live, know)."
+    },
+    {
+      "wrong": "We missed the train, so we might well walk.",
+      "right": "We missed the train, so we might as well walk.",
+      "why": "«Tanto vale» è might as well; might well significa «è probabile»."
+    },
+    {
+      "wrong": "The car didn't want to start.",
+      "right": "The car wouldn't start.",
+      "why": "Per un oggetto che non funziona si usa wouldn't, non didn't want."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c2.modal-nuances.ex01",
+      "type": "fill",
+      "prompt": "Someone is at the door. That ___ be the delivery man.",
+      "answers": [
+        "will",
+        "must"
+      ]
+    },
+    {
+      "id": "en.c2.modal-nuances.ex02",
+      "type": "fill",
+      "prompt": "Every Sunday my father ___ (cook) a huge lunch for the whole family.",
+      "answers": [
+        "would cook",
+        "used to cook",
+        "cooked"
+      ]
+    },
+    {
+      "id": "en.c2.modal-nuances.ex03",
+      "type": "fill",
+      "prompt": "We've missed the last bus, so we might ___ well walk.",
+      "answers": [
+        "as"
+      ]
+    },
+    {
+      "id": "en.c2.modal-nuances.ex04",
+      "type": "choice",
+      "prompt": "I pushed and pushed, but the window ___ open.",
+      "options": [
+        "wouldn't",
+        "didn't want",
+        "couldn't to"
+      ],
+      "answer": "wouldn't"
+    },
+    {
+      "id": "en.c2.modal-nuances.ex05",
+      "type": "choice",
+      "prompt": "It's surprising that she ___ forget your birthday.",
+      "options": [
+        "should",
+        "would to",
+        "must"
+      ],
+      "answer": "should"
+    },
+    {
+      "id": "en.c2.modal-nuances.ex06",
+      "type": "choice",
+      "prompt": "Quale frase NON è corretta?",
+      "options": [
+        "When I was a child, I would live in Milan.",
+        "When I was a child, I used to live in Milan.",
+        "When I was a child, we would play in the park."
+      ],
+      "answer": "When I was a child, I would live in Milan."
+    },
+    {
+      "id": "en.c2.modal-nuances.ex07",
+      "type": "transform",
+      "prompt": "Esprimi la supposizione con «will»: I'm sure he's at work now.",
+      "answers": [
+        "He'll be at work now."
+      ]
+    },
+    {
+      "id": "en.c2.modal-nuances.ex08",
+      "type": "transform",
+      "prompt": "Riscrivi con «might as well»: There's no reason not to tell him the truth.",
+      "answers": [
+        "You might as well tell him the truth.",
+        "We might as well tell him the truth.",
+        "I might as well tell him the truth.",
+        "You may as well tell him the truth.",
+        "We may as well tell him the truth.",
+        "I may as well tell him the truth."
+      ]
+    },
+    {
+      "id": "en.c2.modal-nuances.ex09",
+      "type": "fix",
+      "prompt": "I tried to call her, but the phone didn't want to work.",
+      "answers": [
+        "I tried to call her, but the phone wouldn't work."
+      ]
+    },
+    {
+      "id": "en.c2.modal-nuances.ex10",
+      "type": "fix",
+      "prompt": "When I was a teenager, I would have a motorbike.",
+      "answers": [
+        "When I was a teenager, I used to have a motorbike.",
+        "When I was a teenager, I had a motorbike."
+      ]
+    },
+    {
+      "id": "en.c2.modal-nuances.ex11",
+      "type": "translate",
+      "prompt": "Sarà stanco dopo il viaggio.",
+      "answers": [
+        "He'll be tired after the trip.",
+        "He'll be tired after the journey.",
+        "He'll probably be tired after the trip.",
+        "He'll probably be tired after the journey.",
+        "He must be tired after the trip.",
+        "He must be tired after the journey."
+      ]
+    },
+    {
+      "id": "en.c2.modal-nuances.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega dice che il progetto potrebbe essere rinviato. Pensi che abbia probabilmente ragione.",
+      "options": [
+        "You may well be right.",
+        "You may as well be right.",
+        "You would be right.",
+        "You should be right."
+      ],
+      "answer": "You may well be right."
+    }
+  ]
+}

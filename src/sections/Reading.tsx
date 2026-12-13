@@ -306,7 +306,7 @@ function List({ studying }: { studying?: Level }) {
   // Solo gli argomenti del corso: i testi degli autori stanno nella sezione Autori.
   const listed = course.topics.flatMap((topic) => readings.filter((r) => r.topic === topic.id));
   const available = levels.filter((level) => listed.some((r) => r.level === level));
-  // Se il livello in studio non ha testi (C1), si apre il più alto disponibile.
+  // Se il livello in studio non ha testi, si apre il più alto disponibile.
   const open = available.filter((level) => studying && levels.indexOf(level) <= levels.indexOf(studying)).at(-1) ?? available[0];
   return (
     <Page title="Letture" back="#/read">

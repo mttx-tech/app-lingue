@@ -1,0 +1,193 @@
+{
+  "id": "en.c2.ellipsis-substitution",
+  "level": "C2",
+  "title": "Ellissi e sostituzione: so, not, do so, one",
+  "rule": "Per non ripetere ciò che è già stato detto, l'inglese lo sostituisce con parole brevi o lo omette del tutto. Dopo verbi di opinione come *think*, *hope*, *expect*, *suppose*, *believe* e dopo *I'm afraid* si usa *so* al posto di un'intera frase: «*Will it rain?*» «*I think so*» («credo di sì»). Al negativo si dice *I hope not*, *I'm afraid not*; con *think*, *expect*, *believe* è più naturale *I don't think so*, mentre *I think not* è formale.\n\n*Do so* sostituisce un'azione intera, soprattutto nello scritto: *She promised to call and did so the next morning*. *One* e *ones* sostituiscono un nome numerabile: *I'd like the red one*; *Do you have bigger ones?* Con i nomi non numerabili si omette semplicemente il nome: *I prefer white wine to red*, non *to red one*.\n\nL'ellissi elimina ciò che si capisce dal contesto. Dopo un ausiliare il verbo principale si omette: *She can't swim, but her brother can*; *I haven't finished yet, but Tom has*. Al posto di un infinito già nominato resta solo *to*: *I'd love to*, *You don't have to if you don't want to*. Dopo *would like*, *want*, *love*, *hate*, *try* il *to* non si toglie: *Yes, I'd like to*, non *Yes, I'd like*.",
+  "table": {
+    "headers": [
+      "Forma piena",
+      "Con sostituzione o ellissi"
+    ],
+    "rows": [
+      [
+        "I think that it will rain.",
+        "I think so."
+      ],
+      [
+        "I hope that it won't rain.",
+        "I hope not."
+      ],
+      [
+        "I'd like the red shirt.",
+        "I'd like the red one."
+      ],
+      [
+        "She said she'd help, and she helped.",
+        "She said she'd help, and she did so."
+      ],
+      [
+        "He can't drive, but his wife can drive.",
+        "He can't drive, but his wife can."
+      ],
+      [
+        "I'd love to come.",
+        "I'd love to."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "en": "I don't think so, but I'll check.",
+      "it": "Non credo, ma controllo."
+    },
+    {
+      "en": "She asked me to leave, and I did so at once.",
+      "it": "Mi chiese di andarmene, e lo feci subito."
+    },
+    {
+      "en": "These shoes are too small; do you have bigger ones?",
+      "it": "Queste scarpe sono troppo piccole: ne avete di più grandi?"
+    },
+    {
+      "en": "I meant to call you, but I forgot to.",
+      "it": "Volevo chiamarti, ma me ne sono dimenticato."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I think yes.",
+      "right": "I think so.",
+      "why": "Dopo think, hope, expect si usa so, non yes."
+    },
+    {
+      "wrong": "I don't hope so.",
+      "right": "I hope not.",
+      "why": "Con hope il negativo è hope not."
+    },
+    {
+      "wrong": "I prefer white wine to red one.",
+      "right": "I prefer white wine to red.",
+      "why": "One sostituisce solo i nomi numerabili."
+    },
+    {
+      "wrong": "Yes, I'd like.",
+      "right": "Yes, I'd like to.",
+      "why": "Dopo would like, want, love il to finale resta."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en.c2.ellipsis-substitution.ex01",
+      "type": "fill",
+      "prompt": "\"Is he coming tonight?\" \"I hope ___.\" (spero di no)",
+      "answers": [
+        "not"
+      ]
+    },
+    {
+      "id": "en.c2.ellipsis-substitution.ex02",
+      "type": "fill",
+      "prompt": "\"Will the shops be closed on Monday?\" \"I suppose ___.\" (suppongo di sì)",
+      "answers": [
+        "so"
+      ]
+    },
+    {
+      "id": "en.c2.ellipsis-substitution.ex03",
+      "type": "fill",
+      "prompt": "I don't need a new laptop, but I'd like a lighter ___.",
+      "answers": [
+        "one"
+      ]
+    },
+    {
+      "id": "en.c2.ellipsis-substitution.ex04",
+      "type": "choice",
+      "prompt": "\"Did you lock the door?\" \"I think ___.\"",
+      "options": [
+        "so",
+        "yes",
+        "it"
+      ],
+      "answer": "so"
+    },
+    {
+      "id": "en.c2.ellipsis-substitution.ex05",
+      "type": "choice",
+      "prompt": "\"Are you going to apply for the job?\" \"I'd like ___, but I'm not sure.\"",
+      "options": [
+        "to",
+        "it",
+        "so"
+      ],
+      "answer": "to"
+    },
+    {
+      "id": "en.c2.ellipsis-substitution.ex06",
+      "type": "choice",
+      "prompt": "The committee was asked to reconsider its decision, and it ___.",
+      "options": [
+        "did so",
+        "made so",
+        "did it so"
+      ],
+      "answer": "did so"
+    },
+    {
+      "id": "en.c2.ellipsis-substitution.ex07",
+      "type": "transform",
+      "prompt": "Riscrivi con «so»: Anna has finished, and I have finished too.",
+      "answers": [
+        "Anna has finished, and so have I."
+      ]
+    },
+    {
+      "id": "en.c2.ellipsis-substitution.ex08",
+      "type": "transform",
+      "prompt": "Sostituisci il nome ripetuto: I lost my umbrella, so I bought a new umbrella.",
+      "answers": [
+        "I lost my umbrella, so I bought a new one."
+      ]
+    },
+    {
+      "id": "en.c2.ellipsis-substitution.ex09",
+      "type": "fix",
+      "prompt": "I asked if the train was late and she said she thought yes.",
+      "answers": [
+        "I asked if the train was late and she said she thought so."
+      ]
+    },
+    {
+      "id": "en.c2.ellipsis-substitution.ex10",
+      "type": "fix",
+      "prompt": "I prefer black coffee to white one.",
+      "answers": [
+        "I prefer black coffee to white."
+      ]
+    },
+    {
+      "id": "en.c2.ellipsis-substitution.ex11",
+      "type": "translate",
+      "prompt": "Credo di no.",
+      "answers": [
+        "I don't think so.",
+        "I think not.",
+        "I don't believe so.",
+        "I believe not."
+      ]
+    },
+    {
+      "id": "en.c2.ellipsis-substitution.ex12",
+      "type": "choice",
+      "situation": true,
+      "prompt": "Un collega ti chiede se la riunione di domani è stata annullata. Non ne sei sicuro, ma pensi di sì.",
+      "options": [
+        "I believe so, but I'll double-check.",
+        "I believe yes, but I'll double-check.",
+        "I believe it, but I'll double-check.",
+        "I believe that, but I'll double-check."
+      ],
+      "answer": "I believe so, but I'll double-check."
+    }
+  ]
+}
