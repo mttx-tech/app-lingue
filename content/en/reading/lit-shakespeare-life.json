@@ -1,0 +1,995 @@
+{
+  "id": "en.reading.lit-shakespeare-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of William Shakespeare",
+  "titleIt": "La vita di William Shakespeare",
+  "voice": "en-GB-Neural2-D",
+  "sentences": [
+    {
+      "en": "William Shakespeare was born in April 1564 in Stratford-upon-Avon, a small market town in the middle of England.",
+      "it": "William Shakespeare nacque nell'aprile del 1564 a Stratford-upon-Avon, una piccola città di mercato nel centro dell'Inghilterra."
+    },
+    {
+      "en": "His father, John, made and sold gloves, and for a time he was one of the most important men in the town.",
+      "it": "Suo padre, John, fabbricava e vendeva guanti e per un periodo fu uno degli uomini più importanti della città."
+    },
+    {
+      "en": "William probably studied at the local grammar school, where boys learned Latin and read classical authors such as Ovid.",
+      "it": "William studiò probabilmente nella scuola del paese, dove i ragazzi imparavano il latino e leggevano autori classici come Ovidio."
+    },
+    {
+      "en": "At eighteen, he married Anne Hathaway, who was eight years older than him.",
+      "it": "A diciotto anni sposò Anne Hathaway, che aveva otto anni più di lui.",
+      "p": true
+    },
+    {
+      "en": "They had three children: Susanna and the twins Hamnet and Judith.",
+      "it": "Ebbero tre figli: Susanna e i gemelli Hamnet e Judith."
+    },
+    {
+      "en": "Hamnet died in 1596, when he was only eleven, and some critics believe the loss can be felt in the plays Shakespeare wrote afterwards.",
+      "it": "Hamnet morì nel 1596, a soli undici anni, e alcuni critici pensano che quel lutto si avverta nelle opere che Shakespeare scrisse dopo."
+    },
+    {
+      "en": "We know almost nothing about his life between 1585 and 1592, which historians call \"the lost years.\"",
+      "it": "Non sappiamo quasi nulla della sua vita tra il 1585 e il 1592, anni che gli storici chiamano «gli anni perduti».",
+      "p": true
+    },
+    {
+      "en": "By 1592, however, he was in London, working as an actor and writing plays that were already successful.",
+      "it": "Nel 1592, però, era a Londra, dove lavorava come attore e scriveva opere teatrali che avevano già successo."
+    },
+    {
+      "en": "He became a member and part-owner of a company of actors, which later took the name of the King's Men, because King James I was its patron.",
+      "it": "Entrò come socio e comproprietario in una compagnia di attori, che più tardi prese il nome di King's Men («gli uomini del re»), perché ne era protettore il re Giacomo I."
+    },
+    {
+      "en": "In 1599, the company built the Globe Theatre on the south bank of the Thames, where thousands of Londoners came to watch his plays.",
+      "it": "Nel 1599 la compagnia costruì il Globe Theatre sulla riva sud del Tamigi, dove migliaia di londinesi venivano a vedere le sue opere."
+    },
+    {
+      "en": "Shakespeare became a rich man, and he bought one of the largest houses in Stratford for his family.",
+      "it": "Shakespeare diventò ricco e comprò per la famiglia una delle case più grandi di Stratford.",
+      "p": true
+    },
+    {
+      "en": "Around 1613, he returned to his hometown, and he died there on April 23, 1616, at the age of fifty-two.",
+      "it": "Verso il 1613 tornò nella sua città natale, dove morì il 23 aprile 1616, a cinquantadue anni."
+    },
+    {
+      "en": "Seven years later, two of his fellow actors collected thirty-six of his plays in a single book, known today as the First Folio.",
+      "it": "Sette anni dopo due suoi compagni attori raccolsero trentasei delle sue opere in un unico volume, noto oggi come First Folio."
+    },
+    {
+      "en": "Without it, about half of his plays, including Macbeth and The Tempest, might have been lost forever.",
+      "it": "Senza quel libro circa metà delle sue opere, tra cui Macbeth e La tempesta, sarebbe forse andata perduta per sempre."
+    },
+    {
+      "en": "In the introduction, his friend and rival Ben Jonson wrote that Shakespeare \"was not of an age, but for all time.\"",
+      "it": "Nell'introduzione l'amico e rivale Ben Jonson scrisse che Shakespeare «non apparteneva a un'epoca, ma a tutti i tempi»."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "William Shakespeare",
+      "it": "William Shakespeare"
+    },
+    {
+      "en": "was born",
+      "it": "nacque"
+    },
+    {
+      "en": "in April 1564",
+      "it": "nell'aprile del 1564"
+    },
+    {
+      "en": "Stratford-upon-Avon",
+      "it": "Stratford-upon-Avon (città inglese sul fiume Avon)"
+    },
+    {
+      "en": "a small market town",
+      "it": "una piccola città di mercato"
+    },
+    {
+      "en": "in the middle of England",
+      "it": "nel centro dell'Inghilterra"
+    },
+    {
+      "en": "made and sold gloves",
+      "it": "fabbricava e vendeva guanti"
+    },
+    {
+      "en": "for a time",
+      "it": "per un periodo"
+    },
+    {
+      "en": "one of the most important men",
+      "it": "uno degli uomini più importanti"
+    },
+    {
+      "en": "grammar school",
+      "it": "scuola (secondaria, con il latino)"
+    },
+    {
+      "en": "classical authors such as Ovid",
+      "it": "autori classici come Ovidio"
+    },
+    {
+      "en": "at eighteen",
+      "it": "a diciotto anni"
+    },
+    {
+      "en": "he married",
+      "it": "sposò"
+    },
+    {
+      "en": "Anne Hathaway",
+      "it": "Anne Hathaway (moglie di Shakespeare)"
+    },
+    {
+      "en": "eight years older than him",
+      "it": "otto anni più di lui"
+    },
+    {
+      "en": "three children",
+      "it": "tre figli"
+    },
+    {
+      "en": "the twins",
+      "it": "i gemelli"
+    },
+    {
+      "en": "when he was only eleven",
+      "it": "a soli undici anni"
+    },
+    {
+      "en": "some critics believe",
+      "it": "alcuni critici pensano"
+    },
+    {
+      "en": "the loss can be felt",
+      "it": "quel lutto si avverte"
+    },
+    {
+      "en": "the plays Shakespeare wrote afterwards",
+      "it": "le opere che Shakespeare scrisse dopo"
+    },
+    {
+      "en": "we know almost nothing",
+      "it": "non sappiamo quasi nulla"
+    },
+    {
+      "en": "between 1585 and 1592",
+      "it": "tra il 1585 e il 1592"
+    },
+    {
+      "en": "the lost years",
+      "it": "gli anni perduti"
+    },
+    {
+      "en": "by 1592",
+      "it": "nel 1592 (già)"
+    },
+    {
+      "en": "working as an actor",
+      "it": "lavorava come attore"
+    },
+    {
+      "en": "writing plays",
+      "it": "scriveva opere teatrali"
+    },
+    {
+      "en": "already successful",
+      "it": "già di successo"
+    },
+    {
+      "en": "became a member",
+      "it": "entrò come socio"
+    },
+    {
+      "en": "part-owner",
+      "it": "comproprietario"
+    },
+    {
+      "en": "a company of actors",
+      "it": "una compagnia di attori"
+    },
+    {
+      "en": "took the name of",
+      "it": "prese il nome di"
+    },
+    {
+      "en": "the King's Men",
+      "it": "King's Men (gli uomini del re)"
+    },
+    {
+      "en": "King James I",
+      "it": "il re Giacomo I"
+    },
+    {
+      "en": "its patron",
+      "it": "il suo protettore"
+    },
+    {
+      "en": "the Globe Theatre",
+      "it": "il Globe Theatre (teatro di Shakespeare a Londra)"
+    },
+    {
+      "en": "on the south bank of the Thames",
+      "it": "sulla riva sud del Tamigi"
+    },
+    {
+      "en": "came to watch",
+      "it": "venivano a vedere"
+    },
+    {
+      "en": "became a rich man",
+      "it": "diventò ricco"
+    },
+    {
+      "en": "one of the largest houses",
+      "it": "una delle case più grandi"
+    },
+    {
+      "en": "around 1613",
+      "it": "verso il 1613"
+    },
+    {
+      "en": "returned to his hometown",
+      "it": "tornò nella sua città natale"
+    },
+    {
+      "en": "on April 23, 1616",
+      "it": "il 23 aprile 1616"
+    },
+    {
+      "en": "at the age of fifty-two",
+      "it": "a cinquantadue anni"
+    },
+    {
+      "en": "seven years later",
+      "it": "sette anni dopo"
+    },
+    {
+      "en": "his fellow actors",
+      "it": "i suoi compagni attori"
+    },
+    {
+      "en": "in a single book",
+      "it": "in un unico volume"
+    },
+    {
+      "en": "known today as",
+      "it": "noto oggi come"
+    },
+    {
+      "en": "the First Folio",
+      "it": "il First Folio (prima raccolta delle opere, 1623)"
+    },
+    {
+      "en": "about half of his plays",
+      "it": "circa metà delle sue opere"
+    },
+    {
+      "en": "The Tempest",
+      "it": "La tempesta"
+    },
+    {
+      "en": "might have been lost forever",
+      "it": "sarebbe forse andata perduta per sempre"
+    },
+    {
+      "en": "his friend and rival",
+      "it": "l'amico e rivale"
+    },
+    {
+      "en": "Ben Jonson",
+      "it": "Ben Jonson (drammaturgo inglese)"
+    },
+    {
+      "en": "was not of an age",
+      "it": "non apparteneva a un'epoca"
+    },
+    {
+      "en": "but for all time",
+      "it": "ma a tutti i tempi"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "William",
+      "it": "William (nome)"
+    },
+    {
+      "en": "Shakespeare",
+      "it": "Shakespeare"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "April",
+      "it": "aprile"
+    },
+    {
+      "en": "1564",
+      "it": "1564"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "market",
+      "it": "mercato"
+    },
+    {
+      "en": "town",
+      "it": "città"
+    },
+    {
+      "en": "middle",
+      "it": "centro, mezzo"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "John",
+      "it": "John (nome)"
+    },
+    {
+      "en": "made",
+      "it": "fabbricava"
+    },
+    {
+      "en": "sold",
+      "it": "vendeva"
+    },
+    {
+      "en": "gloves",
+      "it": "guanti"
+    },
+    {
+      "en": "time",
+      "it": "periodo, tempo"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "studied",
+      "it": "studiò"
+    },
+    {
+      "en": "local",
+      "it": "del posto"
+    },
+    {
+      "en": "grammar",
+      "it": "grammatica"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "boys",
+      "it": "ragazzi"
+    },
+    {
+      "en": "learned",
+      "it": "imparavano"
+    },
+    {
+      "en": "Latin",
+      "it": "latino"
+    },
+    {
+      "en": "read",
+      "it": "leggevano"
+    },
+    {
+      "en": "classical",
+      "it": "classico"
+    },
+    {
+      "en": "authors",
+      "it": "autori"
+    },
+    {
+      "en": "Ovid",
+      "it": "Ovidio"
+    },
+    {
+      "en": "eighteen",
+      "it": "diciotto"
+    },
+    {
+      "en": "married",
+      "it": "sposò"
+    },
+    {
+      "en": "Anne",
+      "it": "Anne (nome)"
+    },
+    {
+      "en": "Hathaway",
+      "it": "Hathaway (cognome)"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "older",
+      "it": "più vecchio"
+    },
+    {
+      "en": "children",
+      "it": "figli"
+    },
+    {
+      "en": "Susanna",
+      "it": "Susanna (nome)"
+    },
+    {
+      "en": "twins",
+      "it": "gemelli"
+    },
+    {
+      "en": "Hamnet",
+      "it": "Hamnet (nome)"
+    },
+    {
+      "en": "Judith",
+      "it": "Judith (nome)"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "1596",
+      "it": "1596"
+    },
+    {
+      "en": "eleven",
+      "it": "undici"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "believe",
+      "it": "pensano"
+    },
+    {
+      "en": "loss",
+      "it": "perdita, lutto"
+    },
+    {
+      "en": "felt",
+      "it": "sentito"
+    },
+    {
+      "en": "plays",
+      "it": "opere teatrali"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "afterwards",
+      "it": "in seguito"
+    },
+    {
+      "en": "know",
+      "it": "sappiamo"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "1585",
+      "it": "1585"
+    },
+    {
+      "en": "1592",
+      "it": "1592"
+    },
+    {
+      "en": "historians",
+      "it": "storici"
+    },
+    {
+      "en": "call",
+      "it": "chiamano"
+    },
+    {
+      "en": "lost",
+      "it": "perduto"
+    },
+    {
+      "en": "however",
+      "it": "però"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "working",
+      "it": "lavorando"
+    },
+    {
+      "en": "actor",
+      "it": "attore"
+    },
+    {
+      "en": "writing",
+      "it": "scrivendo"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "successful",
+      "it": "di successo"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "member",
+      "it": "membro"
+    },
+    {
+      "en": "company",
+      "it": "compagnia"
+    },
+    {
+      "en": "actors",
+      "it": "attori"
+    },
+    {
+      "en": "later",
+      "it": "più tardi"
+    },
+    {
+      "en": "took",
+      "it": "prese"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "King's",
+      "it": "del re"
+    },
+    {
+      "en": "King",
+      "it": "re"
+    },
+    {
+      "en": "James",
+      "it": "Giacomo"
+    },
+    {
+      "en": "I",
+      "it": "primo (dopo un nome di re)"
+    },
+    {
+      "en": "patron",
+      "it": "protettore"
+    },
+    {
+      "en": "1599",
+      "it": "1599"
+    },
+    {
+      "en": "built",
+      "it": "costruì"
+    },
+    {
+      "en": "Globe",
+      "it": "globo"
+    },
+    {
+      "en": "Theatre",
+      "it": "teatro"
+    },
+    {
+      "en": "south",
+      "it": "sud"
+    },
+    {
+      "en": "bank",
+      "it": "riva"
+    },
+    {
+      "en": "Thames",
+      "it": "Tamigi"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "Londoners",
+      "it": "londinesi"
+    },
+    {
+      "en": "came",
+      "it": "venivano"
+    },
+    {
+      "en": "watch",
+      "it": "guardare"
+    },
+    {
+      "en": "rich",
+      "it": "ricco"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "bought",
+      "it": "comprò"
+    },
+    {
+      "en": "largest",
+      "it": "più grande"
+    },
+    {
+      "en": "houses",
+      "it": "case"
+    },
+    {
+      "en": "Stratford",
+      "it": "Stratford"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "around",
+      "it": "verso, circa"
+    },
+    {
+      "en": "1613",
+      "it": "1613"
+    },
+    {
+      "en": "returned",
+      "it": "tornò"
+    },
+    {
+      "en": "hometown",
+      "it": "città natale"
+    },
+    {
+      "en": "23",
+      "it": "23"
+    },
+    {
+      "en": "1616",
+      "it": "1616"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "fifty-two",
+      "it": "cinquantadue"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "fellow",
+      "it": "compagno"
+    },
+    {
+      "en": "collected",
+      "it": "raccolsero"
+    },
+    {
+      "en": "thirty-six",
+      "it": "trentasei"
+    },
+    {
+      "en": "single",
+      "it": "unico"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "First",
+      "it": "primo"
+    },
+    {
+      "en": "Folio",
+      "it": "in folio (grande formato)"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "half",
+      "it": "metà"
+    },
+    {
+      "en": "including",
+      "it": "tra cui"
+    },
+    {
+      "en": "Macbeth",
+      "it": "Macbeth"
+    },
+    {
+      "en": "Tempest",
+      "it": "tempesta"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe"
+    },
+    {
+      "en": "forever",
+      "it": "per sempre"
+    },
+    {
+      "en": "introduction",
+      "it": "introduzione"
+    },
+    {
+      "en": "friend",
+      "it": "amico"
+    },
+    {
+      "en": "rival",
+      "it": "rivale"
+    },
+    {
+      "en": "Ben",
+      "it": "Ben (nome)"
+    },
+    {
+      "en": "Jonson",
+      "it": "Jonson (cognome)"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    }
+  ]
+}

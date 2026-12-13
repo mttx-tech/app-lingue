@@ -1,0 +1,931 @@
+{
+  "id": "en.reading.phil-hume-the-most-lively-thought",
+  "level": "C1",
+  "topic": "authors",
+  "title": "The Most Lively Thought",
+  "titleIt": "Il pensiero più vivace",
+  "voice": "en-GB-Wavenet-O",
+  "source": {
+    "work": "An Enquiry Concerning Human Understanding",
+    "year": 1748,
+    "where": "Sezione II, Dell'origine delle idee",
+    "url": "https://www.gutenberg.org/ebooks/9662"
+  },
+  "sentences": [
+    {
+      "en": "Every one will readily allow, that there is a considerable difference between the perceptions of the mind, when a man feels the pain of excessive heat, or the pleasure of moderate warmth, and when he afterwards recalls to his memory this sensation, or anticipates it by his imagination.",
+      "it": "Tutti ammetteranno volentieri che c'è una differenza considerevole tra le percezioni della mente quando un uomo sente il dolore di un calore eccessivo, o il piacere di un tepore moderato, e quando in seguito richiama alla memoria questa sensazione o la anticipa con l'immaginazione."
+    },
+    {
+      "en": "These faculties may mimic or copy the perceptions of the senses; but they never can entirely reach the force and vivacity of the original sentiment.",
+      "it": "Queste facoltà possono imitare o copiare le percezioni dei sensi, ma non possono mai raggiungere del tutto la forza e la vivacità della sensazione originale."
+    },
+    {
+      "en": "The utmost we say of them, even when they operate with greatest vigour, is, that they represent their object in so lively a manner, that we could almost say we feel or see it:",
+      "it": "Il massimo che diciamo di esse, anche quando operano con il più grande vigore, è che rappresentano il loro oggetto in modo così vivace che potremmo quasi dire di sentirlo o di vederlo:"
+    },
+    {
+      "en": "But, except the mind be disordered by disease or madness, they never can arrive at such a pitch of vivacity, as to render these perceptions altogether undistinguishable.",
+      "it": "ma, a meno che la mente non sia sconvolta dalla malattia o dalla follia, non possono mai arrivare a un tale grado di vivacità da rendere queste percezioni del tutto indistinguibili."
+    },
+    {
+      "en": "All the colours of poetry, however splendid, can never paint natural objects in such a manner as to make the description be taken for a real landskip.",
+      "it": "Tutti i colori della poesia, per quanto splendidi, non possono mai dipingere gli oggetti naturali in modo tale che la descrizione sia scambiata per un paesaggio reale."
+    },
+    {
+      "en": "The most lively thought is still inferior to the dullest sensation.",
+      "it": "Il pensiero più vivace è pur sempre inferiore alla sensazione più debole."
+    },
+    {
+      "en": "We may observe a like distinction to run through all the other perceptions of the mind.",
+      "it": "Possiamo osservare che una distinzione simile attraversa tutte le altre percezioni della mente.",
+      "p": true
+    },
+    {
+      "en": "A man in a fit of anger, is actuated in a very different manner from one who only thinks of that emotion.",
+      "it": "Un uomo in preda a un accesso d'ira è mosso in modo molto diverso da chi pensa soltanto a quell'emozione."
+    },
+    {
+      "en": "If you tell me, that any person is in love, I easily understand your meaning, and form a just conception of his situation; but never can mistake that conception for the real disorders and agitations of the passion.",
+      "it": "Se mi dite che una persona è innamorata, capisco facilmente che cosa intendete e mi faccio un'idea giusta della sua situazione, ma non posso mai scambiare quell'idea per i veri turbamenti e le agitazioni della passione."
+    },
+    {
+      "en": "When we reflect on our past sentiments and affections, our thought is a faithful mirror, and copies its objects truly; but the colours which it employs are faint and dull, in comparison of those in which our original perceptions were clothed.",
+      "it": "Quando riflettiamo sui nostri sentimenti e affetti passati, il nostro pensiero è uno specchio fedele e copia fedelmente i suoi oggetti, ma i colori che usa sono tenui e spenti in confronto a quelli di cui erano rivestite le nostre percezioni originali."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the most lively thought",
+      "it": "il pensiero più vivace"
+    },
+    {
+      "en": "every one will readily allow",
+      "it": "tutti ammetteranno volentieri"
+    },
+    {
+      "en": "a considerable difference",
+      "it": "una differenza considerevole"
+    },
+    {
+      "en": "the perceptions of the mind",
+      "it": "le percezioni della mente"
+    },
+    {
+      "en": "feels the pain of excessive heat",
+      "it": "sente il dolore di un calore eccessivo"
+    },
+    {
+      "en": "the pleasure of moderate warmth",
+      "it": "il piacere di un tepore moderato"
+    },
+    {
+      "en": "afterwards recalls to his memory",
+      "it": "in seguito richiama alla memoria"
+    },
+    {
+      "en": "this sensation",
+      "it": "questa sensazione"
+    },
+    {
+      "en": "anticipates it by his imagination",
+      "it": "la anticipa con l'immaginazione"
+    },
+    {
+      "en": "these faculties",
+      "it": "queste facoltà"
+    },
+    {
+      "en": "may mimic or copy",
+      "it": "possono imitare o copiare"
+    },
+    {
+      "en": "the perceptions of the senses",
+      "it": "le percezioni dei sensi"
+    },
+    {
+      "en": "they never can entirely reach",
+      "it": "non possono mai raggiungere del tutto"
+    },
+    {
+      "en": "the force and vivacity",
+      "it": "la forza e la vivacità"
+    },
+    {
+      "en": "the original sentiment",
+      "it": "la sensazione originale"
+    },
+    {
+      "en": "the utmost we say of them",
+      "it": "il massimo che diciamo di esse"
+    },
+    {
+      "en": "even when they operate",
+      "it": "anche quando operano"
+    },
+    {
+      "en": "with greatest vigour",
+      "it": "con il più grande vigore"
+    },
+    {
+      "en": "they represent their object",
+      "it": "rappresentano il loro oggetto"
+    },
+    {
+      "en": "in so lively a manner",
+      "it": "in modo così vivace"
+    },
+    {
+      "en": "we could almost say",
+      "it": "potremmo quasi dire"
+    },
+    {
+      "en": "we feel or see it",
+      "it": "lo sentiamo o lo vediamo"
+    },
+    {
+      "en": "except the mind be disordered",
+      "it": "a meno che la mente non sia sconvolta"
+    },
+    {
+      "en": "by disease or madness",
+      "it": "dalla malattia o dalla follia"
+    },
+    {
+      "en": "arrive at such a pitch of vivacity",
+      "it": "arrivare a un tale grado di vivacità"
+    },
+    {
+      "en": "as to render",
+      "it": "da rendere"
+    },
+    {
+      "en": "altogether undistinguishable",
+      "it": "del tutto indistinguibili"
+    },
+    {
+      "en": "all the colours of poetry",
+      "it": "tutti i colori della poesia"
+    },
+    {
+      "en": "however splendid",
+      "it": "per quanto splendidi"
+    },
+    {
+      "en": "can never paint natural objects",
+      "it": "non possono mai dipingere gli oggetti naturali"
+    },
+    {
+      "en": "in such a manner as to",
+      "it": "in modo tale da"
+    },
+    {
+      "en": "be taken for a real landskip",
+      "it": "sia scambiata per un paesaggio reale"
+    },
+    {
+      "en": "is still inferior to",
+      "it": "è pur sempre inferiore a"
+    },
+    {
+      "en": "the dullest sensation",
+      "it": "la sensazione più debole"
+    },
+    {
+      "en": "we may observe",
+      "it": "possiamo osservare"
+    },
+    {
+      "en": "a like distinction",
+      "it": "una distinzione simile"
+    },
+    {
+      "en": "to run through",
+      "it": "attraversare"
+    },
+    {
+      "en": "a fit of anger",
+      "it": "un accesso d'ira"
+    },
+    {
+      "en": "is actuated in a very different manner",
+      "it": "è mosso in modo molto diverso"
+    },
+    {
+      "en": "from one who only thinks of",
+      "it": "da chi pensa soltanto a"
+    },
+    {
+      "en": "that emotion",
+      "it": "quell'emozione"
+    },
+    {
+      "en": "if you tell me",
+      "it": "se mi dite"
+    },
+    {
+      "en": "is in love",
+      "it": "è innamorato"
+    },
+    {
+      "en": "I easily understand your meaning",
+      "it": "capisco facilmente che cosa intendete"
+    },
+    {
+      "en": "form a just conception of his situation",
+      "it": "mi faccio un'idea giusta della sua situazione"
+    },
+    {
+      "en": "never can mistake that conception for",
+      "it": "non posso mai scambiare quell'idea per"
+    },
+    {
+      "en": "the real disorders and agitations of the passion",
+      "it": "i veri turbamenti e le agitazioni della passione"
+    },
+    {
+      "en": "we reflect on",
+      "it": "riflettiamo su"
+    },
+    {
+      "en": "our past sentiments and affections",
+      "it": "i nostri sentimenti e affetti passati"
+    },
+    {
+      "en": "a faithful mirror",
+      "it": "uno specchio fedele"
+    },
+    {
+      "en": "copies its objects truly",
+      "it": "copia fedelmente i suoi oggetti"
+    },
+    {
+      "en": "the colours which it employs",
+      "it": "i colori che usa"
+    },
+    {
+      "en": "faint and dull",
+      "it": "tenui e spenti"
+    },
+    {
+      "en": "in comparison of",
+      "it": "in confronto a"
+    },
+    {
+      "en": "were clothed",
+      "it": "erano rivestite"
+    },
+    {
+      "en": "most",
+      "it": "più"
+    },
+    {
+      "en": "lively",
+      "it": "vivace"
+    },
+    {
+      "en": "thought",
+      "it": "pensiero"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "one",
+      "it": "uno"
+    },
+    {
+      "en": "readily",
+      "it": "volentieri"
+    },
+    {
+      "en": "allow",
+      "it": "ammettere"
+    },
+    {
+      "en": "considerable",
+      "it": "considerevole"
+    },
+    {
+      "en": "difference",
+      "it": "differenza"
+    },
+    {
+      "en": "perceptions",
+      "it": "percezioni"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "feels",
+      "it": "sente"
+    },
+    {
+      "en": "pain",
+      "it": "dolore"
+    },
+    {
+      "en": "excessive",
+      "it": "eccessivo"
+    },
+    {
+      "en": "heat",
+      "it": "calore"
+    },
+    {
+      "en": "pleasure",
+      "it": "piacere"
+    },
+    {
+      "en": "moderate",
+      "it": "moderato"
+    },
+    {
+      "en": "warmth",
+      "it": "tepore"
+    },
+    {
+      "en": "afterwards",
+      "it": "in seguito"
+    },
+    {
+      "en": "recalls",
+      "it": "richiama"
+    },
+    {
+      "en": "memory",
+      "it": "memoria"
+    },
+    {
+      "en": "sensation",
+      "it": "sensazione"
+    },
+    {
+      "en": "anticipates",
+      "it": "anticipa"
+    },
+    {
+      "en": "imagination",
+      "it": "immaginazione"
+    },
+    {
+      "en": "faculties",
+      "it": "facoltà"
+    },
+    {
+      "en": "mimic",
+      "it": "imitare"
+    },
+    {
+      "en": "copy",
+      "it": "copiare"
+    },
+    {
+      "en": "senses",
+      "it": "sensi"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "entirely",
+      "it": "del tutto"
+    },
+    {
+      "en": "reach",
+      "it": "raggiungere"
+    },
+    {
+      "en": "force",
+      "it": "forza"
+    },
+    {
+      "en": "vivacity",
+      "it": "vivacità"
+    },
+    {
+      "en": "original",
+      "it": "originale"
+    },
+    {
+      "en": "sentiment",
+      "it": "sensazione, sentimento"
+    },
+    {
+      "en": "utmost",
+      "it": "massimo"
+    },
+    {
+      "en": "say",
+      "it": "diciamo"
+    },
+    {
+      "en": "even",
+      "it": "anche"
+    },
+    {
+      "en": "operate",
+      "it": "operano"
+    },
+    {
+      "en": "greatest",
+      "it": "più grande"
+    },
+    {
+      "en": "vigour",
+      "it": "vigore (grafia britannica di vigor)"
+    },
+    {
+      "en": "represent",
+      "it": "rappresentano"
+    },
+    {
+      "en": "object",
+      "it": "oggetto"
+    },
+    {
+      "en": "manner",
+      "it": "modo"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "feel",
+      "it": "sentire"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "except",
+      "it": "a meno che"
+    },
+    {
+      "en": "disordered",
+      "it": "sconvolto"
+    },
+    {
+      "en": "disease",
+      "it": "malattia"
+    },
+    {
+      "en": "madness",
+      "it": "follia"
+    },
+    {
+      "en": "arrive",
+      "it": "arrivare"
+    },
+    {
+      "en": "pitch",
+      "it": "grado, punto"
+    },
+    {
+      "en": "render",
+      "it": "rendere"
+    },
+    {
+      "en": "altogether",
+      "it": "del tutto"
+    },
+    {
+      "en": "undistinguishable",
+      "it": "indistinguibile"
+    },
+    {
+      "en": "colours",
+      "it": "colori (grafia britannica di colors)"
+    },
+    {
+      "en": "poetry",
+      "it": "poesia"
+    },
+    {
+      "en": "however",
+      "it": "per quanto"
+    },
+    {
+      "en": "splendid",
+      "it": "splendido"
+    },
+    {
+      "en": "paint",
+      "it": "dipingere"
+    },
+    {
+      "en": "natural",
+      "it": "naturale"
+    },
+    {
+      "en": "objects",
+      "it": "oggetti"
+    },
+    {
+      "en": "description",
+      "it": "descrizione"
+    },
+    {
+      "en": "taken",
+      "it": "preso, scambiato"
+    },
+    {
+      "en": "real",
+      "it": "reale"
+    },
+    {
+      "en": "landskip",
+      "it": "paesaggio (forma antica di landscape)"
+    },
+    {
+      "en": "still",
+      "it": "pur sempre"
+    },
+    {
+      "en": "inferior",
+      "it": "inferiore"
+    },
+    {
+      "en": "dullest",
+      "it": "più debole, più spento"
+    },
+    {
+      "en": "observe",
+      "it": "osservare"
+    },
+    {
+      "en": "like",
+      "it": "simile"
+    },
+    {
+      "en": "distinction",
+      "it": "distinzione"
+    },
+    {
+      "en": "run",
+      "it": "scorrere"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "fit",
+      "it": "accesso"
+    },
+    {
+      "en": "anger",
+      "it": "ira"
+    },
+    {
+      "en": "actuated",
+      "it": "mosso, spinto"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "only",
+      "it": "soltanto"
+    },
+    {
+      "en": "thinks",
+      "it": "pensa"
+    },
+    {
+      "en": "emotion",
+      "it": "emozione"
+    },
+    {
+      "en": "tell",
+      "it": "dite"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "love",
+      "it": "amore"
+    },
+    {
+      "en": "easily",
+      "it": "facilmente"
+    },
+    {
+      "en": "understand",
+      "it": "capisco"
+    },
+    {
+      "en": "meaning",
+      "it": "significato"
+    },
+    {
+      "en": "form",
+      "it": "formare"
+    },
+    {
+      "en": "just",
+      "it": "giusto"
+    },
+    {
+      "en": "conception",
+      "it": "idea, concezione"
+    },
+    {
+      "en": "situation",
+      "it": "situazione"
+    },
+    {
+      "en": "mistake",
+      "it": "scambiare"
+    },
+    {
+      "en": "disorders",
+      "it": "turbamenti"
+    },
+    {
+      "en": "agitations",
+      "it": "agitazioni"
+    },
+    {
+      "en": "passion",
+      "it": "passione"
+    },
+    {
+      "en": "reflect",
+      "it": "riflettiamo"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "sentiments",
+      "it": "sentimenti"
+    },
+    {
+      "en": "affections",
+      "it": "affetti"
+    },
+    {
+      "en": "faithful",
+      "it": "fedele"
+    },
+    {
+      "en": "mirror",
+      "it": "specchio"
+    },
+    {
+      "en": "copies",
+      "it": "copia"
+    },
+    {
+      "en": "truly",
+      "it": "fedelmente"
+    },
+    {
+      "en": "employs",
+      "it": "usa"
+    },
+    {
+      "en": "faint",
+      "it": "tenue"
+    },
+    {
+      "en": "dull",
+      "it": "spento"
+    },
+    {
+      "en": "comparison",
+      "it": "confronto"
+    },
+    {
+      "en": "clothed",
+      "it": "rivestito"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    }
+  ]
+}

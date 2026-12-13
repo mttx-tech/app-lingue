@@ -91,7 +91,9 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 // --- comandi ---------------------------------------------------------------------------
 if (flag('list-voices')) {
-  const { status, json } = await google(`voices?languageCode=${languageCode}`, apiKey());
+  // --lang=en-GB per le voci di un'altra varietà (es. gli autori britannici della sezione Autori).
+  const lang = args.find((a) => a.startsWith('--lang='))?.split('=')[1] ?? languageCode;
+  const { status, json } = await google(`voices?languageCode=${lang}`, apiKey());
   if (status !== 200) fail(status, json);
   for (const v of json.voices ?? []) console.log(`${v.name}\t${v.ssmlGender}`);
   process.exit(0);
@@ -153,7 +155,8 @@ async function generate(k: string, { text, voice: name, timed }: Clip): Promise<
   for (let attempt = 1; ; attempt++) {
     const { status, json } = await google('text:synthesize', key, {
       input: timed ? { ssml: toSsml(text) } : { text },
-      voice: { languageCode, name },
+      // Il codice lingua viene dal nome della voce (en-GB-Neural2-B → en-GB): gli autori britannici hanno voci en-GB.
+      voice: { languageCode: name.split('-').slice(0, 2).join('-'), name },
       audioConfig: { audioEncoding: 'MP3', sampleRateHertz: 24000 },
       ...(timed && { enableTimePointing: ['SSML_MARK'] }),
     }, timed ? BETA_ENDPOINT : ENDPOINT);

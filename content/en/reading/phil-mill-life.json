@@ -1,0 +1,910 @@
+{
+  "id": "en.reading.phil-mill-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of John Stuart Mill",
+  "titleIt": "La vita di John Stuart Mill",
+  "voice": "en-GB-Neural2-O",
+  "sentences": [
+    {
+      "en": "John Stuart Mill was born in London on May 20, 1806, and he became the subject of one of the strangest educational experiments in history.",
+      "it": "John Stuart Mill nacque a Londra il 20 maggio 1806 e fu il soggetto di uno degli esperimenti educativi più strani della storia."
+    },
+    {
+      "en": "His father, the philosopher James Mill, decided to teach him at home, without games or friends of his own age.",
+      "it": "Il padre, il filosofo James Mill, decise di istruirlo a casa, senza giochi né amici della sua età."
+    },
+    {
+      "en": "John began learning Greek at three and Latin at eight, and by the age of twelve he was studying logic and economics.",
+      "it": "John cominciò a imparare il greco a tre anni e il latino a otto, e a dodici anni studiava logica ed economia."
+    },
+    {
+      "en": "The family's friend Jeremy Bentham, the founder of utilitarianism, also had a strong influence on him.",
+      "it": "Anche l'amico di famiglia Jeremy Bentham, il fondatore dell'utilitarismo, ebbe una forte influenza su di lui."
+    },
+    {
+      "en": "At seventeen, he started working for the East India Company, where he stayed for thirty-five years.",
+      "it": "A diciassette anni cominciò a lavorare per la Compagnia delle Indie Orientali, dove rimase per trentacinque anni.",
+      "p": true
+    },
+    {
+      "en": "At twenty, however, he fell into a deep depression: he realized that even if all his political goals were achieved, it would not make him happy.",
+      "it": "A vent'anni, però, cadde in una profonda depressione: si rese conto che, anche se tutti i suoi obiettivi politici fossero stati raggiunti, questo non lo avrebbe reso felice."
+    },
+    {
+      "en": "He slowly recovered by reading poetry, especially the poems of Wordsworth, which taught him the importance of feelings.",
+      "it": "Si riprese a poco a poco leggendo poesia, soprattutto i versi di Wordsworth, che gli insegnarono l'importanza dei sentimenti."
+    },
+    {
+      "en": "In 1830, he met Harriet Taylor, a brilliant and independent woman who was already married.",
+      "it": "Nel 1830 conobbe Harriet Taylor, una donna brillante e indipendente che era già sposata.",
+      "p": true
+    },
+    {
+      "en": "For twenty years they were close friends and intellectual partners, and they finally married in 1851, two years after her husband's death.",
+      "it": "Per vent'anni furono amici intimi e compagni di lavoro intellettuale, e si sposarono infine nel 1851, due anni dopo la morte del marito di lei."
+    },
+    {
+      "en": "Harriet died suddenly in Avignon, in the south of France, in 1858, and Mill bought a house near the cemetery so that he could visit her grave every day.",
+      "it": "Harriet morì all'improvviso ad Avignone, nel sud della Francia, nel 1858, e Mill comprò una casa vicino al cimitero per poter visitare la sua tomba ogni giorno."
+    },
+    {
+      "en": "From 1865 to 1868, he was a member of Parliament, where he proposed giving women the right to vote, the first time this had ever happened in the House of Commons.",
+      "it": "Dal 1865 al 1868 fu membro del Parlamento, dove propose di dare alle donne il diritto di voto: era la prima volta che succedeva alla Camera dei Comuni."
+    },
+    {
+      "en": "He died in Avignon on May 7, 1873, and was buried next to his wife.",
+      "it": "Morì ad Avignone il 7 maggio 1873 e fu sepolto accanto alla moglie."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "John Stuart Mill",
+      "it": "John Stuart Mill"
+    },
+    {
+      "en": "was born in London",
+      "it": "nacque a Londra"
+    },
+    {
+      "en": "on May 20, 1806",
+      "it": "il 20 maggio 1806"
+    },
+    {
+      "en": "became the subject of",
+      "it": "fu il soggetto di"
+    },
+    {
+      "en": "one of the strangest educational experiments in history",
+      "it": "uno degli esperimenti educativi più strani della storia"
+    },
+    {
+      "en": "the philosopher James Mill",
+      "it": "il filosofo James Mill"
+    },
+    {
+      "en": "decided to teach him at home",
+      "it": "decise di istruirlo a casa"
+    },
+    {
+      "en": "without games or friends of his own age",
+      "it": "senza giochi né amici della sua età"
+    },
+    {
+      "en": "began learning Greek at three",
+      "it": "cominciò a imparare il greco a tre anni"
+    },
+    {
+      "en": "Latin at eight",
+      "it": "il latino a otto"
+    },
+    {
+      "en": "by the age of twelve",
+      "it": "a dodici anni"
+    },
+    {
+      "en": "was studying logic and economics",
+      "it": "studiava logica ed economia"
+    },
+    {
+      "en": "the family's friend",
+      "it": "l'amico di famiglia"
+    },
+    {
+      "en": "Jeremy Bentham",
+      "it": "Jeremy Bentham (filosofo inglese)"
+    },
+    {
+      "en": "the founder of utilitarianism",
+      "it": "il fondatore dell'utilitarismo"
+    },
+    {
+      "en": "had a strong influence on him",
+      "it": "ebbe una forte influenza su di lui"
+    },
+    {
+      "en": "at seventeen",
+      "it": "a diciassette anni"
+    },
+    {
+      "en": "started working for",
+      "it": "cominciò a lavorare per"
+    },
+    {
+      "en": "the East India Company",
+      "it": "la Compagnia delle Indie Orientali"
+    },
+    {
+      "en": "for thirty-five years",
+      "it": "per trentacinque anni"
+    },
+    {
+      "en": "at twenty",
+      "it": "a vent'anni"
+    },
+    {
+      "en": "fell into a deep depression",
+      "it": "cadde in una profonda depressione"
+    },
+    {
+      "en": "he realized that",
+      "it": "si rese conto che"
+    },
+    {
+      "en": "even if",
+      "it": "anche se"
+    },
+    {
+      "en": "all his political goals were achieved",
+      "it": "tutti i suoi obiettivi politici fossero stati raggiunti"
+    },
+    {
+      "en": "it would not make him happy",
+      "it": "non lo avrebbe reso felice"
+    },
+    {
+      "en": "slowly recovered",
+      "it": "si riprese a poco a poco"
+    },
+    {
+      "en": "by reading poetry",
+      "it": "leggendo poesia"
+    },
+    {
+      "en": "the poems of Wordsworth",
+      "it": "i versi di Wordsworth"
+    },
+    {
+      "en": "taught him the importance of feelings",
+      "it": "gli insegnarono l'importanza dei sentimenti"
+    },
+    {
+      "en": "in 1830",
+      "it": "nel 1830"
+    },
+    {
+      "en": "Harriet Taylor",
+      "it": "Harriet Taylor (filosofa inglese)"
+    },
+    {
+      "en": "a brilliant and independent woman",
+      "it": "una donna brillante e indipendente"
+    },
+    {
+      "en": "was already married",
+      "it": "era già sposata"
+    },
+    {
+      "en": "for twenty years",
+      "it": "per vent'anni"
+    },
+    {
+      "en": "close friends",
+      "it": "amici intimi"
+    },
+    {
+      "en": "intellectual partners",
+      "it": "compagni di lavoro intellettuale"
+    },
+    {
+      "en": "finally married in 1851",
+      "it": "si sposarono infine nel 1851"
+    },
+    {
+      "en": "two years after her husband's death",
+      "it": "due anni dopo la morte del marito di lei"
+    },
+    {
+      "en": "died suddenly in Avignon",
+      "it": "morì all'improvviso ad Avignone"
+    },
+    {
+      "en": "in the south of France",
+      "it": "nel sud della Francia"
+    },
+    {
+      "en": "in 1858",
+      "it": "nel 1858"
+    },
+    {
+      "en": "bought a house near the cemetery",
+      "it": "comprò una casa vicino al cimitero"
+    },
+    {
+      "en": "so that he could visit her grave",
+      "it": "per poter visitare la sua tomba"
+    },
+    {
+      "en": "every day",
+      "it": "ogni giorno"
+    },
+    {
+      "en": "from 1865 to 1868",
+      "it": "dal 1865 al 1868"
+    },
+    {
+      "en": "a member of Parliament",
+      "it": "membro del Parlamento"
+    },
+    {
+      "en": "proposed giving women the right to vote",
+      "it": "propose di dare alle donne il diritto di voto"
+    },
+    {
+      "en": "the first time this had ever happened",
+      "it": "la prima volta che succedeva"
+    },
+    {
+      "en": "the House of Commons",
+      "it": "la Camera dei Comuni"
+    },
+    {
+      "en": "on May 7, 1873",
+      "it": "il 7 maggio 1873"
+    },
+    {
+      "en": "was buried next to his wife",
+      "it": "fu sepolto accanto alla moglie"
+    },
+    {
+      "en": "John",
+      "it": "John (nome)"
+    },
+    {
+      "en": "Stuart",
+      "it": "Stuart (secondo nome)"
+    },
+    {
+      "en": "Mill",
+      "it": "Mill (cognome)"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "May",
+      "it": "maggio"
+    },
+    {
+      "en": "20",
+      "it": "20"
+    },
+    {
+      "en": "1806",
+      "it": "1806"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "subject",
+      "it": "soggetto"
+    },
+    {
+      "en": "strangest",
+      "it": "più strano"
+    },
+    {
+      "en": "educational",
+      "it": "educativo"
+    },
+    {
+      "en": "experiments",
+      "it": "esperimenti"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "philosopher",
+      "it": "filosofo"
+    },
+    {
+      "en": "James",
+      "it": "James (nome)"
+    },
+    {
+      "en": "decided",
+      "it": "decise"
+    },
+    {
+      "en": "teach",
+      "it": "istruire, insegnare"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "games",
+      "it": "giochi"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "began",
+      "it": "cominciò"
+    },
+    {
+      "en": "learning",
+      "it": "imparare"
+    },
+    {
+      "en": "Greek",
+      "it": "greco"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "Latin",
+      "it": "latino"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "studying",
+      "it": "studiando"
+    },
+    {
+      "en": "logic",
+      "it": "logica"
+    },
+    {
+      "en": "economics",
+      "it": "economia"
+    },
+    {
+      "en": "family's",
+      "it": "della famiglia"
+    },
+    {
+      "en": "friend",
+      "it": "amico"
+    },
+    {
+      "en": "Jeremy",
+      "it": "Jeremy (nome)"
+    },
+    {
+      "en": "Bentham",
+      "it": "Bentham (cognome)"
+    },
+    {
+      "en": "founder",
+      "it": "fondatore"
+    },
+    {
+      "en": "utilitarianism",
+      "it": "utilitarismo"
+    },
+    {
+      "en": "strong",
+      "it": "forte"
+    },
+    {
+      "en": "influence",
+      "it": "influenza"
+    },
+    {
+      "en": "seventeen",
+      "it": "diciassette"
+    },
+    {
+      "en": "started",
+      "it": "cominciò"
+    },
+    {
+      "en": "working",
+      "it": "lavorare"
+    },
+    {
+      "en": "East",
+      "it": "orientale"
+    },
+    {
+      "en": "India",
+      "it": "India (East India: Indie Orientali)"
+    },
+    {
+      "en": "Company",
+      "it": "compagnia"
+    },
+    {
+      "en": "stayed",
+      "it": "rimase"
+    },
+    {
+      "en": "thirty-five",
+      "it": "trentacinque"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "however",
+      "it": "però"
+    },
+    {
+      "en": "fell",
+      "it": "cadde"
+    },
+    {
+      "en": "deep",
+      "it": "profondo"
+    },
+    {
+      "en": "depression",
+      "it": "depressione"
+    },
+    {
+      "en": "realized",
+      "it": "si rese conto"
+    },
+    {
+      "en": "political",
+      "it": "politico"
+    },
+    {
+      "en": "goals",
+      "it": "obiettivi"
+    },
+    {
+      "en": "achieved",
+      "it": "raggiunto"
+    },
+    {
+      "en": "happy",
+      "it": "felice"
+    },
+    {
+      "en": "slowly",
+      "it": "a poco a poco"
+    },
+    {
+      "en": "recovered",
+      "it": "si riprese"
+    },
+    {
+      "en": "reading",
+      "it": "leggendo"
+    },
+    {
+      "en": "poetry",
+      "it": "poesia"
+    },
+    {
+      "en": "especially",
+      "it": "soprattutto"
+    },
+    {
+      "en": "poems",
+      "it": "poesie, versi"
+    },
+    {
+      "en": "Wordsworth",
+      "it": "Wordsworth (poeta inglese)"
+    },
+    {
+      "en": "taught",
+      "it": "insegnarono"
+    },
+    {
+      "en": "importance",
+      "it": "importanza"
+    },
+    {
+      "en": "feelings",
+      "it": "sentimenti"
+    },
+    {
+      "en": "1830",
+      "it": "1830"
+    },
+    {
+      "en": "met",
+      "it": "conobbe"
+    },
+    {
+      "en": "Harriet",
+      "it": "Harriet (nome)"
+    },
+    {
+      "en": "Taylor",
+      "it": "Taylor (cognome)"
+    },
+    {
+      "en": "brilliant",
+      "it": "brillante"
+    },
+    {
+      "en": "independent",
+      "it": "indipendente"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "married",
+      "it": "sposato"
+    },
+    {
+      "en": "close",
+      "it": "intimo"
+    },
+    {
+      "en": "intellectual",
+      "it": "intellettuale"
+    },
+    {
+      "en": "partners",
+      "it": "compagni"
+    },
+    {
+      "en": "finally",
+      "it": "infine"
+    },
+    {
+      "en": "1851",
+      "it": "1851"
+    },
+    {
+      "en": "husband's",
+      "it": "del marito"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "suddenly",
+      "it": "all'improvviso"
+    },
+    {
+      "en": "Avignon",
+      "it": "Avignone"
+    },
+    {
+      "en": "south",
+      "it": "sud"
+    },
+    {
+      "en": "France",
+      "it": "Francia"
+    },
+    {
+      "en": "1858",
+      "it": "1858"
+    },
+    {
+      "en": "bought",
+      "it": "comprò"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "near",
+      "it": "vicino a"
+    },
+    {
+      "en": "cemetery",
+      "it": "cimitero"
+    },
+    {
+      "en": "visit",
+      "it": "visitare"
+    },
+    {
+      "en": "grave",
+      "it": "tomba"
+    },
+    {
+      "en": "1865",
+      "it": "1865"
+    },
+    {
+      "en": "1868",
+      "it": "1868"
+    },
+    {
+      "en": "member",
+      "it": "membro"
+    },
+    {
+      "en": "Parliament",
+      "it": "Parlamento"
+    },
+    {
+      "en": "proposed",
+      "it": "propose"
+    },
+    {
+      "en": "giving",
+      "it": "dare"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "right",
+      "it": "diritto"
+    },
+    {
+      "en": "vote",
+      "it": "voto"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "time",
+      "it": "volta"
+    },
+    {
+      "en": "ever",
+      "it": "mai"
+    },
+    {
+      "en": "happened",
+      "it": "successo"
+    },
+    {
+      "en": "Commons",
+      "it": "Comuni"
+    },
+    {
+      "en": "7",
+      "it": "7"
+    },
+    {
+      "en": "1873",
+      "it": "1873"
+    },
+    {
+      "en": "buried",
+      "it": "sepolto"
+    },
+    {
+      "en": "next",
+      "it": "accanto (next to)"
+    },
+    {
+      "en": "wife",
+      "it": "moglie"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    }
+  ]
+}

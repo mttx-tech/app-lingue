@@ -1,0 +1,945 @@
+{
+  "id": "en.reading.lit-austen-truth-universally-acknowledged",
+  "level": "C1",
+  "topic": "authors",
+  "title": "A Truth Universally Acknowledged",
+  "titleIt": "Una verità universalmente riconosciuta",
+  "voice": "en-GB-Neural2-A",
+  "source": {
+    "work": "Pride and Prejudice",
+    "year": 1813,
+    "where": "Capitolo 1",
+    "url": "https://www.gutenberg.org/ebooks/1342"
+  },
+  "sentences": [
+    {
+      "en": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.",
+      "it": "È una verità universalmente riconosciuta che uno scapolo in possesso di un buon patrimonio debba essere in cerca di moglie."
+    },
+    {
+      "en": "However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.",
+      "it": "Per quanto poco si conoscano i sentimenti o le opinioni di un uomo simile quando arriva per la prima volta in un vicinato, questa verità è così radicata nella mente delle famiglie dei dintorni che egli viene considerato legittima proprietà dell'una o dell'altra delle loro figlie.",
+      "p": true
+    },
+    {
+      "en": "\"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last?\"",
+      "it": "«Mio caro signor Bennet», gli disse un giorno la moglie, «avete sentito che Netherfield Park è stato finalmente affittato?»",
+      "p": true
+    },
+    {
+      "en": "Mr. Bennet replied that he had not.",
+      "it": "Il signor Bennet rispose di no.",
+      "p": true
+    },
+    {
+      "en": "\"But it is,\" returned she; \"for Mrs. Long has just been here, and she told me all about it.\"",
+      "it": "«E invece sì», ribatté lei, «perché la signora Long è appena stata qui e mi ha raccontato tutto.»",
+      "p": true
+    },
+    {
+      "en": "Mr. Bennet made no answer.",
+      "it": "Il signor Bennet non rispose.",
+      "p": true
+    },
+    {
+      "en": "\"Do not you want to know who has taken it?\" cried his wife, impatiently.",
+      "it": "«Non volete sapere chi l'ha preso?» esclamò la moglie, spazientita.",
+      "p": true
+    },
+    {
+      "en": "\"You want to tell me, and I have no objection to hearing it.\"",
+      "it": "«Siete voi che volete dirmelo, e io non ho nulla in contrario ad ascoltarlo.»",
+      "p": true
+    },
+    {
+      "en": "This was invitation enough.",
+      "it": "Fu un invito più che sufficiente.",
+      "p": true
+    },
+    {
+      "en": "\"Why, my dear, you must know, Mrs. Long says that Netherfield is taken by a young man of large fortune from the north of England; that he came down on Monday in a chaise and four to see the place, and was so much delighted with it that he agreed with Mr. Morris immediately; that he is to take possession before Michaelmas, and some of his servants are to be in the house by the end of next week.\"",
+      "it": "«Ebbene, mio caro, dovete sapere che la signora Long dice che Netherfield è stato preso da un giovanotto con un grande patrimonio, del nord dell'Inghilterra; che è venuto lunedì in carrozza a quattro cavalli a vedere la casa e ne è rimasto così entusiasta che si è accordato subito con il signor Morris; che prenderà possesso prima di San Michele e che alcuni dei suoi domestici saranno in casa entro la fine della settimana prossima.»",
+      "p": true
+    },
+    {
+      "en": "\"What is his name?\"",
+      "it": "«Come si chiama?»",
+      "p": true
+    },
+    {
+      "en": "\"Bingley.\"",
+      "it": "«Bingley.»",
+      "p": true
+    },
+    {
+      "en": "\"Is he married or single?\"",
+      "it": "«È sposato o scapolo?»",
+      "p": true
+    },
+    {
+      "en": "\"Oh, single, my dear, to be sure!",
+      "it": "«Oh, scapolo, mio caro, naturalmente!",
+      "p": true
+    },
+    {
+      "en": "A single man of large fortune; four or five thousand a year.",
+      "it": "Uno scapolo con un grande patrimonio: quattro o cinquemila sterline l'anno."
+    },
+    {
+      "en": "What a fine thing for our girls!\"",
+      "it": "Che bella cosa per le nostre ragazze!»"
+    },
+    {
+      "en": "\"How so? how can it affect them?\"",
+      "it": "«Come mai? Che cosa c'entrano loro?»",
+      "p": true
+    },
+    {
+      "en": "\"My dear Mr. Bennet,\" replied his wife, \"how can you be so tiresome?",
+      "it": "«Mio caro signor Bennet», rispose la moglie, «come potete essere così irritante?",
+      "p": true
+    },
+    {
+      "en": "You must know that I am thinking of his marrying one of them.\"",
+      "it": "Dovete pur capire che penso a un suo matrimonio con una di loro.»"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "a truth universally acknowledged",
+      "it": "una verità universalmente riconosciuta"
+    },
+    {
+      "en": "a single man",
+      "it": "uno scapolo"
+    },
+    {
+      "en": "in possession of a good fortune",
+      "it": "in possesso di un buon patrimonio"
+    },
+    {
+      "en": "must be in want of a wife",
+      "it": "debba essere in cerca di moglie"
+    },
+    {
+      "en": "in want of",
+      "it": "in cerca di, bisognoso di"
+    },
+    {
+      "en": "however little known",
+      "it": "per quanto poco si conoscano"
+    },
+    {
+      "en": "the feelings or views of such a man",
+      "it": "i sentimenti o le opinioni di un uomo simile"
+    },
+    {
+      "en": "on his first entering a neighbourhood",
+      "it": "quando arriva per la prima volta in un vicinato"
+    },
+    {
+      "en": "is so well fixed in the minds of",
+      "it": "è così radicata nella mente di"
+    },
+    {
+      "en": "the surrounding families",
+      "it": "le famiglie dei dintorni"
+    },
+    {
+      "en": "he is considered as",
+      "it": "viene considerato"
+    },
+    {
+      "en": "the rightful property",
+      "it": "la legittima proprietà"
+    },
+    {
+      "en": "some one or other of their daughters",
+      "it": "l'una o l'altra delle loro figlie"
+    },
+    {
+      "en": "my dear",
+      "it": "mio caro"
+    },
+    {
+      "en": "Mr. Bennet",
+      "it": "il signor Bennet"
+    },
+    {
+      "en": "said his lady to him",
+      "it": "gli disse la moglie"
+    },
+    {
+      "en": "one day",
+      "it": "un giorno"
+    },
+    {
+      "en": "have you heard that",
+      "it": "avete sentito che"
+    },
+    {
+      "en": "Netherfield Park",
+      "it": "Netherfield Park (la tenuta vicina)"
+    },
+    {
+      "en": "is let at last",
+      "it": "è stato finalmente affittato"
+    },
+    {
+      "en": "at last",
+      "it": "finalmente"
+    },
+    {
+      "en": "replied that he had not",
+      "it": "rispose di no"
+    },
+    {
+      "en": "but it is",
+      "it": "e invece sì"
+    },
+    {
+      "en": "returned she",
+      "it": "ribatté lei"
+    },
+    {
+      "en": "Mrs. Long",
+      "it": "la signora Long"
+    },
+    {
+      "en": "has just been here",
+      "it": "è appena stata qui"
+    },
+    {
+      "en": "told me all about it",
+      "it": "mi ha raccontato tutto"
+    },
+    {
+      "en": "made no answer",
+      "it": "non rispose"
+    },
+    {
+      "en": "do not you want to know",
+      "it": "non volete sapere"
+    },
+    {
+      "en": "who has taken it",
+      "it": "chi l'ha preso"
+    },
+    {
+      "en": "cried his wife, impatiently",
+      "it": "esclamò la moglie, spazientita"
+    },
+    {
+      "en": "I have no objection to hearing it",
+      "it": "non ho nulla in contrario ad ascoltarlo"
+    },
+    {
+      "en": "this was invitation enough",
+      "it": "fu un invito più che sufficiente"
+    },
+    {
+      "en": "why, my dear",
+      "it": "ebbene, mio caro"
+    },
+    {
+      "en": "you must know",
+      "it": "dovete sapere"
+    },
+    {
+      "en": "a young man of large fortune",
+      "it": "un giovanotto con un grande patrimonio"
+    },
+    {
+      "en": "from the north of England",
+      "it": "del nord dell'Inghilterra"
+    },
+    {
+      "en": "came down on Monday",
+      "it": "è venuto lunedì"
+    },
+    {
+      "en": "in a chaise and four",
+      "it": "in carrozza a quattro cavalli"
+    },
+    {
+      "en": "to see the place",
+      "it": "a vedere la casa"
+    },
+    {
+      "en": "was so much delighted with it",
+      "it": "ne è rimasto così entusiasta"
+    },
+    {
+      "en": "agreed with Mr. Morris immediately",
+      "it": "si è accordato subito con il signor Morris"
+    },
+    {
+      "en": "is to take possession",
+      "it": "prenderà possesso"
+    },
+    {
+      "en": "before Michaelmas",
+      "it": "prima di San Michele (29 settembre)"
+    },
+    {
+      "en": "some of his servants",
+      "it": "alcuni dei suoi domestici"
+    },
+    {
+      "en": "are to be in the house",
+      "it": "saranno in casa"
+    },
+    {
+      "en": "by the end of next week",
+      "it": "entro la fine della settimana prossima"
+    },
+    {
+      "en": "what is his name",
+      "it": "come si chiama"
+    },
+    {
+      "en": "married or single",
+      "it": "sposato o scapolo"
+    },
+    {
+      "en": "to be sure",
+      "it": "naturalmente"
+    },
+    {
+      "en": "four or five thousand a year",
+      "it": "quattro o cinquemila (sterline) l'anno"
+    },
+    {
+      "en": "what a fine thing",
+      "it": "che bella cosa"
+    },
+    {
+      "en": "our girls",
+      "it": "le nostre ragazze"
+    },
+    {
+      "en": "how so",
+      "it": "come mai"
+    },
+    {
+      "en": "how can it affect them",
+      "it": "che cosa c'entrano loro"
+    },
+    {
+      "en": "replied his wife",
+      "it": "rispose la moglie"
+    },
+    {
+      "en": "so tiresome",
+      "it": "così irritante"
+    },
+    {
+      "en": "I am thinking of his marrying one of them",
+      "it": "penso a un suo matrimonio con una di loro"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "universally",
+      "it": "universalmente"
+    },
+    {
+      "en": "acknowledged",
+      "it": "riconosciuto"
+    },
+    {
+      "en": "single",
+      "it": "scapolo, celibe"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "possession",
+      "it": "possesso"
+    },
+    {
+      "en": "good",
+      "it": "buono"
+    },
+    {
+      "en": "fortune",
+      "it": "patrimonio"
+    },
+    {
+      "en": "must",
+      "it": "deve"
+    },
+    {
+      "en": "want",
+      "it": "bisogno, volere"
+    },
+    {
+      "en": "wife",
+      "it": "moglie"
+    },
+    {
+      "en": "however",
+      "it": "per quanto"
+    },
+    {
+      "en": "little",
+      "it": "poco"
+    },
+    {
+      "en": "known",
+      "it": "noto, conosciuto"
+    },
+    {
+      "en": "feelings",
+      "it": "sentimenti"
+    },
+    {
+      "en": "views",
+      "it": "opinioni"
+    },
+    {
+      "en": "such",
+      "it": "tale, simile"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "entering",
+      "it": "entrare"
+    },
+    {
+      "en": "neighbourhood",
+      "it": "vicinato (grafia britannica di neighborhood)"
+    },
+    {
+      "en": "well",
+      "it": "bene"
+    },
+    {
+      "en": "fixed",
+      "it": "fissato, radicato"
+    },
+    {
+      "en": "minds",
+      "it": "menti"
+    },
+    {
+      "en": "surrounding",
+      "it": "circostante"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "rightful",
+      "it": "legittimo"
+    },
+    {
+      "en": "property",
+      "it": "proprietà"
+    },
+    {
+      "en": "daughters",
+      "it": "figlie"
+    },
+    {
+      "en": "dear",
+      "it": "caro"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Bennet",
+      "it": "Bennet (cognome)"
+    },
+    {
+      "en": "said",
+      "it": "disse"
+    },
+    {
+      "en": "lady",
+      "it": "signora, moglie"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "heard",
+      "it": "sentito"
+    },
+    {
+      "en": "Netherfield",
+      "it": "Netherfield (nome della tenuta)"
+    },
+    {
+      "en": "Park",
+      "it": "parco, tenuta"
+    },
+    {
+      "en": "let",
+      "it": "affittato"
+    },
+    {
+      "en": "last",
+      "it": "ultimo (at last: finalmente)"
+    },
+    {
+      "en": "replied",
+      "it": "rispose"
+    },
+    {
+      "en": "returned",
+      "it": "ribatté"
+    },
+    {
+      "en": "Mrs",
+      "it": "signora"
+    },
+    {
+      "en": "Long",
+      "it": "Long (cognome)"
+    },
+    {
+      "en": "told",
+      "it": "raccontò"
+    },
+    {
+      "en": "answer",
+      "it": "risposta"
+    },
+    {
+      "en": "know",
+      "it": "sapere"
+    },
+    {
+      "en": "taken",
+      "it": "preso"
+    },
+    {
+      "en": "cried",
+      "it": "esclamò"
+    },
+    {
+      "en": "impatiently",
+      "it": "con impazienza"
+    },
+    {
+      "en": "tell",
+      "it": "dire"
+    },
+    {
+      "en": "objection",
+      "it": "obiezione"
+    },
+    {
+      "en": "hearing",
+      "it": "ascoltare"
+    },
+    {
+      "en": "invitation",
+      "it": "invito"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "why",
+      "it": "ebbene"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "north",
+      "it": "nord"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "came",
+      "it": "venne"
+    },
+    {
+      "en": "Monday",
+      "it": "lunedì"
+    },
+    {
+      "en": "chaise",
+      "it": "calesse, carrozza"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "place",
+      "it": "posto, casa"
+    },
+    {
+      "en": "delighted",
+      "it": "entusiasta"
+    },
+    {
+      "en": "agreed",
+      "it": "si accordò"
+    },
+    {
+      "en": "Morris",
+      "it": "Morris (cognome)"
+    },
+    {
+      "en": "immediately",
+      "it": "subito"
+    },
+    {
+      "en": "take",
+      "it": "prendere"
+    },
+    {
+      "en": "Michaelmas",
+      "it": "San Michele (festa del 29 settembre)"
+    },
+    {
+      "en": "servants",
+      "it": "domestici"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "next",
+      "it": "prossimo"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Bingley",
+      "it": "Bingley (cognome)"
+    },
+    {
+      "en": "married",
+      "it": "sposato"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "sure",
+      "it": "sicuro"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "fine",
+      "it": "bello"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "girls",
+      "it": "ragazze"
+    },
+    {
+      "en": "affect",
+      "it": "riguardare, toccare"
+    },
+    {
+      "en": "tiresome",
+      "it": "irritante, noioso"
+    },
+    {
+      "en": "thinking",
+      "it": "pensando"
+    },
+    {
+      "en": "marrying",
+      "it": "sposare"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "am",
+      "it": "sono"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "here",
+      "it": "qui"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    }
+  ]
+}

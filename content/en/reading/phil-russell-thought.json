@@ -1,0 +1,842 @@
+{
+  "id": "en.reading.phil-russell-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Value of Doubt",
+  "titleIt": "Il valore del dubbio",
+  "voice": "en-GB-Neural2-D",
+  "sentences": [
+    {
+      "en": "Russell believed that philosophy should be as clear and rigorous as science.",
+      "it": "Russell pensava che la filosofia dovesse essere chiara e rigorosa come la scienza."
+    },
+    {
+      "en": "Together with a few colleagues, he founded what is now called analytic philosophy, which tries to solve problems by analysing language and logic with great precision.",
+      "it": "Insieme a pochi colleghi fondò quella che oggi si chiama filosofia analitica, che cerca di risolvere i problemi analizzando il linguaggio e la logica con grande precisione."
+    },
+    {
+      "en": "A famous example is his analysis of the sentence \"The present King of France is bald.\"",
+      "it": "Un esempio famoso è la sua analisi della frase «L'attuale re di Francia è calvo»."
+    },
+    {
+      "en": "Is it true or false, if France has no king at all?",
+      "it": "È vera o falsa, se la Francia non ha nessun re?"
+    },
+    {
+      "en": "Russell showed that the sentence secretly contains a claim that such a king exists, so it is simply false.",
+      "it": "Russell mostrò che la frase contiene di nascosto l'affermazione che un tale re esista, quindi è semplicemente falsa."
+    },
+    {
+      "en": "He also valued uncertainty.",
+      "it": "Dava valore anche all'incertezza.",
+      "p": true
+    },
+    {
+      "en": "In The Problems of Philosophy, he explained that philosophy rarely gives definite answers, but that it should be studied \"for the sake of the questions themselves,\" because they make our minds larger and free us from narrow prejudices.",
+      "it": "Nei Problemi della filosofia spiegò che la filosofia raramente dà risposte definitive, ma che va studiata «per amore delle domande stesse», perché allargano la mente e ci liberano dai pregiudizi ristretti."
+    },
+    {
+      "en": "In the same spirit, he criticized religious faith and any belief that is held without evidence, and he warned that the most dangerous people are those who are absolutely sure they are right.",
+      "it": "Con lo stesso spirito criticò la fede religiosa e ogni convinzione sostenuta senza prove, e avvertì che le persone più pericolose sono quelle assolutamente sicure di avere ragione."
+    },
+    {
+      "en": "His ethics were simple and humane.",
+      "it": "La sua etica era semplice e umana.",
+      "p": true
+    },
+    {
+      "en": "\"The good life is one inspired by love and guided by knowledge,\" he wrote in 1925.",
+      "it": "«La vita buona è quella ispirata dall'amore e guidata dalla conoscenza», scrisse nel 1925."
+    },
+    {
+      "en": "He thought that modern technology should allow people to work fewer hours and enjoy more leisure, and he even proposed a working day of four hours.",
+      "it": "Pensava che la tecnologia moderna dovesse permettere di lavorare meno ore e godere di più tempo libero, e propose perfino una giornata lavorativa di quattro ore."
+    },
+    {
+      "en": "Above all, he believed that reason and compassion together could save humanity from war, which explains why, even in old age, he never stopped protesting.",
+      "it": "Soprattutto credeva che la ragione e la compassione insieme potessero salvare l'umanità dalla guerra, e questo spiega perché, anche da vecchio, non smise mai di protestare."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Russell believed that",
+      "it": "Russell pensava che"
+    },
+    {
+      "en": "as clear and rigorous as science",
+      "it": "chiara e rigorosa come la scienza"
+    },
+    {
+      "en": "together with a few colleagues",
+      "it": "insieme a pochi colleghi"
+    },
+    {
+      "en": "what is now called",
+      "it": "quella che oggi si chiama"
+    },
+    {
+      "en": "analytic philosophy",
+      "it": "filosofia analitica"
+    },
+    {
+      "en": "tries to solve problems",
+      "it": "cerca di risolvere i problemi"
+    },
+    {
+      "en": "by analysing language and logic",
+      "it": "analizzando il linguaggio e la logica"
+    },
+    {
+      "en": "with great precision",
+      "it": "con grande precisione"
+    },
+    {
+      "en": "a famous example",
+      "it": "un esempio famoso"
+    },
+    {
+      "en": "his analysis of the sentence",
+      "it": "la sua analisi della frase"
+    },
+    {
+      "en": "the present King of France is bald",
+      "it": "l'attuale re di Francia è calvo"
+    },
+    {
+      "en": "is it true or false",
+      "it": "è vera o falsa"
+    },
+    {
+      "en": "has no king at all",
+      "it": "non ha nessun re"
+    },
+    {
+      "en": "secretly contains a claim",
+      "it": "contiene di nascosto l'affermazione"
+    },
+    {
+      "en": "such a king exists",
+      "it": "un tale re esiste"
+    },
+    {
+      "en": "it is simply false",
+      "it": "è semplicemente falsa"
+    },
+    {
+      "en": "he also valued uncertainty",
+      "it": "dava valore anche all'incertezza"
+    },
+    {
+      "en": "The Problems of Philosophy",
+      "it": "I problemi della filosofia"
+    },
+    {
+      "en": "rarely gives definite answers",
+      "it": "raramente dà risposte definitive"
+    },
+    {
+      "en": "it should be studied",
+      "it": "va studiata"
+    },
+    {
+      "en": "for the sake of the questions themselves",
+      "it": "per amore delle domande stesse"
+    },
+    {
+      "en": "make our minds larger",
+      "it": "allargano la mente"
+    },
+    {
+      "en": "free us from narrow prejudices",
+      "it": "ci liberano dai pregiudizi ristretti"
+    },
+    {
+      "en": "in the same spirit",
+      "it": "con lo stesso spirito"
+    },
+    {
+      "en": "criticized religious faith",
+      "it": "criticò la fede religiosa"
+    },
+    {
+      "en": "any belief that is held without evidence",
+      "it": "ogni convinzione sostenuta senza prove"
+    },
+    {
+      "en": "he warned that",
+      "it": "avvertì che"
+    },
+    {
+      "en": "the most dangerous people",
+      "it": "le persone più pericolose"
+    },
+    {
+      "en": "absolutely sure they are right",
+      "it": "assolutamente sicure di avere ragione"
+    },
+    {
+      "en": "his ethics were simple and humane",
+      "it": "la sua etica era semplice e umana"
+    },
+    {
+      "en": "the good life",
+      "it": "la vita buona"
+    },
+    {
+      "en": "inspired by love",
+      "it": "ispirata dall'amore"
+    },
+    {
+      "en": "guided by knowledge",
+      "it": "guidata dalla conoscenza"
+    },
+    {
+      "en": "in 1925",
+      "it": "nel 1925"
+    },
+    {
+      "en": "modern technology",
+      "it": "la tecnologia moderna"
+    },
+    {
+      "en": "should allow people to work fewer hours",
+      "it": "dovesse permettere di lavorare meno ore"
+    },
+    {
+      "en": "enjoy more leisure",
+      "it": "godere di più tempo libero"
+    },
+    {
+      "en": "he even proposed",
+      "it": "propose perfino"
+    },
+    {
+      "en": "a working day of four hours",
+      "it": "una giornata lavorativa di quattro ore"
+    },
+    {
+      "en": "above all",
+      "it": "soprattutto"
+    },
+    {
+      "en": "reason and compassion together",
+      "it": "la ragione e la compassione insieme"
+    },
+    {
+      "en": "could save humanity from war",
+      "it": "potessero salvare l'umanità dalla guerra"
+    },
+    {
+      "en": "which explains why",
+      "it": "e questo spiega perché"
+    },
+    {
+      "en": "even in old age",
+      "it": "anche da vecchio"
+    },
+    {
+      "en": "he never stopped protesting",
+      "it": "non smise mai di protestare"
+    },
+    {
+      "en": "Russell",
+      "it": "Russell (cognome)"
+    },
+    {
+      "en": "believed",
+      "it": "pensava"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro"
+    },
+    {
+      "en": "rigorous",
+      "it": "rigoroso"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "colleagues",
+      "it": "colleghi"
+    },
+    {
+      "en": "founded",
+      "it": "fondò"
+    },
+    {
+      "en": "now",
+      "it": "oggi, ora"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "analytic",
+      "it": "analitico"
+    },
+    {
+      "en": "tries",
+      "it": "cerca"
+    },
+    {
+      "en": "solve",
+      "it": "risolvere"
+    },
+    {
+      "en": "problems",
+      "it": "problemi"
+    },
+    {
+      "en": "analysing",
+      "it": "analizzando (grafia britannica di analyzing)"
+    },
+    {
+      "en": "language",
+      "it": "linguaggio"
+    },
+    {
+      "en": "logic",
+      "it": "logica"
+    },
+    {
+      "en": "great",
+      "it": "grande"
+    },
+    {
+      "en": "precision",
+      "it": "precisione"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "example",
+      "it": "esempio"
+    },
+    {
+      "en": "analysis",
+      "it": "analisi"
+    },
+    {
+      "en": "sentence",
+      "it": "frase"
+    },
+    {
+      "en": "present",
+      "it": "attuale"
+    },
+    {
+      "en": "King",
+      "it": "re"
+    },
+    {
+      "en": "France",
+      "it": "Francia"
+    },
+    {
+      "en": "bald",
+      "it": "calvo"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "false",
+      "it": "falso"
+    },
+    {
+      "en": "showed",
+      "it": "mostrò"
+    },
+    {
+      "en": "secretly",
+      "it": "di nascosto"
+    },
+    {
+      "en": "contains",
+      "it": "contiene"
+    },
+    {
+      "en": "claim",
+      "it": "affermazione"
+    },
+    {
+      "en": "such",
+      "it": "tale"
+    },
+    {
+      "en": "exists",
+      "it": "esiste"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "valued",
+      "it": "dava valore a"
+    },
+    {
+      "en": "uncertainty",
+      "it": "incertezza"
+    },
+    {
+      "en": "explained",
+      "it": "spiegò"
+    },
+    {
+      "en": "rarely",
+      "it": "raramente"
+    },
+    {
+      "en": "gives",
+      "it": "dà"
+    },
+    {
+      "en": "definite",
+      "it": "definitivo"
+    },
+    {
+      "en": "answers",
+      "it": "risposte"
+    },
+    {
+      "en": "studied",
+      "it": "studiato"
+    },
+    {
+      "en": "sake",
+      "it": "amore (for the sake of: per amore di)"
+    },
+    {
+      "en": "questions",
+      "it": "domande"
+    },
+    {
+      "en": "themselves",
+      "it": "stesse"
+    },
+    {
+      "en": "make",
+      "it": "rendono"
+    },
+    {
+      "en": "minds",
+      "it": "menti"
+    },
+    {
+      "en": "larger",
+      "it": "più grande"
+    },
+    {
+      "en": "free",
+      "it": "liberano"
+    },
+    {
+      "en": "narrow",
+      "it": "ristretto"
+    },
+    {
+      "en": "prejudices",
+      "it": "pregiudizi"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "spirit",
+      "it": "spirito"
+    },
+    {
+      "en": "criticized",
+      "it": "criticò"
+    },
+    {
+      "en": "religious",
+      "it": "religioso"
+    },
+    {
+      "en": "faith",
+      "it": "fede"
+    },
+    {
+      "en": "belief",
+      "it": "convinzione"
+    },
+    {
+      "en": "held",
+      "it": "sostenuto"
+    },
+    {
+      "en": "evidence",
+      "it": "prove"
+    },
+    {
+      "en": "warned",
+      "it": "avvertì"
+    },
+    {
+      "en": "dangerous",
+      "it": "pericoloso"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "absolutely",
+      "it": "assolutamente"
+    },
+    {
+      "en": "sure",
+      "it": "sicuro"
+    },
+    {
+      "en": "right",
+      "it": "nel giusto (be right: avere ragione)"
+    },
+    {
+      "en": "ethics",
+      "it": "etica"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "humane",
+      "it": "umano"
+    },
+    {
+      "en": "good",
+      "it": "buono"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "inspired",
+      "it": "ispirato"
+    },
+    {
+      "en": "love",
+      "it": "amore"
+    },
+    {
+      "en": "guided",
+      "it": "guidato"
+    },
+    {
+      "en": "knowledge",
+      "it": "conoscenza"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "1925",
+      "it": "1925"
+    },
+    {
+      "en": "thought",
+      "it": "pensava"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "technology",
+      "it": "tecnologia"
+    },
+    {
+      "en": "allow",
+      "it": "permettere"
+    },
+    {
+      "en": "work",
+      "it": "lavorare"
+    },
+    {
+      "en": "fewer",
+      "it": "meno"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "enjoy",
+      "it": "godere"
+    },
+    {
+      "en": "leisure",
+      "it": "tempo libero"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "proposed",
+      "it": "propose"
+    },
+    {
+      "en": "working",
+      "it": "lavorativo"
+    },
+    {
+      "en": "day",
+      "it": "giornata"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "reason",
+      "it": "ragione"
+    },
+    {
+      "en": "compassion",
+      "it": "compassione"
+    },
+    {
+      "en": "save",
+      "it": "salvare"
+    },
+    {
+      "en": "humanity",
+      "it": "umanità"
+    },
+    {
+      "en": "war",
+      "it": "guerra"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "stopped",
+      "it": "smise"
+    },
+    {
+      "en": "protesting",
+      "it": "protestare"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    }
+  ]
+}

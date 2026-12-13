@@ -1,0 +1,662 @@
+{
+  "id": "en.reading.phil-mill-silencing-an-opinion",
+  "level": "C1",
+  "topic": "authors",
+  "title": "If All Mankind Minus One",
+  "titleIt": "Se tutta l'umanità meno uno",
+  "voice": "en-GB-Neural2-O",
+  "source": {
+    "work": "On Liberty",
+    "year": 1859,
+    "where": "Capitolo II, Della libertà di pensiero e di discussione",
+    "url": "https://www.gutenberg.org/ebooks/34901"
+  },
+  "sentences": [
+    {
+      "en": "If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.",
+      "it": "Se tutta l'umanità meno uno fosse di una stessa opinione, e una sola persona fosse di opinione contraria, l'umanità non avrebbe più diritto di ridurre al silenzio quella persona di quanto ne avrebbe lei, se ne avesse il potere, di ridurre al silenzio l'umanità."
+    },
+    {
+      "en": "Were an opinion a personal possession of no value except to the owner; if to be obstructed in the enjoyment of it were simply a private injury, it would make some difference whether the injury was inflicted only on a few persons or on many.",
+      "it": "Se un'opinione fosse un possesso personale senza valore se non per il proprietario, se esserne ostacolati nel godimento fosse semplicemente un danno privato, farebbe qualche differenza che il danno fosse inflitto a poche persone o a molte."
+    },
+    {
+      "en": "But the peculiar evil of silencing the expression of an opinion is, that it is robbing the human race; posterity as well as the existing generation; those who dissent from the opinion, still more than those who hold it.",
+      "it": "Ma il male particolare di impedire l'espressione di un'opinione è che si deruba il genere umano: i posteri come la generazione presente, quelli che dissentono da quell'opinione ancor più di quelli che la sostengono."
+    },
+    {
+      "en": "If the opinion is right, they are deprived of the opportunity of exchanging error for truth: if wrong, they lose, what is almost as great a benefit, the clearer perception and livelier impression of truth, produced by its collision with error.",
+      "it": "Se l'opinione è giusta, sono privati dell'occasione di scambiare l'errore con la verità; se è sbagliata, perdono ciò che è un beneficio quasi altrettanto grande: la percezione più chiara e l'impressione più viva della verità, prodotte dal suo scontro con l'errore."
+    },
+    {
+      "en": "It is necessary to consider separately these two hypotheses, each of which has a distinct branch of the argument corresponding to it.",
+      "it": "È necessario considerare separatamente queste due ipotesi, ciascuna delle quali ha un ramo distinto dell'argomentazione che le corrisponde."
+    },
+    {
+      "en": "We can never be sure that the opinion we are endeavouring to stifle is a false opinion; and if we were sure, stifling it would be an evil still.",
+      "it": "Non possiamo mai essere sicuri che l'opinione che cerchiamo di soffocare sia un'opinione falsa; e se ne fossimo sicuri, soffocarla sarebbe comunque un male."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "if all mankind minus one",
+      "it": "se tutta l'umanità meno uno"
+    },
+    {
+      "en": "were of one opinion",
+      "it": "fosse di una stessa opinione"
+    },
+    {
+      "en": "only one person",
+      "it": "una sola persona"
+    },
+    {
+      "en": "of the contrary opinion",
+      "it": "di opinione contraria"
+    },
+    {
+      "en": "would be no more justified in",
+      "it": "non avrebbe più diritto di"
+    },
+    {
+      "en": "silencing that one person",
+      "it": "ridurre al silenzio quella persona"
+    },
+    {
+      "en": "if he had the power",
+      "it": "se ne avesse il potere"
+    },
+    {
+      "en": "silencing mankind",
+      "it": "ridurre al silenzio l'umanità"
+    },
+    {
+      "en": "were an opinion a personal possession",
+      "it": "se un'opinione fosse un possesso personale"
+    },
+    {
+      "en": "of no value except to the owner",
+      "it": "senza valore se non per il proprietario"
+    },
+    {
+      "en": "to be obstructed in the enjoyment of it",
+      "it": "esserne ostacolati nel godimento"
+    },
+    {
+      "en": "simply a private injury",
+      "it": "semplicemente un danno privato"
+    },
+    {
+      "en": "it would make some difference",
+      "it": "farebbe qualche differenza"
+    },
+    {
+      "en": "the injury was inflicted",
+      "it": "il danno fosse inflitto"
+    },
+    {
+      "en": "on a few persons or on many",
+      "it": "a poche persone o a molte"
+    },
+    {
+      "en": "the peculiar evil",
+      "it": "il male particolare"
+    },
+    {
+      "en": "silencing the expression of an opinion",
+      "it": "impedire l'espressione di un'opinione"
+    },
+    {
+      "en": "it is robbing the human race",
+      "it": "si deruba il genere umano"
+    },
+    {
+      "en": "posterity as well as the existing generation",
+      "it": "i posteri come la generazione presente"
+    },
+    {
+      "en": "those who dissent from the opinion",
+      "it": "quelli che dissentono da quell'opinione"
+    },
+    {
+      "en": "still more than",
+      "it": "ancor più di"
+    },
+    {
+      "en": "those who hold it",
+      "it": "quelli che la sostengono"
+    },
+    {
+      "en": "if the opinion is right",
+      "it": "se l'opinione è giusta"
+    },
+    {
+      "en": "they are deprived of the opportunity",
+      "it": "sono privati dell'occasione"
+    },
+    {
+      "en": "exchanging error for truth",
+      "it": "scambiare l'errore con la verità"
+    },
+    {
+      "en": "if wrong",
+      "it": "se è sbagliata"
+    },
+    {
+      "en": "they lose",
+      "it": "perdono"
+    },
+    {
+      "en": "almost as great a benefit",
+      "it": "un beneficio quasi altrettanto grande"
+    },
+    {
+      "en": "the clearer perception",
+      "it": "la percezione più chiara"
+    },
+    {
+      "en": "livelier impression of truth",
+      "it": "l'impressione più viva della verità"
+    },
+    {
+      "en": "produced by its collision with error",
+      "it": "prodotte dal suo scontro con l'errore"
+    },
+    {
+      "en": "it is necessary to consider separately",
+      "it": "è necessario considerare separatamente"
+    },
+    {
+      "en": "these two hypotheses",
+      "it": "queste due ipotesi"
+    },
+    {
+      "en": "each of which",
+      "it": "ciascuna delle quali"
+    },
+    {
+      "en": "a distinct branch of the argument",
+      "it": "un ramo distinto dell'argomentazione"
+    },
+    {
+      "en": "corresponding to it",
+      "it": "che le corrisponde"
+    },
+    {
+      "en": "we can never be sure",
+      "it": "non possiamo mai essere sicuri"
+    },
+    {
+      "en": "we are endeavouring to stifle",
+      "it": "cerchiamo di soffocare"
+    },
+    {
+      "en": "a false opinion",
+      "it": "un'opinione falsa"
+    },
+    {
+      "en": "if we were sure",
+      "it": "se ne fossimo sicuri"
+    },
+    {
+      "en": "stifling it would be an evil still",
+      "it": "soffocarla sarebbe comunque un male"
+    },
+    {
+      "en": "mankind",
+      "it": "umanità"
+    },
+    {
+      "en": "minus",
+      "it": "meno"
+    },
+    {
+      "en": "one",
+      "it": "uno"
+    },
+    {
+      "en": "opinion",
+      "it": "opinione"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "contrary",
+      "it": "contrario"
+    },
+    {
+      "en": "justified",
+      "it": "giustificato"
+    },
+    {
+      "en": "silencing",
+      "it": "ridurre al silenzio"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "personal",
+      "it": "personale"
+    },
+    {
+      "en": "possession",
+      "it": "possesso"
+    },
+    {
+      "en": "value",
+      "it": "valore"
+    },
+    {
+      "en": "except",
+      "it": "se non, tranne"
+    },
+    {
+      "en": "owner",
+      "it": "proprietario"
+    },
+    {
+      "en": "obstructed",
+      "it": "ostacolato"
+    },
+    {
+      "en": "enjoyment",
+      "it": "godimento"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "private",
+      "it": "privato"
+    },
+    {
+      "en": "injury",
+      "it": "danno, offesa"
+    },
+    {
+      "en": "make",
+      "it": "fare"
+    },
+    {
+      "en": "difference",
+      "it": "differenza"
+    },
+    {
+      "en": "whether",
+      "it": "se"
+    },
+    {
+      "en": "inflicted",
+      "it": "inflitto"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "persons",
+      "it": "persone"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "peculiar",
+      "it": "particolare"
+    },
+    {
+      "en": "evil",
+      "it": "male"
+    },
+    {
+      "en": "expression",
+      "it": "espressione"
+    },
+    {
+      "en": "robbing",
+      "it": "derubando"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "race",
+      "it": "genere, razza"
+    },
+    {
+      "en": "posterity",
+      "it": "posteri"
+    },
+    {
+      "en": "well",
+      "it": "bene (as well as: come anche)"
+    },
+    {
+      "en": "existing",
+      "it": "presente, esistente"
+    },
+    {
+      "en": "generation",
+      "it": "generazione"
+    },
+    {
+      "en": "dissent",
+      "it": "dissentono"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "hold",
+      "it": "sostengono"
+    },
+    {
+      "en": "right",
+      "it": "giusto"
+    },
+    {
+      "en": "deprived",
+      "it": "privato"
+    },
+    {
+      "en": "opportunity",
+      "it": "occasione"
+    },
+    {
+      "en": "exchanging",
+      "it": "scambiare"
+    },
+    {
+      "en": "error",
+      "it": "errore"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "wrong",
+      "it": "sbagliato"
+    },
+    {
+      "en": "lose",
+      "it": "perdono"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "great",
+      "it": "grande"
+    },
+    {
+      "en": "benefit",
+      "it": "beneficio"
+    },
+    {
+      "en": "clearer",
+      "it": "più chiaro"
+    },
+    {
+      "en": "perception",
+      "it": "percezione"
+    },
+    {
+      "en": "livelier",
+      "it": "più vivo"
+    },
+    {
+      "en": "impression",
+      "it": "impressione"
+    },
+    {
+      "en": "produced",
+      "it": "prodotto"
+    },
+    {
+      "en": "collision",
+      "it": "scontro"
+    },
+    {
+      "en": "necessary",
+      "it": "necessario"
+    },
+    {
+      "en": "consider",
+      "it": "considerare"
+    },
+    {
+      "en": "separately",
+      "it": "separatamente"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "hypotheses",
+      "it": "ipotesi"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno"
+    },
+    {
+      "en": "distinct",
+      "it": "distinto"
+    },
+    {
+      "en": "branch",
+      "it": "ramo"
+    },
+    {
+      "en": "argument",
+      "it": "argomentazione"
+    },
+    {
+      "en": "corresponding",
+      "it": "corrispondente"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "sure",
+      "it": "sicuro"
+    },
+    {
+      "en": "endeavouring",
+      "it": "cercando (grafia britannica di endeavoring)"
+    },
+    {
+      "en": "stifle",
+      "it": "soffocare"
+    },
+    {
+      "en": "false",
+      "it": "falso"
+    },
+    {
+      "en": "stifling",
+      "it": "soffocare"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    }
+  ]
+}

@@ -1,0 +1,966 @@
+{
+  "id": "en.reading.lit-woolf-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of Virginia Woolf",
+  "titleIt": "La vita di Virginia Woolf",
+  "voice": "en-GB-Neural2-C",
+  "sentences": [
+    {
+      "en": "Virginia Woolf was born Adeline Virginia Stephen in London on January 25, 1882.",
+      "it": "Virginia Woolf nacque a Londra il 25 gennaio 1882 con il nome di Adeline Virginia Stephen."
+    },
+    {
+      "en": "Her father, Leslie Stephen, was a well-known writer and critic, and their house was always full of books and famous visitors.",
+      "it": "Il padre, Leslie Stephen, era uno scrittore e critico noto, e la loro casa era sempre piena di libri e di ospiti famosi."
+    },
+    {
+      "en": "Her brothers went to Cambridge, but Virginia, like most girls of her time, was educated at home, mainly in her father's library.",
+      "it": "I fratelli andarono a Cambridge, ma Virginia, come gran parte delle ragazze del suo tempo, studiò a casa, soprattutto nella biblioteca del padre."
+    },
+    {
+      "en": "When she was thirteen, her mother died, and the shock led to the first of the periods of severe depression that would return throughout her life.",
+      "it": "Quando aveva tredici anni morì la madre, e il trauma provocò il primo dei periodi di grave depressione che sarebbero tornati per tutta la vita."
+    },
+    {
+      "en": "After her father's death in 1904, Virginia moved with her sister and brothers to Bloomsbury, a then unfashionable area of London.",
+      "it": "Dopo la morte del padre nel 1904, Virginia si trasferì con la sorella e i fratelli a Bloomsbury, una zona di Londra allora poco alla moda.",
+      "p": true
+    },
+    {
+      "en": "Their home became the meeting place of a group of young artists, writers, and thinkers, later known as the Bloomsbury Group, who rejected the strict rules of Victorian society.",
+      "it": "La loro casa diventò il punto d'incontro di un gruppo di giovani artisti, scrittori e pensatori, poi noto come Bloomsbury Group, che rifiutava le rigide regole della società vittoriana."
+    },
+    {
+      "en": "In 1912, she married Leonard Woolf, a writer and political thinker.",
+      "it": "Nel 1912 sposò Leonard Woolf, scrittore e pensatore politico."
+    },
+    {
+      "en": "Five years later, the couple bought a small printing press and set it up in their dining room; this was the beginning of the Hogarth Press, which published her novels and many important modern writers.",
+      "it": "Cinque anni dopo la coppia comprò un piccolo torchio da stampa e lo sistemò nella sala da pranzo: fu l'inizio della Hogarth Press, che pubblicò i suoi romanzi e molti importanti scrittori moderni."
+    },
+    {
+      "en": "In the 1920s, Woolf wrote the books that made her famous, including Mrs. Dalloway and To the Lighthouse.",
+      "it": "Negli anni Venti Woolf scrisse i libri che la resero famosa, tra cui La signora Dalloway e Gita al faro.",
+      "p": true
+    },
+    {
+      "en": "She was also a brilliant essayist and critic, and she kept a diary that is now considered a masterpiece in its own right.",
+      "it": "Fu anche una brillante saggista e critica, e tenne un diario che oggi è considerato un capolavoro a sé."
+    },
+    {
+      "en": "During the Second World War, her London home was destroyed by bombs, and she feared that her illness was returning.",
+      "it": "Durante la Seconda guerra mondiale la sua casa di Londra fu distrutta dalle bombe, e lei temeva che la malattia stesse tornando."
+    },
+    {
+      "en": "On March 28, 1941, at the age of fifty-nine, she took her own life by walking into a river near her house in the countryside.",
+      "it": "Il 28 marzo 1941, a cinquantanove anni, si tolse la vita entrando in un fiume vicino alla sua casa di campagna."
+    },
+    {
+      "en": "In her last letter to her husband, she wrote that she did not think two people could have been happier than they had been.",
+      "it": "Nell'ultima lettera al marito scrisse che non credeva che due persone potessero essere state più felici di quanto lo erano stati loro."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Virginia Woolf",
+      "it": "Virginia Woolf"
+    },
+    {
+      "en": "was born",
+      "it": "nacque"
+    },
+    {
+      "en": "Adeline Virginia Stephen",
+      "it": "Adeline Virginia Stephen (nome da ragazza)"
+    },
+    {
+      "en": "on January 25, 1882",
+      "it": "il 25 gennaio 1882"
+    },
+    {
+      "en": "Leslie Stephen",
+      "it": "Leslie Stephen (scrittore e critico, padre di Virginia)"
+    },
+    {
+      "en": "a well-known writer and critic",
+      "it": "uno scrittore e critico noto"
+    },
+    {
+      "en": "always full of books",
+      "it": "sempre piena di libri"
+    },
+    {
+      "en": "famous visitors",
+      "it": "ospiti famosi"
+    },
+    {
+      "en": "her brothers went to Cambridge",
+      "it": "i fratelli andarono a Cambridge"
+    },
+    {
+      "en": "like most girls of her time",
+      "it": "come gran parte delle ragazze del suo tempo"
+    },
+    {
+      "en": "was educated at home",
+      "it": "studiò a casa"
+    },
+    {
+      "en": "in her father's library",
+      "it": "nella biblioteca del padre"
+    },
+    {
+      "en": "when she was thirteen",
+      "it": "quando aveva tredici anni"
+    },
+    {
+      "en": "the shock led to",
+      "it": "il trauma provocò"
+    },
+    {
+      "en": "the first of the periods of severe depression",
+      "it": "il primo dei periodi di grave depressione"
+    },
+    {
+      "en": "that would return throughout her life",
+      "it": "che sarebbero tornati per tutta la vita"
+    },
+    {
+      "en": "after her father's death",
+      "it": "dopo la morte del padre"
+    },
+    {
+      "en": "in 1904",
+      "it": "nel 1904"
+    },
+    {
+      "en": "moved with her sister and brothers",
+      "it": "si trasferì con la sorella e i fratelli"
+    },
+    {
+      "en": "a then unfashionable area",
+      "it": "una zona allora poco alla moda"
+    },
+    {
+      "en": "became the meeting place of",
+      "it": "diventò il punto d'incontro di"
+    },
+    {
+      "en": "young artists, writers, and thinkers",
+      "it": "giovani artisti, scrittori e pensatori"
+    },
+    {
+      "en": "later known as",
+      "it": "poi noto come"
+    },
+    {
+      "en": "the Bloomsbury Group",
+      "it": "il Bloomsbury Group (gruppo di Bloomsbury)"
+    },
+    {
+      "en": "rejected the strict rules",
+      "it": "rifiutava le rigide regole"
+    },
+    {
+      "en": "Victorian society",
+      "it": "la società vittoriana"
+    },
+    {
+      "en": "in 1912",
+      "it": "nel 1912"
+    },
+    {
+      "en": "she married",
+      "it": "sposò"
+    },
+    {
+      "en": "Leonard Woolf",
+      "it": "Leonard Woolf (marito di Virginia)"
+    },
+    {
+      "en": "a writer and political thinker",
+      "it": "scrittore e pensatore politico"
+    },
+    {
+      "en": "five years later",
+      "it": "cinque anni dopo"
+    },
+    {
+      "en": "the couple bought",
+      "it": "la coppia comprò"
+    },
+    {
+      "en": "a small printing press",
+      "it": "un piccolo torchio da stampa"
+    },
+    {
+      "en": "set it up in their dining room",
+      "it": "lo sistemò nella sala da pranzo"
+    },
+    {
+      "en": "this was the beginning of",
+      "it": "fu l'inizio di"
+    },
+    {
+      "en": "the Hogarth Press",
+      "it": "la Hogarth Press (casa editrice dei Woolf)"
+    },
+    {
+      "en": "important modern writers",
+      "it": "importanti scrittori moderni"
+    },
+    {
+      "en": "in the 1920s",
+      "it": "negli anni Venti"
+    },
+    {
+      "en": "the books that made her famous",
+      "it": "i libri che la resero famosa"
+    },
+    {
+      "en": "Mrs. Dalloway",
+      "it": "La signora Dalloway"
+    },
+    {
+      "en": "To the Lighthouse",
+      "it": "Gita al faro"
+    },
+    {
+      "en": "a brilliant essayist and critic",
+      "it": "una brillante saggista e critica"
+    },
+    {
+      "en": "kept a diary",
+      "it": "tenne un diario"
+    },
+    {
+      "en": "is now considered a masterpiece",
+      "it": "oggi è considerato un capolavoro"
+    },
+    {
+      "en": "in its own right",
+      "it": "a sé, di per sé"
+    },
+    {
+      "en": "during the Second World War",
+      "it": "durante la Seconda guerra mondiale"
+    },
+    {
+      "en": "was destroyed by bombs",
+      "it": "fu distrutta dalle bombe"
+    },
+    {
+      "en": "she feared that",
+      "it": "temeva che"
+    },
+    {
+      "en": "her illness was returning",
+      "it": "la malattia stesse tornando"
+    },
+    {
+      "en": "on March 28, 1941",
+      "it": "il 28 marzo 1941"
+    },
+    {
+      "en": "at the age of fifty-nine",
+      "it": "a cinquantanove anni"
+    },
+    {
+      "en": "she took her own life",
+      "it": "si tolse la vita"
+    },
+    {
+      "en": "by walking into a river",
+      "it": "entrando in un fiume"
+    },
+    {
+      "en": "in the countryside",
+      "it": "in campagna"
+    },
+    {
+      "en": "in her last letter to her husband",
+      "it": "nell'ultima lettera al marito"
+    },
+    {
+      "en": "two people could have been happier",
+      "it": "due persone potessero essere state più felici"
+    },
+    {
+      "en": "than they had been",
+      "it": "di quanto lo erano stati"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "Virginia",
+      "it": "Virginia (nome)"
+    },
+    {
+      "en": "Woolf",
+      "it": "Woolf (cognome)"
+    },
+    {
+      "en": "born",
+      "it": "nata"
+    },
+    {
+      "en": "Adeline",
+      "it": "Adeline (nome)"
+    },
+    {
+      "en": "Stephen",
+      "it": "Stephen (cognome)"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "January",
+      "it": "gennaio"
+    },
+    {
+      "en": "25",
+      "it": "25"
+    },
+    {
+      "en": "1882",
+      "it": "1882"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "Leslie",
+      "it": "Leslie (nome)"
+    },
+    {
+      "en": "well-known",
+      "it": "noto"
+    },
+    {
+      "en": "writer",
+      "it": "scrittore"
+    },
+    {
+      "en": "critic",
+      "it": "critico"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "visitors",
+      "it": "ospiti"
+    },
+    {
+      "en": "brothers",
+      "it": "fratelli"
+    },
+    {
+      "en": "Cambridge",
+      "it": "Cambridge (università inglese)"
+    },
+    {
+      "en": "like",
+      "it": "come"
+    },
+    {
+      "en": "girls",
+      "it": "ragazze"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "educated",
+      "it": "istruito"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "mainly",
+      "it": "soprattutto"
+    },
+    {
+      "en": "father's",
+      "it": "del padre"
+    },
+    {
+      "en": "library",
+      "it": "biblioteca"
+    },
+    {
+      "en": "thirteen",
+      "it": "tredici"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "shock",
+      "it": "trauma, shock"
+    },
+    {
+      "en": "led",
+      "it": "portò"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "periods",
+      "it": "periodi"
+    },
+    {
+      "en": "severe",
+      "it": "grave"
+    },
+    {
+      "en": "depression",
+      "it": "depressione"
+    },
+    {
+      "en": "return",
+      "it": "tornare"
+    },
+    {
+      "en": "throughout",
+      "it": "per tutta"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "1904",
+      "it": "1904"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferì"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "Bloomsbury",
+      "it": "Bloomsbury (quartiere di Londra)"
+    },
+    {
+      "en": "then",
+      "it": "allora"
+    },
+    {
+      "en": "unfashionable",
+      "it": "poco alla moda"
+    },
+    {
+      "en": "area",
+      "it": "zona"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "meeting",
+      "it": "incontro"
+    },
+    {
+      "en": "place",
+      "it": "luogo"
+    },
+    {
+      "en": "group",
+      "it": "gruppo"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "artists",
+      "it": "artisti"
+    },
+    {
+      "en": "writers",
+      "it": "scrittori"
+    },
+    {
+      "en": "thinkers",
+      "it": "pensatori"
+    },
+    {
+      "en": "later",
+      "it": "poi"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "rejected",
+      "it": "rifiutava"
+    },
+    {
+      "en": "strict",
+      "it": "rigido"
+    },
+    {
+      "en": "rules",
+      "it": "regole"
+    },
+    {
+      "en": "Victorian",
+      "it": "vittoriano"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "1912",
+      "it": "1912"
+    },
+    {
+      "en": "married",
+      "it": "sposò"
+    },
+    {
+      "en": "Leonard",
+      "it": "Leonard (nome)"
+    },
+    {
+      "en": "political",
+      "it": "politico"
+    },
+    {
+      "en": "thinker",
+      "it": "pensatore"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "couple",
+      "it": "coppia"
+    },
+    {
+      "en": "bought",
+      "it": "comprò"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "printing",
+      "it": "stampa"
+    },
+    {
+      "en": "press",
+      "it": "torchio, casa editrice"
+    },
+    {
+      "en": "set",
+      "it": "sistemò (set up)"
+    },
+    {
+      "en": "dining",
+      "it": "pranzo"
+    },
+    {
+      "en": "room",
+      "it": "stanza, sala"
+    },
+    {
+      "en": "beginning",
+      "it": "inizio"
+    },
+    {
+      "en": "Hogarth",
+      "it": "Hogarth"
+    },
+    {
+      "en": "published",
+      "it": "pubblicò"
+    },
+    {
+      "en": "novels",
+      "it": "romanzi"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "1920s",
+      "it": "anni Venti"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "made",
+      "it": "resero"
+    },
+    {
+      "en": "including",
+      "it": "tra cui"
+    },
+    {
+      "en": "Mrs",
+      "it": "signora"
+    },
+    {
+      "en": "Dalloway",
+      "it": "Dalloway (cognome)"
+    },
+    {
+      "en": "Lighthouse",
+      "it": "faro"
+    },
+    {
+      "en": "brilliant",
+      "it": "brillante"
+    },
+    {
+      "en": "essayist",
+      "it": "saggista"
+    },
+    {
+      "en": "kept",
+      "it": "tenne"
+    },
+    {
+      "en": "diary",
+      "it": "diario"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "masterpiece",
+      "it": "capolavoro"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "right",
+      "it": "diritto (in its own right: di per sé)"
+    },
+    {
+      "en": "Second",
+      "it": "secondo"
+    },
+    {
+      "en": "World",
+      "it": "mondo"
+    },
+    {
+      "en": "War",
+      "it": "guerra"
+    },
+    {
+      "en": "destroyed",
+      "it": "distrutto"
+    },
+    {
+      "en": "bombs",
+      "it": "bombe"
+    },
+    {
+      "en": "feared",
+      "it": "temeva"
+    },
+    {
+      "en": "illness",
+      "it": "malattia"
+    },
+    {
+      "en": "returning",
+      "it": "tornando"
+    },
+    {
+      "en": "March",
+      "it": "marzo"
+    },
+    {
+      "en": "28",
+      "it": "28"
+    },
+    {
+      "en": "1941",
+      "it": "1941"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "fifty-nine",
+      "it": "cinquantanove"
+    },
+    {
+      "en": "took",
+      "it": "prese (took her own life: si tolse la vita)"
+    },
+    {
+      "en": "walking",
+      "it": "camminando"
+    },
+    {
+      "en": "river",
+      "it": "fiume"
+    },
+    {
+      "en": "near",
+      "it": "vicino a"
+    },
+    {
+      "en": "countryside",
+      "it": "campagna"
+    },
+    {
+      "en": "last",
+      "it": "ultimo"
+    },
+    {
+      "en": "letter",
+      "it": "lettera"
+    },
+    {
+      "en": "husband",
+      "it": "marito"
+    },
+    {
+      "en": "think",
+      "it": "pensare"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "happier",
+      "it": "più felice"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "went",
+      "it": "andò, sono andato"
+    }
+  ]
+}

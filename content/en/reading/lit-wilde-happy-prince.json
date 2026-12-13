@@ -1,0 +1,780 @@
+{
+  "id": "en.reading.lit-wilde-happy-prince",
+  "level": "C1",
+  "topic": "authors",
+  "title": "The Happy Prince",
+  "titleIt": "Il principe felice",
+  "voice": "en-GB-Wavenet-B",
+  "source": {
+    "work": "The Happy Prince and Other Tales",
+    "year": 1888,
+    "where": "The Happy Prince, inizio",
+    "url": "https://www.gutenberg.org/ebooks/902"
+  },
+  "sentences": [
+    {
+      "en": "HIGH above the city, on a tall column, stood the statue of the Happy Prince.",
+      "it": "In alto sopra la città, su un'alta colonna, si ergeva la statua del Principe Felice."
+    },
+    {
+      "en": "He was gilded all over with thin leaves of fine gold, for eyes he had two bright sapphires, and a large red ruby glowed on his sword-hilt.",
+      "it": "Era tutto ricoperto di sottili foglie d'oro fino, per occhi aveva due zaffiri luminosi e un grosso rubino rosso splendeva sull'elsa della sua spada."
+    },
+    {
+      "en": "He was very much admired indeed.",
+      "it": "Era davvero molto ammirato.",
+      "p": true
+    },
+    {
+      "en": "\"He is as beautiful as a weathercock,\" remarked one of the Town Councillors who wished to gain a reputation for having artistic tastes; \"only not quite so useful,\" he added, fearing lest people should think him unpractical, which he really was not.",
+      "it": "«È bello come una banderuola», osservò uno dei consiglieri comunali, che voleva farsi una reputazione di persona dai gusti artistici; «solo non altrettanto utile», aggiunse, per paura che la gente lo ritenesse poco pratico, cosa che in realtà non era."
+    },
+    {
+      "en": "\"Why can't you be like the Happy Prince?\" asked a sensible mother of her little boy who was crying for the moon.",
+      "it": "«Perché non puoi essere come il Principe Felice?» chiese una madre assennata al suo bambino che piangeva perché voleva la luna.",
+      "p": true
+    },
+    {
+      "en": "\"The Happy Prince never dreams of crying for anything.\"",
+      "it": "«Il Principe Felice non si sogna mai di piangere per qualcosa.»"
+    },
+    {
+      "en": "\"I am glad there is some one in the world who is quite happy,\" muttered a disappointed man as he gazed at the wonderful statue.",
+      "it": "«Sono contento che ci sia qualcuno al mondo che è del tutto felice», borbottò un uomo deluso, contemplando la splendida statua.",
+      "p": true
+    },
+    {
+      "en": "\"He looks just like an angel,\" said the Charity Children as they came out of the cathedral in their bright scarlet cloaks and their clean white pinafores.",
+      "it": "«Sembra proprio un angelo», dissero i bambini dell'orfanotrofio uscendo dalla cattedrale con i loro mantelli scarlatti e i grembiuli bianchi e puliti.",
+      "p": true
+    },
+    {
+      "en": "\"How do you know?\" said the Mathematical Master, \"you have never seen one.\"",
+      "it": "«Come fate a saperlo?» disse il maestro di matematica. «Non ne avete mai visto uno.»",
+      "p": true
+    },
+    {
+      "en": "\"Ah! but we have, in our dreams,\" answered the children; and the Mathematical Master frowned and looked very severe, for he did not approve of children dreaming.",
+      "it": "«Ah, ma sì, nei nostri sogni», risposero i bambini; e il maestro di matematica aggrottò la fronte e assunse un'aria molto severa, perché non approvava che i bambini sognassero.",
+      "p": true
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the Happy Prince",
+      "it": "il Principe Felice"
+    },
+    {
+      "en": "high above the city",
+      "it": "in alto sopra la città"
+    },
+    {
+      "en": "on a tall column",
+      "it": "su un'alta colonna"
+    },
+    {
+      "en": "stood the statue of",
+      "it": "si ergeva la statua di"
+    },
+    {
+      "en": "was gilded all over",
+      "it": "era tutto ricoperto d'oro"
+    },
+    {
+      "en": "thin leaves of fine gold",
+      "it": "sottili foglie d'oro fino"
+    },
+    {
+      "en": "for eyes he had",
+      "it": "per occhi aveva"
+    },
+    {
+      "en": "two bright sapphires",
+      "it": "due zaffiri luminosi"
+    },
+    {
+      "en": "a large red ruby",
+      "it": "un grosso rubino rosso"
+    },
+    {
+      "en": "glowed on his sword-hilt",
+      "it": "splendeva sull'elsa della spada"
+    },
+    {
+      "en": "very much admired indeed",
+      "it": "davvero molto ammirato"
+    },
+    {
+      "en": "as beautiful as a weathercock",
+      "it": "bello come una banderuola"
+    },
+    {
+      "en": "remarked one of the Town Councillors",
+      "it": "osservò uno dei consiglieri comunali"
+    },
+    {
+      "en": "Town Councillors",
+      "it": "consiglieri comunali"
+    },
+    {
+      "en": "wished to gain a reputation",
+      "it": "voleva farsi una reputazione"
+    },
+    {
+      "en": "for having artistic tastes",
+      "it": "di persona dai gusti artistici"
+    },
+    {
+      "en": "only not quite so useful",
+      "it": "solo non altrettanto utile"
+    },
+    {
+      "en": "he added",
+      "it": "aggiunse"
+    },
+    {
+      "en": "fearing lest people should think him unpractical",
+      "it": "per paura che la gente lo ritenesse poco pratico"
+    },
+    {
+      "en": "which he really was not",
+      "it": "cosa che in realtà non era"
+    },
+    {
+      "en": "why can't you be like",
+      "it": "perché non puoi essere come"
+    },
+    {
+      "en": "a sensible mother",
+      "it": "una madre assennata"
+    },
+    {
+      "en": "her little boy",
+      "it": "il suo bambino"
+    },
+    {
+      "en": "was crying for the moon",
+      "it": "piangeva perché voleva la luna (cioè una cosa impossibile)"
+    },
+    {
+      "en": "never dreams of crying for anything",
+      "it": "non si sogna mai di piangere per qualcosa"
+    },
+    {
+      "en": "I am glad",
+      "it": "sono contento"
+    },
+    {
+      "en": "some one in the world",
+      "it": "qualcuno al mondo"
+    },
+    {
+      "en": "who is quite happy",
+      "it": "che è del tutto felice"
+    },
+    {
+      "en": "muttered a disappointed man",
+      "it": "borbottò un uomo deluso"
+    },
+    {
+      "en": "as he gazed at",
+      "it": "contemplando"
+    },
+    {
+      "en": "the wonderful statue",
+      "it": "la splendida statua"
+    },
+    {
+      "en": "he looks just like an angel",
+      "it": "sembra proprio un angelo"
+    },
+    {
+      "en": "the Charity Children",
+      "it": "i bambini dell'orfanotrofio"
+    },
+    {
+      "en": "as they came out of the cathedral",
+      "it": "uscendo dalla cattedrale"
+    },
+    {
+      "en": "bright scarlet cloaks",
+      "it": "mantelli scarlatti"
+    },
+    {
+      "en": "clean white pinafores",
+      "it": "grembiuli bianchi e puliti"
+    },
+    {
+      "en": "how do you know",
+      "it": "come fate a saperlo"
+    },
+    {
+      "en": "the Mathematical Master",
+      "it": "il maestro di matematica"
+    },
+    {
+      "en": "you have never seen one",
+      "it": "non ne avete mai visto uno"
+    },
+    {
+      "en": "but we have",
+      "it": "ma sì"
+    },
+    {
+      "en": "in our dreams",
+      "it": "nei nostri sogni"
+    },
+    {
+      "en": "answered the children",
+      "it": "risposero i bambini"
+    },
+    {
+      "en": "frowned and looked very severe",
+      "it": "aggrottò la fronte e assunse un'aria molto severa"
+    },
+    {
+      "en": "did not approve of children dreaming",
+      "it": "non approvava che i bambini sognassero"
+    },
+    {
+      "en": "high",
+      "it": "in alto"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "tall",
+      "it": "alto"
+    },
+    {
+      "en": "column",
+      "it": "colonna"
+    },
+    {
+      "en": "stood",
+      "it": "stava, si ergeva"
+    },
+    {
+      "en": "statue",
+      "it": "statua"
+    },
+    {
+      "en": "Happy",
+      "it": "felice"
+    },
+    {
+      "en": "Prince",
+      "it": "principe"
+    },
+    {
+      "en": "gilded",
+      "it": "dorato"
+    },
+    {
+      "en": "thin",
+      "it": "sottile"
+    },
+    {
+      "en": "leaves",
+      "it": "foglie"
+    },
+    {
+      "en": "fine",
+      "it": "fino, puro"
+    },
+    {
+      "en": "gold",
+      "it": "oro"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "bright",
+      "it": "luminoso"
+    },
+    {
+      "en": "sapphires",
+      "it": "zaffiri"
+    },
+    {
+      "en": "large",
+      "it": "grosso"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "ruby",
+      "it": "rubino"
+    },
+    {
+      "en": "glowed",
+      "it": "splendeva"
+    },
+    {
+      "en": "sword-hilt",
+      "it": "elsa della spada"
+    },
+    {
+      "en": "admired",
+      "it": "ammirato"
+    },
+    {
+      "en": "indeed",
+      "it": "davvero"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "weathercock",
+      "it": "banderuola segnavento"
+    },
+    {
+      "en": "remarked",
+      "it": "osservò"
+    },
+    {
+      "en": "Town",
+      "it": "città, comune"
+    },
+    {
+      "en": "Councillors",
+      "it": "consiglieri (grafia britannica di councilors)"
+    },
+    {
+      "en": "wished",
+      "it": "voleva"
+    },
+    {
+      "en": "gain",
+      "it": "ottenere"
+    },
+    {
+      "en": "reputation",
+      "it": "reputazione"
+    },
+    {
+      "en": "artistic",
+      "it": "artistico"
+    },
+    {
+      "en": "tastes",
+      "it": "gusti"
+    },
+    {
+      "en": "quite",
+      "it": "del tutto, proprio"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "added",
+      "it": "aggiunse"
+    },
+    {
+      "en": "fearing",
+      "it": "temendo"
+    },
+    {
+      "en": "lest",
+      "it": "per paura che"
+    },
+    {
+      "en": "people",
+      "it": "gente"
+    },
+    {
+      "en": "think",
+      "it": "pensare"
+    },
+    {
+      "en": "unpractical",
+      "it": "poco pratico"
+    },
+    {
+      "en": "really",
+      "it": "davvero"
+    },
+    {
+      "en": "asked",
+      "it": "chiese"
+    },
+    {
+      "en": "sensible",
+      "it": "assennato"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    },
+    {
+      "en": "little",
+      "it": "piccolo"
+    },
+    {
+      "en": "boy",
+      "it": "bambino"
+    },
+    {
+      "en": "crying",
+      "it": "piangere"
+    },
+    {
+      "en": "moon",
+      "it": "luna"
+    },
+    {
+      "en": "dreams",
+      "it": "si sogna, sogni"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa"
+    },
+    {
+      "en": "glad",
+      "it": "contento"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "muttered",
+      "it": "borbottò"
+    },
+    {
+      "en": "disappointed",
+      "it": "deluso"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "gazed",
+      "it": "contemplò, fissò"
+    },
+    {
+      "en": "wonderful",
+      "it": "splendido"
+    },
+    {
+      "en": "looks",
+      "it": "sembra"
+    },
+    {
+      "en": "angel",
+      "it": "angelo"
+    },
+    {
+      "en": "said",
+      "it": "disse"
+    },
+    {
+      "en": "Charity",
+      "it": "beneficenza"
+    },
+    {
+      "en": "Children",
+      "it": "bambini"
+    },
+    {
+      "en": "came",
+      "it": "uscirono"
+    },
+    {
+      "en": "cathedral",
+      "it": "cattedrale"
+    },
+    {
+      "en": "scarlet",
+      "it": "scarlatto"
+    },
+    {
+      "en": "cloaks",
+      "it": "mantelli"
+    },
+    {
+      "en": "clean",
+      "it": "pulito"
+    },
+    {
+      "en": "white",
+      "it": "bianco"
+    },
+    {
+      "en": "pinafores",
+      "it": "grembiuli"
+    },
+    {
+      "en": "know",
+      "it": "sapere"
+    },
+    {
+      "en": "Mathematical",
+      "it": "di matematica"
+    },
+    {
+      "en": "Master",
+      "it": "maestro"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "ah",
+      "it": "ah"
+    },
+    {
+      "en": "answered",
+      "it": "risposero"
+    },
+    {
+      "en": "frowned",
+      "it": "aggrottò la fronte"
+    },
+    {
+      "en": "severe",
+      "it": "severo"
+    },
+    {
+      "en": "approve",
+      "it": "approvare"
+    },
+    {
+      "en": "dreaming",
+      "it": "sognare"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "am",
+      "it": "sono"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "having",
+      "it": "avendo"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "can't",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "looked",
+      "it": "guardò, sembrava"
+    }
+  ]
+}

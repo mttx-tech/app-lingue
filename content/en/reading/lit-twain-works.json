@@ -1,0 +1,911 @@
+{
+  "id": "en.reading.lit-twain-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Life on the Mississippi",
+  "titleIt": "La vita sul Mississippi",
+  "voice": "en-US-Neural2-J",
+  "sentences": [
+    {
+      "en": "Many of Twain's best books return to the world of his childhood: the Mississippi River and the small towns along its banks.",
+      "it": "Molti dei migliori libri di Twain tornano al mondo della sua infanzia: il fiume Mississippi e le cittadine lungo le sue rive."
+    },
+    {
+      "en": "The Adventures of Tom Sawyer, published in 1876, tells the story of a clever, mischievous boy who lives with his Aunt Polly in the town of St. Petersburg, a fictional version of Hannibal.",
+      "it": "Le avventure di Tom Sawyer, pubblicato nel 1876, racconta la storia di un ragazzo sveglio e combinaguai che vive con la zia Polly nella cittadina di St. Petersburg, versione inventata di Hannibal.",
+      "p": true
+    },
+    {
+      "en": "Tom skips school, falls in love, runs away to an island to play pirates, and even attends his own funeral.",
+      "it": "Tom marina la scuola, si innamora, scappa su un'isola per giocare ai pirati e assiste perfino al proprio funerale."
+    },
+    {
+      "en": "In one famous scene, he is punished by having to paint a fence, but he tricks his friends into paying him for the privilege of doing the work.",
+      "it": "In una scena famosa viene punito con l'obbligo di dipingere una staccionata, ma con un'astuzia convince gli amici a pagarlo per il privilegio di fare il lavoro."
+    },
+    {
+      "en": "Adventures of Huckleberry Finn, published in 1884, is often called the Great American Novel.",
+      "it": "Le avventure di Huckleberry Finn, pubblicato nel 1884, viene spesso chiamato il Grande Romanzo Americano.",
+      "p": true
+    },
+    {
+      "en": "Huck, Tom's friend, escapes from his violent father and travels down the river on a raft with Jim.",
+      "it": "Huck, l'amico di Tom, fugge dal padre violento e scende il fiume su una zattera insieme a Jim."
+    },
+    {
+      "en": "Along the way, they meet thieves, con men, and feuding families, and the river becomes a symbol of freedom, while the land stands for a cruel and corrupt society.",
+      "it": "Lungo il viaggio incontrano ladri, truffatori e famiglie in faida, e il fiume diventa un simbolo di libertà, mentre la terraferma rappresenta una società crudele e corrotta."
+    },
+    {
+      "en": "Twain also wrote travel books, such as The Innocents Abroad, in which he makes fun of American tourists in Europe as much as of the Europeans themselves.",
+      "it": "Twain scrisse anche libri di viaggio, come Gli innocenti all'estero, in cui prende in giro i turisti americani in Europa quanto gli stessi europei.",
+      "p": true
+    },
+    {
+      "en": "In Life on the Mississippi, he describes his years as a steamboat pilot.",
+      "it": "In Vita sul Mississippi descrive i suoi anni da pilota di battelli a vapore."
+    },
+    {
+      "en": "In A Connecticut Yankee in King Arthur's Court, an American engineer finds himself in medieval England and tries to modernize it, with disastrous results.",
+      "it": "In Un americano alla corte di re Artù un ingegnere americano si ritrova nell'Inghilterra medievale e cerca di modernizzarla, con risultati disastrosi."
+    },
+    {
+      "en": "His books are still read today because they are funny, but also because, under the jokes, they ask serious questions about freedom and justice.",
+      "it": "I suoi libri si leggono ancora oggi perché sono divertenti, ma anche perché, sotto le battute, pongono domande serie sulla libertà e sulla giustizia."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "life on the Mississippi",
+      "it": "la vita sul Mississippi"
+    },
+    {
+      "en": "Twain's best books",
+      "it": "i migliori libri di Twain"
+    },
+    {
+      "en": "return to the world of his childhood",
+      "it": "tornano al mondo della sua infanzia"
+    },
+    {
+      "en": "the Mississippi River",
+      "it": "il fiume Mississippi"
+    },
+    {
+      "en": "the small towns along its banks",
+      "it": "le cittadine lungo le sue rive"
+    },
+    {
+      "en": "The Adventures of Tom Sawyer",
+      "it": "Le avventure di Tom Sawyer"
+    },
+    {
+      "en": "published in 1876",
+      "it": "pubblicato nel 1876"
+    },
+    {
+      "en": "tells the story of",
+      "it": "racconta la storia di"
+    },
+    {
+      "en": "a clever, mischievous boy",
+      "it": "un ragazzo sveglio e combinaguai"
+    },
+    {
+      "en": "Aunt Polly",
+      "it": "la zia Polly"
+    },
+    {
+      "en": "St. Petersburg",
+      "it": "St. Petersburg (cittadina immaginaria)"
+    },
+    {
+      "en": "a fictional version of Hannibal",
+      "it": "una versione inventata di Hannibal"
+    },
+    {
+      "en": "skips school",
+      "it": "marina la scuola"
+    },
+    {
+      "en": "falls in love",
+      "it": "si innamora"
+    },
+    {
+      "en": "runs away to an island",
+      "it": "scappa su un'isola"
+    },
+    {
+      "en": "to play pirates",
+      "it": "per giocare ai pirati"
+    },
+    {
+      "en": "attends his own funeral",
+      "it": "assiste al proprio funerale"
+    },
+    {
+      "en": "in one famous scene",
+      "it": "in una scena famosa"
+    },
+    {
+      "en": "is punished by having to paint a fence",
+      "it": "viene punito con l'obbligo di dipingere una staccionata"
+    },
+    {
+      "en": "tricks his friends into paying him",
+      "it": "con un'astuzia convince gli amici a pagarlo"
+    },
+    {
+      "en": "for the privilege of doing the work",
+      "it": "per il privilegio di fare il lavoro"
+    },
+    {
+      "en": "Adventures of Huckleberry Finn",
+      "it": "Le avventure di Huckleberry Finn"
+    },
+    {
+      "en": "published in 1884",
+      "it": "pubblicato nel 1884"
+    },
+    {
+      "en": "is often called",
+      "it": "viene spesso chiamato"
+    },
+    {
+      "en": "the Great American Novel",
+      "it": "il Grande Romanzo Americano"
+    },
+    {
+      "en": "Tom's friend",
+      "it": "l'amico di Tom"
+    },
+    {
+      "en": "escapes from his violent father",
+      "it": "fugge dal padre violento"
+    },
+    {
+      "en": "travels down the river on a raft",
+      "it": "scende il fiume su una zattera"
+    },
+    {
+      "en": "along the way",
+      "it": "lungo il viaggio"
+    },
+    {
+      "en": "con men",
+      "it": "truffatori"
+    },
+    {
+      "en": "feuding families",
+      "it": "famiglie in faida"
+    },
+    {
+      "en": "a symbol of freedom",
+      "it": "un simbolo di libertà"
+    },
+    {
+      "en": "the land stands for",
+      "it": "la terraferma rappresenta"
+    },
+    {
+      "en": "a cruel and corrupt society",
+      "it": "una società crudele e corrotta"
+    },
+    {
+      "en": "travel books",
+      "it": "libri di viaggio"
+    },
+    {
+      "en": "such as",
+      "it": "come"
+    },
+    {
+      "en": "The Innocents Abroad",
+      "it": "Gli innocenti all'estero"
+    },
+    {
+      "en": "makes fun of",
+      "it": "prende in giro"
+    },
+    {
+      "en": "American tourists in Europe",
+      "it": "i turisti americani in Europa"
+    },
+    {
+      "en": "as much as",
+      "it": "quanto"
+    },
+    {
+      "en": "the Europeans themselves",
+      "it": "gli stessi europei"
+    },
+    {
+      "en": "his years as a steamboat pilot",
+      "it": "i suoi anni da pilota di battelli a vapore"
+    },
+    {
+      "en": "A Connecticut Yankee in King Arthur's Court",
+      "it": "Un americano alla corte di re Artù"
+    },
+    {
+      "en": "an American engineer",
+      "it": "un ingegnere americano"
+    },
+    {
+      "en": "finds himself in medieval England",
+      "it": "si ritrova nell'Inghilterra medievale"
+    },
+    {
+      "en": "tries to modernize it",
+      "it": "cerca di modernizzarla"
+    },
+    {
+      "en": "with disastrous results",
+      "it": "con risultati disastrosi"
+    },
+    {
+      "en": "are still read today",
+      "it": "si leggono ancora oggi"
+    },
+    {
+      "en": "under the jokes",
+      "it": "sotto le battute"
+    },
+    {
+      "en": "ask serious questions",
+      "it": "pongono domande serie"
+    },
+    {
+      "en": "freedom and justice",
+      "it": "la libertà e la giustizia"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "Mississippi",
+      "it": "Mississippi"
+    },
+    {
+      "en": "Twain's",
+      "it": "di Twain"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "return",
+      "it": "tornano"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "childhood",
+      "it": "infanzia"
+    },
+    {
+      "en": "River",
+      "it": "fiume"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "towns",
+      "it": "città, paesi"
+    },
+    {
+      "en": "along",
+      "it": "lungo"
+    },
+    {
+      "en": "banks",
+      "it": "rive"
+    },
+    {
+      "en": "Adventures",
+      "it": "avventure"
+    },
+    {
+      "en": "Tom",
+      "it": "Tom (nome)"
+    },
+    {
+      "en": "Sawyer",
+      "it": "Sawyer (cognome)"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "1876",
+      "it": "1876"
+    },
+    {
+      "en": "tells",
+      "it": "racconta"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "clever",
+      "it": "sveglio, intelligente"
+    },
+    {
+      "en": "mischievous",
+      "it": "combinaguai, birichino"
+    },
+    {
+      "en": "boy",
+      "it": "ragazzo"
+    },
+    {
+      "en": "lives",
+      "it": "vive"
+    },
+    {
+      "en": "Aunt",
+      "it": "zia"
+    },
+    {
+      "en": "Polly",
+      "it": "Polly (nome)"
+    },
+    {
+      "en": "town",
+      "it": "cittadina"
+    },
+    {
+      "en": "St",
+      "it": "San (St. Petersburg)"
+    },
+    {
+      "en": "Petersburg",
+      "it": "Petersburg"
+    },
+    {
+      "en": "fictional",
+      "it": "immaginario, inventato"
+    },
+    {
+      "en": "version",
+      "it": "versione"
+    },
+    {
+      "en": "Hannibal",
+      "it": "Hannibal (cittadina del Missouri)"
+    },
+    {
+      "en": "skips",
+      "it": "salta, marina"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "falls",
+      "it": "cade (falls in love: si innamora)"
+    },
+    {
+      "en": "love",
+      "it": "amore"
+    },
+    {
+      "en": "runs",
+      "it": "corre (runs away: scappa)"
+    },
+    {
+      "en": "island",
+      "it": "isola"
+    },
+    {
+      "en": "play",
+      "it": "giocare"
+    },
+    {
+      "en": "pirates",
+      "it": "pirati"
+    },
+    {
+      "en": "even",
+      "it": "perfino"
+    },
+    {
+      "en": "attends",
+      "it": "assiste a"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "funeral",
+      "it": "funerale"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "scene",
+      "it": "scena"
+    },
+    {
+      "en": "punished",
+      "it": "punito"
+    },
+    {
+      "en": "having",
+      "it": "dover (having to)"
+    },
+    {
+      "en": "paint",
+      "it": "dipingere"
+    },
+    {
+      "en": "fence",
+      "it": "staccionata"
+    },
+    {
+      "en": "tricks",
+      "it": "inganna, raggira"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "paying",
+      "it": "pagare"
+    },
+    {
+      "en": "privilege",
+      "it": "privilegio"
+    },
+    {
+      "en": "doing",
+      "it": "fare"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "Huckleberry",
+      "it": "Huckleberry (nome)"
+    },
+    {
+      "en": "Finn",
+      "it": "Finn (cognome)"
+    },
+    {
+      "en": "1884",
+      "it": "1884"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "Great",
+      "it": "grande"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "Novel",
+      "it": "romanzo"
+    },
+    {
+      "en": "Huck",
+      "it": "Huck (soprannome di Huckleberry)"
+    },
+    {
+      "en": "Tom's",
+      "it": "di Tom"
+    },
+    {
+      "en": "friend",
+      "it": "amico"
+    },
+    {
+      "en": "escapes",
+      "it": "fugge"
+    },
+    {
+      "en": "violent",
+      "it": "violento"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "travels",
+      "it": "viaggia"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "raft",
+      "it": "zattera"
+    },
+    {
+      "en": "Jim",
+      "it": "Jim (nome)"
+    },
+    {
+      "en": "way",
+      "it": "strada, viaggio"
+    },
+    {
+      "en": "meet",
+      "it": "incontrano"
+    },
+    {
+      "en": "thieves",
+      "it": "ladri"
+    },
+    {
+      "en": "con",
+      "it": "truffa (con men: truffatori)"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "feuding",
+      "it": "in faida"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "becomes",
+      "it": "diventa"
+    },
+    {
+      "en": "symbol",
+      "it": "simbolo"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "land",
+      "it": "terraferma"
+    },
+    {
+      "en": "stands",
+      "it": "rappresenta (stands for)"
+    },
+    {
+      "en": "cruel",
+      "it": "crudele"
+    },
+    {
+      "en": "corrupt",
+      "it": "corrotto"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "Twain",
+      "it": "Twain"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "travel",
+      "it": "viaggio"
+    },
+    {
+      "en": "Innocents",
+      "it": "innocenti"
+    },
+    {
+      "en": "Abroad",
+      "it": "all'estero"
+    },
+    {
+      "en": "makes",
+      "it": "fa (makes fun of: prende in giro)"
+    },
+    {
+      "en": "fun",
+      "it": "divertimento"
+    },
+    {
+      "en": "tourists",
+      "it": "turisti"
+    },
+    {
+      "en": "Europe",
+      "it": "Europa"
+    },
+    {
+      "en": "Europeans",
+      "it": "europei"
+    },
+    {
+      "en": "themselves",
+      "it": "stessi"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "steamboat",
+      "it": "battello a vapore"
+    },
+    {
+      "en": "pilot",
+      "it": "pilota"
+    },
+    {
+      "en": "Connecticut",
+      "it": "Connecticut (stato americano)"
+    },
+    {
+      "en": "Yankee",
+      "it": "yankee, americano del nord"
+    },
+    {
+      "en": "King",
+      "it": "re"
+    },
+    {
+      "en": "Arthur's",
+      "it": "di Artù"
+    },
+    {
+      "en": "Court",
+      "it": "corte"
+    },
+    {
+      "en": "engineer",
+      "it": "ingegnere"
+    },
+    {
+      "en": "finds",
+      "it": "trova"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso"
+    },
+    {
+      "en": "medieval",
+      "it": "medievale"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "tries",
+      "it": "cerca"
+    },
+    {
+      "en": "modernize",
+      "it": "modernizzare"
+    },
+    {
+      "en": "disastrous",
+      "it": "disastroso"
+    },
+    {
+      "en": "results",
+      "it": "risultati"
+    },
+    {
+      "en": "read",
+      "it": "letto"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "funny",
+      "it": "divertente"
+    },
+    {
+      "en": "jokes",
+      "it": "battute"
+    },
+    {
+      "en": "ask",
+      "it": "pongono"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "questions",
+      "it": "domande"
+    },
+    {
+      "en": "justice",
+      "it": "giustizia"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    }
+  ]
+}

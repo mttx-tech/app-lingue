@@ -1,0 +1,723 @@
+{
+  "id": "en.reading.phil-locke-labour-and-property",
+  "level": "C1",
+  "topic": "authors",
+  "title": "Labour and Property",
+  "titleIt": "Il lavoro e la proprietà",
+  "voice": "en-GB-Wavenet-D",
+  "source": {
+    "work": "Second Treatise of Government",
+    "year": 1689,
+    "where": "Capitolo V, Della proprietà, §27-28",
+    "url": "https://www.gutenberg.org/ebooks/7370"
+  },
+  "sentences": [
+    {
+      "en": "Though the earth, and all inferior creatures, be common to all men, yet every man has a property in his own person: this no body has any right to but himself.",
+      "it": "Benché la terra e tutte le creature inferiori siano comuni a tutti gli uomini, ogni uomo ha però la proprietà della propria persona: su questa nessuno ha alcun diritto tranne lui stesso."
+    },
+    {
+      "en": "The labour of his body, and the work of his hands, we may say, are properly his.",
+      "it": "Il lavoro del suo corpo e l'opera delle sue mani, possiamo dire, sono propriamente suoi."
+    },
+    {
+      "en": "Whatsoever then he removes out of the state that nature hath provided, and left it in, he hath mixed his labour with, and joined to it something that is his own, and thereby makes it his property.",
+      "it": "Qualunque cosa dunque egli tolga dallo stato in cui la natura l'ha fornita e lasciata, vi ha mescolato il suo lavoro e vi ha unito qualcosa che è suo, e così la rende sua proprietà."
+    },
+    {
+      "en": "It being by him removed from the common state nature hath placed it in, it hath by this labour something annexed to it, that excludes the common right of other men:",
+      "it": "Essendo stata tolta da lui dallo stato comune in cui la natura l'aveva posta, essa ha, grazie a questo lavoro, qualcosa di aggiunto che esclude il diritto comune degli altri uomini:"
+    },
+    {
+      "en": "for this labour being the unquestionable property of the labourer, no man but he can have a right to what that is once joined to, at least where there is enough, and as good, left in common for others.",
+      "it": "infatti, poiché questo lavoro è proprietà indiscutibile del lavoratore, nessuno tranne lui può avere diritto a ciò a cui esso è stato unito, almeno là dove ne resti in comune abbastanza, e altrettanto buono, per gli altri."
+    },
+    {
+      "en": "He that is nourished by the acorns he picked up under an oak, or the apples he gathered from the trees in the wood, has certainly appropriated them to himself.",
+      "it": "Chi si nutre delle ghiande raccolte sotto una quercia, o delle mele colte dagli alberi del bosco, se ne è certamente appropriato.",
+      "p": true
+    },
+    {
+      "en": "No body can deny but the nourishment is his.",
+      "it": "Nessuno può negare che quel nutrimento sia suo."
+    },
+    {
+      "en": "I ask then, when did they begin to be his?",
+      "it": "Chiedo allora: quando hanno cominciato a essere suoi?"
+    },
+    {
+      "en": "when he digested? or when he eat? or when he boiled? or when he brought them home? or when he picked them up?",
+      "it": "Quando li ha digeriti? O quando li ha mangiati? O quando li ha cotti? O quando li ha portati a casa? O quando li ha raccolti?"
+    },
+    {
+      "en": "and it is plain, if the first gathering made them not his, nothing else could.",
+      "it": "Ed è chiaro che, se non li ha resi suoi la raccolta, nient'altro avrebbe potuto farlo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "though the earth",
+      "it": "benché la terra"
+    },
+    {
+      "en": "all inferior creatures",
+      "it": "tutte le creature inferiori"
+    },
+    {
+      "en": "be common to all men",
+      "it": "siano comuni a tutti gli uomini"
+    },
+    {
+      "en": "every man has a property in his own person",
+      "it": "ogni uomo ha la proprietà della propria persona"
+    },
+    {
+      "en": "no body",
+      "it": "nessuno (oggi nobody)"
+    },
+    {
+      "en": "has any right to",
+      "it": "ha alcun diritto su"
+    },
+    {
+      "en": "but himself",
+      "it": "tranne lui stesso"
+    },
+    {
+      "en": "the labour of his body",
+      "it": "il lavoro del suo corpo"
+    },
+    {
+      "en": "the work of his hands",
+      "it": "l'opera delle sue mani"
+    },
+    {
+      "en": "we may say",
+      "it": "possiamo dire"
+    },
+    {
+      "en": "are properly his",
+      "it": "sono propriamente suoi"
+    },
+    {
+      "en": "whatsoever then he removes",
+      "it": "qualunque cosa dunque egli tolga"
+    },
+    {
+      "en": "out of the state that nature hath provided",
+      "it": "dallo stato in cui la natura l'ha fornita"
+    },
+    {
+      "en": "and left it in",
+      "it": "e lasciata"
+    },
+    {
+      "en": "he hath mixed his labour with",
+      "it": "vi ha mescolato il suo lavoro"
+    },
+    {
+      "en": "joined to it something that is his own",
+      "it": "vi ha unito qualcosa che è suo"
+    },
+    {
+      "en": "thereby makes it his property",
+      "it": "così la rende sua proprietà"
+    },
+    {
+      "en": "it being by him removed",
+      "it": "essendo stata tolta da lui"
+    },
+    {
+      "en": "the common state",
+      "it": "lo stato comune"
+    },
+    {
+      "en": "nature hath placed it in",
+      "it": "in cui la natura l'aveva posta"
+    },
+    {
+      "en": "by this labour",
+      "it": "grazie a questo lavoro"
+    },
+    {
+      "en": "something annexed to it",
+      "it": "qualcosa di aggiunto"
+    },
+    {
+      "en": "excludes the common right of other men",
+      "it": "esclude il diritto comune degli altri uomini"
+    },
+    {
+      "en": "the unquestionable property of the labourer",
+      "it": "la proprietà indiscutibile del lavoratore"
+    },
+    {
+      "en": "no man but he",
+      "it": "nessuno tranne lui"
+    },
+    {
+      "en": "can have a right to",
+      "it": "può avere diritto a"
+    },
+    {
+      "en": "what that is once joined to",
+      "it": "ciò a cui esso è stato unito"
+    },
+    {
+      "en": "at least",
+      "it": "almeno"
+    },
+    {
+      "en": "where there is enough",
+      "it": "là dove ce n'è abbastanza"
+    },
+    {
+      "en": "and as good",
+      "it": "e altrettanto buono"
+    },
+    {
+      "en": "left in common for others",
+      "it": "lasciato in comune per gli altri"
+    },
+    {
+      "en": "he that is nourished by",
+      "it": "chi si nutre di"
+    },
+    {
+      "en": "the acorns he picked up under an oak",
+      "it": "le ghiande raccolte sotto una quercia"
+    },
+    {
+      "en": "the apples he gathered",
+      "it": "le mele colte"
+    },
+    {
+      "en": "from the trees in the wood",
+      "it": "dagli alberi del bosco"
+    },
+    {
+      "en": "has certainly appropriated them to himself",
+      "it": "se ne è certamente appropriato"
+    },
+    {
+      "en": "can deny but",
+      "it": "può negare che"
+    },
+    {
+      "en": "the nourishment is his",
+      "it": "il nutrimento è suo"
+    },
+    {
+      "en": "I ask then",
+      "it": "chiedo allora"
+    },
+    {
+      "en": "when did they begin to be his",
+      "it": "quando hanno cominciato a essere suoi"
+    },
+    {
+      "en": "when he digested",
+      "it": "quando li ha digeriti"
+    },
+    {
+      "en": "when he eat",
+      "it": "quando li ha mangiati (forma antica di ate)"
+    },
+    {
+      "en": "when he boiled",
+      "it": "quando li ha cotti"
+    },
+    {
+      "en": "when he brought them home",
+      "it": "quando li ha portati a casa"
+    },
+    {
+      "en": "when he picked them up",
+      "it": "quando li ha raccolti"
+    },
+    {
+      "en": "it is plain",
+      "it": "è chiaro"
+    },
+    {
+      "en": "the first gathering",
+      "it": "la prima raccolta"
+    },
+    {
+      "en": "made them not his",
+      "it": "non li ha resi suoi"
+    },
+    {
+      "en": "nothing else could",
+      "it": "nient'altro avrebbe potuto"
+    },
+    {
+      "en": "labour",
+      "it": "lavoro (grafia britannica di labor)"
+    },
+    {
+      "en": "property",
+      "it": "proprietà"
+    },
+    {
+      "en": "though",
+      "it": "benché"
+    },
+    {
+      "en": "earth",
+      "it": "terra"
+    },
+    {
+      "en": "inferior",
+      "it": "inferiore"
+    },
+    {
+      "en": "creatures",
+      "it": "creature"
+    },
+    {
+      "en": "common",
+      "it": "comune"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "yet",
+      "it": "però"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "body",
+      "it": "corpo"
+    },
+    {
+      "en": "right",
+      "it": "diritto"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso"
+    },
+    {
+      "en": "work",
+      "it": "opera, lavoro"
+    },
+    {
+      "en": "hands",
+      "it": "mani"
+    },
+    {
+      "en": "properly",
+      "it": "propriamente"
+    },
+    {
+      "en": "whatsoever",
+      "it": "qualunque cosa"
+    },
+    {
+      "en": "removes",
+      "it": "toglie"
+    },
+    {
+      "en": "state",
+      "it": "stato"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "hath",
+      "it": "ha (forma antica di has)"
+    },
+    {
+      "en": "provided",
+      "it": "fornito"
+    },
+    {
+      "en": "left",
+      "it": "lasciato"
+    },
+    {
+      "en": "mixed",
+      "it": "mescolato"
+    },
+    {
+      "en": "joined",
+      "it": "unito"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "thereby",
+      "it": "così, in tal modo"
+    },
+    {
+      "en": "makes",
+      "it": "rende"
+    },
+    {
+      "en": "removed",
+      "it": "tolto"
+    },
+    {
+      "en": "placed",
+      "it": "posto"
+    },
+    {
+      "en": "annexed",
+      "it": "aggiunto, annesso"
+    },
+    {
+      "en": "excludes",
+      "it": "esclude"
+    },
+    {
+      "en": "unquestionable",
+      "it": "indiscutibile"
+    },
+    {
+      "en": "labourer",
+      "it": "lavoratore"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "least",
+      "it": "minimo (at least: almeno)"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "good",
+      "it": "buono"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "nourished",
+      "it": "nutrito"
+    },
+    {
+      "en": "acorns",
+      "it": "ghiande"
+    },
+    {
+      "en": "picked",
+      "it": "raccolse (picked up)"
+    },
+    {
+      "en": "oak",
+      "it": "quercia"
+    },
+    {
+      "en": "apples",
+      "it": "mele"
+    },
+    {
+      "en": "gathered",
+      "it": "colse"
+    },
+    {
+      "en": "trees",
+      "it": "alberi"
+    },
+    {
+      "en": "wood",
+      "it": "bosco"
+    },
+    {
+      "en": "certainly",
+      "it": "certamente"
+    },
+    {
+      "en": "appropriated",
+      "it": "appropriato"
+    },
+    {
+      "en": "deny",
+      "it": "negare"
+    },
+    {
+      "en": "nourishment",
+      "it": "nutrimento"
+    },
+    {
+      "en": "ask",
+      "it": "chiedo"
+    },
+    {
+      "en": "begin",
+      "it": "cominciare"
+    },
+    {
+      "en": "digested",
+      "it": "digerì"
+    },
+    {
+      "en": "eat",
+      "it": "mangiò (forma antica di ate)"
+    },
+    {
+      "en": "boiled",
+      "it": "bollì, cosse"
+    },
+    {
+      "en": "brought",
+      "it": "portò"
+    },
+    {
+      "en": "home",
+      "it": "a casa"
+    },
+    {
+      "en": "plain",
+      "it": "chiaro"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "gathering",
+      "it": "raccolta"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    }
+  ]
+}

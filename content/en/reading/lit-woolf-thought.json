@@ -1,0 +1,946 @@
+{
+  "id": "en.reading.lit-woolf-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "A Room of One’s Own",
+  "titleIt": "Una stanza tutta per sé",
+  "voice": "en-GB-Neural2-C",
+  "sentences": [
+    {
+      "en": "Virginia Woolf believed that the traditional novel no longer described life as people really experienced it.",
+      "it": "Virginia Woolf pensava che il romanzo tradizionale non descrivesse più la vita come la gente la viveva davvero."
+    },
+    {
+      "en": "Older writers, she complained, spent pages describing houses, clothes, and incomes, but they told us very little about what went on inside their characters' minds.",
+      "it": "Gli scrittori più anziani, lamentava, passavano pagine a descrivere case, vestiti e redditi, ma ci dicevano pochissimo di ciò che accadeva nella mente dei personaggi."
+    },
+    {
+      "en": "For Woolf, real life was made of thoughts, memories, and sensations that flow continuously, mixing the past and the present.",
+      "it": "Per Woolf la vita vera era fatta di pensieri, ricordi e sensazioni che scorrono senza sosta, mescolando passato e presente."
+    },
+    {
+      "en": "Her novels try to capture this flow, which critics call \"stream of consciousness,\" and they often follow several characters through a single ordinary day.",
+      "it": "I suoi romanzi cercano di catturare questo flusso, che i critici chiamano «flusso di coscienza», e spesso seguono diversi personaggi nel corso di un'unica giornata qualunque."
+    },
+    {
+      "en": "Woolf was also one of the most important feminist thinkers of the twentieth century.",
+      "it": "Woolf fu anche una delle più importanti pensatrici femministe del Novecento.",
+      "p": true
+    },
+    {
+      "en": "In 1928, she was invited to give two lectures on women and fiction at the University of Cambridge, which then had only two small colleges for women.",
+      "it": "Nel 1928 fu invitata a tenere due conferenze sulle donne e il romanzo all'Università di Cambridge, che allora aveva solo due piccoli college femminili."
+    },
+    {
+      "en": "The lectures became the book A Room of One's Own, whose central argument is simple: \"a woman must have money and a room of her own if she is to write fiction.\"",
+      "it": "Le conferenze diventarono il libro Una stanza tutta per sé, la cui tesi centrale è semplice: «una donna deve avere soldi e una stanza tutta per sé, se vuole scrivere romanzi»."
+    },
+    {
+      "en": "In other words, talent is not enough; without financial independence and time to think, even a genius cannot develop.",
+      "it": "In altre parole, il talento non basta: senza indipendenza economica e tempo per pensare, nemmeno un genio può svilupparsi."
+    },
+    {
+      "en": "To make her point, Woolf invented an imaginary sister for Shakespeare, called Judith, who is just as gifted as her brother.",
+      "it": "Per dimostrare la sua tesi, Woolf inventò una sorella immaginaria di Shakespeare, di nome Judith, dotata quanto il fratello.",
+      "p": true
+    },
+    {
+      "en": "But Judith is not allowed to go to school, is pushed into an early marriage, and when she runs away to London to become an actress, every door is closed to her.",
+      "it": "Ma a Judith non è permesso andare a scuola, viene spinta a un matrimonio precoce e quando scappa a Londra per fare l'attrice trova tutte le porte chiuse."
+    },
+    {
+      "en": "Her story ends in tragedy, and her poems are never written.",
+      "it": "La sua storia finisce in tragedia e le sue poesie non vengono mai scritte."
+    },
+    {
+      "en": "Woolf's conclusion was that the history of literature is not only the story of the great writers we know, but also of all those who never had the chance to write.",
+      "it": "La conclusione di Woolf era che la storia della letteratura non è solo la storia dei grandi scrittori che conosciamo, ma anche di tutti quelli che non hanno mai avuto la possibilità di scrivere."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "a room of one's own",
+      "it": "una stanza tutta per sé"
+    },
+    {
+      "en": "the traditional novel",
+      "it": "il romanzo tradizionale"
+    },
+    {
+      "en": "no longer described life",
+      "it": "non descriveva più la vita"
+    },
+    {
+      "en": "as people really experienced it",
+      "it": "come la gente la viveva davvero"
+    },
+    {
+      "en": "older writers",
+      "it": "gli scrittori più anziani"
+    },
+    {
+      "en": "she complained",
+      "it": "lamentava"
+    },
+    {
+      "en": "spent pages describing",
+      "it": "passavano pagine a descrivere"
+    },
+    {
+      "en": "houses, clothes, and incomes",
+      "it": "case, vestiti e redditi"
+    },
+    {
+      "en": "told us very little about",
+      "it": "ci dicevano pochissimo di"
+    },
+    {
+      "en": "what went on inside their characters' minds",
+      "it": "ciò che accadeva nella mente dei personaggi"
+    },
+    {
+      "en": "real life",
+      "it": "la vita vera"
+    },
+    {
+      "en": "was made of",
+      "it": "era fatta di"
+    },
+    {
+      "en": "thoughts, memories, and sensations",
+      "it": "pensieri, ricordi e sensazioni"
+    },
+    {
+      "en": "that flow continuously",
+      "it": "che scorrono senza sosta"
+    },
+    {
+      "en": "mixing the past and the present",
+      "it": "mescolando passato e presente"
+    },
+    {
+      "en": "try to capture this flow",
+      "it": "cercano di catturare questo flusso"
+    },
+    {
+      "en": "stream of consciousness",
+      "it": "flusso di coscienza"
+    },
+    {
+      "en": "through a single ordinary day",
+      "it": "nel corso di un'unica giornata qualunque"
+    },
+    {
+      "en": "one of the most important feminist thinkers",
+      "it": "una delle più importanti pensatrici femministe"
+    },
+    {
+      "en": "the twentieth century",
+      "it": "il Novecento"
+    },
+    {
+      "en": "in 1928",
+      "it": "nel 1928"
+    },
+    {
+      "en": "was invited to give two lectures",
+      "it": "fu invitata a tenere due conferenze"
+    },
+    {
+      "en": "women and fiction",
+      "it": "le donne e il romanzo"
+    },
+    {
+      "en": "the University of Cambridge",
+      "it": "l'Università di Cambridge"
+    },
+    {
+      "en": "two small colleges for women",
+      "it": "due piccoli college femminili"
+    },
+    {
+      "en": "whose central argument is simple",
+      "it": "la cui tesi centrale è semplice"
+    },
+    {
+      "en": "a woman must have money",
+      "it": "una donna deve avere soldi"
+    },
+    {
+      "en": "a room of her own",
+      "it": "una stanza tutta per sé"
+    },
+    {
+      "en": "if she is to write fiction",
+      "it": "se vuole scrivere romanzi"
+    },
+    {
+      "en": "in other words",
+      "it": "in altre parole"
+    },
+    {
+      "en": "talent is not enough",
+      "it": "il talento non basta"
+    },
+    {
+      "en": "financial independence",
+      "it": "indipendenza economica"
+    },
+    {
+      "en": "time to think",
+      "it": "tempo per pensare"
+    },
+    {
+      "en": "even a genius cannot develop",
+      "it": "nemmeno un genio può svilupparsi"
+    },
+    {
+      "en": "to make her point",
+      "it": "per dimostrare la sua tesi"
+    },
+    {
+      "en": "an imaginary sister for Shakespeare",
+      "it": "una sorella immaginaria di Shakespeare"
+    },
+    {
+      "en": "just as gifted as her brother",
+      "it": "dotata quanto il fratello"
+    },
+    {
+      "en": "is not allowed to go to school",
+      "it": "non le è permesso andare a scuola"
+    },
+    {
+      "en": "is pushed into an early marriage",
+      "it": "viene spinta a un matrimonio precoce"
+    },
+    {
+      "en": "runs away to London",
+      "it": "scappa a Londra"
+    },
+    {
+      "en": "to become an actress",
+      "it": "per fare l'attrice"
+    },
+    {
+      "en": "every door is closed to her",
+      "it": "trova tutte le porte chiuse"
+    },
+    {
+      "en": "her story ends in tragedy",
+      "it": "la sua storia finisce in tragedia"
+    },
+    {
+      "en": "her poems are never written",
+      "it": "le sue poesie non vengono mai scritte"
+    },
+    {
+      "en": "Woolf's conclusion",
+      "it": "la conclusione di Woolf"
+    },
+    {
+      "en": "the history of literature",
+      "it": "la storia della letteratura"
+    },
+    {
+      "en": "the great writers we know",
+      "it": "i grandi scrittori che conosciamo"
+    },
+    {
+      "en": "all those who never had the chance to write",
+      "it": "tutti quelli che non hanno mai avuto la possibilità di scrivere"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "one's",
+      "it": "di qualcuno, proprio"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "Virginia",
+      "it": "Virginia (nome)"
+    },
+    {
+      "en": "Woolf",
+      "it": "Woolf (cognome)"
+    },
+    {
+      "en": "believed",
+      "it": "pensava, credeva"
+    },
+    {
+      "en": "traditional",
+      "it": "tradizionale"
+    },
+    {
+      "en": "novel",
+      "it": "romanzo"
+    },
+    {
+      "en": "longer",
+      "it": "più (no longer: non più)"
+    },
+    {
+      "en": "described",
+      "it": "descriveva"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "people",
+      "it": "gente"
+    },
+    {
+      "en": "really",
+      "it": "davvero"
+    },
+    {
+      "en": "experienced",
+      "it": "viveva, sperimentava"
+    },
+    {
+      "en": "older",
+      "it": "più anziano"
+    },
+    {
+      "en": "writers",
+      "it": "scrittori"
+    },
+    {
+      "en": "complained",
+      "it": "lamentava"
+    },
+    {
+      "en": "spent",
+      "it": "passavano"
+    },
+    {
+      "en": "pages",
+      "it": "pagine"
+    },
+    {
+      "en": "describing",
+      "it": "descrivere"
+    },
+    {
+      "en": "houses",
+      "it": "case"
+    },
+    {
+      "en": "clothes",
+      "it": "vestiti"
+    },
+    {
+      "en": "incomes",
+      "it": "redditi"
+    },
+    {
+      "en": "told",
+      "it": "dicevano"
+    },
+    {
+      "en": "little",
+      "it": "poco"
+    },
+    {
+      "en": "went",
+      "it": "accadeva (went on)"
+    },
+    {
+      "en": "inside",
+      "it": "dentro"
+    },
+    {
+      "en": "characters'",
+      "it": "dei personaggi"
+    },
+    {
+      "en": "minds",
+      "it": "menti"
+    },
+    {
+      "en": "real",
+      "it": "vero"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "thoughts",
+      "it": "pensieri"
+    },
+    {
+      "en": "memories",
+      "it": "ricordi"
+    },
+    {
+      "en": "sensations",
+      "it": "sensazioni"
+    },
+    {
+      "en": "flow",
+      "it": "scorrono, flusso"
+    },
+    {
+      "en": "continuously",
+      "it": "continuamente"
+    },
+    {
+      "en": "mixing",
+      "it": "mescolando"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "present",
+      "it": "presente"
+    },
+    {
+      "en": "novels",
+      "it": "romanzi"
+    },
+    {
+      "en": "try",
+      "it": "cercano"
+    },
+    {
+      "en": "capture",
+      "it": "catturare"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "call",
+      "it": "chiamano"
+    },
+    {
+      "en": "stream",
+      "it": "flusso, corrente"
+    },
+    {
+      "en": "consciousness",
+      "it": "coscienza"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "follow",
+      "it": "seguono"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "single",
+      "it": "unico"
+    },
+    {
+      "en": "ordinary",
+      "it": "qualunque, ordinario"
+    },
+    {
+      "en": "day",
+      "it": "giornata"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "feminist",
+      "it": "femminista"
+    },
+    {
+      "en": "thinkers",
+      "it": "pensatori, pensatrici"
+    },
+    {
+      "en": "twentieth",
+      "it": "ventesimo"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "1928",
+      "it": "1928"
+    },
+    {
+      "en": "invited",
+      "it": "invitato"
+    },
+    {
+      "en": "give",
+      "it": "tenere"
+    },
+    {
+      "en": "lectures",
+      "it": "conferenze"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "fiction",
+      "it": "narrativa, romanzi"
+    },
+    {
+      "en": "University",
+      "it": "università"
+    },
+    {
+      "en": "Cambridge",
+      "it": "Cambridge"
+    },
+    {
+      "en": "then",
+      "it": "allora"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "colleges",
+      "it": "college"
+    },
+    {
+      "en": "became",
+      "it": "diventarono"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "whose",
+      "it": "il cui"
+    },
+    {
+      "en": "central",
+      "it": "centrale"
+    },
+    {
+      "en": "argument",
+      "it": "tesi"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "talent",
+      "it": "talento"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "financial",
+      "it": "economico"
+    },
+    {
+      "en": "independence",
+      "it": "indipendenza"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "think",
+      "it": "pensare"
+    },
+    {
+      "en": "even",
+      "it": "nemmeno, perfino"
+    },
+    {
+      "en": "genius",
+      "it": "genio"
+    },
+    {
+      "en": "develop",
+      "it": "svilupparsi"
+    },
+    {
+      "en": "make",
+      "it": "fare (make a point: dimostrare una tesi)"
+    },
+    {
+      "en": "point",
+      "it": "tesi, punto"
+    },
+    {
+      "en": "invented",
+      "it": "inventò"
+    },
+    {
+      "en": "imaginary",
+      "it": "immaginario"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "Shakespeare",
+      "it": "Shakespeare"
+    },
+    {
+      "en": "called",
+      "it": "di nome"
+    },
+    {
+      "en": "Judith",
+      "it": "Judith (nome)"
+    },
+    {
+      "en": "gifted",
+      "it": "dotato, talentuoso"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "allowed",
+      "it": "permesso"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "pushed",
+      "it": "spinto"
+    },
+    {
+      "en": "early",
+      "it": "precoce"
+    },
+    {
+      "en": "marriage",
+      "it": "matrimonio"
+    },
+    {
+      "en": "runs",
+      "it": "corre (runs away: scappa)"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "actress",
+      "it": "attrice"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "closed",
+      "it": "chiuso"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "ends",
+      "it": "finisce"
+    },
+    {
+      "en": "tragedy",
+      "it": "tragedia"
+    },
+    {
+      "en": "poems",
+      "it": "poesie"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "Woolf's",
+      "it": "di Woolf"
+    },
+    {
+      "en": "conclusion",
+      "it": "conclusione"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "literature",
+      "it": "letteratura"
+    },
+    {
+      "en": "great",
+      "it": "grande"
+    },
+    {
+      "en": "know",
+      "it": "conosciamo"
+    },
+    {
+      "en": "chance",
+      "it": "possibilità"
+    },
+    {
+      "en": "write",
+      "it": "scrivere"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    }
+  ]
+}

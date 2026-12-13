@@ -1,0 +1,568 @@
+{
+  "id": "en.reading.lit-dickens-best-of-times",
+  "level": "C1",
+  "topic": "authors",
+  "title": "It Was the Best of Times",
+  "titleIt": "Era il migliore dei tempi",
+  "voice": "en-GB-Neural2-B",
+  "source": {
+    "work": "A Tale of Two Cities",
+    "year": 1859,
+    "where": "Libro I, capitolo 1",
+    "url": "https://www.gutenberg.org/ebooks/98"
+  },
+  "sentences": [
+    {
+      "en": "It was the best of times, it was the worst of times,",
+      "it": "Era il migliore dei tempi, era il peggiore dei tempi,"
+    },
+    {
+      "en": "it was the age of wisdom, it was the age of foolishness,",
+      "it": "era l'età della saggezza, era l'età della follia,"
+    },
+    {
+      "en": "it was the epoch of belief, it was the epoch of incredulity,",
+      "it": "era l'epoca della fede, era l'epoca dell'incredulità,"
+    },
+    {
+      "en": "it was the season of Light, it was the season of Darkness,",
+      "it": "era la stagione della Luce, era la stagione delle Tenebre,"
+    },
+    {
+      "en": "it was the spring of hope, it was the winter of despair,",
+      "it": "era la primavera della speranza, era l'inverno della disperazione,"
+    },
+    {
+      "en": "we had everything before us, we had nothing before us,",
+      "it": "avevamo tutto davanti a noi, non avevamo niente davanti a noi,"
+    },
+    {
+      "en": "we were all going direct to Heaven, we were all going direct the other way—",
+      "it": "andavamo tutti dritti in Paradiso, andavamo tutti dritti dalla parte opposta;"
+    },
+    {
+      "en": "in short, the period was so far like the present period, that some of its noisiest authorities insisted on its being received, for good or for evil, in the superlative degree of comparison only.",
+      "it": "insomma, quel periodo somigliava tanto a quello attuale che alcune delle sue autorità più chiassose pretendevano che lo si giudicasse, nel bene o nel male, soltanto al grado superlativo."
+    },
+    {
+      "en": "There were a king with a large jaw and a queen with a plain face, on the throne of England; there were a king with a large jaw and a queen with a fair face, on the throne of France.",
+      "it": "C'erano un re con una grossa mascella e una regina dal viso insignificante sul trono d'Inghilterra; c'erano un re con una grossa mascella e una regina dal viso grazioso sul trono di Francia.",
+      "p": true
+    },
+    {
+      "en": "In both countries it was clearer than crystal to the lords of the State preserves of loaves and fishes, that things in general were settled for ever.",
+      "it": "In entrambi i paesi era più chiaro del cristallo, per i signori che custodivano le riserve statali di pani e pesci, che le cose in generale erano sistemate per sempre."
+    },
+    {
+      "en": "It was the year of Our Lord one thousand seven hundred and seventy-five.",
+      "it": "Era l'anno del Signore millesettecentosettantacinque.",
+      "p": true
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the best of times",
+      "it": "il migliore dei tempi"
+    },
+    {
+      "en": "the worst of times",
+      "it": "il peggiore dei tempi"
+    },
+    {
+      "en": "the age of wisdom",
+      "it": "l'età della saggezza"
+    },
+    {
+      "en": "the age of foolishness",
+      "it": "l'età della follia"
+    },
+    {
+      "en": "the epoch of belief",
+      "it": "l'epoca della fede"
+    },
+    {
+      "en": "the epoch of incredulity",
+      "it": "l'epoca dell'incredulità"
+    },
+    {
+      "en": "the season of Light",
+      "it": "la stagione della Luce"
+    },
+    {
+      "en": "the season of Darkness",
+      "it": "la stagione delle Tenebre"
+    },
+    {
+      "en": "the spring of hope",
+      "it": "la primavera della speranza"
+    },
+    {
+      "en": "the winter of despair",
+      "it": "l'inverno della disperazione"
+    },
+    {
+      "en": "we had everything before us",
+      "it": "avevamo tutto davanti a noi"
+    },
+    {
+      "en": "we had nothing before us",
+      "it": "non avevamo niente davanti a noi"
+    },
+    {
+      "en": "going direct to Heaven",
+      "it": "andavamo dritti in Paradiso"
+    },
+    {
+      "en": "the other way",
+      "it": "dalla parte opposta"
+    },
+    {
+      "en": "in short",
+      "it": "insomma"
+    },
+    {
+      "en": "the period was so far like the present period",
+      "it": "quel periodo somigliava tanto a quello attuale"
+    },
+    {
+      "en": "some of its noisiest authorities",
+      "it": "alcune delle sue autorità più chiassose"
+    },
+    {
+      "en": "insisted on its being received",
+      "it": "pretendevano che lo si giudicasse"
+    },
+    {
+      "en": "for good or for evil",
+      "it": "nel bene o nel male"
+    },
+    {
+      "en": "in the superlative degree of comparison only",
+      "it": "soltanto al grado superlativo"
+    },
+    {
+      "en": "a king with a large jaw",
+      "it": "un re con una grossa mascella"
+    },
+    {
+      "en": "a queen with a plain face",
+      "it": "una regina dal viso insignificante"
+    },
+    {
+      "en": "on the throne of England",
+      "it": "sul trono d'Inghilterra"
+    },
+    {
+      "en": "a queen with a fair face",
+      "it": "una regina dal viso grazioso"
+    },
+    {
+      "en": "on the throne of France",
+      "it": "sul trono di Francia"
+    },
+    {
+      "en": "in both countries",
+      "it": "in entrambi i paesi"
+    },
+    {
+      "en": "clearer than crystal",
+      "it": "più chiaro del cristallo"
+    },
+    {
+      "en": "the lords of the State preserves of loaves and fishes",
+      "it": "i signori che custodivano le riserve statali di pani e pesci (cioè dei privilegi)"
+    },
+    {
+      "en": "things in general were settled for ever",
+      "it": "le cose in generale erano sistemate per sempre"
+    },
+    {
+      "en": "for ever",
+      "it": "per sempre"
+    },
+    {
+      "en": "the year of Our Lord",
+      "it": "l'anno del Signore"
+    },
+    {
+      "en": "one thousand seven hundred and seventy-five",
+      "it": "millesettecentosettantacinque"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "times",
+      "it": "tempi"
+    },
+    {
+      "en": "worst",
+      "it": "peggiore"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "wisdom",
+      "it": "saggezza"
+    },
+    {
+      "en": "foolishness",
+      "it": "follia, stoltezza"
+    },
+    {
+      "en": "epoch",
+      "it": "epoca"
+    },
+    {
+      "en": "belief",
+      "it": "fede, credenza"
+    },
+    {
+      "en": "incredulity",
+      "it": "incredulità"
+    },
+    {
+      "en": "season",
+      "it": "stagione"
+    },
+    {
+      "en": "Light",
+      "it": "luce"
+    },
+    {
+      "en": "Darkness",
+      "it": "tenebre, oscurità"
+    },
+    {
+      "en": "spring",
+      "it": "primavera"
+    },
+    {
+      "en": "hope",
+      "it": "speranza"
+    },
+    {
+      "en": "winter",
+      "it": "inverno"
+    },
+    {
+      "en": "despair",
+      "it": "disperazione"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "before",
+      "it": "davanti a"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "direct",
+      "it": "dritto, direttamente"
+    },
+    {
+      "en": "Heaven",
+      "it": "Paradiso, cielo"
+    },
+    {
+      "en": "way",
+      "it": "direzione"
+    },
+    {
+      "en": "short",
+      "it": "breve (in short: insomma)"
+    },
+    {
+      "en": "period",
+      "it": "periodo"
+    },
+    {
+      "en": "far",
+      "it": "lontano (so far: a tal punto)"
+    },
+    {
+      "en": "like",
+      "it": "simile a"
+    },
+    {
+      "en": "present",
+      "it": "attuale, presente"
+    },
+    {
+      "en": "noisiest",
+      "it": "più chiassoso"
+    },
+    {
+      "en": "authorities",
+      "it": "autorità"
+    },
+    {
+      "en": "insisted",
+      "it": "insistevano"
+    },
+    {
+      "en": "being",
+      "it": "essere"
+    },
+    {
+      "en": "received",
+      "it": "accolto, giudicato"
+    },
+    {
+      "en": "good",
+      "it": "bene"
+    },
+    {
+      "en": "evil",
+      "it": "male"
+    },
+    {
+      "en": "superlative",
+      "it": "superlativo"
+    },
+    {
+      "en": "degree",
+      "it": "grado"
+    },
+    {
+      "en": "comparison",
+      "it": "comparazione"
+    },
+    {
+      "en": "only",
+      "it": "soltanto"
+    },
+    {
+      "en": "king",
+      "it": "re"
+    },
+    {
+      "en": "large",
+      "it": "grosso, grande"
+    },
+    {
+      "en": "jaw",
+      "it": "mascella"
+    },
+    {
+      "en": "queen",
+      "it": "regina"
+    },
+    {
+      "en": "plain",
+      "it": "insignificante, semplice"
+    },
+    {
+      "en": "face",
+      "it": "viso"
+    },
+    {
+      "en": "throne",
+      "it": "trono"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "fair",
+      "it": "grazioso, bello"
+    },
+    {
+      "en": "France",
+      "it": "Francia"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "countries",
+      "it": "paesi"
+    },
+    {
+      "en": "clearer",
+      "it": "più chiaro"
+    },
+    {
+      "en": "crystal",
+      "it": "cristallo"
+    },
+    {
+      "en": "lords",
+      "it": "signori"
+    },
+    {
+      "en": "State",
+      "it": "stato"
+    },
+    {
+      "en": "preserves",
+      "it": "riserve"
+    },
+    {
+      "en": "loaves",
+      "it": "pani"
+    },
+    {
+      "en": "fishes",
+      "it": "pesci"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "general",
+      "it": "generale"
+    },
+    {
+      "en": "settled",
+      "it": "sistemato, stabilito"
+    },
+    {
+      "en": "ever",
+      "it": "sempre"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "Our",
+      "it": "nostro"
+    },
+    {
+      "en": "Lord",
+      "it": "Signore"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "seventy-five",
+      "it": "settantacinque"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    }
+  ]
+}

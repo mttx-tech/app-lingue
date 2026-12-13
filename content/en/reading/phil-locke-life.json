@@ -1,0 +1,874 @@
+{
+  "id": "en.reading.phil-locke-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of John Locke",
+  "titleIt": "La vita di John Locke",
+  "voice": "en-GB-Wavenet-D",
+  "sentences": [
+    {
+      "en": "John Locke was born on August 29, 1632, in a small village in the southwest of England.",
+      "it": "John Locke nacque il 29 agosto 1632 in un piccolo villaggio nel sud-ovest dell'Inghilterra."
+    },
+    {
+      "en": "His father was a lawyer who fought on the side of Parliament in the English Civil War, so Locke grew up in a time of violent conflict between the king and his opponents.",
+      "it": "Suo padre era un avvocato che combatté dalla parte del Parlamento nella guerra civile inglese, così Locke crebbe in un periodo di violento conflitto tra il re e i suoi oppositori."
+    },
+    {
+      "en": "He studied at Oxford, where he found the traditional philosophy boring and became more interested in science and medicine.",
+      "it": "Studiò a Oxford, dove trovò noiosa la filosofia tradizionale e si interessò di più alla scienza e alla medicina."
+    },
+    {
+      "en": "In 1666, he met Lord Ashley, later the Earl of Shaftesbury, one of the most powerful politicians in England.",
+      "it": "Nel 1666 conobbe Lord Ashley, poi conte di Shaftesbury, uno dei politici più potenti d'Inghilterra.",
+      "p": true
+    },
+    {
+      "en": "Locke became his doctor, his adviser, and his friend, and he once saved his life by organizing a dangerous operation on his liver.",
+      "it": "Locke diventò il suo medico, il suo consigliere e il suo amico, e una volta gli salvò la vita organizzando una pericolosa operazione al fegato."
+    },
+    {
+      "en": "Through Shaftesbury, he entered the world of politics, but when his patron was accused of plotting against the king, both men had to flee.",
+      "it": "Grazie a Shaftesbury entrò nel mondo della politica, ma quando il suo protettore fu accusato di complottare contro il re, entrambi dovettero fuggire."
+    },
+    {
+      "en": "In 1683, Locke escaped to the Netherlands, where he lived in exile for more than five years, sometimes under a false name.",
+      "it": "Nel 1683 Locke scappò nei Paesi Bassi, dove visse in esilio per più di cinque anni, a volte sotto falso nome."
+    },
+    {
+      "en": "He returned to England in 1689, after the Glorious Revolution had replaced King James II with William and Mary.",
+      "it": "Tornò in Inghilterra nel 1689, dopo che la Gloriosa rivoluzione aveva sostituito il re Giacomo II con Guglielmo e Maria.",
+      "p": true
+    },
+    {
+      "en": "At the age of fifty-seven, he suddenly published the books he had been writing for years, and he became famous almost overnight.",
+      "it": "A cinquantasette anni pubblicò all'improvviso i libri che scriveva da anni e diventò famoso quasi da un giorno all'altro."
+    },
+    {
+      "en": "His political works, however, appeared without his name, and he denied writing them almost until his death.",
+      "it": "Le sue opere politiche, però, uscirono senza il suo nome, e lui negò di averle scritte quasi fino alla morte."
+    },
+    {
+      "en": "He never married, and he spent his last years in a country house in Essex, as the guest of his friend Lady Masham.",
+      "it": "Non si sposò mai e passò gli ultimi anni in una casa di campagna nell'Essex, ospite della sua amica Lady Masham."
+    },
+    {
+      "en": "He died there on October 28, 1704, while she was reading the Psalms to him.",
+      "it": "Morì lì il 28 ottobre 1704, mentre lei gli leggeva i Salmi."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "John Locke",
+      "it": "John Locke"
+    },
+    {
+      "en": "was born",
+      "it": "nacque"
+    },
+    {
+      "en": "on August 29, 1632",
+      "it": "il 29 agosto 1632"
+    },
+    {
+      "en": "a small village",
+      "it": "un piccolo villaggio"
+    },
+    {
+      "en": "in the southwest of England",
+      "it": "nel sud-ovest dell'Inghilterra"
+    },
+    {
+      "en": "a lawyer",
+      "it": "un avvocato"
+    },
+    {
+      "en": "fought on the side of Parliament",
+      "it": "combatté dalla parte del Parlamento"
+    },
+    {
+      "en": "the English Civil War",
+      "it": "la guerra civile inglese"
+    },
+    {
+      "en": "grew up",
+      "it": "crebbe"
+    },
+    {
+      "en": "in a time of violent conflict",
+      "it": "in un periodo di violento conflitto"
+    },
+    {
+      "en": "the king and his opponents",
+      "it": "il re e i suoi oppositori"
+    },
+    {
+      "en": "studied at Oxford",
+      "it": "studiò a Oxford"
+    },
+    {
+      "en": "the traditional philosophy",
+      "it": "la filosofia tradizionale"
+    },
+    {
+      "en": "became more interested in",
+      "it": "si interessò di più a"
+    },
+    {
+      "en": "science and medicine",
+      "it": "la scienza e la medicina"
+    },
+    {
+      "en": "in 1666",
+      "it": "nel 1666"
+    },
+    {
+      "en": "Lord Ashley",
+      "it": "Lord Ashley (politico inglese)"
+    },
+    {
+      "en": "the Earl of Shaftesbury",
+      "it": "il conte di Shaftesbury"
+    },
+    {
+      "en": "one of the most powerful politicians",
+      "it": "uno dei politici più potenti"
+    },
+    {
+      "en": "his doctor, his adviser, and his friend",
+      "it": "il suo medico, il suo consigliere e il suo amico"
+    },
+    {
+      "en": "saved his life",
+      "it": "gli salvò la vita"
+    },
+    {
+      "en": "by organizing a dangerous operation",
+      "it": "organizzando una pericolosa operazione"
+    },
+    {
+      "en": "on his liver",
+      "it": "al fegato"
+    },
+    {
+      "en": "entered the world of politics",
+      "it": "entrò nel mondo della politica"
+    },
+    {
+      "en": "his patron",
+      "it": "il suo protettore"
+    },
+    {
+      "en": "was accused of plotting against the king",
+      "it": "fu accusato di complottare contro il re"
+    },
+    {
+      "en": "both men had to flee",
+      "it": "entrambi dovettero fuggire"
+    },
+    {
+      "en": "in 1683",
+      "it": "nel 1683"
+    },
+    {
+      "en": "escaped to the Netherlands",
+      "it": "scappò nei Paesi Bassi"
+    },
+    {
+      "en": "lived in exile",
+      "it": "visse in esilio"
+    },
+    {
+      "en": "for more than five years",
+      "it": "per più di cinque anni"
+    },
+    {
+      "en": "under a false name",
+      "it": "sotto falso nome"
+    },
+    {
+      "en": "returned to England",
+      "it": "tornò in Inghilterra"
+    },
+    {
+      "en": "in 1689",
+      "it": "nel 1689"
+    },
+    {
+      "en": "the Glorious Revolution",
+      "it": "la Gloriosa rivoluzione"
+    },
+    {
+      "en": "had replaced",
+      "it": "aveva sostituito"
+    },
+    {
+      "en": "King James II",
+      "it": "il re Giacomo II"
+    },
+    {
+      "en": "William and Mary",
+      "it": "Guglielmo e Maria (sovrani d'Inghilterra)"
+    },
+    {
+      "en": "at the age of fifty-seven",
+      "it": "a cinquantasette anni"
+    },
+    {
+      "en": "the books he had been writing for years",
+      "it": "i libri che scriveva da anni"
+    },
+    {
+      "en": "became famous almost overnight",
+      "it": "diventò famoso quasi da un giorno all'altro"
+    },
+    {
+      "en": "his political works",
+      "it": "le sue opere politiche"
+    },
+    {
+      "en": "appeared without his name",
+      "it": "uscirono senza il suo nome"
+    },
+    {
+      "en": "denied writing them",
+      "it": "negò di averle scritte"
+    },
+    {
+      "en": "almost until his death",
+      "it": "quasi fino alla morte"
+    },
+    {
+      "en": "never married",
+      "it": "non si sposò mai"
+    },
+    {
+      "en": "his last years",
+      "it": "gli ultimi anni"
+    },
+    {
+      "en": "a country house in Essex",
+      "it": "una casa di campagna nell'Essex"
+    },
+    {
+      "en": "as the guest of",
+      "it": "ospite di"
+    },
+    {
+      "en": "Lady Masham",
+      "it": "Lady Masham (filosofa inglese, amica di Locke)"
+    },
+    {
+      "en": "on October 28, 1704",
+      "it": "il 28 ottobre 1704"
+    },
+    {
+      "en": "was reading the Psalms to him",
+      "it": "gli leggeva i Salmi"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "John",
+      "it": "John (nome)"
+    },
+    {
+      "en": "Locke",
+      "it": "Locke (cognome)"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "August",
+      "it": "agosto"
+    },
+    {
+      "en": "29",
+      "it": "29"
+    },
+    {
+      "en": "1632",
+      "it": "1632"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "village",
+      "it": "villaggio"
+    },
+    {
+      "en": "southwest",
+      "it": "sud-ovest"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "lawyer",
+      "it": "avvocato"
+    },
+    {
+      "en": "fought",
+      "it": "combatté"
+    },
+    {
+      "en": "side",
+      "it": "parte"
+    },
+    {
+      "en": "Parliament",
+      "it": "Parlamento"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "Civil",
+      "it": "civile"
+    },
+    {
+      "en": "War",
+      "it": "guerra"
+    },
+    {
+      "en": "grew",
+      "it": "crebbe"
+    },
+    {
+      "en": "time",
+      "it": "periodo, tempo"
+    },
+    {
+      "en": "violent",
+      "it": "violento"
+    },
+    {
+      "en": "conflict",
+      "it": "conflitto"
+    },
+    {
+      "en": "king",
+      "it": "re"
+    },
+    {
+      "en": "opponents",
+      "it": "oppositori"
+    },
+    {
+      "en": "studied",
+      "it": "studiò"
+    },
+    {
+      "en": "Oxford",
+      "it": "Oxford (università inglese)"
+    },
+    {
+      "en": "found",
+      "it": "trovò"
+    },
+    {
+      "en": "traditional",
+      "it": "tradizionale"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "boring",
+      "it": "noioso"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "interested",
+      "it": "interessato"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "medicine",
+      "it": "medicina"
+    },
+    {
+      "en": "1666",
+      "it": "1666"
+    },
+    {
+      "en": "met",
+      "it": "conobbe"
+    },
+    {
+      "en": "Lord",
+      "it": "Lord (titolo nobiliare)"
+    },
+    {
+      "en": "Ashley",
+      "it": "Ashley (cognome)"
+    },
+    {
+      "en": "later",
+      "it": "poi"
+    },
+    {
+      "en": "Earl",
+      "it": "conte"
+    },
+    {
+      "en": "Shaftesbury",
+      "it": "Shaftesbury"
+    },
+    {
+      "en": "powerful",
+      "it": "potente"
+    },
+    {
+      "en": "politicians",
+      "it": "politici"
+    },
+    {
+      "en": "doctor",
+      "it": "medico"
+    },
+    {
+      "en": "adviser",
+      "it": "consigliere"
+    },
+    {
+      "en": "friend",
+      "it": "amico"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "saved",
+      "it": "salvò"
+    },
+    {
+      "en": "organizing",
+      "it": "organizzando"
+    },
+    {
+      "en": "dangerous",
+      "it": "pericoloso"
+    },
+    {
+      "en": "operation",
+      "it": "operazione"
+    },
+    {
+      "en": "liver",
+      "it": "fegato"
+    },
+    {
+      "en": "through",
+      "it": "grazie a"
+    },
+    {
+      "en": "entered",
+      "it": "entrò"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "politics",
+      "it": "politica"
+    },
+    {
+      "en": "patron",
+      "it": "protettore"
+    },
+    {
+      "en": "accused",
+      "it": "accusato"
+    },
+    {
+      "en": "plotting",
+      "it": "complottare"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "flee",
+      "it": "fuggire"
+    },
+    {
+      "en": "1683",
+      "it": "1683"
+    },
+    {
+      "en": "escaped",
+      "it": "scappò"
+    },
+    {
+      "en": "Netherlands",
+      "it": "Paesi Bassi"
+    },
+    {
+      "en": "lived",
+      "it": "visse"
+    },
+    {
+      "en": "exile",
+      "it": "esilio"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "false",
+      "it": "falso"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "returned",
+      "it": "tornò"
+    },
+    {
+      "en": "1689",
+      "it": "1689"
+    },
+    {
+      "en": "Glorious",
+      "it": "glorioso"
+    },
+    {
+      "en": "Revolution",
+      "it": "rivoluzione"
+    },
+    {
+      "en": "replaced",
+      "it": "sostituito"
+    },
+    {
+      "en": "James",
+      "it": "Giacomo"
+    },
+    {
+      "en": "II",
+      "it": "secondo"
+    },
+    {
+      "en": "William",
+      "it": "Guglielmo"
+    },
+    {
+      "en": "Mary",
+      "it": "Maria"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "fifty-seven",
+      "it": "cinquantasette"
+    },
+    {
+      "en": "suddenly",
+      "it": "all'improvviso"
+    },
+    {
+      "en": "published",
+      "it": "pubblicò"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "writing",
+      "it": "scrivendo"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "overnight",
+      "it": "da un giorno all'altro"
+    },
+    {
+      "en": "political",
+      "it": "politico"
+    },
+    {
+      "en": "works",
+      "it": "opere"
+    },
+    {
+      "en": "however",
+      "it": "però"
+    },
+    {
+      "en": "appeared",
+      "it": "uscirono"
+    },
+    {
+      "en": "denied",
+      "it": "negò"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "married",
+      "it": "sposato"
+    },
+    {
+      "en": "spent",
+      "it": "passò"
+    },
+    {
+      "en": "last",
+      "it": "ultimo"
+    },
+    {
+      "en": "country",
+      "it": "campagna"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "Essex",
+      "it": "Essex (contea inglese)"
+    },
+    {
+      "en": "guest",
+      "it": "ospite"
+    },
+    {
+      "en": "Lady",
+      "it": "Lady (titolo nobiliare)"
+    },
+    {
+      "en": "Masham",
+      "it": "Masham (cognome)"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "October",
+      "it": "ottobre"
+    },
+    {
+      "en": "28",
+      "it": "28"
+    },
+    {
+      "en": "1704",
+      "it": "1704"
+    },
+    {
+      "en": "reading",
+      "it": "leggendo"
+    },
+    {
+      "en": "Psalms",
+      "it": "Salmi"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    }
+  ]
+}

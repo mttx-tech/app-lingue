@@ -1,0 +1,822 @@
+{
+  "id": "en.reading.phil-hume-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "From the Treatise to the Dialogues",
+  "titleIt": "Dal Trattato ai Dialoghi",
+  "voice": "en-GB-Wavenet-O",
+  "sentences": [
+    {
+      "en": "Hume's first book, A Treatise of Human Nature, was published in three volumes in 1739 and 1740.",
+      "it": "Il primo libro di Hume, il Trattato sulla natura umana, fu pubblicato in tre volumi tra il 1739 e il 1740."
+    },
+    {
+      "en": "It deals with knowledge, emotions, and morality, and today it is considered one of the greatest works of philosophy ever written in English.",
+      "it": "Tratta della conoscenza, delle emozioni e della morale, e oggi è considerato una delle più grandi opere di filosofia mai scritte in inglese."
+    },
+    {
+      "en": "Disappointed by its failure, Hume decided that the problem was not the content but the style, which was too long and difficult.",
+      "it": "Deluso dall'insuccesso, Hume decise che il problema non era il contenuto ma lo stile, troppo lungo e difficile."
+    },
+    {
+      "en": "He therefore rewrote its main ideas in two shorter and clearer books: An Enquiry Concerning Human Understanding and An Enquiry Concerning the Principles of Morals.",
+      "it": "Riscrisse quindi le idee principali in due libri più brevi e chiari: la Ricerca sull'intelletto umano e la Ricerca sui principi della morale."
+    },
+    {
+      "en": "The first Enquiry contains a famous chapter on miracles.",
+      "it": "La prima Ricerca contiene un famoso capitolo sui miracoli.",
+      "p": true
+    },
+    {
+      "en": "Hume argued that a wise person should always compare the evidence: since the laws of nature are confirmed by countless experiences, it is always more likely that a witness is mistaken or lying than that a miracle really happened.",
+      "it": "Hume sosteneva che una persona saggia deve sempre confrontare le prove: poiché le leggi della natura sono confermate da innumerevoli esperienze, è sempre più probabile che un testimone si sbagli o menta piuttosto che un miracolo sia accaduto davvero."
+    },
+    {
+      "en": "In his lifetime, however, Hume was best known as a historian.",
+      "it": "In vita, però, Hume era noto soprattutto come storico.",
+      "p": true
+    },
+    {
+      "en": "His six-volume History of England remained a bestseller for decades and was the standard history of the country for many years.",
+      "it": "La sua Storia d'Inghilterra in sei volumi rimase un successo editoriale per decenni e fu la storia di riferimento del paese per molti anni."
+    },
+    {
+      "en": "He also wrote popular essays on politics, economics, and taste, including a short essay defending the right to commit suicide.",
+      "it": "Scrisse anche saggi molto letti di politica, di economia e sul gusto, tra cui un breve saggio che difendeva il diritto al suicidio."
+    },
+    {
+      "en": "His most daring work, the Dialogues Concerning Natural Religion, discusses whether the order of the universe proves the existence of God.",
+      "it": "La sua opera più audace, i Dialoghi sulla religione naturale, discute se l'ordine dell'universo dimostri l'esistenza di Dio."
+    },
+    {
+      "en": "Hume knew that it was too dangerous to publish it during his lifetime, so he arranged for it to appear three years after his death.",
+      "it": "Hume sapeva che pubblicarla in vita era troppo pericoloso, quindi fece in modo che uscisse tre anni dopo la sua morte."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Hume's first book",
+      "it": "il primo libro di Hume"
+    },
+    {
+      "en": "A Treatise of Human Nature",
+      "it": "Trattato sulla natura umana"
+    },
+    {
+      "en": "was published in three volumes",
+      "it": "fu pubblicato in tre volumi"
+    },
+    {
+      "en": "in 1739 and 1740",
+      "it": "tra il 1739 e il 1740"
+    },
+    {
+      "en": "deals with",
+      "it": "tratta di"
+    },
+    {
+      "en": "knowledge, emotions, and morality",
+      "it": "la conoscenza, le emozioni e la morale"
+    },
+    {
+      "en": "is considered",
+      "it": "è considerato"
+    },
+    {
+      "en": "one of the greatest works of philosophy",
+      "it": "una delle più grandi opere di filosofia"
+    },
+    {
+      "en": "ever written in English",
+      "it": "mai scritte in inglese"
+    },
+    {
+      "en": "disappointed by its failure",
+      "it": "deluso dall'insuccesso"
+    },
+    {
+      "en": "not the content but the style",
+      "it": "non il contenuto ma lo stile"
+    },
+    {
+      "en": "too long and difficult",
+      "it": "troppo lungo e difficile"
+    },
+    {
+      "en": "rewrote its main ideas",
+      "it": "riscrisse le idee principali"
+    },
+    {
+      "en": "two shorter and clearer books",
+      "it": "due libri più brevi e chiari"
+    },
+    {
+      "en": "An Enquiry Concerning Human Understanding",
+      "it": "Ricerca sull'intelletto umano"
+    },
+    {
+      "en": "An Enquiry Concerning the Principles of Morals",
+      "it": "Ricerca sui principi della morale"
+    },
+    {
+      "en": "the first Enquiry",
+      "it": "la prima Ricerca"
+    },
+    {
+      "en": "a famous chapter on miracles",
+      "it": "un famoso capitolo sui miracoli"
+    },
+    {
+      "en": "a wise person",
+      "it": "una persona saggia"
+    },
+    {
+      "en": "should always compare the evidence",
+      "it": "deve sempre confrontare le prove"
+    },
+    {
+      "en": "the laws of nature",
+      "it": "le leggi della natura"
+    },
+    {
+      "en": "are confirmed by countless experiences",
+      "it": "sono confermate da innumerevoli esperienze"
+    },
+    {
+      "en": "it is always more likely that",
+      "it": "è sempre più probabile che"
+    },
+    {
+      "en": "a witness is mistaken or lying",
+      "it": "un testimone si sbagli o menta"
+    },
+    {
+      "en": "a miracle really happened",
+      "it": "un miracolo sia accaduto davvero"
+    },
+    {
+      "en": "in his lifetime",
+      "it": "in vita"
+    },
+    {
+      "en": "was best known as a historian",
+      "it": "era noto soprattutto come storico"
+    },
+    {
+      "en": "his six-volume History of England",
+      "it": "la sua Storia d'Inghilterra in sei volumi"
+    },
+    {
+      "en": "remained a bestseller for decades",
+      "it": "rimase un successo editoriale per decenni"
+    },
+    {
+      "en": "the standard history of the country",
+      "it": "la storia di riferimento del paese"
+    },
+    {
+      "en": "for many years",
+      "it": "per molti anni"
+    },
+    {
+      "en": "popular essays",
+      "it": "saggi molto letti"
+    },
+    {
+      "en": "politics, economics, and taste",
+      "it": "la politica, l'economia e il gusto"
+    },
+    {
+      "en": "a short essay defending",
+      "it": "un breve saggio che difendeva"
+    },
+    {
+      "en": "the right to commit suicide",
+      "it": "il diritto al suicidio"
+    },
+    {
+      "en": "his most daring work",
+      "it": "la sua opera più audace"
+    },
+    {
+      "en": "the Dialogues Concerning Natural Religion",
+      "it": "i Dialoghi sulla religione naturale"
+    },
+    {
+      "en": "discusses whether",
+      "it": "discute se"
+    },
+    {
+      "en": "the order of the universe",
+      "it": "l'ordine dell'universo"
+    },
+    {
+      "en": "proves the existence of God",
+      "it": "dimostra l'esistenza di Dio"
+    },
+    {
+      "en": "too dangerous to publish it",
+      "it": "troppo pericoloso pubblicarla"
+    },
+    {
+      "en": "during his lifetime",
+      "it": "in vita"
+    },
+    {
+      "en": "arranged for it to appear",
+      "it": "fece in modo che uscisse"
+    },
+    {
+      "en": "three years after his death",
+      "it": "tre anni dopo la sua morte"
+    },
+    {
+      "en": "Treatise",
+      "it": "trattato"
+    },
+    {
+      "en": "Dialogues",
+      "it": "dialoghi"
+    },
+    {
+      "en": "Hume's",
+      "it": "di Hume"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "Human",
+      "it": "umano"
+    },
+    {
+      "en": "Nature",
+      "it": "natura"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "volumes",
+      "it": "volumi"
+    },
+    {
+      "en": "1739",
+      "it": "1739"
+    },
+    {
+      "en": "1740",
+      "it": "1740"
+    },
+    {
+      "en": "deals",
+      "it": "tratta"
+    },
+    {
+      "en": "knowledge",
+      "it": "conoscenza"
+    },
+    {
+      "en": "emotions",
+      "it": "emozioni"
+    },
+    {
+      "en": "morality",
+      "it": "morale"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "greatest",
+      "it": "più grande"
+    },
+    {
+      "en": "works",
+      "it": "opere"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "ever",
+      "it": "mai"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "disappointed",
+      "it": "deluso"
+    },
+    {
+      "en": "failure",
+      "it": "insuccesso"
+    },
+    {
+      "en": "Hume",
+      "it": "Hume (cognome)"
+    },
+    {
+      "en": "decided",
+      "it": "decise"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "content",
+      "it": "contenuto"
+    },
+    {
+      "en": "style",
+      "it": "stile"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "therefore",
+      "it": "quindi"
+    },
+    {
+      "en": "rewrote",
+      "it": "riscrisse"
+    },
+    {
+      "en": "main",
+      "it": "principale"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "shorter",
+      "it": "più breve"
+    },
+    {
+      "en": "clearer",
+      "it": "più chiaro"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "Enquiry",
+      "it": "ricerca (grafia britannica di inquiry)"
+    },
+    {
+      "en": "Concerning",
+      "it": "su, riguardo a"
+    },
+    {
+      "en": "Understanding",
+      "it": "intelletto"
+    },
+    {
+      "en": "Principles",
+      "it": "principi"
+    },
+    {
+      "en": "Morals",
+      "it": "morale"
+    },
+    {
+      "en": "contains",
+      "it": "contiene"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "chapter",
+      "it": "capitolo"
+    },
+    {
+      "en": "miracles",
+      "it": "miracoli"
+    },
+    {
+      "en": "argued",
+      "it": "sosteneva"
+    },
+    {
+      "en": "wise",
+      "it": "saggio"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "compare",
+      "it": "confrontare"
+    },
+    {
+      "en": "evidence",
+      "it": "prove"
+    },
+    {
+      "en": "since",
+      "it": "poiché"
+    },
+    {
+      "en": "laws",
+      "it": "leggi"
+    },
+    {
+      "en": "confirmed",
+      "it": "confermato"
+    },
+    {
+      "en": "countless",
+      "it": "innumerevole"
+    },
+    {
+      "en": "experiences",
+      "it": "esperienze"
+    },
+    {
+      "en": "likely",
+      "it": "probabile"
+    },
+    {
+      "en": "witness",
+      "it": "testimone"
+    },
+    {
+      "en": "mistaken",
+      "it": "che si sbaglia"
+    },
+    {
+      "en": "lying",
+      "it": "mentendo"
+    },
+    {
+      "en": "miracle",
+      "it": "miracolo"
+    },
+    {
+      "en": "really",
+      "it": "davvero"
+    },
+    {
+      "en": "happened",
+      "it": "accaduto"
+    },
+    {
+      "en": "lifetime",
+      "it": "vita"
+    },
+    {
+      "en": "however",
+      "it": "però"
+    },
+    {
+      "en": "best",
+      "it": "meglio (best known: noto soprattutto)"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "historian",
+      "it": "storico"
+    },
+    {
+      "en": "six-volume",
+      "it": "in sei volumi"
+    },
+    {
+      "en": "History",
+      "it": "storia"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "remained",
+      "it": "rimase"
+    },
+    {
+      "en": "bestseller",
+      "it": "successo editoriale"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "standard",
+      "it": "di riferimento"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "popular",
+      "it": "popolare, molto letto"
+    },
+    {
+      "en": "essays",
+      "it": "saggi"
+    },
+    {
+      "en": "politics",
+      "it": "politica"
+    },
+    {
+      "en": "economics",
+      "it": "economia"
+    },
+    {
+      "en": "taste",
+      "it": "gusto"
+    },
+    {
+      "en": "including",
+      "it": "tra cui"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "essay",
+      "it": "saggio"
+    },
+    {
+      "en": "defending",
+      "it": "che difendeva"
+    },
+    {
+      "en": "right",
+      "it": "diritto"
+    },
+    {
+      "en": "commit",
+      "it": "commettere"
+    },
+    {
+      "en": "suicide",
+      "it": "suicidio"
+    },
+    {
+      "en": "daring",
+      "it": "audace"
+    },
+    {
+      "en": "work",
+      "it": "opera"
+    },
+    {
+      "en": "Natural",
+      "it": "naturale"
+    },
+    {
+      "en": "Religion",
+      "it": "religione"
+    },
+    {
+      "en": "discusses",
+      "it": "discute"
+    },
+    {
+      "en": "whether",
+      "it": "se"
+    },
+    {
+      "en": "order",
+      "it": "ordine"
+    },
+    {
+      "en": "universe",
+      "it": "universo"
+    },
+    {
+      "en": "proves",
+      "it": "dimostra"
+    },
+    {
+      "en": "existence",
+      "it": "esistenza"
+    },
+    {
+      "en": "God",
+      "it": "Dio"
+    },
+    {
+      "en": "knew",
+      "it": "sapeva"
+    },
+    {
+      "en": "dangerous",
+      "it": "pericoloso"
+    },
+    {
+      "en": "publish",
+      "it": "pubblicare"
+    },
+    {
+      "en": "arranged",
+      "it": "organizzò, fece in modo"
+    },
+    {
+      "en": "appear",
+      "it": "uscire"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    }
+  ]
+}

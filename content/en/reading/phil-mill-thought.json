@@ -1,0 +1,814 @@
+{
+  "id": "en.reading.phil-mill-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Liberty and Happiness",
+  "titleIt": "Libertà e felicità",
+  "voice": "en-GB-Neural2-O",
+  "sentences": [
+    {
+      "en": "Mill grew up as a utilitarian: he believed that an action is right if it increases happiness and wrong if it produces the opposite.",
+      "it": "Mill crebbe da utilitarista: pensava che un'azione sia giusta se aumenta la felicità e sbagliata se produce il contrario."
+    },
+    {
+      "en": "Bentham had treated all pleasures as equal, so that, in theory, a simple game could be worth as much as great poetry.",
+      "it": "Bentham aveva trattato tutti i piaceri come uguali, tanto che, in teoria, un gioco semplice poteva valere quanto la grande poesia."
+    },
+    {
+      "en": "Mill disagreed, arguing that the pleasures of the mind are of a higher quality than those of the body.",
+      "it": "Mill non era d'accordo e sosteneva che i piaceri della mente sono di qualità superiore a quelli del corpo."
+    },
+    {
+      "en": "In his own words, \"It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.\"",
+      "it": "Con le sue parole: «È meglio essere un essere umano insoddisfatto che un maiale soddisfatto; meglio essere Socrate insoddisfatto che uno stolto soddisfatto»."
+    },
+    {
+      "en": "His most influential idea, however, concerns freedom.",
+      "it": "La sua idea più influente, però, riguarda la libertà.",
+      "p": true
+    },
+    {
+      "en": "In a democracy, the danger is no longer only a cruel king, but also what Mill called \"the tyranny of the majority\": the pressure of public opinion that forces everyone to think and live in the same way.",
+      "it": "In una democrazia il pericolo non è più soltanto un re crudele, ma anche quella che Mill chiamava «la tirannia della maggioranza»: la pressione dell'opinione pubblica che costringe tutti a pensare e a vivere allo stesso modo."
+    },
+    {
+      "en": "Against this danger, he proposed a simple rule, now known as the harm principle: society may limit a person's freedom only to prevent harm to others.",
+      "it": "Contro questo pericolo propose una regola semplice, oggi nota come principio del danno: la società può limitare la libertà di una persona solo per impedire che danneggi gli altri."
+    },
+    {
+      "en": "As long as you do not hurt anyone else, you should be free to live your life as you choose, even if others think your choices are foolish.",
+      "it": "Finché non fai del male a nessun altro, dovresti essere libero di vivere la tua vita come vuoi, anche se gli altri pensano che le tue scelte siano sciocche."
+    },
+    {
+      "en": "Mill also defended complete freedom of thought and discussion.",
+      "it": "Mill difese anche la piena libertà di pensiero e di discussione.",
+      "p": true
+    },
+    {
+      "en": "Even a false opinion is useful, he argued, because when we defend the truth against it, we understand that truth better.",
+      "it": "Anche un'opinione falsa è utile, sosteneva, perché quando difendiamo la verità contro di essa capiamo meglio quella verità."
+    },
+    {
+      "en": "Finally, he applied the same principles to women, arguing that their legal subordination to men was one of the chief obstacles to human progress.",
+      "it": "Infine applicò gli stessi principi alle donne, sostenendo che la loro sottomissione legale agli uomini era uno dei principali ostacoli al progresso umano."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "grew up as a utilitarian",
+      "it": "crebbe da utilitarista"
+    },
+    {
+      "en": "an action is right",
+      "it": "un'azione è giusta"
+    },
+    {
+      "en": "if it increases happiness",
+      "it": "se aumenta la felicità"
+    },
+    {
+      "en": "wrong if it produces the opposite",
+      "it": "sbagliata se produce il contrario"
+    },
+    {
+      "en": "had treated all pleasures as equal",
+      "it": "aveva trattato tutti i piaceri come uguali"
+    },
+    {
+      "en": "in theory",
+      "it": "in teoria"
+    },
+    {
+      "en": "a simple game",
+      "it": "un gioco semplice"
+    },
+    {
+      "en": "could be worth as much as",
+      "it": "poteva valere quanto"
+    },
+    {
+      "en": "great poetry",
+      "it": "la grande poesia"
+    },
+    {
+      "en": "Mill disagreed",
+      "it": "Mill non era d'accordo"
+    },
+    {
+      "en": "the pleasures of the mind",
+      "it": "i piaceri della mente"
+    },
+    {
+      "en": "of a higher quality than",
+      "it": "di qualità superiore a"
+    },
+    {
+      "en": "those of the body",
+      "it": "quelli del corpo"
+    },
+    {
+      "en": "in his own words",
+      "it": "con le sue parole"
+    },
+    {
+      "en": "it is better to be a human being dissatisfied",
+      "it": "è meglio essere un essere umano insoddisfatto"
+    },
+    {
+      "en": "than a pig satisfied",
+      "it": "che un maiale soddisfatto"
+    },
+    {
+      "en": "better to be Socrates dissatisfied",
+      "it": "meglio essere Socrate insoddisfatto"
+    },
+    {
+      "en": "than a fool satisfied",
+      "it": "che uno stolto soddisfatto"
+    },
+    {
+      "en": "his most influential idea",
+      "it": "la sua idea più influente"
+    },
+    {
+      "en": "concerns freedom",
+      "it": "riguarda la libertà"
+    },
+    {
+      "en": "in a democracy",
+      "it": "in una democrazia"
+    },
+    {
+      "en": "the danger is no longer only",
+      "it": "il pericolo non è più soltanto"
+    },
+    {
+      "en": "a cruel king",
+      "it": "un re crudele"
+    },
+    {
+      "en": "the tyranny of the majority",
+      "it": "la tirannia della maggioranza"
+    },
+    {
+      "en": "the pressure of public opinion",
+      "it": "la pressione dell'opinione pubblica"
+    },
+    {
+      "en": "forces everyone to think and live",
+      "it": "costringe tutti a pensare e a vivere"
+    },
+    {
+      "en": "in the same way",
+      "it": "allo stesso modo"
+    },
+    {
+      "en": "against this danger",
+      "it": "contro questo pericolo"
+    },
+    {
+      "en": "a simple rule",
+      "it": "una regola semplice"
+    },
+    {
+      "en": "now known as",
+      "it": "oggi nota come"
+    },
+    {
+      "en": "the harm principle",
+      "it": "il principio del danno"
+    },
+    {
+      "en": "may limit a person's freedom",
+      "it": "può limitare la libertà di una persona"
+    },
+    {
+      "en": "only to prevent harm to others",
+      "it": "solo per impedire che danneggi gli altri"
+    },
+    {
+      "en": "as long as",
+      "it": "finché"
+    },
+    {
+      "en": "you do not hurt anyone else",
+      "it": "non fai del male a nessun altro"
+    },
+    {
+      "en": "free to live your life as you choose",
+      "it": "libero di vivere la tua vita come vuoi"
+    },
+    {
+      "en": "even if others think",
+      "it": "anche se gli altri pensano"
+    },
+    {
+      "en": "your choices are foolish",
+      "it": "le tue scelte sono sciocche"
+    },
+    {
+      "en": "defended complete freedom of thought and discussion",
+      "it": "difese la piena libertà di pensiero e di discussione"
+    },
+    {
+      "en": "even a false opinion is useful",
+      "it": "anche un'opinione falsa è utile"
+    },
+    {
+      "en": "we defend the truth against it",
+      "it": "difendiamo la verità contro di essa"
+    },
+    {
+      "en": "we understand that truth better",
+      "it": "capiamo meglio quella verità"
+    },
+    {
+      "en": "applied the same principles to women",
+      "it": "applicò gli stessi principi alle donne"
+    },
+    {
+      "en": "their legal subordination to men",
+      "it": "la loro sottomissione legale agli uomini"
+    },
+    {
+      "en": "one of the chief obstacles to human progress",
+      "it": "uno dei principali ostacoli al progresso umano"
+    },
+    {
+      "en": "happiness",
+      "it": "felicità"
+    },
+    {
+      "en": "Mill",
+      "it": "Mill (cognome)"
+    },
+    {
+      "en": "grew",
+      "it": "crebbe"
+    },
+    {
+      "en": "utilitarian",
+      "it": "utilitarista"
+    },
+    {
+      "en": "believed",
+      "it": "pensava"
+    },
+    {
+      "en": "action",
+      "it": "azione"
+    },
+    {
+      "en": "right",
+      "it": "giusto"
+    },
+    {
+      "en": "increases",
+      "it": "aumenta"
+    },
+    {
+      "en": "wrong",
+      "it": "sbagliato"
+    },
+    {
+      "en": "produces",
+      "it": "produce"
+    },
+    {
+      "en": "opposite",
+      "it": "contrario"
+    },
+    {
+      "en": "Bentham",
+      "it": "Bentham (cognome)"
+    },
+    {
+      "en": "treated",
+      "it": "trattato"
+    },
+    {
+      "en": "pleasures",
+      "it": "piaceri"
+    },
+    {
+      "en": "equal",
+      "it": "uguale"
+    },
+    {
+      "en": "theory",
+      "it": "teoria"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "game",
+      "it": "gioco"
+    },
+    {
+      "en": "worth",
+      "it": "che vale"
+    },
+    {
+      "en": "much",
+      "it": "molto (as much as: quanto)"
+    },
+    {
+      "en": "great",
+      "it": "grande"
+    },
+    {
+      "en": "poetry",
+      "it": "poesia"
+    },
+    {
+      "en": "disagreed",
+      "it": "non era d'accordo"
+    },
+    {
+      "en": "arguing",
+      "it": "sostenendo"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "higher",
+      "it": "superiore"
+    },
+    {
+      "en": "quality",
+      "it": "qualità"
+    },
+    {
+      "en": "body",
+      "it": "corpo"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "better",
+      "it": "meglio"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "being",
+      "it": "essere"
+    },
+    {
+      "en": "dissatisfied",
+      "it": "insoddisfatto"
+    },
+    {
+      "en": "pig",
+      "it": "maiale"
+    },
+    {
+      "en": "satisfied",
+      "it": "soddisfatto"
+    },
+    {
+      "en": "Socrates",
+      "it": "Socrate"
+    },
+    {
+      "en": "fool",
+      "it": "stolto"
+    },
+    {
+      "en": "influential",
+      "it": "influente"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "however",
+      "it": "però"
+    },
+    {
+      "en": "concerns",
+      "it": "riguarda"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "democracy",
+      "it": "democrazia"
+    },
+    {
+      "en": "danger",
+      "it": "pericolo"
+    },
+    {
+      "en": "longer",
+      "it": "più (no longer: non più)"
+    },
+    {
+      "en": "only",
+      "it": "soltanto"
+    },
+    {
+      "en": "cruel",
+      "it": "crudele"
+    },
+    {
+      "en": "king",
+      "it": "re"
+    },
+    {
+      "en": "called",
+      "it": "chiamava"
+    },
+    {
+      "en": "tyranny",
+      "it": "tirannia"
+    },
+    {
+      "en": "majority",
+      "it": "maggioranza"
+    },
+    {
+      "en": "pressure",
+      "it": "pressione"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "opinion",
+      "it": "opinione"
+    },
+    {
+      "en": "forces",
+      "it": "costringe"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "think",
+      "it": "pensare"
+    },
+    {
+      "en": "live",
+      "it": "vivere"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "proposed",
+      "it": "propose"
+    },
+    {
+      "en": "rule",
+      "it": "regola"
+    },
+    {
+      "en": "now",
+      "it": "oggi, ora"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "harm",
+      "it": "danno"
+    },
+    {
+      "en": "principle",
+      "it": "principio"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "limit",
+      "it": "limitare"
+    },
+    {
+      "en": "person's",
+      "it": "di una persona"
+    },
+    {
+      "en": "prevent",
+      "it": "impedire"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "long",
+      "it": "lungo (as long as: finché)"
+    },
+    {
+      "en": "hurt",
+      "it": "ferire, fare del male"
+    },
+    {
+      "en": "anyone",
+      "it": "nessuno, chiunque"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "choose",
+      "it": "scegli"
+    },
+    {
+      "en": "even",
+      "it": "anche, perfino"
+    },
+    {
+      "en": "choices",
+      "it": "scelte"
+    },
+    {
+      "en": "foolish",
+      "it": "sciocco"
+    },
+    {
+      "en": "defended",
+      "it": "difese"
+    },
+    {
+      "en": "complete",
+      "it": "pieno, completo"
+    },
+    {
+      "en": "thought",
+      "it": "pensiero"
+    },
+    {
+      "en": "discussion",
+      "it": "discussione"
+    },
+    {
+      "en": "false",
+      "it": "falso"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "argued",
+      "it": "sosteneva"
+    },
+    {
+      "en": "defend",
+      "it": "difendiamo"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "understand",
+      "it": "capiamo"
+    },
+    {
+      "en": "finally",
+      "it": "infine"
+    },
+    {
+      "en": "applied",
+      "it": "applicò"
+    },
+    {
+      "en": "principles",
+      "it": "principi"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "legal",
+      "it": "legale"
+    },
+    {
+      "en": "subordination",
+      "it": "sottomissione"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "chief",
+      "it": "principale"
+    },
+    {
+      "en": "obstacles",
+      "it": "ostacoli"
+    },
+    {
+      "en": "progress",
+      "it": "progresso"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    }
+  ]
+}

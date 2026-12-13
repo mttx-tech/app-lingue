@@ -1,0 +1,818 @@
+{
+  "id": "en.reading.phil-hume-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of David Hume",
+  "titleIt": "La vita di David Hume",
+  "voice": "en-GB-Wavenet-O",
+  "sentences": [
+    {
+      "en": "David Hume was born in Edinburgh on May 7, 1711, into a family of minor landowners.",
+      "it": "David Hume nacque a Edimburgo il 7 maggio 1711, in una famiglia di piccoli proprietari terrieri."
+    },
+    {
+      "en": "His father died when he was two, and his mother raised three children on her own.",
+      "it": "Il padre morì quando lui aveva due anni e la madre crebbe da sola tre figli."
+    },
+    {
+      "en": "He entered the University of Edinburgh when he was only about twelve, and his family hoped he would become a lawyer.",
+      "it": "Entrò all'Università di Edimburgo quando aveva solo dodici anni circa, e la famiglia sperava che diventasse avvocato."
+    },
+    {
+      "en": "But Hume cared only about philosophy and literature, and he found the study of law unbearable.",
+      "it": "Ma a Hume importavano solo la filosofia e la letteratura, e trovava insopportabile lo studio del diritto."
+    },
+    {
+      "en": "He studied so intensely that, at eighteen, he suffered a kind of nervous breakdown.",
+      "it": "Studiò con tale intensità che a diciotto anni ebbe una specie di esaurimento nervoso.",
+      "p": true
+    },
+    {
+      "en": "After recovering, he moved to a quiet town in France, where he lived cheaply and wrote his first masterpiece, A Treatise of Human Nature.",
+      "it": "Dopo essersi ripreso si trasferì in una tranquilla cittadina della Francia, dove visse spendendo poco e scrisse il suo primo capolavoro, il Trattato sulla natura umana."
+    },
+    {
+      "en": "He was only twenty-eight when it appeared, but almost nobody read it; in his own words, \"it fell dead-born from the press.\"",
+      "it": "Aveva solo ventotto anni quando uscì, ma quasi nessuno lo lesse; con le sue parole, «nacque morto dalla tipografia»."
+    },
+    {
+      "en": "Because of his reputation as a sceptic and an enemy of religion, he never managed to become a university professor.",
+      "it": "A causa della sua fama di scettico e di nemico della religione non riuscì mai a diventare professore universitario.",
+      "p": true
+    },
+    {
+      "en": "Instead, he worked as a tutor, a secretary, and a librarian in Edinburgh, where he wrote a long History of England that finally made him rich and famous.",
+      "it": "Lavorò invece come precettore, segretario e bibliotecario a Edimburgo, dove scrisse una lunga Storia d'Inghilterra che finalmente lo rese ricco e famoso."
+    },
+    {
+      "en": "In the 1760s, he worked at the British embassy in Paris, where the elegant society of the city welcomed him warmly and called him \"le bon David.\"",
+      "it": "Negli anni Sessanta del Settecento lavorò all'ambasciata britannica di Parigi, dove l'elegante società della città lo accolse calorosamente e lo chiamò «le bon David»."
+    },
+    {
+      "en": "Hume was famous for his good humour, and his closest friend was the economist Adam Smith.",
+      "it": "Hume era famoso per il suo buon umore, e il suo amico più caro era l'economista Adam Smith."
+    },
+    {
+      "en": "He died in Edinburgh on August 25, 1776, so calmly and cheerfully that many visitors were amazed that a man without religious faith could face death so peacefully.",
+      "it": "Morì a Edimburgo il 25 agosto 1776, con tale calma e serenità che molti visitatori si stupirono che un uomo senza fede religiosa potesse affrontare la morte così in pace."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "David Hume",
+      "it": "David Hume"
+    },
+    {
+      "en": "was born in Edinburgh",
+      "it": "nacque a Edimburgo"
+    },
+    {
+      "en": "on May 7, 1711",
+      "it": "il 7 maggio 1711"
+    },
+    {
+      "en": "a family of minor landowners",
+      "it": "una famiglia di piccoli proprietari terrieri"
+    },
+    {
+      "en": "when he was two",
+      "it": "quando aveva due anni"
+    },
+    {
+      "en": "raised three children on her own",
+      "it": "crebbe da sola tre figli"
+    },
+    {
+      "en": "entered the University of Edinburgh",
+      "it": "entrò all'Università di Edimburgo"
+    },
+    {
+      "en": "about twelve",
+      "it": "circa dodici anni"
+    },
+    {
+      "en": "hoped he would become a lawyer",
+      "it": "sperava che diventasse avvocato"
+    },
+    {
+      "en": "cared only about philosophy and literature",
+      "it": "gli importavano solo la filosofia e la letteratura"
+    },
+    {
+      "en": "found the study of law unbearable",
+      "it": "trovava insopportabile lo studio del diritto"
+    },
+    {
+      "en": "studied so intensely that",
+      "it": "studiò con tale intensità che"
+    },
+    {
+      "en": "at eighteen",
+      "it": "a diciotto anni"
+    },
+    {
+      "en": "suffered a kind of nervous breakdown",
+      "it": "ebbe una specie di esaurimento nervoso"
+    },
+    {
+      "en": "after recovering",
+      "it": "dopo essersi ripreso"
+    },
+    {
+      "en": "moved to a quiet town in France",
+      "it": "si trasferì in una tranquilla cittadina della Francia"
+    },
+    {
+      "en": "lived cheaply",
+      "it": "visse spendendo poco"
+    },
+    {
+      "en": "his first masterpiece",
+      "it": "il suo primo capolavoro"
+    },
+    {
+      "en": "A Treatise of Human Nature",
+      "it": "Trattato sulla natura umana"
+    },
+    {
+      "en": "only twenty-eight",
+      "it": "solo ventotto anni"
+    },
+    {
+      "en": "when it appeared",
+      "it": "quando uscì"
+    },
+    {
+      "en": "almost nobody read it",
+      "it": "quasi nessuno lo lesse"
+    },
+    {
+      "en": "in his own words",
+      "it": "con le sue parole"
+    },
+    {
+      "en": "it fell dead-born from the press",
+      "it": "nacque morto dalla tipografia"
+    },
+    {
+      "en": "because of his reputation",
+      "it": "a causa della sua fama"
+    },
+    {
+      "en": "as a sceptic",
+      "it": "di scettico"
+    },
+    {
+      "en": "an enemy of religion",
+      "it": "un nemico della religione"
+    },
+    {
+      "en": "never managed to become",
+      "it": "non riuscì mai a diventare"
+    },
+    {
+      "en": "a university professor",
+      "it": "un professore universitario"
+    },
+    {
+      "en": "a tutor, a secretary, and a librarian",
+      "it": "precettore, segretario e bibliotecario"
+    },
+    {
+      "en": "a long History of England",
+      "it": "una lunga Storia d'Inghilterra"
+    },
+    {
+      "en": "finally made him rich and famous",
+      "it": "finalmente lo rese ricco e famoso"
+    },
+    {
+      "en": "in the 1760s",
+      "it": "negli anni Sessanta del Settecento"
+    },
+    {
+      "en": "the British embassy in Paris",
+      "it": "l'ambasciata britannica di Parigi"
+    },
+    {
+      "en": "the elegant society of the city",
+      "it": "l'elegante società della città"
+    },
+    {
+      "en": "welcomed him warmly",
+      "it": "lo accolse calorosamente"
+    },
+    {
+      "en": "le bon David",
+      "it": "il buon David (in francese)"
+    },
+    {
+      "en": "famous for his good humour",
+      "it": "famoso per il suo buon umore"
+    },
+    {
+      "en": "his closest friend",
+      "it": "il suo amico più caro"
+    },
+    {
+      "en": "the economist Adam Smith",
+      "it": "l'economista Adam Smith"
+    },
+    {
+      "en": "on August 25, 1776",
+      "it": "il 25 agosto 1776"
+    },
+    {
+      "en": "so calmly and cheerfully that",
+      "it": "con tale calma e serenità che"
+    },
+    {
+      "en": "many visitors were amazed",
+      "it": "molti visitatori si stupirono"
+    },
+    {
+      "en": "without religious faith",
+      "it": "senza fede religiosa"
+    },
+    {
+      "en": "could face death so peacefully",
+      "it": "potesse affrontare la morte così in pace"
+    },
+    {
+      "en": "David",
+      "it": "David (nome)"
+    },
+    {
+      "en": "Hume",
+      "it": "Hume (cognome)"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "Edinburgh",
+      "it": "Edimburgo"
+    },
+    {
+      "en": "May",
+      "it": "maggio"
+    },
+    {
+      "en": "7",
+      "it": "7"
+    },
+    {
+      "en": "1711",
+      "it": "1711"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "minor",
+      "it": "piccolo"
+    },
+    {
+      "en": "landowners",
+      "it": "proprietari terrieri"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    },
+    {
+      "en": "raised",
+      "it": "crebbe"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "children",
+      "it": "figli"
+    },
+    {
+      "en": "own",
+      "it": "proprio (on her own: da sola)"
+    },
+    {
+      "en": "entered",
+      "it": "entrò"
+    },
+    {
+      "en": "University",
+      "it": "università"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "hoped",
+      "it": "sperava"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "lawyer",
+      "it": "avvocato"
+    },
+    {
+      "en": "cared",
+      "it": "importava"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "literature",
+      "it": "letteratura"
+    },
+    {
+      "en": "found",
+      "it": "trovava"
+    },
+    {
+      "en": "study",
+      "it": "studio"
+    },
+    {
+      "en": "law",
+      "it": "diritto, legge"
+    },
+    {
+      "en": "unbearable",
+      "it": "insopportabile"
+    },
+    {
+      "en": "studied",
+      "it": "studiò"
+    },
+    {
+      "en": "intensely",
+      "it": "intensamente"
+    },
+    {
+      "en": "eighteen",
+      "it": "diciotto"
+    },
+    {
+      "en": "suffered",
+      "it": "ebbe, subì"
+    },
+    {
+      "en": "kind",
+      "it": "specie"
+    },
+    {
+      "en": "nervous",
+      "it": "nervoso"
+    },
+    {
+      "en": "breakdown",
+      "it": "esaurimento, crollo"
+    },
+    {
+      "en": "recovering",
+      "it": "riprendersi"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferì"
+    },
+    {
+      "en": "quiet",
+      "it": "tranquillo"
+    },
+    {
+      "en": "town",
+      "it": "cittadina"
+    },
+    {
+      "en": "France",
+      "it": "Francia"
+    },
+    {
+      "en": "lived",
+      "it": "visse"
+    },
+    {
+      "en": "cheaply",
+      "it": "spendendo poco"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "masterpiece",
+      "it": "capolavoro"
+    },
+    {
+      "en": "Treatise",
+      "it": "trattato"
+    },
+    {
+      "en": "Human",
+      "it": "umano"
+    },
+    {
+      "en": "Nature",
+      "it": "natura"
+    },
+    {
+      "en": "twenty-eight",
+      "it": "ventotto"
+    },
+    {
+      "en": "appeared",
+      "it": "uscì"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "read",
+      "it": "lesse"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "fell",
+      "it": "cadde"
+    },
+    {
+      "en": "dead-born",
+      "it": "nato morto"
+    },
+    {
+      "en": "press",
+      "it": "tipografia, stampa"
+    },
+    {
+      "en": "reputation",
+      "it": "fama, reputazione"
+    },
+    {
+      "en": "sceptic",
+      "it": "scettico (grafia britannica di skeptic)"
+    },
+    {
+      "en": "enemy",
+      "it": "nemico"
+    },
+    {
+      "en": "religion",
+      "it": "religione"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "managed",
+      "it": "riuscì"
+    },
+    {
+      "en": "professor",
+      "it": "professore"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "worked",
+      "it": "lavorò"
+    },
+    {
+      "en": "tutor",
+      "it": "precettore"
+    },
+    {
+      "en": "secretary",
+      "it": "segretario"
+    },
+    {
+      "en": "librarian",
+      "it": "bibliotecario"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "History",
+      "it": "storia"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "finally",
+      "it": "finalmente"
+    },
+    {
+      "en": "made",
+      "it": "rese"
+    },
+    {
+      "en": "rich",
+      "it": "ricco"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "1760s",
+      "it": "anni Sessanta (del Settecento)"
+    },
+    {
+      "en": "British",
+      "it": "britannico"
+    },
+    {
+      "en": "embassy",
+      "it": "ambasciata"
+    },
+    {
+      "en": "Paris",
+      "it": "Parigi"
+    },
+    {
+      "en": "elegant",
+      "it": "elegante"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "welcomed",
+      "it": "accolse"
+    },
+    {
+      "en": "warmly",
+      "it": "calorosamente"
+    },
+    {
+      "en": "called",
+      "it": "chiamò"
+    },
+    {
+      "en": "le",
+      "it": "il (in francese)"
+    },
+    {
+      "en": "bon",
+      "it": "buono (in francese)"
+    },
+    {
+      "en": "good",
+      "it": "buono"
+    },
+    {
+      "en": "humour",
+      "it": "umore (grafia britannica di humor)"
+    },
+    {
+      "en": "closest",
+      "it": "più caro, più vicino"
+    },
+    {
+      "en": "friend",
+      "it": "amico"
+    },
+    {
+      "en": "economist",
+      "it": "economista"
+    },
+    {
+      "en": "Adam",
+      "it": "Adam (nome)"
+    },
+    {
+      "en": "Smith",
+      "it": "Smith (cognome)"
+    },
+    {
+      "en": "August",
+      "it": "agosto"
+    },
+    {
+      "en": "25",
+      "it": "25"
+    },
+    {
+      "en": "1776",
+      "it": "1776"
+    },
+    {
+      "en": "calmly",
+      "it": "con calma"
+    },
+    {
+      "en": "cheerfully",
+      "it": "serenamente"
+    },
+    {
+      "en": "visitors",
+      "it": "visitatori"
+    },
+    {
+      "en": "amazed",
+      "it": "stupito"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "religious",
+      "it": "religioso"
+    },
+    {
+      "en": "faith",
+      "it": "fede"
+    },
+    {
+      "en": "face",
+      "it": "affrontare"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "peacefully",
+      "it": "in pace"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    }
+  ]
+}

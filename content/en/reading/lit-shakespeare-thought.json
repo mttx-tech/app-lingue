@@ -1,0 +1,887 @@
+{
+  "id": "en.reading.lit-shakespeare-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Shakespeare's View of the World",
+  "titleIt": "Il mondo secondo Shakespeare",
+  "voice": "en-GB-Neural2-D",
+  "sentences": [
+    {
+      "en": "It is surprisingly difficult to say what Shakespeare himself believed.",
+      "it": "È sorprendentemente difficile dire che cosa pensasse Shakespeare."
+    },
+    {
+      "en": "He left no letters, no diaries, and no essays explaining his ideas.",
+      "it": "Non lasciò lettere, né diari, né saggi che spiegassero le sue idee."
+    },
+    {
+      "en": "In his plays, every character speaks with a voice of their own: kings and servants, heroes and murderers, wise men and fools.",
+      "it": "Nelle sue opere ogni personaggio parla con una voce propria: re e servi, eroi e assassini, saggi e buffoni."
+    },
+    {
+      "en": "This is perhaps his greatest gift: the ability to see the world through the eyes of almost anyone.",
+      "it": "Forse è questo il suo dono più grande: la capacità di vedere il mondo con gli occhi di quasi chiunque."
+    },
+    {
+      "en": "Still, certain themes return again and again.",
+      "it": "Eppure alcuni temi ritornano di continuo.",
+      "p": true
+    },
+    {
+      "en": "He was fascinated by power, and by what it does to the people who want it.",
+      "it": "Era affascinato dal potere e da quello che fa alle persone che lo desiderano."
+    },
+    {
+      "en": "In Macbeth, ambition turns a brave soldier into a murderer who can no longer sleep.",
+      "it": "In Macbeth l'ambizione trasforma un soldato coraggioso in un assassino che non riesce più a dormire."
+    },
+    {
+      "en": "In King Lear, an old king who wants to be flattered loses everything, including his mind.",
+      "it": "In Re Lear un vecchio re che vuole essere adulato perde tutto, anche la ragione."
+    },
+    {
+      "en": "In Othello, jealousy, which Shakespeare calls \"the green-eyed monster,\" destroys a man who is loved.",
+      "it": "In Otello la gelosia, che Shakespeare chiama «il mostro dagli occhi verdi», distrugge un uomo che è amato."
+    },
+    {
+      "en": "Another theme is the difference between appearance and reality.",
+      "it": "Un altro tema è la differenza tra apparenza e realtà.",
+      "p": true
+    },
+    {
+      "en": "His characters often wear disguises, hide their true feelings, or mistake one person for another.",
+      "it": "I suoi personaggi spesso si travestono, nascondono i loro veri sentimenti o scambiano una persona per un'altra."
+    },
+    {
+      "en": "For Shakespeare, life itself was a kind of theater; as a character says in As You Like It, \"All the world's a stage.\"",
+      "it": "Per Shakespeare la vita stessa era una specie di teatro: come dice un personaggio di Come vi piace, «Tutto il mondo è un palcoscenico»."
+    },
+    {
+      "en": "Finally, he loved language more than almost any writer before or since.",
+      "it": "Infine, amò la lingua più di quasi ogni altro scrittore, prima e dopo di lui.",
+      "p": true
+    },
+    {
+      "en": "Hundreds of English words and phrases, such as \"wild-goose chase,\" appear in writing for the first time in his works.",
+      "it": "Centinaia di parole ed espressioni inglesi, come wild-goose chase («ricerca inutile»), compaiono per iscritto per la prima volta nelle sue opere."
+    },
+    {
+      "en": "Four centuries later, we still use them every day, often without knowing where they come from.",
+      "it": "Quattro secoli dopo le usiamo ancora ogni giorno, spesso senza sapere da dove vengono."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "it is surprisingly difficult",
+      "it": "è sorprendentemente difficile"
+    },
+    {
+      "en": "what Shakespeare himself believed",
+      "it": "che cosa pensasse Shakespeare"
+    },
+    {
+      "en": "he left no letters",
+      "it": "non lasciò lettere"
+    },
+    {
+      "en": "no diaries",
+      "it": "né diari"
+    },
+    {
+      "en": "no essays",
+      "it": "né saggi"
+    },
+    {
+      "en": "explaining his ideas",
+      "it": "che spiegassero le sue idee"
+    },
+    {
+      "en": "every character",
+      "it": "ogni personaggio"
+    },
+    {
+      "en": "with a voice of their own",
+      "it": "con una voce propria"
+    },
+    {
+      "en": "kings and servants",
+      "it": "re e servi"
+    },
+    {
+      "en": "heroes and murderers",
+      "it": "eroi e assassini"
+    },
+    {
+      "en": "wise men and fools",
+      "it": "saggi e buffoni"
+    },
+    {
+      "en": "his greatest gift",
+      "it": "il suo dono più grande"
+    },
+    {
+      "en": "the ability to",
+      "it": "la capacità di"
+    },
+    {
+      "en": "through the eyes of",
+      "it": "con gli occhi di"
+    },
+    {
+      "en": "almost anyone",
+      "it": "quasi chiunque"
+    },
+    {
+      "en": "certain themes",
+      "it": "alcuni temi"
+    },
+    {
+      "en": "return again and again",
+      "it": "ritornano di continuo"
+    },
+    {
+      "en": "he was fascinated by",
+      "it": "era affascinato da"
+    },
+    {
+      "en": "what it does to",
+      "it": "quello che fa a"
+    },
+    {
+      "en": "ambition turns a brave soldier into a murderer",
+      "it": "l'ambizione trasforma un soldato coraggioso in un assassino"
+    },
+    {
+      "en": "can no longer sleep",
+      "it": "non riesce più a dormire"
+    },
+    {
+      "en": "King Lear",
+      "it": "Re Lear"
+    },
+    {
+      "en": "an old king",
+      "it": "un vecchio re"
+    },
+    {
+      "en": "wants to be flattered",
+      "it": "vuole essere adulato"
+    },
+    {
+      "en": "loses everything",
+      "it": "perde tutto"
+    },
+    {
+      "en": "including his mind",
+      "it": "anche la ragione"
+    },
+    {
+      "en": "Othello",
+      "it": "Otello"
+    },
+    {
+      "en": "jealousy",
+      "it": "gelosia"
+    },
+    {
+      "en": "the green-eyed monster",
+      "it": "il mostro dagli occhi verdi"
+    },
+    {
+      "en": "destroys a man who is loved",
+      "it": "distrugge un uomo che è amato"
+    },
+    {
+      "en": "another theme",
+      "it": "un altro tema"
+    },
+    {
+      "en": "the difference between appearance and reality",
+      "it": "la differenza tra apparenza e realtà"
+    },
+    {
+      "en": "wear disguises",
+      "it": "si travestono"
+    },
+    {
+      "en": "hide their true feelings",
+      "it": "nascondono i loro veri sentimenti"
+    },
+    {
+      "en": "mistake one person for another",
+      "it": "scambiano una persona per un'altra"
+    },
+    {
+      "en": "life itself",
+      "it": "la vita stessa"
+    },
+    {
+      "en": "a kind of theater",
+      "it": "una specie di teatro"
+    },
+    {
+      "en": "as a character says",
+      "it": "come dice un personaggio"
+    },
+    {
+      "en": "As You Like It",
+      "it": "Come vi piace"
+    },
+    {
+      "en": "all the world's a stage",
+      "it": "tutto il mondo è un palcoscenico"
+    },
+    {
+      "en": "more than almost any writer",
+      "it": "più di quasi ogni altro scrittore"
+    },
+    {
+      "en": "before or since",
+      "it": "prima e dopo"
+    },
+    {
+      "en": "hundreds of English words and phrases",
+      "it": "centinaia di parole ed espressioni inglesi"
+    },
+    {
+      "en": "such as",
+      "it": "come"
+    },
+    {
+      "en": "wild-goose chase",
+      "it": "ricerca inutile (letteralmente: caccia all'oca selvatica)"
+    },
+    {
+      "en": "appear in writing for the first time",
+      "it": "compaiono per iscritto per la prima volta"
+    },
+    {
+      "en": "four centuries later",
+      "it": "quattro secoli dopo"
+    },
+    {
+      "en": "every day",
+      "it": "ogni giorno"
+    },
+    {
+      "en": "without knowing",
+      "it": "senza sapere"
+    },
+    {
+      "en": "where they come from",
+      "it": "da dove vengono"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "surprisingly",
+      "it": "sorprendentemente"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "Shakespeare",
+      "it": "Shakespeare"
+    },
+    {
+      "en": "himself",
+      "it": "lui stesso"
+    },
+    {
+      "en": "believed",
+      "it": "credeva, pensava"
+    },
+    {
+      "en": "left",
+      "it": "lasciò"
+    },
+    {
+      "en": "letters",
+      "it": "lettere"
+    },
+    {
+      "en": "diaries",
+      "it": "diari"
+    },
+    {
+      "en": "essays",
+      "it": "saggi"
+    },
+    {
+      "en": "explaining",
+      "it": "che spiegano"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "plays",
+      "it": "opere teatrali"
+    },
+    {
+      "en": "character",
+      "it": "personaggio"
+    },
+    {
+      "en": "speaks",
+      "it": "parla"
+    },
+    {
+      "en": "voice",
+      "it": "voce"
+    },
+    {
+      "en": "kings",
+      "it": "re"
+    },
+    {
+      "en": "servants",
+      "it": "servi"
+    },
+    {
+      "en": "heroes",
+      "it": "eroi"
+    },
+    {
+      "en": "murderers",
+      "it": "assassini"
+    },
+    {
+      "en": "wise",
+      "it": "saggio"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "fools",
+      "it": "buffoni, sciocchi"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "greatest",
+      "it": "più grande"
+    },
+    {
+      "en": "gift",
+      "it": "dono"
+    },
+    {
+      "en": "ability",
+      "it": "capacità"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "anyone",
+      "it": "chiunque"
+    },
+    {
+      "en": "still",
+      "it": "eppure"
+    },
+    {
+      "en": "certain",
+      "it": "certi, alcuni"
+    },
+    {
+      "en": "themes",
+      "it": "temi"
+    },
+    {
+      "en": "return",
+      "it": "ritornano"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "fascinated",
+      "it": "affascinato"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "want",
+      "it": "vogliono"
+    },
+    {
+      "en": "Macbeth",
+      "it": "Macbeth"
+    },
+    {
+      "en": "ambition",
+      "it": "ambizione"
+    },
+    {
+      "en": "turns",
+      "it": "trasforma"
+    },
+    {
+      "en": "brave",
+      "it": "coraggioso"
+    },
+    {
+      "en": "soldier",
+      "it": "soldato"
+    },
+    {
+      "en": "murderer",
+      "it": "assassino"
+    },
+    {
+      "en": "longer",
+      "it": "più (no longer: non più)"
+    },
+    {
+      "en": "sleep",
+      "it": "dormire"
+    },
+    {
+      "en": "King",
+      "it": "re"
+    },
+    {
+      "en": "Lear",
+      "it": "Lear"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "flattered",
+      "it": "adulato"
+    },
+    {
+      "en": "loses",
+      "it": "perde"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "including",
+      "it": "compreso"
+    },
+    {
+      "en": "mind",
+      "it": "mente, ragione"
+    },
+    {
+      "en": "calls",
+      "it": "chiama"
+    },
+    {
+      "en": "green-eyed",
+      "it": "dagli occhi verdi"
+    },
+    {
+      "en": "monster",
+      "it": "mostro"
+    },
+    {
+      "en": "destroys",
+      "it": "distrugge"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "loved",
+      "it": "amato"
+    },
+    {
+      "en": "theme",
+      "it": "tema"
+    },
+    {
+      "en": "difference",
+      "it": "differenza"
+    },
+    {
+      "en": "appearance",
+      "it": "apparenza"
+    },
+    {
+      "en": "reality",
+      "it": "realtà"
+    },
+    {
+      "en": "characters",
+      "it": "personaggi"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "wear",
+      "it": "indossano"
+    },
+    {
+      "en": "disguises",
+      "it": "travestimenti"
+    },
+    {
+      "en": "hide",
+      "it": "nascondono"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "feelings",
+      "it": "sentimenti"
+    },
+    {
+      "en": "mistake",
+      "it": "scambiano"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "itself",
+      "it": "stessa"
+    },
+    {
+      "en": "kind",
+      "it": "specie, tipo"
+    },
+    {
+      "en": "theater",
+      "it": "teatro"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "As",
+      "it": "come"
+    },
+    {
+      "en": "Like",
+      "it": "piace"
+    },
+    {
+      "en": "world's",
+      "it": "il mondo è"
+    },
+    {
+      "en": "stage",
+      "it": "palcoscenico"
+    },
+    {
+      "en": "finally",
+      "it": "infine"
+    },
+    {
+      "en": "language",
+      "it": "lingua, linguaggio"
+    },
+    {
+      "en": "writer",
+      "it": "scrittore"
+    },
+    {
+      "en": "since",
+      "it": "da allora"
+    },
+    {
+      "en": "hundreds",
+      "it": "centinaia"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "phrases",
+      "it": "espressioni"
+    },
+    {
+      "en": "wild-goose",
+      "it": "di oca selvatica"
+    },
+    {
+      "en": "chase",
+      "it": "caccia"
+    },
+    {
+      "en": "appear",
+      "it": "compaiono"
+    },
+    {
+      "en": "writing",
+      "it": "scrittura"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "works",
+      "it": "opere"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "centuries",
+      "it": "secoli"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "use",
+      "it": "usiamo"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "knowing",
+      "it": "sapere"
+    },
+    {
+      "en": "come",
+      "it": "vengono"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "wants",
+      "it": "vuole"
+    }
+  ]
+}

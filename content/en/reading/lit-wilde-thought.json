@@ -1,0 +1,914 @@
+{
+  "id": "en.reading.lit-wilde-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Art for Art’s Sake",
+  "titleIt": "L'arte per l'arte",
+  "voice": "en-GB-Wavenet-B",
+  "sentences": [
+    {
+      "en": "Oscar Wilde was the leading voice of aestheticism, a movement whose motto was \"art for art's sake.\"",
+      "it": "Oscar Wilde fu la voce principale dell'estetismo, un movimento il cui motto era «l'arte per l'arte»."
+    },
+    {
+      "en": "Most Victorian critics believed that a good book should teach readers how to live and make them better people.",
+      "it": "Gran parte dei critici vittoriani pensava che un buon libro dovesse insegnare ai lettori come vivere e renderli persone migliori."
+    },
+    {
+      "en": "Wilde completely disagreed.",
+      "it": "Wilde non era per niente d'accordo."
+    },
+    {
+      "en": "For him, the purpose of art was simply to be beautiful, and a work of art should be judged by its form and style, not by its moral message.",
+      "it": "Per lui lo scopo dell'arte era semplicemente essere bella, e un'opera d'arte andava giudicata dalla forma e dallo stile, non dal messaggio morale."
+    },
+    {
+      "en": "He even suggested that life imitates art far more than art imitates life.",
+      "it": "Arrivò perfino a sostenere che è la vita a imitare l'arte molto più di quanto l'arte imiti la vita."
+    },
+    {
+      "en": "His favorite weapon was the paradox: a statement that seems absurd at first but contains a surprising truth.",
+      "it": "La sua arma preferita era il paradosso: un'affermazione che sembra assurda a prima vista ma contiene una verità sorprendente.",
+      "p": true
+    },
+    {
+      "en": "In Dorian Gray, a character declares that \"the only way to get rid of a temptation is to yield to it.\"",
+      "it": "In Dorian Gray un personaggio dichiara che «l'unico modo per liberarsi di una tentazione è cedervi»."
+    },
+    {
+      "en": "Behind the jokes, however, there was a serious criticism of Victorian society, which valued respectability above everything else.",
+      "it": "Dietro le battute, però, c'era una critica seria alla società vittoriana, che metteva la rispettabilità sopra ogni altra cosa."
+    },
+    {
+      "en": "Wilde's characters often lead double lives, showing one face in public and another in private, just as many respectable Victorians did.",
+      "it": "I personaggi di Wilde conducono spesso una doppia vita, mostrando un volto in pubblico e un altro in privato, proprio come facevano molti vittoriani rispettabili."
+    },
+    {
+      "en": "Wilde also believed deeply in the freedom of the individual.",
+      "it": "Wilde credeva profondamente anche nella libertà dell'individuo.",
+      "p": true
+    },
+    {
+      "en": "In an essay on society and the individual, he argued that people should be free to develop their own personalities, without being forced to obey the rules of others.",
+      "it": "In un saggio sulla società e l'individuo sostenne che le persone dovrebbero essere libere di sviluppare la propria personalità, senza essere costrette a obbedire alle regole degli altri."
+    },
+    {
+      "en": "His fairy tales, on the other hand, show a gentler side: they are full of sympathy for the poor and the suffering.",
+      "it": "Le sue fiabe, invece, mostrano un lato più dolce: sono piene di compassione per i poveri e per chi soffre."
+    },
+    {
+      "en": "Perhaps his most quoted line sums up both his wit and his hope: \"We are all in the gutter, but some of us are looking at the stars.\"",
+      "it": "Forse la sua frase più citata riassume insieme il suo spirito e la sua speranza: «Siamo tutti nel fango, ma alcuni di noi guardano le stelle»."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "art for art's sake",
+      "it": "l'arte per l'arte"
+    },
+    {
+      "en": "the leading voice of aestheticism",
+      "it": "la voce principale dell'estetismo"
+    },
+    {
+      "en": "a movement whose motto was",
+      "it": "un movimento il cui motto era"
+    },
+    {
+      "en": "Victorian critics",
+      "it": "critici vittoriani"
+    },
+    {
+      "en": "a good book should teach readers",
+      "it": "un buon libro dovesse insegnare ai lettori"
+    },
+    {
+      "en": "how to live",
+      "it": "come vivere"
+    },
+    {
+      "en": "make them better people",
+      "it": "renderli persone migliori"
+    },
+    {
+      "en": "completely disagreed",
+      "it": "non era per niente d'accordo"
+    },
+    {
+      "en": "the purpose of art",
+      "it": "lo scopo dell'arte"
+    },
+    {
+      "en": "simply to be beautiful",
+      "it": "semplicemente essere bella"
+    },
+    {
+      "en": "a work of art",
+      "it": "un'opera d'arte"
+    },
+    {
+      "en": "should be judged by",
+      "it": "andava giudicata da"
+    },
+    {
+      "en": "its form and style",
+      "it": "la forma e lo stile"
+    },
+    {
+      "en": "its moral message",
+      "it": "il messaggio morale"
+    },
+    {
+      "en": "he even suggested that",
+      "it": "arrivò perfino a sostenere che"
+    },
+    {
+      "en": "life imitates art",
+      "it": "la vita imita l'arte"
+    },
+    {
+      "en": "far more than",
+      "it": "molto più di quanto"
+    },
+    {
+      "en": "his favorite weapon",
+      "it": "la sua arma preferita"
+    },
+    {
+      "en": "the paradox",
+      "it": "il paradosso"
+    },
+    {
+      "en": "a statement that seems absurd",
+      "it": "un'affermazione che sembra assurda"
+    },
+    {
+      "en": "at first",
+      "it": "a prima vista"
+    },
+    {
+      "en": "contains a surprising truth",
+      "it": "contiene una verità sorprendente"
+    },
+    {
+      "en": "Dorian Gray",
+      "it": "Dorian Gray (romanzo e protagonista)"
+    },
+    {
+      "en": "a character declares that",
+      "it": "un personaggio dichiara che"
+    },
+    {
+      "en": "the only way to get rid of a temptation",
+      "it": "l'unico modo per liberarsi di una tentazione"
+    },
+    {
+      "en": "is to yield to it",
+      "it": "è cedervi"
+    },
+    {
+      "en": "behind the jokes",
+      "it": "dietro le battute"
+    },
+    {
+      "en": "a serious criticism of",
+      "it": "una critica seria a"
+    },
+    {
+      "en": "Victorian society",
+      "it": "la società vittoriana"
+    },
+    {
+      "en": "valued respectability above everything else",
+      "it": "metteva la rispettabilità sopra ogni altra cosa"
+    },
+    {
+      "en": "Wilde's characters",
+      "it": "i personaggi di Wilde"
+    },
+    {
+      "en": "lead double lives",
+      "it": "conducono una doppia vita"
+    },
+    {
+      "en": "showing one face in public",
+      "it": "mostrando un volto in pubblico"
+    },
+    {
+      "en": "another in private",
+      "it": "un altro in privato"
+    },
+    {
+      "en": "just as",
+      "it": "proprio come"
+    },
+    {
+      "en": "believed deeply in",
+      "it": "credeva profondamente in"
+    },
+    {
+      "en": "the freedom of the individual",
+      "it": "la libertà dell'individuo"
+    },
+    {
+      "en": "in an essay on",
+      "it": "in un saggio su"
+    },
+    {
+      "en": "he argued that",
+      "it": "sostenne che"
+    },
+    {
+      "en": "free to develop their own personalities",
+      "it": "libere di sviluppare la propria personalità"
+    },
+    {
+      "en": "without being forced to obey",
+      "it": "senza essere costrette a obbedire a"
+    },
+    {
+      "en": "the rules of others",
+      "it": "le regole degli altri"
+    },
+    {
+      "en": "on the other hand",
+      "it": "invece"
+    },
+    {
+      "en": "a gentler side",
+      "it": "un lato più dolce"
+    },
+    {
+      "en": "full of sympathy for",
+      "it": "piene di compassione per"
+    },
+    {
+      "en": "the poor and the suffering",
+      "it": "i poveri e chi soffre"
+    },
+    {
+      "en": "his most quoted line",
+      "it": "la sua frase più citata"
+    },
+    {
+      "en": "sums up both his wit and his hope",
+      "it": "riassume insieme il suo spirito e la sua speranza"
+    },
+    {
+      "en": "we are all in the gutter",
+      "it": "siamo tutti nel fango (letteralmente: nel canale di scolo)"
+    },
+    {
+      "en": "some of us are looking at the stars",
+      "it": "alcuni di noi guardano le stelle"
+    },
+    {
+      "en": "art",
+      "it": "arte"
+    },
+    {
+      "en": "sake",
+      "it": "amore, motivo (for the sake of: per amore di)"
+    },
+    {
+      "en": "Oscar",
+      "it": "Oscar (nome)"
+    },
+    {
+      "en": "Wilde",
+      "it": "Wilde (cognome)"
+    },
+    {
+      "en": "leading",
+      "it": "principale"
+    },
+    {
+      "en": "voice",
+      "it": "voce"
+    },
+    {
+      "en": "aestheticism",
+      "it": "estetismo"
+    },
+    {
+      "en": "movement",
+      "it": "movimento"
+    },
+    {
+      "en": "whose",
+      "it": "il cui"
+    },
+    {
+      "en": "motto",
+      "it": "motto"
+    },
+    {
+      "en": "art's",
+      "it": "dell'arte"
+    },
+    {
+      "en": "Victorian",
+      "it": "vittoriano"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "believed",
+      "it": "credevano"
+    },
+    {
+      "en": "good",
+      "it": "buono"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "teach",
+      "it": "insegnare"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "live",
+      "it": "vivere"
+    },
+    {
+      "en": "make",
+      "it": "rendere"
+    },
+    {
+      "en": "better",
+      "it": "migliore"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "completely",
+      "it": "completamente"
+    },
+    {
+      "en": "disagreed",
+      "it": "non era d'accordo"
+    },
+    {
+      "en": "purpose",
+      "it": "scopo"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "work",
+      "it": "opera"
+    },
+    {
+      "en": "judged",
+      "it": "giudicato"
+    },
+    {
+      "en": "form",
+      "it": "forma"
+    },
+    {
+      "en": "style",
+      "it": "stile"
+    },
+    {
+      "en": "moral",
+      "it": "morale"
+    },
+    {
+      "en": "message",
+      "it": "messaggio"
+    },
+    {
+      "en": "even",
+      "it": "perfino"
+    },
+    {
+      "en": "suggested",
+      "it": "suggerì, sostenne"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "imitates",
+      "it": "imita"
+    },
+    {
+      "en": "far",
+      "it": "molto"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "weapon",
+      "it": "arma"
+    },
+    {
+      "en": "paradox",
+      "it": "paradosso"
+    },
+    {
+      "en": "statement",
+      "it": "affermazione"
+    },
+    {
+      "en": "seems",
+      "it": "sembra"
+    },
+    {
+      "en": "absurd",
+      "it": "assurdo"
+    },
+    {
+      "en": "first",
+      "it": "primo (at first: all'inizio)"
+    },
+    {
+      "en": "contains",
+      "it": "contiene"
+    },
+    {
+      "en": "surprising",
+      "it": "sorprendente"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "Dorian",
+      "it": "Dorian (nome)"
+    },
+    {
+      "en": "Gray",
+      "it": "Gray (cognome)"
+    },
+    {
+      "en": "character",
+      "it": "personaggio"
+    },
+    {
+      "en": "declares",
+      "it": "dichiara"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "get",
+      "it": "liberarsi (get rid of)"
+    },
+    {
+      "en": "rid",
+      "it": "liberato"
+    },
+    {
+      "en": "temptation",
+      "it": "tentazione"
+    },
+    {
+      "en": "yield",
+      "it": "cedere"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "jokes",
+      "it": "battute"
+    },
+    {
+      "en": "however",
+      "it": "però"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "criticism",
+      "it": "critica"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "valued",
+      "it": "dava valore a"
+    },
+    {
+      "en": "respectability",
+      "it": "rispettabilità"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "Wilde's",
+      "it": "di Wilde"
+    },
+    {
+      "en": "characters",
+      "it": "personaggi"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "lead",
+      "it": "conducono"
+    },
+    {
+      "en": "double",
+      "it": "doppio"
+    },
+    {
+      "en": "lives",
+      "it": "vite"
+    },
+    {
+      "en": "showing",
+      "it": "mostrando"
+    },
+    {
+      "en": "face",
+      "it": "volto"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "another",
+      "it": "un altro"
+    },
+    {
+      "en": "private",
+      "it": "privato"
+    },
+    {
+      "en": "respectable",
+      "it": "rispettabile"
+    },
+    {
+      "en": "Victorians",
+      "it": "vittoriani"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "individual",
+      "it": "individuo"
+    },
+    {
+      "en": "essay",
+      "it": "saggio"
+    },
+    {
+      "en": "argued",
+      "it": "sostenne"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "develop",
+      "it": "sviluppare"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "personalities",
+      "it": "personalità"
+    },
+    {
+      "en": "forced",
+      "it": "costretto"
+    },
+    {
+      "en": "obey",
+      "it": "obbedire"
+    },
+    {
+      "en": "rules",
+      "it": "regole"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "fairy",
+      "it": "fata"
+    },
+    {
+      "en": "tales",
+      "it": "racconti (fairy tales: fiabe)"
+    },
+    {
+      "en": "hand",
+      "it": "mano (on the other hand: invece)"
+    },
+    {
+      "en": "show",
+      "it": "mostrano"
+    },
+    {
+      "en": "gentler",
+      "it": "più dolce"
+    },
+    {
+      "en": "side",
+      "it": "lato"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "sympathy",
+      "it": "compassione"
+    },
+    {
+      "en": "poor",
+      "it": "povero"
+    },
+    {
+      "en": "suffering",
+      "it": "sofferente"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "quoted",
+      "it": "citato"
+    },
+    {
+      "en": "line",
+      "it": "frase, verso"
+    },
+    {
+      "en": "sums",
+      "it": "riassume (sums up)"
+    },
+    {
+      "en": "wit",
+      "it": "spirito, arguzia"
+    },
+    {
+      "en": "hope",
+      "it": "speranza"
+    },
+    {
+      "en": "gutter",
+      "it": "canale di scolo, fango"
+    },
+    {
+      "en": "looking",
+      "it": "guardando"
+    },
+    {
+      "en": "stars",
+      "it": "stelle"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    }
+  ]
+}

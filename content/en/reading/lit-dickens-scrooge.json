@@ -1,0 +1,759 @@
+{
+  "id": "en.reading.lit-dickens-scrooge",
+  "level": "C1",
+  "topic": "authors",
+  "title": "Scrooge",
+  "titleIt": "Scrooge",
+  "voice": "en-GB-Neural2-B",
+  "source": {
+    "work": "A Christmas Carol",
+    "year": 1843,
+    "where": "Strofa I",
+    "url": "https://www.gutenberg.org/ebooks/46"
+  },
+  "sentences": [
+    {
+      "en": "Oh! But he was a tight-fisted hand at the grind-stone, Scrooge!",
+      "it": "Oh! Ma era uno spilorcio attaccato alla mola, Scrooge!"
+    },
+    {
+      "en": "a squeezing, wrenching, grasping, scraping, clutching, covetous, old sinner!",
+      "it": "Un vecchio peccatore che spremeva, strappava, arraffava, raschiava, artigliava e bramava!"
+    },
+    {
+      "en": "Hard and sharp as flint, from which no steel had ever struck out generous fire; secret, and self-contained, and solitary as an oyster.",
+      "it": "Duro e tagliente come la pietra focaia, da cui nessun acciarino aveva mai fatto sprizzare un fuoco generoso; riservato, chiuso in se stesso e solitario come un'ostrica."
+    },
+    {
+      "en": "The cold within him froze his old features, nipped his pointed nose, shrivelled his cheek, stiffened his gait; made his eyes red, his thin lips blue; and spoke out shrewdly in his grating voice.",
+      "it": "Il freddo che aveva dentro gli gelava i vecchi lineamenti, gli pizzicava il naso aguzzo, gli raggrinziva le guance, gli irrigidiva il passo; gli arrossava gli occhi, gli faceva blu le labbra sottili; e si faceva sentire, pungente, nella sua voce stridula."
+    },
+    {
+      "en": "A frosty rime was on his head, and on his eyebrows, and his wiry chin.",
+      "it": "Una brina gelata gli copriva la testa, le sopracciglia e il mento ispido."
+    },
+    {
+      "en": "He carried his own low temperature always about with him; he iced his office in the dog-days; and didn't thaw it one degree at Christmas.",
+      "it": "Si portava sempre dietro la sua bassa temperatura; gelava il suo ufficio nella canicola e non lo scaldava di un grado a Natale."
+    },
+    {
+      "en": "External heat and cold had little influence on Scrooge.",
+      "it": "Il caldo e il freddo esterni avevano poco effetto su Scrooge.",
+      "p": true
+    },
+    {
+      "en": "No warmth could warm, no wintry weather chill him.",
+      "it": "Nessun calore poteva scaldarlo, nessun tempo invernale raggelarlo."
+    },
+    {
+      "en": "No wind that blew was bitterer than he, no falling snow was more intent upon its purpose, no pelting rain less open to entreaty.",
+      "it": "Nessun vento che soffiava era più pungente di lui, nessuna neve che cadeva più ostinata nel suo intento, nessuna pioggia battente meno sensibile alle suppliche."
+    },
+    {
+      "en": "Foul weather didn't know where to have him.",
+      "it": "Il maltempo non sapeva come prenderlo."
+    },
+    {
+      "en": "The heaviest rain, and snow, and hail, and sleet, could boast of the advantage over him in only one respect.",
+      "it": "La pioggia più fitta, la neve, la grandine e il nevischio potevano vantare un vantaggio su di lui in un solo aspetto."
+    },
+    {
+      "en": "They often \"came down\" handsomely, and Scrooge never did.",
+      "it": "Spesso «scendevano» generosamente, e Scrooge non lo faceva mai."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "a tight-fisted hand at the grind-stone",
+      "it": "uno spilorcio attaccato alla mola (cioè uno che fa lavorare duro e non spende)"
+    },
+    {
+      "en": "tight-fisted",
+      "it": "tirchio (letteralmente: dal pugno chiuso)"
+    },
+    {
+      "en": "a squeezing, wrenching, grasping, scraping, clutching, covetous, old sinner",
+      "it": "un vecchio peccatore che spremeva, strappava, arraffava, raschiava, artigliava e bramava"
+    },
+    {
+      "en": "old sinner",
+      "it": "vecchio peccatore"
+    },
+    {
+      "en": "hard and sharp as flint",
+      "it": "duro e tagliente come la pietra focaia"
+    },
+    {
+      "en": "from which no steel had ever struck out generous fire",
+      "it": "da cui nessun acciarino aveva mai fatto sprizzare un fuoco generoso"
+    },
+    {
+      "en": "secret, and self-contained",
+      "it": "riservato e chiuso in se stesso"
+    },
+    {
+      "en": "solitary as an oyster",
+      "it": "solitario come un'ostrica"
+    },
+    {
+      "en": "the cold within him",
+      "it": "il freddo che aveva dentro"
+    },
+    {
+      "en": "froze his old features",
+      "it": "gli gelava i vecchi lineamenti"
+    },
+    {
+      "en": "nipped his pointed nose",
+      "it": "gli pizzicava il naso aguzzo"
+    },
+    {
+      "en": "shrivelled his cheek",
+      "it": "gli raggrinziva le guance"
+    },
+    {
+      "en": "stiffened his gait",
+      "it": "gli irrigidiva il passo"
+    },
+    {
+      "en": "made his eyes red",
+      "it": "gli arrossava gli occhi"
+    },
+    {
+      "en": "his thin lips blue",
+      "it": "gli faceva blu le labbra sottili"
+    },
+    {
+      "en": "spoke out shrewdly",
+      "it": "si faceva sentire, pungente"
+    },
+    {
+      "en": "in his grating voice",
+      "it": "nella sua voce stridula"
+    },
+    {
+      "en": "a frosty rime",
+      "it": "una brina gelata"
+    },
+    {
+      "en": "his wiry chin",
+      "it": "il mento ispido"
+    },
+    {
+      "en": "carried his own low temperature always about with him",
+      "it": "si portava sempre dietro la sua bassa temperatura"
+    },
+    {
+      "en": "he iced his office",
+      "it": "gelava il suo ufficio"
+    },
+    {
+      "en": "in the dog-days",
+      "it": "nella canicola"
+    },
+    {
+      "en": "didn't thaw it one degree",
+      "it": "non lo scaldava di un grado"
+    },
+    {
+      "en": "at Christmas",
+      "it": "a Natale"
+    },
+    {
+      "en": "external heat and cold",
+      "it": "il caldo e il freddo esterni"
+    },
+    {
+      "en": "had little influence on",
+      "it": "avevano poco effetto su"
+    },
+    {
+      "en": "no warmth could warm",
+      "it": "nessun calore poteva scaldare"
+    },
+    {
+      "en": "no wintry weather chill him",
+      "it": "nessun tempo invernale raggelarlo"
+    },
+    {
+      "en": "no wind that blew",
+      "it": "nessun vento che soffiava"
+    },
+    {
+      "en": "bitterer than he",
+      "it": "più pungente di lui"
+    },
+    {
+      "en": "no falling snow",
+      "it": "nessuna neve che cadeva"
+    },
+    {
+      "en": "more intent upon its purpose",
+      "it": "più ostinata nel suo intento"
+    },
+    {
+      "en": "no pelting rain",
+      "it": "nessuna pioggia battente"
+    },
+    {
+      "en": "less open to entreaty",
+      "it": "meno sensibile alle suppliche"
+    },
+    {
+      "en": "foul weather",
+      "it": "il maltempo"
+    },
+    {
+      "en": "didn't know where to have him",
+      "it": "non sapeva come prenderlo"
+    },
+    {
+      "en": "the heaviest rain",
+      "it": "la pioggia più fitta"
+    },
+    {
+      "en": "could boast of the advantage over him",
+      "it": "potevano vantare un vantaggio su di lui"
+    },
+    {
+      "en": "in only one respect",
+      "it": "in un solo aspetto"
+    },
+    {
+      "en": "came down handsomely",
+      "it": "scendevano generosamente (gioco di parole: come down vuol dire anche pagare, sborsare)"
+    },
+    {
+      "en": "oh",
+      "it": "oh"
+    },
+    {
+      "en": "hand",
+      "it": "uomo, mano"
+    },
+    {
+      "en": "grind-stone",
+      "it": "mola"
+    },
+    {
+      "en": "Scrooge",
+      "it": "Scrooge (cognome)"
+    },
+    {
+      "en": "squeezing",
+      "it": "che spreme"
+    },
+    {
+      "en": "wrenching",
+      "it": "che strappa"
+    },
+    {
+      "en": "grasping",
+      "it": "avido, che arraffa"
+    },
+    {
+      "en": "scraping",
+      "it": "che raschia"
+    },
+    {
+      "en": "clutching",
+      "it": "che artiglia"
+    },
+    {
+      "en": "covetous",
+      "it": "bramoso, avido"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "sinner",
+      "it": "peccatore"
+    },
+    {
+      "en": "hard",
+      "it": "duro"
+    },
+    {
+      "en": "sharp",
+      "it": "tagliente"
+    },
+    {
+      "en": "flint",
+      "it": "pietra focaia"
+    },
+    {
+      "en": "steel",
+      "it": "acciaio, acciarino"
+    },
+    {
+      "en": "ever",
+      "it": "mai"
+    },
+    {
+      "en": "struck",
+      "it": "fatto sprizzare"
+    },
+    {
+      "en": "generous",
+      "it": "generoso"
+    },
+    {
+      "en": "fire",
+      "it": "fuoco"
+    },
+    {
+      "en": "secret",
+      "it": "riservato, segreto"
+    },
+    {
+      "en": "self-contained",
+      "it": "chiuso in se stesso"
+    },
+    {
+      "en": "solitary",
+      "it": "solitario"
+    },
+    {
+      "en": "oyster",
+      "it": "ostrica"
+    },
+    {
+      "en": "cold",
+      "it": "freddo"
+    },
+    {
+      "en": "within",
+      "it": "dentro"
+    },
+    {
+      "en": "froze",
+      "it": "gelò"
+    },
+    {
+      "en": "features",
+      "it": "lineamenti"
+    },
+    {
+      "en": "nipped",
+      "it": "pizzicò"
+    },
+    {
+      "en": "pointed",
+      "it": "aguzzo"
+    },
+    {
+      "en": "nose",
+      "it": "naso"
+    },
+    {
+      "en": "shrivelled",
+      "it": "raggrinzì (grafia britannica di shriveled)"
+    },
+    {
+      "en": "cheek",
+      "it": "guancia"
+    },
+    {
+      "en": "stiffened",
+      "it": "irrigidì"
+    },
+    {
+      "en": "gait",
+      "it": "andatura, passo"
+    },
+    {
+      "en": "made",
+      "it": "rese"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "red",
+      "it": "rosso"
+    },
+    {
+      "en": "thin",
+      "it": "sottile"
+    },
+    {
+      "en": "lips",
+      "it": "labbra"
+    },
+    {
+      "en": "blue",
+      "it": "blu"
+    },
+    {
+      "en": "spoke",
+      "it": "parlò"
+    },
+    {
+      "en": "shrewdly",
+      "it": "in modo pungente, acuto"
+    },
+    {
+      "en": "grating",
+      "it": "stridulo"
+    },
+    {
+      "en": "voice",
+      "it": "voce"
+    },
+    {
+      "en": "frosty",
+      "it": "gelato"
+    },
+    {
+      "en": "rime",
+      "it": "brina"
+    },
+    {
+      "en": "head",
+      "it": "testa"
+    },
+    {
+      "en": "eyebrows",
+      "it": "sopracciglia"
+    },
+    {
+      "en": "wiry",
+      "it": "ispido"
+    },
+    {
+      "en": "chin",
+      "it": "mento"
+    },
+    {
+      "en": "carried",
+      "it": "portava"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "low",
+      "it": "basso"
+    },
+    {
+      "en": "temperature",
+      "it": "temperatura"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "iced",
+      "it": "gelò"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "dog-days",
+      "it": "canicola (giorni più caldi dell'estate)"
+    },
+    {
+      "en": "thaw",
+      "it": "disgelare, scaldare"
+    },
+    {
+      "en": "degree",
+      "it": "grado"
+    },
+    {
+      "en": "Christmas",
+      "it": "Natale"
+    },
+    {
+      "en": "external",
+      "it": "esterno"
+    },
+    {
+      "en": "heat",
+      "it": "caldo"
+    },
+    {
+      "en": "influence",
+      "it": "influenza, effetto"
+    },
+    {
+      "en": "warmth",
+      "it": "calore"
+    },
+    {
+      "en": "warm",
+      "it": "scaldare"
+    },
+    {
+      "en": "wintry",
+      "it": "invernale"
+    },
+    {
+      "en": "weather",
+      "it": "tempo"
+    },
+    {
+      "en": "chill",
+      "it": "raggelare"
+    },
+    {
+      "en": "wind",
+      "it": "vento"
+    },
+    {
+      "en": "blew",
+      "it": "soffiava"
+    },
+    {
+      "en": "bitterer",
+      "it": "più pungente"
+    },
+    {
+      "en": "falling",
+      "it": "che cade"
+    },
+    {
+      "en": "snow",
+      "it": "neve"
+    },
+    {
+      "en": "intent",
+      "it": "deciso, intento"
+    },
+    {
+      "en": "purpose",
+      "it": "scopo"
+    },
+    {
+      "en": "pelting",
+      "it": "battente"
+    },
+    {
+      "en": "rain",
+      "it": "pioggia"
+    },
+    {
+      "en": "open",
+      "it": "aperto, sensibile"
+    },
+    {
+      "en": "entreaty",
+      "it": "supplica"
+    },
+    {
+      "en": "foul",
+      "it": "brutto"
+    },
+    {
+      "en": "know",
+      "it": "sapere"
+    },
+    {
+      "en": "heaviest",
+      "it": "più pesante, più fitto"
+    },
+    {
+      "en": "hail",
+      "it": "grandine"
+    },
+    {
+      "en": "sleet",
+      "it": "nevischio"
+    },
+    {
+      "en": "boast",
+      "it": "vantare"
+    },
+    {
+      "en": "advantage",
+      "it": "vantaggio"
+    },
+    {
+      "en": "respect",
+      "it": "aspetto, riguardo"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "came",
+      "it": "scendevano (came down)"
+    },
+    {
+      "en": "handsomely",
+      "it": "generosamente"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "didn't",
+      "it": "non (al passato)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "upon",
+      "it": "su, sopra (più formale di on)"
+    }
+  ]
+}

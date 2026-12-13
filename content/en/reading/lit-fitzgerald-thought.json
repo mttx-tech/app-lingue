@@ -1,0 +1,894 @@
+{
+  "id": "en.reading.lit-fitzgerald-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The American Dream",
+  "titleIt": "Il sogno americano",
+  "voice": "en-US-Neural2-I",
+  "sentences": [
+    {
+      "en": "At the center of Fitzgerald's work is the American Dream: the belief that in the United States anyone, whatever their origins, can become rich and happy through talent and hard work.",
+      "it": "Al centro dell'opera di Fitzgerald c'è il sogno americano: la convinzione che negli Stati Uniti chiunque, qualunque sia la sua origine, possa diventare ricco e felice grazie al talento e al duro lavoro."
+    },
+    {
+      "en": "Fitzgerald was both fascinated by this dream and deeply suspicious of it.",
+      "it": "Fitzgerald era allo stesso tempo affascinato da questo sogno e profondamente diffidente."
+    },
+    {
+      "en": "His heroes are often young men from modest backgrounds who fall in love with rich, beautiful women and try to win them by becoming successful.",
+      "it": "I suoi eroi sono spesso giovani di origini modeste che si innamorano di donne ricche e belle e cercano di conquistarle facendo fortuna."
+    },
+    {
+      "en": "It was, in many ways, his own story.",
+      "it": "Era, sotto molti aspetti, la sua stessa storia."
+    },
+    {
+      "en": "In his books, money opens every door, but it cannot buy everything.",
+      "it": "Nei suoi libri il denaro apre ogni porta, ma non può comprare tutto.",
+      "p": true
+    },
+    {
+      "en": "There is a clear difference between \"old money,\" families who have been rich for generations, and \"new money,\" people who have only recently made their fortunes.",
+      "it": "C'è una netta differenza tra i «soldi vecchi», le famiglie ricche da generazioni, e i «soldi nuovi», chi ha fatto fortuna solo di recente."
+    },
+    {
+      "en": "However much they earn, the newcomers are never fully accepted by the old elite.",
+      "it": "Per quanto guadagnino, i nuovi arrivati non vengono mai accettati del tutto dalla vecchia élite."
+    },
+    {
+      "en": "In one of his stories, the narrator says, \"Let me tell you about the very rich. They are different from you and me.\"",
+      "it": "In uno dei suoi racconti il narratore dice: «Lasciate che vi parli dei molto ricchi. Sono diversi da voi e da me»."
+    },
+    {
+      "en": "Another of his great themes is time, and the impossibility of returning to the past.",
+      "it": "Un altro dei suoi grandi temi è il tempo, e l'impossibilità di tornare al passato.",
+      "p": true
+    },
+    {
+      "en": "Jay Gatsby believes that if he becomes rich enough, he can win back the woman he loved five years earlier, as if nothing had changed.",
+      "it": "Jay Gatsby crede che, se diventerà abbastanza ricco, potrà riconquistare la donna che amava cinque anni prima, come se nulla fosse cambiato."
+    },
+    {
+      "en": "When his friend warns him that you cannot repeat the past, Gatsby answers, \"Why of course you can!\"",
+      "it": "Quando l'amico lo avverte che il passato non si può ripetere, Gatsby risponde: «Ma certo che si può!»."
+    },
+    {
+      "en": "Behind the music and the champagne, Fitzgerald's Jazz Age is full of loneliness and broken dreams.",
+      "it": "Dietro la musica e lo champagne, l'età del jazz di Fitzgerald è piena di solitudine e di sogni infranti."
+    },
+    {
+      "en": "He described the glamour of his generation better than anyone, but he also saw, earlier than most, how quickly the party would end.",
+      "it": "Descrisse il fascino della sua generazione meglio di chiunque altro, ma vide anche, prima di molti, quanto presto la festa sarebbe finita."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the American Dream",
+      "it": "il sogno americano"
+    },
+    {
+      "en": "at the center of",
+      "it": "al centro di"
+    },
+    {
+      "en": "Fitzgerald's work",
+      "it": "l'opera di Fitzgerald"
+    },
+    {
+      "en": "the belief that",
+      "it": "la convinzione che"
+    },
+    {
+      "en": "in the United States",
+      "it": "negli Stati Uniti"
+    },
+    {
+      "en": "whatever their origins",
+      "it": "qualunque sia la loro origine"
+    },
+    {
+      "en": "can become rich and happy",
+      "it": "possa diventare ricco e felice"
+    },
+    {
+      "en": "through talent and hard work",
+      "it": "grazie al talento e al duro lavoro"
+    },
+    {
+      "en": "both fascinated by this dream",
+      "it": "allo stesso tempo affascinato da questo sogno"
+    },
+    {
+      "en": "deeply suspicious of it",
+      "it": "profondamente diffidente"
+    },
+    {
+      "en": "young men from modest backgrounds",
+      "it": "giovani di origini modeste"
+    },
+    {
+      "en": "fall in love with",
+      "it": "si innamorano di"
+    },
+    {
+      "en": "try to win them",
+      "it": "cercano di conquistarle"
+    },
+    {
+      "en": "by becoming successful",
+      "it": "facendo fortuna"
+    },
+    {
+      "en": "in many ways",
+      "it": "sotto molti aspetti"
+    },
+    {
+      "en": "his own story",
+      "it": "la sua stessa storia"
+    },
+    {
+      "en": "money opens every door",
+      "it": "il denaro apre ogni porta"
+    },
+    {
+      "en": "cannot buy everything",
+      "it": "non può comprare tutto"
+    },
+    {
+      "en": "a clear difference between",
+      "it": "una netta differenza tra"
+    },
+    {
+      "en": "old money",
+      "it": "soldi vecchi (ricchezza di famiglia)"
+    },
+    {
+      "en": "new money",
+      "it": "soldi nuovi (ricchezza recente)"
+    },
+    {
+      "en": "have been rich for generations",
+      "it": "sono ricche da generazioni"
+    },
+    {
+      "en": "have only recently made their fortunes",
+      "it": "hanno fatto fortuna solo di recente"
+    },
+    {
+      "en": "however much they earn",
+      "it": "per quanto guadagnino"
+    },
+    {
+      "en": "are never fully accepted",
+      "it": "non vengono mai accettati del tutto"
+    },
+    {
+      "en": "the old elite",
+      "it": "la vecchia élite"
+    },
+    {
+      "en": "in one of his stories",
+      "it": "in uno dei suoi racconti"
+    },
+    {
+      "en": "let me tell you about the very rich",
+      "it": "lasciate che vi parli dei molto ricchi"
+    },
+    {
+      "en": "different from you and me",
+      "it": "diversi da voi e da me"
+    },
+    {
+      "en": "another of his great themes",
+      "it": "un altro dei suoi grandi temi"
+    },
+    {
+      "en": "the impossibility of returning to the past",
+      "it": "l'impossibilità di tornare al passato"
+    },
+    {
+      "en": "Jay Gatsby",
+      "it": "Jay Gatsby (protagonista del Grande Gatsby)"
+    },
+    {
+      "en": "rich enough",
+      "it": "abbastanza ricco"
+    },
+    {
+      "en": "win back",
+      "it": "riconquistare"
+    },
+    {
+      "en": "the woman he loved",
+      "it": "la donna che amava"
+    },
+    {
+      "en": "five years earlier",
+      "it": "cinque anni prima"
+    },
+    {
+      "en": "as if nothing had changed",
+      "it": "come se nulla fosse cambiato"
+    },
+    {
+      "en": "warns him that",
+      "it": "lo avverte che"
+    },
+    {
+      "en": "you cannot repeat the past",
+      "it": "il passato non si può ripetere"
+    },
+    {
+      "en": "why of course you can",
+      "it": "ma certo che si può"
+    },
+    {
+      "en": "behind the music and the champagne",
+      "it": "dietro la musica e lo champagne"
+    },
+    {
+      "en": "Jazz Age",
+      "it": "età del jazz"
+    },
+    {
+      "en": "full of loneliness and broken dreams",
+      "it": "piena di solitudine e di sogni infranti"
+    },
+    {
+      "en": "the glamour of his generation",
+      "it": "il fascino della sua generazione"
+    },
+    {
+      "en": "better than anyone",
+      "it": "meglio di chiunque altro"
+    },
+    {
+      "en": "earlier than most",
+      "it": "prima di molti"
+    },
+    {
+      "en": "how quickly the party would end",
+      "it": "quanto presto la festa sarebbe finita"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "Dream",
+      "it": "sogno"
+    },
+    {
+      "en": "center",
+      "it": "centro"
+    },
+    {
+      "en": "Fitzgerald",
+      "it": "Fitzgerald (cognome)"
+    },
+    {
+      "en": "Fitzgerald's",
+      "it": "di Fitzgerald"
+    },
+    {
+      "en": "becomes",
+      "it": "diventa"
+    },
+    {
+      "en": "work",
+      "it": "opera, lavoro"
+    },
+    {
+      "en": "belief",
+      "it": "convinzione"
+    },
+    {
+      "en": "United",
+      "it": "uniti"
+    },
+    {
+      "en": "States",
+      "it": "stati"
+    },
+    {
+      "en": "anyone",
+      "it": "chiunque"
+    },
+    {
+      "en": "whatever",
+      "it": "qualunque"
+    },
+    {
+      "en": "origins",
+      "it": "origini"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "rich",
+      "it": "ricco"
+    },
+    {
+      "en": "happy",
+      "it": "felice"
+    },
+    {
+      "en": "talent",
+      "it": "talento"
+    },
+    {
+      "en": "hard",
+      "it": "duro"
+    },
+    {
+      "en": "both",
+      "it": "sia (both... and: allo stesso tempo)"
+    },
+    {
+      "en": "fascinated",
+      "it": "affascinato"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "suspicious",
+      "it": "diffidente"
+    },
+    {
+      "en": "heroes",
+      "it": "eroi"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "modest",
+      "it": "modesto"
+    },
+    {
+      "en": "backgrounds",
+      "it": "origini, ambienti"
+    },
+    {
+      "en": "fall",
+      "it": "cadono (fall in love: si innamorano)"
+    },
+    {
+      "en": "love",
+      "it": "amore"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "try",
+      "it": "cercano"
+    },
+    {
+      "en": "win",
+      "it": "conquistare"
+    },
+    {
+      "en": "becoming",
+      "it": "diventando"
+    },
+    {
+      "en": "successful",
+      "it": "di successo"
+    },
+    {
+      "en": "ways",
+      "it": "modi, aspetti"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "money",
+      "it": "denaro"
+    },
+    {
+      "en": "opens",
+      "it": "apre"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "clear",
+      "it": "netto, chiaro"
+    },
+    {
+      "en": "difference",
+      "it": "differenza"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "generations",
+      "it": "generazioni"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "recently",
+      "it": "di recente"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "fortunes",
+      "it": "fortune"
+    },
+    {
+      "en": "however",
+      "it": "per quanto"
+    },
+    {
+      "en": "earn",
+      "it": "guadagnano"
+    },
+    {
+      "en": "newcomers",
+      "it": "nuovi arrivati"
+    },
+    {
+      "en": "fully",
+      "it": "del tutto"
+    },
+    {
+      "en": "accepted",
+      "it": "accettato"
+    },
+    {
+      "en": "elite",
+      "it": "élite"
+    },
+    {
+      "en": "stories",
+      "it": "racconti"
+    },
+    {
+      "en": "narrator",
+      "it": "narratore"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "let",
+      "it": "lasciare"
+    },
+    {
+      "en": "tell",
+      "it": "raccontare"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "another",
+      "it": "un altro"
+    },
+    {
+      "en": "great",
+      "it": "grande"
+    },
+    {
+      "en": "themes",
+      "it": "temi"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "impossibility",
+      "it": "impossibilità"
+    },
+    {
+      "en": "returning",
+      "it": "tornare"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "Jay",
+      "it": "Jay (nome)"
+    },
+    {
+      "en": "Gatsby",
+      "it": "Gatsby (cognome)"
+    },
+    {
+      "en": "believes",
+      "it": "crede"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "back",
+      "it": "indietro (win back: riconquistare)"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "loved",
+      "it": "amava"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "earlier",
+      "it": "prima"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "changed",
+      "it": "cambiato"
+    },
+    {
+      "en": "friend",
+      "it": "amico"
+    },
+    {
+      "en": "warns",
+      "it": "avverte"
+    },
+    {
+      "en": "repeat",
+      "it": "ripetere"
+    },
+    {
+      "en": "answers",
+      "it": "risponde"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "champagne",
+      "it": "champagne"
+    },
+    {
+      "en": "Jazz",
+      "it": "jazz"
+    },
+    {
+      "en": "Age",
+      "it": "età"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "loneliness",
+      "it": "solitudine"
+    },
+    {
+      "en": "broken",
+      "it": "infranto"
+    },
+    {
+      "en": "dreams",
+      "it": "sogni"
+    },
+    {
+      "en": "described",
+      "it": "descrisse"
+    },
+    {
+      "en": "glamour",
+      "it": "fascino"
+    },
+    {
+      "en": "generation",
+      "it": "generazione"
+    },
+    {
+      "en": "better",
+      "it": "meglio"
+    },
+    {
+      "en": "saw",
+      "it": "vide"
+    },
+    {
+      "en": "most",
+      "it": "la maggior parte"
+    },
+    {
+      "en": "quickly",
+      "it": "presto, in fretta"
+    },
+    {
+      "en": "party",
+      "it": "festa"
+    },
+    {
+      "en": "end",
+      "it": "finire"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    }
+  ]
+}

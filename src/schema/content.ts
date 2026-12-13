@@ -104,13 +104,47 @@ export const readingSchema = z.strictObject({
   /** Solo nei dialoghi: i due personaggi e quello con la voce maschile. */
   speakers: z.strictObject({ A: text, B: text }).optional(),
   male: z.enum(['A', 'B']).optional(),
+  /** Voce propria del testo (nome Google TTS, es. en-GB-Neural2-B); se manca, quella del corso. */
+  voice: z.string().regex(/^[a-z]{2}-[A-Z]{2}-[A-Za-z0-9]+-[A-Z]+$/, 'nome di voce non valido').optional(),
+  /** Solo per gli estratti originali (Letteratura): opera, anno di pubblicazione, punto e testo di riferimento. */
+  source: z.strictObject({ work: text, year: z.number().int(), where: text, url: z.string().url() }).optional(),
+  /** Poesia o teatro in versi: ogni frase è un verso e va mostrata su una riga sua. */
+  verse: z.boolean().optional(),
   /** `p` apre un nuovo paragrafo. */
   sentences: z.array(z.strictObject({ en: text, it: text, speaker: z.enum(['A', 'B']).optional(), p: z.boolean().optional() })).min(3),
   /** Traduzioni preparate di parole ed espressioni del testo. */
   glossary: z.array(z.strictObject({ en: text, it: text })),
 });
 
+/** Argomento riservato ai testi della sezione Autori: non compare nell'elenco del lettore. */
+export const AUTHORS_TOPIC = 'authors';
+
+/** Gruppi della sezione Autori, nell'ordine in cui si mostrano. */
+export const authorGroups = ['literature', 'philosophy'] as const;
+
+// --- Autori: content/<lingua>/authors/authors.json ---
+export const authorSchema = z.strictObject({
+  id,
+  name: text,
+  /** Letteratura o Filosofia. */
+  group: z.enum(authorGroups),
+  born: z.number().int(),
+  died: z.number().int(),
+  /** Paese in italiano (es. «Inghilterra»). */
+  country: text,
+  /** Una riga in italiano: chi è e perché conta. */
+  summary: text,
+  /** Voce di tutti i suoi testi (deve coincidere con `voice` dei testi). */
+  voice: text,
+  /** Ritratto di pubblico dominio in public/authors/; manca finché non è scaricato. */
+  portrait: z.strictObject({ file: text, source: z.string().url(), credit: text }).optional(),
+  /** Testi del lettore in ordine: vita, pensiero, opere, poi gli estratti (se l'opera è libera da diritti). */
+  texts: z.array(id).min(1),
+});
+export const authorsSchema = z.strictObject({ authors: z.array(authorSchema).min(1) });
+
 export type Reading = z.infer<typeof readingSchema>;
+export type Author = z.infer<typeof authorSchema>;
 export type ListeningFile = z.infer<typeof listeningFileSchema>;
 export type Course = z.infer<typeof courseSchema>;
 export type Lesson = z.infer<typeof lessonSchema>;

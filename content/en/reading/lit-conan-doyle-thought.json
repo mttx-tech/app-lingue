@@ -1,0 +1,963 @@
+{
+  "id": "en.reading.lit-conan-doyle-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Science of Deduction",
+  "titleIt": "La scienza della deduzione",
+  "voice": "en-GB-Neural2-O",
+  "sentences": [
+    {
+      "en": "Sherlock Holmes appeared at a time when science seemed able to explain everything.",
+      "it": "Sherlock Holmes comparve in un'epoca in cui la scienza sembrava in grado di spiegare tutto."
+    },
+    {
+      "en": "Doyle, a doctor trained in careful observation, gave his detective the same method that a good physician uses to make a diagnosis.",
+      "it": "Doyle, un medico abituato all'osservazione attenta, diede al suo detective lo stesso metodo che un buon medico usa per fare una diagnosi."
+    },
+    {
+      "en": "Holmes looks at the small details that others ignore, such as a stain on a sleeve, a scratch on a watch, or the mud on a pair of boots, and from them he reconstructs a whole story.",
+      "it": "Holmes osserva i piccoli dettagli che gli altri trascurano, come una macchia su una manica, un graffio su un orologio o il fango su un paio di stivali, e da quelli ricostruisce un'intera storia."
+    },
+    {
+      "en": "Holmes calls this \"the science of deduction,\" and he explains it with a famous rule: \"When you have eliminated the impossible, whatever remains, however improbable, must be the truth.\"",
+      "it": "Holmes la chiama «la scienza della deduzione» e la spiega con una regola famosa: «Quando hai eliminato l'impossibile, ciò che resta, per quanto improbabile, deve essere la verità».",
+      "p": true
+    },
+    {
+      "en": "For Victorian readers, who lived in crowded cities full of crime and confusion, Holmes offered a comforting message: every mystery has a rational solution, and a clear mind can always find it.",
+      "it": "Ai lettori vittoriani, che vivevano in città affollate piene di crimini e di confusione, Holmes offriva un messaggio rassicurante: ogni mistero ha una soluzione razionale e una mente lucida riesce sempre a trovarla."
+    },
+    {
+      "en": "His methods even influenced real police work, and some early forensic scientists said they had been inspired by the stories.",
+      "it": "I suoi metodi influenzarono perfino il lavoro della polizia vera, e alcuni dei primi esperti di scienza forense dissero di essersi ispirati ai racconti."
+    },
+    {
+      "en": "Doyle himself also had a strong sense of justice.",
+      "it": "Doyle stesso aveva anche un forte senso della giustizia.",
+      "p": true
+    },
+    {
+      "en": "When he became convinced that innocent men had been sent to prison, he studied the evidence like his famous detective and campaigned publicly until they were released.",
+      "it": "Quando si convinse che degli uomini innocenti erano stati mandati in prigione, studiò le prove come il suo famoso detective e fece campagna pubblicamente finché non furono liberati."
+    },
+    {
+      "en": "Yet there is a strange contradiction in his life.",
+      "it": "Eppure nella sua vita c'è una strana contraddizione.",
+      "p": true
+    },
+    {
+      "en": "The creator of the most logical character in literature became a passionate believer in ghosts, messages from the dead, and even fairies.",
+      "it": "Il creatore del personaggio più logico della letteratura diventò un sostenitore appassionato dei fantasmi, dei messaggi dai morti e perfino delle fate."
+    },
+    {
+      "en": "In 1920, he publicly supported two girls who claimed to have photographed fairies in their garden; decades later, they admitted that the pictures were fake.",
+      "it": "Nel 1920 sostenne pubblicamente due ragazze che dicevano di aver fotografato delle fate nel loro giardino; decenni dopo ammisero che le foto erano false."
+    },
+    {
+      "en": "Perhaps Doyle, who had lost so many people he loved, simply needed to believe that death was not the end.",
+      "it": "Forse Doyle, che aveva perso tante persone care, aveva semplicemente bisogno di credere che la morte non fosse la fine."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the science of deduction",
+      "it": "la scienza della deduzione"
+    },
+    {
+      "en": "appeared at a time when",
+      "it": "comparve in un'epoca in cui"
+    },
+    {
+      "en": "seemed able to explain everything",
+      "it": "sembrava in grado di spiegare tutto"
+    },
+    {
+      "en": "a doctor trained in careful observation",
+      "it": "un medico abituato all'osservazione attenta"
+    },
+    {
+      "en": "the same method",
+      "it": "lo stesso metodo"
+    },
+    {
+      "en": "a good physician",
+      "it": "un buon medico"
+    },
+    {
+      "en": "to make a diagnosis",
+      "it": "per fare una diagnosi"
+    },
+    {
+      "en": "the small details that others ignore",
+      "it": "i piccoli dettagli che gli altri trascurano"
+    },
+    {
+      "en": "such as",
+      "it": "come"
+    },
+    {
+      "en": "a stain on a sleeve",
+      "it": "una macchia su una manica"
+    },
+    {
+      "en": "a scratch on a watch",
+      "it": "un graffio su un orologio"
+    },
+    {
+      "en": "the mud on a pair of boots",
+      "it": "il fango su un paio di stivali"
+    },
+    {
+      "en": "he reconstructs a whole story",
+      "it": "ricostruisce un'intera storia"
+    },
+    {
+      "en": "he explains it with a famous rule",
+      "it": "la spiega con una regola famosa"
+    },
+    {
+      "en": "when you have eliminated the impossible",
+      "it": "quando hai eliminato l'impossibile"
+    },
+    {
+      "en": "whatever remains",
+      "it": "ciò che resta"
+    },
+    {
+      "en": "however improbable",
+      "it": "per quanto improbabile"
+    },
+    {
+      "en": "must be the truth",
+      "it": "deve essere la verità"
+    },
+    {
+      "en": "Victorian readers",
+      "it": "i lettori vittoriani"
+    },
+    {
+      "en": "crowded cities full of crime and confusion",
+      "it": "città affollate piene di crimini e di confusione"
+    },
+    {
+      "en": "a comforting message",
+      "it": "un messaggio rassicurante"
+    },
+    {
+      "en": "every mystery has a rational solution",
+      "it": "ogni mistero ha una soluzione razionale"
+    },
+    {
+      "en": "a clear mind can always find it",
+      "it": "una mente lucida riesce sempre a trovarla"
+    },
+    {
+      "en": "his methods even influenced",
+      "it": "i suoi metodi influenzarono perfino"
+    },
+    {
+      "en": "real police work",
+      "it": "il lavoro della polizia vera"
+    },
+    {
+      "en": "early forensic scientists",
+      "it": "i primi esperti di scienza forense"
+    },
+    {
+      "en": "had been inspired by the stories",
+      "it": "si erano ispirati ai racconti"
+    },
+    {
+      "en": "Doyle himself",
+      "it": "Doyle stesso"
+    },
+    {
+      "en": "a strong sense of justice",
+      "it": "un forte senso della giustizia"
+    },
+    {
+      "en": "became convinced that",
+      "it": "si convinse che"
+    },
+    {
+      "en": "innocent men",
+      "it": "uomini innocenti"
+    },
+    {
+      "en": "had been sent to prison",
+      "it": "erano stati mandati in prigione"
+    },
+    {
+      "en": "studied the evidence",
+      "it": "studiò le prove"
+    },
+    {
+      "en": "campaigned publicly",
+      "it": "fece campagna pubblicamente"
+    },
+    {
+      "en": "until they were released",
+      "it": "finché non furono liberati"
+    },
+    {
+      "en": "a strange contradiction",
+      "it": "una strana contraddizione"
+    },
+    {
+      "en": "the creator of the most logical character",
+      "it": "il creatore del personaggio più logico"
+    },
+    {
+      "en": "a passionate believer in ghosts",
+      "it": "un sostenitore appassionato dei fantasmi"
+    },
+    {
+      "en": "messages from the dead",
+      "it": "messaggi dai morti"
+    },
+    {
+      "en": "even fairies",
+      "it": "perfino le fate"
+    },
+    {
+      "en": "in 1920",
+      "it": "nel 1920"
+    },
+    {
+      "en": "publicly supported",
+      "it": "sostenne pubblicamente"
+    },
+    {
+      "en": "claimed to have photographed fairies",
+      "it": "dicevano di aver fotografato delle fate"
+    },
+    {
+      "en": "in their garden",
+      "it": "nel loro giardino"
+    },
+    {
+      "en": "decades later",
+      "it": "decenni dopo"
+    },
+    {
+      "en": "admitted that the pictures were fake",
+      "it": "ammisero che le foto erano false"
+    },
+    {
+      "en": "had lost so many people he loved",
+      "it": "aveva perso tante persone care"
+    },
+    {
+      "en": "simply needed to believe",
+      "it": "aveva semplicemente bisogno di credere"
+    },
+    {
+      "en": "death was not the end",
+      "it": "la morte non fosse la fine"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "deduction",
+      "it": "deduzione"
+    },
+    {
+      "en": "Sherlock",
+      "it": "Sherlock (nome)"
+    },
+    {
+      "en": "Holmes",
+      "it": "Holmes (cognome)"
+    },
+    {
+      "en": "appeared",
+      "it": "comparve"
+    },
+    {
+      "en": "time",
+      "it": "epoca"
+    },
+    {
+      "en": "seemed",
+      "it": "sembrava"
+    },
+    {
+      "en": "able",
+      "it": "in grado"
+    },
+    {
+      "en": "explain",
+      "it": "spiegare"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "Doyle",
+      "it": "Doyle (cognome)"
+    },
+    {
+      "en": "doctor",
+      "it": "medico"
+    },
+    {
+      "en": "trained",
+      "it": "addestrato, abituato"
+    },
+    {
+      "en": "careful",
+      "it": "attento"
+    },
+    {
+      "en": "observation",
+      "it": "osservazione"
+    },
+    {
+      "en": "gave",
+      "it": "diede"
+    },
+    {
+      "en": "detective",
+      "it": "detective"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "method",
+      "it": "metodo"
+    },
+    {
+      "en": "good",
+      "it": "buono"
+    },
+    {
+      "en": "physician",
+      "it": "medico"
+    },
+    {
+      "en": "uses",
+      "it": "usa"
+    },
+    {
+      "en": "make",
+      "it": "fare"
+    },
+    {
+      "en": "diagnosis",
+      "it": "diagnosi"
+    },
+    {
+      "en": "looks",
+      "it": "guarda, osserva"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "details",
+      "it": "dettagli"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "ignore",
+      "it": "trascurano, ignorano"
+    },
+    {
+      "en": "stain",
+      "it": "macchia"
+    },
+    {
+      "en": "sleeve",
+      "it": "manica"
+    },
+    {
+      "en": "scratch",
+      "it": "graffio"
+    },
+    {
+      "en": "watch",
+      "it": "orologio"
+    },
+    {
+      "en": "mud",
+      "it": "fango"
+    },
+    {
+      "en": "pair",
+      "it": "paio"
+    },
+    {
+      "en": "boots",
+      "it": "stivali"
+    },
+    {
+      "en": "reconstructs",
+      "it": "ricostruisce"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "calls",
+      "it": "chiama"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "rule",
+      "it": "regola"
+    },
+    {
+      "en": "eliminated",
+      "it": "eliminato"
+    },
+    {
+      "en": "impossible",
+      "it": "impossibile"
+    },
+    {
+      "en": "whatever",
+      "it": "qualunque cosa"
+    },
+    {
+      "en": "remains",
+      "it": "resta"
+    },
+    {
+      "en": "however",
+      "it": "per quanto"
+    },
+    {
+      "en": "improbable",
+      "it": "improbabile"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "Victorian",
+      "it": "vittoriano"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "lived",
+      "it": "vivevano"
+    },
+    {
+      "en": "crowded",
+      "it": "affollato"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "crime",
+      "it": "crimine"
+    },
+    {
+      "en": "confusion",
+      "it": "confusione"
+    },
+    {
+      "en": "offered",
+      "it": "offriva"
+    },
+    {
+      "en": "comforting",
+      "it": "rassicurante"
+    },
+    {
+      "en": "message",
+      "it": "messaggio"
+    },
+    {
+      "en": "mystery",
+      "it": "mistero"
+    },
+    {
+      "en": "rational",
+      "it": "razionale"
+    },
+    {
+      "en": "solution",
+      "it": "soluzione"
+    },
+    {
+      "en": "clear",
+      "it": "lucido, chiaro"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "methods",
+      "it": "metodi"
+    },
+    {
+      "en": "even",
+      "it": "perfino"
+    },
+    {
+      "en": "influenced",
+      "it": "influenzarono"
+    },
+    {
+      "en": "real",
+      "it": "vero"
+    },
+    {
+      "en": "police",
+      "it": "polizia"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "early",
+      "it": "primo"
+    },
+    {
+      "en": "forensic",
+      "it": "forense"
+    },
+    {
+      "en": "scientists",
+      "it": "scienziati"
+    },
+    {
+      "en": "said",
+      "it": "dissero"
+    },
+    {
+      "en": "inspired",
+      "it": "ispirato"
+    },
+    {
+      "en": "stories",
+      "it": "racconti"
+    },
+    {
+      "en": "himself",
+      "it": "stesso"
+    },
+    {
+      "en": "strong",
+      "it": "forte"
+    },
+    {
+      "en": "sense",
+      "it": "senso"
+    },
+    {
+      "en": "justice",
+      "it": "giustizia"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "convinced",
+      "it": "convinto"
+    },
+    {
+      "en": "innocent",
+      "it": "innocente"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "sent",
+      "it": "mandato"
+    },
+    {
+      "en": "prison",
+      "it": "prigione"
+    },
+    {
+      "en": "studied",
+      "it": "studiò"
+    },
+    {
+      "en": "evidence",
+      "it": "prove"
+    },
+    {
+      "en": "campaigned",
+      "it": "fece campagna"
+    },
+    {
+      "en": "publicly",
+      "it": "pubblicamente"
+    },
+    {
+      "en": "released",
+      "it": "liberato"
+    },
+    {
+      "en": "yet",
+      "it": "eppure"
+    },
+    {
+      "en": "strange",
+      "it": "strano"
+    },
+    {
+      "en": "contradiction",
+      "it": "contraddizione"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "creator",
+      "it": "creatore"
+    },
+    {
+      "en": "logical",
+      "it": "logico"
+    },
+    {
+      "en": "character",
+      "it": "personaggio"
+    },
+    {
+      "en": "literature",
+      "it": "letteratura"
+    },
+    {
+      "en": "passionate",
+      "it": "appassionato"
+    },
+    {
+      "en": "believer",
+      "it": "credente, sostenitore"
+    },
+    {
+      "en": "ghosts",
+      "it": "fantasmi"
+    },
+    {
+      "en": "messages",
+      "it": "messaggi"
+    },
+    {
+      "en": "dead",
+      "it": "morti"
+    },
+    {
+      "en": "fairies",
+      "it": "fate"
+    },
+    {
+      "en": "1920",
+      "it": "1920"
+    },
+    {
+      "en": "supported",
+      "it": "sostenne"
+    },
+    {
+      "en": "girls",
+      "it": "ragazze"
+    },
+    {
+      "en": "claimed",
+      "it": "sostenevano"
+    },
+    {
+      "en": "photographed",
+      "it": "fotografato"
+    },
+    {
+      "en": "garden",
+      "it": "giardino"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "admitted",
+      "it": "ammisero"
+    },
+    {
+      "en": "pictures",
+      "it": "foto"
+    },
+    {
+      "en": "fake",
+      "it": "falso"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "lost",
+      "it": "perso"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "loved",
+      "it": "amava"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "needed",
+      "it": "aveva bisogno"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    }
+  ]
+}

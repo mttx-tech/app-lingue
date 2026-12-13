@@ -1,0 +1,840 @@
+{
+  "id": "en.reading.lit-woolf-mrs-dalloway",
+  "level": "C1",
+  "topic": "authors",
+  "title": "Mrs. Dalloway Said She Would Buy the Flowers Herself",
+  "titleIt": "La signora Dalloway disse che i fiori li avrebbe comprati lei",
+  "voice": "en-GB-Neural2-C",
+  "source": {
+    "work": "Mrs. Dalloway",
+    "year": 1925,
+    "where": "Inizio del romanzo",
+    "url": "https://www.gutenberg.org/ebooks/71865"
+  },
+  "sentences": [
+    {
+      "en": "Mrs. Dalloway said she would buy the flowers herself.",
+      "it": "La signora Dalloway disse che i fiori li avrebbe comprati lei."
+    },
+    {
+      "en": "For Lucy had her work cut out for her.",
+      "it": "Perché Lucy aveva già il suo bel da fare.",
+      "p": true
+    },
+    {
+      "en": "The doors would be taken off their hinges; Rumpelmayer's men were coming.",
+      "it": "Le porte sarebbero state tolte dai cardini; stavano arrivando gli uomini di Rumpelmayer."
+    },
+    {
+      "en": "And then, thought Clarissa Dalloway, what a morning—fresh as if issued to children on a beach.",
+      "it": "E poi, pensò Clarissa Dalloway, che mattina: fresca come se fosse stata distribuita a dei bambini su una spiaggia."
+    },
+    {
+      "en": "What a lark!",
+      "it": "Che gioia!",
+      "p": true
+    },
+    {
+      "en": "What a plunge!",
+      "it": "Che tuffo!"
+    },
+    {
+      "en": "For so it had always seemed to her, when, with a little squeak of the hinges, which she could hear now, she had burst open the French windows and plunged at Bourton into the open air.",
+      "it": "Perché così le era sempre sembrato quando, con un piccolo cigolio dei cardini, che le pareva di sentire anche adesso, spalancava le porte-finestre e si tuffava all'aria aperta, a Bourton."
+    },
+    {
+      "en": "How fresh, how calm, stiller than this of course, the air was in the early morning; like the flap of a wave; the kiss of a wave;",
+      "it": "Com'era fresca, com'era calma, più ferma di questa, naturalmente, l'aria di primo mattino; come lo schiaffo di un'onda; il bacio di un'onda;"
+    },
+    {
+      "en": "chill and sharp and yet (for a girl of eighteen as she then was) solemn, feeling as she did, standing there at the open window, that something awful was about to happen;",
+      "it": "gelida e pungente e tuttavia (per una ragazza di diciotto anni, quale lei era allora) solenne, perché sentiva, ferma lì alla finestra aperta, che stava per accadere qualcosa di terribile;"
+    },
+    {
+      "en": "looking at the flowers, at the trees with the smoke winding off them and the rooks rising, falling;",
+      "it": "guardando i fiori, gli alberi da cui saliva serpeggiando il fumo, e i corvi che si alzavano, scendevano;"
+    },
+    {
+      "en": "standing and looking until Peter Walsh said, \"Musing among the vegetables?\"—was that it?—\"I prefer men to cauliflowers\"—was that it?",
+      "it": "ferma a guardare finché Peter Walsh disse: «Fantastichiamo tra le verdure?», era così?, «Preferisco gli uomini ai cavolfiori», era così?"
+    },
+    {
+      "en": "He must have said it at breakfast one morning when she had gone out on to the terrace—Peter Walsh.",
+      "it": "Doveva averlo detto a colazione una mattina in cui lei era uscita sulla terrazza: Peter Walsh."
+    },
+    {
+      "en": "He would be back from India one of these days, June or July, she forgot which, for his letters were awfully dull;",
+      "it": "Sarebbe tornato dall'India uno di questi giorni, a giugno o a luglio, non ricordava quale, perché le sue lettere erano terribilmente noiose;"
+    },
+    {
+      "en": "it was his sayings one remembered; his eyes, his pocket-knife, his smile, his grumpiness and, when millions of things had utterly vanished—how strange it was!—a few sayings like this about cabbages.",
+      "it": "erano le sue battute che si ricordavano; i suoi occhi, il suo temperino, il suo sorriso, il suo malumore e, quando milioni di cose erano svanite del tutto (com'era strano!), qualche battuta come questa sui cavoli."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "said she would buy the flowers herself",
+      "it": "disse che i fiori li avrebbe comprati lei"
+    },
+    {
+      "en": "Mrs. Dalloway",
+      "it": "la signora Dalloway"
+    },
+    {
+      "en": "had her work cut out for her",
+      "it": "aveva già il suo bel da fare"
+    },
+    {
+      "en": "the doors would be taken off their hinges",
+      "it": "le porte sarebbero state tolte dai cardini"
+    },
+    {
+      "en": "Rumpelmayer's men were coming",
+      "it": "stavano arrivando gli uomini di Rumpelmayer (una ditta di catering)"
+    },
+    {
+      "en": "thought Clarissa Dalloway",
+      "it": "pensò Clarissa Dalloway"
+    },
+    {
+      "en": "what a morning",
+      "it": "che mattina"
+    },
+    {
+      "en": "fresh as if issued to children on a beach",
+      "it": "fresca come se fosse stata distribuita a dei bambini su una spiaggia"
+    },
+    {
+      "en": "what a lark",
+      "it": "che gioia"
+    },
+    {
+      "en": "what a plunge",
+      "it": "che tuffo"
+    },
+    {
+      "en": "for so it had always seemed to her",
+      "it": "perché così le era sempre sembrato"
+    },
+    {
+      "en": "with a little squeak of the hinges",
+      "it": "con un piccolo cigolio dei cardini"
+    },
+    {
+      "en": "which she could hear now",
+      "it": "che le pareva di sentire anche adesso"
+    },
+    {
+      "en": "she had burst open the French windows",
+      "it": "spalancava le porte-finestre"
+    },
+    {
+      "en": "French windows",
+      "it": "porte-finestre"
+    },
+    {
+      "en": "plunged at Bourton into the open air",
+      "it": "si tuffava all'aria aperta, a Bourton"
+    },
+    {
+      "en": "the open air",
+      "it": "l'aria aperta"
+    },
+    {
+      "en": "stiller than this of course",
+      "it": "più ferma di questa, naturalmente"
+    },
+    {
+      "en": "in the early morning",
+      "it": "di primo mattino"
+    },
+    {
+      "en": "like the flap of a wave",
+      "it": "come lo schiaffo di un'onda"
+    },
+    {
+      "en": "the kiss of a wave",
+      "it": "il bacio di un'onda"
+    },
+    {
+      "en": "chill and sharp",
+      "it": "gelida e pungente"
+    },
+    {
+      "en": "for a girl of eighteen as she then was",
+      "it": "per una ragazza di diciotto anni, quale lei era allora"
+    },
+    {
+      "en": "feeling as she did",
+      "it": "perché sentiva"
+    },
+    {
+      "en": "standing there at the open window",
+      "it": "ferma lì alla finestra aperta"
+    },
+    {
+      "en": "something awful was about to happen",
+      "it": "stava per accadere qualcosa di terribile"
+    },
+    {
+      "en": "the smoke winding off them",
+      "it": "il fumo che saliva serpeggiando"
+    },
+    {
+      "en": "the rooks rising, falling",
+      "it": "i corvi che si alzavano, scendevano"
+    },
+    {
+      "en": "standing and looking",
+      "it": "ferma a guardare"
+    },
+    {
+      "en": "Peter Walsh",
+      "it": "Peter Walsh"
+    },
+    {
+      "en": "musing among the vegetables",
+      "it": "fantastichiamo tra le verdure"
+    },
+    {
+      "en": "was that it",
+      "it": "era così"
+    },
+    {
+      "en": "I prefer men to cauliflowers",
+      "it": "preferisco gli uomini ai cavolfiori"
+    },
+    {
+      "en": "he must have said it",
+      "it": "doveva averlo detto"
+    },
+    {
+      "en": "at breakfast one morning",
+      "it": "a colazione una mattina"
+    },
+    {
+      "en": "had gone out on to the terrace",
+      "it": "era uscita sulla terrazza"
+    },
+    {
+      "en": "he would be back from India",
+      "it": "sarebbe tornato dall'India"
+    },
+    {
+      "en": "one of these days",
+      "it": "uno di questi giorni"
+    },
+    {
+      "en": "June or July",
+      "it": "giugno o luglio"
+    },
+    {
+      "en": "she forgot which",
+      "it": "non ricordava quale"
+    },
+    {
+      "en": "his letters were awfully dull",
+      "it": "le sue lettere erano terribilmente noiose"
+    },
+    {
+      "en": "it was his sayings one remembered",
+      "it": "erano le sue battute che si ricordavano"
+    },
+    {
+      "en": "his pocket-knife",
+      "it": "il suo temperino"
+    },
+    {
+      "en": "his grumpiness",
+      "it": "il suo malumore"
+    },
+    {
+      "en": "when millions of things had utterly vanished",
+      "it": "quando milioni di cose erano svanite del tutto"
+    },
+    {
+      "en": "how strange it was",
+      "it": "com'era strano"
+    },
+    {
+      "en": "a few sayings like this about cabbages",
+      "it": "qualche battuta come questa sui cavoli"
+    },
+    {
+      "en": "Mrs",
+      "it": "signora"
+    },
+    {
+      "en": "Dalloway",
+      "it": "Dalloway (cognome)"
+    },
+    {
+      "en": "said",
+      "it": "disse"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "flowers",
+      "it": "fiori"
+    },
+    {
+      "en": "herself",
+      "it": "lei stessa"
+    },
+    {
+      "en": "Lucy",
+      "it": "Lucy (nome della cameriera)"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "cut",
+      "it": "tagliato (have one's work cut out: avere molto da fare)"
+    },
+    {
+      "en": "doors",
+      "it": "porte"
+    },
+    {
+      "en": "taken",
+      "it": "tolto"
+    },
+    {
+      "en": "hinges",
+      "it": "cardini"
+    },
+    {
+      "en": "Rumpelmayer's",
+      "it": "di Rumpelmayer"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "coming",
+      "it": "arrivando"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "thought",
+      "it": "pensò"
+    },
+    {
+      "en": "Clarissa",
+      "it": "Clarissa (nome)"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "fresh",
+      "it": "fresco"
+    },
+    {
+      "en": "issued",
+      "it": "distribuito"
+    },
+    {
+      "en": "children",
+      "it": "bambini"
+    },
+    {
+      "en": "beach",
+      "it": "spiaggia"
+    },
+    {
+      "en": "lark",
+      "it": "gioia, allegria"
+    },
+    {
+      "en": "plunge",
+      "it": "tuffo"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "seemed",
+      "it": "sembrato"
+    },
+    {
+      "en": "little",
+      "it": "piccolo"
+    },
+    {
+      "en": "squeak",
+      "it": "cigolio"
+    },
+    {
+      "en": "hear",
+      "it": "sentire"
+    },
+    {
+      "en": "burst",
+      "it": "spalancare (burst open)"
+    },
+    {
+      "en": "open",
+      "it": "aperto"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "windows",
+      "it": "finestre"
+    },
+    {
+      "en": "plunged",
+      "it": "si tuffò"
+    },
+    {
+      "en": "Bourton",
+      "it": "Bourton (casa della sua giovinezza)"
+    },
+    {
+      "en": "air",
+      "it": "aria"
+    },
+    {
+      "en": "calm",
+      "it": "calmo"
+    },
+    {
+      "en": "stiller",
+      "it": "più fermo"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: naturalmente)"
+    },
+    {
+      "en": "early",
+      "it": "primo, presto"
+    },
+    {
+      "en": "flap",
+      "it": "schiaffo, colpo"
+    },
+    {
+      "en": "wave",
+      "it": "onda"
+    },
+    {
+      "en": "kiss",
+      "it": "bacio"
+    },
+    {
+      "en": "chill",
+      "it": "gelido"
+    },
+    {
+      "en": "sharp",
+      "it": "pungente"
+    },
+    {
+      "en": "yet",
+      "it": "tuttavia"
+    },
+    {
+      "en": "girl",
+      "it": "ragazza"
+    },
+    {
+      "en": "eighteen",
+      "it": "diciotto"
+    },
+    {
+      "en": "solemn",
+      "it": "solenne"
+    },
+    {
+      "en": "feeling",
+      "it": "sentendo"
+    },
+    {
+      "en": "standing",
+      "it": "stando in piedi"
+    },
+    {
+      "en": "window",
+      "it": "finestra"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "awful",
+      "it": "terribile"
+    },
+    {
+      "en": "happen",
+      "it": "accadere"
+    },
+    {
+      "en": "looking",
+      "it": "guardando"
+    },
+    {
+      "en": "trees",
+      "it": "alberi"
+    },
+    {
+      "en": "smoke",
+      "it": "fumo"
+    },
+    {
+      "en": "winding",
+      "it": "serpeggiando"
+    },
+    {
+      "en": "rooks",
+      "it": "corvi"
+    },
+    {
+      "en": "rising",
+      "it": "alzandosi"
+    },
+    {
+      "en": "falling",
+      "it": "scendendo"
+    },
+    {
+      "en": "Peter",
+      "it": "Peter (nome)"
+    },
+    {
+      "en": "Walsh",
+      "it": "Walsh (cognome)"
+    },
+    {
+      "en": "musing",
+      "it": "fantasticare"
+    },
+    {
+      "en": "among",
+      "it": "tra"
+    },
+    {
+      "en": "vegetables",
+      "it": "verdure"
+    },
+    {
+      "en": "prefer",
+      "it": "preferisco"
+    },
+    {
+      "en": "cauliflowers",
+      "it": "cavolfiori"
+    },
+    {
+      "en": "breakfast",
+      "it": "colazione"
+    },
+    {
+      "en": "gone",
+      "it": "uscita"
+    },
+    {
+      "en": "terrace",
+      "it": "terrazza"
+    },
+    {
+      "en": "back",
+      "it": "di ritorno"
+    },
+    {
+      "en": "India",
+      "it": "India"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "June",
+      "it": "giugno"
+    },
+    {
+      "en": "July",
+      "it": "luglio"
+    },
+    {
+      "en": "forgot",
+      "it": "dimenticò"
+    },
+    {
+      "en": "letters",
+      "it": "lettere"
+    },
+    {
+      "en": "awfully",
+      "it": "terribilmente"
+    },
+    {
+      "en": "dull",
+      "it": "noioso"
+    },
+    {
+      "en": "sayings",
+      "it": "battute, detti"
+    },
+    {
+      "en": "remembered",
+      "it": "ricordava"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "pocket-knife",
+      "it": "temperino"
+    },
+    {
+      "en": "smile",
+      "it": "sorriso"
+    },
+    {
+      "en": "grumpiness",
+      "it": "malumore"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "utterly",
+      "it": "del tutto"
+    },
+    {
+      "en": "vanished",
+      "it": "svanito"
+    },
+    {
+      "en": "strange",
+      "it": "strano"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "cabbages",
+      "it": "cavoli"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    }
+  ]
+}

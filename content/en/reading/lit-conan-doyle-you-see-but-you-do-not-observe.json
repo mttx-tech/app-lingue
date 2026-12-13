@@ -1,0 +1,577 @@
+{
+  "id": "en.reading.lit-conan-doyle-you-see-but-you-do-not-observe",
+  "level": "C1",
+  "topic": "authors",
+  "title": "You See, but You Do Not Observe",
+  "titleIt": "Lei vede, ma non osserva",
+  "voice": "en-GB-Neural2-O",
+  "source": {
+    "work": "The Adventures of Sherlock Holmes",
+    "year": 1892,
+    "where": "A Scandal in Bohemia, parte I",
+    "url": "https://www.gutenberg.org/ebooks/1661"
+  },
+  "sentences": [
+    {
+      "en": "\"When I hear you give your reasons,\" I remarked, \"the thing always appears to me to be so ridiculously simple that I could easily do it myself, though at each successive instance of your reasoning I am baffled until you explain your process.",
+      "it": "«Quando la sento spiegare le sue ragioni», osservai, «la cosa mi sembra sempre così ridicolmente semplice che potrei farla facilmente da solo, eppure a ogni nuovo esempio del suo ragionamento rimango sconcertato finché non mi spiega il procedimento."
+    },
+    {
+      "en": "And yet I believe that my eyes are as good as yours.\"",
+      "it": "Eppure credo che i miei occhi siano buoni quanto i suoi.»"
+    },
+    {
+      "en": "\"Quite so,\" he answered, lighting a cigarette, and throwing himself down into an armchair.",
+      "it": "«Proprio così», rispose, accendendo una sigaretta e lasciandosi cadere in una poltrona.",
+      "p": true
+    },
+    {
+      "en": "\"You see, but you do not observe.",
+      "it": "«Lei vede, ma non osserva."
+    },
+    {
+      "en": "The distinction is clear.",
+      "it": "La differenza è chiara."
+    },
+    {
+      "en": "For example, you have frequently seen the steps which lead up from the hall to this room.\"",
+      "it": "Per esempio, lei ha visto spesso i gradini che salgono dall'ingresso a questa stanza.»"
+    },
+    {
+      "en": "\"Frequently.\"",
+      "it": "«Spesso.»",
+      "p": true
+    },
+    {
+      "en": "\"How often?\"",
+      "it": "«Quante volte?»",
+      "p": true
+    },
+    {
+      "en": "\"Well, some hundreds of times.\"",
+      "it": "«Be', qualche centinaio di volte.»",
+      "p": true
+    },
+    {
+      "en": "\"Then how many are there?\"",
+      "it": "«E allora quanti sono?»",
+      "p": true
+    },
+    {
+      "en": "\"How many? I don't know.\"",
+      "it": "«Quanti? Non lo so.»",
+      "p": true
+    },
+    {
+      "en": "\"Quite so! You have not observed.",
+      "it": "«Appunto! Lei non ha osservato.",
+      "p": true
+    },
+    {
+      "en": "And yet you have seen.",
+      "it": "Eppure ha visto."
+    },
+    {
+      "en": "That is just my point.",
+      "it": "È proprio questo che voglio dire."
+    },
+    {
+      "en": "Now, I know that there are seventeen steps, because I have both seen and observed.",
+      "it": "Ora, io so che i gradini sono diciassette, perché li ho sia visti sia osservati."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "you see, but you do not observe",
+      "it": "lei vede, ma non osserva"
+    },
+    {
+      "en": "when I hear you give your reasons",
+      "it": "quando la sento spiegare le sue ragioni"
+    },
+    {
+      "en": "I remarked",
+      "it": "osservai"
+    },
+    {
+      "en": "the thing always appears to me",
+      "it": "la cosa mi sembra sempre"
+    },
+    {
+      "en": "so ridiculously simple",
+      "it": "così ridicolmente semplice"
+    },
+    {
+      "en": "I could easily do it myself",
+      "it": "potrei farla facilmente da solo"
+    },
+    {
+      "en": "at each successive instance of your reasoning",
+      "it": "a ogni nuovo esempio del suo ragionamento"
+    },
+    {
+      "en": "I am baffled",
+      "it": "rimango sconcertato"
+    },
+    {
+      "en": "until you explain your process",
+      "it": "finché non mi spiega il procedimento"
+    },
+    {
+      "en": "and yet",
+      "it": "eppure"
+    },
+    {
+      "en": "my eyes are as good as yours",
+      "it": "i miei occhi sono buoni quanto i suoi"
+    },
+    {
+      "en": "quite so",
+      "it": "proprio così, appunto"
+    },
+    {
+      "en": "he answered",
+      "it": "rispose"
+    },
+    {
+      "en": "lighting a cigarette",
+      "it": "accendendo una sigaretta"
+    },
+    {
+      "en": "throwing himself down into an armchair",
+      "it": "lasciandosi cadere in una poltrona"
+    },
+    {
+      "en": "the distinction is clear",
+      "it": "la differenza è chiara"
+    },
+    {
+      "en": "for example",
+      "it": "per esempio"
+    },
+    {
+      "en": "you have frequently seen",
+      "it": "ha visto spesso"
+    },
+    {
+      "en": "the steps which lead up from the hall to this room",
+      "it": "i gradini che salgono dall'ingresso a questa stanza"
+    },
+    {
+      "en": "how often",
+      "it": "quante volte"
+    },
+    {
+      "en": "some hundreds of times",
+      "it": "qualche centinaio di volte"
+    },
+    {
+      "en": "then how many are there",
+      "it": "e allora quanti sono"
+    },
+    {
+      "en": "I don't know",
+      "it": "non lo so"
+    },
+    {
+      "en": "you have not observed",
+      "it": "non ha osservato"
+    },
+    {
+      "en": "you have seen",
+      "it": "ha visto"
+    },
+    {
+      "en": "that is just my point",
+      "it": "è proprio questo che voglio dire"
+    },
+    {
+      "en": "seventeen steps",
+      "it": "diciassette gradini"
+    },
+    {
+      "en": "both seen and observed",
+      "it": "sia visti sia osservati"
+    },
+    {
+      "en": "hear",
+      "it": "sento"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "reasons",
+      "it": "ragioni"
+    },
+    {
+      "en": "remarked",
+      "it": "osservai"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "appears",
+      "it": "sembra"
+    },
+    {
+      "en": "ridiculously",
+      "it": "ridicolmente"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "easily",
+      "it": "facilmente"
+    },
+    {
+      "en": "myself",
+      "it": "da solo, io stesso"
+    },
+    {
+      "en": "though",
+      "it": "eppure, anche se"
+    },
+    {
+      "en": "each",
+      "it": "ogni"
+    },
+    {
+      "en": "successive",
+      "it": "successivo"
+    },
+    {
+      "en": "instance",
+      "it": "esempio, caso"
+    },
+    {
+      "en": "reasoning",
+      "it": "ragionamento"
+    },
+    {
+      "en": "baffled",
+      "it": "sconcertato"
+    },
+    {
+      "en": "explain",
+      "it": "spiegare"
+    },
+    {
+      "en": "process",
+      "it": "procedimento"
+    },
+    {
+      "en": "yet",
+      "it": "eppure"
+    },
+    {
+      "en": "believe",
+      "it": "credo"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "good",
+      "it": "buono"
+    },
+    {
+      "en": "quite",
+      "it": "proprio"
+    },
+    {
+      "en": "answered",
+      "it": "rispose"
+    },
+    {
+      "en": "lighting",
+      "it": "accendendo"
+    },
+    {
+      "en": "cigarette",
+      "it": "sigaretta"
+    },
+    {
+      "en": "throwing",
+      "it": "gettandosi"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso"
+    },
+    {
+      "en": "armchair",
+      "it": "poltrona"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "observe",
+      "it": "osservare"
+    },
+    {
+      "en": "distinction",
+      "it": "distinzione, differenza"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro"
+    },
+    {
+      "en": "example",
+      "it": "esempio"
+    },
+    {
+      "en": "frequently",
+      "it": "spesso"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "steps",
+      "it": "gradini"
+    },
+    {
+      "en": "lead",
+      "it": "portano"
+    },
+    {
+      "en": "hall",
+      "it": "ingresso"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "often",
+      "it": "spesso (how often: quante volte)"
+    },
+    {
+      "en": "well",
+      "it": "be'"
+    },
+    {
+      "en": "hundreds",
+      "it": "centinaia"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "many",
+      "it": "molti (how many: quanti)"
+    },
+    {
+      "en": "know",
+      "it": "so"
+    },
+    {
+      "en": "observed",
+      "it": "osservato"
+    },
+    {
+      "en": "point",
+      "it": "punto"
+    },
+    {
+      "en": "seventeen",
+      "it": "diciassette"
+    },
+    {
+      "en": "both",
+      "it": "sia... sia"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "yours",
+      "it": "il tuo"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "am",
+      "it": "sono"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    }
+  ]
+}

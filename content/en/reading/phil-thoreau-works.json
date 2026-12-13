@@ -1,0 +1,794 @@
+{
+  "id": "en.reading.phil-thoreau-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Walden and Civil Disobedience",
+  "titleIt": "Walden e Disobbedienza civile",
+  "voice": "en-US-Neural2-A",
+  "sentences": [
+    {
+      "en": "Thoreau's first book, A Week on the Concord and Merrimack Rivers, describes a boat trip he took with his brother John in 1839.",
+      "it": "Il primo libro di Thoreau, Una settimana sui fiumi Concord e Merrimack, racconta una gita in barca che fece con il fratello John nel 1839."
+    },
+    {
+      "en": "John died suddenly of an infection in 1842, and the book, published in 1849, is also a tribute to him.",
+      "it": "John morì all'improvviso di un'infezione nel 1842, e il libro, pubblicato nel 1849, è anche un omaggio a lui."
+    },
+    {
+      "en": "In the same year, Thoreau published an essay called \"Resistance to Civil Government,\" later known as \"Civil Disobedience.\"",
+      "it": "Nello stesso anno Thoreau pubblicò un saggio intitolato «Resistenza al governo civile», poi conosciuto come «Disobbedienza civile».",
+      "p": true
+    },
+    {
+      "en": "It began as a lecture in which he explained to his neighbors why he had chosen to go to jail rather than pay his taxes.",
+      "it": "Nacque come una conferenza in cui spiegava ai suoi concittadini perché aveva scelto di andare in prigione piuttosto che pagare le tasse."
+    },
+    {
+      "en": "The essay famously argues that \"under a government which imprisons any unjustly, the true place for a just man is also a prison.\"",
+      "it": "Il saggio sostiene, in una frase famosa, che «sotto un governo che imprigiona ingiustamente qualcuno, il vero posto per un uomo giusto è anch'esso la prigione»."
+    },
+    {
+      "en": "His masterpiece, Walden, or Life in the Woods, appeared in 1854, after he had rewritten it seven times.",
+      "it": "Il suo capolavoro, Walden, ovvero Vita nei boschi, uscì nel 1854, dopo che lo aveva riscritto sette volte.",
+      "p": true
+    },
+    {
+      "en": "Although he lived at Walden Pond for two years, the book follows the cycle of a single year, from summer to spring.",
+      "it": "Anche se visse al lago di Walden per due anni, il libro segue il ciclo di un solo anno, dall'estate alla primavera."
+    },
+    {
+      "en": "It mixes practical details, such as the exact cost of the materials for his cabin, with philosophical reflections and beautiful descriptions of the lake, the forest, and the animals.",
+      "it": "Mescola dettagli pratici, come il costo esatto dei materiali per la capanna, con riflessioni filosofiche e splendide descrizioni del lago, del bosco e degli animali."
+    },
+    {
+      "en": "Thoreau also kept a journal for twenty-four years, filling more than seven thousand pages with observations of nature that scientists still use today to study climate change.",
+      "it": "Thoreau tenne anche un diario per ventiquattro anni, riempiendo più di settemila pagine di osservazioni sulla natura che gli scienziati usano ancora oggi per studiare il cambiamento climatico."
+    },
+    {
+      "en": "Today, Walden Pond is a protected area, and thousands of visitors come every year to see a copy of his little cabin.",
+      "it": "Oggi il lago di Walden è un'area protetta, e ogni anno migliaia di visitatori vengono a vedere una copia della sua piccola capanna."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Thoreau's first book",
+      "it": "il primo libro di Thoreau"
+    },
+    {
+      "en": "A Week on the Concord and Merrimack Rivers",
+      "it": "Una settimana sui fiumi Concord e Merrimack"
+    },
+    {
+      "en": "describes a boat trip",
+      "it": "racconta una gita in barca"
+    },
+    {
+      "en": "he took with his brother John",
+      "it": "che fece con il fratello John"
+    },
+    {
+      "en": "in 1839",
+      "it": "nel 1839"
+    },
+    {
+      "en": "died suddenly of an infection",
+      "it": "morì all'improvviso di un'infezione"
+    },
+    {
+      "en": "in 1842",
+      "it": "nel 1842"
+    },
+    {
+      "en": "published in 1849",
+      "it": "pubblicato nel 1849"
+    },
+    {
+      "en": "a tribute to him",
+      "it": "un omaggio a lui"
+    },
+    {
+      "en": "in the same year",
+      "it": "nello stesso anno"
+    },
+    {
+      "en": "an essay called",
+      "it": "un saggio intitolato"
+    },
+    {
+      "en": "Resistance to Civil Government",
+      "it": "Resistenza al governo civile"
+    },
+    {
+      "en": "later known as",
+      "it": "poi conosciuto come"
+    },
+    {
+      "en": "Civil Disobedience",
+      "it": "Disobbedienza civile"
+    },
+    {
+      "en": "began as a lecture",
+      "it": "nacque come una conferenza"
+    },
+    {
+      "en": "explained to his neighbors",
+      "it": "spiegava ai suoi concittadini"
+    },
+    {
+      "en": "had chosen to go to jail",
+      "it": "aveva scelto di andare in prigione"
+    },
+    {
+      "en": "rather than pay his taxes",
+      "it": "piuttosto che pagare le tasse"
+    },
+    {
+      "en": "famously argues that",
+      "it": "sostiene, in una frase famosa, che"
+    },
+    {
+      "en": "under a government which imprisons any unjustly",
+      "it": "sotto un governo che imprigiona ingiustamente qualcuno"
+    },
+    {
+      "en": "the true place for a just man",
+      "it": "il vero posto per un uomo giusto"
+    },
+    {
+      "en": "is also a prison",
+      "it": "è anch'esso la prigione"
+    },
+    {
+      "en": "his masterpiece",
+      "it": "il suo capolavoro"
+    },
+    {
+      "en": "Walden, or Life in the Woods",
+      "it": "Walden, ovvero Vita nei boschi"
+    },
+    {
+      "en": "appeared in 1854",
+      "it": "uscì nel 1854"
+    },
+    {
+      "en": "after he had rewritten it seven times",
+      "it": "dopo che lo aveva riscritto sette volte"
+    },
+    {
+      "en": "although he lived at Walden Pond",
+      "it": "anche se visse al lago di Walden"
+    },
+    {
+      "en": "for two years",
+      "it": "per due anni"
+    },
+    {
+      "en": "follows the cycle of a single year",
+      "it": "segue il ciclo di un solo anno"
+    },
+    {
+      "en": "from summer to spring",
+      "it": "dall'estate alla primavera"
+    },
+    {
+      "en": "mixes practical details",
+      "it": "mescola dettagli pratici"
+    },
+    {
+      "en": "such as",
+      "it": "come"
+    },
+    {
+      "en": "the exact cost of the materials",
+      "it": "il costo esatto dei materiali"
+    },
+    {
+      "en": "for his cabin",
+      "it": "per la capanna"
+    },
+    {
+      "en": "philosophical reflections",
+      "it": "riflessioni filosofiche"
+    },
+    {
+      "en": "beautiful descriptions",
+      "it": "splendide descrizioni"
+    },
+    {
+      "en": "the lake, the forest, and the animals",
+      "it": "il lago, il bosco e gli animali"
+    },
+    {
+      "en": "kept a journal",
+      "it": "tenne un diario"
+    },
+    {
+      "en": "for twenty-four years",
+      "it": "per ventiquattro anni"
+    },
+    {
+      "en": "more than seven thousand pages",
+      "it": "più di settemila pagine"
+    },
+    {
+      "en": "observations of nature",
+      "it": "osservazioni sulla natura"
+    },
+    {
+      "en": "scientists still use today",
+      "it": "gli scienziati usano ancora oggi"
+    },
+    {
+      "en": "to study climate change",
+      "it": "per studiare il cambiamento climatico"
+    },
+    {
+      "en": "a protected area",
+      "it": "un'area protetta"
+    },
+    {
+      "en": "thousands of visitors",
+      "it": "migliaia di visitatori"
+    },
+    {
+      "en": "come every year",
+      "it": "vengono ogni anno"
+    },
+    {
+      "en": "a copy of his little cabin",
+      "it": "una copia della sua piccola capanna"
+    },
+    {
+      "en": "Walden",
+      "it": "Walden (nome del lago e del libro)"
+    },
+    {
+      "en": "Civil",
+      "it": "civile"
+    },
+    {
+      "en": "Disobedience",
+      "it": "disobbedienza"
+    },
+    {
+      "en": "Thoreau's",
+      "it": "di Thoreau"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "Week",
+      "it": "settimana"
+    },
+    {
+      "en": "Concord",
+      "it": "Concord (fiume e cittadina)"
+    },
+    {
+      "en": "Merrimack",
+      "it": "Merrimack (fiume)"
+    },
+    {
+      "en": "Rivers",
+      "it": "fiumi"
+    },
+    {
+      "en": "describes",
+      "it": "descrive, racconta"
+    },
+    {
+      "en": "boat",
+      "it": "barca"
+    },
+    {
+      "en": "trip",
+      "it": "gita"
+    },
+    {
+      "en": "took",
+      "it": "fece"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "John",
+      "it": "John (nome)"
+    },
+    {
+      "en": "1839",
+      "it": "1839"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "suddenly",
+      "it": "all'improvviso"
+    },
+    {
+      "en": "infection",
+      "it": "infezione"
+    },
+    {
+      "en": "1842",
+      "it": "1842"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "1849",
+      "it": "1849"
+    },
+    {
+      "en": "tribute",
+      "it": "omaggio"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "Thoreau",
+      "it": "Thoreau (cognome)"
+    },
+    {
+      "en": "essay",
+      "it": "saggio"
+    },
+    {
+      "en": "called",
+      "it": "intitolato"
+    },
+    {
+      "en": "Resistance",
+      "it": "resistenza"
+    },
+    {
+      "en": "Government",
+      "it": "governo"
+    },
+    {
+      "en": "later",
+      "it": "poi"
+    },
+    {
+      "en": "known",
+      "it": "conosciuto"
+    },
+    {
+      "en": "began",
+      "it": "cominciò, nacque"
+    },
+    {
+      "en": "lecture",
+      "it": "conferenza"
+    },
+    {
+      "en": "explained",
+      "it": "spiegava"
+    },
+    {
+      "en": "neighbors",
+      "it": "vicini, concittadini"
+    },
+    {
+      "en": "chosen",
+      "it": "scelto"
+    },
+    {
+      "en": "jail",
+      "it": "prigione"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "pay",
+      "it": "pagare"
+    },
+    {
+      "en": "taxes",
+      "it": "tasse"
+    },
+    {
+      "en": "famously",
+      "it": "in modo famoso"
+    },
+    {
+      "en": "argues",
+      "it": "sostiene"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "imprisons",
+      "it": "imprigiona"
+    },
+    {
+      "en": "any",
+      "it": "qualcuno"
+    },
+    {
+      "en": "unjustly",
+      "it": "ingiustamente"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "place",
+      "it": "posto"
+    },
+    {
+      "en": "just",
+      "it": "giusto"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "prison",
+      "it": "prigione"
+    },
+    {
+      "en": "masterpiece",
+      "it": "capolavoro"
+    },
+    {
+      "en": "Life",
+      "it": "vita"
+    },
+    {
+      "en": "Woods",
+      "it": "boschi"
+    },
+    {
+      "en": "appeared",
+      "it": "uscì"
+    },
+    {
+      "en": "1854",
+      "it": "1854"
+    },
+    {
+      "en": "rewritten",
+      "it": "riscritto"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "although",
+      "it": "anche se"
+    },
+    {
+      "en": "lived",
+      "it": "visse"
+    },
+    {
+      "en": "Pond",
+      "it": "laghetto, stagno"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "follows",
+      "it": "segue"
+    },
+    {
+      "en": "cycle",
+      "it": "ciclo"
+    },
+    {
+      "en": "single",
+      "it": "solo"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "spring",
+      "it": "primavera"
+    },
+    {
+      "en": "mixes",
+      "it": "mescola"
+    },
+    {
+      "en": "practical",
+      "it": "pratico"
+    },
+    {
+      "en": "details",
+      "it": "dettagli"
+    },
+    {
+      "en": "exact",
+      "it": "esatto"
+    },
+    {
+      "en": "cost",
+      "it": "costo"
+    },
+    {
+      "en": "materials",
+      "it": "materiali"
+    },
+    {
+      "en": "cabin",
+      "it": "capanna"
+    },
+    {
+      "en": "philosophical",
+      "it": "filosofico"
+    },
+    {
+      "en": "reflections",
+      "it": "riflessioni"
+    },
+    {
+      "en": "beautiful",
+      "it": "splendido"
+    },
+    {
+      "en": "descriptions",
+      "it": "descrizioni"
+    },
+    {
+      "en": "lake",
+      "it": "lago"
+    },
+    {
+      "en": "forest",
+      "it": "bosco, foresta"
+    },
+    {
+      "en": "animals",
+      "it": "animali"
+    },
+    {
+      "en": "kept",
+      "it": "tenne"
+    },
+    {
+      "en": "journal",
+      "it": "diario"
+    },
+    {
+      "en": "twenty-four",
+      "it": "ventiquattro"
+    },
+    {
+      "en": "filling",
+      "it": "riempiendo"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "pages",
+      "it": "pagine"
+    },
+    {
+      "en": "observations",
+      "it": "osservazioni"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "scientists",
+      "it": "scienziati"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "use",
+      "it": "usano"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "study",
+      "it": "studiare"
+    },
+    {
+      "en": "climate",
+      "it": "clima"
+    },
+    {
+      "en": "change",
+      "it": "cambiamento"
+    },
+    {
+      "en": "protected",
+      "it": "protetto"
+    },
+    {
+      "en": "area",
+      "it": "area"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "visitors",
+      "it": "visitatori"
+    },
+    {
+      "en": "come",
+      "it": "vengono"
+    },
+    {
+      "en": "copy",
+      "it": "copia"
+    },
+    {
+      "en": "little",
+      "it": "piccolo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    }
+  ]
+}

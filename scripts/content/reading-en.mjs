@@ -13,6 +13,7 @@ import home from './reading/home.mjs';
 import people from './reading/people.mjs';
 import travel from './reading/travel.mjs';
 import city from './reading/city.mjs';
+import authorGroups from './authors/index.mjs';
 
 const DIR = 'content/en/reading';
 
@@ -38,7 +39,7 @@ const common = parseGlossary(COMMON);
   }
 }
 
-function text({ slug, level, topic, title, titleIt, speakers, male, body, glossary }) {
+function text({ slug, level, topic, title, titleIt, speakers, male, voice, source, verse, body, glossary }) {
   const sentences = [];
   let paragraph = false;
   for (const raw of body.trim().split('\n')) {
@@ -60,8 +61,9 @@ function text({ slug, level, topic, title, titleIt, speakers, male, body, glossa
     if (!all.includes(` ${k} `) && ` ${key(title)} `.includes(` ${k} `)) entries.splice(i, 1);
   }
   for (const g of common) if (words.has(key(g.en)) && !have.has(key(g.en))) entries.push(g);
-  const data = { id: `en.reading.${slug}`, level, topic, title, titleIt, ...(speakers && { speakers, male }), sentences, glossary: entries };
+  const data = { id: `en.reading.${slug}`, level, topic, title, titleIt, ...(speakers && { speakers, male }), ...(voice && { voice }), ...(source && { source }), ...(verse && { verse }), sentences, glossary: entries };
   writeFileSync(`${DIR}/${slug}.json`, JSON.stringify(data, null, 2) + '\n');
+  return data.id;
 }
 
 mkdirSync(DIR, { recursive: true });
@@ -159,5 +161,17 @@ Emma=Emma (nome)
 });
 
 for (const spec of [...people, ...home, ...food, ...travel, ...city]) text(spec);
+
+// Autori: i testi di ogni autore (vita, pensiero, opere, estratti) con la sua voce, più l'elenco degli autori.
+// Id dei testi: en.reading.lit-<autore>-<nome> (Letteratura) o en.reading.phil-<autore>-<nome> (Filosofia).
+const PREFIX = { literature: 'lit', philosophy: 'phil' };
+const authors = Object.entries(authorGroups).flatMap(([group, list]) => list.map(({ author: { slug, ...author }, texts }) => ({
+  id: `en.author.${slug}`,
+  ...author,
+  group,
+  texts: texts.map((spec) => text({ ...spec, slug: `${PREFIX[group]}-${slug}-${spec.slug}`, topic: 'authors', voice: author.voice })),
+})));
+mkdirSync('content/en/authors', { recursive: true });
+writeFileSync('content/en/authors/authors.json', JSON.stringify({ authors }, null, 2) + '\n');
 
 console.log(`Testi scritti in ${DIR}.`);

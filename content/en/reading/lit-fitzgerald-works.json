@@ -1,0 +1,942 @@
+{
+  "id": "en.reading.lit-fitzgerald-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Great Gatsby",
+  "titleIt": "Il grande Gatsby",
+  "voice": "en-US-Neural2-I",
+  "sentences": [
+    {
+      "en": "Fitzgerald wrote four complete novels and about one hundred and sixty short stories.",
+      "it": "Fitzgerald scrisse quattro romanzi completi e circa centosessanta racconti."
+    },
+    {
+      "en": "The stories, published in popular magazines, paid very well and allowed him to live in style.",
+      "it": "I racconti, pubblicati su riviste popolari, erano pagati molto bene e gli permettevano di vivere nel lusso."
+    },
+    {
+      "en": "One of them, \"The Curious Case of Benjamin Button,\" about a man who is born old and grows younger, became a successful film in 2008.",
+      "it": "Uno di questi, «Il curioso caso di Benjamin Button», su un uomo che nasce vecchio e ringiovanisce, è diventato un film di successo nel 2008."
+    },
+    {
+      "en": "His masterpiece, The Great Gatsby, was published in 1925.",
+      "it": "Il suo capolavoro, Il grande Gatsby, fu pubblicato nel 1925.",
+      "p": true
+    },
+    {
+      "en": "The story is told by Nick Carraway, a young man from the Midwest who rents a small house on Long Island, near New York, in the summer of 1922.",
+      "it": "La storia è narrata da Nick Carraway, un giovane del Midwest che nell'estate del 1922 affitta una casetta a Long Island, vicino a New York."
+    },
+    {
+      "en": "His neighbor is the mysterious Jay Gatsby, who throws enormous parties every weekend, although nobody seems to know who he really is or how he made his money.",
+      "it": "Il suo vicino è il misterioso Jay Gatsby, che ogni fine settimana dà feste enormi, anche se nessuno sembra sapere chi sia davvero né come abbia fatto i soldi."
+    },
+    {
+      "en": "Nick slowly discovers that Gatsby has done all this for one reason: to attract the attention of Daisy Buchanan, Nick's cousin, who lives across the bay with her rich, arrogant husband, Tom.",
+      "it": "Nick scopre a poco a poco che Gatsby ha fatto tutto questo per un solo motivo: attirare l'attenzione di Daisy Buchanan, cugina di Nick, che vive dall'altra parte della baia con il marito Tom, ricco e arrogante."
+    },
+    {
+      "en": "Every night, Gatsby stares at the green light at the end of her dock, a symbol of everything he longs for.",
+      "it": "Ogni sera Gatsby fissa la luce verde in fondo al suo pontile, simbolo di tutto ciò che desidera."
+    },
+    {
+      "en": "The story ends in tragedy, and Nick returns home, disillusioned with the East and its careless rich people.",
+      "it": "La storia finisce in tragedia e Nick torna a casa, disilluso dall'Est e dai suoi ricchi senza scrupoli."
+    },
+    {
+      "en": "When it first came out, the novel received mixed reviews and sold poorly.",
+      "it": "Quando uscì, il romanzo ricevette recensioni contrastanti e vendette poco.",
+      "p": true
+    },
+    {
+      "en": "Its fortune changed during the Second World War, when about a hundred and fifty thousand free copies were sent to American soldiers.",
+      "it": "La sua fortuna cambiò durante la Seconda guerra mondiale, quando circa centocinquantamila copie gratuite furono mandate ai soldati americani."
+    },
+    {
+      "en": "Today, it is read in almost every American high school, and many critics consider it the greatest American novel of the twentieth century.",
+      "it": "Oggi si legge in quasi tutte le scuole superiori americane, e molti critici lo considerano il più grande romanzo americano del Novecento."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the Great Gatsby",
+      "it": "il grande Gatsby"
+    },
+    {
+      "en": "four complete novels",
+      "it": "quattro romanzi completi"
+    },
+    {
+      "en": "about one hundred and sixty short stories",
+      "it": "circa centosessanta racconti"
+    },
+    {
+      "en": "published in popular magazines",
+      "it": "pubblicati su riviste popolari"
+    },
+    {
+      "en": "paid very well",
+      "it": "erano pagati molto bene"
+    },
+    {
+      "en": "allowed him to live in style",
+      "it": "gli permettevano di vivere nel lusso"
+    },
+    {
+      "en": "one of them",
+      "it": "uno di questi"
+    },
+    {
+      "en": "The Curious Case of Benjamin Button",
+      "it": "Il curioso caso di Benjamin Button"
+    },
+    {
+      "en": "is born old",
+      "it": "nasce vecchio"
+    },
+    {
+      "en": "grows younger",
+      "it": "ringiovanisce"
+    },
+    {
+      "en": "a successful film",
+      "it": "un film di successo"
+    },
+    {
+      "en": "in 2008",
+      "it": "nel 2008"
+    },
+    {
+      "en": "his masterpiece",
+      "it": "il suo capolavoro"
+    },
+    {
+      "en": "was published in 1925",
+      "it": "fu pubblicato nel 1925"
+    },
+    {
+      "en": "the story is told by",
+      "it": "la storia è narrata da"
+    },
+    {
+      "en": "Nick Carraway",
+      "it": "Nick Carraway (narratore del romanzo)"
+    },
+    {
+      "en": "from the Midwest",
+      "it": "del Midwest (regione centrale degli Stati Uniti)"
+    },
+    {
+      "en": "rents a small house",
+      "it": "affitta una casetta"
+    },
+    {
+      "en": "on Long Island",
+      "it": "a Long Island"
+    },
+    {
+      "en": "near New York",
+      "it": "vicino a New York"
+    },
+    {
+      "en": "in the summer of 1922",
+      "it": "nell'estate del 1922"
+    },
+    {
+      "en": "his neighbor",
+      "it": "il suo vicino"
+    },
+    {
+      "en": "the mysterious Jay Gatsby",
+      "it": "il misterioso Jay Gatsby"
+    },
+    {
+      "en": "throws enormous parties",
+      "it": "dà feste enormi"
+    },
+    {
+      "en": "every weekend",
+      "it": "ogni fine settimana"
+    },
+    {
+      "en": "nobody seems to know",
+      "it": "nessuno sembra sapere"
+    },
+    {
+      "en": "who he really is",
+      "it": "chi sia davvero"
+    },
+    {
+      "en": "how he made his money",
+      "it": "come abbia fatto i soldi"
+    },
+    {
+      "en": "slowly discovers",
+      "it": "scopre a poco a poco"
+    },
+    {
+      "en": "for one reason",
+      "it": "per un solo motivo"
+    },
+    {
+      "en": "to attract the attention of",
+      "it": "attirare l'attenzione di"
+    },
+    {
+      "en": "Daisy Buchanan",
+      "it": "Daisy Buchanan (personaggio del romanzo)"
+    },
+    {
+      "en": "Nick's cousin",
+      "it": "la cugina di Nick"
+    },
+    {
+      "en": "across the bay",
+      "it": "dall'altra parte della baia"
+    },
+    {
+      "en": "her rich, arrogant husband",
+      "it": "il marito ricco e arrogante"
+    },
+    {
+      "en": "every night",
+      "it": "ogni sera"
+    },
+    {
+      "en": "stares at the green light",
+      "it": "fissa la luce verde"
+    },
+    {
+      "en": "at the end of her dock",
+      "it": "in fondo al suo pontile"
+    },
+    {
+      "en": "a symbol of everything he longs for",
+      "it": "simbolo di tutto ciò che desidera"
+    },
+    {
+      "en": "ends in tragedy",
+      "it": "finisce in tragedia"
+    },
+    {
+      "en": "returns home",
+      "it": "torna a casa"
+    },
+    {
+      "en": "disillusioned with the East",
+      "it": "disilluso dall'Est"
+    },
+    {
+      "en": "its careless rich people",
+      "it": "i suoi ricchi senza scrupoli"
+    },
+    {
+      "en": "when it first came out",
+      "it": "quando uscì"
+    },
+    {
+      "en": "received mixed reviews",
+      "it": "ricevette recensioni contrastanti"
+    },
+    {
+      "en": "sold poorly",
+      "it": "vendette poco"
+    },
+    {
+      "en": "its fortune changed",
+      "it": "la sua fortuna cambiò"
+    },
+    {
+      "en": "during the Second World War",
+      "it": "durante la Seconda guerra mondiale"
+    },
+    {
+      "en": "about a hundred and fifty thousand free copies",
+      "it": "circa centocinquantamila copie gratuite"
+    },
+    {
+      "en": "were sent to American soldiers",
+      "it": "furono mandate ai soldati americani"
+    },
+    {
+      "en": "is read in almost every American high school",
+      "it": "si legge in quasi tutte le scuole superiori americane"
+    },
+    {
+      "en": "high school",
+      "it": "scuola superiore"
+    },
+    {
+      "en": "many critics consider it",
+      "it": "molti critici lo considerano"
+    },
+    {
+      "en": "the greatest American novel",
+      "it": "il più grande romanzo americano"
+    },
+    {
+      "en": "the twentieth century",
+      "it": "il Novecento"
+    },
+    {
+      "en": "Great",
+      "it": "grande"
+    },
+    {
+      "en": "Gatsby",
+      "it": "Gatsby (cognome)"
+    },
+    {
+      "en": "Fitzgerald",
+      "it": "Fitzgerald (cognome)"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "complete",
+      "it": "completo"
+    },
+    {
+      "en": "novels",
+      "it": "romanzi"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "sixty",
+      "it": "sessanta"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "stories",
+      "it": "racconti"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "popular",
+      "it": "popolare"
+    },
+    {
+      "en": "magazines",
+      "it": "riviste"
+    },
+    {
+      "en": "paid",
+      "it": "pagato"
+    },
+    {
+      "en": "allowed",
+      "it": "permettevano"
+    },
+    {
+      "en": "live",
+      "it": "vivere"
+    },
+    {
+      "en": "style",
+      "it": "stile (in style: nel lusso)"
+    },
+    {
+      "en": "Curious",
+      "it": "curioso"
+    },
+    {
+      "en": "Case",
+      "it": "caso"
+    },
+    {
+      "en": "Benjamin",
+      "it": "Benjamin (nome)"
+    },
+    {
+      "en": "Button",
+      "it": "Button (cognome)"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "grows",
+      "it": "diventa"
+    },
+    {
+      "en": "younger",
+      "it": "più giovane"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "successful",
+      "it": "di successo"
+    },
+    {
+      "en": "film",
+      "it": "film"
+    },
+    {
+      "en": "2008",
+      "it": "2008"
+    },
+    {
+      "en": "masterpiece",
+      "it": "capolavoro"
+    },
+    {
+      "en": "1925",
+      "it": "1925"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "told",
+      "it": "narrato"
+    },
+    {
+      "en": "Nick",
+      "it": "Nick (nome)"
+    },
+    {
+      "en": "Carraway",
+      "it": "Carraway (cognome)"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "Midwest",
+      "it": "Midwest"
+    },
+    {
+      "en": "rents",
+      "it": "affitta"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "Long",
+      "it": "Long (in Long Island)"
+    },
+    {
+      "en": "Island",
+      "it": "isola"
+    },
+    {
+      "en": "near",
+      "it": "vicino a"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "1922",
+      "it": "1922"
+    },
+    {
+      "en": "neighbor",
+      "it": "vicino"
+    },
+    {
+      "en": "mysterious",
+      "it": "misterioso"
+    },
+    {
+      "en": "Jay",
+      "it": "Jay (nome)"
+    },
+    {
+      "en": "throws",
+      "it": "dà (feste)"
+    },
+    {
+      "en": "enormous",
+      "it": "enorme"
+    },
+    {
+      "en": "parties",
+      "it": "feste"
+    },
+    {
+      "en": "weekend",
+      "it": "fine settimana"
+    },
+    {
+      "en": "although",
+      "it": "anche se"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "seems",
+      "it": "sembra"
+    },
+    {
+      "en": "know",
+      "it": "sapere"
+    },
+    {
+      "en": "really",
+      "it": "davvero"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "discovers",
+      "it": "scopre"
+    },
+    {
+      "en": "done",
+      "it": "fatto"
+    },
+    {
+      "en": "reason",
+      "it": "motivo"
+    },
+    {
+      "en": "attract",
+      "it": "attirare"
+    },
+    {
+      "en": "attention",
+      "it": "attenzione"
+    },
+    {
+      "en": "Daisy",
+      "it": "Daisy (nome)"
+    },
+    {
+      "en": "Buchanan",
+      "it": "Buchanan (cognome)"
+    },
+    {
+      "en": "Nick's",
+      "it": "di Nick"
+    },
+    {
+      "en": "cousin",
+      "it": "cugina, cugino"
+    },
+    {
+      "en": "lives",
+      "it": "vive"
+    },
+    {
+      "en": "across",
+      "it": "dall'altra parte di"
+    },
+    {
+      "en": "bay",
+      "it": "baia"
+    },
+    {
+      "en": "rich",
+      "it": "ricco"
+    },
+    {
+      "en": "arrogant",
+      "it": "arrogante"
+    },
+    {
+      "en": "husband",
+      "it": "marito"
+    },
+    {
+      "en": "Tom",
+      "it": "Tom (nome)"
+    },
+    {
+      "en": "night",
+      "it": "sera, notte"
+    },
+    {
+      "en": "stares",
+      "it": "fissa"
+    },
+    {
+      "en": "green",
+      "it": "verde"
+    },
+    {
+      "en": "light",
+      "it": "luce"
+    },
+    {
+      "en": "end",
+      "it": "fondo, fine"
+    },
+    {
+      "en": "dock",
+      "it": "pontile"
+    },
+    {
+      "en": "symbol",
+      "it": "simbolo"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "longs",
+      "it": "desidera (long for: desiderare)"
+    },
+    {
+      "en": "ends",
+      "it": "finisce"
+    },
+    {
+      "en": "tragedy",
+      "it": "tragedia"
+    },
+    {
+      "en": "returns",
+      "it": "torna"
+    },
+    {
+      "en": "home",
+      "it": "a casa"
+    },
+    {
+      "en": "disillusioned",
+      "it": "disilluso"
+    },
+    {
+      "en": "East",
+      "it": "Est"
+    },
+    {
+      "en": "careless",
+      "it": "sconsiderato, senza scrupoli"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "first",
+      "it": "prima volta"
+    },
+    {
+      "en": "came",
+      "it": "uscì (came out)"
+    },
+    {
+      "en": "novel",
+      "it": "romanzo"
+    },
+    {
+      "en": "received",
+      "it": "ricevette"
+    },
+    {
+      "en": "mixed",
+      "it": "contrastante"
+    },
+    {
+      "en": "reviews",
+      "it": "recensioni"
+    },
+    {
+      "en": "sold",
+      "it": "vendette"
+    },
+    {
+      "en": "poorly",
+      "it": "poco, male"
+    },
+    {
+      "en": "fortune",
+      "it": "fortuna"
+    },
+    {
+      "en": "changed",
+      "it": "cambiò"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "Second",
+      "it": "secondo"
+    },
+    {
+      "en": "World",
+      "it": "mondo"
+    },
+    {
+      "en": "War",
+      "it": "guerra"
+    },
+    {
+      "en": "fifty",
+      "it": "cinquanta"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "free",
+      "it": "gratuito"
+    },
+    {
+      "en": "copies",
+      "it": "copie"
+    },
+    {
+      "en": "sent",
+      "it": "mandato"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "soldiers",
+      "it": "soldati"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "read",
+      "it": "letto"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "high",
+      "it": "alto (high school: scuola superiore)"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "consider",
+      "it": "considerano"
+    },
+    {
+      "en": "greatest",
+      "it": "più grande"
+    },
+    {
+      "en": "twentieth",
+      "it": "ventesimo"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    }
+  ]
+}

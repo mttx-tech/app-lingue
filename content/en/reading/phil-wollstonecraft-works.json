@@ -1,0 +1,822 @@
+{
+  "id": "en.reading.phil-wollstonecraft-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "A Vindication of the Rights of Woman",
+  "titleIt": "Rivendicazione dei diritti della donna",
+  "voice": "en-GB-Neural2-F",
+  "sentences": [
+    {
+      "en": "Wollstonecraft's first book, Thoughts on the Education of Daughters, appeared in 1787 and drew on her own experience as a teacher.",
+      "it": "Il primo libro di Wollstonecraft, Pensieri sull'educazione delle figlie, uscì nel 1787 e si basava sulla sua esperienza di insegnante."
+    },
+    {
+      "en": "She also wrote novels and stories for children, but her reputation was made by two political essays.",
+      "it": "Scrisse anche romanzi e racconti per bambini, ma la sua fama nacque da due saggi politici."
+    },
+    {
+      "en": "In 1790, the politician Edmund Burke published a famous attack on the French Revolution, defending tradition, the monarchy, and the aristocracy.",
+      "it": "Nel 1790 il politico Edmund Burke pubblicò un famoso attacco alla Rivoluzione francese, in difesa della tradizione, della monarchia e dell'aristocrazia.",
+      "p": true
+    },
+    {
+      "en": "Wollstonecraft replied within a few weeks with A Vindication of the Rights of Men, one of the first responses to Burke, defending the rights of ordinary people against inherited privilege.",
+      "it": "Wollstonecraft rispose nel giro di poche settimane con la Rivendicazione dei diritti degli uomini, una delle prime risposte a Burke, in difesa dei diritti della gente comune contro i privilegi ereditari."
+    },
+    {
+      "en": "Two years later, she published her masterpiece, A Vindication of the Rights of Woman, which she wrote in about six weeks.",
+      "it": "Due anni dopo pubblicò il suo capolavoro, la Rivendicazione dei diritti della donna, che scrisse in circa sei settimane."
+    },
+    {
+      "en": "The book is passionate rather than carefully organized, but its argument is clear: if women are rational beings, then denying them education and independence is a crime against reason itself.",
+      "it": "Il libro è appassionato più che ordinato, ma la sua tesi è chiara: se le donne sono esseri razionali, negare loro l'istruzione e l'indipendenza è un crimine contro la ragione stessa."
+    },
+    {
+      "en": "It sold well and was quickly translated into French and German.",
+      "it": "Si vendette bene e fu presto tradotto in francese e in tedesco."
+    },
+    {
+      "en": "Her later books show a more personal side.",
+      "it": "I suoi libri successivi mostrano un lato più personale.",
+      "p": true
+    },
+    {
+      "en": "Letters Written in Sweden, Norway, and Denmark describes a journey she made in 1795, mixing descriptions of wild landscapes with reflections on society and her own sadness.",
+      "it": "Lettere scritte in Svezia, Norvegia e Danimarca descrive un viaggio che fece nel 1795, mescolando descrizioni di paesaggi selvaggi con riflessioni sulla società e sulla propria tristezza."
+    },
+    {
+      "en": "It was her most popular book during her lifetime, and the young Romantic poets admired it deeply.",
+      "it": "Fu il suo libro più popolare mentre era in vita, e i giovani poeti romantici lo ammirarono profondamente."
+    },
+    {
+      "en": "After her death, Godwin published an honest biography of his wife, revealing her love affairs and suicide attempts, and for almost a century her reputation was destroyed.",
+      "it": "Dopo la sua morte Godwin pubblicò una biografia sincera della moglie, rivelando le sue relazioni amorose e i tentativi di suicidio, e per quasi un secolo la sua reputazione fu distrutta."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "a vindication of the rights of woman",
+      "it": "rivendicazione dei diritti della donna"
+    },
+    {
+      "en": "Wollstonecraft's first book",
+      "it": "il primo libro di Wollstonecraft"
+    },
+    {
+      "en": "Thoughts on the Education of Daughters",
+      "it": "Pensieri sull'educazione delle figlie"
+    },
+    {
+      "en": "appeared in 1787",
+      "it": "uscì nel 1787"
+    },
+    {
+      "en": "drew on her own experience",
+      "it": "si basava sulla sua esperienza"
+    },
+    {
+      "en": "as a teacher",
+      "it": "di insegnante"
+    },
+    {
+      "en": "novels and stories for children",
+      "it": "romanzi e racconti per bambini"
+    },
+    {
+      "en": "her reputation was made by",
+      "it": "la sua fama nacque da"
+    },
+    {
+      "en": "two political essays",
+      "it": "due saggi politici"
+    },
+    {
+      "en": "in 1790",
+      "it": "nel 1790"
+    },
+    {
+      "en": "the politician Edmund Burke",
+      "it": "il politico Edmund Burke"
+    },
+    {
+      "en": "a famous attack on",
+      "it": "un famoso attacco a"
+    },
+    {
+      "en": "the French Revolution",
+      "it": "la Rivoluzione francese"
+    },
+    {
+      "en": "defending tradition, the monarchy, and the aristocracy",
+      "it": "in difesa della tradizione, della monarchia e dell'aristocrazia"
+    },
+    {
+      "en": "replied within a few weeks",
+      "it": "rispose nel giro di poche settimane"
+    },
+    {
+      "en": "A Vindication of the Rights of Men",
+      "it": "Rivendicazione dei diritti degli uomini"
+    },
+    {
+      "en": "one of the first responses to Burke",
+      "it": "una delle prime risposte a Burke"
+    },
+    {
+      "en": "the rights of ordinary people",
+      "it": "i diritti della gente comune"
+    },
+    {
+      "en": "against inherited privilege",
+      "it": "contro i privilegi ereditari"
+    },
+    {
+      "en": "two years later",
+      "it": "due anni dopo"
+    },
+    {
+      "en": "her masterpiece",
+      "it": "il suo capolavoro"
+    },
+    {
+      "en": "in about six weeks",
+      "it": "in circa sei settimane"
+    },
+    {
+      "en": "passionate rather than carefully organized",
+      "it": "appassionato più che ordinato"
+    },
+    {
+      "en": "its argument is clear",
+      "it": "la sua tesi è chiara"
+    },
+    {
+      "en": "rational beings",
+      "it": "esseri razionali"
+    },
+    {
+      "en": "denying them education and independence",
+      "it": "negare loro l'istruzione e l'indipendenza"
+    },
+    {
+      "en": "a crime against reason itself",
+      "it": "un crimine contro la ragione stessa"
+    },
+    {
+      "en": "sold well",
+      "it": "si vendette bene"
+    },
+    {
+      "en": "was quickly translated into French and German",
+      "it": "fu presto tradotto in francese e in tedesco"
+    },
+    {
+      "en": "her later books",
+      "it": "i suoi libri successivi"
+    },
+    {
+      "en": "a more personal side",
+      "it": "un lato più personale"
+    },
+    {
+      "en": "Letters Written in Sweden, Norway, and Denmark",
+      "it": "Lettere scritte in Svezia, Norvegia e Danimarca"
+    },
+    {
+      "en": "describes a journey she made in 1795",
+      "it": "descrive un viaggio che fece nel 1795"
+    },
+    {
+      "en": "mixing descriptions of wild landscapes with",
+      "it": "mescolando descrizioni di paesaggi selvaggi con"
+    },
+    {
+      "en": "reflections on society",
+      "it": "riflessioni sulla società"
+    },
+    {
+      "en": "her own sadness",
+      "it": "la propria tristezza"
+    },
+    {
+      "en": "her most popular book",
+      "it": "il suo libro più popolare"
+    },
+    {
+      "en": "during her lifetime",
+      "it": "mentre era in vita"
+    },
+    {
+      "en": "the young Romantic poets",
+      "it": "i giovani poeti romantici"
+    },
+    {
+      "en": "admired it deeply",
+      "it": "lo ammirarono profondamente"
+    },
+    {
+      "en": "after her death",
+      "it": "dopo la sua morte"
+    },
+    {
+      "en": "an honest biography of his wife",
+      "it": "una biografia sincera della moglie"
+    },
+    {
+      "en": "revealing her love affairs",
+      "it": "rivelando le sue relazioni amorose"
+    },
+    {
+      "en": "suicide attempts",
+      "it": "tentativi di suicidio"
+    },
+    {
+      "en": "for almost a century",
+      "it": "per quasi un secolo"
+    },
+    {
+      "en": "her reputation was destroyed",
+      "it": "la sua reputazione fu distrutta"
+    },
+    {
+      "en": "vindication",
+      "it": "rivendicazione, difesa"
+    },
+    {
+      "en": "rights",
+      "it": "diritti"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "Wollstonecraft's",
+      "it": "di Wollstonecraft"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "Thoughts",
+      "it": "pensieri"
+    },
+    {
+      "en": "Education",
+      "it": "educazione"
+    },
+    {
+      "en": "Daughters",
+      "it": "figlie"
+    },
+    {
+      "en": "appeared",
+      "it": "uscì"
+    },
+    {
+      "en": "1787",
+      "it": "1787"
+    },
+    {
+      "en": "drew",
+      "it": "attinse (drew on: si basava su)"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "teacher",
+      "it": "insegnante"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "novels",
+      "it": "romanzi"
+    },
+    {
+      "en": "stories",
+      "it": "racconti"
+    },
+    {
+      "en": "children",
+      "it": "bambini"
+    },
+    {
+      "en": "reputation",
+      "it": "fama, reputazione"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "political",
+      "it": "politico"
+    },
+    {
+      "en": "essays",
+      "it": "saggi"
+    },
+    {
+      "en": "1790",
+      "it": "1790"
+    },
+    {
+      "en": "politician",
+      "it": "politico"
+    },
+    {
+      "en": "Edmund",
+      "it": "Edmund (nome)"
+    },
+    {
+      "en": "Burke",
+      "it": "Burke (cognome)"
+    },
+    {
+      "en": "published",
+      "it": "pubblicò"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "attack",
+      "it": "attacco"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "Revolution",
+      "it": "rivoluzione"
+    },
+    {
+      "en": "defending",
+      "it": "difendendo"
+    },
+    {
+      "en": "tradition",
+      "it": "tradizione"
+    },
+    {
+      "en": "monarchy",
+      "it": "monarchia"
+    },
+    {
+      "en": "aristocracy",
+      "it": "aristocrazia"
+    },
+    {
+      "en": "Wollstonecraft",
+      "it": "Wollstonecraft (cognome)"
+    },
+    {
+      "en": "replied",
+      "it": "rispose"
+    },
+    {
+      "en": "within",
+      "it": "entro"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "Men",
+      "it": "uomini"
+    },
+    {
+      "en": "responses",
+      "it": "risposte"
+    },
+    {
+      "en": "ordinary",
+      "it": "comune"
+    },
+    {
+      "en": "people",
+      "it": "gente"
+    },
+    {
+      "en": "inherited",
+      "it": "ereditario"
+    },
+    {
+      "en": "privilege",
+      "it": "privilegio"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "masterpiece",
+      "it": "capolavoro"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "passionate",
+      "it": "appassionato"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "carefully",
+      "it": "con cura"
+    },
+    {
+      "en": "organized",
+      "it": "organizzato"
+    },
+    {
+      "en": "argument",
+      "it": "tesi"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "rational",
+      "it": "razionale"
+    },
+    {
+      "en": "beings",
+      "it": "esseri"
+    },
+    {
+      "en": "denying",
+      "it": "negare"
+    },
+    {
+      "en": "independence",
+      "it": "indipendenza"
+    },
+    {
+      "en": "crime",
+      "it": "crimine"
+    },
+    {
+      "en": "reason",
+      "it": "ragione"
+    },
+    {
+      "en": "itself",
+      "it": "stesso"
+    },
+    {
+      "en": "sold",
+      "it": "vendette"
+    },
+    {
+      "en": "quickly",
+      "it": "presto, rapidamente"
+    },
+    {
+      "en": "translated",
+      "it": "tradotto"
+    },
+    {
+      "en": "German",
+      "it": "tedesco"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "show",
+      "it": "mostrano"
+    },
+    {
+      "en": "personal",
+      "it": "personale"
+    },
+    {
+      "en": "side",
+      "it": "lato"
+    },
+    {
+      "en": "Letters",
+      "it": "lettere"
+    },
+    {
+      "en": "Written",
+      "it": "scritto"
+    },
+    {
+      "en": "Sweden",
+      "it": "Svezia"
+    },
+    {
+      "en": "Norway",
+      "it": "Norvegia"
+    },
+    {
+      "en": "Denmark",
+      "it": "Danimarca"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "journey",
+      "it": "viaggio"
+    },
+    {
+      "en": "1795",
+      "it": "1795"
+    },
+    {
+      "en": "mixing",
+      "it": "mescolando"
+    },
+    {
+      "en": "descriptions",
+      "it": "descrizioni"
+    },
+    {
+      "en": "wild",
+      "it": "selvaggio"
+    },
+    {
+      "en": "landscapes",
+      "it": "paesaggi"
+    },
+    {
+      "en": "reflections",
+      "it": "riflessioni"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "sadness",
+      "it": "tristezza"
+    },
+    {
+      "en": "popular",
+      "it": "popolare"
+    },
+    {
+      "en": "lifetime",
+      "it": "vita"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "Romantic",
+      "it": "romantico"
+    },
+    {
+      "en": "poets",
+      "it": "poeti"
+    },
+    {
+      "en": "admired",
+      "it": "ammirarono"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "Godwin",
+      "it": "Godwin (cognome)"
+    },
+    {
+      "en": "honest",
+      "it": "sincero"
+    },
+    {
+      "en": "biography",
+      "it": "biografia"
+    },
+    {
+      "en": "wife",
+      "it": "moglie"
+    },
+    {
+      "en": "revealing",
+      "it": "rivelando"
+    },
+    {
+      "en": "love",
+      "it": "amore"
+    },
+    {
+      "en": "affairs",
+      "it": "relazioni"
+    },
+    {
+      "en": "suicide",
+      "it": "suicidio"
+    },
+    {
+      "en": "attempts",
+      "it": "tentativi"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "destroyed",
+      "it": "distrutto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    }
+  ]
+}

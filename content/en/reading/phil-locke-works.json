@@ -1,0 +1,806 @@
+{
+  "id": "en.reading.phil-locke-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Locke’s Major Works",
+  "titleIt": "Le opere principali di Locke",
+  "voice": "en-GB-Wavenet-D",
+  "sentences": [
+    {
+      "en": "Locke's most important philosophical work is An Essay Concerning Human Understanding, published in 1689 after almost twenty years of work.",
+      "it": "L'opera filosofica più importante di Locke è il Saggio sull'intelletto umano, pubblicato nel 1689 dopo quasi vent'anni di lavoro."
+    },
+    {
+      "en": "According to the introduction, the project began during a friendly discussion with five or six friends, who soon realized that they could not agree on anything.",
+      "it": "Secondo l'introduzione, il progetto nacque durante una discussione amichevole con cinque o sei amici, che si accorsero presto di non riuscire a mettersi d'accordo su niente."
+    },
+    {
+      "en": "Locke decided that before discussing difficult questions, they should first examine what the human mind is capable of knowing.",
+      "it": "Locke decise che, prima di discutere questioni difficili, bisognava esaminare che cosa la mente umana è in grado di conoscere."
+    },
+    {
+      "en": "The book is divided into four parts: it attacks the theory of innate ideas, explains how ideas come from experience, studies language, and finally asks how far our knowledge can go.",
+      "it": "Il libro è diviso in quattro parti: attacca la teoria delle idee innate, spiega come le idee vengono dall'esperienza, studia il linguaggio e infine si chiede fin dove possa arrivare la nostra conoscenza."
+    },
+    {
+      "en": "In the same year, he published, anonymously, the Two Treatises of Government.",
+      "it": "Nello stesso anno pubblicò, in forma anonima, i Due trattati sul governo.",
+      "p": true
+    },
+    {
+      "en": "The first treatise attacks the idea that kings inherit their authority from Adam, the first man created by God.",
+      "it": "Il primo trattato attacca l'idea che i re ereditino la loro autorità da Adamo, il primo uomo creato da Dio."
+    },
+    {
+      "en": "The second describes a \"state of nature\" before any government existed, and explains how people agree to form a political society.",
+      "it": "Il secondo descrive uno «stato di natura» precedente a qualsiasi governo e spiega come le persone si accordino per formare una società politica."
+    },
+    {
+      "en": "It also contains his famous theory of property: when people mix their work with the land, for example by growing crops, the land becomes theirs.",
+      "it": "Contiene anche la sua famosa teoria della proprietà: quando le persone uniscono il loro lavoro alla terra, per esempio coltivandola, la terra diventa loro."
+    },
+    {
+      "en": "His Letter Concerning Toleration argued that the state and the church have different purposes and should remain separate.",
+      "it": "La sua Lettera sulla tolleranza sosteneva che lo Stato e la Chiesa hanno scopi diversi e devono restare separati.",
+      "p": true
+    },
+    {
+      "en": "Finally, in Some Thoughts Concerning Education, he gave practical advice to parents, recommending that children learn through play and encouragement rather than punishment.",
+      "it": "Infine, nei Pensieri sull'educazione, diede consigli pratici ai genitori, raccomandando che i bambini imparino con il gioco e l'incoraggiamento piuttosto che con le punizioni."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Locke's most important philosophical work",
+      "it": "l'opera filosofica più importante di Locke"
+    },
+    {
+      "en": "An Essay Concerning Human Understanding",
+      "it": "Saggio sull'intelletto umano"
+    },
+    {
+      "en": "published in 1689",
+      "it": "pubblicato nel 1689"
+    },
+    {
+      "en": "after almost twenty years of work",
+      "it": "dopo quasi vent'anni di lavoro"
+    },
+    {
+      "en": "according to the introduction",
+      "it": "secondo l'introduzione"
+    },
+    {
+      "en": "the project began",
+      "it": "il progetto nacque"
+    },
+    {
+      "en": "a friendly discussion",
+      "it": "una discussione amichevole"
+    },
+    {
+      "en": "five or six friends",
+      "it": "cinque o sei amici"
+    },
+    {
+      "en": "soon realized that",
+      "it": "si accorsero presto che"
+    },
+    {
+      "en": "could not agree on anything",
+      "it": "non riuscivano a mettersi d'accordo su niente"
+    },
+    {
+      "en": "before discussing difficult questions",
+      "it": "prima di discutere questioni difficili"
+    },
+    {
+      "en": "should first examine",
+      "it": "bisognava prima esaminare"
+    },
+    {
+      "en": "is capable of knowing",
+      "it": "è in grado di conoscere"
+    },
+    {
+      "en": "is divided into four parts",
+      "it": "è diviso in quattro parti"
+    },
+    {
+      "en": "attacks the theory of innate ideas",
+      "it": "attacca la teoria delle idee innate"
+    },
+    {
+      "en": "come from experience",
+      "it": "vengono dall'esperienza"
+    },
+    {
+      "en": "studies language",
+      "it": "studia il linguaggio"
+    },
+    {
+      "en": "how far our knowledge can go",
+      "it": "fin dove possa arrivare la nostra conoscenza"
+    },
+    {
+      "en": "in the same year",
+      "it": "nello stesso anno"
+    },
+    {
+      "en": "anonymously",
+      "it": "in forma anonima"
+    },
+    {
+      "en": "Two Treatises of Government",
+      "it": "Due trattati sul governo"
+    },
+    {
+      "en": "the first treatise",
+      "it": "il primo trattato"
+    },
+    {
+      "en": "inherit their authority from Adam",
+      "it": "ereditino la loro autorità da Adamo"
+    },
+    {
+      "en": "the first man created by God",
+      "it": "il primo uomo creato da Dio"
+    },
+    {
+      "en": "state of nature",
+      "it": "stato di natura"
+    },
+    {
+      "en": "before any government existed",
+      "it": "prima che esistesse qualsiasi governo"
+    },
+    {
+      "en": "agree to form a political society",
+      "it": "si accordano per formare una società politica"
+    },
+    {
+      "en": "his famous theory of property",
+      "it": "la sua famosa teoria della proprietà"
+    },
+    {
+      "en": "mix their work with the land",
+      "it": "uniscono il loro lavoro alla terra"
+    },
+    {
+      "en": "for example",
+      "it": "per esempio"
+    },
+    {
+      "en": "by growing crops",
+      "it": "coltivandola"
+    },
+    {
+      "en": "the land becomes theirs",
+      "it": "la terra diventa loro"
+    },
+    {
+      "en": "Letter Concerning Toleration",
+      "it": "Lettera sulla tolleranza"
+    },
+    {
+      "en": "the state and the church",
+      "it": "lo Stato e la Chiesa"
+    },
+    {
+      "en": "have different purposes",
+      "it": "hanno scopi diversi"
+    },
+    {
+      "en": "should remain separate",
+      "it": "devono restare separati"
+    },
+    {
+      "en": "Some Thoughts Concerning Education",
+      "it": "Pensieri sull'educazione"
+    },
+    {
+      "en": "gave practical advice to parents",
+      "it": "diede consigli pratici ai genitori"
+    },
+    {
+      "en": "learn through play and encouragement",
+      "it": "imparino con il gioco e l'incoraggiamento"
+    },
+    {
+      "en": "rather than punishment",
+      "it": "piuttosto che con le punizioni"
+    },
+    {
+      "en": "Locke's",
+      "it": "di Locke"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "philosophical",
+      "it": "filosofico"
+    },
+    {
+      "en": "work",
+      "it": "opera, lavoro"
+    },
+    {
+      "en": "Essay",
+      "it": "saggio"
+    },
+    {
+      "en": "Concerning",
+      "it": "su, riguardo a"
+    },
+    {
+      "en": "Human",
+      "it": "umano"
+    },
+    {
+      "en": "Understanding",
+      "it": "intelletto, comprensione"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "1689",
+      "it": "1689"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "according",
+      "it": "secondo"
+    },
+    {
+      "en": "introduction",
+      "it": "introduzione"
+    },
+    {
+      "en": "project",
+      "it": "progetto"
+    },
+    {
+      "en": "began",
+      "it": "cominciò"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "friendly",
+      "it": "amichevole"
+    },
+    {
+      "en": "discussion",
+      "it": "discussione"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "soon",
+      "it": "presto"
+    },
+    {
+      "en": "realized",
+      "it": "si accorsero"
+    },
+    {
+      "en": "agree",
+      "it": "mettersi d'accordo"
+    },
+    {
+      "en": "anything",
+      "it": "niente, qualcosa"
+    },
+    {
+      "en": "Locke",
+      "it": "Locke (cognome)"
+    },
+    {
+      "en": "decided",
+      "it": "decise"
+    },
+    {
+      "en": "discussing",
+      "it": "discutere"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile"
+    },
+    {
+      "en": "questions",
+      "it": "questioni"
+    },
+    {
+      "en": "first",
+      "it": "prima"
+    },
+    {
+      "en": "examine",
+      "it": "esaminare"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "capable",
+      "it": "capace"
+    },
+    {
+      "en": "knowing",
+      "it": "conoscere"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "divided",
+      "it": "diviso"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "parts",
+      "it": "parti"
+    },
+    {
+      "en": "attacks",
+      "it": "attacca"
+    },
+    {
+      "en": "theory",
+      "it": "teoria"
+    },
+    {
+      "en": "innate",
+      "it": "innato"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "studies",
+      "it": "studia"
+    },
+    {
+      "en": "language",
+      "it": "linguaggio"
+    },
+    {
+      "en": "finally",
+      "it": "infine"
+    },
+    {
+      "en": "asks",
+      "it": "si chiede"
+    },
+    {
+      "en": "far",
+      "it": "lontano (how far: fin dove)"
+    },
+    {
+      "en": "knowledge",
+      "it": "conoscenza"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "Two",
+      "it": "due"
+    },
+    {
+      "en": "Treatises",
+      "it": "trattati"
+    },
+    {
+      "en": "Government",
+      "it": "governo"
+    },
+    {
+      "en": "treatise",
+      "it": "trattato"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "kings",
+      "it": "re"
+    },
+    {
+      "en": "inherit",
+      "it": "ereditano"
+    },
+    {
+      "en": "authority",
+      "it": "autorità"
+    },
+    {
+      "en": "Adam",
+      "it": "Adamo"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "created",
+      "it": "creato"
+    },
+    {
+      "en": "God",
+      "it": "Dio"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "state",
+      "it": "stato"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "existed",
+      "it": "esisteva"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "form",
+      "it": "formare"
+    },
+    {
+      "en": "political",
+      "it": "politico"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "contains",
+      "it": "contiene"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "property",
+      "it": "proprietà"
+    },
+    {
+      "en": "mix",
+      "it": "uniscono, mescolano"
+    },
+    {
+      "en": "land",
+      "it": "terra"
+    },
+    {
+      "en": "example",
+      "it": "esempio"
+    },
+    {
+      "en": "growing",
+      "it": "coltivando"
+    },
+    {
+      "en": "crops",
+      "it": "raccolti, colture"
+    },
+    {
+      "en": "becomes",
+      "it": "diventa"
+    },
+    {
+      "en": "theirs",
+      "it": "loro"
+    },
+    {
+      "en": "Letter",
+      "it": "lettera"
+    },
+    {
+      "en": "Toleration",
+      "it": "tolleranza"
+    },
+    {
+      "en": "argued",
+      "it": "sosteneva"
+    },
+    {
+      "en": "church",
+      "it": "Chiesa"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "purposes",
+      "it": "scopi"
+    },
+    {
+      "en": "remain",
+      "it": "restare"
+    },
+    {
+      "en": "separate",
+      "it": "separato"
+    },
+    {
+      "en": "Thoughts",
+      "it": "pensieri"
+    },
+    {
+      "en": "Education",
+      "it": "educazione"
+    },
+    {
+      "en": "gave",
+      "it": "diede"
+    },
+    {
+      "en": "practical",
+      "it": "pratico"
+    },
+    {
+      "en": "advice",
+      "it": "consigli"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "recommending",
+      "it": "raccomandando"
+    },
+    {
+      "en": "children",
+      "it": "bambini"
+    },
+    {
+      "en": "learn",
+      "it": "imparino"
+    },
+    {
+      "en": "play",
+      "it": "gioco"
+    },
+    {
+      "en": "encouragement",
+      "it": "incoraggiamento"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "punishment",
+      "it": "punizione"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    }
+  ]
+}

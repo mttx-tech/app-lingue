@@ -1,0 +1,914 @@
+{
+  "id": "en.reading.lit-woolf-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "One Day in June",
+  "titleIt": "Un giorno di giugno",
+  "voice": "en-GB-Neural2-C",
+  "sentences": [
+    {
+      "en": "Mrs. Dalloway, published in 1925, takes place on a single day in June 1923, in London.",
+      "it": "La signora Dalloway, pubblicato nel 1925, si svolge in un solo giorno di giugno del 1923, a Londra."
+    },
+    {
+      "en": "Clarissa Dalloway, the wife of a politician, is preparing a party for the evening.",
+      "it": "Clarissa Dalloway, moglie di un uomo politico, sta preparando una festa per la sera."
+    },
+    {
+      "en": "As she walks through the city to buy flowers, her mind moves back and forth between the present and her youth, and especially the summer when she chose to marry a safe, respectable man instead of the passionate Peter Walsh.",
+      "it": "Mentre attraversa la città per comprare dei fiori, la sua mente va avanti e indietro tra il presente e la giovinezza, e in particolare l'estate in cui scelse di sposare un uomo sicuro e rispettabile invece dell'appassionato Peter Walsh."
+    },
+    {
+      "en": "In a parallel story, Septimus Warren Smith, a young soldier traumatized by the First World War, is slowly losing his grip on reality.",
+      "it": "In una storia parallela Septimus Warren Smith, un giovane soldato traumatizzato dalla Prima guerra mondiale, sta perdendo a poco a poco il contatto con la realtà."
+    },
+    {
+      "en": "The two never meet, but their lives are connected in surprising ways, and the striking of Big Ben marks the passing hours.",
+      "it": "I due non si incontrano mai, ma le loro vite sono collegate in modi sorprendenti, e i rintocchi del Big Ben scandiscono le ore che passano."
+    },
+    {
+      "en": "To the Lighthouse, published in 1927, is set in a holiday house on an island in Scotland.",
+      "it": "Gita al faro, pubblicato nel 1927, è ambientato in una casa per le vacanze su un'isola della Scozia.",
+      "p": true
+    },
+    {
+      "en": "The first part describes a single day in the life of the Ramsay family, who plan to visit a nearby lighthouse.",
+      "it": "La prima parte descrive un solo giorno della famiglia Ramsay, che progetta di visitare un faro vicino."
+    },
+    {
+      "en": "The short middle section, \"Time Passes,\" covers ten years in a few pages, during which the empty house slowly decays and several characters die.",
+      "it": "La breve parte centrale, «Il tempo passa», copre dieci anni in poche pagine, durante i quali la casa vuota va lentamente in rovina e diversi personaggi muoiono."
+    },
+    {
+      "en": "In the final part, the survivors return, and the trip to the lighthouse finally takes place.",
+      "it": "Nella parte finale i sopravvissuti tornano e la gita al faro finalmente ha luogo."
+    },
+    {
+      "en": "Woolf could also be playful.",
+      "it": "Woolf sapeva anche essere giocosa.",
+      "p": true
+    },
+    {
+      "en": "Orlando, published in 1928, is a fantastic biography of a young nobleman who lives for more than three hundred years and wakes up one morning as a woman.",
+      "it": "Orlando, pubblicato nel 1928, è una biografia fantastica di un giovane nobile che vive per più di trecento anni e una mattina si sveglia donna."
+    },
+    {
+      "en": "The book was inspired by her friend and lover, the writer Vita Sackville-West, and her son later called it \"the longest and most charming love letter in literature.\"",
+      "it": "Il libro fu ispirato dalla sua amica e amante, la scrittrice Vita Sackville-West, e il figlio di Vita lo definì poi «la lettera d'amore più lunga e affascinante della letteratura»."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Mrs. Dalloway",
+      "it": "La signora Dalloway"
+    },
+    {
+      "en": "published in 1925",
+      "it": "pubblicato nel 1925"
+    },
+    {
+      "en": "takes place on a single day",
+      "it": "si svolge in un solo giorno"
+    },
+    {
+      "en": "in June 1923",
+      "it": "nel giugno del 1923"
+    },
+    {
+      "en": "Clarissa Dalloway",
+      "it": "Clarissa Dalloway (protagonista del romanzo)"
+    },
+    {
+      "en": "the wife of a politician",
+      "it": "la moglie di un uomo politico"
+    },
+    {
+      "en": "is preparing a party for the evening",
+      "it": "sta preparando una festa per la sera"
+    },
+    {
+      "en": "walks through the city",
+      "it": "attraversa la città"
+    },
+    {
+      "en": "to buy flowers",
+      "it": "per comprare dei fiori"
+    },
+    {
+      "en": "her mind moves back and forth",
+      "it": "la sua mente va avanti e indietro"
+    },
+    {
+      "en": "between the present and her youth",
+      "it": "tra il presente e la giovinezza"
+    },
+    {
+      "en": "the summer when she chose to marry",
+      "it": "l'estate in cui scelse di sposare"
+    },
+    {
+      "en": "a safe, respectable man",
+      "it": "un uomo sicuro e rispettabile"
+    },
+    {
+      "en": "instead of",
+      "it": "invece di"
+    },
+    {
+      "en": "the passionate Peter Walsh",
+      "it": "l'appassionato Peter Walsh"
+    },
+    {
+      "en": "in a parallel story",
+      "it": "in una storia parallela"
+    },
+    {
+      "en": "Septimus Warren Smith",
+      "it": "Septimus Warren Smith (personaggio del romanzo)"
+    },
+    {
+      "en": "a young soldier",
+      "it": "un giovane soldato"
+    },
+    {
+      "en": "traumatized by the First World War",
+      "it": "traumatizzato dalla Prima guerra mondiale"
+    },
+    {
+      "en": "is slowly losing his grip on reality",
+      "it": "sta perdendo a poco a poco il contatto con la realtà"
+    },
+    {
+      "en": "the two never meet",
+      "it": "i due non si incontrano mai"
+    },
+    {
+      "en": "are connected in surprising ways",
+      "it": "sono collegate in modi sorprendenti"
+    },
+    {
+      "en": "the striking of Big Ben",
+      "it": "i rintocchi del Big Ben"
+    },
+    {
+      "en": "marks the passing hours",
+      "it": "scandisce le ore che passano"
+    },
+    {
+      "en": "To the Lighthouse",
+      "it": "Gita al faro"
+    },
+    {
+      "en": "published in 1927",
+      "it": "pubblicato nel 1927"
+    },
+    {
+      "en": "is set in a holiday house",
+      "it": "è ambientato in una casa per le vacanze"
+    },
+    {
+      "en": "on an island in Scotland",
+      "it": "su un'isola della Scozia"
+    },
+    {
+      "en": "the first part",
+      "it": "la prima parte"
+    },
+    {
+      "en": "the Ramsay family",
+      "it": "la famiglia Ramsay"
+    },
+    {
+      "en": "plan to visit a nearby lighthouse",
+      "it": "progetta di visitare un faro vicino"
+    },
+    {
+      "en": "the short middle section",
+      "it": "la breve parte centrale"
+    },
+    {
+      "en": "Time Passes",
+      "it": "il tempo passa"
+    },
+    {
+      "en": "covers ten years in a few pages",
+      "it": "copre dieci anni in poche pagine"
+    },
+    {
+      "en": "during which",
+      "it": "durante i quali"
+    },
+    {
+      "en": "the empty house slowly decays",
+      "it": "la casa vuota va lentamente in rovina"
+    },
+    {
+      "en": "in the final part",
+      "it": "nella parte finale"
+    },
+    {
+      "en": "the survivors return",
+      "it": "i sopravvissuti tornano"
+    },
+    {
+      "en": "the trip to the lighthouse",
+      "it": "la gita al faro"
+    },
+    {
+      "en": "finally takes place",
+      "it": "finalmente ha luogo"
+    },
+    {
+      "en": "could also be playful",
+      "it": "sapeva anche essere giocosa"
+    },
+    {
+      "en": "published in 1928",
+      "it": "pubblicato nel 1928"
+    },
+    {
+      "en": "a fantastic biography",
+      "it": "una biografia fantastica"
+    },
+    {
+      "en": "a young nobleman",
+      "it": "un giovane nobile"
+    },
+    {
+      "en": "more than three hundred years",
+      "it": "più di trecento anni"
+    },
+    {
+      "en": "wakes up one morning as a woman",
+      "it": "una mattina si sveglia donna"
+    },
+    {
+      "en": "was inspired by",
+      "it": "fu ispirato da"
+    },
+    {
+      "en": "her friend and lover",
+      "it": "la sua amica e amante"
+    },
+    {
+      "en": "Vita Sackville-West",
+      "it": "Vita Sackville-West (scrittrice inglese)"
+    },
+    {
+      "en": "her son later called it",
+      "it": "il figlio di lei lo definì poi"
+    },
+    {
+      "en": "the longest and most charming love letter in literature",
+      "it": "la lettera d'amore più lunga e affascinante della letteratura"
+    },
+    {
+      "en": "one",
+      "it": "uno"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "June",
+      "it": "giugno"
+    },
+    {
+      "en": "Mrs",
+      "it": "signora"
+    },
+    {
+      "en": "Dalloway",
+      "it": "Dalloway (cognome)"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "1925",
+      "it": "1925"
+    },
+    {
+      "en": "takes",
+      "it": "ha (takes place: si svolge)"
+    },
+    {
+      "en": "place",
+      "it": "luogo"
+    },
+    {
+      "en": "single",
+      "it": "solo, unico"
+    },
+    {
+      "en": "1923",
+      "it": "1923"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "Clarissa",
+      "it": "Clarissa (nome)"
+    },
+    {
+      "en": "wife",
+      "it": "moglie"
+    },
+    {
+      "en": "politician",
+      "it": "uomo politico"
+    },
+    {
+      "en": "preparing",
+      "it": "preparando"
+    },
+    {
+      "en": "party",
+      "it": "festa"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "walks",
+      "it": "cammina"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "flowers",
+      "it": "fiori"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "moves",
+      "it": "si muove"
+    },
+    {
+      "en": "back",
+      "it": "indietro"
+    },
+    {
+      "en": "forth",
+      "it": "avanti"
+    },
+    {
+      "en": "present",
+      "it": "presente"
+    },
+    {
+      "en": "youth",
+      "it": "giovinezza"
+    },
+    {
+      "en": "especially",
+      "it": "in particolare"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "chose",
+      "it": "scelse"
+    },
+    {
+      "en": "marry",
+      "it": "sposare"
+    },
+    {
+      "en": "safe",
+      "it": "sicuro"
+    },
+    {
+      "en": "respectable",
+      "it": "rispettabile"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "passionate",
+      "it": "appassionato"
+    },
+    {
+      "en": "Peter",
+      "it": "Peter (nome)"
+    },
+    {
+      "en": "Walsh",
+      "it": "Walsh (cognome)"
+    },
+    {
+      "en": "parallel",
+      "it": "parallelo"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "Septimus",
+      "it": "Septimus (nome)"
+    },
+    {
+      "en": "Warren",
+      "it": "Warren (nome)"
+    },
+    {
+      "en": "Smith",
+      "it": "Smith (cognome)"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "soldier",
+      "it": "soldato"
+    },
+    {
+      "en": "traumatized",
+      "it": "traumatizzato"
+    },
+    {
+      "en": "First",
+      "it": "primo"
+    },
+    {
+      "en": "World",
+      "it": "mondo"
+    },
+    {
+      "en": "War",
+      "it": "guerra"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "losing",
+      "it": "perdendo"
+    },
+    {
+      "en": "grip",
+      "it": "presa"
+    },
+    {
+      "en": "reality",
+      "it": "realtà"
+    },
+    {
+      "en": "meet",
+      "it": "incontrano"
+    },
+    {
+      "en": "lives",
+      "it": "vite"
+    },
+    {
+      "en": "connected",
+      "it": "collegato"
+    },
+    {
+      "en": "surprising",
+      "it": "sorprendente"
+    },
+    {
+      "en": "ways",
+      "it": "modi"
+    },
+    {
+      "en": "striking",
+      "it": "rintocchi"
+    },
+    {
+      "en": "Big",
+      "it": "grande"
+    },
+    {
+      "en": "Ben",
+      "it": "Ben (nome della campana)"
+    },
+    {
+      "en": "marks",
+      "it": "scandisce"
+    },
+    {
+      "en": "passing",
+      "it": "che passano"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "Lighthouse",
+      "it": "faro"
+    },
+    {
+      "en": "1927",
+      "it": "1927"
+    },
+    {
+      "en": "set",
+      "it": "ambientato"
+    },
+    {
+      "en": "holiday",
+      "it": "vacanza"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "island",
+      "it": "isola"
+    },
+    {
+      "en": "Scotland",
+      "it": "Scozia"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "Ramsay",
+      "it": "Ramsay (cognome)"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "plan",
+      "it": "progettano"
+    },
+    {
+      "en": "visit",
+      "it": "visitare"
+    },
+    {
+      "en": "nearby",
+      "it": "vicino"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "middle",
+      "it": "centrale"
+    },
+    {
+      "en": "section",
+      "it": "parte, sezione"
+    },
+    {
+      "en": "Time",
+      "it": "tempo"
+    },
+    {
+      "en": "Passes",
+      "it": "passa"
+    },
+    {
+      "en": "covers",
+      "it": "copre"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "pages",
+      "it": "pagine"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "empty",
+      "it": "vuoto"
+    },
+    {
+      "en": "decays",
+      "it": "va in rovina"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "characters",
+      "it": "personaggi"
+    },
+    {
+      "en": "die",
+      "it": "muoiono"
+    },
+    {
+      "en": "final",
+      "it": "finale"
+    },
+    {
+      "en": "survivors",
+      "it": "sopravvissuti"
+    },
+    {
+      "en": "return",
+      "it": "tornano"
+    },
+    {
+      "en": "trip",
+      "it": "gita, viaggio"
+    },
+    {
+      "en": "finally",
+      "it": "finalmente"
+    },
+    {
+      "en": "Woolf",
+      "it": "Woolf (cognome)"
+    },
+    {
+      "en": "playful",
+      "it": "giocoso"
+    },
+    {
+      "en": "Orlando",
+      "it": "Orlando (nome)"
+    },
+    {
+      "en": "1928",
+      "it": "1928"
+    },
+    {
+      "en": "fantastic",
+      "it": "fantastico"
+    },
+    {
+      "en": "biography",
+      "it": "biografia"
+    },
+    {
+      "en": "nobleman",
+      "it": "nobile"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "wakes",
+      "it": "si sveglia"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "inspired",
+      "it": "ispirato"
+    },
+    {
+      "en": "friend",
+      "it": "amica, amico"
+    },
+    {
+      "en": "lover",
+      "it": "amante"
+    },
+    {
+      "en": "writer",
+      "it": "scrittrice, scrittore"
+    },
+    {
+      "en": "Vita",
+      "it": "Vita (nome)"
+    },
+    {
+      "en": "Sackville-West",
+      "it": "Sackville-West (cognome)"
+    },
+    {
+      "en": "son",
+      "it": "figlio"
+    },
+    {
+      "en": "later",
+      "it": "poi"
+    },
+    {
+      "en": "called",
+      "it": "definì, chiamò"
+    },
+    {
+      "en": "longest",
+      "it": "più lungo"
+    },
+    {
+      "en": "charming",
+      "it": "affascinante"
+    },
+    {
+      "en": "love",
+      "it": "amore"
+    },
+    {
+      "en": "letter",
+      "it": "lettera"
+    },
+    {
+      "en": "literature",
+      "it": "letteratura"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "id": "en.reading.lit-shakespeare-sonnet-18",
+  "level": "C1",
+  "topic": "authors",
+  "title": "Sonnet 18",
+  "titleIt": "Sonetto 18",
+  "voice": "en-GB-Neural2-D",
+  "source": {
+    "work": "Sonnets",
+    "year": 1609,
+    "where": "Sonetto XVIII",
+    "url": "https://www.gutenberg.org/ebooks/1041"
+  },
+  "verse": true,
+  "sentences": [
+    {
+      "en": "Shall I compare thee to a summer's day?",
+      "it": "Dovrei paragonarti a un giorno d'estate?"
+    },
+    {
+      "en": "Thou art more lovely and more temperate:",
+      "it": "Tu sei più amabile e più mite:"
+    },
+    {
+      "en": "Rough winds do shake the darling buds of May,",
+      "it": "venti violenti scuotono i teneri boccioli di maggio,"
+    },
+    {
+      "en": "And summer's lease hath all too short a date:",
+      "it": "e il tempo concesso all'estate ha una scadenza fin troppo breve:"
+    },
+    {
+      "en": "Sometime too hot the eye of heaven shines,",
+      "it": "talvolta l'occhio del cielo brilla troppo caldo,",
+      "p": true
+    },
+    {
+      "en": "And often is his gold complexion dimm'd,",
+      "it": "e spesso il suo volto d'oro si offusca,"
+    },
+    {
+      "en": "And every fair from fair sometime declines,",
+      "it": "e ogni bellezza prima o poi decade dalla bellezza,"
+    },
+    {
+      "en": "By chance, or nature's changing course untrimm'd:",
+      "it": "spogliata dal caso o dal corso mutevole della natura:"
+    },
+    {
+      "en": "But thy eternal summer shall not fade,",
+      "it": "ma la tua eterna estate non sbiadirà,",
+      "p": true
+    },
+    {
+      "en": "Nor lose possession of that fair thou ow'st,",
+      "it": "né perderà il possesso della bellezza che possiedi,"
+    },
+    {
+      "en": "Nor shall death brag thou wander'st in his shade,",
+      "it": "né la morte potrà vantarsi che tu vaghi nella sua ombra,"
+    },
+    {
+      "en": "When in eternal lines to time thou grow'st,",
+      "it": "quando in versi eterni crescerai insieme al tempo:"
+    },
+    {
+      "en": "So long as men can breathe, or eyes can see,",
+      "it": "finché gli uomini potranno respirare o gli occhi vedere,",
+      "p": true
+    },
+    {
+      "en": "So long lives this, and this gives life to thee.",
+      "it": "tanto a lungo vivrà questa poesia, e darà vita a te."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "shall I compare thee to",
+      "it": "dovrei paragonarti a"
+    },
+    {
+      "en": "a summer's day",
+      "it": "un giorno d'estate"
+    },
+    {
+      "en": "thou art",
+      "it": "tu sei"
+    },
+    {
+      "en": "more lovely and more temperate",
+      "it": "più amabile e più mite"
+    },
+    {
+      "en": "rough winds",
+      "it": "venti violenti"
+    },
+    {
+      "en": "do shake",
+      "it": "scuotono (do rafforza il verbo)"
+    },
+    {
+      "en": "the darling buds of May",
+      "it": "i teneri boccioli di maggio"
+    },
+    {
+      "en": "summer's lease",
+      "it": "il tempo concesso all'estate (letteralmente: l'affitto dell'estate)"
+    },
+    {
+      "en": "hath all too short a date",
+      "it": "ha una scadenza fin troppo breve"
+    },
+    {
+      "en": "all too",
+      "it": "fin troppo"
+    },
+    {
+      "en": "sometime",
+      "it": "talvolta, prima o poi"
+    },
+    {
+      "en": "too hot",
+      "it": "troppo caldo"
+    },
+    {
+      "en": "the eye of heaven",
+      "it": "l'occhio del cielo (il sole)"
+    },
+    {
+      "en": "his gold complexion",
+      "it": "il suo volto d'oro"
+    },
+    {
+      "en": "dimm'd",
+      "it": "offuscato (dimmed)"
+    },
+    {
+      "en": "every fair from fair sometime declines",
+      "it": "ogni bellezza prima o poi decade dalla bellezza"
+    },
+    {
+      "en": "by chance",
+      "it": "dal caso"
+    },
+    {
+      "en": "nature's changing course",
+      "it": "il corso mutevole della natura"
+    },
+    {
+      "en": "untrimm'd",
+      "it": "spogliato dei suoi ornamenti (untrimmed)"
+    },
+    {
+      "en": "thy eternal summer",
+      "it": "la tua eterna estate"
+    },
+    {
+      "en": "shall not fade",
+      "it": "non sbiadirà"
+    },
+    {
+      "en": "nor lose possession of",
+      "it": "né perderà il possesso di"
+    },
+    {
+      "en": "that fair thou ow'st",
+      "it": "la bellezza che possiedi"
+    },
+    {
+      "en": "nor shall death brag",
+      "it": "né la morte potrà vantarsi"
+    },
+    {
+      "en": "thou wander'st in his shade",
+      "it": "che tu vaghi nella sua ombra"
+    },
+    {
+      "en": "in eternal lines",
+      "it": "in versi eterni"
+    },
+    {
+      "en": "to time thou grow'st",
+      "it": "crescerai insieme al tempo"
+    },
+    {
+      "en": "so long as",
+      "it": "finché"
+    },
+    {
+      "en": "men can breathe",
+      "it": "gli uomini potranno respirare"
+    },
+    {
+      "en": "eyes can see",
+      "it": "gli occhi potranno vedere"
+    },
+    {
+      "en": "so long lives this",
+      "it": "tanto a lungo vive questa (poesia)"
+    },
+    {
+      "en": "gives life to thee",
+      "it": "dà vita a te"
+    },
+    {
+      "en": "shall",
+      "it": "dovrei (nelle domande)"
+    },
+    {
+      "en": "compare",
+      "it": "paragonare"
+    },
+    {
+      "en": "thee",
+      "it": "te (forma antica)"
+    },
+    {
+      "en": "summer's",
+      "it": "dell'estate"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "thou",
+      "it": "tu (forma antica)"
+    },
+    {
+      "en": "art",
+      "it": "sei (forma antica di are)"
+    },
+    {
+      "en": "lovely",
+      "it": "amabile, bello"
+    },
+    {
+      "en": "temperate",
+      "it": "mite, moderato"
+    },
+    {
+      "en": "rough",
+      "it": "violento, aspro"
+    },
+    {
+      "en": "winds",
+      "it": "venti"
+    },
+    {
+      "en": "do",
+      "it": "(rafforza il verbo)"
+    },
+    {
+      "en": "shake",
+      "it": "scuotono"
+    },
+    {
+      "en": "darling",
+      "it": "caro, tenero"
+    },
+    {
+      "en": "buds",
+      "it": "boccioli"
+    },
+    {
+      "en": "May",
+      "it": "maggio"
+    },
+    {
+      "en": "lease",
+      "it": "affitto, tempo concesso"
+    },
+    {
+      "en": "hath",
+      "it": "ha (forma antica di has)"
+    },
+    {
+      "en": "all",
+      "it": "del tutto"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "date",
+      "it": "scadenza"
+    },
+    {
+      "en": "hot",
+      "it": "caldo"
+    },
+    {
+      "en": "eye",
+      "it": "occhio"
+    },
+    {
+      "en": "heaven",
+      "it": "cielo"
+    },
+    {
+      "en": "shines",
+      "it": "brilla"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "his",
+      "it": "suo (del sole)"
+    },
+    {
+      "en": "gold",
+      "it": "d'oro"
+    },
+    {
+      "en": "complexion",
+      "it": "carnagione, volto"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "fair",
+      "it": "bellezza, bella cosa"
+    },
+    {
+      "en": "declines",
+      "it": "decade"
+    },
+    {
+      "en": "chance",
+      "it": "caso"
+    },
+    {
+      "en": "nature's",
+      "it": "della natura"
+    },
+    {
+      "en": "changing",
+      "it": "mutevole"
+    },
+    {
+      "en": "course",
+      "it": "corso"
+    },
+    {
+      "en": "thy",
+      "it": "tuo, tua (forma antica)"
+    },
+    {
+      "en": "eternal",
+      "it": "eterno"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "fade",
+      "it": "sbiadire, svanire"
+    },
+    {
+      "en": "nor",
+      "it": "né"
+    },
+    {
+      "en": "lose",
+      "it": "perdere"
+    },
+    {
+      "en": "possession",
+      "it": "possesso"
+    },
+    {
+      "en": "ow'st",
+      "it": "possiedi (forma antica di owe: possedere)"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "brag",
+      "it": "vantarsi"
+    },
+    {
+      "en": "wander'st",
+      "it": "vaghi (forma antica di wander)"
+    },
+    {
+      "en": "shade",
+      "it": "ombra"
+    },
+    {
+      "en": "lines",
+      "it": "versi"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "grow'st",
+      "it": "cresci (forma antica di grow)"
+    },
+    {
+      "en": "long",
+      "it": "a lungo (so long as: finché)"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "breathe",
+      "it": "respirare"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "lives",
+      "it": "vive"
+    },
+    {
+      "en": "gives",
+      "it": "dà"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    }
+  ]
+}

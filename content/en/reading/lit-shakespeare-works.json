@@ -1,0 +1,975 @@
+{
+  "id": "en.reading.lit-shakespeare-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Comedies, Tragedies, and Sonnets",
+  "titleIt": "Commedie, tragedie e sonetti",
+  "voice": "en-GB-Neural2-D",
+  "sentences": [
+    {
+      "en": "Shakespeare wrote about thirty-nine plays, two long narrative poems, and a collection of one hundred and fifty-four sonnets.",
+      "it": "Shakespeare scrisse circa trentanove opere teatrali, due lunghi poemi narrativi e una raccolta di centocinquantaquattro sonetti."
+    },
+    {
+      "en": "The First Folio divided his plays into three groups: comedies, histories, and tragedies.",
+      "it": "Il First Folio divise le sue opere in tre gruppi: commedie, drammi storici e tragedie."
+    },
+    {
+      "en": "The comedies are full of misunderstandings, clever servants, and lovers who end up together after many complications.",
+      "it": "Le commedie sono piene di equivoci, servi astuti e innamorati che alla fine si ritrovano insieme dopo molte complicazioni.",
+      "p": true
+    },
+    {
+      "en": "In A Midsummer Night's Dream, for example, fairies play tricks on young couples lost in a forest at night.",
+      "it": "In Sogno di una notte di mezza estate, per esempio, le fate fanno scherzi a giovani coppie che si sono perse di notte in un bosco."
+    },
+    {
+      "en": "The histories tell the stories of English kings, from Richard II to Henry VIII, and they helped to shape the way the English saw their own past.",
+      "it": "I drammi storici raccontano le vicende dei re inglesi, da Riccardo II a Enrico VIII, e contribuirono a formare il modo in cui gli inglesi vedevano il proprio passato."
+    },
+    {
+      "en": "The tragedies are considered his greatest achievement.",
+      "it": "Le tragedie sono considerate il suo risultato più alto.",
+      "p": true
+    },
+    {
+      "en": "Hamlet, Othello, King Lear, and Macbeth, all written between about 1600 and 1606, explore revenge, jealousy, madness, and ambition.",
+      "it": "Amleto, Otello, Re Lear e Macbeth, scritte tutte all'incirca tra il 1600 e il 1606, esplorano la vendetta, la gelosia, la follia e l'ambizione."
+    },
+    {
+      "en": "Italian readers may be surprised to discover how many of his plays are set in Italy: Romeo and Juliet in Verona, The Merchant of Venice and Othello partly in Venice, and Julius Caesar in ancient Rome.",
+      "it": "I lettori italiani potrebbero sorprendersi nello scoprire quante sue opere sono ambientate in Italia: Romeo e Giulietta a Verona, Il mercante di Venezia e in parte Otello a Venezia, Giulio Cesare nell'antica Roma."
+    },
+    {
+      "en": "Most of his plays are written in blank verse: lines of ten syllables that do not rhyme, with a regular rhythm that sounds like a heartbeat, da-DUM da-DUM.",
+      "it": "Gran parte delle sue opere è scritta in versi sciolti: versi di dieci sillabe che non rimano, con un ritmo regolare che ricorda il battito del cuore, ta-TÀ ta-TÀ.",
+      "p": true
+    },
+    {
+      "en": "Servants and comic characters, however, often speak in prose.",
+      "it": "I servi e i personaggi comici, però, parlano spesso in prosa."
+    },
+    {
+      "en": "The sonnets, on the other hand, are short poems of fourteen lines about love, beauty, and the passing of time.",
+      "it": "I sonetti, invece, sono brevi poesie di quattordici versi sull'amore, la bellezza e lo scorrere del tempo."
+    },
+    {
+      "en": "Some are addressed to a beautiful young man, others to a mysterious \"dark lady,\" and scholars still argue about who they really were.",
+      "it": "Alcuni sono rivolti a un bel giovane, altri a una misteriosa «dama bruna», e gli studiosi discutono ancora su chi fossero davvero."
+    },
+    {
+      "en": "Today, Shakespeare's plays have been translated into more than a hundred languages, and somewhere in the world, one of them is being performed right now.",
+      "it": "Oggi le opere di Shakespeare sono tradotte in più di cento lingue e, da qualche parte nel mondo, una di esse è in scena proprio adesso."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "about thirty-nine plays",
+      "it": "circa trentanove opere teatrali"
+    },
+    {
+      "en": "two long narrative poems",
+      "it": "due lunghi poemi narrativi"
+    },
+    {
+      "en": "a collection of",
+      "it": "una raccolta di"
+    },
+    {
+      "en": "one hundred and fifty-four sonnets",
+      "it": "centocinquantaquattro sonetti"
+    },
+    {
+      "en": "the First Folio",
+      "it": "il First Folio (prima raccolta delle opere, 1623)"
+    },
+    {
+      "en": "divided his plays into three groups",
+      "it": "divise le sue opere in tre gruppi"
+    },
+    {
+      "en": "histories",
+      "it": "drammi storici"
+    },
+    {
+      "en": "are full of",
+      "it": "sono pieni di"
+    },
+    {
+      "en": "misunderstandings",
+      "it": "equivoci"
+    },
+    {
+      "en": "clever servants",
+      "it": "servi astuti"
+    },
+    {
+      "en": "lovers who end up together",
+      "it": "innamorati che alla fine si ritrovano insieme"
+    },
+    {
+      "en": "after many complications",
+      "it": "dopo molte complicazioni"
+    },
+    {
+      "en": "A Midsummer Night's Dream",
+      "it": "Sogno di una notte di mezza estate"
+    },
+    {
+      "en": "for example",
+      "it": "per esempio"
+    },
+    {
+      "en": "play tricks on",
+      "it": "fanno scherzi a"
+    },
+    {
+      "en": "young couples",
+      "it": "giovani coppie"
+    },
+    {
+      "en": "lost in a forest",
+      "it": "perse in un bosco"
+    },
+    {
+      "en": "at night",
+      "it": "di notte"
+    },
+    {
+      "en": "tell the stories of",
+      "it": "raccontano le vicende di"
+    },
+    {
+      "en": "from Richard II to Henry VIII",
+      "it": "da Riccardo II a Enrico VIII"
+    },
+    {
+      "en": "helped to shape",
+      "it": "contribuirono a formare"
+    },
+    {
+      "en": "the way the English saw",
+      "it": "il modo in cui gli inglesi vedevano"
+    },
+    {
+      "en": "their own past",
+      "it": "il proprio passato"
+    },
+    {
+      "en": "are considered",
+      "it": "sono considerate"
+    },
+    {
+      "en": "his greatest achievement",
+      "it": "il suo risultato più alto"
+    },
+    {
+      "en": "all written between about 1600 and 1606",
+      "it": "scritte tutte all'incirca tra il 1600 e il 1606"
+    },
+    {
+      "en": "revenge, jealousy, madness, and ambition",
+      "it": "la vendetta, la gelosia, la follia e l'ambizione"
+    },
+    {
+      "en": "Italian readers",
+      "it": "i lettori italiani"
+    },
+    {
+      "en": "may be surprised to discover",
+      "it": "potrebbero sorprendersi nello scoprire"
+    },
+    {
+      "en": "how many of his plays",
+      "it": "quante sue opere"
+    },
+    {
+      "en": "are set in Italy",
+      "it": "sono ambientate in Italia"
+    },
+    {
+      "en": "Romeo and Juliet",
+      "it": "Romeo e Giulietta"
+    },
+    {
+      "en": "The Merchant of Venice",
+      "it": "Il mercante di Venezia"
+    },
+    {
+      "en": "partly in Venice",
+      "it": "in parte a Venezia"
+    },
+    {
+      "en": "Julius Caesar",
+      "it": "Giulio Cesare"
+    },
+    {
+      "en": "in ancient Rome",
+      "it": "nell'antica Roma"
+    },
+    {
+      "en": "most of his plays",
+      "it": "gran parte delle sue opere"
+    },
+    {
+      "en": "blank verse",
+      "it": "versi sciolti"
+    },
+    {
+      "en": "lines of ten syllables",
+      "it": "versi di dieci sillabe"
+    },
+    {
+      "en": "that do not rhyme",
+      "it": "che non rimano"
+    },
+    {
+      "en": "a regular rhythm",
+      "it": "un ritmo regolare"
+    },
+    {
+      "en": "sounds like a heartbeat",
+      "it": "ricorda il battito del cuore"
+    },
+    {
+      "en": "da-DUM",
+      "it": "ta-TÀ (il ritmo del verso)"
+    },
+    {
+      "en": "comic characters",
+      "it": "personaggi comici"
+    },
+    {
+      "en": "speak in prose",
+      "it": "parlano in prosa"
+    },
+    {
+      "en": "on the other hand",
+      "it": "invece"
+    },
+    {
+      "en": "short poems of fourteen lines",
+      "it": "brevi poesie di quattordici versi"
+    },
+    {
+      "en": "the passing of time",
+      "it": "lo scorrere del tempo"
+    },
+    {
+      "en": "are addressed to",
+      "it": "sono rivolti a"
+    },
+    {
+      "en": "a beautiful young man",
+      "it": "un bel giovane"
+    },
+    {
+      "en": "dark lady",
+      "it": "dama bruna"
+    },
+    {
+      "en": "scholars still argue about",
+      "it": "gli studiosi discutono ancora su"
+    },
+    {
+      "en": "who they really were",
+      "it": "chi fossero davvero"
+    },
+    {
+      "en": "have been translated into",
+      "it": "sono tradotte in"
+    },
+    {
+      "en": "more than a hundred languages",
+      "it": "più di cento lingue"
+    },
+    {
+      "en": "somewhere in the world",
+      "it": "da qualche parte nel mondo"
+    },
+    {
+      "en": "is being performed",
+      "it": "è in scena"
+    },
+    {
+      "en": "right now",
+      "it": "proprio adesso"
+    },
+    {
+      "en": "comedies",
+      "it": "commedie"
+    },
+    {
+      "en": "tragedies",
+      "it": "tragedie"
+    },
+    {
+      "en": "sonnets",
+      "it": "sonetti"
+    },
+    {
+      "en": "Shakespeare",
+      "it": "Shakespeare"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "thirty-nine",
+      "it": "trentanove"
+    },
+    {
+      "en": "plays",
+      "it": "opere teatrali"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "narrative",
+      "it": "narrativo"
+    },
+    {
+      "en": "poems",
+      "it": "poemi, poesie"
+    },
+    {
+      "en": "collection",
+      "it": "raccolta"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "fifty-four",
+      "it": "cinquantaquattro"
+    },
+    {
+      "en": "First",
+      "it": "primo"
+    },
+    {
+      "en": "Folio",
+      "it": "in folio (grande formato)"
+    },
+    {
+      "en": "divided",
+      "it": "divise"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "groups",
+      "it": "gruppi"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "clever",
+      "it": "astuto"
+    },
+    {
+      "en": "servants",
+      "it": "servi"
+    },
+    {
+      "en": "lovers",
+      "it": "innamorati"
+    },
+    {
+      "en": "end",
+      "it": "finiscono (end up: ritrovarsi)"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    },
+    {
+      "en": "complications",
+      "it": "complicazioni"
+    },
+    {
+      "en": "Midsummer",
+      "it": "mezza estate"
+    },
+    {
+      "en": "Night's",
+      "it": "della notte"
+    },
+    {
+      "en": "Dream",
+      "it": "sogno"
+    },
+    {
+      "en": "example",
+      "it": "esempio"
+    },
+    {
+      "en": "fairies",
+      "it": "fate"
+    },
+    {
+      "en": "play",
+      "it": "fanno"
+    },
+    {
+      "en": "tricks",
+      "it": "scherzi"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "couples",
+      "it": "coppie"
+    },
+    {
+      "en": "lost",
+      "it": "perso"
+    },
+    {
+      "en": "forest",
+      "it": "bosco, foresta"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "tell",
+      "it": "raccontano"
+    },
+    {
+      "en": "stories",
+      "it": "storie"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "kings",
+      "it": "re"
+    },
+    {
+      "en": "Richard",
+      "it": "Riccardo"
+    },
+    {
+      "en": "II",
+      "it": "secondo"
+    },
+    {
+      "en": "Henry",
+      "it": "Enrico"
+    },
+    {
+      "en": "VIII",
+      "it": "ottavo"
+    },
+    {
+      "en": "helped",
+      "it": "aiutarono"
+    },
+    {
+      "en": "shape",
+      "it": "formare"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "saw",
+      "it": "vedevano"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "greatest",
+      "it": "più grande"
+    },
+    {
+      "en": "achievement",
+      "it": "risultato, conquista"
+    },
+    {
+      "en": "Hamlet",
+      "it": "Amleto"
+    },
+    {
+      "en": "Othello",
+      "it": "Otello"
+    },
+    {
+      "en": "King",
+      "it": "re"
+    },
+    {
+      "en": "Lear",
+      "it": "Lear"
+    },
+    {
+      "en": "Macbeth",
+      "it": "Macbeth"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "1600",
+      "it": "1600"
+    },
+    {
+      "en": "1606",
+      "it": "1606"
+    },
+    {
+      "en": "explore",
+      "it": "esplorano"
+    },
+    {
+      "en": "revenge",
+      "it": "vendetta"
+    },
+    {
+      "en": "jealousy",
+      "it": "gelosia"
+    },
+    {
+      "en": "madness",
+      "it": "follia"
+    },
+    {
+      "en": "ambition",
+      "it": "ambizione"
+    },
+    {
+      "en": "Italian",
+      "it": "italiano"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "surprised",
+      "it": "sorpreso"
+    },
+    {
+      "en": "discover",
+      "it": "scoprire"
+    },
+    {
+      "en": "set",
+      "it": "ambientato"
+    },
+    {
+      "en": "Italy",
+      "it": "Italia"
+    },
+    {
+      "en": "Romeo",
+      "it": "Romeo"
+    },
+    {
+      "en": "Juliet",
+      "it": "Giulietta"
+    },
+    {
+      "en": "Verona",
+      "it": "Verona"
+    },
+    {
+      "en": "Merchant",
+      "it": "mercante"
+    },
+    {
+      "en": "Venice",
+      "it": "Venezia"
+    },
+    {
+      "en": "partly",
+      "it": "in parte"
+    },
+    {
+      "en": "Julius",
+      "it": "Giulio"
+    },
+    {
+      "en": "Caesar",
+      "it": "Cesare"
+    },
+    {
+      "en": "ancient",
+      "it": "antico"
+    },
+    {
+      "en": "Rome",
+      "it": "Roma"
+    },
+    {
+      "en": "blank",
+      "it": "sciolto (senza rima)"
+    },
+    {
+      "en": "verse",
+      "it": "verso"
+    },
+    {
+      "en": "lines",
+      "it": "versi"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "syllables",
+      "it": "sillabe"
+    },
+    {
+      "en": "rhyme",
+      "it": "rimano"
+    },
+    {
+      "en": "regular",
+      "it": "regolare"
+    },
+    {
+      "en": "rhythm",
+      "it": "ritmo"
+    },
+    {
+      "en": "sounds",
+      "it": "suona, ricorda"
+    },
+    {
+      "en": "heartbeat",
+      "it": "battito del cuore"
+    },
+    {
+      "en": "however",
+      "it": "però"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "speak",
+      "it": "parlano"
+    },
+    {
+      "en": "prose",
+      "it": "prosa"
+    },
+    {
+      "en": "comic",
+      "it": "comico"
+    },
+    {
+      "en": "characters",
+      "it": "personaggi"
+    },
+    {
+      "en": "hand",
+      "it": "mano (on the other hand: invece)"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "fourteen",
+      "it": "quattordici"
+    },
+    {
+      "en": "love",
+      "it": "amore"
+    },
+    {
+      "en": "beauty",
+      "it": "bellezza"
+    },
+    {
+      "en": "passing",
+      "it": "scorrere"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "addressed",
+      "it": "rivolto"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "mysterious",
+      "it": "misterioso"
+    },
+    {
+      "en": "dark",
+      "it": "bruno, scuro"
+    },
+    {
+      "en": "lady",
+      "it": "dama, signora"
+    },
+    {
+      "en": "scholars",
+      "it": "studiosi"
+    },
+    {
+      "en": "argue",
+      "it": "discutono"
+    },
+    {
+      "en": "really",
+      "it": "davvero"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "Shakespeare's",
+      "it": "di Shakespeare"
+    },
+    {
+      "en": "translated",
+      "it": "tradotto"
+    },
+    {
+      "en": "languages",
+      "it": "lingue"
+    },
+    {
+      "en": "somewhere",
+      "it": "da qualche parte"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "performed",
+      "it": "rappresentato, messo in scena"
+    },
+    {
+      "en": "right",
+      "it": "proprio"
+    },
+    {
+      "en": "now",
+      "it": "adesso"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    }
+  ]
+}

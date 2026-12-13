@@ -1,0 +1,975 @@
+{
+  "id": "en.reading.lit-fitzgerald-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of F. Scott Fitzgerald",
+  "titleIt": "La vita di F. Scott Fitzgerald",
+  "voice": "en-US-Neural2-I",
+  "sentences": [
+    {
+      "en": "Francis Scott Key Fitzgerald was born on September 24, 1896, in St. Paul, Minnesota, and he was named after a distant relative who had written the words of the American national anthem.",
+      "it": "Francis Scott Key Fitzgerald nacque il 24 settembre 1896 a St. Paul, nel Minnesota, e prese il nome da un lontano parente che aveva scritto le parole dell'inno nazionale americano."
+    },
+    {
+      "en": "His family was comfortable but not rich, and he grew up feeling like an outsider among wealthier classmates.",
+      "it": "La sua famiglia era benestante ma non ricca, e lui crebbe sentendosi un estraneo tra compagni di scuola più ricchi."
+    },
+    {
+      "en": "He went to Princeton University, but he spent more time writing plays and stories than studying, and he left without a degree to join the army in 1917.",
+      "it": "Andò all'Università di Princeton, ma passava più tempo a scrivere commedie e racconti che a studiare, e se ne andò senza laurea per arruolarsi nell'esercito nel 1917."
+    },
+    {
+      "en": "While he was training in Alabama, he fell in love with Zelda Sayre, a beautiful and rebellious young woman from a wealthy family.",
+      "it": "Mentre faceva l'addestramento in Alabama si innamorò di Zelda Sayre, una giovane donna bella e ribelle di una famiglia ricca.",
+      "p": true
+    },
+    {
+      "en": "At first, she refused to marry him because he had no money.",
+      "it": "All'inizio lei rifiutò di sposarlo perché lui non aveva soldi."
+    },
+    {
+      "en": "Then, in 1920, his first novel, This Side of Paradise, became a best-seller, and a week later they were married in New York.",
+      "it": "Poi, nel 1920, il suo primo romanzo, Di qua dal paradiso, diventò un best-seller, e una settimana dopo si sposarono a New York."
+    },
+    {
+      "en": "Scott and Zelda became celebrities, famous for their parties, their glamour, and their wild behavior.",
+      "it": "Scott e Zelda diventarono delle celebrità, famosi per le loro feste, il loro fascino e i loro comportamenti sfrenati.",
+      "p": true
+    },
+    {
+      "en": "They lived in New York, on Long Island, in Paris, and on the French Riviera, where they spent time with other American writers such as Ernest Hemingway.",
+      "it": "Vissero a New York, a Long Island, a Parigi e in Costa Azzurra, dove frequentavano altri scrittori americani come Ernest Hemingway."
+    },
+    {
+      "en": "Fitzgerald even gave the decade its name: he called it the Jazz Age.",
+      "it": "Fitzgerald diede perfino un nome al decennio: lo chiamò l'età del jazz."
+    },
+    {
+      "en": "The 1930s were much harder.",
+      "it": "Gli anni Trenta furono molto più duri.",
+      "p": true
+    },
+    {
+      "en": "Zelda suffered a series of mental breakdowns and spent long periods in hospitals, while Scott struggled with alcohol and debts.",
+      "it": "Zelda ebbe una serie di crolli psichici e passò lunghi periodi in ospedale, mentre Scott lottava con l'alcol e i debiti."
+    },
+    {
+      "en": "To earn money, he moved to Hollywood and worked as a screenwriter, with little success.",
+      "it": "Per guadagnare si trasferì a Hollywood e lavorò come sceneggiatore, con scarso successo."
+    },
+    {
+      "en": "He died of a heart attack on December 21, 1940, at the age of forty-four, convinced that he was a failure.",
+      "it": "Morì d'infarto il 21 dicembre 1940, a quarantaquattro anni, convinto di essere un fallito."
+    },
+    {
+      "en": "His last novel was left unfinished, and his books were selling so badly that few people noticed his death.",
+      "it": "Il suo ultimo romanzo rimase incompiuto, e i suoi libri si vendevano così poco che in pochi notarono la sua morte."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Francis Scott Key Fitzgerald",
+      "it": "Francis Scott Key Fitzgerald"
+    },
+    {
+      "en": "was born",
+      "it": "nacque"
+    },
+    {
+      "en": "on September 24, 1896",
+      "it": "il 24 settembre 1896"
+    },
+    {
+      "en": "St. Paul, Minnesota",
+      "it": "St. Paul, nel Minnesota"
+    },
+    {
+      "en": "was named after",
+      "it": "prese il nome da"
+    },
+    {
+      "en": "a distant relative",
+      "it": "un lontano parente"
+    },
+    {
+      "en": "the American national anthem",
+      "it": "l'inno nazionale americano"
+    },
+    {
+      "en": "comfortable but not rich",
+      "it": "benestante ma non ricca"
+    },
+    {
+      "en": "grew up feeling like an outsider",
+      "it": "crebbe sentendosi un estraneo"
+    },
+    {
+      "en": "among wealthier classmates",
+      "it": "tra compagni di scuola più ricchi"
+    },
+    {
+      "en": "Princeton University",
+      "it": "l'Università di Princeton"
+    },
+    {
+      "en": "spent more time writing plays and stories than studying",
+      "it": "passava più tempo a scrivere commedie e racconti che a studiare"
+    },
+    {
+      "en": "left without a degree",
+      "it": "se ne andò senza laurea"
+    },
+    {
+      "en": "to join the army",
+      "it": "per arruolarsi nell'esercito"
+    },
+    {
+      "en": "in 1917",
+      "it": "nel 1917"
+    },
+    {
+      "en": "while he was training",
+      "it": "mentre faceva l'addestramento"
+    },
+    {
+      "en": "fell in love with",
+      "it": "si innamorò di"
+    },
+    {
+      "en": "Zelda Sayre",
+      "it": "Zelda Sayre (moglie di Fitzgerald)"
+    },
+    {
+      "en": "beautiful and rebellious",
+      "it": "bella e ribelle"
+    },
+    {
+      "en": "from a wealthy family",
+      "it": "di una famiglia ricca"
+    },
+    {
+      "en": "at first",
+      "it": "all'inizio"
+    },
+    {
+      "en": "refused to marry him",
+      "it": "rifiutò di sposarlo"
+    },
+    {
+      "en": "he had no money",
+      "it": "non aveva soldi"
+    },
+    {
+      "en": "in 1920",
+      "it": "nel 1920"
+    },
+    {
+      "en": "his first novel",
+      "it": "il suo primo romanzo"
+    },
+    {
+      "en": "This Side of Paradise",
+      "it": "Di qua dal paradiso"
+    },
+    {
+      "en": "became a best-seller",
+      "it": "diventò un best-seller"
+    },
+    {
+      "en": "a week later",
+      "it": "una settimana dopo"
+    },
+    {
+      "en": "they were married",
+      "it": "si sposarono"
+    },
+    {
+      "en": "New York",
+      "it": "New York"
+    },
+    {
+      "en": "became celebrities",
+      "it": "diventarono delle celebrità"
+    },
+    {
+      "en": "famous for their parties",
+      "it": "famosi per le loro feste"
+    },
+    {
+      "en": "wild behavior",
+      "it": "comportamenti sfrenati"
+    },
+    {
+      "en": "Long Island",
+      "it": "Long Island (isola vicino a New York)"
+    },
+    {
+      "en": "the French Riviera",
+      "it": "la Costa Azzurra"
+    },
+    {
+      "en": "spent time with",
+      "it": "frequentavano"
+    },
+    {
+      "en": "such as",
+      "it": "come"
+    },
+    {
+      "en": "Ernest Hemingway",
+      "it": "Ernest Hemingway (scrittore americano)"
+    },
+    {
+      "en": "gave the decade its name",
+      "it": "diede un nome al decennio"
+    },
+    {
+      "en": "the Jazz Age",
+      "it": "l'età del jazz"
+    },
+    {
+      "en": "the 1930s",
+      "it": "gli anni Trenta"
+    },
+    {
+      "en": "much harder",
+      "it": "molto più duri"
+    },
+    {
+      "en": "suffered a series of mental breakdowns",
+      "it": "ebbe una serie di crolli psichici"
+    },
+    {
+      "en": "spent long periods in hospitals",
+      "it": "passò lunghi periodi in ospedale"
+    },
+    {
+      "en": "struggled with alcohol and debts",
+      "it": "lottava con l'alcol e i debiti"
+    },
+    {
+      "en": "to earn money",
+      "it": "per guadagnare"
+    },
+    {
+      "en": "moved to Hollywood",
+      "it": "si trasferì a Hollywood"
+    },
+    {
+      "en": "worked as a screenwriter",
+      "it": "lavorò come sceneggiatore"
+    },
+    {
+      "en": "with little success",
+      "it": "con scarso successo"
+    },
+    {
+      "en": "died of a heart attack",
+      "it": "morì d'infarto"
+    },
+    {
+      "en": "on December 21, 1940",
+      "it": "il 21 dicembre 1940"
+    },
+    {
+      "en": "at the age of forty-four",
+      "it": "a quarantaquattro anni"
+    },
+    {
+      "en": "convinced that he was a failure",
+      "it": "convinto di essere un fallito"
+    },
+    {
+      "en": "his last novel was left unfinished",
+      "it": "il suo ultimo romanzo rimase incompiuto"
+    },
+    {
+      "en": "were selling so badly",
+      "it": "si vendevano così poco"
+    },
+    {
+      "en": "few people noticed his death",
+      "it": "in pochi notarono la sua morte"
+    },
+    {
+      "en": "Scott",
+      "it": "Scott (nome)"
+    },
+    {
+      "en": "Fitzgerald",
+      "it": "Fitzgerald (cognome)"
+    },
+    {
+      "en": "Francis",
+      "it": "Francis (nome)"
+    },
+    {
+      "en": "Key",
+      "it": "Key (secondo nome)"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "September",
+      "it": "settembre"
+    },
+    {
+      "en": "24",
+      "it": "24"
+    },
+    {
+      "en": "1896",
+      "it": "1896"
+    },
+    {
+      "en": "St",
+      "it": "San (in St. Paul)"
+    },
+    {
+      "en": "Paul",
+      "it": "Paul"
+    },
+    {
+      "en": "Minnesota",
+      "it": "Minnesota (stato americano)"
+    },
+    {
+      "en": "named",
+      "it": "chiamato"
+    },
+    {
+      "en": "distant",
+      "it": "lontano"
+    },
+    {
+      "en": "relative",
+      "it": "parente"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "national",
+      "it": "nazionale"
+    },
+    {
+      "en": "anthem",
+      "it": "inno"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "comfortable",
+      "it": "benestante"
+    },
+    {
+      "en": "rich",
+      "it": "ricco"
+    },
+    {
+      "en": "grew",
+      "it": "crebbe"
+    },
+    {
+      "en": "feeling",
+      "it": "sentendosi"
+    },
+    {
+      "en": "outsider",
+      "it": "estraneo"
+    },
+    {
+      "en": "among",
+      "it": "tra"
+    },
+    {
+      "en": "wealthier",
+      "it": "più ricco"
+    },
+    {
+      "en": "classmates",
+      "it": "compagni di classe"
+    },
+    {
+      "en": "went",
+      "it": "andò"
+    },
+    {
+      "en": "Princeton",
+      "it": "Princeton"
+    },
+    {
+      "en": "University",
+      "it": "università"
+    },
+    {
+      "en": "spent",
+      "it": "passò"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "writing",
+      "it": "scrivere"
+    },
+    {
+      "en": "plays",
+      "it": "commedie, opere teatrali"
+    },
+    {
+      "en": "stories",
+      "it": "racconti"
+    },
+    {
+      "en": "studying",
+      "it": "studiare"
+    },
+    {
+      "en": "left",
+      "it": "se ne andò"
+    },
+    {
+      "en": "degree",
+      "it": "laurea"
+    },
+    {
+      "en": "join",
+      "it": "arruolarsi, unirsi"
+    },
+    {
+      "en": "army",
+      "it": "esercito"
+    },
+    {
+      "en": "1917",
+      "it": "1917"
+    },
+    {
+      "en": "training",
+      "it": "addestramento"
+    },
+    {
+      "en": "Alabama",
+      "it": "Alabama (stato americano)"
+    },
+    {
+      "en": "fell",
+      "it": "cadde (fell in love: si innamorò)"
+    },
+    {
+      "en": "love",
+      "it": "amore"
+    },
+    {
+      "en": "Zelda",
+      "it": "Zelda (nome)"
+    },
+    {
+      "en": "Sayre",
+      "it": "Sayre (cognome)"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "rebellious",
+      "it": "ribelle"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "wealthy",
+      "it": "ricco"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "refused",
+      "it": "rifiutò"
+    },
+    {
+      "en": "marry",
+      "it": "sposare"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "1920",
+      "it": "1920"
+    },
+    {
+      "en": "novel",
+      "it": "romanzo"
+    },
+    {
+      "en": "Side",
+      "it": "lato"
+    },
+    {
+      "en": "Paradise",
+      "it": "paradiso"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "best-seller",
+      "it": "libro di grande successo"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "married",
+      "it": "sposati"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "celebrities",
+      "it": "celebrità"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "parties",
+      "it": "feste"
+    },
+    {
+      "en": "glamour",
+      "it": "fascino"
+    },
+    {
+      "en": "wild",
+      "it": "sfrenato"
+    },
+    {
+      "en": "behavior",
+      "it": "comportamento"
+    },
+    {
+      "en": "lived",
+      "it": "vissero"
+    },
+    {
+      "en": "Long",
+      "it": "Long (in Long Island)"
+    },
+    {
+      "en": "Island",
+      "it": "isola"
+    },
+    {
+      "en": "Paris",
+      "it": "Parigi"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "Riviera",
+      "it": "riviera (French Riviera: Costa Azzurra)"
+    },
+    {
+      "en": "writers",
+      "it": "scrittori"
+    },
+    {
+      "en": "Ernest",
+      "it": "Ernest (nome)"
+    },
+    {
+      "en": "Hemingway",
+      "it": "Hemingway (cognome)"
+    },
+    {
+      "en": "even",
+      "it": "perfino"
+    },
+    {
+      "en": "gave",
+      "it": "diede"
+    },
+    {
+      "en": "decade",
+      "it": "decennio"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "called",
+      "it": "chiamò"
+    },
+    {
+      "en": "Jazz",
+      "it": "jazz"
+    },
+    {
+      "en": "Age",
+      "it": "età"
+    },
+    {
+      "en": "1930s",
+      "it": "anni Trenta"
+    },
+    {
+      "en": "harder",
+      "it": "più duro"
+    },
+    {
+      "en": "suffered",
+      "it": "subì"
+    },
+    {
+      "en": "series",
+      "it": "serie"
+    },
+    {
+      "en": "mental",
+      "it": "mentale, psichico"
+    },
+    {
+      "en": "breakdowns",
+      "it": "crolli"
+    },
+    {
+      "en": "periods",
+      "it": "periodi"
+    },
+    {
+      "en": "hospitals",
+      "it": "ospedali"
+    },
+    {
+      "en": "struggled",
+      "it": "lottava"
+    },
+    {
+      "en": "alcohol",
+      "it": "alcol"
+    },
+    {
+      "en": "debts",
+      "it": "debiti"
+    },
+    {
+      "en": "earn",
+      "it": "guadagnare"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferì"
+    },
+    {
+      "en": "Hollywood",
+      "it": "Hollywood"
+    },
+    {
+      "en": "worked",
+      "it": "lavorò"
+    },
+    {
+      "en": "screenwriter",
+      "it": "sceneggiatore"
+    },
+    {
+      "en": "little",
+      "it": "poco"
+    },
+    {
+      "en": "success",
+      "it": "successo"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "heart",
+      "it": "cuore"
+    },
+    {
+      "en": "attack",
+      "it": "attacco (heart attack: infarto)"
+    },
+    {
+      "en": "December",
+      "it": "dicembre"
+    },
+    {
+      "en": "21",
+      "it": "21"
+    },
+    {
+      "en": "1940",
+      "it": "1940"
+    },
+    {
+      "en": "forty-four",
+      "it": "quarantaquattro"
+    },
+    {
+      "en": "convinced",
+      "it": "convinto"
+    },
+    {
+      "en": "failure",
+      "it": "fallito, fallimento"
+    },
+    {
+      "en": "last",
+      "it": "ultimo"
+    },
+    {
+      "en": "unfinished",
+      "it": "incompiuto"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "selling",
+      "it": "vendendo"
+    },
+    {
+      "en": "badly",
+      "it": "male"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "noticed",
+      "it": "notarono"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    }
+  ]
+}

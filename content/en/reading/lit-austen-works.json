@@ -1,0 +1,827 @@
+{
+  "id": "en.reading.lit-austen-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Six Novels",
+  "titleIt": "Sei romanzi",
+  "voice": "en-GB-Neural2-A",
+  "sentences": [
+    {
+      "en": "Jane Austen completed only six novels, yet few writers have been read, studied, and adapted as much.",
+      "it": "Jane Austen completò solo sei romanzi, eppure pochi scrittori sono stati letti, studiati e adattati altrettanto."
+    },
+    {
+      "en": "Four were published during her lifetime, and two appeared a few months after her death.",
+      "it": "Quattro furono pubblicati mentre era in vita e due uscirono pochi mesi dopo la sua morte."
+    },
+    {
+      "en": "Sense and Sensibility tells the story of two sisters: Elinor, who is calm and reasonable, and Marianne, who follows her emotions.",
+      "it": "Ragione e sentimento racconta la storia di due sorelle: Elinor, calma e ragionevole, e Marianne, che segue le proprie emozioni.",
+      "p": true
+    },
+    {
+      "en": "Pride and Prejudice, her most famous book, follows Elizabeth Bennet, a clever and lively young woman, and the proud, wealthy Mr. Darcy.",
+      "it": "Orgoglio e pregiudizio, il suo libro più famoso, segue Elizabeth Bennet, una giovane donna intelligente e vivace, e l'orgoglioso e ricco signor Darcy."
+    },
+    {
+      "en": "At first they dislike each other, but they slowly discover that their first impressions were wrong.",
+      "it": "All'inizio si detestano, ma scoprono a poco a poco che le loro prime impressioni erano sbagliate."
+    },
+    {
+      "en": "In fact, Austen's original title for the novel was First Impressions.",
+      "it": "Il titolo che Austen aveva scelto in origine per il romanzo era proprio Prime impressioni."
+    },
+    {
+      "en": "Mansfield Park is a more serious book about a poor girl raised by rich relatives.",
+      "it": "Mansfield Park è un libro più serio su una ragazza povera cresciuta da parenti ricchi.",
+      "p": true
+    },
+    {
+      "en": "Emma, on the other hand, has a heroine who is rich, beautiful, and convinced that she knows what is best for everyone.",
+      "it": "Emma, invece, ha un'eroina ricca, bella e convinta di sapere che cosa è meglio per tutti."
+    },
+    {
+      "en": "Austen joked that Emma was a heroine \"whom no one but myself will much like.\"",
+      "it": "Austen diceva scherzando che Emma era un'eroina «che a nessuno, tranne me, piacerà molto»."
+    },
+    {
+      "en": "Northanger Abbey makes fun of the popular horror novels of the time, while Persuasion, her last completed novel, is a quiet story of a second chance at love.",
+      "it": "L'abbazia di Northanger prende in giro i romanzi dell'orrore allora di moda, mentre Persuasione, l'ultimo romanzo che completò, è una storia pacata di una seconda occasione in amore."
+    },
+    {
+      "en": "Two hundred years later, Austen's stories continue to inspire films, television series, and modern novels.",
+      "it": "Duecento anni dopo, le storie di Austen continuano a ispirare film, serie televisive e romanzi moderni.",
+      "p": true
+    },
+    {
+      "en": "Her characters' problems may belong to another century, but their feelings are surprisingly familiar.",
+      "it": "I problemi dei suoi personaggi appartengono forse a un altro secolo, ma i loro sentimenti sono sorprendentemente familiari."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "six novels",
+      "it": "sei romanzi"
+    },
+    {
+      "en": "completed only six novels",
+      "it": "completò solo sei romanzi"
+    },
+    {
+      "en": "few writers have been read",
+      "it": "pochi scrittori sono stati letti"
+    },
+    {
+      "en": "studied, and adapted",
+      "it": "studiati e adattati"
+    },
+    {
+      "en": "as much",
+      "it": "altrettanto"
+    },
+    {
+      "en": "were published",
+      "it": "furono pubblicati"
+    },
+    {
+      "en": "during her lifetime",
+      "it": "mentre era in vita"
+    },
+    {
+      "en": "appeared a few months after her death",
+      "it": "uscirono pochi mesi dopo la sua morte"
+    },
+    {
+      "en": "Sense and Sensibility",
+      "it": "Ragione e sentimento"
+    },
+    {
+      "en": "tells the story of",
+      "it": "racconta la storia di"
+    },
+    {
+      "en": "two sisters",
+      "it": "due sorelle"
+    },
+    {
+      "en": "calm and reasonable",
+      "it": "calma e ragionevole"
+    },
+    {
+      "en": "follows her emotions",
+      "it": "segue le proprie emozioni"
+    },
+    {
+      "en": "Pride and Prejudice",
+      "it": "Orgoglio e pregiudizio"
+    },
+    {
+      "en": "her most famous book",
+      "it": "il suo libro più famoso"
+    },
+    {
+      "en": "Elizabeth Bennet",
+      "it": "Elizabeth Bennet (protagonista di Orgoglio e pregiudizio)"
+    },
+    {
+      "en": "a clever and lively young woman",
+      "it": "una giovane donna intelligente e vivace"
+    },
+    {
+      "en": "the proud, wealthy Mr. Darcy",
+      "it": "l'orgoglioso e ricco signor Darcy"
+    },
+    {
+      "en": "at first",
+      "it": "all'inizio"
+    },
+    {
+      "en": "they dislike each other",
+      "it": "si detestano"
+    },
+    {
+      "en": "slowly discover",
+      "it": "scoprono a poco a poco"
+    },
+    {
+      "en": "their first impressions were wrong",
+      "it": "le loro prime impressioni erano sbagliate"
+    },
+    {
+      "en": "in fact",
+      "it": "proprio, in effetti"
+    },
+    {
+      "en": "original title",
+      "it": "titolo originale"
+    },
+    {
+      "en": "First Impressions",
+      "it": "Prime impressioni"
+    },
+    {
+      "en": "Mansfield Park",
+      "it": "Mansfield Park (romanzo di Austen)"
+    },
+    {
+      "en": "a more serious book",
+      "it": "un libro più serio"
+    },
+    {
+      "en": "a poor girl",
+      "it": "una ragazza povera"
+    },
+    {
+      "en": "raised by rich relatives",
+      "it": "cresciuta da parenti ricchi"
+    },
+    {
+      "en": "on the other hand",
+      "it": "invece"
+    },
+    {
+      "en": "convinced that she knows",
+      "it": "convinta di sapere"
+    },
+    {
+      "en": "what is best for everyone",
+      "it": "che cosa è meglio per tutti"
+    },
+    {
+      "en": "Austen joked that",
+      "it": "Austen diceva scherzando che"
+    },
+    {
+      "en": "whom no one but myself will much like",
+      "it": "che a nessuno, tranne me, piacerà molto"
+    },
+    {
+      "en": "Northanger Abbey",
+      "it": "L'abbazia di Northanger"
+    },
+    {
+      "en": "makes fun of",
+      "it": "prende in giro"
+    },
+    {
+      "en": "the popular horror novels of the time",
+      "it": "i romanzi dell'orrore allora di moda"
+    },
+    {
+      "en": "her last completed novel",
+      "it": "l'ultimo romanzo che completò"
+    },
+    {
+      "en": "a quiet story",
+      "it": "una storia pacata"
+    },
+    {
+      "en": "a second chance at love",
+      "it": "una seconda occasione in amore"
+    },
+    {
+      "en": "two hundred years later",
+      "it": "duecento anni dopo"
+    },
+    {
+      "en": "continue to inspire",
+      "it": "continuano a ispirare"
+    },
+    {
+      "en": "television series",
+      "it": "serie televisive"
+    },
+    {
+      "en": "modern novels",
+      "it": "romanzi moderni"
+    },
+    {
+      "en": "may belong to another century",
+      "it": "appartengono forse a un altro secolo"
+    },
+    {
+      "en": "surprisingly familiar",
+      "it": "sorprendentemente familiari"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "novels",
+      "it": "romanzi"
+    },
+    {
+      "en": "Jane",
+      "it": "Jane (nome)"
+    },
+    {
+      "en": "Austen",
+      "it": "Austen"
+    },
+    {
+      "en": "completed",
+      "it": "completò"
+    },
+    {
+      "en": "yet",
+      "it": "eppure"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "writers",
+      "it": "scrittori"
+    },
+    {
+      "en": "read",
+      "it": "letto"
+    },
+    {
+      "en": "studied",
+      "it": "studiato"
+    },
+    {
+      "en": "adapted",
+      "it": "adattato"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "lifetime",
+      "it": "vita"
+    },
+    {
+      "en": "appeared",
+      "it": "uscirono"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "Sense",
+      "it": "ragione, buon senso"
+    },
+    {
+      "en": "Sensibility",
+      "it": "sensibilità"
+    },
+    {
+      "en": "tells",
+      "it": "racconta"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "sisters",
+      "it": "sorelle"
+    },
+    {
+      "en": "Elinor",
+      "it": "Elinor (nome)"
+    },
+    {
+      "en": "calm",
+      "it": "calmo"
+    },
+    {
+      "en": "reasonable",
+      "it": "ragionevole"
+    },
+    {
+      "en": "Marianne",
+      "it": "Marianne (nome)"
+    },
+    {
+      "en": "follows",
+      "it": "segue"
+    },
+    {
+      "en": "emotions",
+      "it": "emozioni"
+    },
+    {
+      "en": "Pride",
+      "it": "orgoglio"
+    },
+    {
+      "en": "Prejudice",
+      "it": "pregiudizio"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "Elizabeth",
+      "it": "Elizabeth (nome)"
+    },
+    {
+      "en": "Bennet",
+      "it": "Bennet (cognome)"
+    },
+    {
+      "en": "clever",
+      "it": "intelligente"
+    },
+    {
+      "en": "lively",
+      "it": "vivace"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "proud",
+      "it": "orgoglioso"
+    },
+    {
+      "en": "wealthy",
+      "it": "ricco"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Darcy",
+      "it": "Darcy (cognome)"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "dislike",
+      "it": "detestare, non sopportare"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "discover",
+      "it": "scoprono"
+    },
+    {
+      "en": "impressions",
+      "it": "impressioni"
+    },
+    {
+      "en": "wrong",
+      "it": "sbagliato"
+    },
+    {
+      "en": "fact",
+      "it": "fatto"
+    },
+    {
+      "en": "Austen's",
+      "it": "di Austen"
+    },
+    {
+      "en": "original",
+      "it": "originale"
+    },
+    {
+      "en": "title",
+      "it": "titolo"
+    },
+    {
+      "en": "novel",
+      "it": "romanzo"
+    },
+    {
+      "en": "Mansfield",
+      "it": "Mansfield"
+    },
+    {
+      "en": "Park",
+      "it": "parco"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "poor",
+      "it": "povero"
+    },
+    {
+      "en": "girl",
+      "it": "ragazza"
+    },
+    {
+      "en": "raised",
+      "it": "cresciuto"
+    },
+    {
+      "en": "rich",
+      "it": "ricco"
+    },
+    {
+      "en": "relatives",
+      "it": "parenti"
+    },
+    {
+      "en": "Emma",
+      "it": "Emma (nome)"
+    },
+    {
+      "en": "hand",
+      "it": "mano (on the other hand: invece)"
+    },
+    {
+      "en": "heroine",
+      "it": "eroina"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "convinced",
+      "it": "convinto"
+    },
+    {
+      "en": "knows",
+      "it": "sa"
+    },
+    {
+      "en": "best",
+      "it": "meglio"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "joked",
+      "it": "scherzò"
+    },
+    {
+      "en": "whom",
+      "it": "che (complemento)"
+    },
+    {
+      "en": "myself",
+      "it": "me"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "like",
+      "it": "piacere"
+    },
+    {
+      "en": "Northanger",
+      "it": "Northanger"
+    },
+    {
+      "en": "Abbey",
+      "it": "abbazia"
+    },
+    {
+      "en": "makes",
+      "it": "fa (makes fun of: prende in giro)"
+    },
+    {
+      "en": "fun",
+      "it": "divertimento"
+    },
+    {
+      "en": "popular",
+      "it": "popolare, di moda"
+    },
+    {
+      "en": "horror",
+      "it": "orrore"
+    },
+    {
+      "en": "time",
+      "it": "epoca"
+    },
+    {
+      "en": "Persuasion",
+      "it": "Persuasione"
+    },
+    {
+      "en": "last",
+      "it": "ultimo"
+    },
+    {
+      "en": "quiet",
+      "it": "pacato, tranquillo"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "chance",
+      "it": "occasione"
+    },
+    {
+      "en": "love",
+      "it": "amore"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "stories",
+      "it": "storie"
+    },
+    {
+      "en": "continue",
+      "it": "continuano"
+    },
+    {
+      "en": "inspire",
+      "it": "ispirare"
+    },
+    {
+      "en": "films",
+      "it": "film"
+    },
+    {
+      "en": "television",
+      "it": "televisione"
+    },
+    {
+      "en": "series",
+      "it": "serie"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "characters'",
+      "it": "dei personaggi"
+    },
+    {
+      "en": "problems",
+      "it": "problemi"
+    },
+    {
+      "en": "belong",
+      "it": "appartenere"
+    },
+    {
+      "en": "another",
+      "it": "un altro"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "feelings",
+      "it": "sentimenti"
+    },
+    {
+      "en": "surprisingly",
+      "it": "sorprendentemente"
+    },
+    {
+      "en": "familiar",
+      "it": "familiare"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    }
+  ]
+}

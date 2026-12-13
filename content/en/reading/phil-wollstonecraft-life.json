@@ -1,0 +1,906 @@
+{
+  "id": "en.reading.phil-wollstonecraft-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of Mary Wollstonecraft",
+  "titleIt": "La vita di Mary Wollstonecraft",
+  "voice": "en-GB-Neural2-F",
+  "sentences": [
+    {
+      "en": "Mary Wollstonecraft was born in London on April 27, 1759, the second of seven children.",
+      "it": "Mary Wollstonecraft nacque a Londra il 27 aprile 1759, seconda di sette figli."
+    },
+    {
+      "en": "Her father wasted the family's money on failed farming projects and often became violent when he drank, and as a girl Mary sometimes slept outside her mother's door to protect her.",
+      "it": "Il padre sperperò i soldi della famiglia in progetti agricoli falliti e diventava spesso violento quando beveva, e da ragazza Mary a volte dormiva davanti alla porta della madre per proteggerla."
+    },
+    {
+      "en": "She received very little formal education, but she read everything she could find.",
+      "it": "Ricevette pochissima istruzione regolare, ma leggeva tutto quello che trovava."
+    },
+    {
+      "en": "At that time, a woman without money had very few ways to earn a living.",
+      "it": "A quell'epoca una donna senza soldi aveva pochissimi modi per guadagnarsi da vivere.",
+      "p": true
+    },
+    {
+      "en": "Wollstonecraft tried almost all of them: she worked as a lady's companion, opened a school with her sisters and her best friend, and became a governess for a rich family in Ireland.",
+      "it": "Wollstonecraft li provò quasi tutti: lavorò come dama di compagnia, aprì una scuola con le sorelle e la sua migliore amica e diventò istitutrice presso una ricca famiglia in Irlanda."
+    },
+    {
+      "en": "In 1787, she moved to London and decided to live by her pen, which was extremely unusual for a woman.",
+      "it": "Nel 1787 si trasferì a Londra e decise di vivere della sua penna, cosa molto insolita per una donna."
+    },
+    {
+      "en": "A radical publisher, Joseph Johnson, gave her work as a translator and reviewer, and introduced her to the most daring thinkers of the day.",
+      "it": "Un editore radicale, Joseph Johnson, le diede lavoro come traduttrice e recensora e la presentò ai pensatori più audaci dell'epoca."
+    },
+    {
+      "en": "In 1792, she travelled alone to Paris to see the French Revolution with her own eyes.",
+      "it": "Nel 1792 andò da sola a Parigi per vedere con i suoi occhi la Rivoluzione francese.",
+      "p": true
+    },
+    {
+      "en": "There she fell in love with an American adventurer, Gilbert Imlay, and had a daughter, Fanny, but he soon abandoned her, and in her despair she twice tried to end her life.",
+      "it": "Lì si innamorò di un avventuriero americano, Gilbert Imlay, ed ebbe una figlia, Fanny, ma lui la abbandonò presto e, nella disperazione, lei tentò due volte di togliersi la vita."
+    },
+    {
+      "en": "Later, she found happiness with the philosopher William Godwin, and they married in 1797, when she was already pregnant.",
+      "it": "In seguito trovò la felicità con il filosofo William Godwin, e si sposarono nel 1797, quando lei era già incinta."
+    },
+    {
+      "en": "Their daughter was born on August 30, but Wollstonecraft caught an infection during the birth and died eleven days later, at the age of thirty-eight.",
+      "it": "La loro figlia nacque il 30 agosto, ma Wollstonecraft prese un'infezione durante il parto e morì undici giorni dopo, a trentotto anni."
+    },
+    {
+      "en": "That daughter grew up to become Mary Shelley, the author of Frankenstein.",
+      "it": "Quella figlia sarebbe diventata Mary Shelley, l'autrice di Frankenstein."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Mary Wollstonecraft",
+      "it": "Mary Wollstonecraft"
+    },
+    {
+      "en": "was born in London",
+      "it": "nacque a Londra"
+    },
+    {
+      "en": "on April 27, 1759",
+      "it": "il 27 aprile 1759"
+    },
+    {
+      "en": "the second of seven children",
+      "it": "seconda di sette figli"
+    },
+    {
+      "en": "wasted the family's money",
+      "it": "sperperò i soldi della famiglia"
+    },
+    {
+      "en": "on failed farming projects",
+      "it": "in progetti agricoli falliti"
+    },
+    {
+      "en": "often became violent",
+      "it": "diventava spesso violento"
+    },
+    {
+      "en": "when he drank",
+      "it": "quando beveva"
+    },
+    {
+      "en": "as a girl",
+      "it": "da ragazza"
+    },
+    {
+      "en": "slept outside her mother's door",
+      "it": "dormiva davanti alla porta della madre"
+    },
+    {
+      "en": "to protect her",
+      "it": "per proteggerla"
+    },
+    {
+      "en": "received very little formal education",
+      "it": "ricevette pochissima istruzione regolare"
+    },
+    {
+      "en": "read everything she could find",
+      "it": "leggeva tutto quello che trovava"
+    },
+    {
+      "en": "at that time",
+      "it": "a quell'epoca"
+    },
+    {
+      "en": "a woman without money",
+      "it": "una donna senza soldi"
+    },
+    {
+      "en": "very few ways",
+      "it": "pochissimi modi"
+    },
+    {
+      "en": "to earn a living",
+      "it": "guadagnarsi da vivere"
+    },
+    {
+      "en": "tried almost all of them",
+      "it": "li provò quasi tutti"
+    },
+    {
+      "en": "a lady's companion",
+      "it": "una dama di compagnia"
+    },
+    {
+      "en": "opened a school",
+      "it": "aprì una scuola"
+    },
+    {
+      "en": "her sisters and her best friend",
+      "it": "le sorelle e la sua migliore amica"
+    },
+    {
+      "en": "became a governess",
+      "it": "diventò istitutrice"
+    },
+    {
+      "en": "a rich family in Ireland",
+      "it": "una ricca famiglia in Irlanda"
+    },
+    {
+      "en": "in 1787",
+      "it": "nel 1787"
+    },
+    {
+      "en": "moved to London",
+      "it": "si trasferì a Londra"
+    },
+    {
+      "en": "to live by her pen",
+      "it": "vivere della sua penna"
+    },
+    {
+      "en": "extremely unusual for a woman",
+      "it": "molto insolito per una donna"
+    },
+    {
+      "en": "a radical publisher",
+      "it": "un editore radicale"
+    },
+    {
+      "en": "Joseph Johnson",
+      "it": "Joseph Johnson (editore londinese)"
+    },
+    {
+      "en": "gave her work",
+      "it": "le diede lavoro"
+    },
+    {
+      "en": "as a translator and reviewer",
+      "it": "come traduttrice e recensora"
+    },
+    {
+      "en": "introduced her to",
+      "it": "la presentò a"
+    },
+    {
+      "en": "the most daring thinkers of the day",
+      "it": "i pensatori più audaci dell'epoca"
+    },
+    {
+      "en": "in 1792",
+      "it": "nel 1792"
+    },
+    {
+      "en": "travelled alone to Paris",
+      "it": "andò da sola a Parigi"
+    },
+    {
+      "en": "the French Revolution",
+      "it": "la Rivoluzione francese"
+    },
+    {
+      "en": "with her own eyes",
+      "it": "con i suoi occhi"
+    },
+    {
+      "en": "fell in love with",
+      "it": "si innamorò di"
+    },
+    {
+      "en": "an American adventurer",
+      "it": "un avventuriero americano"
+    },
+    {
+      "en": "Gilbert Imlay",
+      "it": "Gilbert Imlay"
+    },
+    {
+      "en": "had a daughter",
+      "it": "ebbe una figlia"
+    },
+    {
+      "en": "he soon abandoned her",
+      "it": "lui la abbandonò presto"
+    },
+    {
+      "en": "in her despair",
+      "it": "nella disperazione"
+    },
+    {
+      "en": "twice tried to end her life",
+      "it": "tentò due volte di togliersi la vita"
+    },
+    {
+      "en": "found happiness with",
+      "it": "trovò la felicità con"
+    },
+    {
+      "en": "the philosopher William Godwin",
+      "it": "il filosofo William Godwin"
+    },
+    {
+      "en": "they married in 1797",
+      "it": "si sposarono nel 1797"
+    },
+    {
+      "en": "already pregnant",
+      "it": "già incinta"
+    },
+    {
+      "en": "their daughter was born",
+      "it": "la loro figlia nacque"
+    },
+    {
+      "en": "on August 30",
+      "it": "il 30 agosto"
+    },
+    {
+      "en": "caught an infection during the birth",
+      "it": "prese un'infezione durante il parto"
+    },
+    {
+      "en": "eleven days later",
+      "it": "undici giorni dopo"
+    },
+    {
+      "en": "at the age of thirty-eight",
+      "it": "a trentotto anni"
+    },
+    {
+      "en": "grew up to become",
+      "it": "sarebbe diventata"
+    },
+    {
+      "en": "Mary Shelley",
+      "it": "Mary Shelley (scrittrice inglese)"
+    },
+    {
+      "en": "the author of Frankenstein",
+      "it": "l'autrice di Frankenstein"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "Mary",
+      "it": "Mary (nome)"
+    },
+    {
+      "en": "Wollstonecraft",
+      "it": "Wollstonecraft (cognome)"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "April",
+      "it": "aprile"
+    },
+    {
+      "en": "27",
+      "it": "27"
+    },
+    {
+      "en": "1759",
+      "it": "1759"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "children",
+      "it": "figli"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "wasted",
+      "it": "sperperò"
+    },
+    {
+      "en": "family's",
+      "it": "della famiglia"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "failed",
+      "it": "fallito"
+    },
+    {
+      "en": "farming",
+      "it": "agricolo"
+    },
+    {
+      "en": "projects",
+      "it": "progetti"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "became",
+      "it": "diventava"
+    },
+    {
+      "en": "violent",
+      "it": "violento"
+    },
+    {
+      "en": "drank",
+      "it": "beveva"
+    },
+    {
+      "en": "girl",
+      "it": "ragazza"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "slept",
+      "it": "dormiva"
+    },
+    {
+      "en": "outside",
+      "it": "fuori, davanti a"
+    },
+    {
+      "en": "mother's",
+      "it": "della madre"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "protect",
+      "it": "proteggere"
+    },
+    {
+      "en": "received",
+      "it": "ricevette"
+    },
+    {
+      "en": "little",
+      "it": "poco"
+    },
+    {
+      "en": "formal",
+      "it": "regolare, formale"
+    },
+    {
+      "en": "education",
+      "it": "istruzione"
+    },
+    {
+      "en": "read",
+      "it": "leggeva"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "time",
+      "it": "epoca"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "ways",
+      "it": "modi"
+    },
+    {
+      "en": "earn",
+      "it": "guadagnare"
+    },
+    {
+      "en": "living",
+      "it": "vita (earn a living: guadagnarsi da vivere)"
+    },
+    {
+      "en": "tried",
+      "it": "provò"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "worked",
+      "it": "lavorò"
+    },
+    {
+      "en": "lady's",
+      "it": "di una signora"
+    },
+    {
+      "en": "companion",
+      "it": "dama di compagnia"
+    },
+    {
+      "en": "opened",
+      "it": "aprì"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "sisters",
+      "it": "sorelle"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "friend",
+      "it": "amica, amico"
+    },
+    {
+      "en": "governess",
+      "it": "istitutrice"
+    },
+    {
+      "en": "rich",
+      "it": "ricco"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "Ireland",
+      "it": "Irlanda"
+    },
+    {
+      "en": "1787",
+      "it": "1787"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferì"
+    },
+    {
+      "en": "decided",
+      "it": "decise"
+    },
+    {
+      "en": "live",
+      "it": "vivere"
+    },
+    {
+      "en": "pen",
+      "it": "penna"
+    },
+    {
+      "en": "extremely",
+      "it": "estremamente"
+    },
+    {
+      "en": "unusual",
+      "it": "insolito"
+    },
+    {
+      "en": "radical",
+      "it": "radicale"
+    },
+    {
+      "en": "publisher",
+      "it": "editore"
+    },
+    {
+      "en": "Joseph",
+      "it": "Joseph (nome)"
+    },
+    {
+      "en": "Johnson",
+      "it": "Johnson (cognome)"
+    },
+    {
+      "en": "gave",
+      "it": "diede"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "translator",
+      "it": "traduttrice, traduttore"
+    },
+    {
+      "en": "reviewer",
+      "it": "recensore"
+    },
+    {
+      "en": "introduced",
+      "it": "presentò"
+    },
+    {
+      "en": "daring",
+      "it": "audace"
+    },
+    {
+      "en": "thinkers",
+      "it": "pensatori"
+    },
+    {
+      "en": "day",
+      "it": "epoca, giorno"
+    },
+    {
+      "en": "1792",
+      "it": "1792"
+    },
+    {
+      "en": "travelled",
+      "it": "viaggiò, andò (grafia britannica di traveled)"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    },
+    {
+      "en": "Paris",
+      "it": "Parigi"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "Revolution",
+      "it": "rivoluzione"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "fell",
+      "it": "cadde (fell in love: si innamorò)"
+    },
+    {
+      "en": "love",
+      "it": "amore"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "adventurer",
+      "it": "avventuriero"
+    },
+    {
+      "en": "Gilbert",
+      "it": "Gilbert (nome)"
+    },
+    {
+      "en": "Imlay",
+      "it": "Imlay (cognome)"
+    },
+    {
+      "en": "daughter",
+      "it": "figlia"
+    },
+    {
+      "en": "Fanny",
+      "it": "Fanny (nome)"
+    },
+    {
+      "en": "soon",
+      "it": "presto"
+    },
+    {
+      "en": "abandoned",
+      "it": "abbandonò"
+    },
+    {
+      "en": "despair",
+      "it": "disperazione"
+    },
+    {
+      "en": "twice",
+      "it": "due volte"
+    },
+    {
+      "en": "end",
+      "it": "porre fine a"
+    },
+    {
+      "en": "later",
+      "it": "in seguito"
+    },
+    {
+      "en": "found",
+      "it": "trovò"
+    },
+    {
+      "en": "happiness",
+      "it": "felicità"
+    },
+    {
+      "en": "philosopher",
+      "it": "filosofo"
+    },
+    {
+      "en": "William",
+      "it": "William (nome)"
+    },
+    {
+      "en": "Godwin",
+      "it": "Godwin (cognome)"
+    },
+    {
+      "en": "married",
+      "it": "si sposarono"
+    },
+    {
+      "en": "1797",
+      "it": "1797"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "pregnant",
+      "it": "incinta"
+    },
+    {
+      "en": "August",
+      "it": "agosto"
+    },
+    {
+      "en": "30",
+      "it": "30"
+    },
+    {
+      "en": "caught",
+      "it": "prese"
+    },
+    {
+      "en": "infection",
+      "it": "infezione"
+    },
+    {
+      "en": "birth",
+      "it": "parto"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "eleven",
+      "it": "undici"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "thirty-eight",
+      "it": "trentotto"
+    },
+    {
+      "en": "grew",
+      "it": "crebbe"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "Shelley",
+      "it": "Shelley (cognome)"
+    },
+    {
+      "en": "author",
+      "it": "autrice, autore"
+    },
+    {
+      "en": "Frankenstein",
+      "it": "Frankenstein"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    }
+  ]
+}

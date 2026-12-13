@@ -1,0 +1,834 @@
+{
+  "id": "en.reading.phil-mill-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "From Logic to the Rights of Women",
+  "titleIt": "Dalla logica ai diritti delle donne",
+  "voice": "en-GB-Neural2-O",
+  "sentences": [
+    {
+      "en": "Mill's first major book, A System of Logic, published in 1843, examined how we reach reliable conclusions in science, and it became a standard university text.",
+      "it": "Il primo grande libro di Mill, Sistema di logica, pubblicato nel 1843, esaminava come arriviamo a conclusioni affidabili nella scienza, e diventò un testo universitario di riferimento."
+    },
+    {
+      "en": "Five years later, his Principles of Political Economy became the most widely read economics textbook in the English-speaking world for decades.",
+      "it": "Cinque anni dopo i suoi Principi di economia politica diventarono per decenni il manuale di economia più letto nel mondo di lingua inglese."
+    },
+    {
+      "en": "His most famous work, On Liberty, appeared in 1859, the year after Harriet's death.",
+      "it": "La sua opera più famosa, Sulla libertà, uscì nel 1859, l'anno dopo la morte di Harriet.",
+      "p": true
+    },
+    {
+      "en": "Mill dedicated it to her memory and said that she was a co-author of all his best ideas.",
+      "it": "Mill la dedicò alla sua memoria e disse che lei era coautrice di tutte le sue idee migliori."
+    },
+    {
+      "en": "The book is short and clear, and its arguments in favour of free speech are still quoted today in debates about censorship and social media.",
+      "it": "Il libro è breve e chiaro, e i suoi argomenti a favore della libertà di parola sono citati ancora oggi nei dibattiti sulla censura e sui social media."
+    },
+    {
+      "en": "In Utilitarianism, a series of essays collected as a book in 1863, he explained and defended the theory he had inherited from Bentham and his father.",
+      "it": "Nell'Utilitarismo, una serie di saggi raccolti in volume nel 1863, spiegò e difese la teoria che aveva ereditato da Bentham e dal padre."
+    },
+    {
+      "en": "In 1869, he published The Subjection of Women, which compares the position of married women to a form of slavery.",
+      "it": "Nel 1869 pubblicò La servitù delle donne, che paragona la condizione delle donne sposate a una forma di schiavitù.",
+      "p": true
+    },
+    {
+      "en": "At the time, a married woman in England could not own property, and everything she earned belonged to her husband.",
+      "it": "A quell'epoca in Inghilterra una donna sposata non poteva possedere beni, e tutto ciò che guadagnava apparteneva al marito."
+    },
+    {
+      "en": "Mill argued that the inferiority of women was not natural but created by law and education, and that society was wasting the talents of half the population.",
+      "it": "Mill sosteneva che l'inferiorità delle donne non era naturale, ma creata dalle leggi e dall'educazione, e che la società sprecava i talenti di metà della popolazione."
+    },
+    {
+      "en": "His Autobiography, published after his death, describes his extraordinary childhood and his mental crisis with remarkable honesty.",
+      "it": "La sua Autobiografia, pubblicata dopo la morte, descrive con notevole sincerità la sua infanzia straordinaria e la sua crisi interiore."
+    },
+    {
+      "en": "Curiously, Mill was also the godfather of the philosopher Bertrand Russell, who was born a year before Mill died.",
+      "it": "Curiosamente Mill fu anche il padrino del filosofo Bertrand Russell, nato un anno prima della sua morte."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Mill's first major book",
+      "it": "il primo grande libro di Mill"
+    },
+    {
+      "en": "A System of Logic",
+      "it": "Sistema di logica"
+    },
+    {
+      "en": "published in 1843",
+      "it": "pubblicato nel 1843"
+    },
+    {
+      "en": "how we reach reliable conclusions",
+      "it": "come arriviamo a conclusioni affidabili"
+    },
+    {
+      "en": "in science",
+      "it": "nella scienza"
+    },
+    {
+      "en": "a standard university text",
+      "it": "un testo universitario di riferimento"
+    },
+    {
+      "en": "five years later",
+      "it": "cinque anni dopo"
+    },
+    {
+      "en": "Principles of Political Economy",
+      "it": "Principi di economia politica"
+    },
+    {
+      "en": "the most widely read economics textbook",
+      "it": "il manuale di economia più letto"
+    },
+    {
+      "en": "the English-speaking world",
+      "it": "il mondo di lingua inglese"
+    },
+    {
+      "en": "for decades",
+      "it": "per decenni"
+    },
+    {
+      "en": "his most famous work",
+      "it": "la sua opera più famosa"
+    },
+    {
+      "en": "On Liberty",
+      "it": "Sulla libertà"
+    },
+    {
+      "en": "appeared in 1859",
+      "it": "uscì nel 1859"
+    },
+    {
+      "en": "the year after Harriet's death",
+      "it": "l'anno dopo la morte di Harriet"
+    },
+    {
+      "en": "dedicated it to her memory",
+      "it": "la dedicò alla sua memoria"
+    },
+    {
+      "en": "a co-author of all his best ideas",
+      "it": "coautrice di tutte le sue idee migliori"
+    },
+    {
+      "en": "short and clear",
+      "it": "breve e chiaro"
+    },
+    {
+      "en": "its arguments in favour of free speech",
+      "it": "i suoi argomenti a favore della libertà di parola"
+    },
+    {
+      "en": "are still quoted today",
+      "it": "sono citati ancora oggi"
+    },
+    {
+      "en": "debates about censorship and social media",
+      "it": "i dibattiti sulla censura e sui social media"
+    },
+    {
+      "en": "a series of essays",
+      "it": "una serie di saggi"
+    },
+    {
+      "en": "collected as a book in 1863",
+      "it": "raccolti in volume nel 1863"
+    },
+    {
+      "en": "explained and defended the theory",
+      "it": "spiegò e difese la teoria"
+    },
+    {
+      "en": "he had inherited from Bentham and his father",
+      "it": "che aveva ereditato da Bentham e dal padre"
+    },
+    {
+      "en": "in 1869",
+      "it": "nel 1869"
+    },
+    {
+      "en": "The Subjection of Women",
+      "it": "La servitù delle donne"
+    },
+    {
+      "en": "compares the position of married women to",
+      "it": "paragona la condizione delle donne sposate a"
+    },
+    {
+      "en": "a form of slavery",
+      "it": "una forma di schiavitù"
+    },
+    {
+      "en": "at the time",
+      "it": "a quell'epoca"
+    },
+    {
+      "en": "a married woman",
+      "it": "una donna sposata"
+    },
+    {
+      "en": "could not own property",
+      "it": "non poteva possedere beni"
+    },
+    {
+      "en": "everything she earned",
+      "it": "tutto ciò che guadagnava"
+    },
+    {
+      "en": "belonged to her husband",
+      "it": "apparteneva al marito"
+    },
+    {
+      "en": "the inferiority of women",
+      "it": "l'inferiorità delle donne"
+    },
+    {
+      "en": "not natural but created by law and education",
+      "it": "non naturale, ma creata dalle leggi e dall'educazione"
+    },
+    {
+      "en": "was wasting the talents",
+      "it": "sprecava i talenti"
+    },
+    {
+      "en": "half the population",
+      "it": "metà della popolazione"
+    },
+    {
+      "en": "published after his death",
+      "it": "pubblicata dopo la morte"
+    },
+    {
+      "en": "his extraordinary childhood",
+      "it": "la sua infanzia straordinaria"
+    },
+    {
+      "en": "his mental crisis",
+      "it": "la sua crisi interiore"
+    },
+    {
+      "en": "with remarkable honesty",
+      "it": "con notevole sincerità"
+    },
+    {
+      "en": "the godfather of",
+      "it": "il padrino di"
+    },
+    {
+      "en": "the philosopher Bertrand Russell",
+      "it": "il filosofo Bertrand Russell"
+    },
+    {
+      "en": "a year before Mill died",
+      "it": "un anno prima che Mill morisse"
+    },
+    {
+      "en": "logic",
+      "it": "logica"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "Mill's",
+      "it": "di Mill"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "major",
+      "it": "grande, importante"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "System",
+      "it": "sistema"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "1843",
+      "it": "1843"
+    },
+    {
+      "en": "examined",
+      "it": "esaminava"
+    },
+    {
+      "en": "reach",
+      "it": "arriviamo a"
+    },
+    {
+      "en": "reliable",
+      "it": "affidabile"
+    },
+    {
+      "en": "conclusions",
+      "it": "conclusioni"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "standard",
+      "it": "di riferimento"
+    },
+    {
+      "en": "university",
+      "it": "universitario"
+    },
+    {
+      "en": "text",
+      "it": "testo"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "Principles",
+      "it": "principi"
+    },
+    {
+      "en": "Political",
+      "it": "politico"
+    },
+    {
+      "en": "Economy",
+      "it": "economia"
+    },
+    {
+      "en": "widely",
+      "it": "ampiamente"
+    },
+    {
+      "en": "read",
+      "it": "letto"
+    },
+    {
+      "en": "economics",
+      "it": "economia"
+    },
+    {
+      "en": "textbook",
+      "it": "manuale"
+    },
+    {
+      "en": "English-speaking",
+      "it": "di lingua inglese"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "work",
+      "it": "opera"
+    },
+    {
+      "en": "Liberty",
+      "it": "libertà"
+    },
+    {
+      "en": "appeared",
+      "it": "uscì"
+    },
+    {
+      "en": "1859",
+      "it": "1859"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "Harriet's",
+      "it": "di Harriet"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "Mill",
+      "it": "Mill (cognome)"
+    },
+    {
+      "en": "dedicated",
+      "it": "dedicò"
+    },
+    {
+      "en": "memory",
+      "it": "memoria"
+    },
+    {
+      "en": "said",
+      "it": "disse"
+    },
+    {
+      "en": "co-author",
+      "it": "coautrice, coautore"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro"
+    },
+    {
+      "en": "arguments",
+      "it": "argomenti"
+    },
+    {
+      "en": "favour",
+      "it": "favore (grafia britannica di favor)"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "speech",
+      "it": "parola"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "quoted",
+      "it": "citato"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "debates",
+      "it": "dibattiti"
+    },
+    {
+      "en": "censorship",
+      "it": "censura"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "media",
+      "it": "media (social media: i social)"
+    },
+    {
+      "en": "Utilitarianism",
+      "it": "utilitarismo"
+    },
+    {
+      "en": "series",
+      "it": "serie"
+    },
+    {
+      "en": "essays",
+      "it": "saggi"
+    },
+    {
+      "en": "collected",
+      "it": "raccolto"
+    },
+    {
+      "en": "1863",
+      "it": "1863"
+    },
+    {
+      "en": "explained",
+      "it": "spiegò"
+    },
+    {
+      "en": "defended",
+      "it": "difese"
+    },
+    {
+      "en": "theory",
+      "it": "teoria"
+    },
+    {
+      "en": "inherited",
+      "it": "ereditato"
+    },
+    {
+      "en": "Bentham",
+      "it": "Bentham (cognome)"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "1869",
+      "it": "1869"
+    },
+    {
+      "en": "Subjection",
+      "it": "servitù, sottomissione"
+    },
+    {
+      "en": "compares",
+      "it": "paragona"
+    },
+    {
+      "en": "position",
+      "it": "condizione, posizione"
+    },
+    {
+      "en": "married",
+      "it": "sposato"
+    },
+    {
+      "en": "form",
+      "it": "forma"
+    },
+    {
+      "en": "slavery",
+      "it": "schiavitù"
+    },
+    {
+      "en": "time",
+      "it": "epoca"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "own",
+      "it": "possedere"
+    },
+    {
+      "en": "property",
+      "it": "beni, proprietà"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "earned",
+      "it": "guadagnava"
+    },
+    {
+      "en": "belonged",
+      "it": "apparteneva"
+    },
+    {
+      "en": "husband",
+      "it": "marito"
+    },
+    {
+      "en": "argued",
+      "it": "sosteneva"
+    },
+    {
+      "en": "inferiority",
+      "it": "inferiorità"
+    },
+    {
+      "en": "natural",
+      "it": "naturale"
+    },
+    {
+      "en": "created",
+      "it": "creato"
+    },
+    {
+      "en": "law",
+      "it": "legge"
+    },
+    {
+      "en": "education",
+      "it": "educazione"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "wasting",
+      "it": "sprecando"
+    },
+    {
+      "en": "talents",
+      "it": "talenti"
+    },
+    {
+      "en": "half",
+      "it": "metà"
+    },
+    {
+      "en": "population",
+      "it": "popolazione"
+    },
+    {
+      "en": "Autobiography",
+      "it": "autobiografia"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "extraordinary",
+      "it": "straordinario"
+    },
+    {
+      "en": "childhood",
+      "it": "infanzia"
+    },
+    {
+      "en": "mental",
+      "it": "interiore, mentale"
+    },
+    {
+      "en": "crisis",
+      "it": "crisi"
+    },
+    {
+      "en": "remarkable",
+      "it": "notevole"
+    },
+    {
+      "en": "honesty",
+      "it": "sincerità"
+    },
+    {
+      "en": "curiously",
+      "it": "curiosamente"
+    },
+    {
+      "en": "godfather",
+      "it": "padrino"
+    },
+    {
+      "en": "philosopher",
+      "it": "filosofo"
+    },
+    {
+      "en": "Bertrand",
+      "it": "Bertrand (nome)"
+    },
+    {
+      "en": "Russell",
+      "it": "Russell (cognome)"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    }
+  ]
+}

@@ -4,8 +4,8 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, sep } from 'node:path';
 import { allClips } from '../src/engine/audio.ts';
 import { findGloss, normalize, wordsOf } from '../src/engine/reader.ts';
-import type { ListeningFile, Reading } from '../src/schema/content.ts';
-import { courseSchema, lessonSchema, levels, listeningFileSchema, placementSchema, readingSchema, vocabFileSchema } from '../src/schema/content.ts';
+import type { Author, ListeningFile, Reading } from '../src/schema/content.ts';
+import { AUTHORS_TOPIC, authorsSchema, courseSchema, lessonSchema, levels, listeningFileSchema, placementSchema, readingSchema, vocabFileSchema } from '../src/schema/content.ts';
 
 const errors: string[] = [];
 const ids = new Set<string>();
@@ -21,6 +21,7 @@ files.sort((a, b) => Number(b.endsWith('course.json')) - Number(a.endsWith('cour
 const courses = new Map<string, { topics: Set<string>; grammar: string[]; tts: { voice: string; altVoice: string } }>();
 const allListening = new Map<string, ListeningFile[]>();
 const allReading = new Map<string, Reading[]>();
+const allAuthors = new Map<string, Author[]>();
 const allLessons = new Map<string, { examples: { en: string }[] }[]>();
 const allWords = new Map<string, { en: string; examples: { en: string }[] }[]>();
 const push = <T>(map: Map<string, T[]>, lang: string, items: T[]) => map.set(lang, [...(map.get(lang) ?? []), ...items]);
@@ -112,7 +113,8 @@ for (const relative of files) {
       const reading = readingSchema.parse(data);
       addId(reading.id, file);
       push(allReading, lang, [reading]);
-      if (!courses.get(lang)?.topics.has(reading.topic)) fail(`argomento sconosciuto ${reading.topic}`);
+      if (reading.topic !== AUTHORS_TOPIC && !courses.get(lang)?.topics.has(reading.topic)) fail(`argomento sconosciuto ${reading.topic}`);
+      if (reading.topic === AUTHORS_TOPIC && !reading.voice) fail('i testi degli Autori hanno la voce dell\'autore (voice)');
       if (reading.speakers ? !reading.male || reading.sentences.some((s) => !s.speaker) : reading.sentences.some((s) => s.speaker)) {
         fail('nei dialoghi servono speakers, male e chi parla in ogni frase; negli altri testi nessuno dei tre');
       }
@@ -127,12 +129,36 @@ for (const relative of files) {
       }
       const uncovered = [...new Set(reading.sentences.flatMap((s) => wordsOf(s.en)).map(normalize))].filter((w) => !findGloss(reading.glossary, w));
       if (uncovered.length) console.log(`${file}: parole senza traduzione preparata: ${uncovered.join(', ')}`);
+    } else if (kind === 'authors') {
+      const { authors } = authorsSchema.parse(data);
+      for (const a of authors) {
+        addId(a.id, file);
+        if (a.born >= a.died) fail(`${a.id}: date di nascita e morte`);
+        if (a.portrait && !existsSync(join('public', 'authors', a.portrait.file))) fail(`${a.id}: manca il ritratto public/authors/${a.portrait.file}`);
+      }
+      push(allAuthors, lang, authors);
     } else {
       fail('tipo di file non riconosciuto');
     }
   } catch (error) {
     fail(error instanceof Error ? error.message : String(error));
   }
+}
+
+// Autori: ogni autore elenca testi esistenti con la sua voce; ogni testo della sezione ha un autore.
+for (const [lang, authors] of allAuthors) {
+  const texts = new Map((allReading.get(lang) ?? []).map((r) => [r.id, r]));
+  const owned = new Set<string>();
+  for (const a of authors) {
+    for (const id of a.texts) {
+      const t = texts.get(id);
+      if (!t) errors.push(`${a.id}: il testo ${id} non esiste`);
+      else if (t.topic !== AUTHORS_TOPIC || t.voice !== a.voice) errors.push(`${a.id}: il testo ${id} deve avere topic ${AUTHORS_TOPIC} e la voce ${a.voice}`);
+      if (owned.has(id)) errors.push(`${a.id}: il testo ${id} è già di un altro autore`);
+      owned.add(id);
+    }
+  }
+  for (const t of texts.values()) if (t.topic === AUTHORS_TOPIC && !owned.has(t.id)) errors.push(`${t.id}: testo della sezione Autori senza autore`);
 }
 
 for (const [lang, course] of courses) {

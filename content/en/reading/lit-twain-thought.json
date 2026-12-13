@@ -1,0 +1,862 @@
+{
+  "id": "en.reading.lit-twain-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Laughing at Hypocrisy",
+  "titleIt": "Ridere dell'ipocrisia",
+  "voice": "en-US-Neural2-J",
+  "sentences": [
+    {
+      "en": "Mark Twain is remembered above all as a humorist, but his jokes were rarely innocent.",
+      "it": "Mark Twain è ricordato soprattutto come umorista, ma le sue battute raramente erano innocenti."
+    },
+    {
+      "en": "He used laughter as a weapon against pride, greed, and, above all, hypocrisy: the habit of saying one thing and doing another.",
+      "it": "Usava la risata come un'arma contro l'orgoglio, l'avidità e soprattutto l'ipocrisia, l'abitudine di dire una cosa e farne un'altra."
+    },
+    {
+      "en": "He was especially suspicious of people who claimed to be morally superior to others.",
+      "it": "Diffidava in particolare di chi pretendeva di essere moralmente superiore agli altri."
+    },
+    {
+      "en": "The most serious target of his satire was slavery and the racism that survived it.",
+      "it": "Il bersaglio più serio della sua satira fu la schiavitù e il razzismo che le sopravvisse.",
+      "p": true
+    },
+    {
+      "en": "Twain had grown up in a slave state, and as a child he had accepted slavery as normal; as an adult, he came to see it as a terrible crime.",
+      "it": "Twain era cresciuto in uno stato schiavista e da bambino aveva accettato la schiavitù come una cosa normale; da adulto arrivò a considerarla un crimine terribile."
+    },
+    {
+      "en": "In Adventures of Huckleberry Finn, a poor white boy runs away with Jim, an enslaved man who is trying to escape to freedom.",
+      "it": "In Le avventure di Huckleberry Finn un ragazzo bianco e povero fugge insieme a Jim, un uomo ridotto in schiavitù che cerca di conquistare la libertà."
+    },
+    {
+      "en": "Huck has been taught that helping Jim is a sin, but in the end he decides to follow his heart, saying, \"All right, then, I'll go to hell.\"",
+      "it": "A Huck hanno insegnato che aiutare Jim è un peccato, ma alla fine decide di seguire il cuore e dice: «E va bene, allora andrò all'inferno»."
+    },
+    {
+      "en": "The novel contains racist language that was common at the time, and for this reason it is still debated in American schools.",
+      "it": "Il romanzo contiene un linguaggio razzista allora comune, e per questo è ancora oggetto di discussione nelle scuole americane."
+    },
+    {
+      "en": "Most critics, however, read it as a powerful attack on the society that used that language.",
+      "it": "Gran parte dei critici, però, lo legge come un potente attacco alla società che usava quel linguaggio."
+    },
+    {
+      "en": "Twain was also one of the first writers to put the real voices of ordinary Americans on the page.",
+      "it": "Twain fu anche tra i primi scrittori a portare sulla pagina le vere voci degli americani comuni.",
+      "p": true
+    },
+    {
+      "en": "Before him, serious literature was usually written in formal, educated English.",
+      "it": "Prima di lui la letteratura seria era scritta di solito in un inglese formale e colto."
+    },
+    {
+      "en": "Huck tells his own story in the grammar and slang of a boy from Missouri, with all his mistakes.",
+      "it": "Huck racconta la propria storia con la grammatica e il gergo di un ragazzo del Missouri, errori compresi."
+    },
+    {
+      "en": "Decades later, Ernest Hemingway wrote that \"all modern American literature comes from one book by Mark Twain called Huckleberry Finn.\"",
+      "it": "Decenni più tardi Ernest Hemingway scrisse che «tutta la letteratura americana moderna viene da un libro di Mark Twain intitolato Huckleberry Finn»."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "is remembered above all as a humorist",
+      "it": "è ricordato soprattutto come umorista"
+    },
+    {
+      "en": "above all",
+      "it": "soprattutto"
+    },
+    {
+      "en": "his jokes were rarely innocent",
+      "it": "le sue battute raramente erano innocenti"
+    },
+    {
+      "en": "used laughter as a weapon",
+      "it": "usava la risata come un'arma"
+    },
+    {
+      "en": "pride, greed",
+      "it": "l'orgoglio, l'avidità"
+    },
+    {
+      "en": "the habit of saying one thing and doing another",
+      "it": "l'abitudine di dire una cosa e farne un'altra"
+    },
+    {
+      "en": "especially suspicious of",
+      "it": "diffidava in particolare di"
+    },
+    {
+      "en": "claimed to be morally superior",
+      "it": "pretendeva di essere moralmente superiore"
+    },
+    {
+      "en": "the most serious target of his satire",
+      "it": "il bersaglio più serio della sua satira"
+    },
+    {
+      "en": "slavery and the racism that survived it",
+      "it": "la schiavitù e il razzismo che le sopravvisse"
+    },
+    {
+      "en": "had grown up in a slave state",
+      "it": "era cresciuto in uno stato schiavista"
+    },
+    {
+      "en": "as a child",
+      "it": "da bambino"
+    },
+    {
+      "en": "had accepted slavery as normal",
+      "it": "aveva accettato la schiavitù come una cosa normale"
+    },
+    {
+      "en": "as an adult",
+      "it": "da adulto"
+    },
+    {
+      "en": "came to see it as a terrible crime",
+      "it": "arrivò a considerarla un crimine terribile"
+    },
+    {
+      "en": "Adventures of Huckleberry Finn",
+      "it": "Le avventure di Huckleberry Finn"
+    },
+    {
+      "en": "a poor white boy",
+      "it": "un ragazzo bianco e povero"
+    },
+    {
+      "en": "runs away with",
+      "it": "fugge insieme a"
+    },
+    {
+      "en": "an enslaved man",
+      "it": "un uomo ridotto in schiavitù"
+    },
+    {
+      "en": "is trying to escape to freedom",
+      "it": "cerca di fuggire verso la libertà"
+    },
+    {
+      "en": "has been taught that",
+      "it": "gli hanno insegnato che"
+    },
+    {
+      "en": "helping Jim is a sin",
+      "it": "aiutare Jim è un peccato"
+    },
+    {
+      "en": "in the end",
+      "it": "alla fine"
+    },
+    {
+      "en": "follow his heart",
+      "it": "seguire il cuore"
+    },
+    {
+      "en": "all right, then",
+      "it": "e va bene, allora"
+    },
+    {
+      "en": "I'll go to hell",
+      "it": "andrò all'inferno"
+    },
+    {
+      "en": "racist language",
+      "it": "linguaggio razzista"
+    },
+    {
+      "en": "common at the time",
+      "it": "allora comune"
+    },
+    {
+      "en": "for this reason",
+      "it": "per questo"
+    },
+    {
+      "en": "is still debated",
+      "it": "è ancora oggetto di discussione"
+    },
+    {
+      "en": "American schools",
+      "it": "le scuole americane"
+    },
+    {
+      "en": "most critics",
+      "it": "gran parte dei critici"
+    },
+    {
+      "en": "a powerful attack on",
+      "it": "un potente attacco a"
+    },
+    {
+      "en": "one of the first writers",
+      "it": "tra i primi scrittori"
+    },
+    {
+      "en": "put the real voices of ordinary Americans on the page",
+      "it": "portare sulla pagina le vere voci degli americani comuni"
+    },
+    {
+      "en": "serious literature",
+      "it": "la letteratura seria"
+    },
+    {
+      "en": "formal, educated English",
+      "it": "un inglese formale e colto"
+    },
+    {
+      "en": "tells his own story",
+      "it": "racconta la propria storia"
+    },
+    {
+      "en": "the grammar and slang",
+      "it": "la grammatica e il gergo"
+    },
+    {
+      "en": "a boy from Missouri",
+      "it": "un ragazzo del Missouri"
+    },
+    {
+      "en": "with all his mistakes",
+      "it": "errori compresi"
+    },
+    {
+      "en": "decades later",
+      "it": "decenni più tardi"
+    },
+    {
+      "en": "Ernest Hemingway",
+      "it": "Ernest Hemingway (scrittore americano)"
+    },
+    {
+      "en": "all modern American literature",
+      "it": "tutta la letteratura americana moderna"
+    },
+    {
+      "en": "comes from one book",
+      "it": "viene da un libro"
+    },
+    {
+      "en": "called Huckleberry Finn",
+      "it": "intitolato Huckleberry Finn"
+    },
+    {
+      "en": "Mark",
+      "it": "Mark (nome)"
+    },
+    {
+      "en": "Twain",
+      "it": "Twain (cognome)"
+    },
+    {
+      "en": "remembered",
+      "it": "ricordato"
+    },
+    {
+      "en": "humorist",
+      "it": "umorista"
+    },
+    {
+      "en": "jokes",
+      "it": "battute"
+    },
+    {
+      "en": "rarely",
+      "it": "raramente"
+    },
+    {
+      "en": "innocent",
+      "it": "innocente"
+    },
+    {
+      "en": "used",
+      "it": "usava"
+    },
+    {
+      "en": "laughter",
+      "it": "risata"
+    },
+    {
+      "en": "weapon",
+      "it": "arma"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "pride",
+      "it": "orgoglio"
+    },
+    {
+      "en": "greed",
+      "it": "avidità"
+    },
+    {
+      "en": "hypocrisy",
+      "it": "ipocrisia"
+    },
+    {
+      "en": "habit",
+      "it": "abitudine"
+    },
+    {
+      "en": "saying",
+      "it": "dire"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "doing",
+      "it": "fare"
+    },
+    {
+      "en": "especially",
+      "it": "in particolare"
+    },
+    {
+      "en": "suspicious",
+      "it": "diffidente, sospettoso"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "claimed",
+      "it": "pretendevano, affermavano"
+    },
+    {
+      "en": "morally",
+      "it": "moralmente"
+    },
+    {
+      "en": "superior",
+      "it": "superiore"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "target",
+      "it": "bersaglio"
+    },
+    {
+      "en": "satire",
+      "it": "satira"
+    },
+    {
+      "en": "slavery",
+      "it": "schiavitù"
+    },
+    {
+      "en": "racism",
+      "it": "razzismo"
+    },
+    {
+      "en": "survived",
+      "it": "sopravvisse"
+    },
+    {
+      "en": "grown",
+      "it": "cresciuto"
+    },
+    {
+      "en": "slave",
+      "it": "schiavista, schiavo"
+    },
+    {
+      "en": "state",
+      "it": "stato"
+    },
+    {
+      "en": "child",
+      "it": "bambino"
+    },
+    {
+      "en": "accepted",
+      "it": "accettato"
+    },
+    {
+      "en": "normal",
+      "it": "normale"
+    },
+    {
+      "en": "adult",
+      "it": "adulto"
+    },
+    {
+      "en": "came",
+      "it": "arrivò"
+    },
+    {
+      "en": "see",
+      "it": "vedere, considerare"
+    },
+    {
+      "en": "terrible",
+      "it": "terribile"
+    },
+    {
+      "en": "crime",
+      "it": "crimine"
+    },
+    {
+      "en": "Adventures",
+      "it": "avventure"
+    },
+    {
+      "en": "Huckleberry",
+      "it": "Huckleberry (nome)"
+    },
+    {
+      "en": "Finn",
+      "it": "Finn (cognome)"
+    },
+    {
+      "en": "poor",
+      "it": "povero"
+    },
+    {
+      "en": "white",
+      "it": "bianco"
+    },
+    {
+      "en": "boy",
+      "it": "ragazzo"
+    },
+    {
+      "en": "runs",
+      "it": "corre (runs away: fugge)"
+    },
+    {
+      "en": "Jim",
+      "it": "Jim (nome)"
+    },
+    {
+      "en": "enslaved",
+      "it": "ridotto in schiavitù"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "trying",
+      "it": "cercando"
+    },
+    {
+      "en": "escape",
+      "it": "fuggire"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "Huck",
+      "it": "Huck (soprannome di Huckleberry)"
+    },
+    {
+      "en": "taught",
+      "it": "insegnato"
+    },
+    {
+      "en": "helping",
+      "it": "aiutare"
+    },
+    {
+      "en": "sin",
+      "it": "peccato"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "decides",
+      "it": "decide"
+    },
+    {
+      "en": "follow",
+      "it": "seguire"
+    },
+    {
+      "en": "heart",
+      "it": "cuore"
+    },
+    {
+      "en": "right",
+      "it": "giusto (all right: va bene)"
+    },
+    {
+      "en": "hell",
+      "it": "inferno"
+    },
+    {
+      "en": "novel",
+      "it": "romanzo"
+    },
+    {
+      "en": "contains",
+      "it": "contiene"
+    },
+    {
+      "en": "racist",
+      "it": "razzista"
+    },
+    {
+      "en": "language",
+      "it": "linguaggio"
+    },
+    {
+      "en": "common",
+      "it": "comune"
+    },
+    {
+      "en": "time",
+      "it": "epoca"
+    },
+    {
+      "en": "reason",
+      "it": "ragione, motivo"
+    },
+    {
+      "en": "debated",
+      "it": "discusso"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "schools",
+      "it": "scuole"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "however",
+      "it": "però"
+    },
+    {
+      "en": "read",
+      "it": "leggono"
+    },
+    {
+      "en": "powerful",
+      "it": "potente"
+    },
+    {
+      "en": "attack",
+      "it": "attacco"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "writers",
+      "it": "scrittori"
+    },
+    {
+      "en": "put",
+      "it": "mettere"
+    },
+    {
+      "en": "real",
+      "it": "vero"
+    },
+    {
+      "en": "voices",
+      "it": "voci"
+    },
+    {
+      "en": "ordinary",
+      "it": "comune"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    },
+    {
+      "en": "page",
+      "it": "pagina"
+    },
+    {
+      "en": "literature",
+      "it": "letteratura"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "formal",
+      "it": "formale"
+    },
+    {
+      "en": "educated",
+      "it": "colto, istruito"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "tells",
+      "it": "racconta"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "grammar",
+      "it": "grammatica"
+    },
+    {
+      "en": "slang",
+      "it": "gergo"
+    },
+    {
+      "en": "Missouri",
+      "it": "Missouri (stato americano)"
+    },
+    {
+      "en": "mistakes",
+      "it": "errori"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "later",
+      "it": "più tardi"
+    },
+    {
+      "en": "Ernest",
+      "it": "Ernest (nome)"
+    },
+    {
+      "en": "Hemingway",
+      "it": "Hemingway (cognome)"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "called",
+      "it": "intitolato"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "I'll",
+      "it": "io + futuro"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    }
+  ]
+}

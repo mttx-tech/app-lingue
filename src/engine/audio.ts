@@ -51,9 +51,10 @@ export function listeningClips(files: ListeningFile[], voice: string, altVoice: 
   });
 }
 
-/** Voce di una frase del lettore: nei dialoghi il personaggio maschile usa la seconda voce. */
-export const readingVoice = (text: Pick<Reading, 'male'>, speaker: string | undefined, voice: string, altVoice: string): string =>
-  speaker !== undefined && speaker === text.male ? altVoice : voice;
+/** Voce di una frase del lettore: nei dialoghi il personaggio maschile usa la seconda voce;
+ *  un testo con una voce propria (es. un autore della sezione Autori) usa quella. */
+export const readingVoice = (text: Pick<Reading, 'male' | 'voice'>, speaker: string | undefined, voice: string, altVoice: string): string =>
+  speaker !== undefined && speaker === text.male ? altVoice : (text.voice ?? voice);
 
 /** Le frasi dei testi del lettore, una clip ciascuna. */
 export const readingClips = (texts: Reading[], voice: string, altVoice: string): Clip[] =>

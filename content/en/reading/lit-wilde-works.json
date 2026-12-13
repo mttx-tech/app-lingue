@@ -1,0 +1,886 @@
+{
+  "id": "en.reading.lit-wilde-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Fairy Tales, a Novel, and Four Comedies",
+  "titleIt": "Fiabe, un romanzo e quattro commedie",
+  "voice": "en-GB-Wavenet-B",
+  "sentences": [
+    {
+      "en": "Wilde's first great success came from an unexpected direction: fairy tales.",
+      "it": "Il primo grande successo di Wilde arrivò da una direzione inattesa: le fiabe."
+    },
+    {
+      "en": "The Happy Prince and Other Tales, published in 1888, tells stories that seem written for children but are often sad and deeply moving.",
+      "it": "Il principe felice e altri racconti, pubblicato nel 1888, contiene storie che sembrano scritte per bambini ma sono spesso tristi e molto commoventi."
+    },
+    {
+      "en": "In \"The Selfish Giant,\" for example, a giant who keeps children out of his garden discovers that spring will not come without them.",
+      "it": "In «Il gigante egoista», per esempio, un gigante che tiene i bambini fuori dal suo giardino scopre che la primavera non arriverà senza di loro."
+    },
+    {
+      "en": "His only novel, The Picture of Dorian Gray, appeared in 1890 and caused a scandal.",
+      "it": "Il suo unico romanzo, Il ritratto di Dorian Gray, uscì nel 1890 e fece scandalo.",
+      "p": true
+    },
+    {
+      "en": "Dorian, an extraordinarily handsome young man, wishes that his portrait would grow old instead of him.",
+      "it": "Dorian, un giovane di straordinaria bellezza, desidera che sia il suo ritratto a invecchiare al posto suo."
+    },
+    {
+      "en": "His wish comes true: while he stays young and beautiful for years, the painting, hidden in a locked room, shows every sign of age and every cruel act he commits.",
+      "it": "Il desiderio si avvera: mentre lui resta giovane e bello per anni, il quadro, nascosto in una stanza chiusa a chiave, mostra ogni segno dell'età e ogni crudeltà che commette."
+    },
+    {
+      "en": "Many critics called the book immoral, and the text was later used against Wilde at his trial.",
+      "it": "Molti critici giudicarono il libro immorale, e il testo fu poi usato contro Wilde al processo."
+    },
+    {
+      "en": "In the following years, Wilde wrote four comedies about the upper classes, full of witty dialogue.",
+      "it": "Negli anni seguenti Wilde scrisse quattro commedie sull'alta società, piene di dialoghi spiritosi.",
+      "p": true
+    },
+    {
+      "en": "The last and most famous, The Importance of Being Earnest, opened in February 1895 and was a triumph.",
+      "it": "L'ultima e la più famosa, L'importanza di chiamarsi Ernesto, debuttò nel febbraio 1895 e fu un trionfo."
+    },
+    {
+      "en": "Its title is a pun: \"earnest\" means serious and sincere, while \"Ernest\" is a man's name, and two of the characters pretend to be called Ernest.",
+      "it": "Il titolo è un gioco di parole: earnest significa serio e sincero, mentre Ernest è un nome maschile, e due personaggi fingono di chiamarsi così."
+    },
+    {
+      "en": "Only a few months later, Wilde was in prison, and his name was removed from the posters of his own plays.",
+      "it": "Pochi mesi dopo Wilde era in prigione e il suo nome fu tolto dai manifesti delle sue stesse commedie."
+    },
+    {
+      "en": "His last works were written from that painful experience: a long letter from prison, later published as De Profundis, and The Ballad of Reading Gaol, a poem about a prisoner condemned to death.",
+      "it": "Le sue ultime opere nacquero da quell'esperienza dolorosa: una lunga lettera dal carcere, pubblicata poi come De profundis, e La ballata del carcere di Reading, una poesia su un detenuto condannato a morte."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "fairy tales",
+      "it": "fiabe"
+    },
+    {
+      "en": "Wilde's first great success",
+      "it": "il primo grande successo di Wilde"
+    },
+    {
+      "en": "came from an unexpected direction",
+      "it": "arrivò da una direzione inattesa"
+    },
+    {
+      "en": "The Happy Prince and Other Tales",
+      "it": "Il principe felice e altri racconti"
+    },
+    {
+      "en": "published in 1888",
+      "it": "pubblicato nel 1888"
+    },
+    {
+      "en": "seem written for children",
+      "it": "sembrano scritte per bambini"
+    },
+    {
+      "en": "sad and deeply moving",
+      "it": "tristi e molto commoventi"
+    },
+    {
+      "en": "The Selfish Giant",
+      "it": "Il gigante egoista"
+    },
+    {
+      "en": "for example",
+      "it": "per esempio"
+    },
+    {
+      "en": "keeps children out of his garden",
+      "it": "tiene i bambini fuori dal suo giardino"
+    },
+    {
+      "en": "spring will not come without them",
+      "it": "la primavera non arriverà senza di loro"
+    },
+    {
+      "en": "his only novel",
+      "it": "il suo unico romanzo"
+    },
+    {
+      "en": "The Picture of Dorian Gray",
+      "it": "Il ritratto di Dorian Gray"
+    },
+    {
+      "en": "appeared in 1890",
+      "it": "uscì nel 1890"
+    },
+    {
+      "en": "caused a scandal",
+      "it": "fece scandalo"
+    },
+    {
+      "en": "an extraordinarily handsome young man",
+      "it": "un giovane di straordinaria bellezza"
+    },
+    {
+      "en": "wishes that his portrait would grow old",
+      "it": "desidera che il suo ritratto invecchi"
+    },
+    {
+      "en": "instead of him",
+      "it": "al posto suo"
+    },
+    {
+      "en": "his wish comes true",
+      "it": "il desiderio si avvera"
+    },
+    {
+      "en": "stays young and beautiful",
+      "it": "resta giovane e bello"
+    },
+    {
+      "en": "for years",
+      "it": "per anni"
+    },
+    {
+      "en": "hidden in a locked room",
+      "it": "nascosto in una stanza chiusa a chiave"
+    },
+    {
+      "en": "every sign of age",
+      "it": "ogni segno dell'età"
+    },
+    {
+      "en": "every cruel act he commits",
+      "it": "ogni crudeltà che commette"
+    },
+    {
+      "en": "called the book immoral",
+      "it": "giudicarono il libro immorale"
+    },
+    {
+      "en": "was later used against Wilde",
+      "it": "fu poi usato contro Wilde"
+    },
+    {
+      "en": "at his trial",
+      "it": "al processo"
+    },
+    {
+      "en": "in the following years",
+      "it": "negli anni seguenti"
+    },
+    {
+      "en": "the upper classes",
+      "it": "l'alta società"
+    },
+    {
+      "en": "witty dialogue",
+      "it": "dialoghi spiritosi"
+    },
+    {
+      "en": "the last and most famous",
+      "it": "l'ultima e la più famosa"
+    },
+    {
+      "en": "The Importance of Being Earnest",
+      "it": "L'importanza di chiamarsi Ernesto"
+    },
+    {
+      "en": "opened in February 1895",
+      "it": "debuttò nel febbraio 1895"
+    },
+    {
+      "en": "was a triumph",
+      "it": "fu un trionfo"
+    },
+    {
+      "en": "its title is a pun",
+      "it": "il titolo è un gioco di parole"
+    },
+    {
+      "en": "serious and sincere",
+      "it": "serio e sincero"
+    },
+    {
+      "en": "a man's name",
+      "it": "un nome maschile"
+    },
+    {
+      "en": "pretend to be called",
+      "it": "fingono di chiamarsi"
+    },
+    {
+      "en": "only a few months later",
+      "it": "pochi mesi dopo"
+    },
+    {
+      "en": "was removed from the posters",
+      "it": "fu tolto dai manifesti"
+    },
+    {
+      "en": "his own plays",
+      "it": "le sue stesse commedie"
+    },
+    {
+      "en": "that painful experience",
+      "it": "quell'esperienza dolorosa"
+    },
+    {
+      "en": "a long letter from prison",
+      "it": "una lunga lettera dal carcere"
+    },
+    {
+      "en": "later published as",
+      "it": "pubblicata poi come"
+    },
+    {
+      "en": "De Profundis",
+      "it": "De profundis (latino: dal profondo)"
+    },
+    {
+      "en": "The Ballad of Reading Gaol",
+      "it": "La ballata del carcere di Reading"
+    },
+    {
+      "en": "a prisoner condemned to death",
+      "it": "un detenuto condannato a morte"
+    },
+    {
+      "en": "fairy",
+      "it": "fata"
+    },
+    {
+      "en": "tales",
+      "it": "racconti"
+    },
+    {
+      "en": "novel",
+      "it": "romanzo"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "comedies",
+      "it": "commedie"
+    },
+    {
+      "en": "Wilde's",
+      "it": "di Wilde"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "great",
+      "it": "grande"
+    },
+    {
+      "en": "success",
+      "it": "successo"
+    },
+    {
+      "en": "came",
+      "it": "arrivò"
+    },
+    {
+      "en": "unexpected",
+      "it": "inatteso"
+    },
+    {
+      "en": "direction",
+      "it": "direzione"
+    },
+    {
+      "en": "Happy",
+      "it": "felice"
+    },
+    {
+      "en": "Prince",
+      "it": "principe"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "1888",
+      "it": "1888"
+    },
+    {
+      "en": "tells",
+      "it": "racconta"
+    },
+    {
+      "en": "stories",
+      "it": "storie"
+    },
+    {
+      "en": "seem",
+      "it": "sembrano"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "children",
+      "it": "bambini"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "sad",
+      "it": "triste"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "moving",
+      "it": "commovente"
+    },
+    {
+      "en": "Selfish",
+      "it": "egoista"
+    },
+    {
+      "en": "Giant",
+      "it": "gigante"
+    },
+    {
+      "en": "example",
+      "it": "esempio"
+    },
+    {
+      "en": "keeps",
+      "it": "tiene"
+    },
+    {
+      "en": "garden",
+      "it": "giardino"
+    },
+    {
+      "en": "discovers",
+      "it": "scopre"
+    },
+    {
+      "en": "spring",
+      "it": "primavera"
+    },
+    {
+      "en": "come",
+      "it": "venire, arrivare"
+    },
+    {
+      "en": "only",
+      "it": "unico, solo"
+    },
+    {
+      "en": "Picture",
+      "it": "ritratto, quadro"
+    },
+    {
+      "en": "Dorian",
+      "it": "Dorian (nome)"
+    },
+    {
+      "en": "Gray",
+      "it": "Gray (cognome)"
+    },
+    {
+      "en": "appeared",
+      "it": "uscì"
+    },
+    {
+      "en": "1890",
+      "it": "1890"
+    },
+    {
+      "en": "caused",
+      "it": "causò"
+    },
+    {
+      "en": "scandal",
+      "it": "scandalo"
+    },
+    {
+      "en": "extraordinarily",
+      "it": "straordinariamente"
+    },
+    {
+      "en": "handsome",
+      "it": "bello"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "wishes",
+      "it": "desidera"
+    },
+    {
+      "en": "portrait",
+      "it": "ritratto"
+    },
+    {
+      "en": "grow",
+      "it": "diventare (grow old: invecchiare)"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "wish",
+      "it": "desiderio"
+    },
+    {
+      "en": "comes",
+      "it": "diventa (comes true: si avvera)"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "stays",
+      "it": "resta"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "painting",
+      "it": "quadro, dipinto"
+    },
+    {
+      "en": "hidden",
+      "it": "nascosto"
+    },
+    {
+      "en": "locked",
+      "it": "chiuso a chiave"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "shows",
+      "it": "mostra"
+    },
+    {
+      "en": "sign",
+      "it": "segno"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "cruel",
+      "it": "crudele"
+    },
+    {
+      "en": "act",
+      "it": "atto"
+    },
+    {
+      "en": "commits",
+      "it": "commette"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "called",
+      "it": "giudicarono, chiamarono"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "immoral",
+      "it": "immorale"
+    },
+    {
+      "en": "text",
+      "it": "testo"
+    },
+    {
+      "en": "later",
+      "it": "poi, più tardi"
+    },
+    {
+      "en": "used",
+      "it": "usato"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "Wilde",
+      "it": "Wilde"
+    },
+    {
+      "en": "trial",
+      "it": "processo"
+    },
+    {
+      "en": "following",
+      "it": "seguente"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "upper",
+      "it": "alto, superiore"
+    },
+    {
+      "en": "classes",
+      "it": "classi"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "witty",
+      "it": "spiritoso, arguto"
+    },
+    {
+      "en": "dialogue",
+      "it": "dialogo"
+    },
+    {
+      "en": "last",
+      "it": "ultimo"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "Importance",
+      "it": "importanza"
+    },
+    {
+      "en": "Being",
+      "it": "essere"
+    },
+    {
+      "en": "Earnest",
+      "it": "serio, sincero"
+    },
+    {
+      "en": "opened",
+      "it": "debuttò"
+    },
+    {
+      "en": "February",
+      "it": "febbraio"
+    },
+    {
+      "en": "1895",
+      "it": "1895"
+    },
+    {
+      "en": "triumph",
+      "it": "trionfo"
+    },
+    {
+      "en": "title",
+      "it": "titolo"
+    },
+    {
+      "en": "pun",
+      "it": "gioco di parole"
+    },
+    {
+      "en": "means",
+      "it": "significa"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "sincere",
+      "it": "sincero"
+    },
+    {
+      "en": "Ernest",
+      "it": "Ernest (nome maschile, in italiano Ernesto)"
+    },
+    {
+      "en": "man's",
+      "it": "di uomo, maschile"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "characters",
+      "it": "personaggi"
+    },
+    {
+      "en": "pretend",
+      "it": "fingono"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "prison",
+      "it": "prigione"
+    },
+    {
+      "en": "removed",
+      "it": "tolto"
+    },
+    {
+      "en": "posters",
+      "it": "manifesti"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "plays",
+      "it": "opere teatrali"
+    },
+    {
+      "en": "works",
+      "it": "opere"
+    },
+    {
+      "en": "painful",
+      "it": "doloroso"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "letter",
+      "it": "lettera"
+    },
+    {
+      "en": "De",
+      "it": "dal (latino)"
+    },
+    {
+      "en": "Profundis",
+      "it": "profondo (latino)"
+    },
+    {
+      "en": "Ballad",
+      "it": "ballata"
+    },
+    {
+      "en": "Reading",
+      "it": "Reading (città inglese)"
+    },
+    {
+      "en": "Gaol",
+      "it": "prigione (grafia antica di jail)"
+    },
+    {
+      "en": "poem",
+      "it": "poesia"
+    },
+    {
+      "en": "prisoner",
+      "it": "detenuto"
+    },
+    {
+      "en": "condemned",
+      "it": "condannato"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    }
+  ]
+}

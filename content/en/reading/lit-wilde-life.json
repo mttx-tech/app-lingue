@@ -1,0 +1,999 @@
+{
+  "id": "en.reading.lit-wilde-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of Oscar Wilde",
+  "titleIt": "La vita di Oscar Wilde",
+  "voice": "en-GB-Wavenet-B",
+  "sentences": [
+    {
+      "en": "Oscar Wilde was born in Dublin on October 16, 1854, into a brilliant and unconventional family.",
+      "it": "Oscar Wilde nacque a Dublino il 16 ottobre 1854, in una famiglia brillante e anticonformista."
+    },
+    {
+      "en": "His father was a famous eye and ear surgeon, and his mother was a poet who wrote patriotic Irish verse under the name \"Speranza,\" the Italian word for hope.",
+      "it": "Il padre era un famoso chirurgo degli occhi e delle orecchie e la madre una poetessa che scriveva versi patriottici irlandesi con lo pseudonimo di «Speranza», in italiano."
+    },
+    {
+      "en": "After studying classics at Trinity College in Dublin, he won a scholarship to Oxford, where he won a prize for a poem called \"Ravenna.\"",
+      "it": "Dopo aver studiato lettere classiche al Trinity College di Dublino, vinse una borsa di studio per Oxford, dove ottenne un premio per una poesia intitolata «Ravenna»."
+    },
+    {
+      "en": "In London, Wilde became famous even before he had written anything important.",
+      "it": "A Londra Wilde diventò famoso ancora prima di aver scritto qualcosa di importante.",
+      "p": true
+    },
+    {
+      "en": "He dressed in velvet jackets, wore flowers in his buttonhole, and was invited everywhere because of his extraordinary conversation.",
+      "it": "Indossava giacche di velluto, portava fiori all'occhiello ed era invitato dappertutto per la sua straordinaria conversazione."
+    },
+    {
+      "en": "In 1882, he spent a whole year in the United States and Canada, giving lectures about art and beauty.",
+      "it": "Nel 1882 trascorse un anno intero negli Stati Uniti e in Canada, tenendo conferenze sull'arte e sulla bellezza."
+    },
+    {
+      "en": "Two years later, he married Constance Lloyd, and they had two sons, for whom he wrote fairy tales.",
+      "it": "Due anni dopo sposò Constance Lloyd ed ebbero due figli, per i quali scrisse delle fiabe."
+    },
+    {
+      "en": "Between 1890 and 1895, he reached the height of his success, with a novel, The Picture of Dorian Gray, and four comedies that filled London's theaters.",
+      "it": "Tra il 1890 e il 1895 raggiunse l'apice del successo, con un romanzo, Il ritratto di Dorian Gray, e quattro commedie che riempivano i teatri di Londra.",
+      "p": true
+    },
+    {
+      "en": "But his life was about to change dramatically.",
+      "it": "Ma la sua vita stava per cambiare in modo drammatico."
+    },
+    {
+      "en": "Wilde had a relationship with a young aristocrat, Lord Alfred Douglas, whose father publicly accused him of being homosexual.",
+      "it": "Wilde aveva una relazione con un giovane aristocratico, Lord Alfred Douglas, il cui padre lo accusò pubblicamente di essere omosessuale."
+    },
+    {
+      "en": "At that time, homosexuality was a crime in Britain.",
+      "it": "A quell'epoca in Gran Bretagna l'omosessualità era un reato."
+    },
+    {
+      "en": "Wilde took the father to court, lost the case, and was then arrested himself.",
+      "it": "Wilde portò il padre in tribunale, perse la causa e fu poi arrestato lui stesso."
+    },
+    {
+      "en": "In 1895, he was sentenced to two years of hard labor, and when he came out of prison, his health and his career were ruined.",
+      "it": "Nel 1895 fu condannato a due anni di lavori forzati e quando uscì di prigione la sua salute e la sua carriera erano distrutte."
+    },
+    {
+      "en": "He spent his last years in poverty in France and Italy, under a false name.",
+      "it": "Trascorse gli ultimi anni in povertà tra la Francia e l'Italia, sotto falso nome.",
+      "p": true
+    },
+    {
+      "en": "He died in a cheap hotel in Paris on November 30, 1900, at the age of forty-six.",
+      "it": "Morì in un albergo economico di Parigi il 30 novembre 1900, a quarantasei anni."
+    },
+    {
+      "en": "In 2017, more than a century later, the British government officially pardoned him.",
+      "it": "Nel 2017, più di un secolo dopo, il governo britannico gli concesse ufficialmente la grazia."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Oscar Wilde",
+      "it": "Oscar Wilde"
+    },
+    {
+      "en": "was born in Dublin",
+      "it": "nacque a Dublino"
+    },
+    {
+      "en": "on October 16, 1854",
+      "it": "il 16 ottobre 1854"
+    },
+    {
+      "en": "into a brilliant and unconventional family",
+      "it": "in una famiglia brillante e anticonformista"
+    },
+    {
+      "en": "a famous eye and ear surgeon",
+      "it": "un famoso chirurgo degli occhi e delle orecchie"
+    },
+    {
+      "en": "patriotic Irish verse",
+      "it": "versi patriottici irlandesi"
+    },
+    {
+      "en": "under the name",
+      "it": "con lo pseudonimo di"
+    },
+    {
+      "en": "the Italian word for hope",
+      "it": "in italiano, la parola per hope"
+    },
+    {
+      "en": "after studying classics",
+      "it": "dopo aver studiato lettere classiche"
+    },
+    {
+      "en": "Trinity College",
+      "it": "Trinity College (università di Dublino)"
+    },
+    {
+      "en": "won a scholarship to Oxford",
+      "it": "vinse una borsa di studio per Oxford"
+    },
+    {
+      "en": "won a prize for a poem",
+      "it": "ottenne un premio per una poesia"
+    },
+    {
+      "en": "became famous",
+      "it": "diventò famoso"
+    },
+    {
+      "en": "even before he had written anything important",
+      "it": "ancora prima di aver scritto qualcosa di importante"
+    },
+    {
+      "en": "dressed in velvet jackets",
+      "it": "indossava giacche di velluto"
+    },
+    {
+      "en": "wore flowers in his buttonhole",
+      "it": "portava fiori all'occhiello"
+    },
+    {
+      "en": "was invited everywhere",
+      "it": "era invitato dappertutto"
+    },
+    {
+      "en": "because of his extraordinary conversation",
+      "it": "per la sua straordinaria conversazione"
+    },
+    {
+      "en": "in 1882",
+      "it": "nel 1882"
+    },
+    {
+      "en": "spent a whole year",
+      "it": "trascorse un anno intero"
+    },
+    {
+      "en": "the United States and Canada",
+      "it": "gli Stati Uniti e il Canada"
+    },
+    {
+      "en": "giving lectures about art and beauty",
+      "it": "tenendo conferenze sull'arte e sulla bellezza"
+    },
+    {
+      "en": "two years later",
+      "it": "due anni dopo"
+    },
+    {
+      "en": "he married",
+      "it": "sposò"
+    },
+    {
+      "en": "Constance Lloyd",
+      "it": "Constance Lloyd (moglie di Wilde)"
+    },
+    {
+      "en": "two sons",
+      "it": "due figli"
+    },
+    {
+      "en": "for whom he wrote fairy tales",
+      "it": "per i quali scrisse delle fiabe"
+    },
+    {
+      "en": "fairy tales",
+      "it": "fiabe"
+    },
+    {
+      "en": "between 1890 and 1895",
+      "it": "tra il 1890 e il 1895"
+    },
+    {
+      "en": "reached the height of his success",
+      "it": "raggiunse l'apice del successo"
+    },
+    {
+      "en": "The Picture of Dorian Gray",
+      "it": "Il ritratto di Dorian Gray"
+    },
+    {
+      "en": "four comedies",
+      "it": "quattro commedie"
+    },
+    {
+      "en": "filled London's theaters",
+      "it": "riempivano i teatri di Londra"
+    },
+    {
+      "en": "was about to change dramatically",
+      "it": "stava per cambiare in modo drammatico"
+    },
+    {
+      "en": "had a relationship with",
+      "it": "aveva una relazione con"
+    },
+    {
+      "en": "a young aristocrat",
+      "it": "un giovane aristocratico"
+    },
+    {
+      "en": "Lord Alfred Douglas",
+      "it": "Lord Alfred Douglas (poeta e aristocratico inglese)"
+    },
+    {
+      "en": "whose father",
+      "it": "il cui padre"
+    },
+    {
+      "en": "publicly accused him of being homosexual",
+      "it": "lo accusò pubblicamente di essere omosessuale"
+    },
+    {
+      "en": "at that time",
+      "it": "a quell'epoca"
+    },
+    {
+      "en": "was a crime in Britain",
+      "it": "era un reato in Gran Bretagna"
+    },
+    {
+      "en": "took the father to court",
+      "it": "portò il padre in tribunale"
+    },
+    {
+      "en": "lost the case",
+      "it": "perse la causa"
+    },
+    {
+      "en": "was then arrested himself",
+      "it": "fu poi arrestato lui stesso"
+    },
+    {
+      "en": "in 1895",
+      "it": "nel 1895"
+    },
+    {
+      "en": "was sentenced to two years of hard labor",
+      "it": "fu condannato a due anni di lavori forzati"
+    },
+    {
+      "en": "came out of prison",
+      "it": "uscì di prigione"
+    },
+    {
+      "en": "his health and his career were ruined",
+      "it": "la sua salute e la sua carriera erano distrutte"
+    },
+    {
+      "en": "spent his last years in poverty",
+      "it": "trascorse gli ultimi anni in povertà"
+    },
+    {
+      "en": "under a false name",
+      "it": "sotto falso nome"
+    },
+    {
+      "en": "a cheap hotel",
+      "it": "un albergo economico"
+    },
+    {
+      "en": "on November 30, 1900",
+      "it": "il 30 novembre 1900"
+    },
+    {
+      "en": "at the age of forty-six",
+      "it": "a quarantasei anni"
+    },
+    {
+      "en": "in 2017",
+      "it": "nel 2017"
+    },
+    {
+      "en": "more than a century later",
+      "it": "più di un secolo dopo"
+    },
+    {
+      "en": "the British government",
+      "it": "il governo britannico"
+    },
+    {
+      "en": "officially pardoned him",
+      "it": "gli concesse ufficialmente la grazia"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "Oscar",
+      "it": "Oscar (nome)"
+    },
+    {
+      "en": "Wilde",
+      "it": "Wilde (cognome)"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "Dublin",
+      "it": "Dublino"
+    },
+    {
+      "en": "October",
+      "it": "ottobre"
+    },
+    {
+      "en": "16",
+      "it": "16"
+    },
+    {
+      "en": "1854",
+      "it": "1854"
+    },
+    {
+      "en": "brilliant",
+      "it": "brillante"
+    },
+    {
+      "en": "unconventional",
+      "it": "anticonformista"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "eye",
+      "it": "occhio"
+    },
+    {
+      "en": "ear",
+      "it": "orecchio"
+    },
+    {
+      "en": "surgeon",
+      "it": "chirurgo"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    },
+    {
+      "en": "poet",
+      "it": "poeta, poetessa"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "patriotic",
+      "it": "patriottico"
+    },
+    {
+      "en": "Irish",
+      "it": "irlandese"
+    },
+    {
+      "en": "verse",
+      "it": "versi"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Speranza",
+      "it": "Speranza (pseudonimo)"
+    },
+    {
+      "en": "Italian",
+      "it": "italiano"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "hope",
+      "it": "speranza"
+    },
+    {
+      "en": "studying",
+      "it": "studiare"
+    },
+    {
+      "en": "classics",
+      "it": "lettere classiche"
+    },
+    {
+      "en": "Trinity",
+      "it": "Trinità"
+    },
+    {
+      "en": "College",
+      "it": "college, università"
+    },
+    {
+      "en": "won",
+      "it": "vinse"
+    },
+    {
+      "en": "scholarship",
+      "it": "borsa di studio"
+    },
+    {
+      "en": "Oxford",
+      "it": "Oxford"
+    },
+    {
+      "en": "prize",
+      "it": "premio"
+    },
+    {
+      "en": "poem",
+      "it": "poesia"
+    },
+    {
+      "en": "called",
+      "it": "intitolato"
+    },
+    {
+      "en": "Ravenna",
+      "it": "Ravenna"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "dressed",
+      "it": "si vestiva"
+    },
+    {
+      "en": "velvet",
+      "it": "velluto"
+    },
+    {
+      "en": "jackets",
+      "it": "giacche"
+    },
+    {
+      "en": "wore",
+      "it": "portava"
+    },
+    {
+      "en": "flowers",
+      "it": "fiori"
+    },
+    {
+      "en": "buttonhole",
+      "it": "occhiello"
+    },
+    {
+      "en": "invited",
+      "it": "invitato"
+    },
+    {
+      "en": "everywhere",
+      "it": "dappertutto"
+    },
+    {
+      "en": "extraordinary",
+      "it": "straordinario"
+    },
+    {
+      "en": "conversation",
+      "it": "conversazione"
+    },
+    {
+      "en": "1882",
+      "it": "1882"
+    },
+    {
+      "en": "spent",
+      "it": "trascorse"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "United",
+      "it": "uniti"
+    },
+    {
+      "en": "States",
+      "it": "stati"
+    },
+    {
+      "en": "Canada",
+      "it": "Canada"
+    },
+    {
+      "en": "giving",
+      "it": "tenendo"
+    },
+    {
+      "en": "lectures",
+      "it": "conferenze"
+    },
+    {
+      "en": "art",
+      "it": "arte"
+    },
+    {
+      "en": "beauty",
+      "it": "bellezza"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "married",
+      "it": "sposò"
+    },
+    {
+      "en": "Constance",
+      "it": "Constance (nome)"
+    },
+    {
+      "en": "Lloyd",
+      "it": "Lloyd (cognome)"
+    },
+    {
+      "en": "sons",
+      "it": "figli"
+    },
+    {
+      "en": "whom",
+      "it": "i quali"
+    },
+    {
+      "en": "fairy",
+      "it": "fata"
+    },
+    {
+      "en": "tales",
+      "it": "racconti"
+    },
+    {
+      "en": "1890",
+      "it": "1890"
+    },
+    {
+      "en": "1895",
+      "it": "1895"
+    },
+    {
+      "en": "reached",
+      "it": "raggiunse"
+    },
+    {
+      "en": "height",
+      "it": "apice, altezza"
+    },
+    {
+      "en": "success",
+      "it": "successo"
+    },
+    {
+      "en": "novel",
+      "it": "romanzo"
+    },
+    {
+      "en": "Picture",
+      "it": "ritratto, quadro"
+    },
+    {
+      "en": "Dorian",
+      "it": "Dorian (nome)"
+    },
+    {
+      "en": "Gray",
+      "it": "Gray (cognome)"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "comedies",
+      "it": "commedie"
+    },
+    {
+      "en": "filled",
+      "it": "riempivano"
+    },
+    {
+      "en": "London's",
+      "it": "di Londra"
+    },
+    {
+      "en": "theaters",
+      "it": "teatri"
+    },
+    {
+      "en": "change",
+      "it": "cambiare"
+    },
+    {
+      "en": "dramatically",
+      "it": "drammaticamente"
+    },
+    {
+      "en": "relationship",
+      "it": "relazione"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "aristocrat",
+      "it": "aristocratico"
+    },
+    {
+      "en": "Lord",
+      "it": "lord"
+    },
+    {
+      "en": "Alfred",
+      "it": "Alfred (nome)"
+    },
+    {
+      "en": "Douglas",
+      "it": "Douglas (cognome)"
+    },
+    {
+      "en": "publicly",
+      "it": "pubblicamente"
+    },
+    {
+      "en": "accused",
+      "it": "accusò"
+    },
+    {
+      "en": "homosexual",
+      "it": "omosessuale"
+    },
+    {
+      "en": "time",
+      "it": "epoca"
+    },
+    {
+      "en": "homosexuality",
+      "it": "omosessualità"
+    },
+    {
+      "en": "crime",
+      "it": "reato"
+    },
+    {
+      "en": "Britain",
+      "it": "Gran Bretagna"
+    },
+    {
+      "en": "took",
+      "it": "portò"
+    },
+    {
+      "en": "court",
+      "it": "tribunale"
+    },
+    {
+      "en": "lost",
+      "it": "perse"
+    },
+    {
+      "en": "case",
+      "it": "causa"
+    },
+    {
+      "en": "arrested",
+      "it": "arrestato"
+    },
+    {
+      "en": "himself",
+      "it": "lui stesso"
+    },
+    {
+      "en": "sentenced",
+      "it": "condannato"
+    },
+    {
+      "en": "hard",
+      "it": "duro, forzato"
+    },
+    {
+      "en": "labor",
+      "it": "lavoro"
+    },
+    {
+      "en": "came",
+      "it": "uscì"
+    },
+    {
+      "en": "prison",
+      "it": "prigione"
+    },
+    {
+      "en": "health",
+      "it": "salute"
+    },
+    {
+      "en": "career",
+      "it": "carriera"
+    },
+    {
+      "en": "ruined",
+      "it": "rovinato"
+    },
+    {
+      "en": "last",
+      "it": "ultimo"
+    },
+    {
+      "en": "poverty",
+      "it": "povertà"
+    },
+    {
+      "en": "France",
+      "it": "Francia"
+    },
+    {
+      "en": "Italy",
+      "it": "Italia"
+    },
+    {
+      "en": "false",
+      "it": "falso"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "cheap",
+      "it": "economico"
+    },
+    {
+      "en": "hotel",
+      "it": "albergo"
+    },
+    {
+      "en": "Paris",
+      "it": "Parigi"
+    },
+    {
+      "en": "November",
+      "it": "novembre"
+    },
+    {
+      "en": "30",
+      "it": "30"
+    },
+    {
+      "en": "1900",
+      "it": "1900"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "forty-six",
+      "it": "quarantasei"
+    },
+    {
+      "en": "2017",
+      "it": "2017"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "British",
+      "it": "britannico"
+    },
+    {
+      "en": "government",
+      "it": "governo"
+    },
+    {
+      "en": "officially",
+      "it": "ufficialmente"
+    },
+    {
+      "en": "pardoned",
+      "it": "graziato"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "whose",
+      "it": "di chi, il cui"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    }
+  ]
+}

@@ -1,0 +1,914 @@
+{
+  "id": "en.reading.lit-conan-doyle-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "221B Baker Street",
+  "titleIt": "221B Baker Street",
+  "voice": "en-GB-Neural2-O",
+  "sentences": [
+    {
+      "en": "Doyle wrote four novels and fifty-six short stories about Sherlock Holmes.",
+      "it": "Doyle scrisse quattro romanzi e cinquantasei racconti su Sherlock Holmes."
+    },
+    {
+      "en": "Almost all of them are told by Holmes's friend, Dr. John Watson, a former army doctor who shares rooms with him at 221B Baker Street in London.",
+      "it": "Quasi tutti sono narrati dall'amico di Holmes, il dottor John Watson, ex medico militare che divide con lui l'appartamento al 221B di Baker Street a Londra."
+    },
+    {
+      "en": "Watson is brave and loyal, but not particularly brilliant, which is exactly why he is so useful: he asks the questions that readers would ask, and his amazement makes Holmes seem even cleverer.",
+      "it": "Watson è coraggioso e leale, ma non particolarmente brillante, ed è proprio per questo che è così utile: fa le domande che farebbero i lettori, e il suo stupore fa sembrare Holmes ancora più geniale."
+    },
+    {
+      "en": "Holmes himself is far from a perfect hero.",
+      "it": "Holmes stesso è tutt'altro che un eroe perfetto.",
+      "p": true
+    },
+    {
+      "en": "He is arrogant, plays the violin at strange hours, fills the apartment with chemical experiments, and becomes depressed when he has no interesting case to solve.",
+      "it": "È arrogante, suona il violino a ore strane, riempie l'appartamento di esperimenti chimici e cade nella depressione quando non ha un caso interessante da risolvere."
+    },
+    {
+      "en": "His greatest enemy is Professor Moriarty, a brilliant mathematician whom Holmes calls \"the Napoleon of crime.\"",
+      "it": "Il suo più grande nemico è il professor Moriarty, un brillante matematico che Holmes chiama «il Napoleone del crimine»."
+    },
+    {
+      "en": "In \"The Final Problem,\" the two men fight at the edge of the Reichenbach Falls in Switzerland and seem to fall to their deaths together.",
+      "it": "In «L'ultima avventura» i due si battono sull'orlo delle cascate di Reichenbach, in Svizzera, e sembrano precipitare insieme verso la morte."
+    },
+    {
+      "en": "The most famous of the novels is The Hound of the Baskervilles, published in 1902.",
+      "it": "Il più famoso dei romanzi è Il mastino dei Baskerville, pubblicato nel 1902.",
+      "p": true
+    },
+    {
+      "en": "A wealthy family in the wild moors of Devon is said to be cursed by a giant, ghostly dog, and Holmes must discover whether the beast is supernatural or the work of a clever criminal.",
+      "it": "Si dice che una ricca famiglia delle brughiere selvagge del Devon sia perseguitata da un enorme cane spettrale, e Holmes deve scoprire se la bestia è soprannaturale o l'opera di un criminale astuto."
+    },
+    {
+      "en": "Doyle also wrote science fiction, including The Lost World, in which explorers discover dinosaurs still living on a plateau in South America.",
+      "it": "Doyle scrisse anche fantascienza, come Il mondo perduto, in cui degli esploratori scoprono dinosauri ancora vivi su un altopiano del Sud America."
+    },
+    {
+      "en": "Today, Holmes has appeared in more films and television series than almost any other fictional character, and letters addressed to him still arrive at Baker Street.",
+      "it": "Oggi Holmes è comparso in più film e serie televisive di quasi ogni altro personaggio immaginario, e a Baker Street arrivano ancora lettere indirizzate a lui."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "221B Baker Street",
+      "it": "221B di Baker Street (indirizzo di Holmes a Londra)"
+    },
+    {
+      "en": "four novels",
+      "it": "quattro romanzi"
+    },
+    {
+      "en": "fifty-six short stories",
+      "it": "cinquantasei racconti"
+    },
+    {
+      "en": "almost all of them",
+      "it": "quasi tutti"
+    },
+    {
+      "en": "are told by",
+      "it": "sono narrati da"
+    },
+    {
+      "en": "Holmes's friend",
+      "it": "l'amico di Holmes"
+    },
+    {
+      "en": "Dr. John Watson",
+      "it": "il dottor John Watson"
+    },
+    {
+      "en": "a former army doctor",
+      "it": "un ex medico militare"
+    },
+    {
+      "en": "shares rooms with him",
+      "it": "divide con lui l'appartamento"
+    },
+    {
+      "en": "brave and loyal",
+      "it": "coraggioso e leale"
+    },
+    {
+      "en": "not particularly brilliant",
+      "it": "non particolarmente brillante"
+    },
+    {
+      "en": "which is exactly why",
+      "it": "ed è proprio per questo che"
+    },
+    {
+      "en": "so useful",
+      "it": "così utile"
+    },
+    {
+      "en": "asks the questions that readers would ask",
+      "it": "fa le domande che farebbero i lettori"
+    },
+    {
+      "en": "his amazement",
+      "it": "il suo stupore"
+    },
+    {
+      "en": "makes Holmes seem even cleverer",
+      "it": "fa sembrare Holmes ancora più geniale"
+    },
+    {
+      "en": "Holmes himself",
+      "it": "Holmes stesso"
+    },
+    {
+      "en": "far from a perfect hero",
+      "it": "tutt'altro che un eroe perfetto"
+    },
+    {
+      "en": "plays the violin",
+      "it": "suona il violino"
+    },
+    {
+      "en": "at strange hours",
+      "it": "a ore strane"
+    },
+    {
+      "en": "fills the apartment with",
+      "it": "riempie l'appartamento di"
+    },
+    {
+      "en": "chemical experiments",
+      "it": "esperimenti chimici"
+    },
+    {
+      "en": "becomes depressed",
+      "it": "cade nella depressione"
+    },
+    {
+      "en": "no interesting case to solve",
+      "it": "nessun caso interessante da risolvere"
+    },
+    {
+      "en": "his greatest enemy",
+      "it": "il suo più grande nemico"
+    },
+    {
+      "en": "Professor Moriarty",
+      "it": "il professor Moriarty"
+    },
+    {
+      "en": "a brilliant mathematician",
+      "it": "un brillante matematico"
+    },
+    {
+      "en": "the Napoleon of crime",
+      "it": "il Napoleone del crimine"
+    },
+    {
+      "en": "The Final Problem",
+      "it": "L'ultima avventura (letteralmente: il problema finale)"
+    },
+    {
+      "en": "at the edge of",
+      "it": "sull'orlo di"
+    },
+    {
+      "en": "the Reichenbach Falls",
+      "it": "le cascate di Reichenbach"
+    },
+    {
+      "en": "in Switzerland",
+      "it": "in Svizzera"
+    },
+    {
+      "en": "seem to fall to their deaths together",
+      "it": "sembrano precipitare insieme verso la morte"
+    },
+    {
+      "en": "the most famous of the novels",
+      "it": "il più famoso dei romanzi"
+    },
+    {
+      "en": "The Hound of the Baskervilles",
+      "it": "Il mastino dei Baskerville"
+    },
+    {
+      "en": "published in 1902",
+      "it": "pubblicato nel 1902"
+    },
+    {
+      "en": "a wealthy family",
+      "it": "una famiglia ricca"
+    },
+    {
+      "en": "the wild moors of Devon",
+      "it": "le brughiere selvagge del Devon"
+    },
+    {
+      "en": "is said to be cursed",
+      "it": "si dice sia perseguitata da una maledizione"
+    },
+    {
+      "en": "a giant, ghostly dog",
+      "it": "un enorme cane spettrale"
+    },
+    {
+      "en": "must discover whether",
+      "it": "deve scoprire se"
+    },
+    {
+      "en": "the beast is supernatural",
+      "it": "la bestia è soprannaturale"
+    },
+    {
+      "en": "the work of a clever criminal",
+      "it": "l'opera di un criminale astuto"
+    },
+    {
+      "en": "science fiction",
+      "it": "fantascienza"
+    },
+    {
+      "en": "The Lost World",
+      "it": "Il mondo perduto"
+    },
+    {
+      "en": "still living on a plateau",
+      "it": "ancora vivi su un altopiano"
+    },
+    {
+      "en": "in South America",
+      "it": "in Sud America"
+    },
+    {
+      "en": "more films and television series",
+      "it": "più film e serie televisive"
+    },
+    {
+      "en": "almost any other fictional character",
+      "it": "quasi ogni altro personaggio immaginario"
+    },
+    {
+      "en": "letters addressed to him",
+      "it": "lettere indirizzate a lui"
+    },
+    {
+      "en": "still arrive",
+      "it": "arrivano ancora"
+    },
+    {
+      "en": "221B",
+      "it": "221B (numero civico)"
+    },
+    {
+      "en": "Baker",
+      "it": "Baker"
+    },
+    {
+      "en": "Street",
+      "it": "strada, via"
+    },
+    {
+      "en": "Doyle",
+      "it": "Doyle (cognome)"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "novels",
+      "it": "romanzi"
+    },
+    {
+      "en": "fifty-six",
+      "it": "cinquantasei"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "stories",
+      "it": "racconti"
+    },
+    {
+      "en": "Sherlock",
+      "it": "Sherlock (nome)"
+    },
+    {
+      "en": "Holmes",
+      "it": "Holmes (cognome)"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "told",
+      "it": "narrato"
+    },
+    {
+      "en": "Holmes's",
+      "it": "di Holmes"
+    },
+    {
+      "en": "friend",
+      "it": "amico"
+    },
+    {
+      "en": "Dr",
+      "it": "dottor"
+    },
+    {
+      "en": "John",
+      "it": "John (nome)"
+    },
+    {
+      "en": "Watson",
+      "it": "Watson (cognome)"
+    },
+    {
+      "en": "former",
+      "it": "ex"
+    },
+    {
+      "en": "army",
+      "it": "esercito"
+    },
+    {
+      "en": "doctor",
+      "it": "medico"
+    },
+    {
+      "en": "shares",
+      "it": "condivide"
+    },
+    {
+      "en": "rooms",
+      "it": "stanze, alloggio"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "brave",
+      "it": "coraggioso"
+    },
+    {
+      "en": "loyal",
+      "it": "leale"
+    },
+    {
+      "en": "particularly",
+      "it": "particolarmente"
+    },
+    {
+      "en": "brilliant",
+      "it": "brillante"
+    },
+    {
+      "en": "exactly",
+      "it": "proprio"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "asks",
+      "it": "fa (domande)"
+    },
+    {
+      "en": "questions",
+      "it": "domande"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "amazement",
+      "it": "stupore"
+    },
+    {
+      "en": "makes",
+      "it": "fa"
+    },
+    {
+      "en": "seem",
+      "it": "sembrare"
+    },
+    {
+      "en": "even",
+      "it": "ancora, perfino"
+    },
+    {
+      "en": "cleverer",
+      "it": "più intelligente"
+    },
+    {
+      "en": "himself",
+      "it": "stesso"
+    },
+    {
+      "en": "far",
+      "it": "lontano"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "hero",
+      "it": "eroe"
+    },
+    {
+      "en": "arrogant",
+      "it": "arrogante"
+    },
+    {
+      "en": "plays",
+      "it": "suona"
+    },
+    {
+      "en": "violin",
+      "it": "violino"
+    },
+    {
+      "en": "strange",
+      "it": "strano"
+    },
+    {
+      "en": "hours",
+      "it": "ore"
+    },
+    {
+      "en": "fills",
+      "it": "riempie"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "chemical",
+      "it": "chimico"
+    },
+    {
+      "en": "experiments",
+      "it": "esperimenti"
+    },
+    {
+      "en": "becomes",
+      "it": "diventa"
+    },
+    {
+      "en": "depressed",
+      "it": "depresso"
+    },
+    {
+      "en": "interesting",
+      "it": "interessante"
+    },
+    {
+      "en": "case",
+      "it": "caso"
+    },
+    {
+      "en": "solve",
+      "it": "risolvere"
+    },
+    {
+      "en": "greatest",
+      "it": "più grande"
+    },
+    {
+      "en": "enemy",
+      "it": "nemico"
+    },
+    {
+      "en": "Professor",
+      "it": "professore"
+    },
+    {
+      "en": "Moriarty",
+      "it": "Moriarty (cognome)"
+    },
+    {
+      "en": "mathematician",
+      "it": "matematico"
+    },
+    {
+      "en": "whom",
+      "it": "che (complemento)"
+    },
+    {
+      "en": "calls",
+      "it": "chiama"
+    },
+    {
+      "en": "Napoleon",
+      "it": "Napoleone"
+    },
+    {
+      "en": "crime",
+      "it": "crimine"
+    },
+    {
+      "en": "Final",
+      "it": "ultimo, finale"
+    },
+    {
+      "en": "Problem",
+      "it": "problema"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "fight",
+      "it": "combattono"
+    },
+    {
+      "en": "edge",
+      "it": "orlo, bordo"
+    },
+    {
+      "en": "Reichenbach",
+      "it": "Reichenbach (cascate svizzere)"
+    },
+    {
+      "en": "Falls",
+      "it": "cascate"
+    },
+    {
+      "en": "Switzerland",
+      "it": "Svizzera"
+    },
+    {
+      "en": "fall",
+      "it": "cadere"
+    },
+    {
+      "en": "deaths",
+      "it": "morte"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "Hound",
+      "it": "mastino, segugio"
+    },
+    {
+      "en": "Baskervilles",
+      "it": "Baskerville (cognome della famiglia)"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "1902",
+      "it": "1902"
+    },
+    {
+      "en": "wealthy",
+      "it": "ricco"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "wild",
+      "it": "selvaggio"
+    },
+    {
+      "en": "moors",
+      "it": "brughiere"
+    },
+    {
+      "en": "Devon",
+      "it": "Devon (contea inglese)"
+    },
+    {
+      "en": "said",
+      "it": "detto"
+    },
+    {
+      "en": "cursed",
+      "it": "maledetto"
+    },
+    {
+      "en": "giant",
+      "it": "enorme, gigantesco"
+    },
+    {
+      "en": "ghostly",
+      "it": "spettrale"
+    },
+    {
+      "en": "dog",
+      "it": "cane"
+    },
+    {
+      "en": "discover",
+      "it": "scoprire"
+    },
+    {
+      "en": "whether",
+      "it": "se"
+    },
+    {
+      "en": "beast",
+      "it": "bestia"
+    },
+    {
+      "en": "supernatural",
+      "it": "soprannaturale"
+    },
+    {
+      "en": "work",
+      "it": "opera, lavoro"
+    },
+    {
+      "en": "clever",
+      "it": "astuto"
+    },
+    {
+      "en": "criminal",
+      "it": "criminale"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "fiction",
+      "it": "narrativa (science fiction: fantascienza)"
+    },
+    {
+      "en": "including",
+      "it": "tra cui"
+    },
+    {
+      "en": "Lost",
+      "it": "perduto"
+    },
+    {
+      "en": "World",
+      "it": "mondo"
+    },
+    {
+      "en": "explorers",
+      "it": "esploratori"
+    },
+    {
+      "en": "dinosaurs",
+      "it": "dinosauri"
+    },
+    {
+      "en": "living",
+      "it": "vivo"
+    },
+    {
+      "en": "plateau",
+      "it": "altopiano"
+    },
+    {
+      "en": "South",
+      "it": "sud"
+    },
+    {
+      "en": "America",
+      "it": "America"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "appeared",
+      "it": "comparso"
+    },
+    {
+      "en": "films",
+      "it": "film"
+    },
+    {
+      "en": "television",
+      "it": "televisione"
+    },
+    {
+      "en": "series",
+      "it": "serie"
+    },
+    {
+      "en": "fictional",
+      "it": "immaginario"
+    },
+    {
+      "en": "character",
+      "it": "personaggio"
+    },
+    {
+      "en": "letters",
+      "it": "lettere"
+    },
+    {
+      "en": "addressed",
+      "it": "indirizzato"
+    },
+    {
+      "en": "arrive",
+      "it": "arrivano"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    }
+  ]
+}

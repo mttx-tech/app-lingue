@@ -1,0 +1,894 @@
+{
+  "id": "en.reading.lit-dickens-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Stories in Monthly Parts",
+  "titleIt": "Storie a puntate",
+  "voice": "en-GB-Neural2-B",
+  "sentences": [
+    {
+      "en": "Most of Dickens's novels were not first published as complete books.",
+      "it": "Gran parte dei romanzi di Dickens non fu pubblicata subito come libro completo."
+    },
+    {
+      "en": "Instead, they came out in weekly or monthly parts, like a television series today.",
+      "it": "Uscivano invece a puntate settimanali o mensili, come oggi una serie televisiva."
+    },
+    {
+      "en": "Each part cost little, so even people with modest incomes could afford it, and families often read the latest part aloud together.",
+      "it": "Ogni puntata costava poco, così anche chi aveva un reddito modesto poteva permettersela, e le famiglie spesso leggevano insieme ad alta voce l'ultima uscita."
+    },
+    {
+      "en": "This method shaped his style: every part needed exciting events and often ended at a moment of suspense, so that readers would buy the next one.",
+      "it": "Questo metodo influenzò il suo stile: ogni puntata aveva bisogno di avvenimenti emozionanti e spesso finiva in un momento di suspense, perché i lettori comprassero la successiva."
+    },
+    {
+      "en": "Among his best-known novels is Oliver Twist, the story of an orphan who escapes from a workhouse and falls into the hands of a gang of young thieves in London.",
+      "it": "Tra i suoi romanzi più noti c'è Oliver Twist, la storia di un orfano che fugge da un ospizio e finisce nelle mani di una banda di giovani ladri a Londra.",
+      "p": true
+    },
+    {
+      "en": "David Copperfield, which Dickens called his \"favourite child,\" is partly based on his own life, including his months in the factory.",
+      "it": "David Copperfield, che Dickens chiamava il suo «figlio prediletto», si basa in parte sulla sua vita, compresi i mesi in fabbrica."
+    },
+    {
+      "en": "In Great Expectations, a poor boy named Pip receives money from a secret benefactor and must decide what kind of gentleman he wants to become.",
+      "it": "In Grandi speranze un ragazzo povero di nome Pip riceve del denaro da un benefattore segreto e deve decidere che tipo di gentiluomo vuole diventare."
+    },
+    {
+      "en": "A Christmas Carol, published in 1843, is a short book, but it may be his most influential.",
+      "it": "Canto di Natale, pubblicato nel 1843, è un libro breve, ma forse è il più influente.",
+      "p": true
+    },
+    {
+      "en": "In it, the miser Ebenezer Scrooge is visited on Christmas Eve by three spirits, who show him his past, his present, and the lonely future that awaits him.",
+      "it": "Vi si racconta dell'avaro Ebenezer Scrooge, che la vigilia di Natale riceve la visita di tre spiriti che gli mostrano il passato, il presente e il futuro solitario che lo attende."
+    },
+    {
+      "en": "The story helped to create many of the Christmas traditions we know today, and \"Scrooge\" has become an ordinary English word for a mean person.",
+      "it": "La storia contribuì a creare molte delle tradizioni natalizie che conosciamo oggi, e «Scrooge» è diventata una parola inglese comune per indicare una persona tirchia."
+    },
+    {
+      "en": "A Tale of Two Cities, set in London and Paris during the French Revolution, is one of the best-selling novels ever written.",
+      "it": "Racconto di due città, ambientato a Londra e a Parigi durante la Rivoluzione francese, è uno dei romanzi più venduti di sempre."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "most of Dickens's novels",
+      "it": "gran parte dei romanzi di Dickens"
+    },
+    {
+      "en": "were not first published as complete books",
+      "it": "non furono pubblicati subito come libri completi"
+    },
+    {
+      "en": "came out in weekly or monthly parts",
+      "it": "uscivano a puntate settimanali o mensili"
+    },
+    {
+      "en": "like a television series today",
+      "it": "come oggi una serie televisiva"
+    },
+    {
+      "en": "each part cost little",
+      "it": "ogni puntata costava poco"
+    },
+    {
+      "en": "people with modest incomes",
+      "it": "chi aveva un reddito modesto"
+    },
+    {
+      "en": "could afford it",
+      "it": "poteva permettersela"
+    },
+    {
+      "en": "read the latest part aloud together",
+      "it": "leggevano insieme ad alta voce l'ultima uscita"
+    },
+    {
+      "en": "this method shaped his style",
+      "it": "questo metodo influenzò il suo stile"
+    },
+    {
+      "en": "exciting events",
+      "it": "avvenimenti emozionanti"
+    },
+    {
+      "en": "ended at a moment of suspense",
+      "it": "finiva in un momento di suspense"
+    },
+    {
+      "en": "so that readers would buy the next one",
+      "it": "perché i lettori comprassero la successiva"
+    },
+    {
+      "en": "among his best-known novels",
+      "it": "tra i suoi romanzi più noti"
+    },
+    {
+      "en": "Oliver Twist",
+      "it": "Oliver Twist (romanzo e protagonista)"
+    },
+    {
+      "en": "the story of an orphan",
+      "it": "la storia di un orfano"
+    },
+    {
+      "en": "escapes from a workhouse",
+      "it": "fugge da un ospizio di lavoro"
+    },
+    {
+      "en": "falls into the hands of",
+      "it": "finisce nelle mani di"
+    },
+    {
+      "en": "a gang of young thieves",
+      "it": "una banda di giovani ladri"
+    },
+    {
+      "en": "David Copperfield",
+      "it": "David Copperfield (romanzo e protagonista)"
+    },
+    {
+      "en": "favourite child",
+      "it": "figlio prediletto"
+    },
+    {
+      "en": "is partly based on his own life",
+      "it": "si basa in parte sulla sua vita"
+    },
+    {
+      "en": "Great Expectations",
+      "it": "Grandi speranze"
+    },
+    {
+      "en": "a poor boy named Pip",
+      "it": "un ragazzo povero di nome Pip"
+    },
+    {
+      "en": "a secret benefactor",
+      "it": "un benefattore segreto"
+    },
+    {
+      "en": "what kind of gentleman",
+      "it": "che tipo di gentiluomo"
+    },
+    {
+      "en": "A Christmas Carol",
+      "it": "Canto di Natale"
+    },
+    {
+      "en": "in 1843",
+      "it": "nel 1843"
+    },
+    {
+      "en": "a short book",
+      "it": "un libro breve"
+    },
+    {
+      "en": "his most influential",
+      "it": "il più influente"
+    },
+    {
+      "en": "the miser Ebenezer Scrooge",
+      "it": "l'avaro Ebenezer Scrooge"
+    },
+    {
+      "en": "is visited",
+      "it": "riceve la visita"
+    },
+    {
+      "en": "on Christmas Eve",
+      "it": "la vigilia di Natale"
+    },
+    {
+      "en": "by three spirits",
+      "it": "da tre spiriti"
+    },
+    {
+      "en": "the lonely future that awaits him",
+      "it": "il futuro solitario che lo attende"
+    },
+    {
+      "en": "helped to create",
+      "it": "contribuì a creare"
+    },
+    {
+      "en": "the Christmas traditions",
+      "it": "le tradizioni natalizie"
+    },
+    {
+      "en": "an ordinary English word",
+      "it": "una parola inglese comune"
+    },
+    {
+      "en": "a mean person",
+      "it": "una persona tirchia"
+    },
+    {
+      "en": "A Tale of Two Cities",
+      "it": "Racconto di due città"
+    },
+    {
+      "en": "set in London and Paris",
+      "it": "ambientato a Londra e a Parigi"
+    },
+    {
+      "en": "the French Revolution",
+      "it": "la Rivoluzione francese"
+    },
+    {
+      "en": "best-selling novels",
+      "it": "romanzi più venduti"
+    },
+    {
+      "en": "ever written",
+      "it": "di sempre"
+    },
+    {
+      "en": "Dickens's",
+      "it": "di Dickens"
+    },
+    {
+      "en": "novels",
+      "it": "romanzi"
+    },
+    {
+      "en": "first",
+      "it": "dapprima, prima"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "complete",
+      "it": "completo"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "came",
+      "it": "uscirono"
+    },
+    {
+      "en": "weekly",
+      "it": "settimanale"
+    },
+    {
+      "en": "monthly",
+      "it": "mensile"
+    },
+    {
+      "en": "parts",
+      "it": "puntate"
+    },
+    {
+      "en": "television",
+      "it": "televisione"
+    },
+    {
+      "en": "series",
+      "it": "serie"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "part",
+      "it": "puntata"
+    },
+    {
+      "en": "cost",
+      "it": "costava"
+    },
+    {
+      "en": "little",
+      "it": "poco"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "modest",
+      "it": "modesto"
+    },
+    {
+      "en": "incomes",
+      "it": "redditi"
+    },
+    {
+      "en": "afford",
+      "it": "permettersi"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "read",
+      "it": "leggevano"
+    },
+    {
+      "en": "latest",
+      "it": "ultimo"
+    },
+    {
+      "en": "aloud",
+      "it": "ad alta voce"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    },
+    {
+      "en": "method",
+      "it": "metodo"
+    },
+    {
+      "en": "shaped",
+      "it": "diede forma a"
+    },
+    {
+      "en": "style",
+      "it": "stile"
+    },
+    {
+      "en": "needed",
+      "it": "aveva bisogno di"
+    },
+    {
+      "en": "exciting",
+      "it": "emozionante"
+    },
+    {
+      "en": "events",
+      "it": "avvenimenti"
+    },
+    {
+      "en": "ended",
+      "it": "finiva"
+    },
+    {
+      "en": "moment",
+      "it": "momento"
+    },
+    {
+      "en": "suspense",
+      "it": "suspense"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "next",
+      "it": "successivo"
+    },
+    {
+      "en": "among",
+      "it": "tra"
+    },
+    {
+      "en": "best-known",
+      "it": "più noto"
+    },
+    {
+      "en": "Oliver",
+      "it": "Oliver (nome)"
+    },
+    {
+      "en": "Twist",
+      "it": "Twist (cognome)"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "orphan",
+      "it": "orfano"
+    },
+    {
+      "en": "escapes",
+      "it": "fugge"
+    },
+    {
+      "en": "workhouse",
+      "it": "ospizio di lavoro"
+    },
+    {
+      "en": "falls",
+      "it": "cade, finisce"
+    },
+    {
+      "en": "hands",
+      "it": "mani"
+    },
+    {
+      "en": "gang",
+      "it": "banda"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "thieves",
+      "it": "ladri"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "David",
+      "it": "David (nome)"
+    },
+    {
+      "en": "Copperfield",
+      "it": "Copperfield (cognome)"
+    },
+    {
+      "en": "Dickens",
+      "it": "Dickens"
+    },
+    {
+      "en": "called",
+      "it": "chiamava"
+    },
+    {
+      "en": "favourite",
+      "it": "prediletto (grafia britannica di favorite)"
+    },
+    {
+      "en": "child",
+      "it": "figlio"
+    },
+    {
+      "en": "partly",
+      "it": "in parte"
+    },
+    {
+      "en": "based",
+      "it": "basato"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "including",
+      "it": "compreso"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "factory",
+      "it": "fabbrica"
+    },
+    {
+      "en": "Great",
+      "it": "grande"
+    },
+    {
+      "en": "Expectations",
+      "it": "speranze, aspettative"
+    },
+    {
+      "en": "poor",
+      "it": "povero"
+    },
+    {
+      "en": "boy",
+      "it": "ragazzo"
+    },
+    {
+      "en": "named",
+      "it": "di nome"
+    },
+    {
+      "en": "Pip",
+      "it": "Pip (nome)"
+    },
+    {
+      "en": "receives",
+      "it": "riceve"
+    },
+    {
+      "en": "money",
+      "it": "denaro"
+    },
+    {
+      "en": "secret",
+      "it": "segreto"
+    },
+    {
+      "en": "benefactor",
+      "it": "benefattore"
+    },
+    {
+      "en": "decide",
+      "it": "decidere"
+    },
+    {
+      "en": "kind",
+      "it": "tipo"
+    },
+    {
+      "en": "gentleman",
+      "it": "gentiluomo"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "Christmas",
+      "it": "Natale"
+    },
+    {
+      "en": "Carol",
+      "it": "canto natalizio"
+    },
+    {
+      "en": "1843",
+      "it": "1843"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "influential",
+      "it": "influente"
+    },
+    {
+      "en": "miser",
+      "it": "avaro"
+    },
+    {
+      "en": "Ebenezer",
+      "it": "Ebenezer (nome)"
+    },
+    {
+      "en": "Scrooge",
+      "it": "Scrooge (cognome)"
+    },
+    {
+      "en": "visited",
+      "it": "visitato"
+    },
+    {
+      "en": "Eve",
+      "it": "vigilia"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "spirits",
+      "it": "spiriti"
+    },
+    {
+      "en": "show",
+      "it": "mostrano"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "present",
+      "it": "presente"
+    },
+    {
+      "en": "lonely",
+      "it": "solitario"
+    },
+    {
+      "en": "future",
+      "it": "futuro"
+    },
+    {
+      "en": "awaits",
+      "it": "attende"
+    },
+    {
+      "en": "helped",
+      "it": "aiutò"
+    },
+    {
+      "en": "create",
+      "it": "creare"
+    },
+    {
+      "en": "traditions",
+      "it": "tradizioni"
+    },
+    {
+      "en": "know",
+      "it": "conosciamo"
+    },
+    {
+      "en": "ordinary",
+      "it": "comune"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "mean",
+      "it": "tirchio, meschino"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "Tale",
+      "it": "racconto"
+    },
+    {
+      "en": "Cities",
+      "it": "città"
+    },
+    {
+      "en": "set",
+      "it": "ambientato"
+    },
+    {
+      "en": "Paris",
+      "it": "Parigi"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "Revolution",
+      "it": "rivoluzione"
+    },
+    {
+      "en": "best-selling",
+      "it": "più venduto"
+    },
+    {
+      "en": "ever",
+      "it": "mai, di sempre"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "wants",
+      "it": "vuole"
+    }
+  ]
+}

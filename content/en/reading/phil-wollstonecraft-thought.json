@@ -1,0 +1,798 @@
+{
+  "id": "en.reading.phil-wollstonecraft-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Reason Has No Sex",
+  "titleIt": "La ragione non ha sesso",
+  "voice": "en-GB-Neural2-F",
+  "sentences": [
+    {
+      "en": "In the eighteenth century, most writers agreed that women were naturally weaker than men, not only in body but also in mind.",
+      "it": "Nel Settecento la maggior parte degli scrittori concordava che le donne fossero per natura più deboli degli uomini, non solo nel corpo ma anche nella mente."
+    },
+    {
+      "en": "Girls were taught to be pretty, gentle, and obedient, because their main purpose in life was to please a husband.",
+      "it": "Alle ragazze si insegnava a essere graziose, dolci e obbedienti, perché il loro scopo principale nella vita era piacere a un marito."
+    },
+    {
+      "en": "Even Jean-Jacques Rousseau, whose ideas on freedom inspired the French Revolution, wrote that a woman's education should be designed entirely for the benefit of men.",
+      "it": "Perfino Jean-Jacques Rousseau, le cui idee sulla libertà ispirarono la Rivoluzione francese, scrisse che l'educazione di una donna doveva essere pensata interamente a vantaggio degli uomini."
+    },
+    {
+      "en": "Wollstonecraft answered that the apparent weakness of women was not natural at all, but the result of a bad education.",
+      "it": "Wollstonecraft rispose che l'apparente debolezza delle donne non era affatto naturale, ma il risultato di una cattiva educazione.",
+      "p": true
+    },
+    {
+      "en": "If girls are kept indoors, forbidden to exercise, and trained only to care about their appearance, it is hardly surprising that they seem silly and dependent.",
+      "it": "Se le ragazze vengono tenute in casa, se si impedisce loro di fare esercizio e le si abitua a pensare solo al proprio aspetto, non c'è da stupirsi che sembrino sciocche e dipendenti."
+    },
+    {
+      "en": "Women and men, she argued, share the same reason and the same soul, so they should have the same education and be judged by the same moral standards.",
+      "it": "Donne e uomini, sosteneva, hanno la stessa ragione e la stessa anima, quindi dovrebbero ricevere la stessa educazione ed essere giudicati con gli stessi criteri morali."
+    },
+    {
+      "en": "She even proposed free public schools where boys and girls, rich and poor, would study together.",
+      "it": "Propose perfino scuole pubbliche gratuite in cui ragazzi e ragazze, ricchi e poveri, avrebbero studiato insieme."
+    },
+    {
+      "en": "For Wollstonecraft, education was not only a question of justice for women.",
+      "it": "Per Wollstonecraft l'educazione non era solo una questione di giustizia per le donne.",
+      "p": true
+    },
+    {
+      "en": "Mothers raise the next generation, and wives share their lives with citizens, so a society that keeps half of its members ignorant harms everyone.",
+      "it": "Le madri crescono la generazione successiva e le mogli condividono la vita con i cittadini, quindi una società che tiene nell'ignoranza metà dei suoi membri danneggia tutti."
+    },
+    {
+      "en": "She wanted marriage to be a friendship between equals rather than a relationship between a master and a servant.",
+      "it": "Voleva che il matrimonio fosse un'amicizia tra pari piuttosto che un rapporto tra padrone e servo."
+    },
+    {
+      "en": "Her ideas shocked many readers at the time, but more than a century later they inspired the women who fought for the right to vote.",
+      "it": "Le sue idee scandalizzarono molti lettori del tempo, ma più di un secolo dopo ispirarono le donne che lottarono per il diritto di voto."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "in the eighteenth century",
+      "it": "nel Settecento"
+    },
+    {
+      "en": "most writers agreed that",
+      "it": "la maggior parte degli scrittori concordava che"
+    },
+    {
+      "en": "naturally weaker than men",
+      "it": "per natura più deboli degli uomini"
+    },
+    {
+      "en": "not only in body but also in mind",
+      "it": "non solo nel corpo ma anche nella mente"
+    },
+    {
+      "en": "girls were taught to be",
+      "it": "alle ragazze si insegnava a essere"
+    },
+    {
+      "en": "pretty, gentle, and obedient",
+      "it": "graziose, dolci e obbedienti"
+    },
+    {
+      "en": "their main purpose in life",
+      "it": "il loro scopo principale nella vita"
+    },
+    {
+      "en": "to please a husband",
+      "it": "piacere a un marito"
+    },
+    {
+      "en": "even Jean-Jacques Rousseau",
+      "it": "perfino Jean-Jacques Rousseau"
+    },
+    {
+      "en": "whose ideas on freedom",
+      "it": "le cui idee sulla libertà"
+    },
+    {
+      "en": "inspired the French Revolution",
+      "it": "ispirarono la Rivoluzione francese"
+    },
+    {
+      "en": "a woman's education",
+      "it": "l'educazione di una donna"
+    },
+    {
+      "en": "should be designed entirely",
+      "it": "doveva essere pensata interamente"
+    },
+    {
+      "en": "for the benefit of men",
+      "it": "a vantaggio degli uomini"
+    },
+    {
+      "en": "the apparent weakness of women",
+      "it": "l'apparente debolezza delle donne"
+    },
+    {
+      "en": "not natural at all",
+      "it": "per niente naturale"
+    },
+    {
+      "en": "the result of a bad education",
+      "it": "il risultato di una cattiva educazione"
+    },
+    {
+      "en": "are kept indoors",
+      "it": "vengono tenute in casa"
+    },
+    {
+      "en": "forbidden to exercise",
+      "it": "a cui si impedisce di fare esercizio"
+    },
+    {
+      "en": "trained only to care about their appearance",
+      "it": "abituate a pensare solo al proprio aspetto"
+    },
+    {
+      "en": "it is hardly surprising that",
+      "it": "non c'è da stupirsi che"
+    },
+    {
+      "en": "seem silly and dependent",
+      "it": "sembrino sciocche e dipendenti"
+    },
+    {
+      "en": "she argued",
+      "it": "sosteneva"
+    },
+    {
+      "en": "share the same reason and the same soul",
+      "it": "hanno la stessa ragione e la stessa anima"
+    },
+    {
+      "en": "be judged by the same moral standards",
+      "it": "essere giudicati con gli stessi criteri morali"
+    },
+    {
+      "en": "she even proposed",
+      "it": "propose perfino"
+    },
+    {
+      "en": "free public schools",
+      "it": "scuole pubbliche gratuite"
+    },
+    {
+      "en": "boys and girls, rich and poor",
+      "it": "ragazzi e ragazze, ricchi e poveri"
+    },
+    {
+      "en": "would study together",
+      "it": "avrebbero studiato insieme"
+    },
+    {
+      "en": "not only a question of justice",
+      "it": "non solo una questione di giustizia"
+    },
+    {
+      "en": "raise the next generation",
+      "it": "crescono la generazione successiva"
+    },
+    {
+      "en": "share their lives with citizens",
+      "it": "condividono la vita con i cittadini"
+    },
+    {
+      "en": "keeps half of its members ignorant",
+      "it": "tiene nell'ignoranza metà dei suoi membri"
+    },
+    {
+      "en": "harms everyone",
+      "it": "danneggia tutti"
+    },
+    {
+      "en": "she wanted marriage to be",
+      "it": "voleva che il matrimonio fosse"
+    },
+    {
+      "en": "a friendship between equals",
+      "it": "un'amicizia tra pari"
+    },
+    {
+      "en": "rather than",
+      "it": "piuttosto che"
+    },
+    {
+      "en": "a relationship between a master and a servant",
+      "it": "un rapporto tra padrone e servo"
+    },
+    {
+      "en": "shocked many readers at the time",
+      "it": "scandalizzarono molti lettori del tempo"
+    },
+    {
+      "en": "more than a century later",
+      "it": "più di un secolo dopo"
+    },
+    {
+      "en": "the women who fought for the right to vote",
+      "it": "le donne che lottarono per il diritto di voto"
+    },
+    {
+      "en": "reason",
+      "it": "ragione"
+    },
+    {
+      "en": "eighteenth",
+      "it": "diciottesimo"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "most",
+      "it": "la maggior parte"
+    },
+    {
+      "en": "writers",
+      "it": "scrittori"
+    },
+    {
+      "en": "agreed",
+      "it": "concordavano"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "naturally",
+      "it": "per natura"
+    },
+    {
+      "en": "weaker",
+      "it": "più debole"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "body",
+      "it": "corpo"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "girls",
+      "it": "ragazze"
+    },
+    {
+      "en": "taught",
+      "it": "insegnato"
+    },
+    {
+      "en": "pretty",
+      "it": "grazioso"
+    },
+    {
+      "en": "gentle",
+      "it": "dolce"
+    },
+    {
+      "en": "obedient",
+      "it": "obbediente"
+    },
+    {
+      "en": "main",
+      "it": "principale"
+    },
+    {
+      "en": "purpose",
+      "it": "scopo"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "please",
+      "it": "piacere a"
+    },
+    {
+      "en": "husband",
+      "it": "marito"
+    },
+    {
+      "en": "even",
+      "it": "perfino"
+    },
+    {
+      "en": "Jean-Jacques",
+      "it": "Jean-Jacques (nome)"
+    },
+    {
+      "en": "Rousseau",
+      "it": "Rousseau (filosofo ginevrino)"
+    },
+    {
+      "en": "whose",
+      "it": "le cui"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "inspired",
+      "it": "ispirarono"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "Revolution",
+      "it": "rivoluzione"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "woman's",
+      "it": "di una donna"
+    },
+    {
+      "en": "education",
+      "it": "educazione"
+    },
+    {
+      "en": "designed",
+      "it": "pensato, progettato"
+    },
+    {
+      "en": "entirely",
+      "it": "interamente"
+    },
+    {
+      "en": "benefit",
+      "it": "vantaggio"
+    },
+    {
+      "en": "Wollstonecraft",
+      "it": "Wollstonecraft (cognome)"
+    },
+    {
+      "en": "answered",
+      "it": "rispose"
+    },
+    {
+      "en": "apparent",
+      "it": "apparente"
+    },
+    {
+      "en": "weakness",
+      "it": "debolezza"
+    },
+    {
+      "en": "natural",
+      "it": "naturale"
+    },
+    {
+      "en": "result",
+      "it": "risultato"
+    },
+    {
+      "en": "bad",
+      "it": "cattivo"
+    },
+    {
+      "en": "kept",
+      "it": "tenuto"
+    },
+    {
+      "en": "indoors",
+      "it": "in casa"
+    },
+    {
+      "en": "forbidden",
+      "it": "proibito"
+    },
+    {
+      "en": "exercise",
+      "it": "fare esercizio"
+    },
+    {
+      "en": "trained",
+      "it": "abituato, addestrato"
+    },
+    {
+      "en": "care",
+      "it": "preoccuparsi (care about)"
+    },
+    {
+      "en": "appearance",
+      "it": "aspetto"
+    },
+    {
+      "en": "hardly",
+      "it": "difficilmente"
+    },
+    {
+      "en": "surprising",
+      "it": "sorprendente"
+    },
+    {
+      "en": "seem",
+      "it": "sembrano"
+    },
+    {
+      "en": "silly",
+      "it": "sciocco"
+    },
+    {
+      "en": "dependent",
+      "it": "dipendente"
+    },
+    {
+      "en": "argued",
+      "it": "sosteneva"
+    },
+    {
+      "en": "share",
+      "it": "condividono"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "soul",
+      "it": "anima"
+    },
+    {
+      "en": "judged",
+      "it": "giudicato"
+    },
+    {
+      "en": "moral",
+      "it": "morale"
+    },
+    {
+      "en": "standards",
+      "it": "criteri"
+    },
+    {
+      "en": "proposed",
+      "it": "propose"
+    },
+    {
+      "en": "free",
+      "it": "gratuito"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "schools",
+      "it": "scuole"
+    },
+    {
+      "en": "boys",
+      "it": "ragazzi"
+    },
+    {
+      "en": "rich",
+      "it": "ricco"
+    },
+    {
+      "en": "poor",
+      "it": "povero"
+    },
+    {
+      "en": "study",
+      "it": "studiare"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    },
+    {
+      "en": "question",
+      "it": "questione"
+    },
+    {
+      "en": "justice",
+      "it": "giustizia"
+    },
+    {
+      "en": "mothers",
+      "it": "madri"
+    },
+    {
+      "en": "raise",
+      "it": "crescono"
+    },
+    {
+      "en": "next",
+      "it": "successivo"
+    },
+    {
+      "en": "generation",
+      "it": "generazione"
+    },
+    {
+      "en": "wives",
+      "it": "mogli"
+    },
+    {
+      "en": "lives",
+      "it": "vite"
+    },
+    {
+      "en": "citizens",
+      "it": "cittadini"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "keeps",
+      "it": "tiene"
+    },
+    {
+      "en": "half",
+      "it": "metà"
+    },
+    {
+      "en": "members",
+      "it": "membri"
+    },
+    {
+      "en": "ignorant",
+      "it": "ignorante"
+    },
+    {
+      "en": "harms",
+      "it": "danneggia"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva"
+    },
+    {
+      "en": "marriage",
+      "it": "matrimonio"
+    },
+    {
+      "en": "friendship",
+      "it": "amicizia"
+    },
+    {
+      "en": "equals",
+      "it": "pari"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "relationship",
+      "it": "rapporto"
+    },
+    {
+      "en": "master",
+      "it": "padrone"
+    },
+    {
+      "en": "servant",
+      "it": "servo"
+    },
+    {
+      "en": "shocked",
+      "it": "scandalizzarono"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "fought",
+      "it": "lottarono"
+    },
+    {
+      "en": "right",
+      "it": "diritto"
+    },
+    {
+      "en": "vote",
+      "it": "voto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    }
+  ]
+}

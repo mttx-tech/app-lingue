@@ -1,0 +1,850 @@
+{
+  "id": "en.reading.phil-russell-works",
+  "level": "B2",
+  "topic": "authors",
+  "title": "From Logic to Happiness",
+  "titleIt": "Dalla logica alla felicità",
+  "voice": "en-GB-Neural2-D",
+  "sentences": [
+    {
+      "en": "Russell wrote more than seventy books and thousands of articles and letters, on almost every subject imaginable.",
+      "it": "Russell scrisse più di settanta libri e migliaia di articoli e lettere, su quasi tutti gli argomenti immaginabili."
+    },
+    {
+      "en": "His most ambitious work, Principia Mathematica, published in three volumes between 1910 and 1913, tried to show that the whole of mathematics can be derived from a small number of logical principles.",
+      "it": "La sua opera più ambiziosa, i Principia Mathematica, pubblicati in tre volumi tra il 1910 e il 1913, cercava di dimostrare che tutta la matematica si può ricavare da un piccolo numero di principi logici."
+    },
+    {
+      "en": "The book is so detailed that the proof that one plus one equals two does not appear until after several hundred pages.",
+      "it": "Il libro è così dettagliato che la dimostrazione che uno più uno fa due compare solo dopo parecchie centinaia di pagine."
+    },
+    {
+      "en": "Only a handful of people have ever read it from beginning to end, yet it shaped modern logic and, indirectly, the theory of computers.",
+      "it": "Solo pochissime persone l'hanno mai letto dall'inizio alla fine, eppure ha dato forma alla logica moderna e, indirettamente, alla teoria dei computer."
+    },
+    {
+      "en": "At the same time, Russell was an excellent popular writer.",
+      "it": "Allo stesso tempo Russell era un ottimo divulgatore.",
+      "p": true
+    },
+    {
+      "en": "The Problems of Philosophy, a short introduction published in 1912, is still one of the best books for beginners.",
+      "it": "I problemi della filosofia, una breve introduzione pubblicata nel 1912, è ancora uno dei libri migliori per chi comincia."
+    },
+    {
+      "en": "In The ABC of Relativity, he explained Einstein's ideas to ordinary readers, and in The Conquest of Happiness he offered practical advice on how to avoid boredom, envy, and fear.",
+      "it": "Nell'ABC della relatività spiegò le idee di Einstein ai lettori comuni, e nella Conquista della felicità diede consigli pratici su come evitare la noia, l'invidia e la paura."
+    },
+    {
+      "en": "His best-selling book was A History of Western Philosophy, which appeared in 1945 and covers the whole story from the ancient Greeks to his own time.",
+      "it": "Il suo libro più venduto fu la Storia della filosofia occidentale, uscita nel 1945, che racconta tutta la storia dagli antichi greci ai suoi tempi.",
+      "p": true
+    },
+    {
+      "en": "Experts criticized it for being unfair to some philosophers, but readers loved its wit, and its income supported Russell for the rest of his life.",
+      "it": "Gli esperti lo criticarono perché era ingiusto con alcuni filosofi, ma i lettori ne amarono l'ironia, e i suoi guadagni mantennero Russell per il resto della vita."
+    },
+    {
+      "en": "Finally, his three-volume Autobiography, published in his nineties, is one of the most vivid portraits of the twentieth century from someone who lived through almost all of it.",
+      "it": "Infine la sua Autobiografia in tre volumi, pubblicata dopo i novant'anni, è uno dei ritratti più vivaci del Novecento, fatto da qualcuno che l'aveva vissuto quasi tutto."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "more than seventy books",
+      "it": "più di settanta libri"
+    },
+    {
+      "en": "thousands of articles and letters",
+      "it": "migliaia di articoli e lettere"
+    },
+    {
+      "en": "almost every subject imaginable",
+      "it": "quasi tutti gli argomenti immaginabili"
+    },
+    {
+      "en": "his most ambitious work",
+      "it": "la sua opera più ambiziosa"
+    },
+    {
+      "en": "Principia Mathematica",
+      "it": "Principia Mathematica (Principi della matematica, in latino)"
+    },
+    {
+      "en": "published in three volumes",
+      "it": "pubblicati in tre volumi"
+    },
+    {
+      "en": "between 1910 and 1913",
+      "it": "tra il 1910 e il 1913"
+    },
+    {
+      "en": "tried to show that",
+      "it": "cercava di dimostrare che"
+    },
+    {
+      "en": "the whole of mathematics",
+      "it": "tutta la matematica"
+    },
+    {
+      "en": "can be derived from",
+      "it": "si può ricavare da"
+    },
+    {
+      "en": "a small number of logical principles",
+      "it": "un piccolo numero di principi logici"
+    },
+    {
+      "en": "so detailed that",
+      "it": "così dettagliato che"
+    },
+    {
+      "en": "the proof that",
+      "it": "la dimostrazione che"
+    },
+    {
+      "en": "one plus one equals two",
+      "it": "uno più uno fa due"
+    },
+    {
+      "en": "does not appear until",
+      "it": "compare solo"
+    },
+    {
+      "en": "after several hundred pages",
+      "it": "dopo parecchie centinaia di pagine"
+    },
+    {
+      "en": "only a handful of people",
+      "it": "solo pochissime persone"
+    },
+    {
+      "en": "have ever read it",
+      "it": "l'hanno mai letto"
+    },
+    {
+      "en": "from beginning to end",
+      "it": "dall'inizio alla fine"
+    },
+    {
+      "en": "shaped modern logic",
+      "it": "ha dato forma alla logica moderna"
+    },
+    {
+      "en": "the theory of computers",
+      "it": "la teoria dei computer"
+    },
+    {
+      "en": "at the same time",
+      "it": "allo stesso tempo"
+    },
+    {
+      "en": "an excellent popular writer",
+      "it": "un ottimo divulgatore"
+    },
+    {
+      "en": "The Problems of Philosophy",
+      "it": "I problemi della filosofia"
+    },
+    {
+      "en": "a short introduction",
+      "it": "una breve introduzione"
+    },
+    {
+      "en": "published in 1912",
+      "it": "pubblicata nel 1912"
+    },
+    {
+      "en": "one of the best books for beginners",
+      "it": "uno dei libri migliori per chi comincia"
+    },
+    {
+      "en": "The ABC of Relativity",
+      "it": "L'ABC della relatività"
+    },
+    {
+      "en": "explained Einstein's ideas",
+      "it": "spiegò le idee di Einstein"
+    },
+    {
+      "en": "to ordinary readers",
+      "it": "ai lettori comuni"
+    },
+    {
+      "en": "The Conquest of Happiness",
+      "it": "La conquista della felicità"
+    },
+    {
+      "en": "offered practical advice",
+      "it": "diede consigli pratici"
+    },
+    {
+      "en": "how to avoid boredom, envy, and fear",
+      "it": "come evitare la noia, l'invidia e la paura"
+    },
+    {
+      "en": "his best-selling book",
+      "it": "il suo libro più venduto"
+    },
+    {
+      "en": "A History of Western Philosophy",
+      "it": "Storia della filosofia occidentale"
+    },
+    {
+      "en": "appeared in 1945",
+      "it": "uscì nel 1945"
+    },
+    {
+      "en": "covers the whole story",
+      "it": "racconta tutta la storia"
+    },
+    {
+      "en": "from the ancient Greeks to his own time",
+      "it": "dagli antichi greci ai suoi tempi"
+    },
+    {
+      "en": "experts criticized it",
+      "it": "gli esperti lo criticarono"
+    },
+    {
+      "en": "for being unfair to some philosophers",
+      "it": "perché era ingiusto con alcuni filosofi"
+    },
+    {
+      "en": "readers loved its wit",
+      "it": "i lettori ne amarono l'ironia"
+    },
+    {
+      "en": "its income supported Russell",
+      "it": "i suoi guadagni mantennero Russell"
+    },
+    {
+      "en": "for the rest of his life",
+      "it": "per il resto della vita"
+    },
+    {
+      "en": "his three-volume Autobiography",
+      "it": "la sua Autobiografia in tre volumi"
+    },
+    {
+      "en": "published in his nineties",
+      "it": "pubblicata dopo i novant'anni"
+    },
+    {
+      "en": "one of the most vivid portraits",
+      "it": "uno dei ritratti più vivaci"
+    },
+    {
+      "en": "the twentieth century",
+      "it": "il Novecento"
+    },
+    {
+      "en": "someone who lived through almost all of it",
+      "it": "qualcuno che l'aveva vissuto quasi tutto"
+    },
+    {
+      "en": "logic",
+      "it": "logica"
+    },
+    {
+      "en": "happiness",
+      "it": "felicità"
+    },
+    {
+      "en": "Russell",
+      "it": "Russell (cognome)"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "seventy",
+      "it": "settanta"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "articles",
+      "it": "articoli"
+    },
+    {
+      "en": "letters",
+      "it": "lettere"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "subject",
+      "it": "argomento"
+    },
+    {
+      "en": "imaginable",
+      "it": "immaginabile"
+    },
+    {
+      "en": "ambitious",
+      "it": "ambizioso"
+    },
+    {
+      "en": "work",
+      "it": "opera"
+    },
+    {
+      "en": "Principia",
+      "it": "principi (in latino)"
+    },
+    {
+      "en": "Mathematica",
+      "it": "della matematica (in latino)"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "volumes",
+      "it": "volumi"
+    },
+    {
+      "en": "1910",
+      "it": "1910"
+    },
+    {
+      "en": "1913",
+      "it": "1913"
+    },
+    {
+      "en": "tried",
+      "it": "cercava"
+    },
+    {
+      "en": "show",
+      "it": "dimostrare"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "mathematics",
+      "it": "matematica"
+    },
+    {
+      "en": "derived",
+      "it": "ricavato"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "logical",
+      "it": "logico"
+    },
+    {
+      "en": "principles",
+      "it": "principi"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "detailed",
+      "it": "dettagliato"
+    },
+    {
+      "en": "proof",
+      "it": "dimostrazione"
+    },
+    {
+      "en": "one",
+      "it": "uno"
+    },
+    {
+      "en": "plus",
+      "it": "più"
+    },
+    {
+      "en": "equals",
+      "it": "fa, è uguale a"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "appear",
+      "it": "compare"
+    },
+    {
+      "en": "several",
+      "it": "parecchi"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "pages",
+      "it": "pagine"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "handful",
+      "it": "manciata"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "ever",
+      "it": "mai"
+    },
+    {
+      "en": "read",
+      "it": "letto"
+    },
+    {
+      "en": "beginning",
+      "it": "inizio"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "yet",
+      "it": "eppure"
+    },
+    {
+      "en": "shaped",
+      "it": "diede forma"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "indirectly",
+      "it": "indirettamente"
+    },
+    {
+      "en": "theory",
+      "it": "teoria"
+    },
+    {
+      "en": "computers",
+      "it": "computer"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "time",
+      "it": "tempo"
+    },
+    {
+      "en": "excellent",
+      "it": "ottimo"
+    },
+    {
+      "en": "popular",
+      "it": "divulgativo"
+    },
+    {
+      "en": "writer",
+      "it": "scrittore"
+    },
+    {
+      "en": "Problems",
+      "it": "problemi"
+    },
+    {
+      "en": "Philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "introduction",
+      "it": "introduzione"
+    },
+    {
+      "en": "1912",
+      "it": "1912"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "best",
+      "it": "migliore"
+    },
+    {
+      "en": "beginners",
+      "it": "principianti"
+    },
+    {
+      "en": "ABC",
+      "it": "abbiccì"
+    },
+    {
+      "en": "Relativity",
+      "it": "relatività"
+    },
+    {
+      "en": "explained",
+      "it": "spiegò"
+    },
+    {
+      "en": "Einstein's",
+      "it": "di Einstein"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "ordinary",
+      "it": "comune"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "Conquest",
+      "it": "conquista"
+    },
+    {
+      "en": "offered",
+      "it": "diede, offrì"
+    },
+    {
+      "en": "practical",
+      "it": "pratico"
+    },
+    {
+      "en": "advice",
+      "it": "consigli"
+    },
+    {
+      "en": "avoid",
+      "it": "evitare"
+    },
+    {
+      "en": "boredom",
+      "it": "noia"
+    },
+    {
+      "en": "envy",
+      "it": "invidia"
+    },
+    {
+      "en": "fear",
+      "it": "paura"
+    },
+    {
+      "en": "best-selling",
+      "it": "più venduto"
+    },
+    {
+      "en": "History",
+      "it": "storia"
+    },
+    {
+      "en": "Western",
+      "it": "occidentale"
+    },
+    {
+      "en": "appeared",
+      "it": "uscì"
+    },
+    {
+      "en": "1945",
+      "it": "1945"
+    },
+    {
+      "en": "covers",
+      "it": "racconta, copre"
+    },
+    {
+      "en": "story",
+      "it": "storia"
+    },
+    {
+      "en": "ancient",
+      "it": "antico"
+    },
+    {
+      "en": "Greeks",
+      "it": "greci"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "experts",
+      "it": "esperti"
+    },
+    {
+      "en": "criticized",
+      "it": "criticarono"
+    },
+    {
+      "en": "unfair",
+      "it": "ingiusto"
+    },
+    {
+      "en": "philosophers",
+      "it": "filosofi"
+    },
+    {
+      "en": "loved",
+      "it": "amarono"
+    },
+    {
+      "en": "wit",
+      "it": "ironia, arguzia"
+    },
+    {
+      "en": "income",
+      "it": "guadagni"
+    },
+    {
+      "en": "supported",
+      "it": "mantenne"
+    },
+    {
+      "en": "rest",
+      "it": "resto"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "finally",
+      "it": "infine"
+    },
+    {
+      "en": "three-volume",
+      "it": "in tre volumi"
+    },
+    {
+      "en": "Autobiography",
+      "it": "autobiografia"
+    },
+    {
+      "en": "nineties",
+      "it": "novant'anni"
+    },
+    {
+      "en": "vivid",
+      "it": "vivace"
+    },
+    {
+      "en": "portraits",
+      "it": "ritratti"
+    },
+    {
+      "en": "twentieth",
+      "it": "ventesimo"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "lived",
+      "it": "vissuto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    }
+  ]
+}

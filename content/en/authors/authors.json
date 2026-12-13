@@ -1,0 +1,240 @@
+{
+  "authors": [
+    {
+      "id": "en.author.shakespeare",
+      "name": "William Shakespeare",
+      "born": 1564,
+      "died": 1616,
+      "country": "Inghilterra",
+      "summary": "Il più grande drammaturgo di lingua inglese: tragedie, commedie e sonetti che si leggono e si recitano ancora in tutto il mondo.",
+      "voice": "en-GB-Neural2-D",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-shakespeare-life",
+        "en.reading.lit-shakespeare-thought",
+        "en.reading.lit-shakespeare-works",
+        "en.reading.lit-shakespeare-sonnet-18",
+        "en.reading.lit-shakespeare-to-be-or-not-to-be"
+      ]
+    },
+    {
+      "id": "en.author.austen",
+      "name": "Jane Austen",
+      "born": 1775,
+      "died": 1817,
+      "country": "Inghilterra",
+      "summary": "La scrittrice che con ironia ha raccontato l'amore, il denaro e il matrimonio nell'Inghilterra di inizio Ottocento.",
+      "voice": "en-GB-Neural2-A",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-austen-life",
+        "en.reading.lit-austen-thought",
+        "en.reading.lit-austen-works",
+        "en.reading.lit-austen-truth-universally-acknowledged",
+        "en.reading.lit-austen-in-vain-have-i-struggled"
+      ]
+    },
+    {
+      "id": "en.author.dickens",
+      "name": "Charles Dickens",
+      "born": 1812,
+      "died": 1870,
+      "country": "Inghilterra",
+      "summary": "Il romanziere più amato dell'Ottocento inglese: personaggi indimenticabili e una denuncia appassionata della povertà.",
+      "voice": "en-GB-Neural2-B",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-dickens-life",
+        "en.reading.lit-dickens-thought",
+        "en.reading.lit-dickens-works",
+        "en.reading.lit-dickens-best-of-times",
+        "en.reading.lit-dickens-scrooge"
+      ]
+    },
+    {
+      "id": "en.author.twain",
+      "name": "Mark Twain",
+      "born": 1835,
+      "died": 1910,
+      "country": "Stati Uniti",
+      "summary": "Il grande umorista americano: le avventure sul Mississippi di Tom Sawyer e Huckleberry Finn e una satira tagliente dell'ipocrisia.",
+      "voice": "en-US-Neural2-J",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-twain-life",
+        "en.reading.lit-twain-thought",
+        "en.reading.lit-twain-works",
+        "en.reading.lit-twain-you-dont-know-about-me",
+        "en.reading.lit-twain-work-and-play"
+      ]
+    },
+    {
+      "id": "en.author.wilde",
+      "name": "Oscar Wilde",
+      "born": 1854,
+      "died": 1900,
+      "country": "Irlanda",
+      "summary": "Lo scrittore irlandese dei paradossi: Il ritratto di Dorian Gray, commedie brillanti e fiabe malinconiche.",
+      "voice": "en-GB-Wavenet-B",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-wilde-life",
+        "en.reading.lit-wilde-thought",
+        "en.reading.lit-wilde-works",
+        "en.reading.lit-wilde-all-art-is-quite-useless",
+        "en.reading.lit-wilde-happy-prince"
+      ]
+    },
+    {
+      "id": "en.author.conan-doyle",
+      "name": "Arthur Conan Doyle",
+      "born": 1859,
+      "died": 1930,
+      "country": "Scozia",
+      "summary": "Il medico scozzese che ha inventato Sherlock Holmes, il detective più famoso di tutti i tempi.",
+      "voice": "en-GB-Neural2-O",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-conan-doyle-life",
+        "en.reading.lit-conan-doyle-thought",
+        "en.reading.lit-conan-doyle-works",
+        "en.reading.lit-conan-doyle-the-woman",
+        "en.reading.lit-conan-doyle-you-see-but-you-do-not-observe"
+      ]
+    },
+    {
+      "id": "en.author.woolf",
+      "name": "Virginia Woolf",
+      "born": 1882,
+      "died": 1941,
+      "country": "Inghilterra",
+      "summary": "La scrittrice che ha portato nel romanzo il flusso dei pensieri e ha chiesto per le donne «una stanza tutta per sé».",
+      "voice": "en-GB-Neural2-C",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-woolf-life",
+        "en.reading.lit-woolf-thought",
+        "en.reading.lit-woolf-works",
+        "en.reading.lit-woolf-mrs-dalloway",
+        "en.reading.lit-woolf-human-character-changed"
+      ]
+    },
+    {
+      "id": "en.author.fitzgerald",
+      "name": "F. Scott Fitzgerald",
+      "born": 1896,
+      "died": 1940,
+      "country": "Stati Uniti",
+      "summary": "Il cantore dell'età del jazz: Il grande Gatsby e il sogno americano, tra feste scintillanti e illusioni perdute.",
+      "voice": "en-US-Neural2-I",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-fitzgerald-life",
+        "en.reading.lit-fitzgerald-thought",
+        "en.reading.lit-fitzgerald-works",
+        "en.reading.lit-fitzgerald-reserving-judgements",
+        "en.reading.lit-fitzgerald-boats-against-the-current"
+      ]
+    },
+    {
+      "id": "en.author.locke",
+      "name": "John Locke",
+      "born": 1632,
+      "died": 1704,
+      "country": "Inghilterra",
+      "summary": "Il padre del liberalismo: la mente nasce come un foglio bianco e ogni persona ha diritto alla vita, alla libertà e ai suoi beni.",
+      "voice": "en-GB-Wavenet-D",
+      "group": "philosophy",
+      "texts": [
+        "en.reading.phil-locke-life",
+        "en.reading.phil-locke-thought",
+        "en.reading.phil-locke-works",
+        "en.reading.phil-locke-white-paper",
+        "en.reading.phil-locke-labour-and-property"
+      ]
+    },
+    {
+      "id": "en.author.hume",
+      "name": "David Hume",
+      "born": 1711,
+      "died": 1776,
+      "country": "Scozia",
+      "summary": "Il grande scettico scozzese: ciò che chiamiamo causa ed effetto è un'abitudine della mente, e la ragione è al servizio delle passioni.",
+      "voice": "en-GB-Wavenet-O",
+      "group": "philosophy",
+      "texts": [
+        "en.reading.phil-hume-life",
+        "en.reading.phil-hume-thought",
+        "en.reading.phil-hume-works",
+        "en.reading.phil-hume-the-most-lively-thought",
+        "en.reading.phil-hume-matters-of-fact"
+      ]
+    },
+    {
+      "id": "en.author.wollstonecraft",
+      "name": "Mary Wollstonecraft",
+      "born": 1759,
+      "died": 1797,
+      "country": "Inghilterra",
+      "summary": "Una delle prime femministe: le donne non sono inferiori per natura, ma perché viene negata loro l'istruzione.",
+      "voice": "en-GB-Neural2-F",
+      "group": "philosophy",
+      "texts": [
+        "en.reading.phil-wollstonecraft-life",
+        "en.reading.phil-wollstonecraft-thought",
+        "en.reading.phil-wollstonecraft-works",
+        "en.reading.phil-wollstonecraft-rational-creatures",
+        "en.reading.phil-wollstonecraft-power-over-themselves"
+      ]
+    },
+    {
+      "id": "en.author.mill",
+      "name": "John Stuart Mill",
+      "born": 1806,
+      "died": 1873,
+      "country": "Inghilterra",
+      "summary": "Il filosofo della libertà individuale: ognuno è sovrano su se stesso, finché non danneggia gli altri.",
+      "voice": "en-GB-Neural2-O",
+      "group": "philosophy",
+      "texts": [
+        "en.reading.phil-mill-life",
+        "en.reading.phil-mill-thought",
+        "en.reading.phil-mill-works",
+        "en.reading.phil-mill-one-very-simple-principle",
+        "en.reading.phil-mill-silencing-an-opinion"
+      ]
+    },
+    {
+      "id": "en.author.thoreau",
+      "name": "Henry David Thoreau",
+      "born": 1817,
+      "died": 1862,
+      "country": "Stati Uniti",
+      "summary": "Visse due anni in una capanna nel bosco per scoprire che cosa conta davvero, e insegnò a disobbedire alle leggi ingiuste.",
+      "voice": "en-US-Neural2-A",
+      "group": "philosophy",
+      "texts": [
+        "en.reading.phil-thoreau-life",
+        "en.reading.phil-thoreau-thought",
+        "en.reading.phil-thoreau-works",
+        "en.reading.phil-thoreau-i-went-to-the-woods",
+        "en.reading.phil-thoreau-that-government-is-best"
+      ]
+    },
+    {
+      "id": "en.author.russell",
+      "name": "Bertrand Russell",
+      "born": 1872,
+      "died": 1970,
+      "country": "Galles",
+      "summary": "Logico, filosofo e pacifista: cercò di fondare la matematica sulla logica e lottò tutta la vita contro la guerra.",
+      "voice": "en-GB-Neural2-D",
+      "group": "philosophy",
+      "texts": [
+        "en.reading.phil-russell-life",
+        "en.reading.phil-russell-thought",
+        "en.reading.phil-russell-works"
+      ]
+    }
+  ]
+}

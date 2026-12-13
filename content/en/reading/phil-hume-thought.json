@@ -1,0 +1,794 @@
+{
+  "id": "en.reading.phil-hume-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Habit and Reason",
+  "titleIt": "L'abitudine e la ragione",
+  "voice": "en-GB-Wavenet-O",
+  "sentences": [
+    {
+      "en": "Like Locke, Hume believed that all our knowledge comes from experience, but he pushed this idea much further.",
+      "it": "Come Locke, Hume pensava che tutta la nostra conoscenza venga dall'esperienza, ma spinse questa idea molto più in là."
+    },
+    {
+      "en": "He divided the contents of the mind into \"impressions,\" which are our direct sensations and feelings, and \"ideas,\" which are weaker copies of them.",
+      "it": "Divise i contenuti della mente in «impressioni», cioè le nostre sensazioni e i nostri sentimenti diretti, e «idee», che ne sono copie più deboli."
+    },
+    {
+      "en": "If a word or concept cannot be traced back to any impression, he suggested, it probably has no real meaning.",
+      "it": "Se una parola o un concetto non si può far risalire a nessuna impressione, suggeriva, probabilmente non ha un vero significato."
+    },
+    {
+      "en": "His most famous argument concerns cause and effect.",
+      "it": "Il suo argomento più famoso riguarda la causa e l'effetto.",
+      "p": true
+    },
+    {
+      "en": "When we see one billiard ball hit another, we say that the first ball causes the second one to move.",
+      "it": "Quando vediamo una palla da biliardo colpirne un'altra, diciamo che la prima fa muovere la seconda."
+    },
+    {
+      "en": "But what do we actually observe?",
+      "it": "Ma che cosa osserviamo davvero?"
+    },
+    {
+      "en": "Only that one event follows the other, again and again; we never see any hidden \"connection\" between them.",
+      "it": "Soltanto che un evento segue l'altro, più e più volte; non vediamo mai nessuna «connessione» nascosta tra i due."
+    },
+    {
+      "en": "Our belief that the future will be like the past, that the sun will rise tomorrow, is not based on reason, but on custom or habit.",
+      "it": "La nostra convinzione che il futuro sarà come il passato, che domani il sole sorgerà, non si basa sulla ragione, ma sulla consuetudine, cioè l'abitudine."
+    },
+    {
+      "en": "Philosophers still call this \"the problem of induction,\" and no one has ever completely solved it.",
+      "it": "I filosofi chiamano ancora tutto questo «il problema dell'induzione», e nessuno l'ha mai risolto del tutto."
+    },
+    {
+      "en": "Hume also believed that reason alone cannot tell us what to do.",
+      "it": "Hume pensava anche che la ragione da sola non possa dirci che cosa fare.",
+      "p": true
+    },
+    {
+      "en": "\"Reason is, and ought only to be the slave of the passions,\" he wrote: reason can show us how to reach our goals, but our goals themselves come from our feelings.",
+      "it": "«La ragione è, e deve essere soltanto, schiava delle passioni», scrisse: la ragione può mostrarci come raggiungere i nostri scopi, ma gli scopi stessi vengono dai nostri sentimenti."
+    },
+    {
+      "en": "For this reason, he based morality on sympathy, our natural ability to share the pleasures and pains of others.",
+      "it": "Per questo fondò la morale sulla simpatia, la nostra capacità naturale di condividere i piaceri e i dolori degli altri."
+    },
+    {
+      "en": "The German philosopher Immanuel Kant later said that reading Hume woke him from his \"dogmatic slumber.\"",
+      "it": "Il filosofo tedesco Immanuel Kant disse poi che leggere Hume lo aveva svegliato dal suo «sonno dogmatico»."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "like Locke",
+      "it": "come Locke"
+    },
+    {
+      "en": "all our knowledge comes from experience",
+      "it": "tutta la nostra conoscenza viene dall'esperienza"
+    },
+    {
+      "en": "pushed this idea much further",
+      "it": "spinse questa idea molto più in là"
+    },
+    {
+      "en": "divided the contents of the mind into",
+      "it": "divise i contenuti della mente in"
+    },
+    {
+      "en": "our direct sensations and feelings",
+      "it": "le nostre sensazioni e i nostri sentimenti diretti"
+    },
+    {
+      "en": "weaker copies of them",
+      "it": "copie più deboli di esse"
+    },
+    {
+      "en": "a word or concept",
+      "it": "una parola o un concetto"
+    },
+    {
+      "en": "cannot be traced back to",
+      "it": "non si può far risalire a"
+    },
+    {
+      "en": "he suggested",
+      "it": "suggeriva"
+    },
+    {
+      "en": "has no real meaning",
+      "it": "non ha un vero significato"
+    },
+    {
+      "en": "his most famous argument",
+      "it": "il suo argomento più famoso"
+    },
+    {
+      "en": "concerns cause and effect",
+      "it": "riguarda la causa e l'effetto"
+    },
+    {
+      "en": "one billiard ball hit another",
+      "it": "una palla da biliardo colpirne un'altra"
+    },
+    {
+      "en": "causes the second one to move",
+      "it": "fa muovere la seconda"
+    },
+    {
+      "en": "what do we actually observe",
+      "it": "che cosa osserviamo davvero"
+    },
+    {
+      "en": "one event follows the other",
+      "it": "un evento segue l'altro"
+    },
+    {
+      "en": "again and again",
+      "it": "più e più volte"
+    },
+    {
+      "en": "we never see",
+      "it": "non vediamo mai"
+    },
+    {
+      "en": "any hidden connection",
+      "it": "nessuna connessione nascosta"
+    },
+    {
+      "en": "our belief that",
+      "it": "la nostra convinzione che"
+    },
+    {
+      "en": "the future will be like the past",
+      "it": "il futuro sarà come il passato"
+    },
+    {
+      "en": "the sun will rise tomorrow",
+      "it": "domani il sole sorgerà"
+    },
+    {
+      "en": "is not based on reason",
+      "it": "non si basa sulla ragione"
+    },
+    {
+      "en": "custom or habit",
+      "it": "la consuetudine, cioè l'abitudine"
+    },
+    {
+      "en": "the problem of induction",
+      "it": "il problema dell'induzione"
+    },
+    {
+      "en": "no one has ever completely solved it",
+      "it": "nessuno l'ha mai risolto del tutto"
+    },
+    {
+      "en": "reason alone",
+      "it": "la ragione da sola"
+    },
+    {
+      "en": "cannot tell us what to do",
+      "it": "non può dirci che cosa fare"
+    },
+    {
+      "en": "reason is, and ought only to be the slave of the passions",
+      "it": "la ragione è, e deve essere soltanto, schiava delle passioni"
+    },
+    {
+      "en": "how to reach our goals",
+      "it": "come raggiungere i nostri scopi"
+    },
+    {
+      "en": "our goals themselves",
+      "it": "gli scopi stessi"
+    },
+    {
+      "en": "come from our feelings",
+      "it": "vengono dai nostri sentimenti"
+    },
+    {
+      "en": "for this reason",
+      "it": "per questo"
+    },
+    {
+      "en": "based morality on sympathy",
+      "it": "fondò la morale sulla simpatia"
+    },
+    {
+      "en": "our natural ability",
+      "it": "la nostra capacità naturale"
+    },
+    {
+      "en": "to share the pleasures and pains of others",
+      "it": "di condividere i piaceri e i dolori degli altri"
+    },
+    {
+      "en": "the German philosopher Immanuel Kant",
+      "it": "il filosofo tedesco Immanuel Kant"
+    },
+    {
+      "en": "woke him from his dogmatic slumber",
+      "it": "lo aveva svegliato dal suo sonno dogmatico"
+    },
+    {
+      "en": "habit",
+      "it": "abitudine"
+    },
+    {
+      "en": "reason",
+      "it": "ragione"
+    },
+    {
+      "en": "impression",
+      "it": "impressione"
+    },
+    {
+      "en": "Locke",
+      "it": "Locke (cognome)"
+    },
+    {
+      "en": "Hume",
+      "it": "Hume (cognome)"
+    },
+    {
+      "en": "believed",
+      "it": "pensava"
+    },
+    {
+      "en": "knowledge",
+      "it": "conoscenza"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "pushed",
+      "it": "spinse"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "further",
+      "it": "più in là"
+    },
+    {
+      "en": "divided",
+      "it": "divise"
+    },
+    {
+      "en": "contents",
+      "it": "contenuti"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "impressions",
+      "it": "impressioni"
+    },
+    {
+      "en": "direct",
+      "it": "diretto"
+    },
+    {
+      "en": "sensations",
+      "it": "sensazioni"
+    },
+    {
+      "en": "feelings",
+      "it": "sentimenti"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "weaker",
+      "it": "più debole"
+    },
+    {
+      "en": "copies",
+      "it": "copie"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "concept",
+      "it": "concetto"
+    },
+    {
+      "en": "traced",
+      "it": "fatto risalire"
+    },
+    {
+      "en": "suggested",
+      "it": "suggeriva"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "real",
+      "it": "vero"
+    },
+    {
+      "en": "meaning",
+      "it": "significato"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "argument",
+      "it": "argomento"
+    },
+    {
+      "en": "concerns",
+      "it": "riguarda"
+    },
+    {
+      "en": "cause",
+      "it": "causa"
+    },
+    {
+      "en": "effect",
+      "it": "effetto"
+    },
+    {
+      "en": "see",
+      "it": "vediamo"
+    },
+    {
+      "en": "billiard",
+      "it": "biliardo"
+    },
+    {
+      "en": "ball",
+      "it": "palla"
+    },
+    {
+      "en": "hit",
+      "it": "colpire"
+    },
+    {
+      "en": "another",
+      "it": "un altro"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "causes",
+      "it": "fa, causa"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "move",
+      "it": "muoversi"
+    },
+    {
+      "en": "actually",
+      "it": "davvero"
+    },
+    {
+      "en": "observe",
+      "it": "osserviamo"
+    },
+    {
+      "en": "event",
+      "it": "evento"
+    },
+    {
+      "en": "follows",
+      "it": "segue"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "hidden",
+      "it": "nascosto"
+    },
+    {
+      "en": "connection",
+      "it": "connessione"
+    },
+    {
+      "en": "belief",
+      "it": "convinzione"
+    },
+    {
+      "en": "future",
+      "it": "futuro"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "sun",
+      "it": "sole"
+    },
+    {
+      "en": "rise",
+      "it": "sorgere"
+    },
+    {
+      "en": "tomorrow",
+      "it": "domani"
+    },
+    {
+      "en": "based",
+      "it": "basato"
+    },
+    {
+      "en": "custom",
+      "it": "consuetudine"
+    },
+    {
+      "en": "philosophers",
+      "it": "filosofi"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "call",
+      "it": "chiamano"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "induction",
+      "it": "induzione"
+    },
+    {
+      "en": "ever",
+      "it": "mai"
+    },
+    {
+      "en": "completely",
+      "it": "del tutto"
+    },
+    {
+      "en": "solved",
+      "it": "risolto"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    },
+    {
+      "en": "tell",
+      "it": "dire"
+    },
+    {
+      "en": "ought",
+      "it": "dovere (ought to: dovrebbe)"
+    },
+    {
+      "en": "slave",
+      "it": "schiavo"
+    },
+    {
+      "en": "passions",
+      "it": "passioni"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "show",
+      "it": "mostrare"
+    },
+    {
+      "en": "reach",
+      "it": "raggiungere"
+    },
+    {
+      "en": "goals",
+      "it": "scopi, obiettivi"
+    },
+    {
+      "en": "themselves",
+      "it": "stessi"
+    },
+    {
+      "en": "morality",
+      "it": "morale"
+    },
+    {
+      "en": "sympathy",
+      "it": "simpatia, compartecipazione"
+    },
+    {
+      "en": "natural",
+      "it": "naturale"
+    },
+    {
+      "en": "ability",
+      "it": "capacità"
+    },
+    {
+      "en": "share",
+      "it": "condividere"
+    },
+    {
+      "en": "pleasures",
+      "it": "piaceri"
+    },
+    {
+      "en": "pains",
+      "it": "dolori"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "German",
+      "it": "tedesco"
+    },
+    {
+      "en": "philosopher",
+      "it": "filosofo"
+    },
+    {
+      "en": "Immanuel",
+      "it": "Immanuel (nome)"
+    },
+    {
+      "en": "Kant",
+      "it": "Kant (cognome)"
+    },
+    {
+      "en": "later",
+      "it": "poi"
+    },
+    {
+      "en": "said",
+      "it": "disse"
+    },
+    {
+      "en": "reading",
+      "it": "leggere"
+    },
+    {
+      "en": "woke",
+      "it": "svegliò"
+    },
+    {
+      "en": "dogmatic",
+      "it": "dogmatico"
+    },
+    {
+      "en": "slumber",
+      "it": "sonno"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    }
+  ]
+}

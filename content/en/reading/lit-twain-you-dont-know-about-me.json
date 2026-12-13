@@ -1,0 +1,903 @@
+{
+  "id": "en.reading.lit-twain-you-dont-know-about-me",
+  "level": "C1",
+  "topic": "authors",
+  "title": "You Don't Know About Me",
+  "titleIt": "Voi non mi conoscete",
+  "voice": "en-US-Neural2-J",
+  "source": {
+    "work": "Adventures of Huckleberry Finn",
+    "year": 1884,
+    "where": "Capitolo 1",
+    "url": "https://www.gutenberg.org/ebooks/76"
+  },
+  "sentences": [
+    {
+      "en": "You don't know about me without you have read a book by the name of The Adventures of Tom Sawyer; but that ain't no matter.",
+      "it": "Voi non mi conoscete, a meno che non avete letto un libro che si chiama Le avventure di Tom Sawyer; ma questo non importa."
+    },
+    {
+      "en": "That book was made by Mr. Mark Twain, and he told the truth, mainly.",
+      "it": "Quel libro l'ha fatto il signor Mark Twain, e ha detto la verità, più che altro."
+    },
+    {
+      "en": "There was things which he stretched, but mainly he told the truth.",
+      "it": "C'erano cose che ha gonfiato, ma più che altro ha detto la verità."
+    },
+    {
+      "en": "That is nothing.",
+      "it": "Non è niente."
+    },
+    {
+      "en": "I never seen anybody but lied one time or another, without it was Aunt Polly, or the widow, or maybe Mary.",
+      "it": "Non ho mai visto nessuno che non ha detto una bugia una volta o l'altra, a parte zia Polly, o la vedova, o forse Mary."
+    },
+    {
+      "en": "Aunt Polly—Tom's Aunt Polly, she is—and Mary, and the Widow Douglas is all told about in that book, which is mostly a true book, with some stretchers, as I said before.",
+      "it": "Zia Polly, che è la zia di Tom, e Mary, e la vedova Douglas, ci sono tutte in quel libro, che è un libro più che altro vero, con qualche frottola, come ho detto prima."
+    },
+    {
+      "en": "Now the way that the book winds up is this: Tom and me found the money that the robbers hid in the cave, and it made us rich.",
+      "it": "Ora, il libro finisce così: io e Tom abbiamo trovato i soldi che i ladri avevano nascosto nella grotta, e siamo diventati ricchi.",
+      "p": true
+    },
+    {
+      "en": "We got six thousand dollars apiece—all gold.",
+      "it": "Abbiamo avuto seimila dollari a testa, tutti in oro."
+    },
+    {
+      "en": "It was an awful sight of money when it was piled up.",
+      "it": "Era una montagna tremenda di soldi, quando erano ammucchiati."
+    },
+    {
+      "en": "Well, Judge Thatcher he took it and put it out at interest, and it fetched us a dollar a day apiece all the year round—more than a body could tell what to do with.",
+      "it": "Be', il giudice Thatcher li ha presi e li ha messi a interesse, e ci rendevano un dollaro al giorno a testa tutto l'anno: più di quanto uno sapesse cosa farci."
+    },
+    {
+      "en": "The Widow Douglas she took me for her son, and allowed she would sivilize me; but it was rough living in the house all the time, considering how dismal regular and decent the widow was in all her ways; and so when I couldn't stand it no longer I lit out.",
+      "it": "La vedova Douglas mi ha preso come figlio e diceva che mi avrebbe civilizzato; ma era dura vivere in casa tutto il tempo, visto quanto era tristemente regolare e per bene la vedova in tutte le sue abitudini; e così, quando non ce l'ho fatta più, me la sono filata."
+    },
+    {
+      "en": "I got into my old rags and my sugar-hogshead again, and was free and satisfied.",
+      "it": "Mi sono rimesso i miei vecchi stracci e sono tornato nel mio barile da zucchero, ed ero libero e contento."
+    },
+    {
+      "en": "But Tom Sawyer he hunted me up and said he was going to start a band of robbers, and I might join if I would go back to the widow and be respectable.",
+      "it": "Ma Tom Sawyer mi è venuto a cercare e ha detto che voleva fondare una banda di ladri, e che potevo entrarci se tornavo dalla vedova e diventavo rispettabile."
+    },
+    {
+      "en": "So I went back.",
+      "it": "Così sono tornato."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "you don't know about me",
+      "it": "voi non mi conoscete"
+    },
+    {
+      "en": "without you have read",
+      "it": "a meno che non avete letto (without qui significa unless)"
+    },
+    {
+      "en": "by the name of",
+      "it": "che si chiama"
+    },
+    {
+      "en": "The Adventures of Tom Sawyer",
+      "it": "Le avventure di Tom Sawyer"
+    },
+    {
+      "en": "that ain't no matter",
+      "it": "questo non importa (doppia negazione popolare)"
+    },
+    {
+      "en": "was made by",
+      "it": "l'ha fatto"
+    },
+    {
+      "en": "Mr. Mark Twain",
+      "it": "il signor Mark Twain"
+    },
+    {
+      "en": "he told the truth",
+      "it": "ha detto la verità"
+    },
+    {
+      "en": "there was things",
+      "it": "c'erano cose (grammatica popolare per there were)"
+    },
+    {
+      "en": "which he stretched",
+      "it": "che ha gonfiato, esagerato"
+    },
+    {
+      "en": "that is nothing",
+      "it": "non è niente"
+    },
+    {
+      "en": "I never seen anybody",
+      "it": "non ho mai visto nessuno (popolare per I have never seen)"
+    },
+    {
+      "en": "but lied",
+      "it": "che non ha detto una bugia"
+    },
+    {
+      "en": "one time or another",
+      "it": "una volta o l'altra"
+    },
+    {
+      "en": "without it was",
+      "it": "a parte, tranne"
+    },
+    {
+      "en": "Aunt Polly",
+      "it": "zia Polly"
+    },
+    {
+      "en": "the widow",
+      "it": "la vedova"
+    },
+    {
+      "en": "Tom's Aunt Polly, she is",
+      "it": "che è la zia di Tom"
+    },
+    {
+      "en": "the Widow Douglas",
+      "it": "la vedova Douglas"
+    },
+    {
+      "en": "is all told about",
+      "it": "ci sono tutte, se ne parla"
+    },
+    {
+      "en": "mostly a true book",
+      "it": "un libro più che altro vero"
+    },
+    {
+      "en": "with some stretchers",
+      "it": "con qualche frottola"
+    },
+    {
+      "en": "as I said before",
+      "it": "come ho detto prima"
+    },
+    {
+      "en": "the way that the book winds up",
+      "it": "il modo in cui il libro finisce"
+    },
+    {
+      "en": "winds up",
+      "it": "finisce"
+    },
+    {
+      "en": "Tom and me",
+      "it": "io e Tom (popolare per Tom and I)"
+    },
+    {
+      "en": "found the money",
+      "it": "abbiamo trovato i soldi"
+    },
+    {
+      "en": "the robbers hid in the cave",
+      "it": "i ladri avevano nascosto nella grotta"
+    },
+    {
+      "en": "made us rich",
+      "it": "ci ha resi ricchi"
+    },
+    {
+      "en": "six thousand dollars apiece",
+      "it": "seimila dollari a testa"
+    },
+    {
+      "en": "all gold",
+      "it": "tutti in oro"
+    },
+    {
+      "en": "an awful sight of money",
+      "it": "una montagna tremenda di soldi"
+    },
+    {
+      "en": "when it was piled up",
+      "it": "quando erano ammucchiati"
+    },
+    {
+      "en": "Judge Thatcher",
+      "it": "il giudice Thatcher"
+    },
+    {
+      "en": "put it out at interest",
+      "it": "li ha messi a interesse"
+    },
+    {
+      "en": "fetched us",
+      "it": "ci rendeva"
+    },
+    {
+      "en": "a dollar a day apiece",
+      "it": "un dollaro al giorno a testa"
+    },
+    {
+      "en": "all the year round",
+      "it": "tutto l'anno"
+    },
+    {
+      "en": "more than a body could tell what to do with",
+      "it": "più di quanto uno sapesse cosa farci"
+    },
+    {
+      "en": "took me for her son",
+      "it": "mi ha preso come figlio"
+    },
+    {
+      "en": "allowed she would sivilize me",
+      "it": "diceva che mi avrebbe civilizzato"
+    },
+    {
+      "en": "it was rough living in the house",
+      "it": "era dura vivere in casa"
+    },
+    {
+      "en": "all the time",
+      "it": "tutto il tempo"
+    },
+    {
+      "en": "considering how dismal regular and decent",
+      "it": "visto quanto era tristemente regolare e per bene"
+    },
+    {
+      "en": "in all her ways",
+      "it": "in tutte le sue abitudini"
+    },
+    {
+      "en": "when I couldn't stand it no longer",
+      "it": "quando non ce l'ho fatta più"
+    },
+    {
+      "en": "I lit out",
+      "it": "me la sono filata"
+    },
+    {
+      "en": "got into my old rags",
+      "it": "mi sono rimesso i miei vecchi stracci"
+    },
+    {
+      "en": "my sugar-hogshead",
+      "it": "il mio barile da zucchero (dove dormiva)"
+    },
+    {
+      "en": "free and satisfied",
+      "it": "libero e contento"
+    },
+    {
+      "en": "hunted me up",
+      "it": "mi è venuto a cercare"
+    },
+    {
+      "en": "was going to start a band of robbers",
+      "it": "voleva fondare una banda di ladri"
+    },
+    {
+      "en": "I might join",
+      "it": "potevo entrarci"
+    },
+    {
+      "en": "go back to the widow",
+      "it": "tornavo dalla vedova"
+    },
+    {
+      "en": "be respectable",
+      "it": "diventavo rispettabile"
+    },
+    {
+      "en": "so I went back",
+      "it": "così sono tornato"
+    },
+    {
+      "en": "know",
+      "it": "conoscere, sapere"
+    },
+    {
+      "en": "without",
+      "it": "a meno che, senza"
+    },
+    {
+      "en": "read",
+      "it": "letto"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "Adventures",
+      "it": "avventure"
+    },
+    {
+      "en": "Tom",
+      "it": "Tom (nome)"
+    },
+    {
+      "en": "Sawyer",
+      "it": "Sawyer (cognome)"
+    },
+    {
+      "en": "ain't",
+      "it": "non è (forma popolare)"
+    },
+    {
+      "en": "matter",
+      "it": "importanza"
+    },
+    {
+      "en": "made",
+      "it": "fatto"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Mark",
+      "it": "Mark (nome)"
+    },
+    {
+      "en": "Twain",
+      "it": "Twain (cognome)"
+    },
+    {
+      "en": "told",
+      "it": "disse, detto"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "mainly",
+      "it": "più che altro, principalmente"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "stretched",
+      "it": "gonfiato, esagerato"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "seen",
+      "it": "visto (popolare per saw)"
+    },
+    {
+      "en": "anybody",
+      "it": "nessuno, chiunque"
+    },
+    {
+      "en": "lied",
+      "it": "mentito"
+    },
+    {
+      "en": "time",
+      "it": "volta"
+    },
+    {
+      "en": "another",
+      "it": "altra"
+    },
+    {
+      "en": "Aunt",
+      "it": "zia"
+    },
+    {
+      "en": "Polly",
+      "it": "Polly (nome)"
+    },
+    {
+      "en": "widow",
+      "it": "vedova"
+    },
+    {
+      "en": "maybe",
+      "it": "forse"
+    },
+    {
+      "en": "Mary",
+      "it": "Mary (nome)"
+    },
+    {
+      "en": "Tom's",
+      "it": "di Tom"
+    },
+    {
+      "en": "Douglas",
+      "it": "Douglas (cognome)"
+    },
+    {
+      "en": "mostly",
+      "it": "più che altro"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "stretchers",
+      "it": "frottole, esagerazioni"
+    },
+    {
+      "en": "said",
+      "it": "detto"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "winds",
+      "it": "finisce (winds up)"
+    },
+    {
+      "en": "found",
+      "it": "trovato"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "robbers",
+      "it": "ladri, rapinatori"
+    },
+    {
+      "en": "hid",
+      "it": "nascosero"
+    },
+    {
+      "en": "cave",
+      "it": "grotta"
+    },
+    {
+      "en": "rich",
+      "it": "ricco"
+    },
+    {
+      "en": "got",
+      "it": "avemmo"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "dollars",
+      "it": "dollari"
+    },
+    {
+      "en": "apiece",
+      "it": "a testa"
+    },
+    {
+      "en": "gold",
+      "it": "oro"
+    },
+    {
+      "en": "awful",
+      "it": "tremendo"
+    },
+    {
+      "en": "sight",
+      "it": "quantità (popolare)"
+    },
+    {
+      "en": "piled",
+      "it": "ammucchiato"
+    },
+    {
+      "en": "well",
+      "it": "be'"
+    },
+    {
+      "en": "Judge",
+      "it": "giudice"
+    },
+    {
+      "en": "Thatcher",
+      "it": "Thatcher (cognome)"
+    },
+    {
+      "en": "took",
+      "it": "prese"
+    },
+    {
+      "en": "put",
+      "it": "mise"
+    },
+    {
+      "en": "interest",
+      "it": "interesse"
+    },
+    {
+      "en": "fetched",
+      "it": "rese, fruttò"
+    },
+    {
+      "en": "dollar",
+      "it": "dollaro"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "round",
+      "it": "intorno (all the year round: tutto l'anno)"
+    },
+    {
+      "en": "body",
+      "it": "persona, uno (popolare)"
+    },
+    {
+      "en": "tell",
+      "it": "sapere, capire"
+    },
+    {
+      "en": "son",
+      "it": "figlio"
+    },
+    {
+      "en": "allowed",
+      "it": "diceva, sosteneva (popolare)"
+    },
+    {
+      "en": "sivilize",
+      "it": "civilizzare (grafia sbagliata di civilize)"
+    },
+    {
+      "en": "rough",
+      "it": "duro"
+    },
+    {
+      "en": "living",
+      "it": "vivere"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "considering",
+      "it": "visto, considerando"
+    },
+    {
+      "en": "dismal",
+      "it": "triste, tetro"
+    },
+    {
+      "en": "regular",
+      "it": "regolare"
+    },
+    {
+      "en": "decent",
+      "it": "per bene"
+    },
+    {
+      "en": "ways",
+      "it": "abitudini, modi"
+    },
+    {
+      "en": "couldn't",
+      "it": "non potevo"
+    },
+    {
+      "en": "stand",
+      "it": "sopportare"
+    },
+    {
+      "en": "longer",
+      "it": "più (no longer: non più)"
+    },
+    {
+      "en": "lit",
+      "it": "filai (lit out: me la filai)"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "rags",
+      "it": "stracci"
+    },
+    {
+      "en": "sugar-hogshead",
+      "it": "barile da zucchero"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "satisfied",
+      "it": "contento, soddisfatto"
+    },
+    {
+      "en": "hunted",
+      "it": "cercò (hunted up)"
+    },
+    {
+      "en": "going",
+      "it": "andando (was going to: stava per)"
+    },
+    {
+      "en": "start",
+      "it": "fondare, cominciare"
+    },
+    {
+      "en": "band",
+      "it": "banda"
+    },
+    {
+      "en": "join",
+      "it": "unirsi"
+    },
+    {
+      "en": "respectable",
+      "it": "rispettabile"
+    },
+    {
+      "en": "went",
+      "it": "andai"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "don't",
+      "it": "non (con i verbi)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    }
+  ]
+}

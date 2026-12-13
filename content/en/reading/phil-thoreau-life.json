@@ -1,0 +1,934 @@
+{
+  "id": "en.reading.phil-thoreau-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of Henry David Thoreau",
+  "titleIt": "La vita di Henry David Thoreau",
+  "voice": "en-US-Neural2-A",
+  "sentences": [
+    {
+      "en": "Henry David Thoreau was born on July 12, 1817, in Concord, Massachusetts, a small town near Boston that he hardly ever left.",
+      "it": "Henry David Thoreau nacque il 12 luglio 1817 a Concord, nel Massachusetts, una cittadina vicino a Boston che non lasciò quasi mai."
+    },
+    {
+      "en": "His family was not rich, but they managed to send him to Harvard, where he graduated in 1837.",
+      "it": "La sua famiglia non era ricca, ma riuscì a mandarlo a Harvard, dove si laureò nel 1837."
+    },
+    {
+      "en": "He then became a teacher in Concord, but he resigned after only two weeks because he refused to beat his pupils, as the school required.",
+      "it": "Poi diventò insegnante a Concord, ma si dimise dopo appena due settimane perché si rifiutava di picchiare gli alunni, come pretendeva la scuola."
+    },
+    {
+      "en": "For a few years, he ran a small private school with his brother John, taking the children on long walks to study nature.",
+      "it": "Per qualche anno diresse una piccola scuola privata con il fratello John, portando i bambini a fare lunghe passeggiate per studiare la natura."
+    },
+    {
+      "en": "His most important friendship was with the writer Ralph Waldo Emerson, who encouraged him to keep a journal and to become a writer.",
+      "it": "La sua amicizia più importante fu quella con lo scrittore Ralph Waldo Emerson, che lo incoraggiò a tenere un diario e a diventare scrittore.",
+      "p": true
+    },
+    {
+      "en": "Thoreau earned his living in many different ways: he worked in his father's pencil factory, did repairs in Emerson's house, and later worked as a land surveyor.",
+      "it": "Thoreau si guadagnò da vivere in molti modi diversi: lavorò nella fabbrica di matite del padre, fece riparazioni in casa di Emerson e più tardi lavorò come agrimensore."
+    },
+    {
+      "en": "On July 4, 1845, he moved into a small cabin he had built himself on Emerson's land, near Walden Pond, and he lived there for two years and two months.",
+      "it": "Il 4 luglio 1845 andò ad abitare in una piccola capanna che aveva costruito da solo su un terreno di Emerson, vicino al lago di Walden, e ci visse per due anni e due mesi."
+    },
+    {
+      "en": "During this period, he spent a night in jail because he refused to pay a tax to a government that supported slavery and an unjust war against Mexico.",
+      "it": "In quel periodo passò una notte in prigione perché si rifiutò di pagare una tassa a un governo che sosteneva la schiavitù e una guerra ingiusta contro il Messico."
+    },
+    {
+      "en": "His first book sold so badly that the publisher sent back most of the copies, and Thoreau joked that he now owned a library of about nine hundred books, more than seven hundred of which he had written himself.",
+      "it": "Il suo primo libro vendette così poco che l'editore gli rimandò indietro gran parte delle copie, e Thoreau scherzava di possedere ormai una biblioteca di circa novecento libri, di cui più di settecento scritti da lui.",
+      "p": true
+    },
+    {
+      "en": "He was a passionate opponent of slavery and helped people escaping from the South to reach freedom in Canada.",
+      "it": "Fu un appassionato oppositore della schiavitù e aiutò persone in fuga dal Sud a raggiungere la libertà in Canada."
+    },
+    {
+      "en": "He died of tuberculosis in Concord on May 6, 1862, at the age of forty-four, almost unknown outside his town.",
+      "it": "Morì di tubercolosi a Concord il 6 maggio 1862, a quarantaquattro anni, quasi sconosciuto fuori dalla sua città."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Henry David Thoreau",
+      "it": "Henry David Thoreau"
+    },
+    {
+      "en": "was born on July 12, 1817",
+      "it": "nacque il 12 luglio 1817"
+    },
+    {
+      "en": "Concord, Massachusetts",
+      "it": "Concord, nel Massachusetts"
+    },
+    {
+      "en": "a small town near Boston",
+      "it": "una cittadina vicino a Boston"
+    },
+    {
+      "en": "that he hardly ever left",
+      "it": "che non lasciò quasi mai"
+    },
+    {
+      "en": "managed to send him to Harvard",
+      "it": "riuscì a mandarlo a Harvard"
+    },
+    {
+      "en": "he graduated in 1837",
+      "it": "si laureò nel 1837"
+    },
+    {
+      "en": "became a teacher",
+      "it": "diventò insegnante"
+    },
+    {
+      "en": "he resigned after only two weeks",
+      "it": "si dimise dopo appena due settimane"
+    },
+    {
+      "en": "refused to beat his pupils",
+      "it": "si rifiutava di picchiare gli alunni"
+    },
+    {
+      "en": "as the school required",
+      "it": "come pretendeva la scuola"
+    },
+    {
+      "en": "for a few years",
+      "it": "per qualche anno"
+    },
+    {
+      "en": "ran a small private school",
+      "it": "diresse una piccola scuola privata"
+    },
+    {
+      "en": "his brother John",
+      "it": "il fratello John"
+    },
+    {
+      "en": "taking the children on long walks",
+      "it": "portando i bambini a fare lunghe passeggiate"
+    },
+    {
+      "en": "to study nature",
+      "it": "per studiare la natura"
+    },
+    {
+      "en": "his most important friendship",
+      "it": "la sua amicizia più importante"
+    },
+    {
+      "en": "the writer Ralph Waldo Emerson",
+      "it": "lo scrittore Ralph Waldo Emerson"
+    },
+    {
+      "en": "encouraged him to keep a journal",
+      "it": "lo incoraggiò a tenere un diario"
+    },
+    {
+      "en": "to become a writer",
+      "it": "a diventare scrittore"
+    },
+    {
+      "en": "earned his living",
+      "it": "si guadagnò da vivere"
+    },
+    {
+      "en": "in many different ways",
+      "it": "in molti modi diversi"
+    },
+    {
+      "en": "his father's pencil factory",
+      "it": "la fabbrica di matite del padre"
+    },
+    {
+      "en": "did repairs in Emerson's house",
+      "it": "fece riparazioni in casa di Emerson"
+    },
+    {
+      "en": "worked as a land surveyor",
+      "it": "lavorò come agrimensore"
+    },
+    {
+      "en": "on July 4, 1845",
+      "it": "il 4 luglio 1845"
+    },
+    {
+      "en": "moved into a small cabin",
+      "it": "andò ad abitare in una piccola capanna"
+    },
+    {
+      "en": "he had built himself",
+      "it": "che aveva costruito da solo"
+    },
+    {
+      "en": "on Emerson's land",
+      "it": "su un terreno di Emerson"
+    },
+    {
+      "en": "near Walden Pond",
+      "it": "vicino al lago di Walden"
+    },
+    {
+      "en": "for two years and two months",
+      "it": "per due anni e due mesi"
+    },
+    {
+      "en": "during this period",
+      "it": "in quel periodo"
+    },
+    {
+      "en": "spent a night in jail",
+      "it": "passò una notte in prigione"
+    },
+    {
+      "en": "refused to pay a tax",
+      "it": "si rifiutò di pagare una tassa"
+    },
+    {
+      "en": "supported slavery",
+      "it": "sosteneva la schiavitù"
+    },
+    {
+      "en": "an unjust war against Mexico",
+      "it": "una guerra ingiusta contro il Messico"
+    },
+    {
+      "en": "his first book",
+      "it": "il suo primo libro"
+    },
+    {
+      "en": "sold so badly that",
+      "it": "vendette così poco che"
+    },
+    {
+      "en": "the publisher sent back most of the copies",
+      "it": "l'editore gli rimandò indietro gran parte delle copie"
+    },
+    {
+      "en": "Thoreau joked that",
+      "it": "Thoreau scherzava che"
+    },
+    {
+      "en": "now owned a library",
+      "it": "possedeva ormai una biblioteca"
+    },
+    {
+      "en": "about nine hundred books",
+      "it": "circa novecento libri"
+    },
+    {
+      "en": "more than seven hundred of which",
+      "it": "di cui più di settecento"
+    },
+    {
+      "en": "he had written himself",
+      "it": "aveva scritto lui stesso"
+    },
+    {
+      "en": "a passionate opponent of slavery",
+      "it": "un appassionato oppositore della schiavitù"
+    },
+    {
+      "en": "people escaping from the South",
+      "it": "persone in fuga dal Sud"
+    },
+    {
+      "en": "to reach freedom in Canada",
+      "it": "a raggiungere la libertà in Canada"
+    },
+    {
+      "en": "died of tuberculosis",
+      "it": "morì di tubercolosi"
+    },
+    {
+      "en": "on May 6, 1862",
+      "it": "il 6 maggio 1862"
+    },
+    {
+      "en": "at the age of forty-four",
+      "it": "a quarantaquattro anni"
+    },
+    {
+      "en": "almost unknown outside his town",
+      "it": "quasi sconosciuto fuori dalla sua città"
+    },
+    {
+      "en": "outside",
+      "it": "fuori da"
+    },
+    {
+      "en": "Henry",
+      "it": "Henry (nome)"
+    },
+    {
+      "en": "David",
+      "it": "David (secondo nome)"
+    },
+    {
+      "en": "Thoreau",
+      "it": "Thoreau (cognome)"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "July",
+      "it": "luglio"
+    },
+    {
+      "en": "12",
+      "it": "12"
+    },
+    {
+      "en": "1817",
+      "it": "1817"
+    },
+    {
+      "en": "Concord",
+      "it": "Concord (cittadina del Massachusetts)"
+    },
+    {
+      "en": "Massachusetts",
+      "it": "Massachusetts (stato americano)"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "town",
+      "it": "cittadina"
+    },
+    {
+      "en": "near",
+      "it": "vicino a"
+    },
+    {
+      "en": "Boston",
+      "it": "Boston"
+    },
+    {
+      "en": "hardly",
+      "it": "quasi (hardly ever: quasi mai)"
+    },
+    {
+      "en": "ever",
+      "it": "mai"
+    },
+    {
+      "en": "left",
+      "it": "lasciò"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "rich",
+      "it": "ricco"
+    },
+    {
+      "en": "managed",
+      "it": "riuscì"
+    },
+    {
+      "en": "send",
+      "it": "mandare"
+    },
+    {
+      "en": "Harvard",
+      "it": "Harvard (università americana)"
+    },
+    {
+      "en": "graduated",
+      "it": "si laureò"
+    },
+    {
+      "en": "1837",
+      "it": "1837"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "teacher",
+      "it": "insegnante"
+    },
+    {
+      "en": "resigned",
+      "it": "si dimise"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "weeks",
+      "it": "settimane"
+    },
+    {
+      "en": "refused",
+      "it": "si rifiutò"
+    },
+    {
+      "en": "beat",
+      "it": "picchiare"
+    },
+    {
+      "en": "pupils",
+      "it": "alunni"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "required",
+      "it": "pretendeva"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "ran",
+      "it": "diresse"
+    },
+    {
+      "en": "private",
+      "it": "privato"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "John",
+      "it": "John (nome)"
+    },
+    {
+      "en": "taking",
+      "it": "portando"
+    },
+    {
+      "en": "children",
+      "it": "bambini"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "walks",
+      "it": "passeggiate"
+    },
+    {
+      "en": "study",
+      "it": "studiare"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "friendship",
+      "it": "amicizia"
+    },
+    {
+      "en": "writer",
+      "it": "scrittore"
+    },
+    {
+      "en": "Ralph",
+      "it": "Ralph (nome)"
+    },
+    {
+      "en": "Waldo",
+      "it": "Waldo (secondo nome)"
+    },
+    {
+      "en": "Emerson",
+      "it": "Emerson (cognome)"
+    },
+    {
+      "en": "encouraged",
+      "it": "incoraggiò"
+    },
+    {
+      "en": "keep",
+      "it": "tenere"
+    },
+    {
+      "en": "journal",
+      "it": "diario"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "earned",
+      "it": "guadagnò"
+    },
+    {
+      "en": "living",
+      "it": "vita (earn a living: guadagnarsi da vivere)"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "ways",
+      "it": "modi"
+    },
+    {
+      "en": "worked",
+      "it": "lavorò"
+    },
+    {
+      "en": "father's",
+      "it": "del padre"
+    },
+    {
+      "en": "pencil",
+      "it": "matita"
+    },
+    {
+      "en": "factory",
+      "it": "fabbrica"
+    },
+    {
+      "en": "repairs",
+      "it": "riparazioni"
+    },
+    {
+      "en": "Emerson's",
+      "it": "di Emerson"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "later",
+      "it": "più tardi"
+    },
+    {
+      "en": "land",
+      "it": "terreno, terra"
+    },
+    {
+      "en": "surveyor",
+      "it": "agrimensore"
+    },
+    {
+      "en": "4",
+      "it": "4"
+    },
+    {
+      "en": "1845",
+      "it": "1845"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferì"
+    },
+    {
+      "en": "cabin",
+      "it": "capanna"
+    },
+    {
+      "en": "built",
+      "it": "costruito"
+    },
+    {
+      "en": "himself",
+      "it": "da solo, lui stesso"
+    },
+    {
+      "en": "Walden",
+      "it": "Walden (nome del lago)"
+    },
+    {
+      "en": "Pond",
+      "it": "laghetto, stagno"
+    },
+    {
+      "en": "lived",
+      "it": "visse"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "period",
+      "it": "periodo"
+    },
+    {
+      "en": "spent",
+      "it": "passò"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "jail",
+      "it": "prigione"
+    },
+    {
+      "en": "pay",
+      "it": "pagare"
+    },
+    {
+      "en": "tax",
+      "it": "tassa"
+    },
+    {
+      "en": "government",
+      "it": "governo"
+    },
+    {
+      "en": "supported",
+      "it": "sosteneva"
+    },
+    {
+      "en": "slavery",
+      "it": "schiavitù"
+    },
+    {
+      "en": "unjust",
+      "it": "ingiusto"
+    },
+    {
+      "en": "war",
+      "it": "guerra"
+    },
+    {
+      "en": "Mexico",
+      "it": "Messico"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "sold",
+      "it": "vendette"
+    },
+    {
+      "en": "badly",
+      "it": "male"
+    },
+    {
+      "en": "publisher",
+      "it": "editore"
+    },
+    {
+      "en": "sent",
+      "it": "mandò (sent back: rimandò)"
+    },
+    {
+      "en": "most",
+      "it": "la maggior parte"
+    },
+    {
+      "en": "copies",
+      "it": "copie"
+    },
+    {
+      "en": "joked",
+      "it": "scherzava"
+    },
+    {
+      "en": "owned",
+      "it": "possedeva"
+    },
+    {
+      "en": "library",
+      "it": "biblioteca"
+    },
+    {
+      "en": "nine",
+      "it": "nove"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "passionate",
+      "it": "appassionato"
+    },
+    {
+      "en": "opponent",
+      "it": "oppositore"
+    },
+    {
+      "en": "helped",
+      "it": "aiutò"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "escaping",
+      "it": "fuggendo"
+    },
+    {
+      "en": "South",
+      "it": "Sud"
+    },
+    {
+      "en": "reach",
+      "it": "raggiungere"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "Canada",
+      "it": "Canada"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "tuberculosis",
+      "it": "tubercolosi"
+    },
+    {
+      "en": "May",
+      "it": "maggio"
+    },
+    {
+      "en": "6",
+      "it": "6"
+    },
+    {
+      "en": "1862",
+      "it": "1862"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "forty-four",
+      "it": "quarantaquattro"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "unknown",
+      "it": "sconosciuto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    }
+  ]
+}

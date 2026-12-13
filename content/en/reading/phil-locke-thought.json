@@ -1,0 +1,870 @@
+{
+  "id": "en.reading.phil-locke-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "A Blank Page",
+  "titleIt": "Un foglio bianco",
+  "voice": "en-GB-Wavenet-D",
+  "sentences": [
+    {
+      "en": "Where does our knowledge come from?",
+      "it": "Da dove viene la nostra conoscenza?"
+    },
+    {
+      "en": "Many philosophers before Locke believed that we are born with certain ideas already in our minds, such as the idea of God or the basic rules of logic.",
+      "it": "Molti filosofi prima di Locke pensavano che nasciamo con certe idee già nella mente, come l'idea di Dio o le regole fondamentali della logica."
+    },
+    {
+      "en": "Locke rejected this view completely.",
+      "it": "Locke rifiutò del tutto questa opinione."
+    },
+    {
+      "en": "He compared the mind of a newborn baby to a sheet of white paper, on which nothing has been written yet.",
+      "it": "Paragonò la mente di un neonato a un foglio di carta bianca su cui non è stato ancora scritto niente."
+    },
+    {
+      "en": "Everything we know, he argued, comes from experience: from what our senses tell us about the world, and from our reflection on what happens inside our own minds.",
+      "it": "Tutto ciò che sappiamo, sosteneva, viene dall'esperienza: da ciò che i sensi ci dicono del mondo e dalla nostra riflessione su ciò che accade nella nostra mente."
+    },
+    {
+      "en": "This approach, called empiricism, became one of the foundations of modern science.",
+      "it": "Questo approccio, chiamato empirismo, diventò uno dei fondamenti della scienza moderna."
+    },
+    {
+      "en": "His political ideas were just as revolutionary.",
+      "it": "Le sue idee politiche erano altrettanto rivoluzionarie.",
+      "p": true
+    },
+    {
+      "en": "At that time, many people believed that kings received their power directly from God and could not be questioned.",
+      "it": "A quell'epoca molti credevano che i re ricevessero il potere direttamente da Dio e non potessero essere messi in discussione."
+    },
+    {
+      "en": "Locke argued instead that all human beings are born free and equal, with natural rights to life, liberty, and property.",
+      "it": "Locke sosteneva invece che tutti gli esseri umani nascono liberi e uguali, con diritti naturali alla vita, alla libertà e alla proprietà."
+    },
+    {
+      "en": "People create governments only to protect these rights, so a government's power depends on the consent of the people.",
+      "it": "Le persone creano i governi solo per proteggere questi diritti, quindi il potere di un governo dipende dal consenso del popolo."
+    },
+    {
+      "en": "If a ruler becomes a tyrant and violates those rights, the people have the right to resist and to replace him.",
+      "it": "Se un sovrano diventa un tiranno e viola quei diritti, il popolo ha il diritto di resistere e di sostituirlo."
+    },
+    {
+      "en": "Locke also defended religious tolerance, arguing that the state should not force anyone to believe anything, because true faith cannot be imposed by violence.",
+      "it": "Locke difese anche la tolleranza religiosa, sostenendo che lo Stato non dovrebbe costringere nessuno a credere in qualcosa, perché la vera fede non si può imporre con la violenza.",
+      "p": true
+    },
+    {
+      "en": "Less than a century later, his ideas inspired the American Declaration of Independence, which speaks of \"Life, Liberty and the pursuit of Happiness.\"",
+      "it": "Meno di un secolo dopo, le sue idee ispirarono la Dichiarazione d'indipendenza americana, che parla di «Vita, Libertà e ricerca della Felicità»."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "where does our knowledge come from",
+      "it": "da dove viene la nostra conoscenza"
+    },
+    {
+      "en": "many philosophers before Locke",
+      "it": "molti filosofi prima di Locke"
+    },
+    {
+      "en": "we are born with certain ideas",
+      "it": "nasciamo con certe idee"
+    },
+    {
+      "en": "already in our minds",
+      "it": "già nella mente"
+    },
+    {
+      "en": "the idea of God",
+      "it": "l'idea di Dio"
+    },
+    {
+      "en": "the basic rules of logic",
+      "it": "le regole fondamentali della logica"
+    },
+    {
+      "en": "rejected this view completely",
+      "it": "rifiutò del tutto questa opinione"
+    },
+    {
+      "en": "compared the mind of a newborn baby to",
+      "it": "paragonò la mente di un neonato a"
+    },
+    {
+      "en": "a sheet of white paper",
+      "it": "un foglio di carta bianca"
+    },
+    {
+      "en": "nothing has been written yet",
+      "it": "non è stato ancora scritto niente"
+    },
+    {
+      "en": "everything we know",
+      "it": "tutto ciò che sappiamo"
+    },
+    {
+      "en": "he argued",
+      "it": "sosteneva"
+    },
+    {
+      "en": "comes from experience",
+      "it": "viene dall'esperienza"
+    },
+    {
+      "en": "what our senses tell us about the world",
+      "it": "ciò che i sensi ci dicono del mondo"
+    },
+    {
+      "en": "our reflection on",
+      "it": "la nostra riflessione su"
+    },
+    {
+      "en": "what happens inside our own minds",
+      "it": "ciò che accade nella nostra mente"
+    },
+    {
+      "en": "this approach",
+      "it": "questo approccio"
+    },
+    {
+      "en": "called empiricism",
+      "it": "chiamato empirismo"
+    },
+    {
+      "en": "one of the foundations of modern science",
+      "it": "uno dei fondamenti della scienza moderna"
+    },
+    {
+      "en": "his political ideas",
+      "it": "le sue idee politiche"
+    },
+    {
+      "en": "just as revolutionary",
+      "it": "altrettanto rivoluzionarie"
+    },
+    {
+      "en": "at that time",
+      "it": "a quell'epoca"
+    },
+    {
+      "en": "many people believed that",
+      "it": "molti credevano che"
+    },
+    {
+      "en": "received their power directly from God",
+      "it": "ricevessero il potere direttamente da Dio"
+    },
+    {
+      "en": "could not be questioned",
+      "it": "non potessero essere messi in discussione"
+    },
+    {
+      "en": "argued instead that",
+      "it": "sosteneva invece che"
+    },
+    {
+      "en": "all human beings are born free and equal",
+      "it": "tutti gli esseri umani nascono liberi e uguali"
+    },
+    {
+      "en": "natural rights",
+      "it": "diritti naturali"
+    },
+    {
+      "en": "life, liberty, and property",
+      "it": "la vita, la libertà e la proprietà"
+    },
+    {
+      "en": "create governments",
+      "it": "creano i governi"
+    },
+    {
+      "en": "to protect these rights",
+      "it": "per proteggere questi diritti"
+    },
+    {
+      "en": "a government's power",
+      "it": "il potere di un governo"
+    },
+    {
+      "en": "depends on the consent of the people",
+      "it": "dipende dal consenso del popolo"
+    },
+    {
+      "en": "a ruler",
+      "it": "un sovrano"
+    },
+    {
+      "en": "becomes a tyrant",
+      "it": "diventa un tiranno"
+    },
+    {
+      "en": "violates those rights",
+      "it": "viola quei diritti"
+    },
+    {
+      "en": "the people have the right to resist",
+      "it": "il popolo ha il diritto di resistere"
+    },
+    {
+      "en": "to replace him",
+      "it": "di sostituirlo"
+    },
+    {
+      "en": "also defended religious tolerance",
+      "it": "difese anche la tolleranza religiosa"
+    },
+    {
+      "en": "the state should not force anyone",
+      "it": "lo Stato non dovrebbe costringere nessuno"
+    },
+    {
+      "en": "to believe anything",
+      "it": "a credere in qualcosa"
+    },
+    {
+      "en": "true faith",
+      "it": "la vera fede"
+    },
+    {
+      "en": "cannot be imposed by violence",
+      "it": "non si può imporre con la violenza"
+    },
+    {
+      "en": "less than a century later",
+      "it": "meno di un secolo dopo"
+    },
+    {
+      "en": "his ideas inspired",
+      "it": "le sue idee ispirarono"
+    },
+    {
+      "en": "the American Declaration of Independence",
+      "it": "la Dichiarazione d'indipendenza americana"
+    },
+    {
+      "en": "speaks of",
+      "it": "parla di"
+    },
+    {
+      "en": "the pursuit of Happiness",
+      "it": "la ricerca della felicità"
+    },
+    {
+      "en": "knowledge",
+      "it": "conoscenza"
+    },
+    {
+      "en": "come",
+      "it": "viene"
+    },
+    {
+      "en": "philosophers",
+      "it": "filosofi"
+    },
+    {
+      "en": "Locke",
+      "it": "Locke (cognome)"
+    },
+    {
+      "en": "believed",
+      "it": "pensavano"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "certain",
+      "it": "certo"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "minds",
+      "it": "menti"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "God",
+      "it": "Dio"
+    },
+    {
+      "en": "basic",
+      "it": "fondamentale"
+    },
+    {
+      "en": "rules",
+      "it": "regole"
+    },
+    {
+      "en": "logic",
+      "it": "logica"
+    },
+    {
+      "en": "rejected",
+      "it": "rifiutò"
+    },
+    {
+      "en": "view",
+      "it": "opinione"
+    },
+    {
+      "en": "completely",
+      "it": "del tutto"
+    },
+    {
+      "en": "compared",
+      "it": "paragonò"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "newborn",
+      "it": "neonato"
+    },
+    {
+      "en": "baby",
+      "it": "bambino"
+    },
+    {
+      "en": "sheet",
+      "it": "foglio"
+    },
+    {
+      "en": "white",
+      "it": "bianco"
+    },
+    {
+      "en": "paper",
+      "it": "carta"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "yet",
+      "it": "ancora"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "know",
+      "it": "sappiamo"
+    },
+    {
+      "en": "argued",
+      "it": "sosteneva"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "senses",
+      "it": "sensi"
+    },
+    {
+      "en": "tell",
+      "it": "dicono"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "reflection",
+      "it": "riflessione"
+    },
+    {
+      "en": "happens",
+      "it": "accade"
+    },
+    {
+      "en": "inside",
+      "it": "dentro"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "approach",
+      "it": "approccio"
+    },
+    {
+      "en": "called",
+      "it": "chiamato"
+    },
+    {
+      "en": "empiricism",
+      "it": "empirismo"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "foundations",
+      "it": "fondamenti"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "political",
+      "it": "politico"
+    },
+    {
+      "en": "revolutionary",
+      "it": "rivoluzionario"
+    },
+    {
+      "en": "time",
+      "it": "epoca"
+    },
+    {
+      "en": "people",
+      "it": "persone, popolo"
+    },
+    {
+      "en": "kings",
+      "it": "re"
+    },
+    {
+      "en": "received",
+      "it": "ricevevano"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "directly",
+      "it": "direttamente"
+    },
+    {
+      "en": "questioned",
+      "it": "messo in discussione"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "beings",
+      "it": "esseri"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "equal",
+      "it": "uguale"
+    },
+    {
+      "en": "natural",
+      "it": "naturale"
+    },
+    {
+      "en": "rights",
+      "it": "diritti"
+    },
+    {
+      "en": "liberty",
+      "it": "libertà"
+    },
+    {
+      "en": "property",
+      "it": "proprietà"
+    },
+    {
+      "en": "create",
+      "it": "creano"
+    },
+    {
+      "en": "governments",
+      "it": "governi"
+    },
+    {
+      "en": "protect",
+      "it": "proteggere"
+    },
+    {
+      "en": "government's",
+      "it": "di un governo"
+    },
+    {
+      "en": "depends",
+      "it": "dipende"
+    },
+    {
+      "en": "consent",
+      "it": "consenso"
+    },
+    {
+      "en": "ruler",
+      "it": "sovrano"
+    },
+    {
+      "en": "becomes",
+      "it": "diventa"
+    },
+    {
+      "en": "tyrant",
+      "it": "tiranno"
+    },
+    {
+      "en": "violates",
+      "it": "viola"
+    },
+    {
+      "en": "right",
+      "it": "diritto"
+    },
+    {
+      "en": "resist",
+      "it": "resistere"
+    },
+    {
+      "en": "replace",
+      "it": "sostituire"
+    },
+    {
+      "en": "defended",
+      "it": "difese"
+    },
+    {
+      "en": "religious",
+      "it": "religioso"
+    },
+    {
+      "en": "tolerance",
+      "it": "tolleranza"
+    },
+    {
+      "en": "arguing",
+      "it": "sostenendo"
+    },
+    {
+      "en": "state",
+      "it": "Stato"
+    },
+    {
+      "en": "force",
+      "it": "costringere"
+    },
+    {
+      "en": "anyone",
+      "it": "nessuno, chiunque"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "faith",
+      "it": "fede"
+    },
+    {
+      "en": "imposed",
+      "it": "imposto"
+    },
+    {
+      "en": "violence",
+      "it": "violenza"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "inspired",
+      "it": "ispirarono"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "Declaration",
+      "it": "Dichiarazione"
+    },
+    {
+      "en": "Independence",
+      "it": "indipendenza"
+    },
+    {
+      "en": "speaks",
+      "it": "parla"
+    },
+    {
+      "en": "Life",
+      "it": "vita"
+    },
+    {
+      "en": "pursuit",
+      "it": "ricerca"
+    },
+    {
+      "en": "Happiness",
+      "it": "felicità"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    }
+  ]
+}

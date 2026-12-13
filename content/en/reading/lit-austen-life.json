@@ -1,0 +1,951 @@
+{
+  "id": "en.reading.lit-austen-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of Jane Austen",
+  "titleIt": "La vita di Jane Austen",
+  "voice": "en-GB-Neural2-A",
+  "sentences": [
+    {
+      "en": "Jane Austen was born on December 16, 1775, in Steventon, a village in the south of England, where her father was the local clergyman.",
+      "it": "Jane Austen nacque il 16 dicembre 1775 a Steventon, un villaggio nel sud dell'Inghilterra, dove suo padre era il pastore della parrocchia."
+    },
+    {
+      "en": "She was the seventh of eight children, and her closest friend all her life was her only sister, Cassandra.",
+      "it": "Era la settima di otto figli e per tutta la vita la sua amica più cara fu l'unica sorella, Cassandra."
+    },
+    {
+      "en": "Jane went to school for only a few years, but her father had a large library, and she was free to read whatever she liked.",
+      "it": "Jane andò a scuola solo per pochi anni, ma il padre aveva una grande biblioteca e lei era libera di leggere tutto quello che voleva."
+    },
+    {
+      "en": "As a teenager, she was already writing funny stories and short novels to entertain her family.",
+      "it": "Da ragazza scriveva già racconti divertenti e brevi romanzi per far divertire la famiglia."
+    },
+    {
+      "en": "In 1801, the family moved to the fashionable city of Bath, a change that Jane did not welcome.",
+      "it": "Nel 1801 la famiglia si trasferì nell'elegante città di Bath, un cambiamento che Jane non accolse con piacere.",
+      "p": true
+    },
+    {
+      "en": "The following year, a wealthy young man asked her to marry him; she accepted, but the next morning she changed her mind.",
+      "it": "L'anno dopo un giovane ricco le chiese di sposarlo: lei accettò, ma la mattina dopo cambiò idea."
+    },
+    {
+      "en": "She never married, which was unusual for a woman of her class at the time.",
+      "it": "Non si sposò mai, cosa insolita per una donna del suo ceto a quell'epoca."
+    },
+    {
+      "en": "After her father's death in 1805, Jane, her mother, and Cassandra had little money and moved from one home to another.",
+      "it": "Dopo la morte del padre nel 1805, Jane, la madre e Cassandra avevano pochi soldi e si spostarono da una casa all'altra."
+    },
+    {
+      "en": "In 1809, her brother Edward offered them a cottage in the village of Chawton, and Jane finally had the peace she needed to write.",
+      "it": "Nel 1809 il fratello Edward offrì loro una casetta nel villaggio di Chawton, e Jane trovò finalmente la tranquillità che le serviva per scrivere.",
+      "p": true
+    },
+    {
+      "en": "Over the next few years, she published four novels, beginning with Sense and Sensibility in 1811 and Pride and Prejudice in 1813.",
+      "it": "Negli anni successivi pubblicò quattro romanzi, a cominciare da Ragione e sentimento nel 1811 e Orgoglio e pregiudizio nel 1813."
+    },
+    {
+      "en": "Her books did not carry her name: they were signed simply \"By a Lady.\"",
+      "it": "I suoi libri non portavano il suo nome: erano firmati semplicemente «Di una signora»."
+    },
+    {
+      "en": "Readers enjoyed them, and even the Prince Regent, the future King George IV, was a fan.",
+      "it": "I lettori li apprezzavano e perfino il principe reggente, il futuro re Giorgio IV, era un suo ammiratore."
+    },
+    {
+      "en": "In 1816, she became seriously ill, and she died in Winchester on July 18, 1817, at the age of forty-one.",
+      "it": "Nel 1816 si ammalò gravemente e morì a Winchester il 18 luglio 1817, a quarantuno anni.",
+      "p": true
+    },
+    {
+      "en": "She was buried in Winchester Cathedral, and only after her death did her brother Henry reveal to the public who the author of the novels was.",
+      "it": "Fu sepolta nella cattedrale di Winchester e solo dopo la sua morte il fratello Henry rivelò al pubblico chi fosse l'autrice dei romanzi."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Jane Austen",
+      "it": "Jane Austen"
+    },
+    {
+      "en": "was born",
+      "it": "nacque"
+    },
+    {
+      "en": "on December 16, 1775",
+      "it": "il 16 dicembre 1775"
+    },
+    {
+      "en": "in the south of England",
+      "it": "nel sud dell'Inghilterra"
+    },
+    {
+      "en": "the local clergyman",
+      "it": "il pastore della parrocchia"
+    },
+    {
+      "en": "the seventh of eight children",
+      "it": "la settima di otto figli"
+    },
+    {
+      "en": "her closest friend",
+      "it": "la sua amica più cara"
+    },
+    {
+      "en": "all her life",
+      "it": "per tutta la vita"
+    },
+    {
+      "en": "her only sister",
+      "it": "l'unica sorella"
+    },
+    {
+      "en": "went to school",
+      "it": "andò a scuola"
+    },
+    {
+      "en": "for only a few years",
+      "it": "solo per pochi anni"
+    },
+    {
+      "en": "a large library",
+      "it": "una grande biblioteca"
+    },
+    {
+      "en": "was free to read",
+      "it": "era libera di leggere"
+    },
+    {
+      "en": "whatever she liked",
+      "it": "tutto quello che voleva"
+    },
+    {
+      "en": "as a teenager",
+      "it": "da ragazza"
+    },
+    {
+      "en": "was already writing",
+      "it": "scriveva già"
+    },
+    {
+      "en": "funny stories",
+      "it": "racconti divertenti"
+    },
+    {
+      "en": "short novels",
+      "it": "brevi romanzi"
+    },
+    {
+      "en": "to entertain her family",
+      "it": "per far divertire la famiglia"
+    },
+    {
+      "en": "in 1801",
+      "it": "nel 1801"
+    },
+    {
+      "en": "the family moved to",
+      "it": "la famiglia si trasferì a"
+    },
+    {
+      "en": "the fashionable city of Bath",
+      "it": "l'elegante città di Bath"
+    },
+    {
+      "en": "did not welcome",
+      "it": "non accolse con piacere"
+    },
+    {
+      "en": "the following year",
+      "it": "l'anno dopo"
+    },
+    {
+      "en": "a wealthy young man",
+      "it": "un giovane ricco"
+    },
+    {
+      "en": "asked her to marry him",
+      "it": "le chiese di sposarlo"
+    },
+    {
+      "en": "the next morning",
+      "it": "la mattina dopo"
+    },
+    {
+      "en": "she changed her mind",
+      "it": "cambiò idea"
+    },
+    {
+      "en": "she never married",
+      "it": "non si sposò mai"
+    },
+    {
+      "en": "which was unusual",
+      "it": "cosa insolita"
+    },
+    {
+      "en": "a woman of her class",
+      "it": "una donna del suo ceto"
+    },
+    {
+      "en": "at the time",
+      "it": "a quell'epoca"
+    },
+    {
+      "en": "after her father's death",
+      "it": "dopo la morte del padre"
+    },
+    {
+      "en": "in 1805",
+      "it": "nel 1805"
+    },
+    {
+      "en": "had little money",
+      "it": "avevano pochi soldi"
+    },
+    {
+      "en": "from one home to another",
+      "it": "da una casa all'altra"
+    },
+    {
+      "en": "in 1809",
+      "it": "nel 1809"
+    },
+    {
+      "en": "offered them a cottage",
+      "it": "offrì loro una casetta"
+    },
+    {
+      "en": "the village of Chawton",
+      "it": "il villaggio di Chawton"
+    },
+    {
+      "en": "had the peace she needed to write",
+      "it": "trovò la tranquillità che le serviva per scrivere"
+    },
+    {
+      "en": "over the next few years",
+      "it": "negli anni successivi"
+    },
+    {
+      "en": "she published four novels",
+      "it": "pubblicò quattro romanzi"
+    },
+    {
+      "en": "beginning with",
+      "it": "a cominciare da"
+    },
+    {
+      "en": "Sense and Sensibility",
+      "it": "Ragione e sentimento"
+    },
+    {
+      "en": "in 1811",
+      "it": "nel 1811"
+    },
+    {
+      "en": "Pride and Prejudice",
+      "it": "Orgoglio e pregiudizio"
+    },
+    {
+      "en": "in 1813",
+      "it": "nel 1813"
+    },
+    {
+      "en": "did not carry her name",
+      "it": "non portavano il suo nome"
+    },
+    {
+      "en": "were signed simply",
+      "it": "erano firmati semplicemente"
+    },
+    {
+      "en": "by a Lady",
+      "it": "di una signora"
+    },
+    {
+      "en": "the Prince Regent",
+      "it": "il principe reggente"
+    },
+    {
+      "en": "the future King George IV",
+      "it": "il futuro re Giorgio IV"
+    },
+    {
+      "en": "was a fan",
+      "it": "era un suo ammiratore"
+    },
+    {
+      "en": "in 1816",
+      "it": "nel 1816"
+    },
+    {
+      "en": "she became seriously ill",
+      "it": "si ammalò gravemente"
+    },
+    {
+      "en": "on July 18, 1817",
+      "it": "il 18 luglio 1817"
+    },
+    {
+      "en": "at the age of forty-one",
+      "it": "a quarantuno anni"
+    },
+    {
+      "en": "was buried",
+      "it": "fu sepolta"
+    },
+    {
+      "en": "Winchester Cathedral",
+      "it": "la cattedrale di Winchester"
+    },
+    {
+      "en": "only after her death",
+      "it": "solo dopo la sua morte"
+    },
+    {
+      "en": "reveal to the public",
+      "it": "rivelò al pubblico"
+    },
+    {
+      "en": "who the author of the novels was",
+      "it": "chi fosse l'autrice dei romanzi"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "Jane",
+      "it": "Jane (nome)"
+    },
+    {
+      "en": "Austen",
+      "it": "Austen (cognome)"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "December",
+      "it": "dicembre"
+    },
+    {
+      "en": "16",
+      "it": "16"
+    },
+    {
+      "en": "1775",
+      "it": "1775"
+    },
+    {
+      "en": "Steventon",
+      "it": "Steventon (villaggio inglese)"
+    },
+    {
+      "en": "village",
+      "it": "villaggio"
+    },
+    {
+      "en": "south",
+      "it": "sud"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "local",
+      "it": "del posto"
+    },
+    {
+      "en": "clergyman",
+      "it": "pastore, ecclesiastico"
+    },
+    {
+      "en": "seventh",
+      "it": "settimo"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "children",
+      "it": "figli"
+    },
+    {
+      "en": "closest",
+      "it": "più vicino, più caro"
+    },
+    {
+      "en": "friend",
+      "it": "amica, amico"
+    },
+    {
+      "en": "only",
+      "it": "unico, solo"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "Cassandra",
+      "it": "Cassandra (nome)"
+    },
+    {
+      "en": "went",
+      "it": "andò"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "library",
+      "it": "biblioteca"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "read",
+      "it": "leggere"
+    },
+    {
+      "en": "whatever",
+      "it": "qualunque cosa"
+    },
+    {
+      "en": "liked",
+      "it": "voleva, piaceva"
+    },
+    {
+      "en": "teenager",
+      "it": "ragazza, adolescente"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "writing",
+      "it": "scrivendo"
+    },
+    {
+      "en": "funny",
+      "it": "divertente"
+    },
+    {
+      "en": "stories",
+      "it": "racconti"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "novels",
+      "it": "romanzi"
+    },
+    {
+      "en": "entertain",
+      "it": "divertire"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "1801",
+      "it": "1801"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferì"
+    },
+    {
+      "en": "fashionable",
+      "it": "elegante, alla moda"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "Bath",
+      "it": "Bath (città inglese)"
+    },
+    {
+      "en": "change",
+      "it": "cambiamento"
+    },
+    {
+      "en": "welcome",
+      "it": "accogliere con piacere"
+    },
+    {
+      "en": "following",
+      "it": "successivo"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "wealthy",
+      "it": "ricco"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "asked",
+      "it": "chiese"
+    },
+    {
+      "en": "marry",
+      "it": "sposare"
+    },
+    {
+      "en": "accepted",
+      "it": "accettò"
+    },
+    {
+      "en": "next",
+      "it": "seguente"
+    },
+    {
+      "en": "morning",
+      "it": "mattina"
+    },
+    {
+      "en": "changed",
+      "it": "cambiò"
+    },
+    {
+      "en": "mind",
+      "it": "idea, mente"
+    },
+    {
+      "en": "married",
+      "it": "sposato"
+    },
+    {
+      "en": "unusual",
+      "it": "insolito"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "class",
+      "it": "ceto, classe"
+    },
+    {
+      "en": "time",
+      "it": "epoca, tempo"
+    },
+    {
+      "en": "father's",
+      "it": "del padre"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "1805",
+      "it": "1805"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    },
+    {
+      "en": "little",
+      "it": "poco"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "1809",
+      "it": "1809"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "Edward",
+      "it": "Edward (nome)"
+    },
+    {
+      "en": "offered",
+      "it": "offrì"
+    },
+    {
+      "en": "cottage",
+      "it": "casetta di campagna"
+    },
+    {
+      "en": "Chawton",
+      "it": "Chawton (villaggio inglese)"
+    },
+    {
+      "en": "finally",
+      "it": "finalmente"
+    },
+    {
+      "en": "peace",
+      "it": "pace, tranquillità"
+    },
+    {
+      "en": "needed",
+      "it": "serviva"
+    },
+    {
+      "en": "write",
+      "it": "scrivere"
+    },
+    {
+      "en": "published",
+      "it": "pubblicò"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "beginning",
+      "it": "cominciando"
+    },
+    {
+      "en": "Sense",
+      "it": "ragione, buon senso"
+    },
+    {
+      "en": "Sensibility",
+      "it": "sensibilità"
+    },
+    {
+      "en": "1811",
+      "it": "1811"
+    },
+    {
+      "en": "Pride",
+      "it": "orgoglio"
+    },
+    {
+      "en": "Prejudice",
+      "it": "pregiudizio"
+    },
+    {
+      "en": "1813",
+      "it": "1813"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "carry",
+      "it": "portare"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "signed",
+      "it": "firmato"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "Lady",
+      "it": "signora"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "enjoyed",
+      "it": "apprezzarono"
+    },
+    {
+      "en": "Prince",
+      "it": "principe"
+    },
+    {
+      "en": "Regent",
+      "it": "reggente"
+    },
+    {
+      "en": "future",
+      "it": "futuro"
+    },
+    {
+      "en": "King",
+      "it": "re"
+    },
+    {
+      "en": "George",
+      "it": "Giorgio"
+    },
+    {
+      "en": "IV",
+      "it": "quarto"
+    },
+    {
+      "en": "fan",
+      "it": "ammiratore"
+    },
+    {
+      "en": "1816",
+      "it": "1816"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "seriously",
+      "it": "gravemente"
+    },
+    {
+      "en": "ill",
+      "it": "malato"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "Winchester",
+      "it": "Winchester (città inglese)"
+    },
+    {
+      "en": "July",
+      "it": "luglio"
+    },
+    {
+      "en": "18",
+      "it": "18"
+    },
+    {
+      "en": "1817",
+      "it": "1817"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "forty-one",
+      "it": "quarantuno"
+    },
+    {
+      "en": "buried",
+      "it": "sepolto"
+    },
+    {
+      "en": "Cathedral",
+      "it": "cattedrale"
+    },
+    {
+      "en": "Henry",
+      "it": "Henry (nome)"
+    },
+    {
+      "en": "reveal",
+      "it": "rivelare"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "author",
+      "it": "autore, autrice"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    }
+  ]
+}

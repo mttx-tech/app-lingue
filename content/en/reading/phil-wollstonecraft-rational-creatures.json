@@ -1,0 +1,767 @@
+{
+  "id": "en.reading.phil-wollstonecraft-rational-creatures",
+  "level": "C1",
+  "topic": "authors",
+  "title": "Rational Creatures",
+  "titleIt": "Creature razionali",
+  "voice": "en-GB-Neural2-F",
+  "source": {
+    "work": "A Vindication of the Rights of Woman",
+    "year": 1792,
+    "where": "Introduzione",
+    "url": "https://www.gutenberg.org/ebooks/3420"
+  },
+  "sentences": [
+    {
+      "en": "My own sex, I hope, will excuse me, if I treat them like rational creatures, instead of flattering their fascinating graces, and viewing them as if they were in a state of perpetual childhood, unable to stand alone.",
+      "it": "Le persone del mio sesso, spero, mi scuseranno se le tratto da creature razionali, invece di lusingare le loro grazie affascinanti e di considerarle come se fossero in uno stato di perpetua infanzia, incapaci di reggersi da sole."
+    },
+    {
+      "en": "I earnestly wish to point out in what true dignity and human happiness consists—",
+      "it": "Desidero sinceramente mostrare in che cosa consistano la vera dignità e la felicità umana:"
+    },
+    {
+      "en": "I wish to persuade women to endeavour to acquire strength, both of mind and body,",
+      "it": "desidero convincere le donne a cercare di acquistare forza, sia della mente sia del corpo,"
+    },
+    {
+      "en": "and to convince them, that the soft phrases, susceptibility of heart, delicacy of sentiment, and refinement of taste, are almost synonymous with epithets of weakness,",
+      "it": "e persuaderle che le frasi dolci, la sensibilità del cuore, la delicatezza dei sentimenti e la raffinatezza del gusto sono quasi sinonimi di debolezza,"
+    },
+    {
+      "en": "and that those beings who are only the objects of pity and that kind of love, which has been termed its sister, will soon become objects of contempt.",
+      "it": "e che gli esseri che sono soltanto oggetto di pietà, e di quella specie d'amore che è stata definita sua sorella, diventeranno presto oggetto di disprezzo."
+    },
+    {
+      "en": "Dismissing then those pretty feminine phrases, which the men condescendingly use to soften our slavish dependence,",
+      "it": "Lasciando dunque da parte quelle graziose espressioni femminili che gli uomini usano con condiscendenza per addolcire la nostra dipendenza da schiave,",
+      "p": true
+    },
+    {
+      "en": "and despising that weak elegancy of mind, exquisite sensibility, and sweet docility of manners, supposed to be the sexual characteristics of the weaker vessel,",
+      "it": "e disprezzando quella debole eleganza della mente, quella squisita sensibilità e quella dolce docilità dei modi che si suppongono caratteristiche del sesso debole,"
+    },
+    {
+      "en": "I wish to show that elegance is inferior to virtue,",
+      "it": "desidero mostrare che l'eleganza è inferiore alla virtù,"
+    },
+    {
+      "en": "that the first object of laudable ambition is to obtain a character as a human being, regardless of the distinction of sex;",
+      "it": "che il primo scopo di un'ambizione lodevole è formarsi un carattere come essere umano, senza distinzione di sesso,"
+    },
+    {
+      "en": "and that secondary views should be brought to this simple touchstone.",
+      "it": "e che gli scopi secondari vanno misurati su questa semplice pietra di paragone."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "rational creatures",
+      "it": "creature razionali"
+    },
+    {
+      "en": "my own sex",
+      "it": "le persone del mio sesso"
+    },
+    {
+      "en": "I hope",
+      "it": "spero"
+    },
+    {
+      "en": "will excuse me",
+      "it": "mi scuseranno"
+    },
+    {
+      "en": "if I treat them like rational creatures",
+      "it": "se le tratto da creature razionali"
+    },
+    {
+      "en": "instead of flattering",
+      "it": "invece di lusingare"
+    },
+    {
+      "en": "their fascinating graces",
+      "it": "le loro grazie affascinanti"
+    },
+    {
+      "en": "viewing them as if",
+      "it": "considerarle come se"
+    },
+    {
+      "en": "a state of perpetual childhood",
+      "it": "uno stato di perpetua infanzia"
+    },
+    {
+      "en": "unable to stand alone",
+      "it": "incapaci di reggersi da sole"
+    },
+    {
+      "en": "I earnestly wish",
+      "it": "desidero sinceramente"
+    },
+    {
+      "en": "to point out",
+      "it": "mostrare"
+    },
+    {
+      "en": "true dignity and human happiness",
+      "it": "la vera dignità e la felicità umana"
+    },
+    {
+      "en": "I wish to persuade women",
+      "it": "desidero convincere le donne"
+    },
+    {
+      "en": "to endeavour to acquire strength",
+      "it": "a cercare di acquistare forza"
+    },
+    {
+      "en": "both of mind and body",
+      "it": "sia della mente sia del corpo"
+    },
+    {
+      "en": "to convince them",
+      "it": "persuaderle"
+    },
+    {
+      "en": "the soft phrases",
+      "it": "le frasi dolci"
+    },
+    {
+      "en": "susceptibility of heart",
+      "it": "la sensibilità del cuore"
+    },
+    {
+      "en": "delicacy of sentiment",
+      "it": "la delicatezza dei sentimenti"
+    },
+    {
+      "en": "refinement of taste",
+      "it": "la raffinatezza del gusto"
+    },
+    {
+      "en": "are almost synonymous with",
+      "it": "sono quasi sinonimi di"
+    },
+    {
+      "en": "epithets of weakness",
+      "it": "epiteti di debolezza"
+    },
+    {
+      "en": "the objects of pity",
+      "it": "oggetto di pietà"
+    },
+    {
+      "en": "that kind of love",
+      "it": "quella specie d'amore"
+    },
+    {
+      "en": "which has been termed its sister",
+      "it": "che è stata definita sua sorella"
+    },
+    {
+      "en": "will soon become",
+      "it": "diventeranno presto"
+    },
+    {
+      "en": "objects of contempt",
+      "it": "oggetto di disprezzo"
+    },
+    {
+      "en": "dismissing then",
+      "it": "lasciando dunque da parte"
+    },
+    {
+      "en": "those pretty feminine phrases",
+      "it": "quelle graziose espressioni femminili"
+    },
+    {
+      "en": "condescendingly use",
+      "it": "usano con condiscendenza"
+    },
+    {
+      "en": "to soften our slavish dependence",
+      "it": "per addolcire la nostra dipendenza da schiave"
+    },
+    {
+      "en": "despising that weak elegancy of mind",
+      "it": "disprezzando quella debole eleganza della mente"
+    },
+    {
+      "en": "exquisite sensibility",
+      "it": "squisita sensibilità"
+    },
+    {
+      "en": "sweet docility of manners",
+      "it": "dolce docilità dei modi"
+    },
+    {
+      "en": "supposed to be",
+      "it": "che si suppongono"
+    },
+    {
+      "en": "the sexual characteristics",
+      "it": "le caratteristiche del sesso"
+    },
+    {
+      "en": "the weaker vessel",
+      "it": "il sesso debole (espressione biblica)"
+    },
+    {
+      "en": "elegance is inferior to virtue",
+      "it": "l'eleganza è inferiore alla virtù"
+    },
+    {
+      "en": "the first object of laudable ambition",
+      "it": "il primo scopo di un'ambizione lodevole"
+    },
+    {
+      "en": "to obtain a character as a human being",
+      "it": "formarsi un carattere come essere umano"
+    },
+    {
+      "en": "regardless of the distinction of sex",
+      "it": "senza distinzione di sesso"
+    },
+    {
+      "en": "secondary views",
+      "it": "gli scopi secondari"
+    },
+    {
+      "en": "should be brought to",
+      "it": "vanno misurati su"
+    },
+    {
+      "en": "this simple touchstone",
+      "it": "questa semplice pietra di paragone"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "sex",
+      "it": "sesso"
+    },
+    {
+      "en": "hope",
+      "it": "spero"
+    },
+    {
+      "en": "excuse",
+      "it": "scusare"
+    },
+    {
+      "en": "treat",
+      "it": "tratto"
+    },
+    {
+      "en": "like",
+      "it": "come"
+    },
+    {
+      "en": "rational",
+      "it": "razionale"
+    },
+    {
+      "en": "creatures",
+      "it": "creature"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "flattering",
+      "it": "lusingare"
+    },
+    {
+      "en": "fascinating",
+      "it": "affascinante"
+    },
+    {
+      "en": "graces",
+      "it": "grazie"
+    },
+    {
+      "en": "viewing",
+      "it": "considerare"
+    },
+    {
+      "en": "state",
+      "it": "stato"
+    },
+    {
+      "en": "perpetual",
+      "it": "perpetuo"
+    },
+    {
+      "en": "childhood",
+      "it": "infanzia"
+    },
+    {
+      "en": "unable",
+      "it": "incapace"
+    },
+    {
+      "en": "stand",
+      "it": "reggersi"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    },
+    {
+      "en": "earnestly",
+      "it": "sinceramente"
+    },
+    {
+      "en": "wish",
+      "it": "desidero"
+    },
+    {
+      "en": "point",
+      "it": "indicare (point out: mostrare)"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "dignity",
+      "it": "dignità"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "happiness",
+      "it": "felicità"
+    },
+    {
+      "en": "consists",
+      "it": "consiste"
+    },
+    {
+      "en": "persuade",
+      "it": "convincere"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "endeavour",
+      "it": "sforzarsi (grafia britannica di endeavor)"
+    },
+    {
+      "en": "acquire",
+      "it": "acquistare"
+    },
+    {
+      "en": "strength",
+      "it": "forza"
+    },
+    {
+      "en": "both",
+      "it": "sia"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "body",
+      "it": "corpo"
+    },
+    {
+      "en": "convince",
+      "it": "persuadere"
+    },
+    {
+      "en": "soft",
+      "it": "dolce"
+    },
+    {
+      "en": "phrases",
+      "it": "frasi"
+    },
+    {
+      "en": "susceptibility",
+      "it": "sensibilità"
+    },
+    {
+      "en": "heart",
+      "it": "cuore"
+    },
+    {
+      "en": "delicacy",
+      "it": "delicatezza"
+    },
+    {
+      "en": "sentiment",
+      "it": "sentimento"
+    },
+    {
+      "en": "refinement",
+      "it": "raffinatezza"
+    },
+    {
+      "en": "taste",
+      "it": "gusto"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "synonymous",
+      "it": "sinonimo"
+    },
+    {
+      "en": "epithets",
+      "it": "epiteti"
+    },
+    {
+      "en": "weakness",
+      "it": "debolezza"
+    },
+    {
+      "en": "beings",
+      "it": "esseri"
+    },
+    {
+      "en": "only",
+      "it": "soltanto"
+    },
+    {
+      "en": "objects",
+      "it": "oggetti"
+    },
+    {
+      "en": "pity",
+      "it": "pietà"
+    },
+    {
+      "en": "kind",
+      "it": "specie"
+    },
+    {
+      "en": "love",
+      "it": "amore"
+    },
+    {
+      "en": "termed",
+      "it": "definito"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "soon",
+      "it": "presto"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "contempt",
+      "it": "disprezzo"
+    },
+    {
+      "en": "dismissing",
+      "it": "lasciando da parte"
+    },
+    {
+      "en": "pretty",
+      "it": "grazioso"
+    },
+    {
+      "en": "feminine",
+      "it": "femminile"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "condescendingly",
+      "it": "con condiscendenza"
+    },
+    {
+      "en": "use",
+      "it": "usano"
+    },
+    {
+      "en": "soften",
+      "it": "addolcire"
+    },
+    {
+      "en": "slavish",
+      "it": "da schiavo, servile"
+    },
+    {
+      "en": "dependence",
+      "it": "dipendenza"
+    },
+    {
+      "en": "despising",
+      "it": "disprezzando"
+    },
+    {
+      "en": "weak",
+      "it": "debole"
+    },
+    {
+      "en": "elegancy",
+      "it": "eleganza (forma antica di elegance)"
+    },
+    {
+      "en": "exquisite",
+      "it": "squisito"
+    },
+    {
+      "en": "sensibility",
+      "it": "sensibilità"
+    },
+    {
+      "en": "sweet",
+      "it": "dolce"
+    },
+    {
+      "en": "docility",
+      "it": "docilità"
+    },
+    {
+      "en": "manners",
+      "it": "modi"
+    },
+    {
+      "en": "supposed",
+      "it": "supposto"
+    },
+    {
+      "en": "sexual",
+      "it": "del sesso"
+    },
+    {
+      "en": "characteristics",
+      "it": "caratteristiche"
+    },
+    {
+      "en": "weaker",
+      "it": "più debole"
+    },
+    {
+      "en": "vessel",
+      "it": "vaso (qui: creatura)"
+    },
+    {
+      "en": "show",
+      "it": "mostrare"
+    },
+    {
+      "en": "elegance",
+      "it": "eleganza"
+    },
+    {
+      "en": "inferior",
+      "it": "inferiore"
+    },
+    {
+      "en": "virtue",
+      "it": "virtù"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "object",
+      "it": "scopo"
+    },
+    {
+      "en": "laudable",
+      "it": "lodevole"
+    },
+    {
+      "en": "ambition",
+      "it": "ambizione"
+    },
+    {
+      "en": "obtain",
+      "it": "ottenere"
+    },
+    {
+      "en": "character",
+      "it": "carattere"
+    },
+    {
+      "en": "being",
+      "it": "essere"
+    },
+    {
+      "en": "regardless",
+      "it": "senza riguardo"
+    },
+    {
+      "en": "distinction",
+      "it": "distinzione"
+    },
+    {
+      "en": "secondary",
+      "it": "secondario"
+    },
+    {
+      "en": "views",
+      "it": "scopi, vedute"
+    },
+    {
+      "en": "brought",
+      "it": "portato"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "touchstone",
+      "it": "pietra di paragone"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    }
+  ]
+}

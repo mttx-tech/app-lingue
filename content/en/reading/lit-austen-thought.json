@@ -1,0 +1,843 @@
+{
+  "id": "en.reading.lit-austen-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Love, Money, and Irony",
+  "titleIt": "Amore, denaro e ironia",
+  "voice": "en-GB-Neural2-A",
+  "sentences": [
+    {
+      "en": "Jane Austen's novels are often described as love stories, but that is only half the truth.",
+      "it": "I romanzi di Jane Austen sono spesso descritti come storie d'amore, ma è solo metà della verità."
+    },
+    {
+      "en": "They are also sharp, funny studies of a society in which money and social position decided almost everything.",
+      "it": "Sono anche studi acuti e divertenti di una società in cui il denaro e la posizione sociale decidevano quasi tutto."
+    },
+    {
+      "en": "In Austen's world, a woman from a respectable family could not have a profession, and she often could not inherit her father's house or land.",
+      "it": "Nel mondo di Austen una donna di buona famiglia non poteva avere una professione e spesso non poteva ereditare la casa o le terre del padre.",
+      "p": true
+    },
+    {
+      "en": "For many young women, therefore, marriage was not only a question of love but also the only way to avoid poverty.",
+      "it": "Per molte giovani donne, quindi, il matrimonio non era solo una questione d'amore, ma anche l'unico modo per evitare la povertà."
+    },
+    {
+      "en": "Austen understood this perfectly, and she never laughs at characters who marry for security.",
+      "it": "Austen lo capiva perfettamente e non ride mai dei personaggi che si sposano per sicurezza."
+    },
+    {
+      "en": "Yet her heroines insist on something more: they want to marry someone they can love and respect.",
+      "it": "Eppure le sue eroine pretendono qualcosa di più: vogliono sposare qualcuno che possano amare e rispettare."
+    },
+    {
+      "en": "Her most famous tool is irony.",
+      "it": "Il suo strumento più famoso è l'ironia.",
+      "p": true
+    },
+    {
+      "en": "Austen's narrator often says one thing while clearly meaning another, and the reader is invited to share the joke.",
+      "it": "La voce narrante di Austen spesso dice una cosa mentre intende chiaramente il contrario, e il lettore è invitato a condividere lo scherzo."
+    },
+    {
+      "en": "She was also one of the first English writers to move freely between the narrator's voice and a character's thoughts, a technique that later novelists would develop much further.",
+      "it": "Fu anche tra i primi scrittori inglesi a passare liberamente dalla voce del narratore ai pensieri di un personaggio, una tecnica che i romanzieri successivi avrebbero sviluppato molto di più."
+    },
+    {
+      "en": "Austen's heroines are not perfect.",
+      "it": "Le eroine di Austen non sono perfette.",
+      "p": true
+    },
+    {
+      "en": "They make mistakes, judge people too quickly, and must learn to see themselves honestly before they can be happy.",
+      "it": "Sbagliano, giudicano le persone troppo in fretta e devono imparare a guardarsi con onestà prima di poter essere felici."
+    },
+    {
+      "en": "In a letter to her niece, Austen wrote that \"three or four families in a country village\" were all a novelist needed.",
+      "it": "In una lettera alla nipote Austen scrisse che «tre o quattro famiglie in un villaggio di campagna» erano tutto ciò che serviva a una romanziera."
+    },
+    {
+      "en": "Her small world turned out to be big enough to show what people are like everywhere.",
+      "it": "Il suo piccolo mondo si è rivelato abbastanza grande da mostrare come sono le persone dappertutto."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Jane Austen's novels",
+      "it": "i romanzi di Jane Austen"
+    },
+    {
+      "en": "are often described as",
+      "it": "sono spesso descritti come"
+    },
+    {
+      "en": "love stories",
+      "it": "storie d'amore"
+    },
+    {
+      "en": "only half the truth",
+      "it": "solo metà della verità"
+    },
+    {
+      "en": "sharp, funny studies",
+      "it": "studi acuti e divertenti"
+    },
+    {
+      "en": "a society in which",
+      "it": "una società in cui"
+    },
+    {
+      "en": "social position",
+      "it": "posizione sociale"
+    },
+    {
+      "en": "decided almost everything",
+      "it": "decidevano quasi tutto"
+    },
+    {
+      "en": "in Austen's world",
+      "it": "nel mondo di Austen"
+    },
+    {
+      "en": "a woman from a respectable family",
+      "it": "una donna di buona famiglia"
+    },
+    {
+      "en": "could not have a profession",
+      "it": "non poteva avere una professione"
+    },
+    {
+      "en": "could not inherit",
+      "it": "non poteva ereditare"
+    },
+    {
+      "en": "her father's house or land",
+      "it": "la casa o le terre del padre"
+    },
+    {
+      "en": "young women",
+      "it": "giovani donne"
+    },
+    {
+      "en": "not only a question of love",
+      "it": "non solo una questione d'amore"
+    },
+    {
+      "en": "the only way to avoid poverty",
+      "it": "l'unico modo per evitare la povertà"
+    },
+    {
+      "en": "understood this perfectly",
+      "it": "lo capiva perfettamente"
+    },
+    {
+      "en": "laughs at",
+      "it": "ride di"
+    },
+    {
+      "en": "marry for security",
+      "it": "si sposano per sicurezza"
+    },
+    {
+      "en": "insist on something more",
+      "it": "pretendono qualcosa di più"
+    },
+    {
+      "en": "someone they can love and respect",
+      "it": "qualcuno che possano amare e rispettare"
+    },
+    {
+      "en": "her most famous tool",
+      "it": "il suo strumento più famoso"
+    },
+    {
+      "en": "Austen's narrator",
+      "it": "la voce narrante di Austen"
+    },
+    {
+      "en": "says one thing",
+      "it": "dice una cosa"
+    },
+    {
+      "en": "while clearly meaning another",
+      "it": "mentre intende chiaramente il contrario"
+    },
+    {
+      "en": "is invited to share the joke",
+      "it": "è invitato a condividere lo scherzo"
+    },
+    {
+      "en": "one of the first English writers",
+      "it": "tra i primi scrittori inglesi"
+    },
+    {
+      "en": "to move freely between",
+      "it": "passare liberamente da... a"
+    },
+    {
+      "en": "the narrator's voice",
+      "it": "la voce del narratore"
+    },
+    {
+      "en": "a character's thoughts",
+      "it": "i pensieri di un personaggio"
+    },
+    {
+      "en": "a technique that later novelists would develop",
+      "it": "una tecnica che i romanzieri successivi avrebbero sviluppato"
+    },
+    {
+      "en": "much further",
+      "it": "molto di più"
+    },
+    {
+      "en": "make mistakes",
+      "it": "sbagliano"
+    },
+    {
+      "en": "judge people too quickly",
+      "it": "giudicano le persone troppo in fretta"
+    },
+    {
+      "en": "must learn to see themselves honestly",
+      "it": "devono imparare a guardarsi con onestà"
+    },
+    {
+      "en": "before they can be happy",
+      "it": "prima di poter essere felici"
+    },
+    {
+      "en": "in a letter to her niece",
+      "it": "in una lettera alla nipote"
+    },
+    {
+      "en": "three or four families",
+      "it": "tre o quattro famiglie"
+    },
+    {
+      "en": "in a country village",
+      "it": "in un villaggio di campagna"
+    },
+    {
+      "en": "all a novelist needed",
+      "it": "tutto ciò che serviva a una romanziera"
+    },
+    {
+      "en": "turned out to be",
+      "it": "si è rivelato"
+    },
+    {
+      "en": "big enough to show",
+      "it": "abbastanza grande da mostrare"
+    },
+    {
+      "en": "what people are like",
+      "it": "come sono le persone"
+    },
+    {
+      "en": "love",
+      "it": "amore"
+    },
+    {
+      "en": "money",
+      "it": "denaro"
+    },
+    {
+      "en": "irony",
+      "it": "ironia"
+    },
+    {
+      "en": "Jane",
+      "it": "Jane (nome)"
+    },
+    {
+      "en": "Austen's",
+      "it": "di Austen"
+    },
+    {
+      "en": "novels",
+      "it": "romanzi"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "described",
+      "it": "descritto"
+    },
+    {
+      "en": "stories",
+      "it": "storie"
+    },
+    {
+      "en": "half",
+      "it": "metà"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "sharp",
+      "it": "acuto"
+    },
+    {
+      "en": "funny",
+      "it": "divertente"
+    },
+    {
+      "en": "studies",
+      "it": "studi"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "position",
+      "it": "posizione"
+    },
+    {
+      "en": "decided",
+      "it": "decidevano"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "respectable",
+      "it": "rispettabile"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "profession",
+      "it": "professione"
+    },
+    {
+      "en": "inherit",
+      "it": "ereditare"
+    },
+    {
+      "en": "father's",
+      "it": "del padre"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "land",
+      "it": "terre, terreno"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "therefore",
+      "it": "quindi"
+    },
+    {
+      "en": "marriage",
+      "it": "matrimonio"
+    },
+    {
+      "en": "question",
+      "it": "questione"
+    },
+    {
+      "en": "way",
+      "it": "modo"
+    },
+    {
+      "en": "avoid",
+      "it": "evitare"
+    },
+    {
+      "en": "poverty",
+      "it": "povertà"
+    },
+    {
+      "en": "Austen",
+      "it": "Austen"
+    },
+    {
+      "en": "understood",
+      "it": "capì"
+    },
+    {
+      "en": "perfectly",
+      "it": "perfettamente"
+    },
+    {
+      "en": "laughs",
+      "it": "ride"
+    },
+    {
+      "en": "characters",
+      "it": "personaggi"
+    },
+    {
+      "en": "marry",
+      "it": "sposarsi"
+    },
+    {
+      "en": "security",
+      "it": "sicurezza"
+    },
+    {
+      "en": "yet",
+      "it": "eppure"
+    },
+    {
+      "en": "heroines",
+      "it": "eroine"
+    },
+    {
+      "en": "insist",
+      "it": "pretendono, insistono"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "want",
+      "it": "vogliono"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "respect",
+      "it": "rispettare"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "tool",
+      "it": "strumento"
+    },
+    {
+      "en": "narrator",
+      "it": "narratore"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "clearly",
+      "it": "chiaramente"
+    },
+    {
+      "en": "meaning",
+      "it": "intendendo"
+    },
+    {
+      "en": "reader",
+      "it": "lettore"
+    },
+    {
+      "en": "invited",
+      "it": "invitato"
+    },
+    {
+      "en": "share",
+      "it": "condividere"
+    },
+    {
+      "en": "joke",
+      "it": "scherzo"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "writers",
+      "it": "scrittori"
+    },
+    {
+      "en": "move",
+      "it": "muoversi"
+    },
+    {
+      "en": "freely",
+      "it": "liberamente"
+    },
+    {
+      "en": "narrator's",
+      "it": "del narratore"
+    },
+    {
+      "en": "voice",
+      "it": "voce"
+    },
+    {
+      "en": "character's",
+      "it": "di un personaggio"
+    },
+    {
+      "en": "thoughts",
+      "it": "pensieri"
+    },
+    {
+      "en": "technique",
+      "it": "tecnica"
+    },
+    {
+      "en": "later",
+      "it": "successivo"
+    },
+    {
+      "en": "novelists",
+      "it": "romanzieri"
+    },
+    {
+      "en": "develop",
+      "it": "sviluppare"
+    },
+    {
+      "en": "further",
+      "it": "oltre, di più"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "make",
+      "it": "fanno"
+    },
+    {
+      "en": "mistakes",
+      "it": "errori"
+    },
+    {
+      "en": "judge",
+      "it": "giudicano"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "quickly",
+      "it": "in fretta"
+    },
+    {
+      "en": "learn",
+      "it": "imparare"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "themselves",
+      "it": "se stessi"
+    },
+    {
+      "en": "honestly",
+      "it": "con onestà"
+    },
+    {
+      "en": "happy",
+      "it": "felice"
+    },
+    {
+      "en": "letter",
+      "it": "lettera"
+    },
+    {
+      "en": "niece",
+      "it": "nipote (figlia del fratello o della sorella)"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "country",
+      "it": "campagna"
+    },
+    {
+      "en": "village",
+      "it": "villaggio"
+    },
+    {
+      "en": "novelist",
+      "it": "romanziere, romanziera"
+    },
+    {
+      "en": "needed",
+      "it": "serviva"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "turned",
+      "it": "si rivelò (turned out)"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "show",
+      "it": "mostrare"
+    },
+    {
+      "en": "everywhere",
+      "it": "dappertutto"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    }
+  ]
+}

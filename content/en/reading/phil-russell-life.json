@@ -1,0 +1,967 @@
+{
+  "id": "en.reading.phil-russell-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of Bertrand Russell",
+  "titleIt": "La vita di Bertrand Russell",
+  "voice": "en-GB-Neural2-D",
+  "sentences": [
+    {
+      "en": "Bertrand Russell was born in Wales on May 18, 1872, into one of the most famous aristocratic families in Britain; his grandfather had been prime minister twice.",
+      "it": "Bertrand Russell nacque in Galles il 18 maggio 1872, in una delle famiglie aristocratiche più famose della Gran Bretagna; suo nonno era stato due volte primo ministro."
+    },
+    {
+      "en": "Both his parents died before he was four, and he was raised by his strict grandmother in a large house near London.",
+      "it": "Entrambi i genitori morirono prima che lui compisse quattro anni, e fu cresciuto dalla severa nonna in una grande casa vicino a Londra."
+    },
+    {
+      "en": "He was a lonely child, but when his older brother taught him geometry at the age of eleven, he discovered a passion that changed his life.",
+      "it": "Era un bambino solitario, ma quando il fratello maggiore gli insegnò la geometria, a undici anni, scoprì una passione che gli cambiò la vita."
+    },
+    {
+      "en": "He studied mathematics and philosophy at Cambridge, and he spent ten years writing Principia Mathematica with his former teacher Alfred North Whitehead.",
+      "it": "Studiò matematica e filosofia a Cambridge e passò dieci anni a scrivere i Principia Mathematica con il suo ex professore Alfred North Whitehead.",
+      "p": true
+    },
+    {
+      "en": "Among his students was the young Ludwig Wittgenstein, who soon became one of the most important philosophers of the century.",
+      "it": "Tra i suoi studenti c'era il giovane Ludwig Wittgenstein, che diventò presto uno dei filosofi più importanti del secolo."
+    },
+    {
+      "en": "During the First World War, Russell campaigned against the war, lost his job at Cambridge, and spent six months in prison, where he wrote a book on the philosophy of mathematics.",
+      "it": "Durante la Prima guerra mondiale Russell fece campagna contro la guerra, perse il posto a Cambridge e passò sei mesi in prigione, dove scrisse un libro sulla filosofia della matematica."
+    },
+    {
+      "en": "After the war, he travelled to Soviet Russia, where he met Lenin and came back deeply disappointed, and then spent a year teaching in China.",
+      "it": "Dopo la guerra andò nella Russia sovietica, dove incontrò Lenin e tornò profondamente deluso, e poi passò un anno a insegnare in Cina.",
+      "p": true
+    },
+    {
+      "en": "He married four times, opened an experimental school with his second wife, and wrote dozens of popular books to earn a living.",
+      "it": "Si sposò quattro volte, aprì una scuola sperimentale con la seconda moglie e scrisse decine di libri divulgativi per guadagnarsi da vivere."
+    },
+    {
+      "en": "In 1940, a court in New York cancelled his appointment as a professor, because his views on marriage and sex were considered immoral.",
+      "it": "Nel 1940 un tribunale di New York annullò la sua nomina a professore, perché le sue idee sul matrimonio e sul sesso furono giudicate immorali."
+    },
+    {
+      "en": "Ten years later, he received the Nobel Prize in Literature.",
+      "it": "Dieci anni dopo ricevette il premio Nobel per la letteratura."
+    },
+    {
+      "en": "In his last decades, he became the leading voice of the campaign against nuclear weapons, and at the age of eighty-nine he was sent to prison again, for a week, for organizing a protest in London.",
+      "it": "Negli ultimi decenni diventò la voce principale della campagna contro le armi nucleari, e a ottantanove anni fu mandato di nuovo in prigione, per una settimana, per aver organizzato una protesta a Londra.",
+      "p": true
+    },
+    {
+      "en": "He died in Wales on February 2, 1970, at the age of ninety-seven, still writing and still arguing.",
+      "it": "Morì in Galles il 2 febbraio 1970, a novantasette anni, ancora intento a scrivere e a discutere."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Bertrand Russell",
+      "it": "Bertrand Russell"
+    },
+    {
+      "en": "was born in Wales",
+      "it": "nacque in Galles"
+    },
+    {
+      "en": "on May 18, 1872",
+      "it": "il 18 maggio 1872"
+    },
+    {
+      "en": "one of the most famous aristocratic families",
+      "it": "una delle famiglie aristocratiche più famose"
+    },
+    {
+      "en": "in Britain",
+      "it": "della Gran Bretagna"
+    },
+    {
+      "en": "his grandfather had been prime minister twice",
+      "it": "suo nonno era stato due volte primo ministro"
+    },
+    {
+      "en": "both his parents died",
+      "it": "entrambi i genitori morirono"
+    },
+    {
+      "en": "before he was four",
+      "it": "prima che compisse quattro anni"
+    },
+    {
+      "en": "was raised by his strict grandmother",
+      "it": "fu cresciuto dalla severa nonna"
+    },
+    {
+      "en": "a large house near London",
+      "it": "una grande casa vicino a Londra"
+    },
+    {
+      "en": "a lonely child",
+      "it": "un bambino solitario"
+    },
+    {
+      "en": "his older brother",
+      "it": "il fratello maggiore"
+    },
+    {
+      "en": "taught him geometry",
+      "it": "gli insegnò la geometria"
+    },
+    {
+      "en": "at the age of eleven",
+      "it": "a undici anni"
+    },
+    {
+      "en": "discovered a passion",
+      "it": "scoprì una passione"
+    },
+    {
+      "en": "that changed his life",
+      "it": "che gli cambiò la vita"
+    },
+    {
+      "en": "studied mathematics and philosophy",
+      "it": "studiò matematica e filosofia"
+    },
+    {
+      "en": "at Cambridge",
+      "it": "a Cambridge"
+    },
+    {
+      "en": "spent ten years writing",
+      "it": "passò dieci anni a scrivere"
+    },
+    {
+      "en": "Principia Mathematica",
+      "it": "Principia Mathematica (Principi della matematica, in latino)"
+    },
+    {
+      "en": "his former teacher",
+      "it": "il suo ex professore"
+    },
+    {
+      "en": "Alfred North Whitehead",
+      "it": "Alfred North Whitehead (matematico e filosofo inglese)"
+    },
+    {
+      "en": "among his students",
+      "it": "tra i suoi studenti"
+    },
+    {
+      "en": "the young Ludwig Wittgenstein",
+      "it": "il giovane Ludwig Wittgenstein (filosofo austriaco)"
+    },
+    {
+      "en": "soon became",
+      "it": "diventò presto"
+    },
+    {
+      "en": "one of the most important philosophers of the century",
+      "it": "uno dei filosofi più importanti del secolo"
+    },
+    {
+      "en": "during the First World War",
+      "it": "durante la Prima guerra mondiale"
+    },
+    {
+      "en": "campaigned against the war",
+      "it": "fece campagna contro la guerra"
+    },
+    {
+      "en": "lost his job at Cambridge",
+      "it": "perse il posto a Cambridge"
+    },
+    {
+      "en": "spent six months in prison",
+      "it": "passò sei mesi in prigione"
+    },
+    {
+      "en": "a book on the philosophy of mathematics",
+      "it": "un libro sulla filosofia della matematica"
+    },
+    {
+      "en": "after the war",
+      "it": "dopo la guerra"
+    },
+    {
+      "en": "travelled to Soviet Russia",
+      "it": "andò nella Russia sovietica"
+    },
+    {
+      "en": "met Lenin",
+      "it": "incontrò Lenin"
+    },
+    {
+      "en": "came back deeply disappointed",
+      "it": "tornò profondamente deluso"
+    },
+    {
+      "en": "spent a year teaching in China",
+      "it": "passò un anno a insegnare in Cina"
+    },
+    {
+      "en": "married four times",
+      "it": "si sposò quattro volte"
+    },
+    {
+      "en": "opened an experimental school",
+      "it": "aprì una scuola sperimentale"
+    },
+    {
+      "en": "with his second wife",
+      "it": "con la seconda moglie"
+    },
+    {
+      "en": "dozens of popular books",
+      "it": "decine di libri divulgativi"
+    },
+    {
+      "en": "to earn a living",
+      "it": "per guadagnarsi da vivere"
+    },
+    {
+      "en": "in 1940",
+      "it": "nel 1940"
+    },
+    {
+      "en": "a court in New York",
+      "it": "un tribunale di New York"
+    },
+    {
+      "en": "cancelled his appointment as a professor",
+      "it": "annullò la sua nomina a professore"
+    },
+    {
+      "en": "his views on marriage and sex",
+      "it": "le sue idee sul matrimonio e sul sesso"
+    },
+    {
+      "en": "were considered immoral",
+      "it": "furono giudicate immorali"
+    },
+    {
+      "en": "ten years later",
+      "it": "dieci anni dopo"
+    },
+    {
+      "en": "received the Nobel Prize in Literature",
+      "it": "ricevette il premio Nobel per la letteratura"
+    },
+    {
+      "en": "in his last decades",
+      "it": "negli ultimi decenni"
+    },
+    {
+      "en": "the leading voice",
+      "it": "la voce principale"
+    },
+    {
+      "en": "the campaign against nuclear weapons",
+      "it": "la campagna contro le armi nucleari"
+    },
+    {
+      "en": "at the age of eighty-nine",
+      "it": "a ottantanove anni"
+    },
+    {
+      "en": "was sent to prison again",
+      "it": "fu mandato di nuovo in prigione"
+    },
+    {
+      "en": "for a week",
+      "it": "per una settimana"
+    },
+    {
+      "en": "for organizing a protest in London",
+      "it": "per aver organizzato una protesta a Londra"
+    },
+    {
+      "en": "on February 2, 1970",
+      "it": "il 2 febbraio 1970"
+    },
+    {
+      "en": "at the age of ninety-seven",
+      "it": "a novantasette anni"
+    },
+    {
+      "en": "still writing and still arguing",
+      "it": "ancora intento a scrivere e a discutere"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "Bertrand",
+      "it": "Bertrand (nome)"
+    },
+    {
+      "en": "Russell",
+      "it": "Russell (cognome)"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "Wales",
+      "it": "Galles"
+    },
+    {
+      "en": "May",
+      "it": "maggio"
+    },
+    {
+      "en": "18",
+      "it": "18"
+    },
+    {
+      "en": "1872",
+      "it": "1872"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "aristocratic",
+      "it": "aristocratico"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "Britain",
+      "it": "Gran Bretagna"
+    },
+    {
+      "en": "grandfather",
+      "it": "nonno"
+    },
+    {
+      "en": "prime",
+      "it": "primo"
+    },
+    {
+      "en": "minister",
+      "it": "ministro"
+    },
+    {
+      "en": "twice",
+      "it": "due volte"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "parents",
+      "it": "genitori"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "raised",
+      "it": "cresciuto"
+    },
+    {
+      "en": "strict",
+      "it": "severo"
+    },
+    {
+      "en": "grandmother",
+      "it": "nonna"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "near",
+      "it": "vicino a"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "lonely",
+      "it": "solitario"
+    },
+    {
+      "en": "child",
+      "it": "bambino"
+    },
+    {
+      "en": "older",
+      "it": "maggiore"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "taught",
+      "it": "insegnò"
+    },
+    {
+      "en": "geometry",
+      "it": "geometria"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "eleven",
+      "it": "undici"
+    },
+    {
+      "en": "discovered",
+      "it": "scoprì"
+    },
+    {
+      "en": "passion",
+      "it": "passione"
+    },
+    {
+      "en": "changed",
+      "it": "cambiò"
+    },
+    {
+      "en": "studied",
+      "it": "studiò"
+    },
+    {
+      "en": "mathematics",
+      "it": "matematica"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "Cambridge",
+      "it": "Cambridge (università inglese)"
+    },
+    {
+      "en": "spent",
+      "it": "passò"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "writing",
+      "it": "scrivere"
+    },
+    {
+      "en": "Principia",
+      "it": "principi (in latino)"
+    },
+    {
+      "en": "Mathematica",
+      "it": "della matematica (in latino)"
+    },
+    {
+      "en": "former",
+      "it": "ex"
+    },
+    {
+      "en": "teacher",
+      "it": "professore, insegnante"
+    },
+    {
+      "en": "Alfred",
+      "it": "Alfred (nome)"
+    },
+    {
+      "en": "North",
+      "it": "North (secondo nome)"
+    },
+    {
+      "en": "Whitehead",
+      "it": "Whitehead (cognome)"
+    },
+    {
+      "en": "among",
+      "it": "tra"
+    },
+    {
+      "en": "students",
+      "it": "studenti"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "Ludwig",
+      "it": "Ludwig (nome)"
+    },
+    {
+      "en": "Wittgenstein",
+      "it": "Wittgenstein (cognome)"
+    },
+    {
+      "en": "soon",
+      "it": "presto"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "philosophers",
+      "it": "filosofi"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "First",
+      "it": "primo"
+    },
+    {
+      "en": "World",
+      "it": "mondo"
+    },
+    {
+      "en": "War",
+      "it": "guerra"
+    },
+    {
+      "en": "campaigned",
+      "it": "fece campagna"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "lost",
+      "it": "perse"
+    },
+    {
+      "en": "job",
+      "it": "lavoro, posto"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "prison",
+      "it": "prigione"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "travelled",
+      "it": "viaggiò, andò (grafia britannica di traveled)"
+    },
+    {
+      "en": "Soviet",
+      "it": "sovietico"
+    },
+    {
+      "en": "Russia",
+      "it": "Russia"
+    },
+    {
+      "en": "met",
+      "it": "incontrò"
+    },
+    {
+      "en": "Lenin",
+      "it": "Lenin"
+    },
+    {
+      "en": "came",
+      "it": "tornò (came back)"
+    },
+    {
+      "en": "back",
+      "it": "indietro"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "disappointed",
+      "it": "deluso"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "teaching",
+      "it": "insegnare"
+    },
+    {
+      "en": "China",
+      "it": "Cina"
+    },
+    {
+      "en": "married",
+      "it": "si sposò"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "opened",
+      "it": "aprì"
+    },
+    {
+      "en": "experimental",
+      "it": "sperimentale"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "wife",
+      "it": "moglie"
+    },
+    {
+      "en": "dozens",
+      "it": "decine"
+    },
+    {
+      "en": "popular",
+      "it": "divulgativo, popolare"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "earn",
+      "it": "guadagnare"
+    },
+    {
+      "en": "living",
+      "it": "vita (earn a living: guadagnarsi da vivere)"
+    },
+    {
+      "en": "1940",
+      "it": "1940"
+    },
+    {
+      "en": "court",
+      "it": "tribunale"
+    },
+    {
+      "en": "New",
+      "it": "New (in New York)"
+    },
+    {
+      "en": "York",
+      "it": "York (in New York)"
+    },
+    {
+      "en": "cancelled",
+      "it": "annullò (grafia britannica di canceled)"
+    },
+    {
+      "en": "appointment",
+      "it": "nomina"
+    },
+    {
+      "en": "professor",
+      "it": "professore"
+    },
+    {
+      "en": "views",
+      "it": "idee, opinioni"
+    },
+    {
+      "en": "marriage",
+      "it": "matrimonio"
+    },
+    {
+      "en": "sex",
+      "it": "sesso"
+    },
+    {
+      "en": "considered",
+      "it": "giudicato"
+    },
+    {
+      "en": "immoral",
+      "it": "immorale"
+    },
+    {
+      "en": "later",
+      "it": "dopo"
+    },
+    {
+      "en": "received",
+      "it": "ricevette"
+    },
+    {
+      "en": "Nobel",
+      "it": "Nobel"
+    },
+    {
+      "en": "Prize",
+      "it": "premio"
+    },
+    {
+      "en": "Literature",
+      "it": "letteratura"
+    },
+    {
+      "en": "last",
+      "it": "ultimo"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "leading",
+      "it": "principale"
+    },
+    {
+      "en": "voice",
+      "it": "voce"
+    },
+    {
+      "en": "campaign",
+      "it": "campagna"
+    },
+    {
+      "en": "nuclear",
+      "it": "nucleare"
+    },
+    {
+      "en": "weapons",
+      "it": "armi"
+    },
+    {
+      "en": "eighty-nine",
+      "it": "ottantanove"
+    },
+    {
+      "en": "sent",
+      "it": "mandato"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "week",
+      "it": "settimana"
+    },
+    {
+      "en": "organizing",
+      "it": "organizzare"
+    },
+    {
+      "en": "protest",
+      "it": "protesta"
+    },
+    {
+      "en": "February",
+      "it": "febbraio"
+    },
+    {
+      "en": "2",
+      "it": "2"
+    },
+    {
+      "en": "1970",
+      "it": "1970"
+    },
+    {
+      "en": "ninety-seven",
+      "it": "novantasette"
+    },
+    {
+      "en": "still",
+      "it": "ancora"
+    },
+    {
+      "en": "arguing",
+      "it": "discutere"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    }
+  ]
+}

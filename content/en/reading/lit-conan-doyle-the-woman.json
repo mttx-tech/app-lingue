@@ -1,0 +1,726 @@
+{
+  "id": "en.reading.lit-conan-doyle-the-woman",
+  "level": "C1",
+  "topic": "authors",
+  "title": "The Woman",
+  "titleIt": "La donna",
+  "voice": "en-GB-Neural2-O",
+  "source": {
+    "work": "The Adventures of Sherlock Holmes",
+    "year": 1892,
+    "where": "A Scandal in Bohemia, inizio",
+    "url": "https://www.gutenberg.org/ebooks/1661"
+  },
+  "sentences": [
+    {
+      "en": "To Sherlock Holmes she is always the woman.",
+      "it": "Per Sherlock Holmes lei è sempre la donna."
+    },
+    {
+      "en": "I have seldom heard him mention her under any other name.",
+      "it": "Raramente l'ho sentito chiamarla con un altro nome."
+    },
+    {
+      "en": "In his eyes she eclipses and predominates the whole of her sex.",
+      "it": "Ai suoi occhi lei eclissa e domina tutte le altre donne."
+    },
+    {
+      "en": "It was not that he felt any emotion akin to love for Irene Adler.",
+      "it": "Non che provasse per Irene Adler un'emozione simile all'amore."
+    },
+    {
+      "en": "All emotions, and that one particularly, were abhorrent to his cold, precise but admirably balanced mind.",
+      "it": "Tutte le emozioni, e quella in particolare, erano detestabili per la sua mente fredda, precisa ma mirabilmente equilibrata."
+    },
+    {
+      "en": "He was, I take it, the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position.",
+      "it": "Era, credo, la più perfetta macchina per ragionare e osservare che il mondo abbia mai visto, ma come innamorato si sarebbe messo in una posizione falsa."
+    },
+    {
+      "en": "He never spoke of the softer passions, save with a gibe and a sneer.",
+      "it": "Non parlava mai delle passioni più tenere, se non con una battuta beffarda e un sogghigno."
+    },
+    {
+      "en": "They were admirable things for the observer—excellent for drawing the veil from men's motives and actions.",
+      "it": "Erano cose ammirevoli per l'osservatore, eccellenti per sollevare il velo dai motivi e dalle azioni degli uomini."
+    },
+    {
+      "en": "But for the trained reasoner to admit such intrusions into his own delicate and finely adjusted temperament was to introduce a distracting factor which might throw a doubt upon all his mental results.",
+      "it": "Ma per il ragionatore esperto ammettere simili intrusioni nel proprio temperamento delicato e finemente regolato significava introdurre un fattore di distrazione che avrebbe potuto gettare un dubbio su tutti i risultati della sua mente."
+    },
+    {
+      "en": "Grit in a sensitive instrument, or a crack in one of his own high-power lenses, would not be more disturbing than a strong emotion in a nature such as his.",
+      "it": "Un granello di sabbia in uno strumento sensibile, o un'incrinatura in una delle sue potenti lenti, non sarebbero più dannosi di una forte emozione in una natura come la sua."
+    },
+    {
+      "en": "And yet there was but one woman to him, and that woman was the late Irene Adler, of dubious and questionable memory.",
+      "it": "Eppure per lui esisteva una sola donna, e quella donna era la defunta Irene Adler, di dubbia e discutibile memoria."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the woman",
+      "it": "la donna (per eccellenza)"
+    },
+    {
+      "en": "I have seldom heard him mention her",
+      "it": "raramente l'ho sentito nominarla"
+    },
+    {
+      "en": "under any other name",
+      "it": "con un altro nome"
+    },
+    {
+      "en": "in his eyes",
+      "it": "ai suoi occhi"
+    },
+    {
+      "en": "she eclipses and predominates",
+      "it": "lei eclissa e domina"
+    },
+    {
+      "en": "the whole of her sex",
+      "it": "tutte le altre donne (letteralmente: tutto il suo sesso)"
+    },
+    {
+      "en": "it was not that",
+      "it": "non che"
+    },
+    {
+      "en": "any emotion akin to love",
+      "it": "un'emozione simile all'amore"
+    },
+    {
+      "en": "Irene Adler",
+      "it": "Irene Adler"
+    },
+    {
+      "en": "that one particularly",
+      "it": "quella in particolare"
+    },
+    {
+      "en": "were abhorrent to",
+      "it": "erano detestabili per"
+    },
+    {
+      "en": "his cold, precise but admirably balanced mind",
+      "it": "la sua mente fredda, precisa ma mirabilmente equilibrata"
+    },
+    {
+      "en": "I take it",
+      "it": "credo, suppongo"
+    },
+    {
+      "en": "the most perfect reasoning and observing machine",
+      "it": "la più perfetta macchina per ragionare e osservare"
+    },
+    {
+      "en": "that the world has seen",
+      "it": "che il mondo abbia visto"
+    },
+    {
+      "en": "as a lover",
+      "it": "come innamorato"
+    },
+    {
+      "en": "he would have placed himself",
+      "it": "si sarebbe messo"
+    },
+    {
+      "en": "in a false position",
+      "it": "in una posizione falsa"
+    },
+    {
+      "en": "he never spoke of",
+      "it": "non parlava mai di"
+    },
+    {
+      "en": "the softer passions",
+      "it": "le passioni più tenere"
+    },
+    {
+      "en": "save with a gibe and a sneer",
+      "it": "se non con una battuta beffarda e un sogghigno"
+    },
+    {
+      "en": "admirable things for the observer",
+      "it": "cose ammirevoli per l'osservatore"
+    },
+    {
+      "en": "excellent for drawing the veil from",
+      "it": "eccellenti per sollevare il velo da"
+    },
+    {
+      "en": "men's motives and actions",
+      "it": "i motivi e le azioni degli uomini"
+    },
+    {
+      "en": "the trained reasoner",
+      "it": "il ragionatore esperto"
+    },
+    {
+      "en": "to admit such intrusions",
+      "it": "ammettere simili intrusioni"
+    },
+    {
+      "en": "his own delicate and finely adjusted temperament",
+      "it": "il proprio temperamento delicato e finemente regolato"
+    },
+    {
+      "en": "to introduce a distracting factor",
+      "it": "introdurre un fattore di distrazione"
+    },
+    {
+      "en": "which might throw a doubt upon",
+      "it": "che avrebbe potuto gettare un dubbio su"
+    },
+    {
+      "en": "all his mental results",
+      "it": "tutti i risultati della sua mente"
+    },
+    {
+      "en": "grit in a sensitive instrument",
+      "it": "un granello di sabbia in uno strumento sensibile"
+    },
+    {
+      "en": "a crack in one of his own high-power lenses",
+      "it": "un'incrinatura in una delle sue potenti lenti"
+    },
+    {
+      "en": "would not be more disturbing than",
+      "it": "non sarebbero più dannosi di"
+    },
+    {
+      "en": "a nature such as his",
+      "it": "una natura come la sua"
+    },
+    {
+      "en": "and yet",
+      "it": "eppure"
+    },
+    {
+      "en": "there was but one woman to him",
+      "it": "per lui esisteva una sola donna"
+    },
+    {
+      "en": "the late Irene Adler",
+      "it": "la defunta Irene Adler"
+    },
+    {
+      "en": "of dubious and questionable memory",
+      "it": "di dubbia e discutibile memoria"
+    },
+    {
+      "en": "Sherlock",
+      "it": "Sherlock (nome)"
+    },
+    {
+      "en": "Holmes",
+      "it": "Holmes (cognome)"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "seldom",
+      "it": "raramente"
+    },
+    {
+      "en": "heard",
+      "it": "sentito"
+    },
+    {
+      "en": "mention",
+      "it": "nominare"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "eclipses",
+      "it": "eclissa"
+    },
+    {
+      "en": "predominates",
+      "it": "domina, prevale su"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "sex",
+      "it": "sesso"
+    },
+    {
+      "en": "felt",
+      "it": "provava"
+    },
+    {
+      "en": "emotion",
+      "it": "emozione"
+    },
+    {
+      "en": "akin",
+      "it": "simile"
+    },
+    {
+      "en": "love",
+      "it": "amore"
+    },
+    {
+      "en": "Irene",
+      "it": "Irene (nome)"
+    },
+    {
+      "en": "Adler",
+      "it": "Adler (cognome)"
+    },
+    {
+      "en": "emotions",
+      "it": "emozioni"
+    },
+    {
+      "en": "particularly",
+      "it": "in particolare"
+    },
+    {
+      "en": "abhorrent",
+      "it": "detestabile"
+    },
+    {
+      "en": "cold",
+      "it": "freddo"
+    },
+    {
+      "en": "precise",
+      "it": "preciso"
+    },
+    {
+      "en": "admirably",
+      "it": "mirabilmente"
+    },
+    {
+      "en": "balanced",
+      "it": "equilibrato"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "take",
+      "it": "credere (I take it: credo)"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "reasoning",
+      "it": "ragionare"
+    },
+    {
+      "en": "observing",
+      "it": "osservare"
+    },
+    {
+      "en": "machine",
+      "it": "macchina"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "lover",
+      "it": "innamorato, amante"
+    },
+    {
+      "en": "placed",
+      "it": "messo"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso"
+    },
+    {
+      "en": "false",
+      "it": "falso"
+    },
+    {
+      "en": "position",
+      "it": "posizione"
+    },
+    {
+      "en": "spoke",
+      "it": "parlava"
+    },
+    {
+      "en": "softer",
+      "it": "più tenero"
+    },
+    {
+      "en": "passions",
+      "it": "passioni"
+    },
+    {
+      "en": "save",
+      "it": "tranne, se non"
+    },
+    {
+      "en": "gibe",
+      "it": "battuta beffarda"
+    },
+    {
+      "en": "sneer",
+      "it": "sogghigno"
+    },
+    {
+      "en": "admirable",
+      "it": "ammirevole"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "observer",
+      "it": "osservatore"
+    },
+    {
+      "en": "excellent",
+      "it": "eccellente"
+    },
+    {
+      "en": "drawing",
+      "it": "sollevare, tirare"
+    },
+    {
+      "en": "veil",
+      "it": "velo"
+    },
+    {
+      "en": "men's",
+      "it": "degli uomini"
+    },
+    {
+      "en": "motives",
+      "it": "motivi"
+    },
+    {
+      "en": "actions",
+      "it": "azioni"
+    },
+    {
+      "en": "trained",
+      "it": "esperto, addestrato"
+    },
+    {
+      "en": "reasoner",
+      "it": "ragionatore"
+    },
+    {
+      "en": "admit",
+      "it": "ammettere"
+    },
+    {
+      "en": "such",
+      "it": "simile"
+    },
+    {
+      "en": "intrusions",
+      "it": "intrusioni"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "delicate",
+      "it": "delicato"
+    },
+    {
+      "en": "finely",
+      "it": "finemente"
+    },
+    {
+      "en": "adjusted",
+      "it": "regolato"
+    },
+    {
+      "en": "temperament",
+      "it": "temperamento"
+    },
+    {
+      "en": "introduce",
+      "it": "introdurre"
+    },
+    {
+      "en": "distracting",
+      "it": "che distrae"
+    },
+    {
+      "en": "factor",
+      "it": "fattore"
+    },
+    {
+      "en": "throw",
+      "it": "gettare"
+    },
+    {
+      "en": "doubt",
+      "it": "dubbio"
+    },
+    {
+      "en": "mental",
+      "it": "mentale"
+    },
+    {
+      "en": "results",
+      "it": "risultati"
+    },
+    {
+      "en": "grit",
+      "it": "granello di sabbia"
+    },
+    {
+      "en": "sensitive",
+      "it": "sensibile"
+    },
+    {
+      "en": "instrument",
+      "it": "strumento"
+    },
+    {
+      "en": "crack",
+      "it": "incrinatura"
+    },
+    {
+      "en": "high-power",
+      "it": "potente, ad alto ingrandimento"
+    },
+    {
+      "en": "lenses",
+      "it": "lenti"
+    },
+    {
+      "en": "disturbing",
+      "it": "dannoso, che disturba"
+    },
+    {
+      "en": "strong",
+      "it": "forte"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "yet",
+      "it": "eppure"
+    },
+    {
+      "en": "but",
+      "it": "solo"
+    },
+    {
+      "en": "late",
+      "it": "defunto"
+    },
+    {
+      "en": "dubious",
+      "it": "dubbio"
+    },
+    {
+      "en": "questionable",
+      "it": "discutibile"
+    },
+    {
+      "en": "memory",
+      "it": "memoria"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "upon",
+      "it": "su, sopra (più formale di on)"
+    }
+  ]
+}

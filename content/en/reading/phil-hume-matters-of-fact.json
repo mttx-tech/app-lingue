@@ -1,0 +1,795 @@
+{
+  "id": "en.reading.phil-hume-matters-of-fact",
+  "level": "C1",
+  "topic": "authors",
+  "title": "Relations of Ideas and Matters of Fact",
+  "titleIt": "Relazioni tra idee e dati di fatto",
+  "voice": "en-GB-Wavenet-O",
+  "source": {
+    "work": "An Enquiry Concerning Human Understanding",
+    "year": 1748,
+    "where": "Sezione IV, parte I",
+    "url": "https://www.gutenberg.org/ebooks/9662"
+  },
+  "sentences": [
+    {
+      "en": "All the objects of human reason or enquiry may naturally be divided into two kinds, to wit, Relations of Ideas, and Matters of Fact.",
+      "it": "Tutti gli oggetti della ragione o della ricerca umana possono naturalmente dividersi in due generi, cioè relazioni tra idee e dati di fatto."
+    },
+    {
+      "en": "Of the first kind are the sciences of Geometry, Algebra, and Arithmetic; and in short, every affirmation which is either intuitively or demonstratively certain.",
+      "it": "Del primo genere sono le scienze della geometria, dell'algebra e dell'aritmetica e, in breve, ogni affermazione che sia certa o per intuizione o per dimostrazione."
+    },
+    {
+      "en": "That the square of the hypothenuse is equal to the square of the two sides, is a proposition which expresses a relation between these figures.",
+      "it": "Che il quadrato dell'ipotenusa sia uguale al quadrato dei due lati è una proposizione che esprime una relazione tra queste figure."
+    },
+    {
+      "en": "That three times five is equal to the half of thirty, expresses a relation between these numbers.",
+      "it": "Che tre volte cinque sia uguale alla metà di trenta esprime una relazione tra questi numeri."
+    },
+    {
+      "en": "Propositions of this kind are discoverable by the mere operation of thought, without dependence on what is anywhere existent in the universe.",
+      "it": "Le proposizioni di questo genere si possono scoprire con la semplice attività del pensiero, senza dipendere da ciò che esiste in qualche parte dell'universo."
+    },
+    {
+      "en": "Though there never were a circle or triangle in nature, the truths demonstrated by Euclid would for ever retain their certainty and evidence.",
+      "it": "Anche se in natura non ci fossero mai stati un cerchio o un triangolo, le verità dimostrate da Euclide conserverebbero per sempre la loro certezza ed evidenza."
+    },
+    {
+      "en": "Matters of fact, which are the second objects of human reason, are not ascertained in the same manner; nor is our evidence of their truth, however great, of a like nature with the foregoing.",
+      "it": "I dati di fatto, che sono il secondo oggetto della ragione umana, non si accertano nello stesso modo, né la prova che abbiamo della loro verità, per quanto grande, è della stessa natura della precedente.",
+      "p": true
+    },
+    {
+      "en": "The contrary of every matter of fact is still possible; because it can never imply a contradiction, and is conceived by the mind with the same facility and distinctness, as if ever so conformable to reality.",
+      "it": "Il contrario di ogni dato di fatto è sempre possibile, perché non può mai implicare una contraddizione ed è concepito dalla mente con la stessa facilità e chiarezza che se fosse perfettamente conforme alla realtà."
+    },
+    {
+      "en": "That the sun will not rise to-morrow is no less intelligible a proposition, and implies no more contradiction than the affirmation, that it will rise.",
+      "it": "Che il sole domani non sorgerà è una proposizione non meno comprensibile, e non implica più contraddizione, dell'affermazione che sorgerà."
+    },
+    {
+      "en": "We should in vain, therefore, attempt to demonstrate its falsehood.",
+      "it": "Invano dunque tenteremmo di dimostrarne la falsità."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "relations of ideas",
+      "it": "relazioni tra idee"
+    },
+    {
+      "en": "matters of fact",
+      "it": "dati di fatto"
+    },
+    {
+      "en": "all the objects of human reason or enquiry",
+      "it": "tutti gli oggetti della ragione o della ricerca umana"
+    },
+    {
+      "en": "may naturally be divided into two kinds",
+      "it": "possono naturalmente dividersi in due generi"
+    },
+    {
+      "en": "to wit",
+      "it": "cioè"
+    },
+    {
+      "en": "of the first kind",
+      "it": "del primo genere"
+    },
+    {
+      "en": "the sciences of Geometry, Algebra, and Arithmetic",
+      "it": "le scienze della geometria, dell'algebra e dell'aritmetica"
+    },
+    {
+      "en": "in short",
+      "it": "in breve"
+    },
+    {
+      "en": "every affirmation",
+      "it": "ogni affermazione"
+    },
+    {
+      "en": "either intuitively or demonstratively certain",
+      "it": "certa o per intuizione o per dimostrazione"
+    },
+    {
+      "en": "the square of the hypothenuse",
+      "it": "il quadrato dell'ipotenusa"
+    },
+    {
+      "en": "is equal to",
+      "it": "è uguale a"
+    },
+    {
+      "en": "the square of the two sides",
+      "it": "il quadrato dei due lati"
+    },
+    {
+      "en": "a proposition which expresses a relation",
+      "it": "una proposizione che esprime una relazione"
+    },
+    {
+      "en": "between these figures",
+      "it": "tra queste figure"
+    },
+    {
+      "en": "three times five",
+      "it": "tre volte cinque"
+    },
+    {
+      "en": "the half of thirty",
+      "it": "la metà di trenta"
+    },
+    {
+      "en": "between these numbers",
+      "it": "tra questi numeri"
+    },
+    {
+      "en": "propositions of this kind",
+      "it": "le proposizioni di questo genere"
+    },
+    {
+      "en": "are discoverable",
+      "it": "si possono scoprire"
+    },
+    {
+      "en": "by the mere operation of thought",
+      "it": "con la semplice attività del pensiero"
+    },
+    {
+      "en": "without dependence on",
+      "it": "senza dipendere da"
+    },
+    {
+      "en": "what is anywhere existent in the universe",
+      "it": "ciò che esiste in qualche parte dell'universo"
+    },
+    {
+      "en": "though there never were",
+      "it": "anche se non ci fossero mai stati"
+    },
+    {
+      "en": "a circle or triangle",
+      "it": "un cerchio o un triangolo"
+    },
+    {
+      "en": "in nature",
+      "it": "in natura"
+    },
+    {
+      "en": "the truths demonstrated by Euclid",
+      "it": "le verità dimostrate da Euclide"
+    },
+    {
+      "en": "would for ever retain",
+      "it": "conserverebbero per sempre"
+    },
+    {
+      "en": "their certainty and evidence",
+      "it": "la loro certezza ed evidenza"
+    },
+    {
+      "en": "the second objects of human reason",
+      "it": "il secondo oggetto della ragione umana"
+    },
+    {
+      "en": "are not ascertained in the same manner",
+      "it": "non si accertano nello stesso modo"
+    },
+    {
+      "en": "nor is our evidence of their truth",
+      "it": "né la prova che abbiamo della loro verità"
+    },
+    {
+      "en": "however great",
+      "it": "per quanto grande"
+    },
+    {
+      "en": "of a like nature with the foregoing",
+      "it": "della stessa natura della precedente"
+    },
+    {
+      "en": "the contrary of every matter of fact",
+      "it": "il contrario di ogni dato di fatto"
+    },
+    {
+      "en": "is still possible",
+      "it": "è sempre possibile"
+    },
+    {
+      "en": "can never imply a contradiction",
+      "it": "non può mai implicare una contraddizione"
+    },
+    {
+      "en": "is conceived by the mind",
+      "it": "è concepito dalla mente"
+    },
+    {
+      "en": "with the same facility and distinctness",
+      "it": "con la stessa facilità e chiarezza"
+    },
+    {
+      "en": "as if ever so conformable to reality",
+      "it": "che se fosse perfettamente conforme alla realtà"
+    },
+    {
+      "en": "the sun will not rise to-morrow",
+      "it": "il sole domani non sorgerà"
+    },
+    {
+      "en": "no less intelligible a proposition",
+      "it": "una proposizione non meno comprensibile"
+    },
+    {
+      "en": "implies no more contradiction than",
+      "it": "non implica più contraddizione di"
+    },
+    {
+      "en": "the affirmation",
+      "it": "l'affermazione"
+    },
+    {
+      "en": "that it will rise",
+      "it": "che sorgerà"
+    },
+    {
+      "en": "we should in vain",
+      "it": "invano"
+    },
+    {
+      "en": "attempt to demonstrate its falsehood",
+      "it": "tenteremmo di dimostrarne la falsità"
+    },
+    {
+      "en": "relations",
+      "it": "relazioni"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "matters",
+      "it": "fatti, questioni"
+    },
+    {
+      "en": "fact",
+      "it": "fatto"
+    },
+    {
+      "en": "objects",
+      "it": "oggetti"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "reason",
+      "it": "ragione"
+    },
+    {
+      "en": "enquiry",
+      "it": "ricerca (grafia britannica di inquiry)"
+    },
+    {
+      "en": "naturally",
+      "it": "naturalmente"
+    },
+    {
+      "en": "divided",
+      "it": "diviso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "kinds",
+      "it": "generi"
+    },
+    {
+      "en": "wit",
+      "it": "cioè (to wit)"
+    },
+    {
+      "en": "first",
+      "it": "primo"
+    },
+    {
+      "en": "kind",
+      "it": "genere"
+    },
+    {
+      "en": "sciences",
+      "it": "scienze"
+    },
+    {
+      "en": "Geometry",
+      "it": "geometria"
+    },
+    {
+      "en": "Algebra",
+      "it": "algebra"
+    },
+    {
+      "en": "Arithmetic",
+      "it": "aritmetica"
+    },
+    {
+      "en": "short",
+      "it": "breve"
+    },
+    {
+      "en": "affirmation",
+      "it": "affermazione"
+    },
+    {
+      "en": "either",
+      "it": "o"
+    },
+    {
+      "en": "intuitively",
+      "it": "per intuizione"
+    },
+    {
+      "en": "demonstratively",
+      "it": "per dimostrazione"
+    },
+    {
+      "en": "certain",
+      "it": "certo"
+    },
+    {
+      "en": "square",
+      "it": "quadrato"
+    },
+    {
+      "en": "hypothenuse",
+      "it": "ipotenusa (grafia antica di hypotenuse)"
+    },
+    {
+      "en": "equal",
+      "it": "uguale"
+    },
+    {
+      "en": "sides",
+      "it": "lati"
+    },
+    {
+      "en": "proposition",
+      "it": "proposizione"
+    },
+    {
+      "en": "expresses",
+      "it": "esprime"
+    },
+    {
+      "en": "relation",
+      "it": "relazione"
+    },
+    {
+      "en": "figures",
+      "it": "figure"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "times",
+      "it": "volte"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "half",
+      "it": "metà"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta"
+    },
+    {
+      "en": "numbers",
+      "it": "numeri"
+    },
+    {
+      "en": "propositions",
+      "it": "proposizioni"
+    },
+    {
+      "en": "discoverable",
+      "it": "scopribile"
+    },
+    {
+      "en": "mere",
+      "it": "semplice"
+    },
+    {
+      "en": "operation",
+      "it": "attività, operazione"
+    },
+    {
+      "en": "thought",
+      "it": "pensiero"
+    },
+    {
+      "en": "dependence",
+      "it": "dipendenza"
+    },
+    {
+      "en": "anywhere",
+      "it": "in qualche luogo"
+    },
+    {
+      "en": "existent",
+      "it": "esistente"
+    },
+    {
+      "en": "universe",
+      "it": "universo"
+    },
+    {
+      "en": "though",
+      "it": "anche se"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "circle",
+      "it": "cerchio"
+    },
+    {
+      "en": "triangle",
+      "it": "triangolo"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "truths",
+      "it": "verità"
+    },
+    {
+      "en": "demonstrated",
+      "it": "dimostrato"
+    },
+    {
+      "en": "Euclid",
+      "it": "Euclide"
+    },
+    {
+      "en": "ever",
+      "it": "sempre (for ever: per sempre)"
+    },
+    {
+      "en": "retain",
+      "it": "conservare"
+    },
+    {
+      "en": "certainty",
+      "it": "certezza"
+    },
+    {
+      "en": "evidence",
+      "it": "evidenza, prova"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "ascertained",
+      "it": "accertato"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "manner",
+      "it": "modo"
+    },
+    {
+      "en": "nor",
+      "it": "né"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "however",
+      "it": "per quanto"
+    },
+    {
+      "en": "great",
+      "it": "grande"
+    },
+    {
+      "en": "like",
+      "it": "simile"
+    },
+    {
+      "en": "foregoing",
+      "it": "precedente"
+    },
+    {
+      "en": "contrary",
+      "it": "contrario"
+    },
+    {
+      "en": "matter",
+      "it": "dato, questione"
+    },
+    {
+      "en": "still",
+      "it": "sempre, ancora"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "imply",
+      "it": "implicare"
+    },
+    {
+      "en": "contradiction",
+      "it": "contraddizione"
+    },
+    {
+      "en": "conceived",
+      "it": "concepito"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "facility",
+      "it": "facilità"
+    },
+    {
+      "en": "distinctness",
+      "it": "chiarezza"
+    },
+    {
+      "en": "conformable",
+      "it": "conforme"
+    },
+    {
+      "en": "reality",
+      "it": "realtà"
+    },
+    {
+      "en": "sun",
+      "it": "sole"
+    },
+    {
+      "en": "rise",
+      "it": "sorgere"
+    },
+    {
+      "en": "to-morrow",
+      "it": "domani (grafia antica di tomorrow)"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "intelligible",
+      "it": "comprensibile"
+    },
+    {
+      "en": "implies",
+      "it": "implica"
+    },
+    {
+      "en": "vain",
+      "it": "invano (in vain)"
+    },
+    {
+      "en": "therefore",
+      "it": "dunque"
+    },
+    {
+      "en": "attempt",
+      "it": "tentare"
+    },
+    {
+      "en": "demonstrate",
+      "it": "dimostrare"
+    },
+    {
+      "en": "falsehood",
+      "it": "falsità"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    }
+  ]
+}

@@ -1,0 +1,675 @@
+{
+  "id": "en.reading.phil-locke-white-paper",
+  "level": "C1",
+  "topic": "authors",
+  "title": "White Paper, Void of All Characters",
+  "titleIt": "Carta bianca, priva di ogni segno",
+  "voice": "en-GB-Wavenet-D",
+  "source": {
+    "work": "An Essay Concerning Human Understanding",
+    "year": 1689,
+    "where": "Libro II, capitolo 1, §2-3",
+    "url": "https://www.gutenberg.org/ebooks/10615"
+  },
+  "sentences": [
+    {
+      "en": "Let us then suppose the mind to be, as we say, white paper, void of all characters, without any ideas:—How comes it to be furnished?",
+      "it": "Supponiamo dunque che la mente sia, come si dice, carta bianca, priva di ogni segno, senza alcuna idea: come arriva a riempirsi?"
+    },
+    {
+      "en": "Whence comes it by that vast store which the busy and boundless fancy of man has painted on it with an almost endless variety?",
+      "it": "Da dove le viene quella vasta riserva che l'immaginazione operosa e sconfinata dell'uomo vi ha dipinto con una varietà quasi infinita?"
+    },
+    {
+      "en": "Whence has it all the materials of reason and knowledge?",
+      "it": "Da dove prende tutti i materiali della ragione e della conoscenza?"
+    },
+    {
+      "en": "To this I answer, in one word, from experience.",
+      "it": "A questo rispondo con una sola parola: dall'esperienza."
+    },
+    {
+      "en": "In that all our knowledge is founded; and from that it ultimately derives itself.",
+      "it": "Su di essa si fonda tutta la nostra conoscenza, e da essa in ultima analisi deriva."
+    },
+    {
+      "en": "Our observation employed either, about external sensible objects, or about the internal operations of our minds perceived and reflected on by ourselves, is that which supplies our understandings with all the materials of thinking.",
+      "it": "La nostra osservazione, rivolta o agli oggetti sensibili esterni o alle operazioni interne della nostra mente, percepite e su cui riflettiamo noi stessi, è ciò che fornisce al nostro intelletto tutti i materiali del pensiero."
+    },
+    {
+      "en": "These two are the fountains of knowledge, from whence all the ideas we have, or can naturally have, do spring.",
+      "it": "Queste due sono le sorgenti della conoscenza, da cui scaturiscono tutte le idee che abbiamo o che possiamo avere per natura."
+    },
+    {
+      "en": "First, our Senses, conversant about particular sensible objects, do convey into the mind several distinct perceptions of things, according to those various ways wherein those objects do affect them.",
+      "it": "In primo luogo i nostri sensi, che hanno a che fare con oggetti sensibili particolari, portano nella mente diverse percezioni distinte delle cose, secondo i vari modi in cui quegli oggetti li colpiscono.",
+      "p": true
+    },
+    {
+      "en": "And thus we come by those ideas we have of yellow, white, heat, cold, soft, hard, bitter, sweet, and all those which we call sensible qualities;",
+      "it": "E così otteniamo le idee che abbiamo di giallo, bianco, caldo, freddo, morbido, duro, amaro, dolce, e di tutte quelle che chiamiamo qualità sensibili;"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "let us then suppose",
+      "it": "supponiamo dunque"
+    },
+    {
+      "en": "the mind to be",
+      "it": "che la mente sia"
+    },
+    {
+      "en": "as we say",
+      "it": "come si dice"
+    },
+    {
+      "en": "white paper",
+      "it": "carta bianca"
+    },
+    {
+      "en": "void of all characters",
+      "it": "priva di ogni segno"
+    },
+    {
+      "en": "without any ideas",
+      "it": "senza alcuna idea"
+    },
+    {
+      "en": "how comes it to be furnished",
+      "it": "come arriva a riempirsi"
+    },
+    {
+      "en": "whence comes it by",
+      "it": "da dove le viene"
+    },
+    {
+      "en": "that vast store",
+      "it": "quella vasta riserva"
+    },
+    {
+      "en": "the busy and boundless fancy of man",
+      "it": "l'immaginazione operosa e sconfinata dell'uomo"
+    },
+    {
+      "en": "has painted on it",
+      "it": "vi ha dipinto"
+    },
+    {
+      "en": "with an almost endless variety",
+      "it": "con una varietà quasi infinita"
+    },
+    {
+      "en": "whence has it",
+      "it": "da dove prende"
+    },
+    {
+      "en": "the materials of reason and knowledge",
+      "it": "i materiali della ragione e della conoscenza"
+    },
+    {
+      "en": "to this I answer",
+      "it": "a questo rispondo"
+    },
+    {
+      "en": "in one word",
+      "it": "con una sola parola"
+    },
+    {
+      "en": "from experience",
+      "it": "dall'esperienza"
+    },
+    {
+      "en": "in that all our knowledge is founded",
+      "it": "su di essa si fonda tutta la nostra conoscenza"
+    },
+    {
+      "en": "it ultimately derives itself",
+      "it": "in ultima analisi deriva"
+    },
+    {
+      "en": "our observation employed",
+      "it": "la nostra osservazione rivolta"
+    },
+    {
+      "en": "external sensible objects",
+      "it": "oggetti sensibili esterni"
+    },
+    {
+      "en": "the internal operations of our minds",
+      "it": "le operazioni interne della nostra mente"
+    },
+    {
+      "en": "perceived and reflected on by ourselves",
+      "it": "percepite e su cui riflettiamo noi stessi"
+    },
+    {
+      "en": "is that which supplies",
+      "it": "è ciò che fornisce"
+    },
+    {
+      "en": "our understandings",
+      "it": "il nostro intelletto"
+    },
+    {
+      "en": "the materials of thinking",
+      "it": "i materiali del pensiero"
+    },
+    {
+      "en": "the fountains of knowledge",
+      "it": "le sorgenti della conoscenza"
+    },
+    {
+      "en": "from whence",
+      "it": "da cui"
+    },
+    {
+      "en": "or can naturally have",
+      "it": "o che possiamo avere per natura"
+    },
+    {
+      "en": "do spring",
+      "it": "scaturiscono"
+    },
+    {
+      "en": "our Senses",
+      "it": "i nostri sensi"
+    },
+    {
+      "en": "conversant about",
+      "it": "che hanno a che fare con"
+    },
+    {
+      "en": "particular sensible objects",
+      "it": "oggetti sensibili particolari"
+    },
+    {
+      "en": "do convey into the mind",
+      "it": "portano nella mente"
+    },
+    {
+      "en": "several distinct perceptions of things",
+      "it": "diverse percezioni distinte delle cose"
+    },
+    {
+      "en": "according to",
+      "it": "secondo"
+    },
+    {
+      "en": "those various ways",
+      "it": "i vari modi"
+    },
+    {
+      "en": "wherein those objects do affect them",
+      "it": "in cui quegli oggetti li colpiscono"
+    },
+    {
+      "en": "and thus we come by",
+      "it": "e così otteniamo"
+    },
+    {
+      "en": "yellow, white, heat, cold, soft, hard, bitter, sweet",
+      "it": "giallo, bianco, caldo, freddo, morbido, duro, amaro, dolce"
+    },
+    {
+      "en": "sensible qualities",
+      "it": "qualità sensibili"
+    },
+    {
+      "en": "let",
+      "it": "lasciare (let us: facciamo)"
+    },
+    {
+      "en": "then",
+      "it": "dunque"
+    },
+    {
+      "en": "suppose",
+      "it": "supporre"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "say",
+      "it": "diciamo"
+    },
+    {
+      "en": "white",
+      "it": "bianco"
+    },
+    {
+      "en": "paper",
+      "it": "carta"
+    },
+    {
+      "en": "void",
+      "it": "privo"
+    },
+    {
+      "en": "characters",
+      "it": "segni, caratteri"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "furnished",
+      "it": "arredato, riempito"
+    },
+    {
+      "en": "whence",
+      "it": "da dove"
+    },
+    {
+      "en": "vast",
+      "it": "vasto"
+    },
+    {
+      "en": "store",
+      "it": "riserva"
+    },
+    {
+      "en": "busy",
+      "it": "operoso"
+    },
+    {
+      "en": "boundless",
+      "it": "sconfinato"
+    },
+    {
+      "en": "fancy",
+      "it": "immaginazione"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "painted",
+      "it": "dipinto"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "endless",
+      "it": "infinito"
+    },
+    {
+      "en": "variety",
+      "it": "varietà"
+    },
+    {
+      "en": "materials",
+      "it": "materiali"
+    },
+    {
+      "en": "reason",
+      "it": "ragione"
+    },
+    {
+      "en": "knowledge",
+      "it": "conoscenza"
+    },
+    {
+      "en": "answer",
+      "it": "rispondo"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "founded",
+      "it": "fondato"
+    },
+    {
+      "en": "ultimately",
+      "it": "in ultima analisi"
+    },
+    {
+      "en": "derives",
+      "it": "deriva"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso"
+    },
+    {
+      "en": "observation",
+      "it": "osservazione"
+    },
+    {
+      "en": "employed",
+      "it": "impiegato, rivolto"
+    },
+    {
+      "en": "either",
+      "it": "o"
+    },
+    {
+      "en": "external",
+      "it": "esterno"
+    },
+    {
+      "en": "sensible",
+      "it": "sensibile"
+    },
+    {
+      "en": "objects",
+      "it": "oggetti"
+    },
+    {
+      "en": "internal",
+      "it": "interno"
+    },
+    {
+      "en": "operations",
+      "it": "operazioni"
+    },
+    {
+      "en": "minds",
+      "it": "menti"
+    },
+    {
+      "en": "perceived",
+      "it": "percepito"
+    },
+    {
+      "en": "reflected",
+      "it": "riflettuto"
+    },
+    {
+      "en": "ourselves",
+      "it": "noi stessi"
+    },
+    {
+      "en": "supplies",
+      "it": "fornisce"
+    },
+    {
+      "en": "understandings",
+      "it": "intelletti"
+    },
+    {
+      "en": "thinking",
+      "it": "pensiero"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "fountains",
+      "it": "sorgenti"
+    },
+    {
+      "en": "naturally",
+      "it": "per natura"
+    },
+    {
+      "en": "spring",
+      "it": "scaturiscono"
+    },
+    {
+      "en": "first",
+      "it": "in primo luogo"
+    },
+    {
+      "en": "Senses",
+      "it": "sensi"
+    },
+    {
+      "en": "conversant",
+      "it": "che ha a che fare"
+    },
+    {
+      "en": "particular",
+      "it": "particolare"
+    },
+    {
+      "en": "convey",
+      "it": "portano"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "distinct",
+      "it": "distinto"
+    },
+    {
+      "en": "perceptions",
+      "it": "percezioni"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "according",
+      "it": "secondo"
+    },
+    {
+      "en": "various",
+      "it": "vario"
+    },
+    {
+      "en": "ways",
+      "it": "modi"
+    },
+    {
+      "en": "wherein",
+      "it": "in cui"
+    },
+    {
+      "en": "affect",
+      "it": "colpiscono"
+    },
+    {
+      "en": "thus",
+      "it": "così"
+    },
+    {
+      "en": "yellow",
+      "it": "giallo"
+    },
+    {
+      "en": "heat",
+      "it": "caldo"
+    },
+    {
+      "en": "cold",
+      "it": "freddo"
+    },
+    {
+      "en": "soft",
+      "it": "morbido"
+    },
+    {
+      "en": "hard",
+      "it": "duro"
+    },
+    {
+      "en": "bitter",
+      "it": "amaro"
+    },
+    {
+      "en": "sweet",
+      "it": "dolce"
+    },
+    {
+      "en": "call",
+      "it": "chiamiamo"
+    },
+    {
+      "en": "qualities",
+      "it": "qualità"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    }
+  ]
+}

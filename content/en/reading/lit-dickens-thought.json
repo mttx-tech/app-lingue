@@ -1,0 +1,983 @@
+{
+  "id": "en.reading.lit-dickens-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "A Voice for the Poor",
+  "titleIt": "Una voce per i poveri",
+  "voice": "en-GB-Neural2-B",
+  "sentences": [
+    {
+      "en": "Dickens lived during the Industrial Revolution, when London grew into the largest city in the world.",
+      "it": "Dickens visse durante la rivoluzione industriale, quando Londra diventò la città più grande del mondo."
+    },
+    {
+      "en": "The new factories made some people extremely rich, but millions lived in crowded, dirty streets, without clean water or enough food.",
+      "it": "Le nuove fabbriche resero alcuni ricchissimi, ma milioni di persone vivevano in strade affollate e sporche, senza acqua pulita né cibo a sufficienza."
+    },
+    {
+      "en": "Dickens had seen this poverty with his own eyes, and he used his novels to make comfortable readers look at it too.",
+      "it": "Dickens aveva visto quella povertà con i propri occhi e usò i romanzi per costringere anche i lettori benestanti a guardarla."
+    },
+    {
+      "en": "In Oliver Twist, he attacked the workhouses, where poor people, including children, were given terrible food in exchange for hard work.",
+      "it": "In Oliver Twist attaccò le workhouse, gli ospizi dove i poveri, bambini compresi, ricevevano un cibo pessimo in cambio di un lavoro duro.",
+      "p": true
+    },
+    {
+      "en": "The scene in which the hungry Oliver dares to say, \"Please, sir, I want some more,\" became one of the most famous in English literature.",
+      "it": "La scena in cui l'affamato Oliver osa dire: «Per favore, signore, ne voglio ancora un po'», è diventata una delle più famose della letteratura inglese."
+    },
+    {
+      "en": "In Bleak House, he showed how slow and expensive courts could destroy entire families, and in Hard Times, he criticized schools that filled children's heads with facts but left no room for imagination.",
+      "it": "In Casa desolata mostrò come tribunali lenti e costosi potessero distruggere intere famiglie, e in Tempi difficili criticò le scuole che riempivano la testa dei bambini di fatti senza lasciare spazio all'immaginazione."
+    },
+    {
+      "en": "However, Dickens was not a revolutionary.",
+      "it": "Dickens però non era un rivoluzionario.",
+      "p": true
+    },
+    {
+      "en": "He did not believe that society could be changed by violence, and A Tale of Two Cities shows the horrors of the French Revolution as clearly as the injustice that caused it.",
+      "it": "Non credeva che la società si potesse cambiare con la violenza, e Racconto di due città mostra gli orrori della Rivoluzione francese con la stessa chiarezza dell'ingiustizia che l'aveva provocata."
+    },
+    {
+      "en": "What he believed in was the power of individual kindness, generosity, and sympathy.",
+      "it": "Credeva invece nel potere della gentilezza, della generosità e della compassione dei singoli."
+    },
+    {
+      "en": "This is the message of A Christmas Carol, in which a cold, greedy old man learns to open his heart to others.",
+      "it": "È questo il messaggio di Canto di Natale, in cui un vecchio freddo e avaro impara ad aprire il cuore agli altri."
+    },
+    {
+      "en": "Dickens's characters are often larger than life, with strange names and unforgettable habits.",
+      "it": "I personaggi di Dickens sono spesso esagerati, con nomi strani e abitudini indimenticabili.",
+      "p": true
+    },
+    {
+      "en": "Some critics have found them exaggerated and sentimental, but readers have never stopped loving them.",
+      "it": "Alcuni critici li hanno trovati eccessivi e sentimentali, ma i lettori non hanno mai smesso di amarli."
+    },
+    {
+      "en": "Today, the adjective \"Dickensian\" is used to describe both terrible social conditions and the colorful characters who live in them.",
+      "it": "Oggi l'aggettivo «dickensiano» si usa per descrivere sia condizioni sociali terribili sia i personaggi pittoreschi che le vivono."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "during the Industrial Revolution",
+      "it": "durante la rivoluzione industriale"
+    },
+    {
+      "en": "grew into the largest city in the world",
+      "it": "diventò la città più grande del mondo"
+    },
+    {
+      "en": "the new factories",
+      "it": "le nuove fabbriche"
+    },
+    {
+      "en": "made some people extremely rich",
+      "it": "resero alcuni ricchissimi"
+    },
+    {
+      "en": "crowded, dirty streets",
+      "it": "strade affollate e sporche"
+    },
+    {
+      "en": "without clean water",
+      "it": "senza acqua pulita"
+    },
+    {
+      "en": "enough food",
+      "it": "cibo a sufficienza"
+    },
+    {
+      "en": "with his own eyes",
+      "it": "con i propri occhi"
+    },
+    {
+      "en": "comfortable readers",
+      "it": "i lettori benestanti"
+    },
+    {
+      "en": "look at it too",
+      "it": "guardarla anche loro"
+    },
+    {
+      "en": "Oliver Twist",
+      "it": "Oliver Twist (romanzo e protagonista)"
+    },
+    {
+      "en": "he attacked the workhouses",
+      "it": "attaccò le workhouse (ospizi di lavoro per i poveri)"
+    },
+    {
+      "en": "including children",
+      "it": "bambini compresi"
+    },
+    {
+      "en": "were given terrible food",
+      "it": "ricevevano un cibo pessimo"
+    },
+    {
+      "en": "in exchange for hard work",
+      "it": "in cambio di un lavoro duro"
+    },
+    {
+      "en": "the scene in which",
+      "it": "la scena in cui"
+    },
+    {
+      "en": "the hungry Oliver",
+      "it": "l'affamato Oliver"
+    },
+    {
+      "en": "dares to say",
+      "it": "osa dire"
+    },
+    {
+      "en": "please, sir",
+      "it": "per favore, signore"
+    },
+    {
+      "en": "I want some more",
+      "it": "ne voglio ancora un po'"
+    },
+    {
+      "en": "one of the most famous",
+      "it": "una delle più famose"
+    },
+    {
+      "en": "English literature",
+      "it": "letteratura inglese"
+    },
+    {
+      "en": "Bleak House",
+      "it": "Casa desolata"
+    },
+    {
+      "en": "slow and expensive courts",
+      "it": "tribunali lenti e costosi"
+    },
+    {
+      "en": "destroy entire families",
+      "it": "distruggere intere famiglie"
+    },
+    {
+      "en": "Hard Times",
+      "it": "Tempi difficili"
+    },
+    {
+      "en": "filled children's heads with facts",
+      "it": "riempivano la testa dei bambini di fatti"
+    },
+    {
+      "en": "left no room for imagination",
+      "it": "non lasciavano spazio all'immaginazione"
+    },
+    {
+      "en": "not a revolutionary",
+      "it": "non un rivoluzionario"
+    },
+    {
+      "en": "could be changed by violence",
+      "it": "si potesse cambiare con la violenza"
+    },
+    {
+      "en": "A Tale of Two Cities",
+      "it": "Racconto di due città"
+    },
+    {
+      "en": "the horrors of the French Revolution",
+      "it": "gli orrori della Rivoluzione francese"
+    },
+    {
+      "en": "as clearly as",
+      "it": "con la stessa chiarezza di"
+    },
+    {
+      "en": "the injustice that caused it",
+      "it": "l'ingiustizia che l'aveva provocata"
+    },
+    {
+      "en": "what he believed in",
+      "it": "ciò in cui credeva"
+    },
+    {
+      "en": "the power of individual kindness",
+      "it": "il potere della gentilezza dei singoli"
+    },
+    {
+      "en": "A Christmas Carol",
+      "it": "Canto di Natale"
+    },
+    {
+      "en": "a cold, greedy old man",
+      "it": "un vecchio freddo e avaro"
+    },
+    {
+      "en": "learns to open his heart to others",
+      "it": "impara ad aprire il cuore agli altri"
+    },
+    {
+      "en": "Dickens's characters",
+      "it": "i personaggi di Dickens"
+    },
+    {
+      "en": "larger than life",
+      "it": "esagerati, fuori dal comune"
+    },
+    {
+      "en": "strange names",
+      "it": "nomi strani"
+    },
+    {
+      "en": "unforgettable habits",
+      "it": "abitudini indimenticabili"
+    },
+    {
+      "en": "some critics have found them",
+      "it": "alcuni critici li hanno trovati"
+    },
+    {
+      "en": "exaggerated and sentimental",
+      "it": "eccessivi e sentimentali"
+    },
+    {
+      "en": "have never stopped loving them",
+      "it": "non hanno mai smesso di amarli"
+    },
+    {
+      "en": "the adjective",
+      "it": "l'aggettivo"
+    },
+    {
+      "en": "Dickensian",
+      "it": "dickensiano"
+    },
+    {
+      "en": "is used to describe",
+      "it": "si usa per descrivere"
+    },
+    {
+      "en": "both terrible social conditions",
+      "it": "sia condizioni sociali terribili"
+    },
+    {
+      "en": "the colorful characters",
+      "it": "i personaggi pittoreschi"
+    },
+    {
+      "en": "who live in them",
+      "it": "che le vivono"
+    },
+    {
+      "en": "poor",
+      "it": "povero"
+    },
+    {
+      "en": "Dickens",
+      "it": "Dickens"
+    },
+    {
+      "en": "lived",
+      "it": "visse"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "Industrial",
+      "it": "industriale"
+    },
+    {
+      "en": "Revolution",
+      "it": "rivoluzione"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "grew",
+      "it": "crebbe"
+    },
+    {
+      "en": "largest",
+      "it": "più grande"
+    },
+    {
+      "en": "city",
+      "it": "città"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "factories",
+      "it": "fabbriche"
+    },
+    {
+      "en": "made",
+      "it": "resero"
+    },
+    {
+      "en": "people",
+      "it": "persone"
+    },
+    {
+      "en": "extremely",
+      "it": "estremamente"
+    },
+    {
+      "en": "rich",
+      "it": "ricco"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "crowded",
+      "it": "affollato"
+    },
+    {
+      "en": "dirty",
+      "it": "sporco"
+    },
+    {
+      "en": "streets",
+      "it": "strade"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "clean",
+      "it": "pulito"
+    },
+    {
+      "en": "water",
+      "it": "acqua"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "poverty",
+      "it": "povertà"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "used",
+      "it": "usò"
+    },
+    {
+      "en": "novels",
+      "it": "romanzi"
+    },
+    {
+      "en": "make",
+      "it": "costringere, far fare"
+    },
+    {
+      "en": "comfortable",
+      "it": "benestante, comodo"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "look",
+      "it": "guardare"
+    },
+    {
+      "en": "Oliver",
+      "it": "Oliver (nome)"
+    },
+    {
+      "en": "Twist",
+      "it": "Twist (cognome)"
+    },
+    {
+      "en": "attacked",
+      "it": "attaccò"
+    },
+    {
+      "en": "workhouses",
+      "it": "ospizi di lavoro"
+    },
+    {
+      "en": "including",
+      "it": "compreso"
+    },
+    {
+      "en": "children",
+      "it": "bambini"
+    },
+    {
+      "en": "given",
+      "it": "dato"
+    },
+    {
+      "en": "terrible",
+      "it": "terribile"
+    },
+    {
+      "en": "exchange",
+      "it": "cambio"
+    },
+    {
+      "en": "hard",
+      "it": "duro"
+    },
+    {
+      "en": "work",
+      "it": "lavoro"
+    },
+    {
+      "en": "scene",
+      "it": "scena"
+    },
+    {
+      "en": "hungry",
+      "it": "affamato"
+    },
+    {
+      "en": "dares",
+      "it": "osa"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "please",
+      "it": "per favore"
+    },
+    {
+      "en": "sir",
+      "it": "signore"
+    },
+    {
+      "en": "want",
+      "it": "voglio"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "literature",
+      "it": "letteratura"
+    },
+    {
+      "en": "Bleak",
+      "it": "desolato, squallido"
+    },
+    {
+      "en": "House",
+      "it": "casa"
+    },
+    {
+      "en": "showed",
+      "it": "mostrò"
+    },
+    {
+      "en": "slow",
+      "it": "lento"
+    },
+    {
+      "en": "expensive",
+      "it": "costoso"
+    },
+    {
+      "en": "courts",
+      "it": "tribunali"
+    },
+    {
+      "en": "destroy",
+      "it": "distruggere"
+    },
+    {
+      "en": "entire",
+      "it": "intero"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "Times",
+      "it": "tempi"
+    },
+    {
+      "en": "criticized",
+      "it": "criticò"
+    },
+    {
+      "en": "schools",
+      "it": "scuole"
+    },
+    {
+      "en": "filled",
+      "it": "riempivano"
+    },
+    {
+      "en": "children's",
+      "it": "dei bambini"
+    },
+    {
+      "en": "heads",
+      "it": "teste"
+    },
+    {
+      "en": "facts",
+      "it": "fatti"
+    },
+    {
+      "en": "left",
+      "it": "lasciavano"
+    },
+    {
+      "en": "room",
+      "it": "spazio"
+    },
+    {
+      "en": "imagination",
+      "it": "immaginazione"
+    },
+    {
+      "en": "however",
+      "it": "però"
+    },
+    {
+      "en": "revolutionary",
+      "it": "rivoluzionario"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "changed",
+      "it": "cambiato"
+    },
+    {
+      "en": "violence",
+      "it": "violenza"
+    },
+    {
+      "en": "Tale",
+      "it": "racconto"
+    },
+    {
+      "en": "Cities",
+      "it": "città"
+    },
+    {
+      "en": "shows",
+      "it": "mostra"
+    },
+    {
+      "en": "horrors",
+      "it": "orrori"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "clearly",
+      "it": "chiaramente"
+    },
+    {
+      "en": "injustice",
+      "it": "ingiustizia"
+    },
+    {
+      "en": "caused",
+      "it": "provocò"
+    },
+    {
+      "en": "believed",
+      "it": "credeva"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "individual",
+      "it": "individuale, del singolo"
+    },
+    {
+      "en": "kindness",
+      "it": "gentilezza"
+    },
+    {
+      "en": "generosity",
+      "it": "generosità"
+    },
+    {
+      "en": "sympathy",
+      "it": "compassione"
+    },
+    {
+      "en": "message",
+      "it": "messaggio"
+    },
+    {
+      "en": "Christmas",
+      "it": "Natale"
+    },
+    {
+      "en": "Carol",
+      "it": "canto natalizio"
+    },
+    {
+      "en": "cold",
+      "it": "freddo"
+    },
+    {
+      "en": "greedy",
+      "it": "avaro, avido"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "learns",
+      "it": "impara"
+    },
+    {
+      "en": "open",
+      "it": "aprire"
+    },
+    {
+      "en": "heart",
+      "it": "cuore"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "Dickens's",
+      "it": "di Dickens"
+    },
+    {
+      "en": "characters",
+      "it": "personaggi"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "larger",
+      "it": "più grande"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "strange",
+      "it": "strano"
+    },
+    {
+      "en": "names",
+      "it": "nomi"
+    },
+    {
+      "en": "unforgettable",
+      "it": "indimenticabile"
+    },
+    {
+      "en": "habits",
+      "it": "abitudini"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "found",
+      "it": "trovato"
+    },
+    {
+      "en": "exaggerated",
+      "it": "esagerato"
+    },
+    {
+      "en": "sentimental",
+      "it": "sentimentale"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "stopped",
+      "it": "smesso"
+    },
+    {
+      "en": "loving",
+      "it": "amare"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "adjective",
+      "it": "aggettivo"
+    },
+    {
+      "en": "describe",
+      "it": "descrivere"
+    },
+    {
+      "en": "both",
+      "it": "sia"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "conditions",
+      "it": "condizioni"
+    },
+    {
+      "en": "colorful",
+      "it": "pittoresco, colorato"
+    },
+    {
+      "en": "live",
+      "it": "vivono"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    }
+  ]
+}
