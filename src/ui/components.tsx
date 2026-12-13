@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import type { Level } from '../schema/content.ts';
 
 /** Testo con le parti inglesi marcate da *asterischi*: le mostra in corsivo, con lang="en". */
 export function Marked({ text }: { text: string }) {
@@ -52,5 +53,18 @@ export function Nav({ current }: { current: string }) {
         </a>
       ))}
     </nav>
+  );
+}
+
+/** Tendina di un livello (Grammatica e Letture). `toggled` ricorda quelle aperte o chiuse a mano. */
+export function LevelSection({ level, detail, open, toggled, children }: { level: Level; detail: string; open: boolean; toggled: Map<Level, boolean>; children: ReactNode }) {
+  return (
+    <details className="level" open={toggled.get(level) ?? open}>
+      <summary className="card" onClick={(e) => toggled.set(level, !(e.currentTarget.parentElement as HTMLDetailsElement).open)}>
+        <h2>{level}</h2>
+        <span className="muted">{detail}</span>
+      </summary>
+      {children}
+    </details>
   );
 }

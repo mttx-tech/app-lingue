@@ -3,7 +3,7 @@ import { lessons } from '../engine/content.ts';
 import { nextLesson } from '../engine/placement.ts';
 import { levels, type Level } from '../schema/content.ts';
 import { AudioButton } from '../ui/AudioButton.tsx';
-import { Marked, Page, Row } from '../ui/components.tsx';
+import { LevelSection, Marked, Page, Row } from '../ui/components.tsx';
 import { Exercises } from './Exercises.tsx';
 
 /** Tendine aperte o chiuse a mano: restano così tornando da una lezione, fino alla chiusura dell'app. */
@@ -20,15 +20,11 @@ export function Grammar({ lessonId, view, completed, start }: { lessonId?: strin
           if (items.length === 0) return null;
           const done = items.filter((l) => completed.has(l.id)).length;
           return (
-            <details className="level" key={level} open={toggled.get(level) ?? level === studying}>
-              <summary className="card" onClick={(e) => toggled.set(level, !(e.currentTarget.parentElement as HTMLDetailsElement).open)}>
-                <h2>{level}</h2>
-                <span className="muted">{done}/{items.length} completate</span>
-              </summary>
+            <LevelSection key={level} level={level} detail={`${done}/${items.length} completate`} open={level === studying} toggled={toggled}>
               {items.map((l) => (
                 <Row key={l.id} href={`#/grammar/${l.id}`} title={l.title} detail={completed.has(l.id) ? '✓ completata' : undefined} />
               ))}
-            </details>
+            </LevelSection>
           );
         })}
       </Page>

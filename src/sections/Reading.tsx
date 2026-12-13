@@ -7,8 +7,8 @@ import { audioKey, readingVoice } from '../engine/audio.ts';
 import { audioUrl, availableKeys, wordTimings } from '../engine/audioFiles.ts';
 import { authorOfText, course, readings, wordByText } from '../engine/content.ts';
 import { activeWord, expressionsAt, findGloss, normalize, toBlocks, tokenize, wordsOf } from '../engine/reader.ts';
-import type { Reading as Text } from '../schema/content.ts';
-import { Page, Row } from '../ui/components.tsx';
+import { levels, type Level, type Reading as Text } from '../schema/content.ts';
+import { LevelSection, Page, Row } from '../ui/components.tsx';
 import { Translation, type Entry } from '../ui/Translation.tsx';
 
 const voiceOf = (text: Text, index: number) =>
@@ -299,28 +299,43 @@ function Reader({ text }: { text: Text }) {
   );
 }
 
-function List() {
+/** Tendine aperte o chiuse a mano: restano così tornando da un testo, fino alla chiusura dell'app. */
+const toggled = new Map<Level, boolean>();
+
+function List({ studying }: { studying?: Level }) {
+  // Solo gli argomenti del corso: i testi degli autori stanno nella sezione Autori.
+  const listed = course.topics.flatMap((topic) => readings.filter((r) => r.topic === topic.id));
+  const available = levels.filter((level) => listed.some((r) => r.level === level));
+  // Se il livello in studio non ha testi (C1), si apre il più alto disponibile.
+  const open = available.filter((level) => studying && levels.indexOf(level) <= levels.indexOf(studying)).at(-1) ?? available[0];
   return (
     <Page title="Letture" back="#/">
       <p className="muted">Leggi e ascolta. Tocca le parole che non conosci e salvale in «Da Imparare».</p>
       <Row href="#/saved" title="Da Imparare" detail="→" />
-      {course.topics.map((topic) => {
-        const items = readings.filter((r) => r.topic === topic.id);
-        if (items.length === 0) return null;
+      {available.map((level) => {
+        const items = listed.filter((r) => r.level === level);
         return (
-          <section key={topic.id}>
-            <h2>{topic.title}</h2>
-            {items.map((r) => (
-              <Row key={r.id} href={`#/reading/${r.id}`} title={r.title} detail={`${r.level} · ${r.speakers ? 'dialogo' : 'testo'}`} />
-            ))}
-          </section>
+          <LevelSection key={level} level={level} detail={`${items.length} testi`} open={level === open} toggled={toggled}>
+            {course.topics.map((topic) => {
+              const own = items.filter((r) => r.topic === topic.id);
+              if (own.length === 0) return null;
+              return (
+                <section key={topic.id}>
+                  <h3>{topic.title}</h3>
+                  {own.map((r) => (
+                    <Row key={r.id} href={`#/reading/${r.id}`} title={r.title} detail={r.speakers ? 'dialogo' : 'testo'} />
+                  ))}
+                </section>
+              );
+            })}
+          </LevelSection>
         );
       })}
     </Page>
   );
 }
 
-export function Reading({ textId }: { textId?: string }) {
+export function Reading({ textId, studying }: { textId?: string; studying?: Level }) {
   const text = readings.find((r) => r.id === textId);
-  return text ? <Reader key={text.id} text={text} /> : <List />;
+  return text ? <Reader key={text.id} text={text} /> : <List studying={studying} />;
 }

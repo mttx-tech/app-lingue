@@ -8,6 +8,8 @@ import { Home } from './sections/Home.tsx';
 import { Placement } from './sections/Placement.tsx';
 import { Listening } from './sections/Listening.tsx';
 import { Progress } from './sections/Progress.tsx';
+import { lessons } from './engine/content.ts';
+import { nextLesson } from './engine/placement.ts';
 import { Reading } from './sections/Reading.tsx';
 import { SavedList } from './sections/Saved.tsx';
 import { Vocab } from './sections/Vocab.tsx';
@@ -37,7 +39,7 @@ export function App() {
     case 'listening': screen = <Listening activity={param} param={sub} />; break;
     case 'vocab': screen = <Vocab param={param} />; break;
     case 'game': screen = <Game mode={param} due={summary.due} />; break;
-    case 'reading': screen = <Reading textId={param} />; break;
+    case 'reading': screen = <Reading textId={param} studying={nextLesson(lessons, summary.completed, summary.placement?.start)?.level} />; break;
     case 'authors': screen = <Authors authorId={param} />; break;
     case 'saved': screen = <SavedList />; break;
     case 'placement': screen = <Placement />; break;

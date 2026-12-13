@@ -10,7 +10,11 @@ const STORY = '#/reading/en.reading.missed-train';
 test('lettura: traduzione al tocco, Da Imparare e ripasso', async ({ page }) => {
   await open(page, '#/');
   await page.getByRole('link', { name: 'Letture e dialoghi' }).click();
-  await page.getByRole('link', { name: 'The Missed Train' }).click();
+  // I testi sono raccolti in tendine per livello: quella in studio è già aperta.
+  await expect(page.locator('details.level[open] summary h2')).toHaveText('A1');
+  const story = page.getByRole('link', { name: 'The Missed Train' });
+  if (!(await story.isVisible())) await page.locator('details.level', { has: page.locator('a[href="#/reading/en.reading.missed-train"]') }).locator('summary').click();
+  await story.click();
   await noHorizontalScroll(page);
 
   // «hurry» fa parte di un'espressione: si vedono l'espressione e la parola.
