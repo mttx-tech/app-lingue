@@ -21,8 +21,8 @@
       "p": true
     },
     {
-      "en": "After weeks without wind, with little food and many sick men, they reach an unknown island called Bensalem.",
-      "it": "Dopo settimane senza vento, con poco cibo e molti malati, raggiungono un'isola sconosciuta chiamata Bensalem."
+      "en": "After being driven far off course by strong winds, with little food and many sick men, they reach an unknown island called Bensalem.",
+      "it": "Dopo essere stati spinti molto fuori rotta da venti forti, con poco cibo e molti malati, raggiungono un'isola sconosciuta chiamata Bensalem."
     },
     {
       "en": "The inhabitants welcome them with great kindness, care for the sick, and refuse any payment for their help.",
@@ -64,6 +64,14 @@
     }
   ],
   "glossary": [
+    {
+      "en": "winds",
+      "it": "venti"
+    },
+    {
+      "en": "study",
+      "it": "studio"
+    },
     {
       "en": "New Atlantis",
       "it": "La Nuova Atlantide (1627)"
@@ -113,8 +121,12 @@
       "it": "verso la Cina e il Giappone"
     },
     {
-      "en": "after weeks without wind",
-      "it": "dopo settimane senza vento"
+      "en": "after being driven far off course",
+      "it": "dopo essere stati spinti molto fuori rotta"
+    },
+    {
+      "en": "strong winds",
+      "it": "venti forti"
     },
     {
       "en": "many sick men",
@@ -301,6 +313,10 @@
       "it": "Thomas (nome)"
     },
     {
+      "en": "great",
+      "it": "grande"
+    },
+    {
       "en": "begins",
       "it": "comincia"
     },
@@ -327,6 +343,10 @@
     {
       "en": "divided",
       "it": "diviso"
+    },
+    {
+      "en": "driven",
+      "it": "cacciati, spinti"
     },
     {
       "en": "empire",
@@ -407,6 +427,10 @@
     {
       "en": "story",
       "it": "storia, racconto"
+    },
+    {
+      "en": "strong",
+      "it": "forte, robusto"
     },
     {
       "en": "subject",
@@ -757,12 +781,12 @@
       "it": "accolgono"
     },
     {
-      "en": "wind",
-      "it": "vento"
-    },
-    {
       "en": "wiser",
       "it": "più saggio"
+    },
+    {
+      "en": "course",
+      "it": "corso (of course: certo)"
     },
     {
       "en": "1627",
@@ -861,6 +885,10 @@
       "it": "era, fu, ero"
     },
     {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
       "en": "has",
       "it": "ha"
     },
@@ -929,12 +957,12 @@
       "it": "con"
     },
     {
-      "en": "without",
-      "it": "senza"
-    },
-    {
       "en": "by",
       "it": "da, vicino a, entro"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
     },
     {
       "en": "under",
@@ -957,16 +985,8 @@
       "it": "nuovo"
     },
     {
-      "en": "great",
-      "it": "ottimo, fantastico"
-    },
-    {
       "en": "short",
       "it": "corto, breve"
-    },
-    {
-      "en": "weeks",
-      "it": "settimane"
     },
     {
       "en": "year",
@@ -1009,8 +1029,8 @@
       "it": "aiutare, aiuto"
     },
     {
-      "en": "study",
-      "it": "studiare"
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
     },
     {
       "en": "others",

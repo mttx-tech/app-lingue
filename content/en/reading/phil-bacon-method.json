@@ -41,8 +41,8 @@
       "it": "Nella seconda elenca casi simili in cui il calore è assente, come la luce della luna."
     },
     {
-      "en": "In the third, he lists cases where heat increases or decreases, for instance when we move or when we are tired.",
-      "it": "Nella terza elenca casi in cui il calore aumenta o diminuisce, per esempio quando ci muoviamo o quando siamo stanchi."
+      "en": "In the third, he lists cases where heat increases or decreases, for instance when we exercise or have a fever.",
+      "it": "Nella terza elenca casi in cui il calore aumenta o diminuisce, per esempio quando facciamo esercizio o abbiamo la febbre."
     },
     {
       "en": "By comparing the tables and excluding false explanations, he concluded that heat is a kind of motion of the small parts of bodies, an idea surprisingly close to modern physics.",
@@ -72,6 +72,14 @@
     }
   ],
   "glossary": [
+    {
+      "en": "exercise",
+      "it": "facciamo esercizio"
+    },
+    {
+      "en": "fever",
+      "it": "febbre"
+    },
     {
       "en": "Novum Organum",
       "it": "Novum Organum (Nuovo strumento, 1620)"
@@ -757,6 +765,10 @@
       "it": "essere"
     },
     {
+      "en": "have",
+      "it": "avere"
+    },
+    {
       "en": "had",
       "it": "aveva, ebbe, avevano"
     },
@@ -947,14 +959,6 @@
     {
       "en": "close",
       "it": "chiudere, vicino"
-    },
-    {
-      "en": "move",
-      "it": "trasferirsi, muovere"
-    },
-    {
-      "en": "tired",
-      "it": "stanco"
     },
     {
       "en": "end",

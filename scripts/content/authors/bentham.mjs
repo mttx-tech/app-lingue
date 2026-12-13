@@ -38,7 +38,7 @@ He gathered around him a group of followers known as the Philosophical Radicals,
 His ideas were famous abroad, and in 1792 revolutionary France made him an honorary citizen. | Le sue idee erano famose all'estero, e nel 1792 la Francia rivoluzionaria lo nominò cittadino onorario.
 
 Bentham never married, and his friends described him as cheerful, eccentric, and very fond of animals, music, and long walks, which he called his "post-prandial circumgyrations." | Bentham non si sposò mai, e gli amici lo descrivevano come allegro, eccentrico e molto affezionato agli animali, alla musica e alle lunghe passeggiate, che chiamava le sue «circumgirazioni dopo pranzo».
-He died in London on June 6, 1832, at the age of eighty-four, just one day before the Great Reform Act became law, a reform that began the democratic reforms he had long demanded. | Morì a Londra il 6 giugno 1832, a ottantaquattro anni, il giorno prima che entrasse in vigore la grande legge di riforma, una riforma che avviò le riforme democratiche che lui chiedeva da tempo.
+He died in London on June 6, 1832, at the age of eighty-four, just one day before the Great Reform Act became law, a reform that began the democratic reforms he had long demanded. | Morì a Londra il 6 giugno 1832, a ottantaquattro anni, il giorno prima che diventasse legge la grande riforma, una riforma che avviò le riforme democratiche che lui chiedeva da tempo.
 `,
       glossary: `
 the life of Jeremy Bentham=la vita di Jeremy Bentham; was born in London=nacque a Londra; on February 15, 1748=il 15 febbraio 1748; a wealthy lawyer=un avvocato benestante; to become Lord Chancellor=che diventasse Lord Cancelliere (capo della giustizia); a child prodigy=un bambino prodigio; serious history books=libri seri di storia; as a small child=quando era piccolissimo; at the age of three=a tre anni; was sent to Oxford=fu mandato a Oxford; only twelve=solo dodici anni; William Blackstone=William Blackstone (giurista inglese); of the time=dell'epoca; confused and complacent=confuse e compiaciute
@@ -87,7 +87,7 @@ moral theories=teorie morali; based on feelings=basate sui sentimenti; follow ou
       titleIt: 'Misurare la felicità: il calcolo felicifico',
       body: `
 If the right action is the one that produces the most happiness, we need a way to measure pleasure and pain. | Se l'azione giusta è quella che produce più felicità, ci serve un modo per misurare il piacere e il dolore.
-In the Introduction, Bentham proposed a method that his followers later called the felicific calculus, from the Latin word for happiness. | Nell'Introduzione Bentham propose un metodo che i suoi seguaci chiamarono poi calcolo felicifico, dalla parola latina per felicità.
+In the Introduction, Bentham proposed a method that later writers called the felicific calculus, from the Latin word for happiness. | Nell'Introduzione Bentham propose un metodo che gli studiosi chiamarono poi calcolo felicifico, dalla parola latina per felicità.
 
 According to Bentham, every pleasure or pain can be evaluated according to seven dimensions. | Secondo Bentham ogni piacere o dolore si può valutare secondo sette dimensioni.
 We should consider its intensity, how strong it is, and its duration, how long it lasts. | Dobbiamo considerare la sua intensità, cioè quanto è forte, e la sua durata, cioè quanto dura.
@@ -106,6 +106,7 @@ If what matters is pleasure and pain, then every being that can suffer must be c
 In a note that is now very famous, Bentham wrote that the question is not whether animals can reason or talk, but whether they can suffer. | In una nota oggi molto famosa Bentham scrisse che la domanda non è se gli animali possano ragionare o parlare, ma se possano soffrire.
 `,
       glossary: `
+chance=probabilità; note=nota
 measuring happiness=misurare la felicità; the felicific calculus=il calcolo felicifico; the right action=l'azione giusta; the most happiness=più felicità; a way to measure=un modo per misurare; the Introduction=l'Introduzione (ai principi della morale e della legislazione); from the Latin word for happiness=dalla parola latina per felicità (felicitas)
 can be evaluated=si può valutare; seven dimensions=sette dimensioni; how strong it is=quanto è forte; how long it lasts=quanto dura; how certain it is=quanto è sicuro; near or far away=vicino o lontano; in time=nel tempo; will be followed by=sia seguito da; of the same kind=dello stesso tipo; the number of people it affects=il numero di persone che tocca; add up=sommare; everyone involved=tutte le persone coinvolte; the best balance=il bilancio migliore
 exact numbers=numeri esatti; this way of thinking=questo modo di ragionare; more rational and honest=più razionali e oneste; only their quantity matters=conta solo la loro quantità; a famous provocation=una famosa provocazione; the quantity of pleasure=la quantità di piacere; a simple children's game=un semplice gioco per bambini; pushpin=pushpin (gioco infantile con gli spilli); is as good as poetry=vale quanto la poesia; John Stuart Mill=John Stuart Mill (filosofo inglese); those of the mind=quelli della mente; higher than others=superiori ad altri

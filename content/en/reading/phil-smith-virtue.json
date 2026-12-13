@@ -54,8 +54,8 @@
       "it": "Eppure questa illusione è anche utile, perché il desiderio di diventare ricchi spinge le persone a lavorare, costruire e inventare."
     },
     {
-      "en": "In this book he first uses the image of an invisible hand: the rich, who can only eat as much as anyone else, end up sharing the products of the land with the workers they employ.",
-      "it": "In questo libro usa per la prima volta l'immagine di una mano invisibile: i ricchi, che non possono mangiare più di chiunque altro, finiscono per dividere i prodotti della terra con i lavoratori che impiegano."
+      "en": "In this book he also uses the image of an invisible hand: the rich, who eat little more than the poor, end up sharing the products of the land with the workers they employ.",
+      "it": "In questo libro usa anche l'immagine di una mano invisibile: i ricchi, che non mangiano molto più dei poveri, finiscono per dividere i prodotti della terra con i lavoratori che impiegano."
     },
     {
       "en": "Smith continued to revise the book until the year of his death, and he always considered it more important than The Wealth of Nations.",
@@ -184,8 +184,8 @@
       "it": "una mano invisibile"
     },
     {
-      "en": "as much as anyone else",
-      "it": "quanto chiunque altro"
+      "en": "little more than the poor",
+      "it": "non molto più dei poveri"
     },
     {
       "en": "end up sharing",
@@ -206,6 +206,10 @@
     {
       "en": "Smith",
       "it": "Smith (cognome)"
+    },
+    {
+      "en": "great",
+      "it": "grande"
     },
     {
       "en": "active",
@@ -620,10 +624,6 @@
       "it": "loro, essi"
     },
     {
-      "en": "anyone",
-      "it": "chiunque, nessuno (nelle negazioni)"
-    },
-    {
       "en": "who",
       "it": "chi, che (persone)"
     },
@@ -668,10 +668,6 @@
       "it": "condizionale del verbo che segue"
     },
     {
-      "en": "can",
-      "it": "potere, sapere (essere capace)"
-    },
-    {
       "en": "cannot",
       "it": "non può, non posso"
     },
@@ -696,10 +692,6 @@
       "it": "di, che (nei paragoni)"
     },
     {
-      "en": "as",
-      "it": "come, mentre"
-    },
-    {
       "en": "although",
       "it": "sebbene, anche se"
     },
@@ -720,12 +712,12 @@
       "it": "solo"
     },
     {
-      "en": "much",
-      "it": "molto"
-    },
-    {
       "en": "more",
       "it": "più, di più"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
     },
     {
       "en": "not",
@@ -782,14 +774,6 @@
     {
       "en": "old",
       "it": "vecchio"
-    },
-    {
-      "en": "great",
-      "it": "ottimo, fantastico"
-    },
-    {
-      "en": "first",
-      "it": "primo, prima"
     },
     {
       "en": "own",
@@ -858,10 +842,6 @@
     {
       "en": "beautiful",
       "it": "bello"
-    },
-    {
-      "en": "else",
-      "it": "altro"
     },
     {
       "en": "above",
