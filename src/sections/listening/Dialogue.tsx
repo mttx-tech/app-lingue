@@ -93,11 +93,12 @@ export function Dialogue({ dialogue }: { dialogue: Data }) {
           {q.options.map((option) => (
             <button
               key={option}
-              className={`option${chosen[i] !== undefined && option === q.answer ? ' right' : ''}`}
+              className={`option${chosen[i] === undefined ? '' : option === q.answer ? ' right' : option === chosen[i] ? ' wrong' : ''}`}
               disabled={chosen[i] !== undefined}
               onClick={() => answer(i, option)}
             >
               {option}
+              {option === chosen[i] && option !== q.answer && <span className="yours"> ✗ la tua risposta</span>}
             </button>
           ))}
           {chosen[i] !== undefined && (

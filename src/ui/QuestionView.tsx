@@ -17,6 +17,7 @@ export function QuestionView({ question, seconds, actions }: Props) {
   const [text, setText] = useState('');
   const [chosen, setChosen] = useState<number[]>([]);
   const [hint, setHint] = useState(false);
+  const [picked, setPicked] = useState('');
   const left = useCountdown(seconds, given === undefined);
   const timedOut = given === undefined && left === 0;
   const result = timedOut ? false : given;
@@ -42,11 +43,15 @@ export function QuestionView({ question, seconds, actions }: Props) {
           <button
             key={option}
             lang="en"
-            className={`option${answered && isCorrect(option, question.answers) ? ' right' : ''}`}
+            className={`option${answered && isCorrect(option, question.answers) ? ' right' : option === picked ? ' wrong' : ''}`}
             disabled={answered}
-            onClick={() => answer(option)}
+            onClick={() => {
+              setPicked(option);
+              answer(option);
+            }}
           >
             {option}
+            {answered && option === picked && !isCorrect(option, question.answers) && <span className="yours"> ✗ la tua risposta</span>}
           </button>
         ))}
 

@@ -23,6 +23,7 @@ export interface Item {
 function Question({ item, last, onNext }: { item: Item; last: boolean; onNext: (ok: boolean) => void }) {
   const [result, setResult] = useState<boolean>();
   const [text, setText] = useState('');
+  const [picked, setPicked] = useState('');
   const answered = result !== undefined;
   const submit = (e: FormEvent) => {
     e.preventDefault();
@@ -36,11 +37,15 @@ function Question({ item, last, onNext }: { item: Item; last: boolean; onNext: (
         <button
           key={option}
           lang={item.optionLang}
-          className={`option${answered && item.answers.includes(option) ? ' right' : ''}`}
+          className={`option${answered && item.answers.includes(option) ? ' right' : option === picked ? ' wrong' : ''}`}
           disabled={answered}
-          onClick={() => setResult(item.answers.includes(option))}
+          onClick={() => {
+            setPicked(option);
+            setResult(item.answers.includes(option));
+          }}
         >
           {option}
+          {option === picked && !item.answers.includes(option) && <span className="yours"> ✗ la tua risposta</span>}
         </button>
       ))}
       {!item.options && (

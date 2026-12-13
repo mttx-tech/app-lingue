@@ -60,6 +60,8 @@ a.card.row { color: inherit; }
 .option { display: block; width: 100%; min-height: 48px; margin: 8px 0; padding: 8px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); font: inherit; text-align: left; cursor: pointer; overflow-wrap: anywhere; }
 .option:disabled { cursor: default; }
 .option.right { color: var(--ok); background: var(--ok-bg); border-color: var(--ok); }
+.option.wrong { color: var(--err); background: var(--err-bg); border-color: var(--err); }
+.yours { font-weight: 600; }
 .option[aria-pressed='true'] { background: var(--accent-bg); border-color: var(--accent); }
 .field { width: 100%; min-height: 48px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); font: inherit; }
 .tiles { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
