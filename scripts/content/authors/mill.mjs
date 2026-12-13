@@ -9,6 +9,7 @@ export default {
     country: 'Inghilterra',
     summary: "Il filosofo della libertà individuale: ognuno è sovrano su se stesso, finché non danneggia gli altri.",
     voice: 'en-GB-Neural2-O',
+    portrait: { file: 'mill.jpg', source: 'https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg', credit: 'Fotografia della London Stereoscopic Company, circa 1870' },
   },
   texts: [
     {

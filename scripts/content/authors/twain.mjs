@@ -9,6 +9,7 @@ export default {
     country: 'Stati Uniti',
     summary: "Il grande umorista americano: le avventure sul Mississippi di Tom Sawyer e Huckleberry Finn e una satira tagliente dell'ipocrisia.",
     voice: 'en-US-Neural2-J',
+    portrait: { file: 'twain.jpg', source: 'https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley.jpg', credit: 'Fotografia di A. F. Bradley, 1907' },
   },
   texts: [
     {

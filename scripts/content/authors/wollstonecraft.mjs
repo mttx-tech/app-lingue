@@ -9,6 +9,7 @@ export default {
     country: 'Inghilterra',
     summary: "Una delle prime femministe: le donne non sono inferiori per natura, ma perché viene negata loro l'istruzione.",
     voice: 'en-GB-Neural2-F',
+    portrait: { file: 'wollstonecraft.jpg', source: 'https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_by_John_Opie_(c._1797).jpg', credit: 'Ritratto di John Opie, circa 1797' },
   },
   texts: [
     {

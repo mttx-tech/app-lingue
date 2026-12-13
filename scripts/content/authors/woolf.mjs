@@ -10,6 +10,7 @@ export default {
     country: 'Inghilterra',
     summary: 'La scrittrice che ha portato nel romanzo il flusso dei pensieri e ha chiesto per le donne «una stanza tutta per sé».',
     voice: 'en-GB-Neural2-C',
+    portrait: { file: 'woolf.jpg', source: 'https://commons.wikimedia.org/wiki/File:George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg', credit: 'Fotografia di George Charles Beresford, 1902' },
   },
   texts: [
     {

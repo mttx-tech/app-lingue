@@ -9,6 +9,7 @@ export default {
     country: 'Scozia',
     summary: "Il grande scettico scozzese: ciò che chiamiamo causa ed effetto è un'abitudine della mente, e la ragione è al servizio delle passioni.",
     voice: 'en-GB-Wavenet-O',
+    portrait: { file: 'hume.jpg', source: 'https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_David_Hume,_1711_-_1776._Historian_and_philosopher_-_PG_1057_-_National_Galleries_of_Scotland.jpg', credit: 'Ritratto di Allan Ramsay, 1766' },
   },
   texts: [
     {

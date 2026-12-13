@@ -10,6 +10,7 @@ export default {
     country: 'Galles',
     summary: 'Logico, filosofo e pacifista: cercò di fondare la matematica sulla logica e lottò tutta la vita contro la guerra.',
     voice: 'en-GB-Neural2-D',
+    portrait: { file: 'russell.jpg', source: 'https://commons.wikimedia.org/wiki/File:Russell_in_1916.jpg', credit: 'Fotografia del 1916, autore sconosciuto' },
   },
   texts: [
     {

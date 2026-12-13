@@ -8,6 +8,11 @@
       "country": "Inghilterra",
       "summary": "Il più grande drammaturgo di lingua inglese: tragedie, commedie e sonetti che si leggono e si recitano ancora in tutto il mondo.",
       "voice": "en-GB-Neural2-D",
+      "portrait": {
+        "file": "shakespeare.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Shakespeare.jpg",
+        "credit": "Ritratto Chandos, attribuito a John Taylor, circa 1610"
+      },
       "group": "literature",
       "texts": [
         "en.reading.lit-shakespeare-life",
@@ -25,6 +30,11 @@
       "country": "Inghilterra",
       "summary": "La scrittrice che con ironia ha raccontato l'amore, il denaro e il matrimonio nell'Inghilterra di inizio Ottocento.",
       "voice": "en-GB-Neural2-A",
+      "portrait": {
+        "file": "austen.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg",
+        "credit": "Disegno della sorella Cassandra, circa 1810"
+      },
       "group": "literature",
       "texts": [
         "en.reading.lit-austen-life",
@@ -42,6 +52,11 @@
       "country": "Inghilterra",
       "summary": "Il romanziere più amato dell'Ottocento inglese: personaggi indimenticabili e una denuncia appassionata della povertà.",
       "voice": "en-GB-Neural2-B",
+      "portrait": {
+        "file": "dickens.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg",
+        "credit": "Fotografia di Jeremiah Gurney, 1867-68"
+      },
       "group": "literature",
       "texts": [
         "en.reading.lit-dickens-life",
@@ -59,6 +74,11 @@
       "country": "Stati Uniti",
       "summary": "Il grande umorista americano: le avventure sul Mississippi di Tom Sawyer e Huckleberry Finn e una satira tagliente dell'ipocrisia.",
       "voice": "en-US-Neural2-J",
+      "portrait": {
+        "file": "twain.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley.jpg",
+        "credit": "Fotografia di A. F. Bradley, 1907"
+      },
       "group": "literature",
       "texts": [
         "en.reading.lit-twain-life",
@@ -76,6 +96,11 @@
       "country": "Irlanda",
       "summary": "Lo scrittore irlandese dei paradossi: Il ritratto di Dorian Gray, commedie brillanti e fiabe malinconiche.",
       "voice": "en-GB-Wavenet-B",
+      "portrait": {
+        "file": "wilde.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated.jpg",
+        "credit": "Fotografia di Napoleon Sarony, 1882"
+      },
       "group": "literature",
       "texts": [
         "en.reading.lit-wilde-life",
@@ -93,6 +118,11 @@
       "country": "Scozia",
       "summary": "Il medico scozzese che ha inventato Sherlock Holmes, il detective più famoso di tutti i tempi.",
       "voice": "en-GB-Neural2-O",
+      "portrait": {
+        "file": "conan-doyle.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Arthur_Conan_Doyle_by_Walter_Benington,_1914.png",
+        "credit": "Fotografia di Walter Benington, 1914"
+      },
       "group": "literature",
       "texts": [
         "en.reading.lit-conan-doyle-life",
@@ -110,6 +140,11 @@
       "country": "Inghilterra",
       "summary": "La scrittrice che ha portato nel romanzo il flusso dei pensieri e ha chiesto per le donne «una stanza tutta per sé».",
       "voice": "en-GB-Neural2-C",
+      "portrait": {
+        "file": "woolf.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg",
+        "credit": "Fotografia di George Charles Beresford, 1902"
+      },
       "group": "literature",
       "texts": [
         "en.reading.lit-woolf-life",
@@ -127,6 +162,11 @@
       "country": "Stati Uniti",
       "summary": "Il cantore dell'età del jazz: Il grande Gatsby e il sogno americano, tra feste scintillanti e illusioni perdute.",
       "voice": "en-US-Neural2-I",
+      "portrait": {
+        "file": "fitzgerald.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:F_Scott_Fitzgerald_1921.jpg",
+        "credit": "Fotografia pubblicitaria, circa 1921"
+      },
       "group": "literature",
       "texts": [
         "en.reading.lit-fitzgerald-life",
@@ -144,6 +184,11 @@
       "country": "Inghilterra",
       "summary": "Il padre del liberalismo: la mente nasce come un foglio bianco e ogni persona ha diritto alla vita, alla libertà e ai suoi beni.",
       "voice": "en-GB-Wavenet-D",
+      "portrait": {
+        "file": "locke.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg",
+        "credit": "Ritratto di Godfrey Kneller, 1697"
+      },
       "group": "philosophy",
       "texts": [
         "en.reading.phil-locke-life",
@@ -161,6 +206,11 @@
       "country": "Scozia",
       "summary": "Il grande scettico scozzese: ciò che chiamiamo causa ed effetto è un'abitudine della mente, e la ragione è al servizio delle passioni.",
       "voice": "en-GB-Wavenet-O",
+      "portrait": {
+        "file": "hume.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_David_Hume,_1711_-_1776._Historian_and_philosopher_-_PG_1057_-_National_Galleries_of_Scotland.jpg",
+        "credit": "Ritratto di Allan Ramsay, 1766"
+      },
       "group": "philosophy",
       "texts": [
         "en.reading.phil-hume-life",
@@ -178,6 +228,11 @@
       "country": "Inghilterra",
       "summary": "Una delle prime femministe: le donne non sono inferiori per natura, ma perché viene negata loro l'istruzione.",
       "voice": "en-GB-Neural2-F",
+      "portrait": {
+        "file": "wollstonecraft.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_by_John_Opie_(c._1797).jpg",
+        "credit": "Ritratto di John Opie, circa 1797"
+      },
       "group": "philosophy",
       "texts": [
         "en.reading.phil-wollstonecraft-life",
@@ -195,6 +250,11 @@
       "country": "Inghilterra",
       "summary": "Il filosofo della libertà individuale: ognuno è sovrano su se stesso, finché non danneggia gli altri.",
       "voice": "en-GB-Neural2-O",
+      "portrait": {
+        "file": "mill.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg",
+        "credit": "Fotografia della London Stereoscopic Company, circa 1870"
+      },
       "group": "philosophy",
       "texts": [
         "en.reading.phil-mill-life",
@@ -212,6 +272,11 @@
       "country": "Stati Uniti",
       "summary": "Visse due anni in una capanna nel bosco per scoprire che cosa conta davvero, e insegnò a disobbedire alle leggi ingiuste.",
       "voice": "en-US-Neural2-A",
+      "portrait": {
+        "file": "thoreau.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored_-_greyscale_-_straightened.jpg",
+        "credit": "Fotografia di Benjamin D. Maxham, 1856"
+      },
       "group": "philosophy",
       "texts": [
         "en.reading.phil-thoreau-life",
@@ -229,6 +294,11 @@
       "country": "Galles",
       "summary": "Logico, filosofo e pacifista: cercò di fondare la matematica sulla logica e lottò tutta la vita contro la guerra.",
       "voice": "en-GB-Neural2-D",
+      "portrait": {
+        "file": "russell.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Russell_in_1916.jpg",
+        "credit": "Fotografia del 1916, autore sconosciuto"
+      },
       "group": "philosophy",
       "texts": [
         "en.reading.phil-russell-life",

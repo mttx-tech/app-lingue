@@ -5,7 +5,7 @@ import { db } from '../db/db.ts';
 import { markActivity } from '../db/games.ts';
 import { audioKey, readingVoice } from '../engine/audio.ts';
 import { audioUrl, availableKeys, wordTimings } from '../engine/audioFiles.ts';
-import { course, readings, wordByText } from '../engine/content.ts';
+import { authorOfText, course, readings, wordByText } from '../engine/content.ts';
 import { activeWord, expressionsAt, findGloss, normalize, toBlocks, tokenize, wordsOf } from '../engine/reader.ts';
 import type { Reading as Text } from '../schema/content.ts';
 import { Page, Row } from '../ui/components.tsx';
@@ -218,14 +218,21 @@ function Reader({ text }: { text: Text }) {
     </span>
   );
 
+  const author = authorOfText(text.id);
+  // Nella poesia ogni frase è un verso e va su una riga.
+  const join = (parts: ReactNode[]) => parts.map((part, i) => [i > 0 && (text.verse ? <br key={`br${i}`} /> : ' '), part]);
+
   const sentenceIndex = picked?.type === 'word' ? picked.s : undefined;
   const sentence = sentenceIndex === undefined ? undefined : text.sentences[sentenceIndex]!;
   const voice = sentenceIndex === undefined ? undefined : voiceOf(text, sentenceIndex);
   const entries = !picked ? [] : picked.type === 'word' ? wordEntries(text, picked.s, picked.w) : [selectionEntry(text, picked.text)];
 
   return (
-    <Page title={text.title} back="#/reading">
+    <Page title={text.title} back={author ? `#/authors/${author.id}` : '#/reading'}>
       <p className="muted">{text.titleIt} · {text.level}</p>
+      {text.source && (
+        <p className="muted">Testo originale: {author?.name}, <cite>{text.source.work}</cite> ({text.source.year}), {text.source.where}.</p>
+      )}
       <p className="muted">Tocca una parola per tradurla, oppure seleziona più parole.</p>
       <button className="button secondary" aria-pressed={translated} onClick={() => setTranslated(!translated)}>
         {translated ? 'Nascondi la traduzione' : 'Mostra la traduzione'}
@@ -235,8 +242,8 @@ function Reader({ text }: { text: Text }) {
         {toBlocks(text.sentences).map((block) => (
           <div className="block" key={block.items[0]!.index}>
             {block.speaker && <strong>{text.speakers?.[block.speaker as 'A' | 'B']}</strong>}
-            <p lang="en">{block.items.map(({ index }, i) => [i > 0 && ' ', sentencePart(index)])}</p>
-            {translated && <p className="muted">{block.items.map(({ sentence: s }) => s.it).join(' ')}</p>}
+            <p lang="en">{join(block.items.map(({ index }) => sentencePart(index)))}</p>
+            {translated && <p className="muted">{join(block.items.map(({ sentence: s }) => s.it))}</p>}
           </div>
         ))}
       </div>

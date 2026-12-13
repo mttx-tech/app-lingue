@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect } from 'react';
 import { getSummary, getTheme } from './db/progress.ts';
+import { Authors } from './sections/Authors.tsx';
 import { Game } from './sections/Game.tsx';
 import { Grammar } from './sections/Grammar.tsx';
 import { Home } from './sections/Home.tsx';
@@ -37,6 +38,7 @@ export function App() {
     case 'vocab': screen = <Vocab param={param} />; break;
     case 'game': screen = <Game mode={param} due={summary.due} />; break;
     case 'reading': screen = <Reading textId={param} />; break;
+    case 'authors': screen = <Authors authorId={param} />; break;
     case 'saved': screen = <SavedList />; break;
     case 'placement': screen = <Placement />; break;
     case 'progress': screen = <Progress summary={summary} theme={theme} />; break;
@@ -46,7 +48,7 @@ export function App() {
   return (
     <>
       {screen}
-      <Nav current={['progress', 'placement', 'reading', 'saved'].includes(section) ? '' : section} />
+      <Nav current={['progress', 'placement', 'reading', 'saved', 'authors'].includes(section) ? '' : section} />
     </>
   );
 }

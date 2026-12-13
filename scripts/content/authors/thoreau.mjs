@@ -9,6 +9,7 @@ export default {
     country: 'Stati Uniti',
     summary: 'Visse due anni in una capanna nel bosco per scoprire che cosa conta davvero, e insegnò a disobbedire alle leggi ingiuste.',
     voice: 'en-US-Neural2-A',
+    portrait: { file: 'thoreau.jpg', source: 'https://commons.wikimedia.org/wiki/File:Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored_-_greyscale_-_straightened.jpg', credit: 'Fotografia di Benjamin D. Maxham, 1856' },
   },
   texts: [
     {

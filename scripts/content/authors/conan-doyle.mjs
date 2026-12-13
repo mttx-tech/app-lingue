@@ -9,6 +9,7 @@ export default {
     country: 'Scozia',
     summary: 'Il medico scozzese che ha inventato Sherlock Holmes, il detective più famoso di tutti i tempi.',
     voice: 'en-GB-Neural2-O',
+    portrait: { file: 'conan-doyle.png', source: 'https://commons.wikimedia.org/wiki/File:Arthur_Conan_Doyle_by_Walter_Benington,_1914.png', credit: 'Fotografia di Walter Benington, 1914' },
   },
   texts: [
     {

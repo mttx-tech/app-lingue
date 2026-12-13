@@ -91,6 +91,14 @@ em[lang='en'] { font-style: italic; }
 .word { cursor: pointer; border-radius: 4px; }
 .word.open { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .word.spoken { background: var(--accent); color: var(--on-accent); }
+.row.author { justify-content: flex-start; }
+.row.author > span:last-child { display: flex; flex-direction: column; }
+.row.author .muted { text-align: left; }
+.portrait { width: 56px; height: 68px; flex: none; object-fit: cover; object-position: top; border-radius: 10px; }
+.portrait.large { display: block; width: 180px; height: 220px; margin: 0 auto 12px; border-radius: 14px; }
+.portrait.initials { display: flex; align-items: center; justify-content: center; background: var(--accent-bg); color: var(--accent); font-weight: 600; font-size: 1.2rem; }
+.portrait.large.initials { font-size: 3rem; }
+.credit { margin-top: 24px; font-size: 0.8rem; }
 .dock { position: fixed; left: 0; right: 0; bottom: calc(58px + env(safe-area-inset-bottom)); max-width: 640px; margin: 0 auto; padding: 0 16px 8px; display: flex; flex-direction: column; gap: 8px; }
 .dock .button { margin: 0; }
 .sheet, .player { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 12px; box-shadow: 0 4px 20px rgb(0 0 0 / 0.18); }

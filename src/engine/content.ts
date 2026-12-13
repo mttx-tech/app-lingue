@@ -2,7 +2,8 @@
 // La validazione avviene in fase di build (scripts/validate.ts).
 import courseJson from '../../content/en/course.json';
 import placementJson from '../../content/en/placement.json';
-import { levels, type Course, type Lesson, type ListeningFile, type Placement, type Reading, type VocabFile, type Word } from '../schema/content.ts';
+import authorsJson from '../../content/en/authors/authors.json';
+import { levels, type Author, type Course, type Lesson, type ListeningFile, type Placement, type Reading, type VocabFile, type Word } from '../schema/content.ts';
 import { normalize } from './reader.ts';
 
 const lessonFiles = import.meta.glob<Lesson>('../../content/en/grammar/**/*.json', { eager: true, import: 'default' });
@@ -12,6 +13,12 @@ const vocabFiles = import.meta.glob<VocabFile>('../../content/en/vocab/*.json', 
 const readingFiles = import.meta.glob<Reading>('../../content/en/reading/*.json', { eager: true, import: 'default' });
 
 export const course = courseJson as unknown as Course;
+
+/** Autori della sezione Autori, nell'ordine dei gruppi e cronologico. */
+export const authors = authorsJson.authors as unknown as Author[];
+export const findAuthor = (id: string): Author | undefined => authors.find((a) => a.id === id);
+/** L'autore di un testo (i testi degli autori non sono nell'elenco delle Letture). */
+export const authorOfText = (textId: string): Author | undefined => authors.find((a) => a.texts.includes(textId));
 
 /** Testi del lettore, dal livello più basso. */
 export const readings: Reading[] = Object.values(readingFiles).sort(

@@ -44,7 +44,7 @@ export default defineConfig({
       },
       workbox: {
         // Gli mp3 (circa 90 MB) avranno una strategia dedicata allo step 8.
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,jpg,woff2}'],
         // Audio: salvato al primo ascolto o con «Scarica l'audio» (Progressi); rangeRequests serve agli elementi audio.
         runtimeCaching: [
           {

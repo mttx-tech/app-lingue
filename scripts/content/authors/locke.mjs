@@ -9,6 +9,7 @@ export default {
     country: 'Inghilterra',
     summary: "Il padre del liberalismo: la mente nasce come un foglio bianco e ogni persona ha diritto alla vita, alla libertà e ai suoi beni.",
     voice: 'en-GB-Wavenet-D',
+    portrait: { file: 'locke.jpg', source: 'https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg', credit: 'Ritratto di Godfrey Kneller, 1697' },
   },
   texts: [
     {

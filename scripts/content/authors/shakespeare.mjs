@@ -9,6 +9,7 @@ export default {
     country: 'Inghilterra',
     summary: 'Il più grande drammaturgo di lingua inglese: tragedie, commedie e sonetti che si leggono e si recitano ancora in tutto il mondo.',
     voice: 'en-GB-Neural2-D',
+    portrait: { file: 'shakespeare.jpg', source: 'https://commons.wikimedia.org/wiki/File:Shakespeare.jpg', credit: 'Ritratto Chandos, attribuito a John Taylor, circa 1610' },
   },
   texts: [
     {

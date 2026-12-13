@@ -9,6 +9,7 @@ export default {
     country: 'Inghilterra',
     summary: "La scrittrice che con ironia ha raccontato l'amore, il denaro e il matrimonio nell'Inghilterra di inizio Ottocento.",
     voice: 'en-GB-Neural2-A',
+    portrait: { file: 'austen.jpg', source: 'https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg', credit: 'Disegno della sorella Cassandra, circa 1810' },
   },
   texts: [
     {

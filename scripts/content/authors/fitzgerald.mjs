@@ -9,6 +9,7 @@ export default {
     country: 'Stati Uniti',
     summary: "Il cantore dell'età del jazz: Il grande Gatsby e il sogno americano, tra feste scintillanti e illusioni perdute.",
     voice: 'en-US-Neural2-I',
+    portrait: { file: 'fitzgerald.jpg', source: 'https://commons.wikimedia.org/wiki/File:F_Scott_Fitzgerald_1921.jpg', credit: 'Fotografia pubblicitaria, circa 1921' },
   },
   texts: [
     {

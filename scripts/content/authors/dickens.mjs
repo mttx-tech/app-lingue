@@ -9,6 +9,7 @@ export default {
     country: 'Inghilterra',
     summary: "Il romanziere più amato dell'Ottocento inglese: personaggi indimenticabili e una denuncia appassionata della povertà.",
     voice: 'en-GB-Neural2-B',
+    portrait: { file: 'dickens.jpg', source: 'https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg', credit: 'Fotografia di Jeremiah Gurney, 1867-68' },
   },
   texts: [
     {

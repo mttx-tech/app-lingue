@@ -9,6 +9,7 @@ export default {
     country: 'Irlanda',
     summary: "Lo scrittore irlandese dei paradossi: Il ritratto di Dorian Gray, commedie brillanti e fiabe malinconiche.",
     voice: 'en-GB-Wavenet-B',
+    portrait: { file: 'wilde.jpg', source: 'https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated.jpg', credit: 'Fotografia di Napoleon Sarony, 1882' },
   },
   texts: [
     {

@@ -33,6 +33,7 @@ export function Home({ summary }: { summary: Summary }) {
       )}
       <h2>Leggi</h2>
       <Row href="#/reading" title="Letture e dialoghi" detail="→" />
+      <Row href="#/authors" title="Autori: letteratura e filosofia" detail="→" />
       <Row href="#/saved" title="Da Imparare" detail={summary.saved === 1 ? '1 voce' : `${summary.saved} voci`} />
       <h2>I tuoi risultati</h2>
       <Row href="#/progress" title="Progressi e backup" detail="→" />
