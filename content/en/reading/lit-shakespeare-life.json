@@ -16,7 +16,7 @@
     },
     {
       "en": "William probably studied at the local grammar school, where boys learned Latin and read classical authors such as Ovid.",
-      "it": "William studiò probabilmente nella scuola del paese, dove i ragazzi imparavano il latino e leggevano autori classici come Ovidio."
+      "it": "William studiò probabilmente nella scuola di grammatica della città, dove i ragazzi imparavano il latino e leggevano autori classici come Ovidio."
     },
     {
       "en": "At eighteen, he married Anne Hathaway, who was eight years older than him.",
@@ -66,8 +66,8 @@
       "it": "Senza quel libro circa metà delle sue opere, tra cui Macbeth e La tempesta, sarebbe forse andata perduta per sempre."
     },
     {
-      "en": "In the introduction, his friend and rival Ben Jonson wrote that Shakespeare \"was not of an age, but for all time.\"",
-      "it": "Nell'introduzione l'amico e rivale Ben Jonson scrisse che Shakespeare «non apparteneva a un'epoca, ma a tutti i tempi»."
+      "en": "In a poem at the beginning of the book, his friend and rival Ben Jonson wrote that Shakespeare \"was not of an age, but for all time.\"",
+      "it": "In una poesia all'inizio del libro l'amico e rivale Ben Jonson scrisse che Shakespeare «non apparteneva a un'epoca, ma a tutti i tempi»."
     }
   ],
   "glossary": [
@@ -788,8 +788,16 @@
       "it": "per sempre"
     },
     {
-      "en": "introduction",
-      "it": "introduzione"
+      "en": "poem at the beginning of the book",
+      "it": "poesia all’inizio del libro"
+    },
+    {
+      "en": "poem",
+      "it": "poesia"
+    },
+    {
+      "en": "beginning",
+      "it": "inizio"
     },
     {
       "en": "friend",

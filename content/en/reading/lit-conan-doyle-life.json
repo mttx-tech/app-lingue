@@ -57,8 +57,8 @@
       "it": "Dieci anni dopo Doyle finalmente lo riportò in vita."
     },
     {
-      "en": "He also served as a volunteer doctor in South Africa, was knighted in 1902, and used his detective skills to free two men who had been wrongly convicted.",
-      "it": "Prestò servizio anche come medico volontario in Sudafrica, fu nominato baronetto nel 1902 e usò le sue capacità da investigatore per far liberare due uomini condannati ingiustamente.",
+      "en": "He also served as a volunteer doctor in South Africa, was knighted in 1902, and used his detective skills to help clear the names of two men who had been wrongly convicted.",
+      "it": "Prestò servizio anche come medico volontario in Sudafrica, fu nominato cavaliere nel 1902 e usò le sue capacità da investigatore per far riabilitare due uomini condannati ingiustamente.",
       "p": true
     },
     {
@@ -273,15 +273,19 @@
     },
     {
       "en": "was knighted in 1902",
-      "it": "fu nominato baronetto nel 1902 (cavaliere, con il titolo di Sir)"
+      "it": "fu nominato cavaliere nel 1902 (con il titolo di Sir)"
     },
     {
       "en": "his detective skills",
       "it": "le sue capacità da investigatore"
     },
     {
-      "en": "to free two men",
-      "it": "per far liberare due uomini"
+      "en": "to help clear the names of two men",
+      "it": "per far riabilitare due uomini"
+    },
+    {
+      "en": "names",
+      "it": "nomi"
     },
     {
       "en": "who had been wrongly convicted",
@@ -776,8 +780,8 @@
       "it": "capacità"
     },
     {
-      "en": "free",
-      "it": "liberare"
+      "en": "clear",
+      "it": "riabilitare (clear someone’s name)"
     },
     {
       "en": "two",
@@ -1038,6 +1042,10 @@
     {
       "en": "back",
       "it": "indietro, di ritorno"
+    },
+    {
+      "en": "help",
+      "it": "aiutare, aiuto"
     }
   ]
 }

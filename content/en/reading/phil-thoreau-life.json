@@ -49,8 +49,8 @@
       "it": "Fu un appassionato oppositore della schiavitù e aiutò persone in fuga dal Sud a raggiungere la libertà in Canada."
     },
     {
-      "en": "He died of tuberculosis in Concord on May 6, 1862, at the age of forty-four, almost unknown outside his town.",
-      "it": "Morì di tubercolosi a Concord il 6 maggio 1862, a quarantaquattro anni, quasi sconosciuto fuori dalla sua città."
+      "en": "He died of tuberculosis in Concord on May 6, 1862, at the age of forty-four, still little known to the general public.",
+      "it": "Morì di tubercolosi a Concord il 6 maggio 1862, a quarantaquattro anni, ancora poco noto al grande pubblico."
     }
   ],
   "glossary": [
@@ -255,12 +255,8 @@
       "it": "a quarantaquattro anni"
     },
     {
-      "en": "almost unknown outside his town",
-      "it": "quasi sconosciuto fuori dalla sua città"
-    },
-    {
-      "en": "outside",
-      "it": "fuori da"
+      "en": "still little known to the general public",
+      "it": "ancora poco noto al grande pubblico"
     },
     {
       "en": "Henry",
@@ -767,12 +763,12 @@
       "it": "quarantaquattro"
     },
     {
-      "en": "almost",
-      "it": "quasi"
+      "en": "known",
+      "it": "noto"
     },
     {
-      "en": "unknown",
-      "it": "sconosciuto"
+      "en": "general",
+      "it": "grande, generale"
     },
     {
       "en": "a",
@@ -867,8 +863,16 @@
       "it": "poi, allora"
     },
     {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
       "en": "more",
       "it": "più, di più"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
     },
     {
       "en": "not",
@@ -929,6 +933,10 @@
     {
       "en": "back",
       "it": "indietro, di ritorno"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
     }
   ]
 }

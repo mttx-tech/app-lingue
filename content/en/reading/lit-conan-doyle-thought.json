@@ -37,8 +37,8 @@
       "p": true
     },
     {
-      "en": "When he became convinced that innocent men had been sent to prison, he studied the evidence like his famous detective and campaigned publicly until they were released.",
-      "it": "Quando si convinse che degli uomini innocenti erano stati mandati in prigione, studiò le prove come il suo famoso detective e fece campagna pubblicamente finché non furono liberati."
+      "en": "When he became convinced that innocent men had been sent to prison, he studied the evidence like his famous detective and campaigned publicly until their names were cleared.",
+      "it": "Quando si convinse che degli uomini innocenti erano stati mandati in prigione, studiò le prove come il suo famoso detective e fece campagna pubblicamente finché non furono riabilitati."
     },
     {
       "en": "Yet there is a strange contradiction in his life.",
@@ -196,8 +196,12 @@
       "it": "fece campagna pubblicamente"
     },
     {
-      "en": "until they were released",
-      "it": "finché non furono liberati"
+      "en": "until their names were cleared",
+      "it": "finché non furono riabilitati"
+    },
+    {
+      "en": "names",
+      "it": "nomi"
     },
     {
       "en": "a strange contradiction",
@@ -632,8 +636,8 @@
       "it": "pubblicamente"
     },
     {
-      "en": "released",
-      "it": "liberato"
+      "en": "cleared",
+      "it": "riabilitati"
     },
     {
       "en": "yet",
