@@ -1,5 +1,7 @@
 // Mary Wollstonecraft: vita, pensiero, opere, due brani della Rivendicazione dei diritti della donna.
 // Estratti controllati su Project Gutenberg (#3420 A Vindication of the Rights of Woman).
+import { withMore } from './glossary.mjs';
+import more from './more/wollstonecraft.mjs';
 export default {
   author: {
     slug: 'wollstonecraft',
@@ -11,7 +13,7 @@ export default {
     voice: 'en-GB-Neural2-F',
     portrait: { file: 'wollstonecraft.jpg', source: 'https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_by_John_Opie_(c._1797).jpg', credit: 'Ritratto di John Opie, circa 1797' },
   },
-  texts: [
+  texts: withMore(more, [
     {
       slug: 'life',
       level: 'B2',
@@ -148,5 +150,5 @@ power=potere; themselves=se stesse; fully=pienamente; persuaded=convinto; hear=s
 true=vero; equal=uguale; propriety=proprietà, appropriatezza; termed=chiamato; sweet=dolce; flowers=fiori; smile=sorridono; walk=cammino; man=uomo; respectable=rispettabile; members=membri; society=società; discharge=adempiere; important=importante; duties=doveri; life=vita; light=luce; own=proprio; reason=ragione; educate=educate; men=uomini; says=dice; Rousseau=Rousseau (filosofo ginevrino); resemble=somigliare; sex=sesso; less=meno; very=proprio; point=punto, scopo; aim=miro; wish=desidero
 `,
     },
-  ],
+  ]),
 };

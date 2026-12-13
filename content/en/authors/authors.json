@@ -370,6 +370,11 @@
         "en.reading.phil-locke-life",
         "en.reading.phil-locke-thought",
         "en.reading.phil-locke-works",
+        "en.reading.phil-locke-essay",
+        "en.reading.phil-locke-treatises",
+        "en.reading.phil-locke-toleration",
+        "en.reading.phil-locke-education",
+        "en.reading.phil-locke-legacy",
         "en.reading.phil-locke-white-paper",
         "en.reading.phil-locke-labour-and-property"
       ]
@@ -392,6 +397,11 @@
         "en.reading.phil-hume-life",
         "en.reading.phil-hume-thought",
         "en.reading.phil-hume-works",
+        "en.reading.phil-hume-treatise",
+        "en.reading.phil-hume-enquiry",
+        "en.reading.phil-hume-dialogues",
+        "en.reading.phil-hume-history",
+        "en.reading.phil-hume-last-days",
         "en.reading.phil-hume-the-most-lively-thought",
         "en.reading.phil-hume-matters-of-fact"
       ]
@@ -450,6 +460,11 @@
         "en.reading.phil-wollstonecraft-life",
         "en.reading.phil-wollstonecraft-thought",
         "en.reading.phil-wollstonecraft-works",
+        "en.reading.phil-wollstonecraft-revolution",
+        "en.reading.phil-wollstonecraft-rights-of-men",
+        "en.reading.phil-wollstonecraft-rights-of-woman",
+        "en.reading.phil-wollstonecraft-letters-scandinavia",
+        "en.reading.phil-wollstonecraft-wrongs-of-woman",
         "en.reading.phil-wollstonecraft-rational-creatures",
         "en.reading.phil-wollstonecraft-power-over-themselves"
       ]
@@ -491,6 +506,11 @@
         "en.reading.phil-mill-life",
         "en.reading.phil-mill-thought",
         "en.reading.phil-mill-works",
+        "en.reading.phil-mill-on-liberty",
+        "en.reading.phil-mill-utilitarianism",
+        "en.reading.phil-mill-subjection-of-women",
+        "en.reading.phil-mill-autobiography",
+        "en.reading.phil-mill-representative-government",
         "en.reading.phil-mill-one-very-simple-principle",
         "en.reading.phil-mill-silencing-an-opinion"
       ]
@@ -513,6 +533,12 @@
         "en.reading.phil-thoreau-life",
         "en.reading.phil-thoreau-thought",
         "en.reading.phil-thoreau-works",
+        "en.reading.phil-thoreau-walden-story",
+        "en.reading.phil-thoreau-walden-meaning",
+        "en.reading.phil-thoreau-civil-disobedience",
+        "en.reading.phil-thoreau-a-week",
+        "en.reading.phil-thoreau-against-slavery",
+        "en.reading.phil-thoreau-naturalist",
         "en.reading.phil-thoreau-i-went-to-the-woods",
         "en.reading.phil-thoreau-that-government-is-best"
       ]
@@ -568,7 +594,14 @@
       "texts": [
         "en.reading.phil-russell-life",
         "en.reading.phil-russell-thought",
-        "en.reading.phil-russell-works"
+        "en.reading.phil-russell-works",
+        "en.reading.phil-russell-paradox",
+        "en.reading.phil-russell-principia",
+        "en.reading.phil-russell-problems",
+        "en.reading.phil-russell-history",
+        "en.reading.phil-russell-not-a-christian",
+        "en.reading.phil-russell-conquest-of-happiness",
+        "en.reading.phil-russell-peace"
       ]
     }
   ]

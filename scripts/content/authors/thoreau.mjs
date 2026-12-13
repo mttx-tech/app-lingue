@@ -1,5 +1,7 @@
 // Henry David Thoreau: vita, pensiero, opere, un brano di Walden e uno di Disobbedienza civile.
 // Estratti controllati su Project Gutenberg (#205 Walden, and On The Duty Of Civil Disobedience).
+import { withMore } from './glossary.mjs';
+import more from './more/thoreau.mjs';
 export default {
   author: {
     slug: 'thoreau',
@@ -11,7 +13,7 @@ export default {
     voice: 'en-US-Neural2-A',
     portrait: { file: 'thoreau.jpg', source: 'https://commons.wikimedia.org/wiki/File:Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored_-_greyscale_-_straightened.jpg', credit: 'Fotografia di Benjamin D. Maxham, 1856' },
   },
-  texts: [
+  texts: withMore(more, [
     {
       slug: 'life',
       level: 'B2',
@@ -147,5 +149,5 @@ government=governo; best=migliore; governs=governa; least=meno; heartily=di tutt
 objections=obiezioni; using=usando; brought=sollevato, portato; standing=permanente; army=esercito; many=molti; weighty=grave, pesante; deserve=meritano; prevail=prevalere; last=infine (at last); arm=braccio; itself=stesso; mode=mezzo, modo; people=popolo; chosen=scelto; execute=eseguire; will=volontà; equally=ugualmente; liable=soggetto, esposto; abused=usato male, abusato; perverted=distorto; act=agire; witness=ne è prova, testimone; present=attuale; Mexican=messicano; war=guerra; work=opera; comparatively=relativamente; few=pochi; individuals=individui; tool=strumento; outset=inizio; consented=acconsentito; measure=misura, provvedimento
 `,
     },
-  ],
+  ]),
 };

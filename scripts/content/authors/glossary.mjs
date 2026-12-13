@@ -25,3 +25,10 @@ export function glossaryOf(body, ...glossaries) {
 
 /** Testi di un autore: ogni testo riceve il glossario calcolato dalle sue frasi. */
 export const withGlossaries = (words, texts) => texts.map((t) => ({ ...t, glossary: glossaryOf(t.body, t.glossary ?? '', words) }));
+
+/** Testi di approfondimento (cartella more/): vanno subito dopo il testo «works» dell'autore. */
+export function withMore(more, texts) {
+  const i = texts.findIndex((t) => t.slug === 'works') + 1;
+  if (!i) throw new Error('withMore: manca il testo «works»');
+  return [...texts.slice(0, i), ...more, ...texts.slice(i)];
+}

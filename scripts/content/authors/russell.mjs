@@ -1,6 +1,8 @@
 // Bertrand Russell: vita, pensiero, opere. Niente estratti lunghi: Russell è morto nel 1970 e in Italia
 // le sue opere sono protette fino al 2040. Solo due brevi citazioni dentro i testi, controllate su
 // Project Gutenberg (#73782 What I Believe, 1925; #5827 The Problems of Philosophy, 1912).
+import { withMore } from './glossary.mjs';
+import more from './more/russell.mjs';
 export default {
   author: {
     slug: 'russell',
@@ -12,7 +14,7 @@ export default {
     voice: 'en-GB-Neural2-D',
     portrait: { file: 'russell.jpg', source: 'https://commons.wikimedia.org/wiki/File:Russell_in_1916.jpg', credit: 'Fotografia del 1916, autore sconosciuto' },
   },
-  texts: [
+  texts: withMore(more, [
     {
       slug: 'life',
       level: 'B2',
@@ -104,5 +106,5 @@ same=stesso; time=tempo; excellent=ottimo; popular=divulgativo; writer=scrittore
 best-selling=più venduto; History=storia; Western=occidentale; appeared=uscì; 1945=1945; covers=racconta, copre; story=storia; ancient=antico; Greeks=greci; own=proprio; experts=esperti; criticized=criticarono; unfair=ingiusto; philosophers=filosofi; loved=amarono; wit=ironia, arguzia; income=guadagni; supported=mantenne; rest=resto; life=vita; finally=infine; three-volume=in tre volumi; Autobiography=autobiografia; nineties=novant'anni; vivid=vivace; portraits=ritratti; twentieth=ventesimo; century=secolo; someone=qualcuno; lived=vissuto
 `,
     },
-  ],
+  ]),
 };

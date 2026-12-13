@@ -1,0 +1,967 @@
+{
+  "id": "en.reading.phil-russell-paradox",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Paradox and the King of France",
+  "titleIt": "Il paradosso e il re di Francia",
+  "voice": "en-GB-Neural2-D",
+  "sentences": [
+    {
+      "en": "In the spring of 1901, while he was trying to show that all of mathematics rests on logic, Russell discovered a contradiction that shook the foundations of the subject.",
+      "it": "Nella primavera del 1901, mentre cercava di dimostrare che tutta la matematica si fonda sulla logica, Russell scoprì una contraddizione che scosse le fondamenta della disciplina."
+    },
+    {
+      "en": "It concerns sets, or collections of things.",
+      "it": "Riguarda gli insiemi, cioè le collezioni di cose."
+    },
+    {
+      "en": "Some sets are not members of themselves: the set of all cats is not a cat.",
+      "it": "Alcuni insiemi non sono elementi di se stessi: l'insieme di tutti i gatti non è un gatto."
+    },
+    {
+      "en": "Others seem to be members of themselves: the set of all things that are not cats is itself not a cat, so it belongs to itself.",
+      "it": "Altri sembrano essere elementi di se stessi: l'insieme di tutte le cose che non sono gatti non è a sua volta un gatto, quindi appartiene a se stesso."
+    },
+    {
+      "en": "Now imagine the set of all sets that are not members of themselves.",
+      "it": "Ora immaginiamo l'insieme di tutti gli insiemi che non sono elementi di se stessi."
+    },
+    {
+      "en": "Is it a member of itself?",
+      "it": "È elemento di se stesso?"
+    },
+    {
+      "en": "If it is, then it is not; and if it is not, then it is.",
+      "it": "Se lo è, allora non lo è; e se non lo è, allora lo è."
+    },
+    {
+      "en": "Russell later explained the problem with a simpler image.",
+      "it": "Più tardi Russell spiegò il problema con un'immagine più semplice.",
+      "p": true
+    },
+    {
+      "en": "In a village, the barber shaves all the men who do not shave themselves, and only them.",
+      "it": "In un villaggio il barbiere rade tutti gli uomini che non si radono da soli, e solo loro."
+    },
+    {
+      "en": "Who shaves the barber?",
+      "it": "Chi rade il barbiere?"
+    },
+    {
+      "en": "If he shaves himself, he breaks the rule, and if he does not, the rule says that he must.",
+      "it": "Se si rade da solo viola la regola, e se non lo fa, la regola dice che deve farlo."
+    },
+    {
+      "en": "In June 1902, Russell described the paradox in a letter to the German logician Gottlob Frege, whose great work on the foundations of arithmetic was about to be printed.",
+      "it": "Nel giugno del 1902 Russell descrisse il paradosso in una lettera al logico tedesco Gottlob Frege, la cui grande opera sui fondamenti dell'aritmetica stava per andare in stampa.",
+      "p": true
+    },
+    {
+      "en": "Frege immediately understood that his whole system was in danger, and he added an appendix admitting the problem.",
+      "it": "Frege capì subito che tutto il suo sistema era in pericolo, e aggiunse un'appendice in cui ammetteva il problema."
+    },
+    {
+      "en": "Russell always admired the honesty with which Frege accepted the collapse of years of work.",
+      "it": "Russell ammirò sempre l'onestà con cui Frege accettò il crollo di anni di lavoro."
+    },
+    {
+      "en": "His own solution, the theory of types, divides objects into levels, so that a set can contain only things of a lower level and can never talk about itself.",
+      "it": "La sua soluzione, la teoria dei tipi, divide gli oggetti in livelli, così che un insieme può contenere solo cose di livello inferiore e non può mai parlare di se stesso."
+    },
+    {
+      "en": "Russell's second great discovery concerns language.",
+      "it": "La seconda grande scoperta di Russell riguarda il linguaggio.",
+      "p": true
+    },
+    {
+      "en": "In a famous article of 1905, he asked what we mean by phrases such as \"the present King of France,\" which seem to refer to something that does not exist.",
+      "it": "In un famoso articolo del 1905 si chiese che cosa intendiamo con espressioni come «l'attuale re di Francia», che sembrano riferirsi a qualcosa che non esiste."
+    },
+    {
+      "en": "His answer, the theory of descriptions, shows that the grammar of a sentence can hide its real logical form.",
+      "it": "La sua risposta, la teoria delle descrizioni, mostra che la grammatica di una frase può nascondere la sua vera forma logica."
+    },
+    {
+      "en": "The idea that many philosophical problems come from the misleading surface of language became the starting point of analytic philosophy, and it deeply influenced his brilliant student Ludwig Wittgenstein.",
+      "it": "L'idea che molti problemi filosofici nascano dalla superficie ingannevole del linguaggio diventò il punto di partenza della filosofia analitica, e influenzò profondamente il suo brillante allievo Ludwig Wittgenstein."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the paradox",
+      "it": "il paradosso"
+    },
+    {
+      "en": "in the spring of 1901",
+      "it": "nella primavera del 1901"
+    },
+    {
+      "en": "rests on logic",
+      "it": "si fonda sulla logica"
+    },
+    {
+      "en": "shook the foundations",
+      "it": "scosse le fondamenta"
+    },
+    {
+      "en": "the subject",
+      "it": "la disciplina"
+    },
+    {
+      "en": "sets",
+      "it": "insiemi"
+    },
+    {
+      "en": "collections of things",
+      "it": "collezioni di cose"
+    },
+    {
+      "en": "members of themselves",
+      "it": "elementi di se stessi"
+    },
+    {
+      "en": "the set of all cats",
+      "it": "l'insieme di tutti i gatti"
+    },
+    {
+      "en": "is itself not a cat",
+      "it": "non è a sua volta un gatto"
+    },
+    {
+      "en": "belongs to itself",
+      "it": "appartiene a se stesso"
+    },
+    {
+      "en": "member",
+      "it": "elemento, membro"
+    },
+    {
+      "en": "a member of itself",
+      "it": "elemento di se stesso"
+    },
+    {
+      "en": "then it is not",
+      "it": "allora non lo è"
+    },
+    {
+      "en": "a simpler image",
+      "it": "un'immagine più semplice"
+    },
+    {
+      "en": "the barber",
+      "it": "il barbiere"
+    },
+    {
+      "en": "shaves",
+      "it": "rade"
+    },
+    {
+      "en": "do not shave themselves",
+      "it": "non si radono da soli"
+    },
+    {
+      "en": "only them",
+      "it": "solo loro"
+    },
+    {
+      "en": "shaves himself",
+      "it": "si rade da solo"
+    },
+    {
+      "en": "breaks the rule",
+      "it": "viola la regola"
+    },
+    {
+      "en": "the rule says that he must",
+      "it": "la regola dice che deve farlo"
+    },
+    {
+      "en": "in June 1902",
+      "it": "nel giugno del 1902"
+    },
+    {
+      "en": "German logician",
+      "it": "logico tedesco"
+    },
+    {
+      "en": "Gottlob Frege",
+      "it": "Gottlob Frege (logico tedesco)"
+    },
+    {
+      "en": "great work",
+      "it": "grande opera"
+    },
+    {
+      "en": "the foundations of arithmetic",
+      "it": "i fondamenti dell'aritmetica"
+    },
+    {
+      "en": "was about to be printed",
+      "it": "stava per andare in stampa"
+    },
+    {
+      "en": "immediately understood",
+      "it": "capì subito"
+    },
+    {
+      "en": "whole system",
+      "it": "tutto il suo sistema"
+    },
+    {
+      "en": "in danger",
+      "it": "in pericolo"
+    },
+    {
+      "en": "added an appendix",
+      "it": "aggiunse un'appendice"
+    },
+    {
+      "en": "admitting the problem",
+      "it": "in cui ammetteva il problema"
+    },
+    {
+      "en": "the collapse of years of work",
+      "it": "il crollo di anni di lavoro"
+    },
+    {
+      "en": "his own solution",
+      "it": "la sua soluzione"
+    },
+    {
+      "en": "the theory of types",
+      "it": "la teoria dei tipi"
+    },
+    {
+      "en": "divides objects into levels",
+      "it": "divide gli oggetti in livelli"
+    },
+    {
+      "en": "of a lower level",
+      "it": "di livello inferiore"
+    },
+    {
+      "en": "talk about itself",
+      "it": "parlare di se stesso"
+    },
+    {
+      "en": "second great discovery",
+      "it": "seconda grande scoperta"
+    },
+    {
+      "en": "a famous article of 1905",
+      "it": "un famoso articolo del 1905"
+    },
+    {
+      "en": "what we mean by",
+      "it": "che cosa intendiamo con"
+    },
+    {
+      "en": "the present King of France",
+      "it": "l'attuale re di Francia"
+    },
+    {
+      "en": "refer to",
+      "it": "riferirsi a"
+    },
+    {
+      "en": "does not exist",
+      "it": "non esiste"
+    },
+    {
+      "en": "the theory of descriptions",
+      "it": "la teoria delle descrizioni"
+    },
+    {
+      "en": "the grammar of a sentence",
+      "it": "la grammatica di una frase"
+    },
+    {
+      "en": "real logical form",
+      "it": "vera forma logica"
+    },
+    {
+      "en": "philosophical problems",
+      "it": "problemi filosofici"
+    },
+    {
+      "en": "misleading surface",
+      "it": "superficie ingannevole"
+    },
+    {
+      "en": "the starting point",
+      "it": "il punto di partenza"
+    },
+    {
+      "en": "analytic philosophy",
+      "it": "filosofia analitica"
+    },
+    {
+      "en": "brilliant student",
+      "it": "brillante allievo"
+    },
+    {
+      "en": "Ludwig Wittgenstein",
+      "it": "Ludwig Wittgenstein (filosofo austriaco)"
+    },
+    {
+      "en": "Russell",
+      "it": "Russell (cognome)"
+    },
+    {
+      "en": "Russell's",
+      "it": "di Russell"
+    },
+    {
+      "en": "frege",
+      "it": "Frege (cognome)"
+    },
+    {
+      "en": "gottlob",
+      "it": "Gottlob (nome)"
+    },
+    {
+      "en": "ludwig",
+      "it": "Ludwig (nome)"
+    },
+    {
+      "en": "wittgenstein",
+      "it": "Wittgenstein (cognome)"
+    },
+    {
+      "en": "lower",
+      "it": "inferiore"
+    },
+    {
+      "en": "levels",
+      "it": "livelli"
+    },
+    {
+      "en": "cat",
+      "it": "gatto"
+    },
+    {
+      "en": "cats",
+      "it": "gatti"
+    },
+    {
+      "en": "great",
+      "it": "grande"
+    },
+    {
+      "en": "added",
+      "it": "aggiunse, aggiunto"
+    },
+    {
+      "en": "admired",
+      "it": "ammiravano, ammirato"
+    },
+    {
+      "en": "appendix",
+      "it": "appendice"
+    },
+    {
+      "en": "brilliant",
+      "it": "brillante"
+    },
+    {
+      "en": "described",
+      "it": "descrisse"
+    },
+    {
+      "en": "exist",
+      "it": "esistere, esistono"
+    },
+    {
+      "en": "explained",
+      "it": "spiegò"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "form",
+      "it": "forma"
+    },
+    {
+      "en": "France",
+      "it": "Francia"
+    },
+    {
+      "en": "hide",
+      "it": "nascondere, nascondersi"
+    },
+    {
+      "en": "honesty",
+      "it": "onestà"
+    },
+    {
+      "en": "June",
+      "it": "giugno"
+    },
+    {
+      "en": "language",
+      "it": "linguaggio, lingua"
+    },
+    {
+      "en": "logic",
+      "it": "logica"
+    },
+    {
+      "en": "mean",
+      "it": "significare"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "phrases",
+      "it": "espressioni, frasi"
+    },
+    {
+      "en": "present",
+      "it": "presente"
+    },
+    {
+      "en": "real",
+      "it": "reale, vero"
+    },
+    {
+      "en": "rule",
+      "it": "regola, governare"
+    },
+    {
+      "en": "show",
+      "it": "mostrare"
+    },
+    {
+      "en": "shows",
+      "it": "mostra"
+    },
+    {
+      "en": "starting",
+      "it": "di partenza"
+    },
+    {
+      "en": "subject",
+      "it": "tema, argomento"
+    },
+    {
+      "en": "system",
+      "it": "sistema"
+    },
+    {
+      "en": "contradiction",
+      "it": "contraddizione"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "German",
+      "it": "tedesco"
+    },
+    {
+      "en": "image",
+      "it": "immagine"
+    },
+    {
+      "en": "level",
+      "it": "livello"
+    },
+    {
+      "en": "members",
+      "it": "membri"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "solution",
+      "it": "soluzione"
+    },
+    {
+      "en": "theory",
+      "it": "teoria"
+    },
+    {
+      "en": "village",
+      "it": "villaggio"
+    },
+    {
+      "en": "discovery",
+      "it": "scoperta"
+    },
+    {
+      "en": "letter",
+      "it": "lettera"
+    },
+    {
+      "en": "seem",
+      "it": "sembrare"
+    },
+    {
+      "en": "discovered",
+      "it": "scoperto, scoprì"
+    },
+    {
+      "en": "immediately",
+      "it": "subito"
+    },
+    {
+      "en": "king",
+      "it": "re"
+    },
+    {
+      "en": "mathematics",
+      "it": "matematica"
+    },
+    {
+      "en": "philosophical",
+      "it": "filosofico"
+    },
+    {
+      "en": "refer",
+      "it": "riferirsi"
+    },
+    {
+      "en": "danger",
+      "it": "pericolo"
+    },
+    {
+      "en": "imagine",
+      "it": "immaginare"
+    },
+    {
+      "en": "logical",
+      "it": "logico"
+    },
+    {
+      "en": "objects",
+      "it": "oggetti"
+    },
+    {
+      "en": "sentence",
+      "it": "frase"
+    },
+    {
+      "en": "printed",
+      "it": "stampato"
+    },
+    {
+      "en": "trying",
+      "it": "cercando"
+    },
+    {
+      "en": "concerns",
+      "it": "riguarda"
+    },
+    {
+      "en": "influenced",
+      "it": "influenzò"
+    },
+    {
+      "en": "problems",
+      "it": "problemi"
+    },
+    {
+      "en": "types",
+      "it": "tipi"
+    },
+    {
+      "en": "student",
+      "it": "studente, studentessa"
+    },
+    {
+      "en": "accepted",
+      "it": "accettato"
+    },
+    {
+      "en": "collapse",
+      "it": "crollano"
+    },
+    {
+      "en": "set",
+      "it": "dare (set on fire: dare fuoco)"
+    },
+    {
+      "en": "surface",
+      "it": "superficie"
+    },
+    {
+      "en": "breaks",
+      "it": "rompe, si spezza"
+    },
+    {
+      "en": "grammar",
+      "it": "grammatica"
+    },
+    {
+      "en": "spring",
+      "it": "sorgente"
+    },
+    {
+      "en": "belongs",
+      "it": "appartiene"
+    },
+    {
+      "en": "contain",
+      "it": "contengono"
+    },
+    {
+      "en": "foundations",
+      "it": "fondamenti"
+    },
+    {
+      "en": "descriptions",
+      "it": "descrizioni"
+    },
+    {
+      "en": "arithmetic",
+      "it": "aritmetica, calcoli"
+    },
+    {
+      "en": "admitting",
+      "it": "ammettendo"
+    },
+    {
+      "en": "analytic",
+      "it": "analitico"
+    },
+    {
+      "en": "article",
+      "it": "articolo"
+    },
+    {
+      "en": "barber",
+      "it": "barbiere"
+    },
+    {
+      "en": "collections",
+      "it": "collezioni"
+    },
+    {
+      "en": "divides",
+      "it": "divide"
+    },
+    {
+      "en": "logician",
+      "it": "logico"
+    },
+    {
+      "en": "misleading",
+      "it": "ingannevole"
+    },
+    {
+      "en": "paradox",
+      "it": "paradosso"
+    },
+    {
+      "en": "rests",
+      "it": "si fonda"
+    },
+    {
+      "en": "shave",
+      "it": "radere"
+    },
+    {
+      "en": "shook",
+      "it": "scosse"
+    },
+    {
+      "en": "simpler",
+      "it": "più semplice"
+    },
+    {
+      "en": "1901",
+      "it": "1901"
+    },
+    {
+      "en": "1902",
+      "it": "1902"
+    },
+    {
+      "en": "1905",
+      "it": "1905"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso (lui)"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "themselves",
+      "it": "se stessi (loro)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "whose",
+      "it": "di chi, il cui"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "answer",
+      "it": "risposta"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "asked",
+      "it": "chiese, chiesto"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "understood",
+      "it": "capì"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "point",
+      "it": "punto"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    }
+  ]
+}

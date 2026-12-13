@@ -1,5 +1,7 @@
 // David Hume: vita, pensiero, opere, due brani della Ricerca sull'intelletto umano.
 // Estratti controllati su Project Gutenberg (#9662 An Enquiry Concerning Human Understanding).
+import { withMore } from './glossary.mjs';
+import more from './more/hume.mjs';
 export default {
   author: {
     slug: 'hume',
@@ -11,7 +13,7 @@ export default {
     voice: 'en-GB-Wavenet-O',
     portrait: { file: 'hume.jpg', source: 'https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_David_Hume,_1711_-_1776._Historian_and_philosopher_-_PG_1057_-_National_Galleries_of_Scotland.jpg', credit: 'Ritratto di Allan Ramsay, 1766' },
   },
-  texts: [
+  texts: withMore(more, [
     {
       slug: 'life',
       level: 'B2',
@@ -156,5 +158,5 @@ relations=relazioni; ideas=idee; matters=fatti, questioni; fact=fatto; objects=o
 second=secondo; ascertained=accertato; same=stesso; manner=modo; nor=né; truth=verità; however=per quanto; great=grande; like=simile; foregoing=precedente; contrary=contrario; matter=dato, questione; still=sempre, ancora; possible=possibile; imply=implicare; contradiction=contraddizione; conceived=concepito; mind=mente; facility=facilità; distinctness=chiarezza; conformable=conforme; reality=realtà; sun=sole; rise=sorgere; to-morrow=domani (grafia antica di tomorrow); less=meno; intelligible=comprensibile; implies=implica; vain=invano (in vain); therefore=dunque; attempt=tentare; demonstrate=dimostrare; falsehood=falsità
 `,
     },
-  ],
+  ]),
 };

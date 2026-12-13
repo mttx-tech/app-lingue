@@ -1,0 +1,1004 @@
+{
+  "id": "en.reading.phil-hume-enquiry",
+  "level": "B2",
+  "topic": "authors",
+  "title": "An Enquiry Concerning Human Understanding",
+  "titleIt": "La Ricerca sull'intelletto umano",
+  "voice": "en-GB-Wavenet-O",
+  "work": true,
+  "sentences": [
+    {
+      "en": "An Enquiry Concerning Human Understanding, first published in 1748, is the shorter and clearer version of the first book of the Treatise.",
+      "it": "La Ricerca sull'intelletto umano, pubblicata per la prima volta nel 1748, è la versione più breve e più chiara del primo libro del Trattato."
+    },
+    {
+      "en": "Shortly before his death, Hume asked readers to judge his philosophy by this and his other later works, not by the Treatise, and the Enquiry remains the best introduction to his thought.",
+      "it": "Poco prima di morire Hume chiese ai lettori di giudicare la sua filosofia da questa e dalle altre opere successive, non dal Trattato, e la Ricerca resta la migliore introduzione al suo pensiero."
+    },
+    {
+      "en": "Its most famous pages concern our knowledge of the future.",
+      "it": "Le sue pagine più famose riguardano la nostra conoscenza del futuro.",
+      "p": true
+    },
+    {
+      "en": "The bread that I ate yesterday nourished me, Hume observes, but what guarantees that the same kind of bread will nourish me tomorrow?",
+      "it": "Il pane che ho mangiato ieri mi ha nutrito, osserva Hume, ma che cosa garantisce che lo stesso tipo di pane mi nutrirà domani?"
+    },
+    {
+      "en": "No logical argument can prove it, because it is perfectly possible to imagine that nature might suddenly change.",
+      "it": "Nessun ragionamento logico può dimostrarlo, perché è perfettamente possibile immaginare che la natura cambi all'improvviso."
+    },
+    {
+      "en": "And we cannot prove it from experience either, because every argument from experience already assumes that the future will resemble the past.",
+      "it": "E non possiamo dimostrarlo nemmeno con l'esperienza, perché ogni ragionamento basato sull'esperienza presuppone già che il futuro somiglierà al passato."
+    },
+    {
+      "en": "What leads us, then, is not reason but custom, which Hume calls the great guide of human life.",
+      "it": "Ciò che ci guida, allora, non è la ragione ma l'abitudine, che Hume chiama la grande guida della vita umana."
+    },
+    {
+      "en": "Without it, we would not know how to use our memory and our senses to act in the world.",
+      "it": "Senza di essa non sapremmo come usare la memoria e i sensi per agire nel mondo."
+    },
+    {
+      "en": "Hume also offers a solution to the old quarrel between freedom and necessity.",
+      "it": "Hume propone anche una soluzione all'antica disputa tra libertà e necessità.",
+      "p": true
+    },
+    {
+      "en": "Human actions, he argues, follow regular causes like everything else in nature, otherwise we could never predict how people will behave.",
+      "it": "Le azioni umane, sostiene, seguono cause regolari come tutto il resto della natura, altrimenti non potremmo mai prevedere come si comporteranno le persone."
+    },
+    {
+      "en": "But this does not destroy our freedom, because liberty simply means the power to act according to our own choices, and not being forced or chained.",
+      "it": "Ma questo non distrugge la nostra libertà, perché la libertà significa semplicemente il potere di agire secondo le proprie scelte, senza essere costretti né incatenati."
+    },
+    {
+      "en": "Much of the dispute, he suggests, comes only from words used in confused ways.",
+      "it": "Gran parte della disputa, suggerisce, nasce solo da parole usate in modo confuso."
+    },
+    {
+      "en": "The chapter on miracles gives a rule that is still quoted by scientists: a wise man proportions his belief to the evidence.",
+      "it": "Il capitolo sui miracoli dà una regola che gli scienziati citano ancora: un uomo saggio proporziona la sua fiducia alle prove.",
+      "p": true
+    },
+    {
+      "en": "The book ends with a provocative image.",
+      "it": "Il libro si chiude con un'immagine provocatoria."
+    },
+    {
+      "en": "If we take any book in our hands, Hume says, we should ask whether it contains any reasoning about numbers, or any reasoning about facts based on experience.",
+      "it": "Se prendiamo in mano un libro qualsiasi, dice Hume, dovremmo chiederci se contiene qualche ragionamento sui numeri, o qualche ragionamento sui fatti basato sull'esperienza."
+    },
+    {
+      "en": "If it contains neither, we should commit it to the flames, because it can contain nothing but sophistry and illusion.",
+      "it": "Se non contiene né l'uno né l'altro, dovremmo gettarlo nelle fiamme, perché non può contenere altro che sofismi e illusioni."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "An Enquiry Concerning Human Understanding",
+      "it": "Ricerca sull'intelletto umano"
+    },
+    {
+      "en": "first published",
+      "it": "pubblicata per la prima volta"
+    },
+    {
+      "en": "shorter and clearer version",
+      "it": "versione più breve e più chiara"
+    },
+    {
+      "en": "the first book of the Treatise",
+      "it": "il primo libro del Trattato"
+    },
+    {
+      "en": "Treatise",
+      "it": "Trattato"
+    },
+    {
+      "en": "to judge his philosophy",
+      "it": "di giudicare la sua filosofia"
+    },
+    {
+      "en": "the best introduction",
+      "it": "la migliore introduzione"
+    },
+    {
+      "en": "most famous pages",
+      "it": "pagine più famose"
+    },
+    {
+      "en": "the bread that I ate yesterday",
+      "it": "il pane che ho mangiato ieri"
+    },
+    {
+      "en": "nourished me",
+      "it": "mi ha nutrito"
+    },
+    {
+      "en": "guarantees",
+      "it": "garantisce"
+    },
+    {
+      "en": "the same kind of bread",
+      "it": "lo stesso tipo di pane"
+    },
+    {
+      "en": "will nourish me tomorrow",
+      "it": "mi nutrirà domani"
+    },
+    {
+      "en": "logical argument",
+      "it": "ragionamento logico"
+    },
+    {
+      "en": "perfectly possible",
+      "it": "perfettamente possibile"
+    },
+    {
+      "en": "might suddenly change",
+      "it": "cambi all'improvviso"
+    },
+    {
+      "en": "either",
+      "it": "nemmeno"
+    },
+    {
+      "en": "already assumes",
+      "it": "presuppone già"
+    },
+    {
+      "en": "will resemble the past",
+      "it": "somiglierà al passato"
+    },
+    {
+      "en": "what leads us",
+      "it": "ciò che ci guida"
+    },
+    {
+      "en": "custom",
+      "it": "abitudine, consuetudine"
+    },
+    {
+      "en": "the great guide of human life",
+      "it": "la grande guida della vita umana"
+    },
+    {
+      "en": "without it",
+      "it": "senza di essa"
+    },
+    {
+      "en": "to act in the world",
+      "it": "per agire nel mondo"
+    },
+    {
+      "en": "offers a solution",
+      "it": "propone una soluzione"
+    },
+    {
+      "en": "the old quarrel",
+      "it": "l'antica disputa"
+    },
+    {
+      "en": "freedom and necessity",
+      "it": "libertà e necessità"
+    },
+    {
+      "en": "human actions",
+      "it": "le azioni umane"
+    },
+    {
+      "en": "regular causes",
+      "it": "cause regolari"
+    },
+    {
+      "en": "like everything else in nature",
+      "it": "come tutto il resto della natura"
+    },
+    {
+      "en": "otherwise",
+      "it": "altrimenti"
+    },
+    {
+      "en": "predict",
+      "it": "prevedere"
+    },
+    {
+      "en": "behave",
+      "it": "comportarsi"
+    },
+    {
+      "en": "according to our own choices",
+      "it": "secondo le proprie scelte"
+    },
+    {
+      "en": "forced or chained",
+      "it": "costretti né incatenati"
+    },
+    {
+      "en": "much of the dispute",
+      "it": "gran parte della disputa"
+    },
+    {
+      "en": "in confused ways",
+      "it": "in modo confuso"
+    },
+    {
+      "en": "the chapter on miracles",
+      "it": "il capitolo sui miracoli"
+    },
+    {
+      "en": "is still quoted by scientists",
+      "it": "gli scienziati citano ancora"
+    },
+    {
+      "en": "a wise man proportions his belief to the evidence",
+      "it": "un uomo saggio proporziona la sua fiducia alle prove"
+    },
+    {
+      "en": "proportions",
+      "it": "proporziona"
+    },
+    {
+      "en": "ends with",
+      "it": "si chiude con"
+    },
+    {
+      "en": "provocative image",
+      "it": "immagine provocatoria"
+    },
+    {
+      "en": "take any book in our hands",
+      "it": "prendiamo in mano un libro qualsiasi"
+    },
+    {
+      "en": "reasoning about numbers",
+      "it": "ragionamento sui numeri"
+    },
+    {
+      "en": "reasoning about facts",
+      "it": "ragionamento sui fatti"
+    },
+    {
+      "en": "contains neither",
+      "it": "non contiene né l'uno né l'altro"
+    },
+    {
+      "en": "commit it to the flames",
+      "it": "gettarlo nelle fiamme"
+    },
+    {
+      "en": "flames",
+      "it": "fiamme"
+    },
+    {
+      "en": "nothing but",
+      "it": "niente altro che"
+    },
+    {
+      "en": "sophistry and illusion",
+      "it": "sofismi e illusioni"
+    },
+    {
+      "en": "sophistry",
+      "it": "sofismi"
+    },
+    {
+      "en": "Hume",
+      "it": "Hume (cognome)"
+    },
+    {
+      "en": "great",
+      "it": "grande"
+    },
+    {
+      "en": "argues",
+      "it": "sostiene"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "commit",
+      "it": "commettere"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "facts",
+      "it": "fatti"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "future",
+      "it": "futuro"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "leads",
+      "it": "porta"
+    },
+    {
+      "en": "liberty",
+      "it": "libertà"
+    },
+    {
+      "en": "means",
+      "it": "significa"
+    },
+    {
+      "en": "offers",
+      "it": "propone, offre"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "prove",
+      "it": "dimostrare"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "reason",
+      "it": "ragione, motivo"
+    },
+    {
+      "en": "remains",
+      "it": "resta"
+    },
+    {
+      "en": "rule",
+      "it": "regola, governare"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "suddenly",
+      "it": "all'improvviso"
+    },
+    {
+      "en": "ways",
+      "it": "modi"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "actions",
+      "it": "azioni"
+    },
+    {
+      "en": "based",
+      "it": "basato"
+    },
+    {
+      "en": "belief",
+      "it": "fiducia, convinzione"
+    },
+    {
+      "en": "causes",
+      "it": "cause"
+    },
+    {
+      "en": "contains",
+      "it": "contiene"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "forced",
+      "it": "imposto, costretto"
+    },
+    {
+      "en": "illusion",
+      "it": "illusione"
+    },
+    {
+      "en": "image",
+      "it": "immagine"
+    },
+    {
+      "en": "judge",
+      "it": "giudice, giudicare"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "observes",
+      "it": "osserva"
+    },
+    {
+      "en": "perfectly",
+      "it": "perfettamente"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "quoted",
+      "it": "citato"
+    },
+    {
+      "en": "reasoning",
+      "it": "ragionamento"
+    },
+    {
+      "en": "solution",
+      "it": "soluzione"
+    },
+    {
+      "en": "suggests",
+      "it": "suggerisce"
+    },
+    {
+      "en": "wise",
+      "it": "saggio"
+    },
+    {
+      "en": "concern",
+      "it": "riguardano"
+    },
+    {
+      "en": "ends",
+      "it": "finisce, si chiude"
+    },
+    {
+      "en": "hands",
+      "it": "mani"
+    },
+    {
+      "en": "knowledge",
+      "it": "conoscenza"
+    },
+    {
+      "en": "memory",
+      "it": "memoria"
+    },
+    {
+      "en": "miracles",
+      "it": "miracoli"
+    },
+    {
+      "en": "pages",
+      "it": "pagine"
+    },
+    {
+      "en": "senses",
+      "it": "sensi"
+    },
+    {
+      "en": "according",
+      "it": "secondo (according to)"
+    },
+    {
+      "en": "follow",
+      "it": "seguire"
+    },
+    {
+      "en": "guide",
+      "it": "guida"
+    },
+    {
+      "en": "scientists",
+      "it": "scienziati"
+    },
+    {
+      "en": "argument",
+      "it": "ragionamento, argomento"
+    },
+    {
+      "en": "confused",
+      "it": "confuso"
+    },
+    {
+      "en": "imagine",
+      "it": "immaginare"
+    },
+    {
+      "en": "logical",
+      "it": "logico"
+    },
+    {
+      "en": "act",
+      "it": "legge, atto"
+    },
+    {
+      "en": "introduction",
+      "it": "introduzione"
+    },
+    {
+      "en": "numbers",
+      "it": "numeri"
+    },
+    {
+      "en": "chapter",
+      "it": "capitolo"
+    },
+    {
+      "en": "dispute",
+      "it": "disputa"
+    },
+    {
+      "en": "evidence",
+      "it": "prove"
+    },
+    {
+      "en": "necessity",
+      "it": "necessità"
+    },
+    {
+      "en": "version",
+      "it": "versione"
+    },
+    {
+      "en": "destroy",
+      "it": "distruggere"
+    },
+    {
+      "en": "quarrel",
+      "it": "litigio"
+    },
+    {
+      "en": "regular",
+      "it": "regolare"
+    },
+    {
+      "en": "shorter",
+      "it": "più breve"
+    },
+    {
+      "en": "contain",
+      "it": "contengono"
+    },
+    {
+      "en": "understanding",
+      "it": "comprensione"
+    },
+    {
+      "en": "assumes",
+      "it": "presuppone"
+    },
+    {
+      "en": "bread",
+      "it": "pane"
+    },
+    {
+      "en": "chained",
+      "it": "incatenato"
+    },
+    {
+      "en": "choices",
+      "it": "scelte"
+    },
+    {
+      "en": "clearer",
+      "it": "più chiaro"
+    },
+    {
+      "en": "concerning",
+      "it": "su, riguardo a"
+    },
+    {
+      "en": "enquiry",
+      "it": "ricerca, indagine"
+    },
+    {
+      "en": "nourish",
+      "it": "nutrire"
+    },
+    {
+      "en": "nourished",
+      "it": "nutrì"
+    },
+    {
+      "en": "provocative",
+      "it": "provocatorio"
+    },
+    {
+      "en": "resemble",
+      "it": "somigliare"
+    },
+    {
+      "en": "shortly",
+      "it": "poco (shortly before: poco prima"
+    },
+    {
+      "en": "1748",
+      "it": "1748"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "me",
+      "it": "me, mi"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "neither",
+      "it": "nessuno dei due, nemmeno"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "tomorrow",
+      "it": "domani"
+    },
+    {
+      "en": "yesterday",
+      "it": "ieri"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "best",
+      "it": "il migliore, meglio"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "take",
+      "it": "prendere, portare"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "gives",
+      "it": "dà"
+    },
+    {
+      "en": "calls",
+      "it": "chiama"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "asked",
+      "it": "chiese, chiesto"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "used",
+      "it": "usato (used to: abitudine passata)"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "ate",
+      "it": "mangiò"
+    },
+    {
+      "en": "change",
+      "it": "cambiare, cambiamento"
+    },
+    {
+      "en": "else",
+      "it": "altro"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    }
+  ]
+}

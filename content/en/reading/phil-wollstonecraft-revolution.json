@@ -1,0 +1,874 @@
+{
+  "id": "en.reading.phil-wollstonecraft-revolution",
+  "level": "B2",
+  "topic": "authors",
+  "title": "A Witness of the French Revolution",
+  "titleIt": "Testimone della Rivoluzione francese",
+  "voice": "en-GB-Neural2-F",
+  "sentences": [
+    {
+      "en": "In December 1792, Mary Wollstonecraft traveled alone to Paris, because she wanted to see with her own eyes the revolution she had defended.",
+      "it": "Nel dicembre del 1792 Mary Wollstonecraft andò da sola a Parigi, perché voleva vedere con i propri occhi la rivoluzione che aveva difeso."
+    },
+    {
+      "en": "Shortly afterward, from her window, she watched King Louis XVI pass in a carriage on his way to his trial.",
+      "it": "Poco dopo, dalla sua finestra, vide passare in carrozza il re Luigi XVI diretto al processo."
+    },
+    {
+      "en": "In a letter to her publisher, she wrote that she was surprised to find tears in her eyes, because the king showed more dignity than she had expected.",
+      "it": "In una lettera al suo editore scrisse di essersi sorpresa con le lacrime agli occhi, perché il re mostrava più dignità di quanta se ne fosse aspettata."
+    },
+    {
+      "en": "Soon the revolution turned into the Terror.",
+      "it": "Presto la rivoluzione si trasformò nel Terrore.",
+      "p": true
+    },
+    {
+      "en": "Many of her French friends, who belonged to the moderate group called the Girondins, were arrested and sent to the guillotine.",
+      "it": "Molti dei suoi amici francesi, che appartenevano al gruppo moderato dei girondini, furono arrestati e mandati alla ghigliottina."
+    },
+    {
+      "en": "When France went to war with Britain, British citizens in Paris were in danger of being arrested too.",
+      "it": "Quando la Francia entrò in guerra con la Gran Bretagna, anche i cittadini britannici a Parigi rischiavano di essere arrestati."
+    },
+    {
+      "en": "To protect her, her lover, the American businessman Gilbert Imlay, registered her at the American embassy as his wife, although they were not married.",
+      "it": "Per proteggerla, il suo compagno, l'uomo d'affari americano Gilbert Imlay, la registrò all'ambasciata americana come sua moglie, anche se non erano sposati."
+    },
+    {
+      "en": "In May 1794, in the port of Le Havre, she gave birth to their daughter, Fanny.",
+      "it": "Nel maggio del 1794, nel porto di Le Havre, diede alla luce la loro figlia, Fanny."
+    },
+    {
+      "en": "In the same year she published a book on the history of the revolution, in which she tried to understand how such noble ideals could lead to so much blood.",
+      "it": "Nello stesso anno pubblicò un libro sulla storia della rivoluzione, in cui cercava di capire come ideali così nobili potessero portare a tanto sangue.",
+      "p": true
+    },
+    {
+      "en": "Her answer was that centuries of despotism had corrupted the French people, so that they were not yet ready for the freedom they had suddenly won.",
+      "it": "La sua risposta era che secoli di dispotismo avevano corrotto il popolo francese, così che non era ancora pronto per la libertà conquistata all'improvviso."
+    },
+    {
+      "en": "Slaves who break their chains, she argued, often behave like their former masters, because they have never learned any other way.",
+      "it": "Gli schiavi che spezzano le catene, sosteneva, si comportano spesso come i loro vecchi padroni, perché non hanno mai imparato un altro modo."
+    },
+    {
+      "en": "Yet she did not lose her faith in progress.",
+      "it": "Eppure non perse la fiducia nel progresso."
+    },
+    {
+      "en": "She believed that, through education and reason, humanity would slowly become freer and better, even if the road was longer and more painful than she had hoped.",
+      "it": "Credeva che, grazie all'educazione e alla ragione, l'umanità sarebbe diventata a poco a poco più libera e migliore, anche se la strada era più lunga e dolorosa di quanto avesse sperato."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "traveled alone to Paris",
+      "it": "andò da sola a Parigi"
+    },
+    {
+      "en": "with her own eyes",
+      "it": "con i propri occhi"
+    },
+    {
+      "en": "she had defended",
+      "it": "aveva difeso"
+    },
+    {
+      "en": "King Louis XVI",
+      "it": "il re Luigi XVI"
+    },
+    {
+      "en": "Louis",
+      "it": "Luigi"
+    },
+    {
+      "en": "XVI",
+      "it": "XVI (sedicesimo)"
+    },
+    {
+      "en": "on his way to his trial",
+      "it": "diretto al processo"
+    },
+    {
+      "en": "her publisher",
+      "it": "il suo editore"
+    },
+    {
+      "en": "find tears in her eyes",
+      "it": "con le lacrime agli occhi"
+    },
+    {
+      "en": "turned into the Terror",
+      "it": "si trasformò nel Terrore"
+    },
+    {
+      "en": "the Terror",
+      "it": "il Terrore (1793-1794)"
+    },
+    {
+      "en": "moderate group",
+      "it": "gruppo moderato"
+    },
+    {
+      "en": "the Girondins",
+      "it": "i girondini"
+    },
+    {
+      "en": "sent to the guillotine",
+      "it": "mandati alla ghigliottina"
+    },
+    {
+      "en": "went to war with",
+      "it": "entrò in guerra con"
+    },
+    {
+      "en": "British citizens",
+      "it": "i cittadini britannici"
+    },
+    {
+      "en": "in danger of being arrested",
+      "it": "rischiavano di essere arrestati"
+    },
+    {
+      "en": "her lover",
+      "it": "il suo compagno, il suo amante"
+    },
+    {
+      "en": "businessman",
+      "it": "uomo d'affari"
+    },
+    {
+      "en": "Gilbert Imlay",
+      "it": "Gilbert Imlay (uomo d'affari americano)"
+    },
+    {
+      "en": "registered her",
+      "it": "la registrò"
+    },
+    {
+      "en": "American embassy",
+      "it": "ambasciata americana"
+    },
+    {
+      "en": "as his wife",
+      "it": "come sua moglie"
+    },
+    {
+      "en": "although",
+      "it": "anche se"
+    },
+    {
+      "en": "Le Havre",
+      "it": "Le Havre (porto francese)"
+    },
+    {
+      "en": "gave birth to",
+      "it": "diede alla luce"
+    },
+    {
+      "en": "Fanny",
+      "it": "Fanny (nome)"
+    },
+    {
+      "en": "in the same year",
+      "it": "nello stesso anno"
+    },
+    {
+      "en": "such noble ideals",
+      "it": "ideali così nobili"
+    },
+    {
+      "en": "lead to so much blood",
+      "it": "portare a tanto sangue"
+    },
+    {
+      "en": "centuries of despotism",
+      "it": "secoli di dispotismo"
+    },
+    {
+      "en": "not yet ready for",
+      "it": "non ancora pronto per"
+    },
+    {
+      "en": "suddenly won",
+      "it": "conquistata all'improvviso"
+    },
+    {
+      "en": "break their chains",
+      "it": "spezzano le catene"
+    },
+    {
+      "en": "former masters",
+      "it": "vecchi padroni"
+    },
+    {
+      "en": "never learned any other way",
+      "it": "mai imparato un altro modo"
+    },
+    {
+      "en": "faith in progress",
+      "it": "fiducia nel progresso"
+    },
+    {
+      "en": "through education and reason",
+      "it": "grazie all'educazione e alla ragione"
+    },
+    {
+      "en": "freer and better",
+      "it": "più libera e migliore"
+    },
+    {
+      "en": "even if",
+      "it": "anche se"
+    },
+    {
+      "en": "longer and more painful",
+      "it": "più lunga e dolorosa"
+    },
+    {
+      "en": "than she had hoped",
+      "it": "di quanto avesse sperato"
+    },
+    {
+      "en": "Wollstonecraft",
+      "it": "Wollstonecraft (cognome)"
+    },
+    {
+      "en": "Mary",
+      "it": "Mary (nome)"
+    },
+    {
+      "en": "gilbert",
+      "it": "Gilbert (nome)"
+    },
+    {
+      "en": "girondins",
+      "it": "girondini"
+    },
+    {
+      "en": "havre",
+      "it": "Havre (Le Havre, porto francese)"
+    },
+    {
+      "en": "le",
+      "it": "Le (Le Havre)"
+    },
+    {
+      "en": "imlay",
+      "it": "Imlay (cognome)"
+    },
+    {
+      "en": "trial",
+      "it": "processo"
+    },
+    {
+      "en": "arrested",
+      "it": "arrestato"
+    },
+    {
+      "en": "believed",
+      "it": "credeva"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "break",
+      "it": "infrangere, rompere"
+    },
+    {
+      "en": "Britain",
+      "it": "Gran Bretagna"
+    },
+    {
+      "en": "British",
+      "it": "britannico"
+    },
+    {
+      "en": "citizens",
+      "it": "cittadini"
+    },
+    {
+      "en": "December",
+      "it": "dicembre"
+    },
+    {
+      "en": "defended",
+      "it": "difendevano"
+    },
+    {
+      "en": "dignity",
+      "it": "dignità"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "France",
+      "it": "Francia"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "longer",
+      "it": "più (no longer: non più)"
+    },
+    {
+      "en": "lose",
+      "it": "perdere"
+    },
+    {
+      "en": "married",
+      "it": "sposò, sposato"
+    },
+    {
+      "en": "Paris",
+      "it": "Parigi"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "publisher",
+      "it": "editore"
+    },
+    {
+      "en": "reason",
+      "it": "ragione, motivo"
+    },
+    {
+      "en": "revolution",
+      "it": "rivoluzione"
+    },
+    {
+      "en": "road",
+      "it": "strada"
+    },
+    {
+      "en": "sent",
+      "it": "mandato"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "suddenly",
+      "it": "all'improvviso"
+    },
+    {
+      "en": "surprised",
+      "it": "sorprese"
+    },
+    {
+      "en": "tears",
+      "it": "lacrime"
+    },
+    {
+      "en": "war",
+      "it": "guerra"
+    },
+    {
+      "en": "window",
+      "it": "finestra"
+    },
+    {
+      "en": "won",
+      "it": "vinse"
+    },
+    {
+      "en": "argued",
+      "it": "sostenne"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "port",
+      "it": "porto"
+    },
+    {
+      "en": "traveled",
+      "it": "viaggiò"
+    },
+    {
+      "en": "expected",
+      "it": "si aspettava"
+    },
+    {
+      "en": "group",
+      "it": "gruppo"
+    },
+    {
+      "en": "letter",
+      "it": "lettera"
+    },
+    {
+      "en": "painful",
+      "it": "doloroso"
+    },
+    {
+      "en": "pass",
+      "it": "passare"
+    },
+    {
+      "en": "blood",
+      "it": "sangue"
+    },
+    {
+      "en": "carriage",
+      "it": "carrozza"
+    },
+    {
+      "en": "education",
+      "it": "educazione, istruzione"
+    },
+    {
+      "en": "king",
+      "it": "re"
+    },
+    {
+      "en": "masters",
+      "it": "maestri"
+    },
+    {
+      "en": "progress",
+      "it": "progresso"
+    },
+    {
+      "en": "showed",
+      "it": "mostrava"
+    },
+    {
+      "en": "birth",
+      "it": "nascita (give birth: partorire)"
+    },
+    {
+      "en": "corrupted",
+      "it": "corrotto"
+    },
+    {
+      "en": "danger",
+      "it": "pericolo"
+    },
+    {
+      "en": "lead",
+      "it": "portare"
+    },
+    {
+      "en": "noble",
+      "it": "nobile"
+    },
+    {
+      "en": "protect",
+      "it": "proteggere"
+    },
+    {
+      "en": "behave",
+      "it": "comportarsi"
+    },
+    {
+      "en": "chains",
+      "it": "catene"
+    },
+    {
+      "en": "watched",
+      "it": "osservato"
+    },
+    {
+      "en": "faith",
+      "it": "fede"
+    },
+    {
+      "en": "turned",
+      "it": "trasformò"
+    },
+    {
+      "en": "belonged",
+      "it": "apparteneva"
+    },
+    {
+      "en": "former",
+      "it": "ex, precedente"
+    },
+    {
+      "en": "humanity",
+      "it": "umanità"
+    },
+    {
+      "en": "terror",
+      "it": "terrore"
+    },
+    {
+      "en": "centuries",
+      "it": "secoli"
+    },
+    {
+      "en": "lover",
+      "it": "amante"
+    },
+    {
+      "en": "slaves",
+      "it": "schiavi"
+    },
+    {
+      "en": "despotism",
+      "it": "dispotismo"
+    },
+    {
+      "en": "embassy",
+      "it": "ambasciata"
+    },
+    {
+      "en": "freer",
+      "it": "più libero"
+    },
+    {
+      "en": "guillotine",
+      "it": "ghigliottina"
+    },
+    {
+      "en": "hoped",
+      "it": "sperato"
+    },
+    {
+      "en": "ideals",
+      "it": "ideali"
+    },
+    {
+      "en": "moderate",
+      "it": "moderato"
+    },
+    {
+      "en": "registered",
+      "it": "registrò"
+    },
+    {
+      "en": "afterward",
+      "it": "dopo, poi"
+    },
+    {
+      "en": "shortly",
+      "it": "poco (shortly before: poco prima"
+    },
+    {
+      "en": "1792",
+      "it": "1792"
+    },
+    {
+      "en": "1794",
+      "it": "1794"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "soon",
+      "it": "presto"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "daughter",
+      "it": "figlia"
+    },
+    {
+      "en": "wife",
+      "it": "moglie"
+    },
+    {
+      "en": "went",
+      "it": "andò, sono andato"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "answer",
+      "it": "risposta"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva, volle"
+    },
+    {
+      "en": "gave",
+      "it": "diede, ha dato"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "tried",
+      "it": "provò, provato"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "learned",
+      "it": "imparò, imparato"
+    },
+    {
+      "en": "understand",
+      "it": "capire"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "ready",
+      "it": "pronto"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

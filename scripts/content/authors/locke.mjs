@@ -1,5 +1,7 @@
 // John Locke: vita, pensiero, opere, due brani (Saggio sull'intelletto umano, Secondo trattato sul governo).
 // Estratti controllati su Project Gutenberg (#10615 Essay, vol. 1; #7370 Second Treatise of Government).
+import { withMore } from './glossary.mjs';
+import more from './more/locke.mjs';
 export default {
   author: {
     slug: 'locke',
@@ -11,7 +13,7 @@ export default {
     voice: 'en-GB-Wavenet-D',
     portrait: { file: 'locke.jpg', source: 'https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg', credit: 'Ritratto di Godfrey Kneller, 1697' },
   },
-  texts: [
+  texts: withMore(more, [
     {
       slug: 'life',
       level: 'B2',
@@ -156,5 +158,5 @@ removed=tolto; placed=posto; annexed=aggiunto, annesso; excludes=esclude; unques
 nourished=nutrito; acorns=ghiande; picked=raccolse (picked up); oak=quercia; apples=mele; gathered=colse; trees=alberi; wood=bosco; certainly=certamente; appropriated=appropriato; deny=negare; nourishment=nutrimento; ask=chiedo; begin=cominciare; digested=digerì; eat=mangiò (forma antica di ate); boiled=bollì, cosse; brought=portò; home=a casa; plain=chiaro; first=primo; gathering=raccolta; nothing=niente; else=altro
 `,
     },
-  ],
+  ]),
 };

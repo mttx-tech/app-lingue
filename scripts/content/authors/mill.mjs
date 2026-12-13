@@ -1,5 +1,7 @@
 // John Stuart Mill: vita, pensiero, opere, due brani di Sulla libertà.
 // Estratti controllati su Project Gutenberg (#34901 On Liberty).
+import { withMore } from './glossary.mjs';
+import more from './more/mill.mjs';
 export default {
   author: {
     slug: 'mill',
@@ -11,7 +13,7 @@ export default {
     voice: 'en-GB-Neural2-O',
     portrait: { file: 'mill.jpg', source: 'https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg', credit: 'Fotografia della London Stereoscopic Company, circa 1870' },
   },
-  texts: [
+  texts: withMore(more, [
     {
       slug: 'life',
       level: 'B2',
@@ -150,5 +152,5 @@ peculiar=particolare; evil=male; expression=espressione; robbing=derubando; huma
 necessary=necessario; consider=considerare; separately=separatamente; two=due; hypotheses=ipotesi; each=ciascuno; distinct=distinto; branch=ramo; argument=argomentazione; corresponding=corrispondente; never=mai; sure=sicuro; endeavouring=cercando (grafia britannica di endeavoring); stifle=soffocare; false=falso; stifling=soffocare
 `,
     },
-  ],
+  ]),
 };

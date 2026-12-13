@@ -1,0 +1,924 @@
+{
+  "id": "en.reading.phil-hume-history",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The History of England",
+  "titleIt": "La Storia d'Inghilterra",
+  "voice": "en-GB-Wavenet-O",
+  "work": true,
+  "sentences": [
+    {
+      "en": "In 1752 Hume became the librarian of the Advocates' Library in Edinburgh, one of the largest libraries in Scotland, and he used its books to write a history of England.",
+      "it": "Nel 1752 Hume diventò bibliotecario della biblioteca degli avvocati di Edimburgo, una delle più grandi della Scozia, e ne usò i libri per scrivere una storia d'Inghilterra."
+    },
+    {
+      "en": "The work, published in six volumes between 1754 and 1762, covers almost eighteen centuries, from the invasion of Julius Caesar to the revolution of 1688.",
+      "it": "L'opera, pubblicata in sei volumi tra il 1754 e il 1762, copre quasi diciotto secoli, dall'invasione di Giulio Cesare alla rivoluzione del 1688."
+    },
+    {
+      "en": "Curiously, he wrote it backward: he started with the Stuart kings of the seventeenth century, then moved to the Tudors, and only at the end wrote about the earliest times.",
+      "it": "Curiosamente la scrisse all'indietro: cominciò dai re Stuart del Seicento, poi passò ai Tudor, e solo alla fine scrisse dei tempi più antichi."
+    },
+    {
+      "en": "The first volume caused a scandal.",
+      "it": "Il primo volume suscitò uno scandalo.",
+      "p": true
+    },
+    {
+      "en": "At that time, British history was a political battlefield between the Whigs, who defended Parliament, and the Tories, who were more loyal to the monarchy.",
+      "it": "A quell'epoca la storia britannica era un campo di battaglia politico tra i whig, che difendevano il Parlamento, e i tory, più fedeli alla monarchia."
+    },
+    {
+      "en": "Hume tried to be fair to both sides, and he even described with sympathy the execution of King Charles I in 1649.",
+      "it": "Hume cercò di essere giusto con entrambe le parti, e descrisse perfino con partecipazione l'esecuzione del re Carlo I nel 1649."
+    },
+    {
+      "en": "As a result, he was attacked by everyone, and in his short autobiography he wrote that he had been punished for shedding a generous tear for the king.",
+      "it": "Di conseguenza fu attaccato da tutti, e nella sua breve autobiografia scrisse di essere stato punito per aver versato una lacrima generosa per il re."
+    },
+    {
+      "en": "Slowly, however, the work found its readers and became a great success.",
+      "it": "A poco a poco, però, l'opera trovò i suoi lettori ed ebbe un grande successo.",
+      "p": true
+    },
+    {
+      "en": "It made Hume rich and independent, and for almost a century it remained the standard history of England.",
+      "it": "Rese Hume ricco e indipendente, e per quasi un secolo restò la storia d'Inghilterra di riferimento."
+    },
+    {
+      "en": "Its style was elegant and clear, and it was among the first histories to describe not only kings and battles, but also commerce, manners, science, and the arts.",
+      "it": "Il suo stile era elegante e chiaro, ed era tra le prime storie a descrivere non solo re e battaglie, ma anche il commercio, i costumi, la scienza e le arti."
+    },
+    {
+      "en": "Hume also used history to show the dangers of religious fanaticism, which in his view had caused many of the civil wars of the past.",
+      "it": "Hume usò la storia anche per mostrare i pericoli del fanatismo religioso, che secondo lui aveva causato molte delle guerre civili del passato.",
+      "p": true
+    },
+    {
+      "en": "Modern historians find many errors in the book, and they criticize its harsh judgments of the Middle Ages, which Hume saw as a long period of barbarism.",
+      "it": "Gli storici moderni trovano molti errori nel libro, e ne criticano i giudizi severi sul Medioevo, che Hume vedeva come un lungo periodo di barbarie."
+    },
+    {
+      "en": "Yet the History marked the birth of a new kind of history, written by a philosopher who looked for causes, not only for heroes.",
+      "it": "Eppure la Storia segnò la nascita di un nuovo tipo di storia, scritta da un filosofo che cercava le cause, non solo gli eroi."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "librarian",
+      "it": "bibliotecario"
+    },
+    {
+      "en": "Advocates' Library",
+      "it": "biblioteca degli avvocati (di Edimburgo)"
+    },
+    {
+      "en": "Edinburgh",
+      "it": "Edimburgo"
+    },
+    {
+      "en": "one of the largest libraries",
+      "it": "una delle biblioteche più grandi"
+    },
+    {
+      "en": "in six volumes",
+      "it": "in sei volumi"
+    },
+    {
+      "en": "covers almost eighteen centuries",
+      "it": "copre quasi diciotto secoli"
+    },
+    {
+      "en": "the invasion of Julius Caesar",
+      "it": "l'invasione di Giulio Cesare"
+    },
+    {
+      "en": "Julius Caesar",
+      "it": "Giulio Cesare"
+    },
+    {
+      "en": "the revolution of 1688",
+      "it": "la rivoluzione del 1688"
+    },
+    {
+      "en": "curiously",
+      "it": "curiosamente"
+    },
+    {
+      "en": "wrote it backward",
+      "it": "la scrisse all'indietro"
+    },
+    {
+      "en": "the Stuart kings",
+      "it": "i re Stuart"
+    },
+    {
+      "en": "seventeenth century",
+      "it": "Seicento"
+    },
+    {
+      "en": "moved to",
+      "it": "passò a"
+    },
+    {
+      "en": "the Tudors",
+      "it": "i Tudor"
+    },
+    {
+      "en": "at the end",
+      "it": "alla fine"
+    },
+    {
+      "en": "the earliest times",
+      "it": "i tempi più antichi"
+    },
+    {
+      "en": "caused a scandal",
+      "it": "suscitò uno scandalo"
+    },
+    {
+      "en": "at that time",
+      "it": "a quell'epoca"
+    },
+    {
+      "en": "British history",
+      "it": "la storia britannica"
+    },
+    {
+      "en": "political battlefield",
+      "it": "campo di battaglia politico"
+    },
+    {
+      "en": "the Whigs",
+      "it": "i whig (partito liberale)"
+    },
+    {
+      "en": "the Tories",
+      "it": "i tory (partito conservatore)"
+    },
+    {
+      "en": "loyal to the monarchy",
+      "it": "fedeli alla monarchia"
+    },
+    {
+      "en": "to be fair to both sides",
+      "it": "essere giusto con entrambe le parti"
+    },
+    {
+      "en": "with sympathy",
+      "it": "con partecipazione"
+    },
+    {
+      "en": "the execution of King Charles I",
+      "it": "l'esecuzione del re Carlo I"
+    },
+    {
+      "en": "as a result",
+      "it": "di conseguenza"
+    },
+    {
+      "en": "short autobiography",
+      "it": "breve autobiografia"
+    },
+    {
+      "en": "punished for shedding",
+      "it": "punito per aver versato"
+    },
+    {
+      "en": "a generous tear",
+      "it": "una lacrima generosa"
+    },
+    {
+      "en": "found its readers",
+      "it": "trovò i suoi lettori"
+    },
+    {
+      "en": "a great success",
+      "it": "un grande successo"
+    },
+    {
+      "en": "rich and independent",
+      "it": "ricco e indipendente"
+    },
+    {
+      "en": "for almost a century",
+      "it": "per quasi un secolo"
+    },
+    {
+      "en": "the standard history",
+      "it": "la storia di riferimento"
+    },
+    {
+      "en": "elegant and clear",
+      "it": "elegante e chiaro"
+    },
+    {
+      "en": "among the first",
+      "it": "tra le prime"
+    },
+    {
+      "en": "kings and battles",
+      "it": "re e battaglie"
+    },
+    {
+      "en": "manners",
+      "it": "costumi"
+    },
+    {
+      "en": "the arts",
+      "it": "le arti"
+    },
+    {
+      "en": "religious fanaticism",
+      "it": "fanatismo religioso"
+    },
+    {
+      "en": "in his view",
+      "it": "secondo lui"
+    },
+    {
+      "en": "civil wars",
+      "it": "guerre civili"
+    },
+    {
+      "en": "modern historians",
+      "it": "gli storici moderni"
+    },
+    {
+      "en": "harsh judgments",
+      "it": "giudizi severi"
+    },
+    {
+      "en": "the Middle Ages",
+      "it": "il Medioevo"
+    },
+    {
+      "en": "a long period of barbarism",
+      "it": "un lungo periodo di barbarie"
+    },
+    {
+      "en": "marked the birth of",
+      "it": "segnò la nascita di"
+    },
+    {
+      "en": "a new kind of history",
+      "it": "un nuovo tipo di storia"
+    },
+    {
+      "en": "looked for causes",
+      "it": "cercava le cause"
+    },
+    {
+      "en": "Hume",
+      "it": "Hume (cognome)"
+    },
+    {
+      "en": "advocates",
+      "it": "avvocati"
+    },
+    {
+      "en": "caesar",
+      "it": "Cesare"
+    },
+    {
+      "en": "charles",
+      "it": "Carlo (re) / Charles (nome)"
+    },
+    {
+      "en": "julius",
+      "it": "Giulio"
+    },
+    {
+      "en": "stuart",
+      "it": "Stuart (dinastia reale)"
+    },
+    {
+      "en": "tories",
+      "it": "tory (conservatori inglesi)"
+    },
+    {
+      "en": "tudors",
+      "it": "Tudor (dinastia reale)"
+    },
+    {
+      "en": "whigs",
+      "it": "whig (liberali inglesi)"
+    },
+    {
+      "en": "standard",
+      "it": "di riferimento"
+    },
+    {
+      "en": "marked",
+      "it": "segnò"
+    },
+    {
+      "en": "volume",
+      "it": "volume"
+    },
+    {
+      "en": "tear",
+      "it": "lacrima"
+    },
+    {
+      "en": "shedding",
+      "it": "versare"
+    },
+    {
+      "en": "great",
+      "it": "grande"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "British",
+      "it": "britannico"
+    },
+    {
+      "en": "civil",
+      "it": "civile"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro"
+    },
+    {
+      "en": "defended",
+      "it": "difendevano"
+    },
+    {
+      "en": "describe",
+      "it": "descrivere"
+    },
+    {
+      "en": "described",
+      "it": "descrisse"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "loyal",
+      "it": "fedele"
+    },
+    {
+      "en": "middle",
+      "it": "mezzo, centro"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "political",
+      "it": "politico"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "remained",
+      "it": "restò"
+    },
+    {
+      "en": "result",
+      "it": "risultato"
+    },
+    {
+      "en": "revolution",
+      "it": "rivoluzione"
+    },
+    {
+      "en": "rich",
+      "it": "ricco, ricchi"
+    },
+    {
+      "en": "show",
+      "it": "mostrare"
+    },
+    {
+      "en": "sides",
+      "it": "parti"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "style",
+      "it": "stile"
+    },
+    {
+      "en": "success",
+      "it": "successo"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "causes",
+      "it": "cause"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "eighteen",
+      "it": "diciotto"
+    },
+    {
+      "en": "fair",
+      "it": "giusto, equo"
+    },
+    {
+      "en": "generous",
+      "it": "generoso"
+    },
+    {
+      "en": "judgments",
+      "it": "giudizi"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "philosopher",
+      "it": "filosofo"
+    },
+    {
+      "en": "Scotland",
+      "it": "Scozia"
+    },
+    {
+      "en": "sympathy",
+      "it": "simpatia, partecipazione emotiva"
+    },
+    {
+      "en": "wars",
+      "it": "guerre"
+    },
+    {
+      "en": "backward",
+      "it": "all'indietro"
+    },
+    {
+      "en": "caused",
+      "it": "provocò, causato"
+    },
+    {
+      "en": "independent",
+      "it": "indipendente"
+    },
+    {
+      "en": "religious",
+      "it": "religioso"
+    },
+    {
+      "en": "times",
+      "it": "tempi, momenti"
+    },
+    {
+      "en": "view",
+      "it": "opinione (in his view: secondo lui)"
+    },
+    {
+      "en": "elegant",
+      "it": "elegante"
+    },
+    {
+      "en": "errors",
+      "it": "errori"
+    },
+    {
+      "en": "king",
+      "it": "re"
+    },
+    {
+      "en": "Parliament",
+      "it": "Parlamento"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "arts",
+      "it": "arti"
+    },
+    {
+      "en": "attacked",
+      "it": "attaccato"
+    },
+    {
+      "en": "birth",
+      "it": "nascita (give birth: partorire)"
+    },
+    {
+      "en": "library",
+      "it": "biblioteca"
+    },
+    {
+      "en": "monarchy",
+      "it": "monarchia"
+    },
+    {
+      "en": "seventeenth",
+      "it": "diciassettesimo"
+    },
+    {
+      "en": "punished",
+      "it": "punito"
+    },
+    {
+      "en": "volumes",
+      "it": "volumi"
+    },
+    {
+      "en": "libraries",
+      "it": "biblioteche"
+    },
+    {
+      "en": "earliest",
+      "it": "primo, più antico"
+    },
+    {
+      "en": "autobiography",
+      "it": "autobiografia"
+    },
+    {
+      "en": "harsh",
+      "it": "duro"
+    },
+    {
+      "en": "centuries",
+      "it": "secoli"
+    },
+    {
+      "en": "invasion",
+      "it": "invasione"
+    },
+    {
+      "en": "kings",
+      "it": "re"
+    },
+    {
+      "en": "largest",
+      "it": "il più grande"
+    },
+    {
+      "en": "scandal",
+      "it": "scandalo"
+    },
+    {
+      "en": "ages",
+      "it": "età (Middle Ages: Medioevo)"
+    },
+    {
+      "en": "covers",
+      "it": "copre"
+    },
+    {
+      "en": "heroes",
+      "it": "eroi"
+    },
+    {
+      "en": "historians",
+      "it": "storici"
+    },
+    {
+      "en": "barbarism",
+      "it": "barbarie"
+    },
+    {
+      "en": "battlefield",
+      "it": "campo di battaglia"
+    },
+    {
+      "en": "battles",
+      "it": "battaglie"
+    },
+    {
+      "en": "commerce",
+      "it": "commercio"
+    },
+    {
+      "en": "criticize",
+      "it": "criticano"
+    },
+    {
+      "en": "dangers",
+      "it": "pericoli"
+    },
+    {
+      "en": "execution",
+      "it": "esecuzione"
+    },
+    {
+      "en": "fanaticism",
+      "it": "fanatismo"
+    },
+    {
+      "en": "histories",
+      "it": "storie"
+    },
+    {
+      "en": "period",
+      "it": "periodo"
+    },
+    {
+      "en": "1752",
+      "it": "1752"
+    },
+    {
+      "en": "1754",
+      "it": "1754"
+    },
+    {
+      "en": "1762",
+      "it": "1762"
+    },
+    {
+      "en": "1688",
+      "it": "1688"
+    },
+    {
+      "en": "1649",
+      "it": "1649"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "among",
+      "it": "tra (più di due)"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "short",
+      "it": "corto, breve"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "saw",
+      "it": "vide, ha visto"
+    },
+    {
+      "en": "looked",
+      "it": "guardò, sembrava"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "found",
+      "it": "trovò, trovato"
+    },
+    {
+      "en": "tried",
+      "it": "provò, provato"
+    },
+    {
+      "en": "used",
+      "it": "usato (used to: abitudine passata)"
+    },
+    {
+      "en": "started",
+      "it": "cominciò"
+    },
+    {
+      "en": "write",
+      "it": "scrivere"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferì"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    }
+  ]
+}
