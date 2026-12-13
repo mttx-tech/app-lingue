@@ -8,7 +8,7 @@ import { audioUrl, availableKeys, wordTimings } from '../engine/audioFiles.ts';
 import { authorOfText, course, readings, wordByText } from '../engine/content.ts';
 import { activeWord, expressionsAt, findGloss, normalize, toBlocks, tokenize, wordsOf } from '../engine/reader.ts';
 import { levels, type Level, type Reading as Text } from '../schema/content.ts';
-import { LevelSection, Page, Row } from '../ui/components.tsx';
+import { Dropdown, Page, Row } from '../ui/components.tsx';
 import { Translation, type Entry } from '../ui/Translation.tsx';
 
 const voiceOf = (text: Text, index: number) =>
@@ -309,13 +309,13 @@ function List({ studying }: { studying?: Level }) {
   // Se il livello in studio non ha testi (C1), si apre il più alto disponibile.
   const open = available.filter((level) => studying && levels.indexOf(level) <= levels.indexOf(studying)).at(-1) ?? available[0];
   return (
-    <Page title="Letture" back="#/">
+    <Page title="Letture" back="#/read">
       <p className="muted">Leggi e ascolta. Tocca le parole che non conosci e salvale in «Da Imparare».</p>
       <Row href="#/saved" title="Da Imparare" detail="→" />
       {available.map((level) => {
         const items = listed.filter((r) => r.level === level);
         return (
-          <LevelSection key={level} level={level} detail={`${items.length} testi`} open={level === open} toggled={toggled}>
+          <Dropdown key={level} id={level} title={level} detail={`${items.length} testi`} open={level === open} toggled={toggled}>
             {course.topics.map((topic) => {
               const own = items.filter((r) => r.topic === topic.id);
               if (own.length === 0) return null;
@@ -328,7 +328,7 @@ function List({ studying }: { studying?: Level }) {
                 </section>
               );
             })}
-          </LevelSection>
+          </Dropdown>
         );
       })}
     </Page>

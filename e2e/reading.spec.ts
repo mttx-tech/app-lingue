@@ -9,6 +9,7 @@ const STORY = '#/reading/en.reading.missed-train';
 
 test('lettura: traduzione al tocco, Da Imparare e ripasso', async ({ page }) => {
   await open(page, '#/');
+  await page.getByRole('navigation', { name: 'Sezioni' }).getByRole('link', { name: 'Leggi' }).click();
   await page.getByRole('link', { name: 'Letture e dialoghi' }).click();
   // I testi sono raccolti in tendine per livello: quella in studio è già aperta.
   await expect(page.locator('details.level[open] summary h2')).toHaveText('A1');

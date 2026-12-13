@@ -10,6 +10,7 @@ import { Listening } from './sections/Listening.tsx';
 import { Progress } from './sections/Progress.tsx';
 import { lessons } from './engine/content.ts';
 import { nextLesson } from './engine/placement.ts';
+import { Read } from './sections/Read.tsx';
 import { Reading } from './sections/Reading.tsx';
 import { SavedList } from './sections/Saved.tsx';
 import { Vocab } from './sections/Vocab.tsx';
@@ -39,6 +40,7 @@ export function App() {
     case 'listening': screen = <Listening activity={param} param={sub} />; break;
     case 'vocab': screen = <Vocab param={param} />; break;
     case 'game': screen = <Game mode={param} due={summary.due} />; break;
+    case 'read': screen = <Read saved={summary.saved} />; break;
     case 'reading': screen = <Reading textId={param} studying={nextLesson(lessons, summary.completed, summary.placement?.start)?.level} />; break;
     case 'authors': screen = <Authors authorId={param} />; break;
     case 'saved': screen = <SavedList />; break;
@@ -50,7 +52,7 @@ export function App() {
   return (
     <>
       {screen}
-      <Nav current={['progress', 'placement', 'reading', 'saved', 'authors'].includes(section) ? '' : section} />
+      <Nav current={['reading', 'saved', 'authors'].includes(section) ? 'read' : ['progress', 'placement'].includes(section) ? '' : section} />
     </>
   );
 }

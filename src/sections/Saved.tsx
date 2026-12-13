@@ -9,7 +9,7 @@ export function SavedList() {
   const items = useLiveQuery(() => db.saved.orderBy('addedAt').reverse().toArray());
   if (!items) return null;
   return (
-    <Page title="Da Imparare" back="#/">
+    <Page title="Da Imparare" back="#/read">
       {items.length === 0 ? (
         <>
           <p className="card">Ancora niente. Apri una lettura, tocca una parola o seleziona una frase e premi «＋ Da Imparare».</p>

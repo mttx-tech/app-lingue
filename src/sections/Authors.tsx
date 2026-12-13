@@ -1,7 +1,7 @@
 // Sezione Autori: elenco diviso in Letteratura e Filosofia, e una scheda per autore con ritratto e testi.
 import { authors, findAuthor, readings } from '../engine/content.ts';
 import { authorGroups, type Author } from '../schema/content.ts';
-import { Page, Row } from '../ui/components.tsx';
+import { Dropdown, Page, Row } from '../ui/components.tsx';
 
 const groupTitles: Record<Author['group'], string> = { literature: 'Letteratura', philosophy: 'Filosofia' };
 
@@ -23,24 +23,29 @@ function Portrait({ author, large }: { author: Author; large?: boolean }) {
   );
 }
 
+/** Tendine aperte a mano: restano così tornando dalla scheda di un autore. */
+const toggled = new Map<Author['group'], boolean>();
+
 function List() {
   return (
-    <Page title="Autori" back="#/">
+    <Page title="Autori" back="#/read">
       <p className="muted">Vita, pensiero e opere in inglese, con traduzione, e brani originali.</p>
-      {authorGroups.map((group) => (
-        <section key={group}>
-          <h2>{groupTitles[group]}</h2>
-          {authors.filter((a) => a.group === group).map((a) => (
-            <a className="card row author" href={`#/authors/${a.id}`} key={a.id}>
-              <Portrait author={a} />
-              <span>
-                <strong>{a.name}</strong>
-                <span className="muted">{a.country} · {years(a)}</span>
-              </span>
-            </a>
-          ))}
-        </section>
-      ))}
+      {authorGroups.map((group) => {
+        const items = authors.filter((x) => x.group === group);
+        return (
+          <Dropdown key={group} id={group} title={groupTitles[group]} detail={`${items.length} autori`} open={false} toggled={toggled}>
+            {items.map((a) => (
+              <a className="card row author" href={`#/authors/${a.id}`} key={a.id}>
+                <Portrait author={a} />
+                <span>
+                  <strong>{a.name}</strong>
+                  <span className="muted">{a.country} · {years(a)}</span>
+                </span>
+              </a>
+            ))}
+          </Dropdown>
+        );
+      })}
     </Page>
   );
 }

@@ -1,10 +1,11 @@
 import { expect, noHorizontalScroll, open, test } from './helpers.ts';
 
-test('le cinque sezioni si aprono senza scorrimento orizzontale', async ({ page }) => {
+test('le sei sezioni si aprono senza scorrimento orizzontale', async ({ page }) => {
   await open(page);
   const nav = page.getByRole('navigation', { name: 'Sezioni' });
   for (const [link, title] of [
     ['Grammatica', 'Grammatica'],
+    ['Leggi', 'Leggi'],
     ['Ascolto', 'Ascolto'],
     ['Vocabolario', 'Vocabolario'],
     ['Gioco', 'Gioco'],

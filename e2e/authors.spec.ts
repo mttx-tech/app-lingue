@@ -2,12 +2,14 @@ import { expect, noHorizontalScroll, open, test } from './helpers.ts';
 
 test('autori: due gruppi, scheda con ritratto e testi, ritorno alla scheda', async ({ page }) => {
   await open(page, '#/');
+  await page.getByRole('navigation', { name: 'Sezioni' }).getByRole('link', { name: 'Leggi' }).click();
   await page.getByRole('link', { name: 'Autori: letteratura e filosofia' }).click();
-  await expect(page.getByRole('heading', { name: 'Letteratura' })).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'Filosofia' })).toBeVisible();
+  await expect(page.locator('details.level summary h2')).toHaveText(['Letteratura', 'Filosofia']);
+  await expect(page.locator('details.level[open]')).toHaveCount(0);
   await expect(page.locator('a.author')).toHaveCount(14);
   await noHorizontalScroll(page);
 
+  await page.getByRole('heading', { name: 'Letteratura' }).click();
   await page.getByRole('link', { name: /William Shakespeare/ }).click();
   const portrait = page.getByRole('img', { name: 'Ritratto di William Shakespeare' });
   await expect.poll(() => portrait.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
