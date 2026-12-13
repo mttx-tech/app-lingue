@@ -4,6 +4,7 @@
 //   node scripts/generate-audio.ts --run --limit=5 genera solo 5 clip (per sentire la voce)
 //   node scripts/generate-audio.ts --run           genera tutte le clip mancanti
 //   ... --voice=en-US-Neural2-D                    solo le clip di quella voce (es. per un assaggio)
+//   ... --topic=authors                             solo le clip dei testi di quell’argomento del lettore
 //   node scripts/generate-audio.ts --list-voices   elenca le voci disponibili per la lingua
 //   node scripts/generate-audio.ts --manifest      riallinea l'elenco dei file presenti (senza chiamate)
 //   node scripts/generate-audio.ts --prune         cancella gli mp3 che non servono più
@@ -12,7 +13,7 @@
 // GOOGLE_TTS_API_KEY, oppure GOOGLE_TTS_API_KEY_FILE con il percorso di un file che la contiene.
 import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { allClips, type Clip } from '../src/engine/audio.ts';
+import { allClips, audioKey, readingClips, type Clip } from '../src/engine/audio.ts';
 import { toSsml, wordsOf } from '../src/engine/reader.ts';
 import type { ListeningFile, Reading } from '../src/schema/content.ts';
 
@@ -104,9 +105,19 @@ if (flag('manifest')) {
   process.exit(0);
 }
 
+// Con --topic si contano e si generano solo le clip dei testi di quell’argomento; elenco e tempi restano completi.
+const onlyTopic = args.find((a) => a.startsWith('--topic='))?.split('=')[1];
+const topicKeys = onlyTopic
+  ? new Set(await Promise.all(readingClips(reading.filter((r) => r.topic === onlyTopic), voice, altVoice).map((c) => audioKey(c.voice, c.text))))
+  : undefined;
+if (topicKeys && topicKeys.size === 0) {
+  console.error(`Nessun testo con argomento «${onlyTopic}».`);
+  process.exit(1);
+}
+
 const present = onDisk();
 // Una frase del lettore è da (ri)generare anche se c'è l'mp3 ma mancano i tempi.
-const missing = [...wanted].filter(([k, c]) => !present.has(k) || (c.timed && !timings[k]));
+const missing = [...wanted].filter(([k, c]) => (!topicKeys || topicKeys.has(k)) && (!present.has(k) || (c.timed && !timings[k])));
 const orphans = [...present].filter((k) => !wanted.has(k));
 const missingChars = missing.reduce((n, [, c]) => n + c.text.length, 0);
 
@@ -119,7 +130,9 @@ if (flag('prune')) {
 }
 
 console.log(`Voci: ${voice} e ${altVoice} (${languageCode})`);
-console.log(`Clip necessarie: ${wanted.size}, già presenti: ${wanted.size - missing.length}, da generare: ${missing.length}`);
+const scope = topicKeys?.size ?? wanted.size;
+if (onlyTopic) console.log(`Solo l’argomento «${onlyTopic}».`);
+console.log(`Clip necessarie: ${scope}, già presenti: ${scope - missing.length}, da generare: ${missing.length}`);
 console.log(`Caratteri da sintetizzare: ${missingChars}; usati questo mese (${month}): ${used()}; soglia di sicurezza: ${MONTHLY_LIMIT}`);
 if (orphans.length) console.log(`mp3 non più utilizzati: ${orphans.length} (si cancellano con --prune)`);
 
