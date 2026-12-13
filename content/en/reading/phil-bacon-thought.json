@@ -1,0 +1,1023 @@
+{
+  "id": "en.reading.phil-bacon-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Bacon's Great Project",
+  "titleIt": "Il grande progetto di Bacon",
+  "voice": "en-GB-Neural2-O",
+  "sentences": [
+    {
+      "en": "Bacon lived at a time when most educated people believed that the ancient Greeks, especially Aristotle, had already discovered almost everything worth knowing.",
+      "it": "Bacon visse in un'epoca in cui la maggior parte delle persone istruite pensava che gli antichi greci, soprattutto Aristotele, avessero già scoperto quasi tutto ciò che valeva la pena sapere."
+    },
+    {
+      "en": "Universities taught students to comment on old books and to win debates with clever arguments, but not to look at the world.",
+      "it": "Le università insegnavano agli studenti a commentare libri antichi e a vincere le dispute con argomenti abili, ma non a guardare il mondo."
+    },
+    {
+      "en": "Bacon thought that this kind of learning had produced two thousand years of discussion and almost no progress.",
+      "it": "Bacon pensava che questo tipo di sapere avesse prodotto duemila anni di discussioni e quasi nessun progresso."
+    },
+    {
+      "en": "His answer was a huge plan that he called the Great Instauration, meaning the great renewal of all knowledge.",
+      "it": "La sua risposta fu un enorme progetto che chiamò la Grande Instaurazione, cioè il grande rinnovamento di tutto il sapere.",
+      "p": true
+    },
+    {
+      "en": "He planned it in six parts, but he completed only a few of them, and he knew that one life would not be enough.",
+      "it": "Lo progettò in sei parti, ma ne completò solo alcune, e sapeva che una vita non sarebbe bastata."
+    },
+    {
+      "en": "The title page of the work showed a ship sailing beyond the Pillars of Hercules, which the ancients considered the edge of the known world.",
+      "it": "Il frontespizio dell'opera mostrava una nave che navigava oltre le colonne d'Ercole, che gli antichi consideravano il confine del mondo conosciuto."
+    },
+    {
+      "en": "The message was clear: just as explorers had found new continents, scientists could find new worlds of knowledge.",
+      "it": "Il messaggio era chiaro: come gli esploratori avevano trovato nuovi continenti, gli scienziati potevano trovare nuovi mondi di conoscenza."
+    },
+    {
+      "en": "For Bacon, the purpose of knowledge was practical.",
+      "it": "Per Bacon lo scopo della conoscenza era pratico.",
+      "p": true
+    },
+    {
+      "en": "He believed that human knowledge and human power meet in one, because we can only control nature if we understand its causes.",
+      "it": "Pensava che la conoscenza umana e il potere umano coincidano, perché possiamo controllare la natura solo se ne capiamo le cause."
+    },
+    {
+      "en": "From this idea comes the famous phrase \"knowledge is power,\" which is usually attributed to him.",
+      "it": "Da questa idea viene la famosa espressione «sapere è potere», che di solito gli viene attribuita."
+    },
+    {
+      "en": "But he also wrote that nature, to be commanded, must be obeyed: we cannot force it to follow our wishes, we can only learn its laws with patience.",
+      "it": "Ma scrisse anche che la natura, per essere comandata, deve essere obbedita: non possiamo costringerla a seguire i nostri desideri, possiamo solo imparare le sue leggi con pazienza."
+    },
+    {
+      "en": "The goal was not personal glory, but the relief of the human condition, through new medicines, machines, and inventions.",
+      "it": "Lo scopo non era la gloria personale, ma il sollievo della condizione umana, grazie a nuove medicine, macchine e invenzioni."
+    },
+    {
+      "en": "Bacon was not a great scientist himself, and he underestimated the role of mathematics.",
+      "it": "Bacon non fu lui stesso un grande scienziato, e sottovalutò il ruolo della matematica.",
+      "p": true
+    },
+    {
+      "en": "His own doctor, William Harvey, who discovered the circulation of the blood, joked that Bacon wrote philosophy like a Lord Chancellor.",
+      "it": "Il suo stesso medico, William Harvey, che scoprì la circolazione del sangue, scherzava che Bacon scriveva di filosofia come un Lord Cancelliere."
+    },
+    {
+      "en": "Yet his vision of science as an organized, cooperative, and useful activity inspired the founders of the Royal Society in London in 1660, and it still shapes the way we think about research today.",
+      "it": "Eppure la sua visione della scienza come attività organizzata, collettiva e utile ispirò i fondatori della Royal Society di Londra nel 1660, e influenza ancora oggi il nostro modo di pensare alla ricerca."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "at a time when",
+      "it": "in un'epoca in cui"
+    },
+    {
+      "en": "educated people",
+      "it": "persone istruite"
+    },
+    {
+      "en": "the ancient Greeks",
+      "it": "gli antichi greci"
+    },
+    {
+      "en": "almost everything worth knowing",
+      "it": "quasi tutto ciò che valeva la pena sapere"
+    },
+    {
+      "en": "comment on old books",
+      "it": "commentare libri antichi"
+    },
+    {
+      "en": "win debates",
+      "it": "vincere le dispute"
+    },
+    {
+      "en": "clever arguments",
+      "it": "argomenti abili"
+    },
+    {
+      "en": "look at the world",
+      "it": "guardare il mondo"
+    },
+    {
+      "en": "this kind of learning",
+      "it": "questo tipo di sapere"
+    },
+    {
+      "en": "two thousand years",
+      "it": "duemila anni"
+    },
+    {
+      "en": "almost no progress",
+      "it": "quasi nessun progresso"
+    },
+    {
+      "en": "a huge plan",
+      "it": "un enorme progetto"
+    },
+    {
+      "en": "the Great Instauration",
+      "it": "la Grande Instaurazione (Instauratio Magna)"
+    },
+    {
+      "en": "the great renewal of all knowledge",
+      "it": "il grande rinnovamento di tutto il sapere"
+    },
+    {
+      "en": "in six parts",
+      "it": "in sei parti"
+    },
+    {
+      "en": "only a few of them",
+      "it": "solo alcune"
+    },
+    {
+      "en": "one life would not be enough",
+      "it": "una vita non sarebbe bastata"
+    },
+    {
+      "en": "the title page",
+      "it": "il frontespizio"
+    },
+    {
+      "en": "sailing beyond",
+      "it": "che navigava oltre"
+    },
+    {
+      "en": "the Pillars of Hercules",
+      "it": "le colonne d'Ercole (lo stretto di Gibilterra)"
+    },
+    {
+      "en": "the ancients",
+      "it": "gli antichi"
+    },
+    {
+      "en": "the edge of the known world",
+      "it": "il confine del mondo conosciuto"
+    },
+    {
+      "en": "just as",
+      "it": "come"
+    },
+    {
+      "en": "new continents",
+      "it": "nuovi continenti"
+    },
+    {
+      "en": "new worlds of knowledge",
+      "it": "nuovi mondi di conoscenza"
+    },
+    {
+      "en": "the purpose of knowledge",
+      "it": "lo scopo della conoscenza"
+    },
+    {
+      "en": "human knowledge and human power meet in one",
+      "it": "la conoscenza umana e il potere umano coincidono"
+    },
+    {
+      "en": "control nature",
+      "it": "controllare la natura"
+    },
+    {
+      "en": "its causes",
+      "it": "le sue cause"
+    },
+    {
+      "en": "comes the famous phrase",
+      "it": "viene la famosa espressione"
+    },
+    {
+      "en": "knowledge is power",
+      "it": "sapere è potere"
+    },
+    {
+      "en": "is usually attributed to him",
+      "it": "di solito gli viene attribuita"
+    },
+    {
+      "en": "nature, to be commanded, must be obeyed",
+      "it": "la natura, per essere comandata, deve essere obbedita"
+    },
+    {
+      "en": "follow our wishes",
+      "it": "seguire i nostri desideri"
+    },
+    {
+      "en": "with patience",
+      "it": "con pazienza"
+    },
+    {
+      "en": "personal glory",
+      "it": "gloria personale"
+    },
+    {
+      "en": "the relief of the human condition",
+      "it": "il sollievo della condizione umana"
+    },
+    {
+      "en": "a great scientist himself",
+      "it": "lui stesso un grande scienziato"
+    },
+    {
+      "en": "underestimated the role of mathematics",
+      "it": "sottovalutò il ruolo della matematica"
+    },
+    {
+      "en": "his own doctor",
+      "it": "il suo stesso medico"
+    },
+    {
+      "en": "William Harvey",
+      "it": "William Harvey (medico inglese)"
+    },
+    {
+      "en": "the circulation of the blood",
+      "it": "la circolazione del sangue"
+    },
+    {
+      "en": "wrote philosophy like a Lord Chancellor",
+      "it": "scriveva di filosofia come un Lord Cancelliere"
+    },
+    {
+      "en": "his vision of science",
+      "it": "la sua visione della scienza"
+    },
+    {
+      "en": "the founders of the Royal Society",
+      "it": "i fondatori della Royal Society (accademia delle scienze britannica)"
+    },
+    {
+      "en": "the way we think about research",
+      "it": "il nostro modo di pensare alla ricerca"
+    },
+    {
+      "en": "Bacon",
+      "it": "Bacon (cognome)"
+    },
+    {
+      "en": "Aristotle",
+      "it": "Aristotele"
+    },
+    {
+      "en": "Chancellor",
+      "it": "Cancelliere"
+    },
+    {
+      "en": "Harvey",
+      "it": "Harvey (medico inglese)"
+    },
+    {
+      "en": "Hercules",
+      "it": "Ercole"
+    },
+    {
+      "en": "Instauration",
+      "it": "Instaurazione (rinnovamento)"
+    },
+    {
+      "en": "Pillars",
+      "it": "colonne"
+    },
+    {
+      "en": "Royal",
+      "it": "reale (Royal Society: accademia delle scienze britannica)"
+    },
+    {
+      "en": "William",
+      "it": "William (nome)"
+    },
+    {
+      "en": "believed",
+      "it": "credeva"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro"
+    },
+    {
+      "en": "clever",
+      "it": "intelligente, abile"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "especially",
+      "it": "soprattutto"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "message",
+      "it": "messaggio"
+    },
+    {
+      "en": "parts",
+      "it": "parti"
+    },
+    {
+      "en": "personal",
+      "it": "personale"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "practical",
+      "it": "pratico"
+    },
+    {
+      "en": "purpose",
+      "it": "scopo"
+    },
+    {
+      "en": "role",
+      "it": "ruolo"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "taught",
+      "it": "insegnò"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "win",
+      "it": "conquistare, vincere"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "ancient",
+      "it": "antico"
+    },
+    {
+      "en": "causes",
+      "it": "cause"
+    },
+    {
+      "en": "control",
+      "it": "controllare"
+    },
+    {
+      "en": "laws",
+      "it": "leggi"
+    },
+    {
+      "en": "machines",
+      "it": "macchine"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "phrase",
+      "it": "espressione"
+    },
+    {
+      "en": "plan",
+      "it": "piano"
+    },
+    {
+      "en": "planned",
+      "it": "progettato"
+    },
+    {
+      "en": "produced",
+      "it": "prodotto"
+    },
+    {
+      "en": "students",
+      "it": "studenti"
+    },
+    {
+      "en": "title",
+      "it": "titolo"
+    },
+    {
+      "en": "arguments",
+      "it": "ragionamenti, argomenti"
+    },
+    {
+      "en": "knowledge",
+      "it": "conoscenza"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "activity",
+      "it": "attività"
+    },
+    {
+      "en": "ancients",
+      "it": "antichi"
+    },
+    {
+      "en": "attributed",
+      "it": "attribuito"
+    },
+    {
+      "en": "blood",
+      "it": "sangue"
+    },
+    {
+      "en": "circulation",
+      "it": "circolazione"
+    },
+    {
+      "en": "comment",
+      "it": "commentare"
+    },
+    {
+      "en": "completed",
+      "it": "completò"
+    },
+    {
+      "en": "condition",
+      "it": "condizione"
+    },
+    {
+      "en": "continents",
+      "it": "continenti"
+    },
+    {
+      "en": "cooperative",
+      "it": "collettivo, cooperativo"
+    },
+    {
+      "en": "debates",
+      "it": "dispute, dibattiti"
+    },
+    {
+      "en": "discovered",
+      "it": "scoperto, scoprì"
+    },
+    {
+      "en": "discussion",
+      "it": "discussione"
+    },
+    {
+      "en": "doctor",
+      "it": "medico"
+    },
+    {
+      "en": "edge",
+      "it": "confine, bordo"
+    },
+    {
+      "en": "educated",
+      "it": "istruito"
+    },
+    {
+      "en": "explorers",
+      "it": "esploratori"
+    },
+    {
+      "en": "follow",
+      "it": "seguire"
+    },
+    {
+      "en": "force",
+      "it": "costringere"
+    },
+    {
+      "en": "founders",
+      "it": "fondatori"
+    },
+    {
+      "en": "glory",
+      "it": "gloria"
+    },
+    {
+      "en": "goal",
+      "it": "scopo, obiettivo"
+    },
+    {
+      "en": "Greeks",
+      "it": "greci"
+    },
+    {
+      "en": "huge",
+      "it": "enorme"
+    },
+    {
+      "en": "inspired",
+      "it": "ispirò"
+    },
+    {
+      "en": "inventions",
+      "it": "invenzioni"
+    },
+    {
+      "en": "joked",
+      "it": "scherzava"
+    },
+    {
+      "en": "knowing",
+      "it": "sapere"
+    },
+    {
+      "en": "learning",
+      "it": "sapere, cultura"
+    },
+    {
+      "en": "lord",
+      "it": "signore, lord"
+    },
+    {
+      "en": "mathematics",
+      "it": "matematica"
+    },
+    {
+      "en": "meaning",
+      "it": "cioè, significato"
+    },
+    {
+      "en": "medicines",
+      "it": "medicine"
+    },
+    {
+      "en": "obeyed",
+      "it": "obbedito"
+    },
+    {
+      "en": "organized",
+      "it": "organizzato"
+    },
+    {
+      "en": "page",
+      "it": "pagina"
+    },
+    {
+      "en": "patience",
+      "it": "pazienza"
+    },
+    {
+      "en": "progress",
+      "it": "progresso"
+    },
+    {
+      "en": "relief",
+      "it": "sollievo"
+    },
+    {
+      "en": "renewal",
+      "it": "rinnovamento"
+    },
+    {
+      "en": "research",
+      "it": "ricerca"
+    },
+    {
+      "en": "sailing",
+      "it": "navigare"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "scientist",
+      "it": "scienziato"
+    },
+    {
+      "en": "scientists",
+      "it": "scienziati"
+    },
+    {
+      "en": "shapes",
+      "it": "influenza, dà forma"
+    },
+    {
+      "en": "ship",
+      "it": "nave"
+    },
+    {
+      "en": "showed",
+      "it": "mostrava"
+    },
+    {
+      "en": "underestimated",
+      "it": "sottovalutò"
+    },
+    {
+      "en": "universities",
+      "it": "università"
+    },
+    {
+      "en": "vision",
+      "it": "visione"
+    },
+    {
+      "en": "wishes",
+      "it": "desideri"
+    },
+    {
+      "en": "worlds",
+      "it": "mondi"
+    },
+    {
+      "en": "worth",
+      "it": "valere (worth knowing: che vale la pena sapere)"
+    },
+    {
+      "en": "commanded",
+      "it": "comandato"
+    },
+    {
+      "en": "1660",
+      "it": "1660"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso (lui)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "great",
+      "it": "ottimo, fantastico"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "knew",
+      "it": "sapeva, conosceva"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "answer",
+      "it": "risposta"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "think",
+      "it": "pensare, credere"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "lived",
+      "it": "viveva, ha vissuto"
+    },
+    {
+      "en": "look",
+      "it": "guardare, sembrare"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "found",
+      "it": "trovò, trovato"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "learn",
+      "it": "imparare"
+    },
+    {
+      "en": "meet",
+      "it": "incontrare, conoscere"
+    },
+    {
+      "en": "understand",
+      "it": "capire"
+    },
+    {
+      "en": "beyond",
+      "it": "oltre"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    }
+  ]
+}

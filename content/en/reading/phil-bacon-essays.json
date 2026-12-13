@@ -1,0 +1,860 @@
+{
+  "id": "en.reading.phil-bacon-essays",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Essays",
+  "titleIt": "I Saggi",
+  "voice": "en-GB-Neural2-O",
+  "work": true,
+  "sentences": [
+    {
+      "en": "Bacon's Essays are his most widely read work today, and they made him one of the first great masters of English prose.",
+      "it": "I Saggi di Bacon sono oggi la sua opera più letta, e ne fecero uno dei primi grandi maestri della prosa inglese."
+    },
+    {
+      "en": "He borrowed the word essay from the French writer Montaigne, but his style is very different.",
+      "it": "Prese la parola saggio dallo scrittore francese Montaigne, ma il suo stile è molto diverso."
+    },
+    {
+      "en": "Montaigne wrote long, personal, wandering texts about himself, while Bacon's essays are short, impersonal, and full of practical advice.",
+      "it": "Montaigne scriveva testi lunghi, personali e divaganti su se stesso, mentre i saggi di Bacon sono brevi, impersonali e pieni di consigli pratici."
+    },
+    {
+      "en": "The first edition, published in 1597, contained only ten essays, but Bacon kept revising and expanding them.",
+      "it": "La prima edizione, pubblicata nel 1597, conteneva solo dieci saggi, ma Bacon continuò a rivederli e ad ampliarli.",
+      "p": true
+    },
+    {
+      "en": "The final edition of 1625 contained fifty-eight, on subjects such as truth, death, friendship, ambition, revenge, marriage, travel, and gardens.",
+      "it": "L'edizione finale del 1625 ne conteneva cinquantotto, su temi come la verità, la morte, l'amicizia, l'ambizione, la vendetta, il matrimonio, i viaggi e i giardini."
+    },
+    {
+      "en": "Many of them read like advice for a young man who wants to succeed at court, and they reflect Bacon's own long experience of power.",
+      "it": "Molti sembrano consigli per un giovane che vuole fare carriera a corte, e riflettono la lunga esperienza del potere che Bacon aveva vissuto in prima persona."
+    },
+    {
+      "en": "His sentences are short and dense, and many of them have become proverbs.",
+      "it": "Le sue frasi sono brevi e dense, e molte sono diventate proverbi.",
+      "p": true
+    },
+    {
+      "en": "In the essay Of Revenge, he defines revenge as a kind of wild justice, which the law should remove.",
+      "it": "Nel saggio Sulla vendetta definisce la vendetta una specie di giustizia selvaggia, che la legge dovrebbe eliminare."
+    },
+    {
+      "en": "In Of Friendship, he explains that a friend doubles our joys and cuts our griefs in half.",
+      "it": "In Sull'amicizia spiega che un amico raddoppia le nostre gioie e dimezza i nostri dolori."
+    },
+    {
+      "en": "The most famous is Of Studies, which says that some books are to be tasted, others to be swallowed, and some few to be chewed and digested.",
+      "it": "Il più famoso è Sugli studi, che dice che alcuni libri vanno assaggiati, altri inghiottiti, e pochi masticati e digeriti."
+    },
+    {
+      "en": "The same essay adds that reading makes a full man, conversation a ready man, and writing an exact man.",
+      "it": "Lo stesso saggio aggiunge che la lettura rende l'uomo ricco, la conversazione pronto e la scrittura preciso."
+    },
+    {
+      "en": "The tone of the Essays is realistic, sometimes even cynical.",
+      "it": "Il tono dei Saggi è realistico, a volte perfino cinico.",
+      "p": true
+    },
+    {
+      "en": "Bacon describes people as they are, not as they should be, and he is interested in what works.",
+      "it": "Bacon descrive le persone come sono, non come dovrebbero essere, e gli interessa ciò che funziona."
+    },
+    {
+      "en": "For this reason, some readers have compared him to Machiavelli, whom he admired for writing honestly about how politics really operates.",
+      "it": "Per questo alcuni lettori lo hanno paragonato a Machiavelli, che lui ammirava per aver scritto onestamente di come funziona davvero la politica."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the Essays",
+      "it": "i Saggi (1597-1625)"
+    },
+    {
+      "en": "Bacon's Essays",
+      "it": "i Saggi di Bacon"
+    },
+    {
+      "en": "most widely read work",
+      "it": "opera più letta"
+    },
+    {
+      "en": "first great masters",
+      "it": "primi grandi maestri"
+    },
+    {
+      "en": "English prose",
+      "it": "prosa inglese"
+    },
+    {
+      "en": "borrowed the word essay",
+      "it": "prese la parola saggio"
+    },
+    {
+      "en": "the French writer Montaigne",
+      "it": "lo scrittore francese Montaigne"
+    },
+    {
+      "en": "wandering texts",
+      "it": "testi divaganti"
+    },
+    {
+      "en": "about himself",
+      "it": "su se stesso"
+    },
+    {
+      "en": "full of practical advice",
+      "it": "pieni di consigli pratici"
+    },
+    {
+      "en": "the first edition",
+      "it": "la prima edizione"
+    },
+    {
+      "en": "only ten essays",
+      "it": "solo dieci saggi"
+    },
+    {
+      "en": "kept revising and expanding them",
+      "it": "continuò a rivederli e ad ampliarli"
+    },
+    {
+      "en": "the final edition",
+      "it": "l'edizione finale"
+    },
+    {
+      "en": "fifty-eight",
+      "it": "cinquantotto"
+    },
+    {
+      "en": "on subjects such as",
+      "it": "su temi come"
+    },
+    {
+      "en": "read like advice",
+      "it": "sembrano consigli"
+    },
+    {
+      "en": "succeed at court",
+      "it": "fare carriera a corte"
+    },
+    {
+      "en": "reflect Bacon's own long experience of power",
+      "it": "riflettono la lunga esperienza del potere che Bacon aveva vissuto"
+    },
+    {
+      "en": "short and dense",
+      "it": "brevi e dense"
+    },
+    {
+      "en": "have become proverbs",
+      "it": "sono diventate proverbi"
+    },
+    {
+      "en": "Of Revenge",
+      "it": "Sulla vendetta"
+    },
+    {
+      "en": "a kind of wild justice",
+      "it": "una specie di giustizia selvaggia"
+    },
+    {
+      "en": "Of Friendship",
+      "it": "Sull'amicizia"
+    },
+    {
+      "en": "doubles our joys",
+      "it": "raddoppia le nostre gioie"
+    },
+    {
+      "en": "cuts our griefs in half",
+      "it": "dimezza i nostri dolori"
+    },
+    {
+      "en": "Of Studies",
+      "it": "Sugli studi"
+    },
+    {
+      "en": "some books are to be tasted",
+      "it": "alcuni libri vanno assaggiati"
+    },
+    {
+      "en": "others to be swallowed",
+      "it": "altri inghiottiti"
+    },
+    {
+      "en": "some few to be chewed and digested",
+      "it": "pochi masticati e digeriti"
+    },
+    {
+      "en": "the same essay",
+      "it": "lo stesso saggio"
+    },
+    {
+      "en": "reading makes a full man",
+      "it": "la lettura rende l'uomo ricco"
+    },
+    {
+      "en": "a ready man",
+      "it": "un uomo pronto"
+    },
+    {
+      "en": "an exact man",
+      "it": "un uomo preciso"
+    },
+    {
+      "en": "sometimes even cynical",
+      "it": "a volte perfino cinico"
+    },
+    {
+      "en": "as they are",
+      "it": "come sono"
+    },
+    {
+      "en": "as they should be",
+      "it": "come dovrebbero essere"
+    },
+    {
+      "en": "what works",
+      "it": "ciò che funziona"
+    },
+    {
+      "en": "for this reason",
+      "it": "per questo"
+    },
+    {
+      "en": "compared him to Machiavelli",
+      "it": "lo hanno paragonato a Machiavelli"
+    },
+    {
+      "en": "for writing honestly",
+      "it": "per aver scritto onestamente"
+    },
+    {
+      "en": "how politics really operates",
+      "it": "come funziona davvero la politica"
+    },
+    {
+      "en": "Bacon",
+      "it": "Bacon (cognome)"
+    },
+    {
+      "en": "Bacon's",
+      "it": "di Bacon"
+    },
+    {
+      "en": "Machiavelli",
+      "it": "Machiavelli"
+    },
+    {
+      "en": "Montaigne",
+      "it": "Montaigne (scrittore francese)"
+    },
+    {
+      "en": "admired",
+      "it": "ammiravano, ammirato"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "essay",
+      "it": "saggio"
+    },
+    {
+      "en": "essays",
+      "it": "saggi"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "law",
+      "it": "legge"
+    },
+    {
+      "en": "personal",
+      "it": "personale"
+    },
+    {
+      "en": "politics",
+      "it": "politica"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "practical",
+      "it": "pratico"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "reason",
+      "it": "ragione, motivo"
+    },
+    {
+      "en": "sentences",
+      "it": "frasi"
+    },
+    {
+      "en": "style",
+      "it": "stile"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "writer",
+      "it": "scrittore"
+    },
+    {
+      "en": "writing",
+      "it": "scrittura, scrivere"
+    },
+    {
+      "en": "adds",
+      "it": "aggiunge"
+    },
+    {
+      "en": "ambition",
+      "it": "ambizione"
+    },
+    {
+      "en": "conversation",
+      "it": "conversazione"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "interested",
+      "it": "interessato"
+    },
+    {
+      "en": "justice",
+      "it": "giustizia"
+    },
+    {
+      "en": "studies",
+      "it": "studia"
+    },
+    {
+      "en": "succeed",
+      "it": "riuscire"
+    },
+    {
+      "en": "whom",
+      "it": "cui, chi"
+    },
+    {
+      "en": "advice",
+      "it": "consiglio"
+    },
+    {
+      "en": "reading",
+      "it": "leggere"
+    },
+    {
+      "en": "texts",
+      "it": "testi"
+    },
+    {
+      "en": "tone",
+      "it": "tono"
+    },
+    {
+      "en": "travel",
+      "it": "viaggi, viaggiare"
+    },
+    {
+      "en": "borrowed",
+      "it": "prese in prestito"
+    },
+    {
+      "en": "chewed",
+      "it": "masticato"
+    },
+    {
+      "en": "compared",
+      "it": "paragonato"
+    },
+    {
+      "en": "contained",
+      "it": "conteneva"
+    },
+    {
+      "en": "court",
+      "it": "corte"
+    },
+    {
+      "en": "cuts",
+      "it": "taglia"
+    },
+    {
+      "en": "cynical",
+      "it": "cinico"
+    },
+    {
+      "en": "defines",
+      "it": "definisce"
+    },
+    {
+      "en": "dense",
+      "it": "denso"
+    },
+    {
+      "en": "digested",
+      "it": "digerito"
+    },
+    {
+      "en": "doubles",
+      "it": "raddoppia"
+    },
+    {
+      "en": "edition",
+      "it": "edizione"
+    },
+    {
+      "en": "exact",
+      "it": "preciso"
+    },
+    {
+      "en": "expanding",
+      "it": "ampliare"
+    },
+    {
+      "en": "final",
+      "it": "finale"
+    },
+    {
+      "en": "friendship",
+      "it": "amicizia"
+    },
+    {
+      "en": "gardens",
+      "it": "giardini"
+    },
+    {
+      "en": "griefs",
+      "it": "dolori"
+    },
+    {
+      "en": "honestly",
+      "it": "onestamente"
+    },
+    {
+      "en": "impersonal",
+      "it": "impersonale"
+    },
+    {
+      "en": "joys",
+      "it": "gioie"
+    },
+    {
+      "en": "kept",
+      "it": "continuò, tenne"
+    },
+    {
+      "en": "marriage",
+      "it": "matrimonio"
+    },
+    {
+      "en": "masters",
+      "it": "maestri"
+    },
+    {
+      "en": "operates",
+      "it": "funziona"
+    },
+    {
+      "en": "prose",
+      "it": "prosa"
+    },
+    {
+      "en": "proverbs",
+      "it": "proverbi"
+    },
+    {
+      "en": "realistic",
+      "it": "realistico"
+    },
+    {
+      "en": "reflect",
+      "it": "riflettono"
+    },
+    {
+      "en": "remove",
+      "it": "eliminare"
+    },
+    {
+      "en": "revenge",
+      "it": "vendetta"
+    },
+    {
+      "en": "revising",
+      "it": "rivedere"
+    },
+    {
+      "en": "subjects",
+      "it": "temi, argomenti"
+    },
+    {
+      "en": "swallowed",
+      "it": "inghiottito"
+    },
+    {
+      "en": "tasted",
+      "it": "assaggiato"
+    },
+    {
+      "en": "wandering",
+      "it": "divagante"
+    },
+    {
+      "en": "widely",
+      "it": "ampiamente"
+    },
+    {
+      "en": "wild",
+      "it": "selvaggio"
+    },
+    {
+      "en": "1597",
+      "it": "1597"
+    },
+    {
+      "en": "1625",
+      "it": "1625"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso (lui)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "great",
+      "it": "ottimo, fantastico"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "short",
+      "it": "corto, breve"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "half",
+      "it": "mezzo, metà"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "friend",
+      "it": "amico, amica"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "makes",
+      "it": "fa, prepara"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "wants",
+      "it": "vuole"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "ready",
+      "it": "pronto"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    }
+  ]
+}

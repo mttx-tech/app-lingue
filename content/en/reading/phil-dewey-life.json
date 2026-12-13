@@ -1,0 +1,887 @@
+{
+  "id": "en.reading.phil-dewey-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of John Dewey",
+  "titleIt": "La vita di John Dewey",
+  "voice": "en-US-Wavenet-I",
+  "sentences": [
+    {
+      "en": "John Dewey was born on October 20, 1859, in Burlington, Vermont, a small town in New England, the son of a grocer.",
+      "it": "John Dewey nacque il 20 ottobre 1859 a Burlington, nel Vermont, una piccola città del New England, figlio di un droghiere."
+    },
+    {
+      "en": "He studied at the University of Vermont and then taught at high schools for a few years, but he soon realized that he was more interested in philosophy.",
+      "it": "Studiò all'Università del Vermont e poi insegnò per qualche anno nelle scuole superiori, ma capì presto che gli interessava di più la filosofia."
+    },
+    {
+      "en": "In 1884 he received his doctorate from Johns Hopkins University, one of the first American universities organized on the model of German research universities.",
+      "it": "Nel 1884 prese il dottorato alla Johns Hopkins University, una delle prime università americane organizzate sul modello delle università di ricerca tedesche."
+    },
+    {
+      "en": "He taught first at the University of Michigan, and in 1886 he married Alice Chipman, a former student with strong opinions about social justice, who had a great influence on his ideas.",
+      "it": "Insegnò prima all'Università del Michigan, e nel 1886 sposò Alice Chipman, una sua ex studentessa con idee forti sulla giustizia sociale, che ebbe una grande influenza sul suo pensiero.",
+      "p": true
+    },
+    {
+      "en": "In 1894 he moved to the new University of Chicago, where he founded an experimental elementary school, later known as the Laboratory School, to test his ideas about education.",
+      "it": "Nel 1894 si trasferì alla nuova Università di Chicago, dove fondò una scuola elementare sperimentale, poi nota come Laboratory School, per mettere alla prova le sue idee sull'educazione."
+    },
+    {
+      "en": "In Chicago he also worked with Jane Addams at Hull House, a famous center that helped poor immigrant families.",
+      "it": "A Chicago collaborò anche con Jane Addams alla Hull House, un centro famoso che aiutava le famiglie povere di immigrati."
+    },
+    {
+      "en": "In 1904 he moved to Columbia University in New York, where he taught until 1930 and wrote most of his major works.",
+      "it": "Nel 1904 si trasferì alla Columbia University di New York, dove insegnò fino al 1930 e scrisse quasi tutte le sue opere principali.",
+      "p": true
+    },
+    {
+      "en": "He became the most famous American philosopher of his time and a public intellectual who wrote about everything from schools to politics.",
+      "it": "Diventò il filosofo americano più famoso del suo tempo e un intellettuale pubblico che scriveva di tutto, dalla scuola alla politica."
+    },
+    {
+      "en": "He traveled widely, giving lectures in Japan, China, Turkey, Mexico, and the Soviet Union, and in China he stayed for more than two years.",
+      "it": "Viaggiò molto, tenendo conferenze in Giappone, in Cina, in Turchia, in Messico e nell'Unione Sovietica, e in Cina rimase più di due anni."
+    },
+    {
+      "en": "He also helped to found several important organizations that defend civil liberties and the rights of African Americans.",
+      "it": "Contribuì anche a fondare diverse organizzazioni importanti che difendono le libertà civili e i diritti degli afroamericani."
+    },
+    {
+      "en": "In 1937, at the age of seventy-eight, he went to Mexico to lead an independent commission that examined the accusations made in Moscow against Leon Trotsky, and it concluded that the charges were false.",
+      "it": "Nel 1937, a settantotto anni, andò in Messico a guidare una commissione indipendente che esaminò le accuse lanciate a Mosca contro Lev Trotsky, e concluse che erano false.",
+      "p": true
+    },
+    {
+      "en": "He continued to write until his nineties, and he died in New York on June 1, 1952, at the age of ninety-two.",
+      "it": "Continuò a scrivere fino a oltre novant'anni, e morì a New York il 1° giugno 1952, a novantadue anni."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "on October 20, 1859",
+      "it": "il 20 ottobre 1859"
+    },
+    {
+      "en": "a small town",
+      "it": "una piccola città"
+    },
+    {
+      "en": "the son of a grocer",
+      "it": "figlio di un droghiere"
+    },
+    {
+      "en": "taught at high schools",
+      "it": "insegnò nelle scuole superiori"
+    },
+    {
+      "en": "for a few years",
+      "it": "per qualche anno"
+    },
+    {
+      "en": "received his doctorate",
+      "it": "prese il dottorato"
+    },
+    {
+      "en": "Johns Hopkins University",
+      "it": "Johns Hopkins University (università di Baltimora)"
+    },
+    {
+      "en": "on the model of",
+      "it": "sul modello di"
+    },
+    {
+      "en": "German research universities",
+      "it": "università di ricerca tedesche"
+    },
+    {
+      "en": "a former student",
+      "it": "una sua ex studentessa"
+    },
+    {
+      "en": "strong opinions",
+      "it": "idee forti"
+    },
+    {
+      "en": "social justice",
+      "it": "giustizia sociale"
+    },
+    {
+      "en": "had a great influence on",
+      "it": "ebbe una grande influenza su"
+    },
+    {
+      "en": "an experimental elementary school",
+      "it": "una scuola elementare sperimentale"
+    },
+    {
+      "en": "later known as",
+      "it": "poi nota come"
+    },
+    {
+      "en": "the Laboratory School",
+      "it": "la Laboratory School (scuola laboratorio)"
+    },
+    {
+      "en": "to test his ideas",
+      "it": "per mettere alla prova le sue idee"
+    },
+    {
+      "en": "Jane Addams",
+      "it": "Jane Addams (riformatrice sociale americana)"
+    },
+    {
+      "en": "Hull House",
+      "it": "Hull House (centro di assistenza sociale a Chicago)"
+    },
+    {
+      "en": "poor immigrant families",
+      "it": "famiglie povere di immigrati"
+    },
+    {
+      "en": "Columbia University",
+      "it": "Columbia University (università di New York)"
+    },
+    {
+      "en": "most of his major works",
+      "it": "quasi tutte le sue opere principali"
+    },
+    {
+      "en": "of his time",
+      "it": "del suo tempo"
+    },
+    {
+      "en": "a public intellectual",
+      "it": "un intellettuale pubblico"
+    },
+    {
+      "en": "everything from schools to politics",
+      "it": "di tutto, dalla scuola alla politica"
+    },
+    {
+      "en": "traveled widely",
+      "it": "viaggiò molto"
+    },
+    {
+      "en": "giving lectures",
+      "it": "tenendo conferenze"
+    },
+    {
+      "en": "the Soviet Union",
+      "it": "l'Unione Sovietica"
+    },
+    {
+      "en": "for more than two years",
+      "it": "più di due anni"
+    },
+    {
+      "en": "helped to found",
+      "it": "contribuì a fondare"
+    },
+    {
+      "en": "civil liberties",
+      "it": "libertà civili"
+    },
+    {
+      "en": "the rights of African Americans",
+      "it": "i diritti degli afroamericani"
+    },
+    {
+      "en": "at the age of seventy-eight",
+      "it": "a settantotto anni"
+    },
+    {
+      "en": "an independent commission",
+      "it": "una commissione indipendente"
+    },
+    {
+      "en": "the accusations made in Moscow",
+      "it": "le accuse lanciate a Mosca"
+    },
+    {
+      "en": "Leon Trotsky",
+      "it": "Lev Trotsky (rivoluzionario russo)"
+    },
+    {
+      "en": "the charges were false",
+      "it": "le accuse erano false"
+    },
+    {
+      "en": "until his nineties",
+      "it": "fino a oltre novant'anni"
+    },
+    {
+      "en": "on June 1, 1952",
+      "it": "il 1° giugno 1952"
+    },
+    {
+      "en": "at the age of ninety-two",
+      "it": "a novantadue anni"
+    },
+    {
+      "en": "John",
+      "it": "John (nome)"
+    },
+    {
+      "en": "Dewey",
+      "it": "Dewey (cognome)"
+    },
+    {
+      "en": "Addams",
+      "it": "Addams (cognome)"
+    },
+    {
+      "en": "Alice",
+      "it": "Alice (nome)"
+    },
+    {
+      "en": "Burlington",
+      "it": "Burlington (città del Vermont)"
+    },
+    {
+      "en": "Chicago",
+      "it": "Chicago"
+    },
+    {
+      "en": "China",
+      "it": "Cina"
+    },
+    {
+      "en": "Chipman",
+      "it": "Chipman (cognome)"
+    },
+    {
+      "en": "Columbia",
+      "it": "Columbia (università di New York)"
+    },
+    {
+      "en": "Hopkins",
+      "it": "Hopkins (Johns Hopkins: università)"
+    },
+    {
+      "en": "Hull",
+      "it": "Hull (Hull House: centro sociale)"
+    },
+    {
+      "en": "Jane",
+      "it": "Jane (nome)"
+    },
+    {
+      "en": "Japan",
+      "it": "Giappone"
+    },
+    {
+      "en": "Johns",
+      "it": "Johns (Johns Hopkins: università)"
+    },
+    {
+      "en": "Leon",
+      "it": "Lev (nome)"
+    },
+    {
+      "en": "Mexico",
+      "it": "Messico"
+    },
+    {
+      "en": "Michigan",
+      "it": "Michigan (Stato americano)"
+    },
+    {
+      "en": "Moscow",
+      "it": "Mosca"
+    },
+    {
+      "en": "ninety-two",
+      "it": "novantadue"
+    },
+    {
+      "en": "seventy-eight",
+      "it": "settantotto"
+    },
+    {
+      "en": "Trotsky",
+      "it": "Trotsky"
+    },
+    {
+      "en": "Turkey",
+      "it": "Turchia"
+    },
+    {
+      "en": "Vermont",
+      "it": "Vermont (Stato americano)"
+    },
+    {
+      "en": "York",
+      "it": "York (New York)"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "center",
+      "it": "centro"
+    },
+    {
+      "en": "civil",
+      "it": "civile"
+    },
+    {
+      "en": "defend",
+      "it": "difendere"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "false",
+      "it": "falso"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "June",
+      "it": "giugno"
+    },
+    {
+      "en": "married",
+      "it": "sposò, sposato"
+    },
+    {
+      "en": "politics",
+      "it": "politica"
+    },
+    {
+      "en": "poor",
+      "it": "povero, poveri"
+    },
+    {
+      "en": "realized",
+      "it": "capì"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "schools",
+      "it": "scuole"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "Soviet",
+      "it": "sovietico"
+    },
+    {
+      "en": "strong",
+      "it": "forte, robusto"
+    },
+    {
+      "en": "taught",
+      "it": "insegnò"
+    },
+    {
+      "en": "union",
+      "it": "unione"
+    },
+    {
+      "en": "university",
+      "it": "università"
+    },
+    {
+      "en": "continued",
+      "it": "continuò"
+    },
+    {
+      "en": "examined",
+      "it": "esaminato"
+    },
+    {
+      "en": "German",
+      "it": "tedesco"
+    },
+    {
+      "en": "interested",
+      "it": "interessato"
+    },
+    {
+      "en": "justice",
+      "it": "giustizia"
+    },
+    {
+      "en": "lectures",
+      "it": "lezioni (all'università)"
+    },
+    {
+      "en": "philosopher",
+      "it": "filosofo"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "traveled",
+      "it": "viaggiò"
+    },
+    {
+      "en": "giving",
+      "it": "dando, tenendo"
+    },
+    {
+      "en": "independent",
+      "it": "indipendente"
+    },
+    {
+      "en": "influence",
+      "it": "influenza"
+    },
+    {
+      "en": "intellectual",
+      "it": "intellettuale"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "received",
+      "it": "ricevuto"
+    },
+    {
+      "en": "town",
+      "it": "città, cittadina"
+    },
+    {
+      "en": "concluded",
+      "it": "concluse"
+    },
+    {
+      "en": "education",
+      "it": "educazione, istruzione"
+    },
+    {
+      "en": "major",
+      "it": "grande, importante"
+    },
+    {
+      "en": "model",
+      "it": "modello"
+    },
+    {
+      "en": "organized",
+      "it": "organizzato"
+    },
+    {
+      "en": "research",
+      "it": "ricerca"
+    },
+    {
+      "en": "test",
+      "it": "prova, verificare"
+    },
+    {
+      "en": "universities",
+      "it": "università"
+    },
+    {
+      "en": "widely",
+      "it": "ampiamente"
+    },
+    {
+      "en": "lead",
+      "it": "portare"
+    },
+    {
+      "en": "rights",
+      "it": "diritti"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "experimental",
+      "it": "sperimentale"
+    },
+    {
+      "en": "accusations",
+      "it": "accuse"
+    },
+    {
+      "en": "African",
+      "it": "africano (African Americans: afroamericani)"
+    },
+    {
+      "en": "charges",
+      "it": "accuse"
+    },
+    {
+      "en": "commission",
+      "it": "commissione"
+    },
+    {
+      "en": "doctorate",
+      "it": "dottorato"
+    },
+    {
+      "en": "elementary",
+      "it": "elementare"
+    },
+    {
+      "en": "former",
+      "it": "ex, precedente"
+    },
+    {
+      "en": "founded",
+      "it": "fondò"
+    },
+    {
+      "en": "grocer",
+      "it": "droghiere"
+    },
+    {
+      "en": "immigrant",
+      "it": "immigrato"
+    },
+    {
+      "en": "laboratory",
+      "it": "laboratorio"
+    },
+    {
+      "en": "liberties",
+      "it": "libertà"
+    },
+    {
+      "en": "nineties",
+      "it": "novant'anni"
+    },
+    {
+      "en": "October",
+      "it": "ottobre"
+    },
+    {
+      "en": "opinions",
+      "it": "opinioni, idee"
+    },
+    {
+      "en": "organizations",
+      "it": "organizzazioni"
+    },
+    {
+      "en": "student",
+      "it": "studente, studentessa"
+    },
+    {
+      "en": "20",
+      "it": "20"
+    },
+    {
+      "en": "1859",
+      "it": "1859"
+    },
+    {
+      "en": "1884",
+      "it": "1884"
+    },
+    {
+      "en": "1886",
+      "it": "1886"
+    },
+    {
+      "en": "1894",
+      "it": "1894"
+    },
+    {
+      "en": "1904",
+      "it": "1904"
+    },
+    {
+      "en": "1930",
+      "it": "1930"
+    },
+    {
+      "en": "1937",
+      "it": "1937"
+    },
+    {
+      "en": "1",
+      "it": "1"
+    },
+    {
+      "en": "1952",
+      "it": "1952"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "soon",
+      "it": "presto"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "great",
+      "it": "ottimo, fantastico"
+    },
+    {
+      "en": "high",
+      "it": "alto"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "son",
+      "it": "figlio"
+    },
+    {
+      "en": "went",
+      "it": "andò, sono andato"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "found",
+      "it": "trovò, trovato"
+    },
+    {
+      "en": "stayed",
+      "it": "restò"
+    },
+    {
+      "en": "helped",
+      "it": "aiutò"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "worked",
+      "it": "lavorò"
+    },
+    {
+      "en": "write",
+      "it": "scrivere"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "studied",
+      "it": "studiò"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferì"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "Americans",
+      "it": "americani"
+    }
+  ]
+}

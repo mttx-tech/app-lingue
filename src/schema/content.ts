@@ -110,6 +110,8 @@ export const readingSchema = z.strictObject({
   source: z.strictObject({ work: text, year: z.number().int(), where: text, url: z.string().url() }).optional(),
   /** Poesia o teatro in versi: ogni frase è un verso e va mostrata su una riga sua. */
   verse: z.boolean().optional(),
+  /** Solo Autori: riassunto e spiegazione di un'opera (nella scheda dell'autore stanno sotto «Le opere»). */
+  work: z.boolean().optional(),
   /** `p` apre un nuovo paragrafo. */
   sentences: z.array(z.strictObject({ en: text, it: text, speaker: z.enum(['A', 'B']).optional(), p: z.boolean().optional() })).min(3),
   /** Traduzioni preparate di parole ed espressioni del testo. */

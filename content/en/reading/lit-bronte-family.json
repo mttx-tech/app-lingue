@@ -1,0 +1,959 @@
+{
+  "id": "en.reading.lit-bronte-family",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Brontë Family",
+  "titleIt": "La famiglia Brontë",
+  "voice": "en-GB-Wavenet-C",
+  "sentences": [
+    {
+      "en": "The Brontës are one of the most extraordinary families in the history of literature.",
+      "it": "I Brontë sono una delle famiglie più straordinarie della storia della letteratura."
+    },
+    {
+      "en": "In a small house in a remote Yorkshire village, three sisters wrote novels that are still read all over the world.",
+      "it": "In una piccola casa di un villaggio isolato dello Yorkshire, tre sorelle scrissero romanzi che si leggono ancora in tutto il mondo."
+    },
+    {
+      "en": "Charlotte wrote Jane Eyre, Emily wrote Wuthering Heights, and Anne, the youngest, wrote Agnes Grey and The Tenant of Wildfell Hall.",
+      "it": "Charlotte scrisse Jane Eyre, Emily scrisse Cime tempestose e Anne, la più giovane, scrisse Agnes Grey e La signora di Wildfell Hall."
+    },
+    {
+      "en": "Their house, the parsonage of Haworth, stood next to a church and a crowded graveyard, with the open moors behind it.",
+      "it": "La loro casa, la canonica di Haworth, sorgeva accanto a una chiesa e a un cimitero affollato, con le brughiere aperte alle spalle.",
+      "p": true
+    },
+    {
+      "en": "The children had few friends and spent much of their time reading, walking on the moors, and inventing stories.",
+      "it": "I bambini avevano pochi amici e passavano gran parte del tempo a leggere, a camminare nella brughiera e a inventare storie."
+    },
+    {
+      "en": "In 1826 their father brought home a box of twelve wooden toy soldiers for their brother Branwell, and the children gave each soldier a name and a personality.",
+      "it": "Nel 1826 il padre portò a casa una scatola di dodici soldatini di legno per il fratello Branwell, e i bambini diedero a ogni soldato un nome e una personalità."
+    },
+    {
+      "en": "From this game grew imaginary kingdoms with their own history, politics, and wars.",
+      "it": "Da questo gioco nacquero regni immaginari con la loro storia, la loro politica e le loro guerre."
+    },
+    {
+      "en": "Charlotte and Branwell created the kingdom of Angria, while Emily and Anne created Gondal, and they wrote hundreds of pages about them in tiny books, with handwriting so small that it can hardly be read without a magnifying glass.",
+      "it": "Charlotte e Branwell crearono il regno di Angria, mentre Emily e Anne crearono Gondal, e scrissero centinaia di pagine su di essi in libretti minuscoli, con una calligrafia così piccola da potersi leggere a fatica senza una lente d'ingrandimento."
+    },
+    {
+      "en": "Branwell was considered the genius of the family, but he failed as a painter and as a poet, became addicted to alcohol and opium, and died at thirty-one.",
+      "it": "Branwell era considerato il genio della famiglia, ma fallì come pittore e come poeta, diventò dipendente dall'alcol e dall'oppio, e morì a trentun anni.",
+      "p": true
+    },
+    {
+      "en": "In 1846 the three sisters published a book of poems under the names Currer, Ellis, and Acton Bell, which kept their initials but hid the fact that they were women.",
+      "it": "Nel 1846 le tre sorelle pubblicarono un libro di poesie con i nomi di Currer, Ellis e Acton Bell, che mantenevano le loro iniziali ma nascondevano il fatto che fossero donne."
+    },
+    {
+      "en": "Charlotte later explained that they did not want to be judged differently because of their sex.",
+      "it": "Charlotte spiegò più tardi che non volevano essere giudicate in modo diverso a causa del loro sesso."
+    },
+    {
+      "en": "The book sold only two copies, but the next year all three sisters published their first novels.",
+      "it": "Il libro vendette solo due copie, ma l'anno seguente tutte e tre le sorelle pubblicarono i loro primi romanzi."
+    },
+    {
+      "en": "Today the parsonage is a museum, visited by thousands of people every year, and the moors around it are still known as Brontë Country.",
+      "it": "Oggi la canonica è un museo, visitato ogni anno da migliaia di persone, e le brughiere che la circondano sono ancora conosciute come la terra delle Brontë.",
+      "p": true
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the most extraordinary families",
+      "it": "le famiglie più straordinarie"
+    },
+    {
+      "en": "the history of literature",
+      "it": "la storia della letteratura"
+    },
+    {
+      "en": "a remote Yorkshire village",
+      "it": "un villaggio isolato dello Yorkshire"
+    },
+    {
+      "en": "all over the world",
+      "it": "in tutto il mondo"
+    },
+    {
+      "en": "Jane Eyre",
+      "it": "Jane Eyre (romanzo, 1847)"
+    },
+    {
+      "en": "Wuthering Heights",
+      "it": "Cime tempestose (romanzo di Emily, 1847)"
+    },
+    {
+      "en": "the youngest",
+      "it": "la più giovane"
+    },
+    {
+      "en": "Agnes Grey",
+      "it": "Agnes Grey (romanzo di Anne, 1847)"
+    },
+    {
+      "en": "The Tenant of Wildfell Hall",
+      "it": "La signora di Wildfell Hall (romanzo di Anne, 1848)"
+    },
+    {
+      "en": "the parsonage of Haworth",
+      "it": "la canonica di Haworth"
+    },
+    {
+      "en": "stood next to",
+      "it": "sorgeva accanto a"
+    },
+    {
+      "en": "a crowded graveyard",
+      "it": "un cimitero affollato"
+    },
+    {
+      "en": "the open moors",
+      "it": "le brughiere aperte"
+    },
+    {
+      "en": "behind it",
+      "it": "alle spalle"
+    },
+    {
+      "en": "few friends",
+      "it": "pochi amici"
+    },
+    {
+      "en": "much of their time",
+      "it": "gran parte del tempo"
+    },
+    {
+      "en": "inventing stories",
+      "it": "inventare storie"
+    },
+    {
+      "en": "brought home",
+      "it": "portò a casa"
+    },
+    {
+      "en": "a box of twelve wooden toy soldiers",
+      "it": "una scatola di dodici soldatini di legno"
+    },
+    {
+      "en": "gave each soldier a name",
+      "it": "diedero a ogni soldato un nome"
+    },
+    {
+      "en": "from this game grew",
+      "it": "da questo gioco nacquero"
+    },
+    {
+      "en": "imaginary kingdoms",
+      "it": "regni immaginari"
+    },
+    {
+      "en": "their own history",
+      "it": "la loro storia"
+    },
+    {
+      "en": "the kingdom of Angria",
+      "it": "il regno di Angria"
+    },
+    {
+      "en": "Gondal",
+      "it": "Gondal (regno immaginario)"
+    },
+    {
+      "en": "hundreds of pages",
+      "it": "centinaia di pagine"
+    },
+    {
+      "en": "tiny books",
+      "it": "libretti minuscoli"
+    },
+    {
+      "en": "handwriting so small",
+      "it": "una calligrafia così piccola"
+    },
+    {
+      "en": "can hardly be read",
+      "it": "si può leggere a fatica"
+    },
+    {
+      "en": "a magnifying glass",
+      "it": "una lente d'ingrandimento"
+    },
+    {
+      "en": "the genius of the family",
+      "it": "il genio della famiglia"
+    },
+    {
+      "en": "failed as a painter",
+      "it": "fallì come pittore"
+    },
+    {
+      "en": "became addicted to",
+      "it": "diventò dipendente da"
+    },
+    {
+      "en": "alcohol and opium",
+      "it": "l'alcol e l'oppio"
+    },
+    {
+      "en": "at thirty-one",
+      "it": "a trentun anni"
+    },
+    {
+      "en": "a book of poems",
+      "it": "un libro di poesie"
+    },
+    {
+      "en": "Currer, Ellis, and Acton Bell",
+      "it": "Currer, Ellis e Acton Bell (pseudonimi)"
+    },
+    {
+      "en": "kept their initials",
+      "it": "mantenevano le loro iniziali"
+    },
+    {
+      "en": "hid the fact",
+      "it": "nascondevano il fatto"
+    },
+    {
+      "en": "be judged differently",
+      "it": "essere giudicate in modo diverso"
+    },
+    {
+      "en": "because of their sex",
+      "it": "a causa del loro sesso"
+    },
+    {
+      "en": "sold only two copies",
+      "it": "vendette solo due copie"
+    },
+    {
+      "en": "the next year",
+      "it": "l'anno seguente"
+    },
+    {
+      "en": "all three sisters",
+      "it": "tutte e tre le sorelle"
+    },
+    {
+      "en": "their first novels",
+      "it": "i loro primi romanzi"
+    },
+    {
+      "en": "is a museum",
+      "it": "è un museo"
+    },
+    {
+      "en": "thousands of people",
+      "it": "migliaia di persone"
+    },
+    {
+      "en": "every year",
+      "it": "ogni anno"
+    },
+    {
+      "en": "are still known as",
+      "it": "sono ancora conosciute come"
+    },
+    {
+      "en": "Brontë Country",
+      "it": "la terra delle Brontë"
+    },
+    {
+      "en": "Charlotte",
+      "it": "Charlotte (nome)"
+    },
+    {
+      "en": "Brontë",
+      "it": "Brontë (cognome)"
+    },
+    {
+      "en": "Brontës",
+      "it": "le Brontë (la famiglia)"
+    },
+    {
+      "en": "Acton",
+      "it": "Acton (pseudonimo di Anne)"
+    },
+    {
+      "en": "Agnes",
+      "it": "Agnes (nome)"
+    },
+    {
+      "en": "Angria",
+      "it": "Angria (regno immaginario)"
+    },
+    {
+      "en": "Anne",
+      "it": "Anne (nome)"
+    },
+    {
+      "en": "Bell",
+      "it": "Bell (cognome, pseudonimo)"
+    },
+    {
+      "en": "Branwell",
+      "it": "Branwell (nome)"
+    },
+    {
+      "en": "Currer",
+      "it": "Currer (pseudonimo di Charlotte)"
+    },
+    {
+      "en": "Ellis",
+      "it": "Ellis (pseudonimo di Emily)"
+    },
+    {
+      "en": "Emily",
+      "it": "Emily (nome)"
+    },
+    {
+      "en": "Eyre",
+      "it": "Eyre (cognome)"
+    },
+    {
+      "en": "Grey",
+      "it": "Grey (cognome)"
+    },
+    {
+      "en": "Hall",
+      "it": "Hall (casa signorile)"
+    },
+    {
+      "en": "Haworth",
+      "it": "Haworth (paese dello Yorkshire)"
+    },
+    {
+      "en": "Heights",
+      "it": "alture (Wuthering Heights: Cime tempestose)"
+    },
+    {
+      "en": "Jane",
+      "it": "Jane (nome)"
+    },
+    {
+      "en": "Tenant",
+      "it": "inquilina (The Tenant of Wildfell Hall)"
+    },
+    {
+      "en": "thirty-one",
+      "it": "trentuno"
+    },
+    {
+      "en": "Wildfell",
+      "it": "Wildfell (nome della casa)"
+    },
+    {
+      "en": "Wuthering",
+      "it": "tempestoso (dialetto dello Yorkshire)"
+    },
+    {
+      "en": "Yorkshire",
+      "it": "Yorkshire (contea inglese)"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "copies",
+      "it": "copie"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "crowded",
+      "it": "affollato, sovraffollato"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "explained",
+      "it": "spiegò"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "hundreds",
+      "it": "centinaia"
+    },
+    {
+      "en": "imaginary",
+      "it": "immaginario"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "names",
+      "it": "nomi"
+    },
+    {
+      "en": "novels",
+      "it": "romanzi"
+    },
+    {
+      "en": "poet",
+      "it": "poeta"
+    },
+    {
+      "en": "politics",
+      "it": "politica"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "remote",
+      "it": "isolato, remoto"
+    },
+    {
+      "en": "soldiers",
+      "it": "soldati"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "brought",
+      "it": "portato"
+    },
+    {
+      "en": "judged",
+      "it": "giudicato"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "village",
+      "it": "villaggio"
+    },
+    {
+      "en": "wars",
+      "it": "guerre"
+    },
+    {
+      "en": "church",
+      "it": "chiesa"
+    },
+    {
+      "en": "fact",
+      "it": "fatto"
+    },
+    {
+      "en": "failed",
+      "it": "venne meno"
+    },
+    {
+      "en": "genius",
+      "it": "genio"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "pages",
+      "it": "pagine"
+    },
+    {
+      "en": "reading",
+      "it": "leggere"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "created",
+      "it": "creato"
+    },
+    {
+      "en": "kept",
+      "it": "continuò, tenne"
+    },
+    {
+      "en": "youngest",
+      "it": "più giovane, ultimo"
+    },
+    {
+      "en": "grew",
+      "it": "si fece, crebbe"
+    },
+    {
+      "en": "tiny",
+      "it": "minuscolo"
+    },
+    {
+      "en": "extraordinary",
+      "it": "straordinario"
+    },
+    {
+      "en": "game",
+      "it": "gioco"
+    },
+    {
+      "en": "sex",
+      "it": "sesso"
+    },
+    {
+      "en": "painter",
+      "it": "pittore"
+    },
+    {
+      "en": "personality",
+      "it": "personalità"
+    },
+    {
+      "en": "poems",
+      "it": "poesie"
+    },
+    {
+      "en": "stories",
+      "it": "storie"
+    },
+    {
+      "en": "inventing",
+      "it": "inventare"
+    },
+    {
+      "en": "literature",
+      "it": "letteratura"
+    },
+    {
+      "en": "addicted",
+      "it": "dipendente"
+    },
+    {
+      "en": "alcohol",
+      "it": "alcol"
+    },
+    {
+      "en": "box",
+      "it": "scatola"
+    },
+    {
+      "en": "differently",
+      "it": "in modo diverso"
+    },
+    {
+      "en": "glass",
+      "it": "vetro, lente"
+    },
+    {
+      "en": "graveyard",
+      "it": "cimitero"
+    },
+    {
+      "en": "handwriting",
+      "it": "calligrafia"
+    },
+    {
+      "en": "hardly",
+      "it": "a fatica, quasi non"
+    },
+    {
+      "en": "hid",
+      "it": "nascondevano"
+    },
+    {
+      "en": "initials",
+      "it": "iniziali"
+    },
+    {
+      "en": "kingdom",
+      "it": "regno"
+    },
+    {
+      "en": "kingdoms",
+      "it": "regni"
+    },
+    {
+      "en": "magnifying",
+      "it": "d'ingrandimento"
+    },
+    {
+      "en": "moors",
+      "it": "brughiere"
+    },
+    {
+      "en": "museum",
+      "it": "museo"
+    },
+    {
+      "en": "opium",
+      "it": "oppio"
+    },
+    {
+      "en": "parsonage",
+      "it": "canonica"
+    },
+    {
+      "en": "sisters",
+      "it": "sorelle"
+    },
+    {
+      "en": "soldier",
+      "it": "soldato"
+    },
+    {
+      "en": "toy",
+      "it": "giocattolo"
+    },
+    {
+      "en": "walking",
+      "it": "camminare"
+    },
+    {
+      "en": "wooden",
+      "it": "di legno"
+    },
+    {
+      "en": "1826",
+      "it": "1826"
+    },
+    {
+      "en": "1846",
+      "it": "1846"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "around",
+      "it": "intorno, circa"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "children",
+      "it": "bambini, figli"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "gave",
+      "it": "diede, ha dato"
+    },
+    {
+      "en": "stood",
+      "it": "stava in piedi"
+    },
+    {
+      "en": "sold",
+      "it": "vendette, venduto"
+    },
+    {
+      "en": "spent",
+      "it": "spese, passò"
+    },
+    {
+      "en": "open",
+      "it": "aprire, aperto"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "visited",
+      "it": "andò a trovare"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    }
+  ]
+}

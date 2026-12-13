@@ -39,7 +39,7 @@ const common = parseGlossary(COMMON);
   }
 }
 
-function text({ slug, level, topic, title, titleIt, speakers, male, voice, source, verse, body, glossary }) {
+function text({ slug, level, topic, title, titleIt, speakers, male, voice, source, verse, work, body, glossary }) {
   const sentences = [];
   let paragraph = false;
   for (const raw of body.trim().split('\n')) {
@@ -61,7 +61,7 @@ function text({ slug, level, topic, title, titleIt, speakers, male, voice, sourc
     if (!all.includes(` ${k} `) && ` ${key(title)} `.includes(` ${k} `)) entries.splice(i, 1);
   }
   for (const g of common) if (words.has(key(g.en)) && !have.has(key(g.en))) entries.push(g);
-  const data = { id: `en.reading.${slug}`, level, topic, title, titleIt, ...(speakers && { speakers, male }), ...(voice && { voice }), ...(source && { source }), ...(verse && { verse }), sentences, glossary: entries };
+  const data = { id: `en.reading.${slug}`, level, topic, title, titleIt, ...(speakers && { speakers, male }), ...(voice && { voice }), ...(source && { source }), ...(verse && { verse }), ...(work && { work }), sentences, glossary: entries };
   writeFileSync(`${DIR}/${slug}.json`, JSON.stringify(data, null, 2) + '\n');
   return data.id;
 }

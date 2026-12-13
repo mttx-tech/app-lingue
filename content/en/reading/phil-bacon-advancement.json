@@ -1,0 +1,972 @@
+{
+  "id": "en.reading.phil-bacon-advancement",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Advancement of Learning",
+  "titleIt": "Il progresso del sapere",
+  "voice": "en-GB-Neural2-O",
+  "work": true,
+  "sentences": [
+    {
+      "en": "The Advancement of Learning, published in 1605, was Bacon's first major work of philosophy and one of the first serious philosophical books written in English rather than Latin.",
+      "it": "Il progresso del sapere, pubblicato nel 1605, fu la prima grande opera filosofica di Bacon e uno dei primi libri di filosofia seri scritti in inglese invece che in latino."
+    },
+    {
+      "en": "He dedicated it to King James I, hoping that the new king, who loved learning, would support his plans.",
+      "it": "La dedicò al re Giacomo I, sperando che il nuovo re, amante della cultura, sostenesse i suoi progetti."
+    },
+    {
+      "en": "The book is divided into two parts.",
+      "it": "Il libro è diviso in due parti.",
+      "p": true
+    },
+    {
+      "en": "In the first, Bacon defends learning against those who considered it useless or dangerous.",
+      "it": "Nella prima Bacon difende il sapere da chi lo considerava inutile o pericoloso."
+    },
+    {
+      "en": "Some theologians said that too much knowledge leads to pride and away from God, but Bacon answered that God gave us two books to read: the Bible, which shows his will, and nature, which shows his power.",
+      "it": "Alcuni teologi dicevano che troppa conoscenza porta all'orgoglio e allontana da Dio, ma Bacon rispose che Dio ci ha dato due libri da leggere: la Bibbia, che mostra la sua volontà, e la natura, che mostra la sua potenza."
+    },
+    {
+      "en": "Some politicians said that scholars make bad soldiers and bad administrators, and he replied with many examples of great rulers who were also learned.",
+      "it": "Alcuni politici dicevano che gli studiosi sono cattivi soldati e cattivi amministratori, e lui rispose con molti esempi di grandi governanti che erano anche colti."
+    },
+    {
+      "en": "Bacon admits, however, that learned men themselves have damaged the reputation of learning.",
+      "it": "Bacon ammette però che gli uomini colti stessi hanno danneggiato la reputazione del sapere.",
+      "p": true
+    },
+    {
+      "en": "He describes three diseases of learning.",
+      "it": "Descrive tre malattie del sapere."
+    },
+    {
+      "en": "The first is the love of words more than substance, when scholars care more about elegant style than about the truth.",
+      "it": "La prima è l'amore per le parole più che per la sostanza, quando gli studiosi tengono più allo stile elegante che alla verità."
+    },
+    {
+      "en": "The second is contentious learning, which wastes its energy in endless arguments about questions that cannot be answered.",
+      "it": "La seconda è il sapere litigioso, che spreca le sue energie in discussioni senza fine su questioni che non hanno risposta."
+    },
+    {
+      "en": "The third, and the worst, is fantastic learning, which accepts fables and false claims without checking them.",
+      "it": "La terza, e la peggiore, è il sapere fantastico, che accetta favole e affermazioni false senza verificarle."
+    },
+    {
+      "en": "In the second part, Bacon draws a map of all human knowledge, dividing it according to three faculties of the mind.",
+      "it": "Nella seconda parte Bacon traccia una mappa di tutto il sapere umano, dividendolo secondo tre facoltà della mente.",
+      "p": true
+    },
+    {
+      "en": "Memory produces history, imagination produces poetry, and reason produces philosophy, which includes what we now call science.",
+      "it": "La memoria produce la storia, l'immaginazione produce la poesia, e la ragione produce la filosofia, che comprende quella che oggi chiamiamo scienza."
+    },
+    {
+      "en": "For each area, he lists what is already known and, more importantly, what is still missing and should be studied.",
+      "it": "Per ogni ambito elenca ciò che è già noto e, cosa più importante, ciò che manca ancora e andrebbe studiato."
+    },
+    {
+      "en": "More than a century later, the French philosophers who wrote the great Encyclopédie adopted this map and openly thanked Bacon as their guide.",
+      "it": "Più di un secolo dopo, i filosofi francesi che scrissero la grande Encyclopédie adottarono questa mappa e ringraziarono apertamente Bacon come loro guida."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "The Advancement of Learning",
+      "it": "Il progresso del sapere (1605)"
+    },
+    {
+      "en": "first major work",
+      "it": "prima grande opera"
+    },
+    {
+      "en": "written in English rather than Latin",
+      "it": "scritti in inglese invece che in latino"
+    },
+    {
+      "en": "dedicated it to King James I",
+      "it": "la dedicò al re Giacomo I"
+    },
+    {
+      "en": "loved learning",
+      "it": "amante della cultura"
+    },
+    {
+      "en": "support his plans",
+      "it": "sostenesse i suoi progetti"
+    },
+    {
+      "en": "is divided into two parts",
+      "it": "è diviso in due parti"
+    },
+    {
+      "en": "in the first",
+      "it": "nella prima"
+    },
+    {
+      "en": "defends learning against",
+      "it": "difende il sapere da"
+    },
+    {
+      "en": "useless or dangerous",
+      "it": "inutile o pericoloso"
+    },
+    {
+      "en": "too much knowledge",
+      "it": "troppa conoscenza"
+    },
+    {
+      "en": "leads to pride",
+      "it": "porta all'orgoglio"
+    },
+    {
+      "en": "away from God",
+      "it": "allontana da Dio"
+    },
+    {
+      "en": "two books to read",
+      "it": "due libri da leggere"
+    },
+    {
+      "en": "the Bible",
+      "it": "la Bibbia"
+    },
+    {
+      "en": "his will",
+      "it": "la sua volontà"
+    },
+    {
+      "en": "his power",
+      "it": "la sua potenza"
+    },
+    {
+      "en": "make bad soldiers",
+      "it": "sono cattivi soldati"
+    },
+    {
+      "en": "bad administrators",
+      "it": "cattivi amministratori"
+    },
+    {
+      "en": "great rulers",
+      "it": "grandi governanti"
+    },
+    {
+      "en": "learned men themselves",
+      "it": "gli uomini colti stessi"
+    },
+    {
+      "en": "have damaged the reputation of learning",
+      "it": "hanno danneggiato la reputazione del sapere"
+    },
+    {
+      "en": "three diseases of learning",
+      "it": "tre malattie del sapere"
+    },
+    {
+      "en": "the love of words more than substance",
+      "it": "l'amore per le parole più che per la sostanza"
+    },
+    {
+      "en": "care more about",
+      "it": "tengono più a"
+    },
+    {
+      "en": "elegant style",
+      "it": "stile elegante"
+    },
+    {
+      "en": "contentious learning",
+      "it": "sapere litigioso"
+    },
+    {
+      "en": "wastes its energy",
+      "it": "spreca le sue energie"
+    },
+    {
+      "en": "endless arguments",
+      "it": "discussioni senza fine"
+    },
+    {
+      "en": "cannot be answered",
+      "it": "non hanno risposta"
+    },
+    {
+      "en": "fantastic learning",
+      "it": "sapere fantastico"
+    },
+    {
+      "en": "false claims",
+      "it": "affermazioni false"
+    },
+    {
+      "en": "without checking them",
+      "it": "senza verificarle"
+    },
+    {
+      "en": "in the second part",
+      "it": "nella seconda parte"
+    },
+    {
+      "en": "draws a map",
+      "it": "traccia una mappa"
+    },
+    {
+      "en": "all human knowledge",
+      "it": "tutto il sapere umano"
+    },
+    {
+      "en": "according to",
+      "it": "secondo"
+    },
+    {
+      "en": "three faculties of the mind",
+      "it": "tre facoltà della mente"
+    },
+    {
+      "en": "what we now call science",
+      "it": "quella che oggi chiamiamo scienza"
+    },
+    {
+      "en": "for each area",
+      "it": "per ogni ambito"
+    },
+    {
+      "en": "already known",
+      "it": "già noto"
+    },
+    {
+      "en": "more importantly",
+      "it": "cosa più importante"
+    },
+    {
+      "en": "still missing",
+      "it": "manca ancora"
+    },
+    {
+      "en": "more than a century later",
+      "it": "più di un secolo dopo"
+    },
+    {
+      "en": "French philosophers",
+      "it": "filosofi francesi"
+    },
+    {
+      "en": "the great Encyclopédie",
+      "it": "la grande Encyclopédie (enciclopedia francese del Settecento)"
+    },
+    {
+      "en": "openly thanked",
+      "it": "ringraziarono apertamente"
+    },
+    {
+      "en": "as their guide",
+      "it": "come loro guida"
+    },
+    {
+      "en": "Bacon",
+      "it": "Bacon (cognome)"
+    },
+    {
+      "en": "Bacon's",
+      "it": "di Bacon"
+    },
+    {
+      "en": "Encyclopédie",
+      "it": "Encyclopédie (enciclopedia francese del Settecento)"
+    },
+    {
+      "en": "James",
+      "it": "Giacomo (re)"
+    },
+    {
+      "en": "adopted",
+      "it": "adottivo, adottò"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "dangerous",
+      "it": "pericoloso"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "divided",
+      "it": "diviso"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "false",
+      "it": "falso"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "leads",
+      "it": "porta"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "parts",
+      "it": "parti"
+    },
+    {
+      "en": "plans",
+      "it": "progetti, piani"
+    },
+    {
+      "en": "politicians",
+      "it": "politici"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "produces",
+      "it": "produce"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "reason",
+      "it": "ragione, motivo"
+    },
+    {
+      "en": "rulers",
+      "it": "chi comanda, governanti"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "shows",
+      "it": "mostra"
+    },
+    {
+      "en": "soldiers",
+      "it": "soldati"
+    },
+    {
+      "en": "style",
+      "it": "stile"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "worst",
+      "it": "peggiore"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "area",
+      "it": "ambito, area"
+    },
+    {
+      "en": "care",
+      "it": "cura, attenzione"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "examples",
+      "it": "esempi"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "philosophers",
+      "it": "filosofi"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "pride",
+      "it": "orgoglio"
+    },
+    {
+      "en": "questions",
+      "it": "questioni, domande"
+    },
+    {
+      "en": "reputation",
+      "it": "reputazione"
+    },
+    {
+      "en": "scholars",
+      "it": "studiosi"
+    },
+    {
+      "en": "admits",
+      "it": "ammette"
+    },
+    {
+      "en": "arguments",
+      "it": "ragionamenti, argomenti"
+    },
+    {
+      "en": "God",
+      "it": "Dio"
+    },
+    {
+      "en": "knowledge",
+      "it": "conoscenza"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "memory",
+      "it": "memoria"
+    },
+    {
+      "en": "accepts",
+      "it": "accetta"
+    },
+    {
+      "en": "according",
+      "it": "secondo (according to)"
+    },
+    {
+      "en": "administrators",
+      "it": "amministratori"
+    },
+    {
+      "en": "advancement",
+      "it": "progresso"
+    },
+    {
+      "en": "answered",
+      "it": "rispose"
+    },
+    {
+      "en": "Bible",
+      "it": "Bibbia"
+    },
+    {
+      "en": "checking",
+      "it": "verificare"
+    },
+    {
+      "en": "claims",
+      "it": "affermazioni"
+    },
+    {
+      "en": "contentious",
+      "it": "litigioso"
+    },
+    {
+      "en": "damaged",
+      "it": "danneggiato"
+    },
+    {
+      "en": "dedicated",
+      "it": "dedicò, dedicato"
+    },
+    {
+      "en": "defends",
+      "it": "difende"
+    },
+    {
+      "en": "diseases",
+      "it": "malattie"
+    },
+    {
+      "en": "dividing",
+      "it": "dividendo"
+    },
+    {
+      "en": "draws",
+      "it": "traccia, disegna"
+    },
+    {
+      "en": "elegant",
+      "it": "elegante"
+    },
+    {
+      "en": "endless",
+      "it": "senza fine"
+    },
+    {
+      "en": "energy",
+      "it": "energia"
+    },
+    {
+      "en": "fables",
+      "it": "favole"
+    },
+    {
+      "en": "faculties",
+      "it": "facoltà"
+    },
+    {
+      "en": "fantastic",
+      "it": "fantastico"
+    },
+    {
+      "en": "guide",
+      "it": "guida"
+    },
+    {
+      "en": "hoping",
+      "it": "sperando"
+    },
+    {
+      "en": "imagination",
+      "it": "immaginazione"
+    },
+    {
+      "en": "importantly",
+      "it": "importante (more importantly: cosa più importante)"
+    },
+    {
+      "en": "includes",
+      "it": "comprende"
+    },
+    {
+      "en": "king",
+      "it": "re"
+    },
+    {
+      "en": "Latin",
+      "it": "latino"
+    },
+    {
+      "en": "learning",
+      "it": "sapere, cultura"
+    },
+    {
+      "en": "lists",
+      "it": "elenca"
+    },
+    {
+      "en": "major",
+      "it": "grande, importante"
+    },
+    {
+      "en": "map",
+      "it": "mappa"
+    },
+    {
+      "en": "missing",
+      "it": "mancante"
+    },
+    {
+      "en": "openly",
+      "it": "apertamente"
+    },
+    {
+      "en": "philosophical",
+      "it": "filosofico"
+    },
+    {
+      "en": "poetry",
+      "it": "poesia"
+    },
+    {
+      "en": "replied",
+      "it": "rispose"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "substance",
+      "it": "sostanza"
+    },
+    {
+      "en": "support",
+      "it": "sostenere"
+    },
+    {
+      "en": "thanked",
+      "it": "ringraziarono"
+    },
+    {
+      "en": "theologians",
+      "it": "teologi"
+    },
+    {
+      "en": "useless",
+      "it": "inutile"
+    },
+    {
+      "en": "wastes",
+      "it": "spreca"
+    },
+    {
+      "en": "1605",
+      "it": "1605"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "themselves",
+      "it": "se stessi (loro)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "bad",
+      "it": "cattivo, brutto"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "great",
+      "it": "ottimo, fantastico"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "said",
+      "it": "disse, ha detto"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "loved",
+      "it": "amava, adorava"
+    },
+    {
+      "en": "gave",
+      "it": "diede, ha dato"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "learned",
+      "it": "imparò, imparato"
+    },
+    {
+      "en": "studied",
+      "it": "studiò"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    }
+  ]
+}

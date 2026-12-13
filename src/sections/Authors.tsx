@@ -52,15 +52,22 @@ function List() {
 
 function Detail({ author }: { author: Author }) {
   const texts = author.texts.map((id) => readings.find((r) => r.id === id)!);
-  const ours = texts.filter((t) => !t.source);
+  const ours = texts.filter((t) => !t.source && !t.work);
+  const works = texts.filter((t) => t.work);
   const originals = texts.filter((t) => t.source);
   return (
     <Page title={author.name} back="#/authors">
       <Portrait author={author} large />
       <p className="muted">{author.country} · {years(author)}</p>
       <p>{author.summary}</p>
-      <h2>Vita, pensiero e opere</h2>
+      <h2>{works.length > 0 ? 'Vita e pensiero' : 'Vita, pensiero e opere'}</h2>
       {ours.map((t) => <Row key={t.id} href={`#/reading/${t.id}`} title={t.title} detail={`${t.titleIt} · ${t.level}`} />)}
+      {works.length > 0 && (
+        <>
+          <h2>Le opere: riassunto e spiegazione</h2>
+          {works.map((t) => <Row key={t.id} href={`#/reading/${t.id}`} title={t.title} detail={`${t.titleIt} · ${t.level}`} />)}
+        </>
+      )}
       {originals.length > 0 && (
         <>
           <h2>Brani originali</h2>

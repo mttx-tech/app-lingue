@@ -1,0 +1,964 @@
+{
+  "id": "en.reading.phil-smith-invisible-hand",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Wealth of Nations: Self-Interest and the Invisible Hand",
+  "titleIt": "La ricchezza delle nazioni: l'interesse personale e la mano invisibile",
+  "voice": "en-GB-Neural2-D",
+  "work": true,
+  "sentences": [
+    {
+      "en": "Why do people exchange goods at all?",
+      "it": "Perché le persone si scambiano dei beni?"
+    },
+    {
+      "en": "Smith believed that human beings have a natural tendency to truck, barter, and exchange, which no other animal shows: nobody has ever seen a dog make a fair exchange of one bone for another with another dog.",
+      "it": "Smith pensava che gli esseri umani abbiano una naturale tendenza a commerciare, barattare e scambiare, che nessun altro animale mostra: nessuno ha mai visto un cane fare uno scambio equo di un osso con un altro cane."
+    },
+    {
+      "en": "In a large society, we need the help of thousands of strangers, and we cannot expect all of them to help us out of kindness.",
+      "it": "In una grande società abbiamo bisogno dell'aiuto di migliaia di sconosciuti, e non possiamo aspettarci che ci aiutino tutti per gentilezza."
+    },
+    {
+      "en": "This leads to the most quoted passage of the book.",
+      "it": "Questo porta al passo più citato del libro.",
+      "p": true
+    },
+    {
+      "en": "It is not from the kindness of the butcher, the brewer, or the baker that we expect our dinner, Smith writes, but from their attention to their own interest.",
+      "it": "Non è dalla gentilezza del macellaio, del birraio o del fornaio che ci aspettiamo la nostra cena, scrive Smith, ma dall'attenzione che hanno per il proprio interesse."
+    },
+    {
+      "en": "We do not appeal to their generosity; we offer them something they want in return.",
+      "it": "Non facciamo appello alla loro generosità; offriamo loro in cambio qualcosa che desiderano."
+    },
+    {
+      "en": "In a market, each person tries to improve his own situation, but in order to succeed he must produce something that others are willing to buy.",
+      "it": "In un mercato ognuno cerca di migliorare la propria situazione, ma per riuscirci deve produrre qualcosa che gli altri siano disposti a comprare."
+    },
+    {
+      "en": "Smith then explains how prices work.",
+      "it": "Smith spiega poi come funzionano i prezzi.",
+      "p": true
+    },
+    {
+      "en": "When a product is scarce, its price rises above its natural level, which attracts new producers, and when there is too much of it, the price falls and some producers move to other activities.",
+      "it": "Quando un prodotto scarseggia, il suo prezzo sale sopra il livello naturale, il che attira nuovi produttori, e quando ce n'è troppo, il prezzo scende e alcuni produttori passano ad altre attività."
+    },
+    {
+      "en": "Through competition, the market slowly adjusts what is produced to what people actually need, without any central plan.",
+      "it": "Attraverso la concorrenza, il mercato adatta a poco a poco ciò che si produce a ciò di cui la gente ha davvero bisogno, senza alcun piano centrale."
+    },
+    {
+      "en": "The famous phrase \"invisible hand\" appears only once in the whole book.",
+      "it": "La famosa espressione «mano invisibile» compare una sola volta in tutto il libro.",
+      "p": true
+    },
+    {
+      "en": "Smith uses it to describe a merchant who prefers to invest his money in his own country for his own security, and who is led, as if by an invisible hand, to promote the interest of society, which was no part of his intention.",
+      "it": "Smith la usa per descrivere un mercante che preferisce investire il denaro nel proprio paese per la propria sicurezza, e che è guidato, come da una mano invisibile, a promuovere l'interesse della società, cosa che non faceva parte delle sue intenzioni."
+    },
+    {
+      "en": "The idea is that individual actions can produce good results that nobody planned.",
+      "it": "L'idea è che le azioni individuali possono produrre buoni risultati che nessuno ha progettato."
+    },
+    {
+      "en": "It is important to note, however, that Smith never said that selfishness is a virtue, or that markets always work perfectly on their own.",
+      "it": "È importante notare, però, che Smith non disse mai che l'egoismo è una virtù, né che i mercati funzionano sempre perfettamente da soli."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "invisible hand",
+      "it": "mano invisibile"
+    },
+    {
+      "en": "exchange goods",
+      "it": "si scambiano dei beni"
+    },
+    {
+      "en": "at all",
+      "it": "(rafforza la domanda)"
+    },
+    {
+      "en": "human beings",
+      "it": "esseri umani"
+    },
+    {
+      "en": "natural tendency",
+      "it": "naturale tendenza"
+    },
+    {
+      "en": "to truck, barter, and exchange",
+      "it": "commerciare, barattare e scambiare"
+    },
+    {
+      "en": "no other animal",
+      "it": "nessun altro animale"
+    },
+    {
+      "en": "a fair exchange",
+      "it": "uno scambio equo"
+    },
+    {
+      "en": "one bone for another",
+      "it": "un osso con un altro"
+    },
+    {
+      "en": "with another dog",
+      "it": "con un altro cane"
+    },
+    {
+      "en": "thousands of strangers",
+      "it": "migliaia di sconosciuti"
+    },
+    {
+      "en": "out of kindness",
+      "it": "per gentilezza"
+    },
+    {
+      "en": "the most quoted passage",
+      "it": "il passo più citato"
+    },
+    {
+      "en": "it is not from the kindness of",
+      "it": "non è dalla gentilezza di"
+    },
+    {
+      "en": "the butcher, the brewer, or the baker",
+      "it": "il macellaio, il birraio o il fornaio"
+    },
+    {
+      "en": "we expect our dinner",
+      "it": "ci aspettiamo la nostra cena"
+    },
+    {
+      "en": "their attention to their own interest",
+      "it": "l'attenzione che hanno per il proprio interesse"
+    },
+    {
+      "en": "appeal to their generosity",
+      "it": "facciamo appello alla loro generosità"
+    },
+    {
+      "en": "in return",
+      "it": "in cambio"
+    },
+    {
+      "en": "improve his own situation",
+      "it": "migliorare la propria situazione"
+    },
+    {
+      "en": "in order to succeed",
+      "it": "per riuscirci"
+    },
+    {
+      "en": "are willing to buy",
+      "it": "siano disposti a comprare"
+    },
+    {
+      "en": "how prices work",
+      "it": "come funzionano i prezzi"
+    },
+    {
+      "en": "is scarce",
+      "it": "scarseggia"
+    },
+    {
+      "en": "rises above its natural level",
+      "it": "sale sopra il livello naturale"
+    },
+    {
+      "en": "new producers",
+      "it": "nuovi produttori"
+    },
+    {
+      "en": "too much of it",
+      "it": "troppo"
+    },
+    {
+      "en": "the price falls",
+      "it": "il prezzo scende"
+    },
+    {
+      "en": "move to other activities",
+      "it": "passano ad altre attività"
+    },
+    {
+      "en": "through competition",
+      "it": "attraverso la concorrenza"
+    },
+    {
+      "en": "what people actually need",
+      "it": "ciò di cui la gente ha davvero bisogno"
+    },
+    {
+      "en": "without any central plan",
+      "it": "senza alcun piano centrale"
+    },
+    {
+      "en": "the famous phrase",
+      "it": "la famosa espressione"
+    },
+    {
+      "en": "appears only once",
+      "it": "compare una sola volta"
+    },
+    {
+      "en": "in the whole book",
+      "it": "in tutto il libro"
+    },
+    {
+      "en": "invest his money",
+      "it": "investire il denaro"
+    },
+    {
+      "en": "in his own country",
+      "it": "nel proprio paese"
+    },
+    {
+      "en": "for his own security",
+      "it": "per la propria sicurezza"
+    },
+    {
+      "en": "is led",
+      "it": "è guidato"
+    },
+    {
+      "en": "as if by an invisible hand",
+      "it": "come da una mano invisibile"
+    },
+    {
+      "en": "promote the interest of society",
+      "it": "promuovere l'interesse della società"
+    },
+    {
+      "en": "which was no part of his intention",
+      "it": "cosa che non faceva parte delle sue intenzioni"
+    },
+    {
+      "en": "individual actions",
+      "it": "azioni individuali"
+    },
+    {
+      "en": "good results",
+      "it": "buoni risultati"
+    },
+    {
+      "en": "nobody planned",
+      "it": "nessuno ha progettato"
+    },
+    {
+      "en": "it is important to note",
+      "it": "è importante notare"
+    },
+    {
+      "en": "on their own",
+      "it": "da soli"
+    },
+    {
+      "en": "Smith",
+      "it": "Smith (cognome)"
+    },
+    {
+      "en": "animal",
+      "it": "animale"
+    },
+    {
+      "en": "believed",
+      "it": "credeva"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "describe",
+      "it": "descrivere"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "falls",
+      "it": "cade (falls in love: si innamora)"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "kindness",
+      "it": "gentilezza"
+    },
+    {
+      "en": "leads",
+      "it": "porta"
+    },
+    {
+      "en": "produce",
+      "it": "produrre"
+    },
+    {
+      "en": "shows",
+      "it": "mostra"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "actions",
+      "it": "azioni"
+    },
+    {
+      "en": "activities",
+      "it": "attività"
+    },
+    {
+      "en": "adjusts",
+      "it": "adatta"
+    },
+    {
+      "en": "appeal",
+      "it": "appello, fare appello"
+    },
+    {
+      "en": "appears",
+      "it": "compare"
+    },
+    {
+      "en": "attention",
+      "it": "attenzione"
+    },
+    {
+      "en": "attracts",
+      "it": "attira"
+    },
+    {
+      "en": "baker",
+      "it": "fornaio"
+    },
+    {
+      "en": "barter",
+      "it": "barattare"
+    },
+    {
+      "en": "beings",
+      "it": "esseri"
+    },
+    {
+      "en": "bone",
+      "it": "osso"
+    },
+    {
+      "en": "brewer",
+      "it": "birraio"
+    },
+    {
+      "en": "butcher",
+      "it": "macellaio"
+    },
+    {
+      "en": "central",
+      "it": "centrale"
+    },
+    {
+      "en": "competition",
+      "it": "concorrenza"
+    },
+    {
+      "en": "dinner",
+      "it": "cena"
+    },
+    {
+      "en": "dog",
+      "it": "cane"
+    },
+    {
+      "en": "exchange",
+      "it": "scambio, scambiare"
+    },
+    {
+      "en": "expect",
+      "it": "aspettarsi"
+    },
+    {
+      "en": "fair",
+      "it": "giusto, equo"
+    },
+    {
+      "en": "generosity",
+      "it": "generosità"
+    },
+    {
+      "en": "goods",
+      "it": "beni, merci"
+    },
+    {
+      "en": "hand",
+      "it": "mano"
+    },
+    {
+      "en": "improve",
+      "it": "migliorare"
+    },
+    {
+      "en": "individual",
+      "it": "individuale"
+    },
+    {
+      "en": "intention",
+      "it": "intenzione"
+    },
+    {
+      "en": "interest",
+      "it": "interesse"
+    },
+    {
+      "en": "invest",
+      "it": "investire"
+    },
+    {
+      "en": "invisible",
+      "it": "invisibile"
+    },
+    {
+      "en": "led",
+      "it": "guidato"
+    },
+    {
+      "en": "level",
+      "it": "livello"
+    },
+    {
+      "en": "market",
+      "it": "mercato"
+    },
+    {
+      "en": "markets",
+      "it": "mercati"
+    },
+    {
+      "en": "merchant",
+      "it": "mercante"
+    },
+    {
+      "en": "natural",
+      "it": "naturale"
+    },
+    {
+      "en": "note",
+      "it": "notare"
+    },
+    {
+      "en": "offer",
+      "it": "offrire"
+    },
+    {
+      "en": "order",
+      "it": "ordine (in order to: per)"
+    },
+    {
+      "en": "passage",
+      "it": "passo, brano"
+    },
+    {
+      "en": "perfectly",
+      "it": "perfettamente"
+    },
+    {
+      "en": "phrase",
+      "it": "espressione"
+    },
+    {
+      "en": "plan",
+      "it": "piano"
+    },
+    {
+      "en": "planned",
+      "it": "progettato"
+    },
+    {
+      "en": "prefers",
+      "it": "preferisce"
+    },
+    {
+      "en": "price",
+      "it": "prezzo"
+    },
+    {
+      "en": "prices",
+      "it": "prezzi"
+    },
+    {
+      "en": "produced",
+      "it": "prodotto"
+    },
+    {
+      "en": "producers",
+      "it": "produttori"
+    },
+    {
+      "en": "product",
+      "it": "prodotto"
+    },
+    {
+      "en": "promote",
+      "it": "promuovere"
+    },
+    {
+      "en": "quoted",
+      "it": "citato"
+    },
+    {
+      "en": "results",
+      "it": "risultati"
+    },
+    {
+      "en": "return",
+      "it": "cambio, ritorno"
+    },
+    {
+      "en": "rises",
+      "it": "sale"
+    },
+    {
+      "en": "scarce",
+      "it": "scarso"
+    },
+    {
+      "en": "security",
+      "it": "sicurezza"
+    },
+    {
+      "en": "selfishness",
+      "it": "egoismo"
+    },
+    {
+      "en": "situation",
+      "it": "situazione"
+    },
+    {
+      "en": "strangers",
+      "it": "sconosciuti"
+    },
+    {
+      "en": "succeed",
+      "it": "riuscire"
+    },
+    {
+      "en": "tendency",
+      "it": "tendenza"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "truck",
+      "it": "commerciare (antico)"
+    },
+    {
+      "en": "virtue",
+      "it": "virtù"
+    },
+    {
+      "en": "willing",
+      "it": "disposto"
+    },
+    {
+      "en": "writes",
+      "it": "scrive"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "actually",
+      "it": "in realtà"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "said",
+      "it": "disse, ha detto"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    },
+    {
+      "en": "tries",
+      "it": "prova"
+    },
+    {
+      "en": "uses",
+      "it": "usa"
+    },
+    {
+      "en": "help",
+      "it": "aiutare, aiuto"
+    },
+    {
+      "en": "buy",
+      "it": "comprare"
+    },
+    {
+      "en": "move",
+      "it": "trasferirsi, muovere"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    }
+  ]
+}

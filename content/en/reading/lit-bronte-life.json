@@ -1,0 +1,943 @@
+{
+  "id": "en.reading.lit-bronte-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of Charlotte Brontë",
+  "titleIt": "La vita di Charlotte Brontë",
+  "voice": "en-GB-Wavenet-C",
+  "sentences": [
+    {
+      "en": "Charlotte Brontë was born on April 21, 1816, in Thornton, a village in Yorkshire, in the north of England.",
+      "it": "Charlotte Brontë nacque il 21 aprile 1816 a Thornton, un villaggio dello Yorkshire, nel nord dell'Inghilterra."
+    },
+    {
+      "en": "Her father, Patrick, was a clergyman from a poor family in Ireland, and in 1820 he became the minister of Haworth, a small town on the edge of the wild moors.",
+      "it": "Il padre, Patrick, era un ecclesiastico di famiglia povera irlandese, e nel 1820 diventò pastore di Haworth, una cittadina ai margini delle brughiere selvagge."
+    },
+    {
+      "en": "The next year her mother died of cancer, leaving six young children.",
+      "it": "L'anno seguente la madre morì di cancro, lasciando sei figli piccoli."
+    },
+    {
+      "en": "In 1824 Charlotte and three of her sisters were sent to a cheap boarding school for the daughters of clergymen, where the food was bad and the discipline harsh.",
+      "it": "Nel 1824 Charlotte e tre sorelle furono mandate in un collegio economico per le figlie degli ecclesiastici, dove il cibo era cattivo e la disciplina dura.",
+      "p": true
+    },
+    {
+      "en": "The two oldest girls, Maria and Elizabeth, fell ill with tuberculosis and died the following year, and Charlotte never forgot it.",
+      "it": "Le due più grandi, Maria ed Elizabeth, si ammalarono di tubercolosi e morirono l'anno seguente, e Charlotte non lo dimenticò mai."
+    },
+    {
+      "en": "She later used that school as the model for Lowood, the terrible school in Jane Eyre.",
+      "it": "Più tardi usò quella scuola come modello per Lowood, la terribile scuola di Jane Eyre."
+    },
+    {
+      "en": "As a young woman Charlotte worked as a teacher and as a governess in rich families, jobs she found lonely and humiliating.",
+      "it": "Da giovane Charlotte lavorò come insegnante e come istitutrice in famiglie ricche, lavori che trovava solitari e umilianti.",
+      "p": true
+    },
+    {
+      "en": "In 1842 she went to Brussels with her sister Emily to study French, hoping to open a school of their own.",
+      "it": "Nel 1842 andò a Bruxelles con la sorella Emily per studiare il francese, sperando di aprire una scuola tutta loro."
+    },
+    {
+      "en": "There she fell deeply in love with her teacher, Constantin Héger, a married man, and the painful experience later inspired two of her novels.",
+      "it": "Lì si innamorò profondamente del suo insegnante, Constantin Héger, un uomo sposato, e quella dolorosa esperienza ispirò più tardi due dei suoi romanzi."
+    },
+    {
+      "en": "In 1847 Jane Eyre was published under the male name Currer Bell and became an immediate success.",
+      "it": "Nel 1847 Jane Eyre fu pubblicato con il nome maschile di Currer Bell ed ebbe un successo immediato.",
+      "p": true
+    },
+    {
+      "en": "But her happiness did not last: within nine months, between 1848 and 1849, her brother Branwell and her sisters Emily and Anne all died.",
+      "it": "Ma la sua felicità non durò: in nove mesi, tra il 1848 e il 1849, morirono il fratello Branwell e le sorelle Emily e Anne."
+    },
+    {
+      "en": "Charlotte was left alone with her old father, and she continued to write, publishing Shirley in 1849 and Villette in 1853.",
+      "it": "Charlotte rimase sola con il vecchio padre, e continuò a scrivere, pubblicando Shirley nel 1849 e Villette nel 1853."
+    },
+    {
+      "en": "She became famous in London literary circles and a friend of the novelist Elizabeth Gaskell, who later wrote her biography.",
+      "it": "Diventò famosa negli ambienti letterari di Londra e amica della romanziera Elizabeth Gaskell, che più tardi scrisse la sua biografia."
+    },
+    {
+      "en": "In 1854 she married her father's assistant, Arthur Bell Nicholls, but she fell ill during her pregnancy and died on March 31, 1855, at the age of thirty-eight.",
+      "it": "Nel 1854 sposò l'assistente del padre, Arthur Bell Nicholls, ma si ammalò durante la gravidanza e morì il 31 marzo 1855, a trentotto anni."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "on April 21, 1816",
+      "it": "il 21 aprile 1816"
+    },
+    {
+      "en": "a village in Yorkshire",
+      "it": "un villaggio dello Yorkshire"
+    },
+    {
+      "en": "in the north of England",
+      "it": "nel nord dell'Inghilterra"
+    },
+    {
+      "en": "a clergyman from a poor family",
+      "it": "un ecclesiastico di famiglia povera"
+    },
+    {
+      "en": "became the minister",
+      "it": "diventò pastore"
+    },
+    {
+      "en": "on the edge of the wild moors",
+      "it": "ai margini delle brughiere selvagge"
+    },
+    {
+      "en": "the next year",
+      "it": "l'anno seguente"
+    },
+    {
+      "en": "died of cancer",
+      "it": "morì di cancro"
+    },
+    {
+      "en": "six young children",
+      "it": "sei figli piccoli"
+    },
+    {
+      "en": "three of her sisters",
+      "it": "tre sorelle"
+    },
+    {
+      "en": "a cheap boarding school",
+      "it": "un collegio economico"
+    },
+    {
+      "en": "the daughters of clergymen",
+      "it": "le figlie degli ecclesiastici"
+    },
+    {
+      "en": "the discipline harsh",
+      "it": "la disciplina dura"
+    },
+    {
+      "en": "the two oldest girls",
+      "it": "le due più grandi"
+    },
+    {
+      "en": "fell ill with tuberculosis",
+      "it": "si ammalarono di tubercolosi"
+    },
+    {
+      "en": "the following year",
+      "it": "l'anno seguente"
+    },
+    {
+      "en": "never forgot it",
+      "it": "non lo dimenticò mai"
+    },
+    {
+      "en": "as the model for",
+      "it": "come modello per"
+    },
+    {
+      "en": "Jane Eyre",
+      "it": "Jane Eyre (romanzo, 1847)"
+    },
+    {
+      "en": "as a young woman",
+      "it": "da giovane"
+    },
+    {
+      "en": "as a governess",
+      "it": "come istitutrice"
+    },
+    {
+      "en": "lonely and humiliating",
+      "it": "solitari e umilianti"
+    },
+    {
+      "en": "her sister Emily",
+      "it": "la sorella Emily"
+    },
+    {
+      "en": "to study French",
+      "it": "per studiare il francese"
+    },
+    {
+      "en": "a school of their own",
+      "it": "una scuola tutta loro"
+    },
+    {
+      "en": "fell deeply in love with",
+      "it": "si innamorò profondamente di"
+    },
+    {
+      "en": "Constantin Héger",
+      "it": "Constantin Héger (insegnante belga)"
+    },
+    {
+      "en": "a married man",
+      "it": "un uomo sposato"
+    },
+    {
+      "en": "the painful experience",
+      "it": "quella dolorosa esperienza"
+    },
+    {
+      "en": "under the male name Currer Bell",
+      "it": "con il nome maschile di Currer Bell"
+    },
+    {
+      "en": "an immediate success",
+      "it": "un successo immediato"
+    },
+    {
+      "en": "did not last",
+      "it": "non durò"
+    },
+    {
+      "en": "within nine months",
+      "it": "in nove mesi"
+    },
+    {
+      "en": "her brother Branwell",
+      "it": "il fratello Branwell"
+    },
+    {
+      "en": "was left alone",
+      "it": "rimase sola"
+    },
+    {
+      "en": "her old father",
+      "it": "il vecchio padre"
+    },
+    {
+      "en": "London literary circles",
+      "it": "gli ambienti letterari di Londra"
+    },
+    {
+      "en": "the novelist Elizabeth Gaskell",
+      "it": "la romanziera Elizabeth Gaskell"
+    },
+    {
+      "en": "her biography",
+      "it": "la sua biografia"
+    },
+    {
+      "en": "her father's assistant",
+      "it": "l'assistente del padre"
+    },
+    {
+      "en": "Arthur Bell Nicholls",
+      "it": "Arthur Bell Nicholls (marito di Charlotte)"
+    },
+    {
+      "en": "during her pregnancy",
+      "it": "durante la gravidanza"
+    },
+    {
+      "en": "on March 31, 1855",
+      "it": "il 31 marzo 1855"
+    },
+    {
+      "en": "at the age of thirty-eight",
+      "it": "a trentotto anni"
+    },
+    {
+      "en": "Charlotte",
+      "it": "Charlotte (nome)"
+    },
+    {
+      "en": "Brontë",
+      "it": "Brontë (cognome)"
+    },
+    {
+      "en": "Anne",
+      "it": "Anne (nome)"
+    },
+    {
+      "en": "Arthur",
+      "it": "Arthur (nome)"
+    },
+    {
+      "en": "Bell",
+      "it": "Bell (cognome, pseudonimo)"
+    },
+    {
+      "en": "Branwell",
+      "it": "Branwell (nome)"
+    },
+    {
+      "en": "Brussels",
+      "it": "Bruxelles"
+    },
+    {
+      "en": "Constantin",
+      "it": "Constantin (nome)"
+    },
+    {
+      "en": "Currer",
+      "it": "Currer (pseudonimo di Charlotte)"
+    },
+    {
+      "en": "Elizabeth",
+      "it": "Elizabeth (nome)"
+    },
+    {
+      "en": "Emily",
+      "it": "Emily (nome)"
+    },
+    {
+      "en": "Eyre",
+      "it": "Eyre (cognome)"
+    },
+    {
+      "en": "Gaskell",
+      "it": "Gaskell (cognome)"
+    },
+    {
+      "en": "Haworth",
+      "it": "Haworth (paese dello Yorkshire)"
+    },
+    {
+      "en": "Héger",
+      "it": "Héger (cognome)"
+    },
+    {
+      "en": "Ireland",
+      "it": "Irlanda"
+    },
+    {
+      "en": "Jane",
+      "it": "Jane (nome)"
+    },
+    {
+      "en": "Lowood",
+      "it": "Lowood (la scuola del romanzo)"
+    },
+    {
+      "en": "Maria",
+      "it": "Maria (nome)"
+    },
+    {
+      "en": "Nicholls",
+      "it": "Nicholls (cognome)"
+    },
+    {
+      "en": "Patrick",
+      "it": "Patrick (nome)"
+    },
+    {
+      "en": "Shirley",
+      "it": "Shirley (romanzo, 1849)"
+    },
+    {
+      "en": "thirty-eight",
+      "it": "trentotto"
+    },
+    {
+      "en": "Thornton",
+      "it": "Thornton (villaggio dello Yorkshire)"
+    },
+    {
+      "en": "Villette",
+      "it": "Villette (cittadina immaginaria)"
+    },
+    {
+      "en": "Yorkshire",
+      "it": "Yorkshire (contea inglese)"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "cheap",
+      "it": "economico"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "ill",
+      "it": "malato"
+    },
+    {
+      "en": "immediate",
+      "it": "immediato"
+    },
+    {
+      "en": "leaving",
+      "it": "lasciando"
+    },
+    {
+      "en": "literary",
+      "it": "letterario"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "married",
+      "it": "sposò, sposato"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "north",
+      "it": "nord"
+    },
+    {
+      "en": "novels",
+      "it": "romanzi"
+    },
+    {
+      "en": "poor",
+      "it": "povero, poveri"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "rich",
+      "it": "ricco, ricchi"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "sent",
+      "it": "mandato"
+    },
+    {
+      "en": "success",
+      "it": "successo"
+    },
+    {
+      "en": "tuberculosis",
+      "it": "tubercolosi"
+    },
+    {
+      "en": "continued",
+      "it": "continuò"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "happiness",
+      "it": "felicità"
+    },
+    {
+      "en": "March",
+      "it": "marzo"
+    },
+    {
+      "en": "minister",
+      "it": "ministro"
+    },
+    {
+      "en": "village",
+      "it": "villaggio"
+    },
+    {
+      "en": "April",
+      "it": "aprile"
+    },
+    {
+      "en": "discipline",
+      "it": "disciplina"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "painful",
+      "it": "doloroso"
+    },
+    {
+      "en": "teacher",
+      "it": "insegnante"
+    },
+    {
+      "en": "terrible",
+      "it": "terribile"
+    },
+    {
+      "en": "town",
+      "it": "città, cittadina"
+    },
+    {
+      "en": "edge",
+      "it": "confine, bordo"
+    },
+    {
+      "en": "hoping",
+      "it": "sperando"
+    },
+    {
+      "en": "inspired",
+      "it": "ispirò"
+    },
+    {
+      "en": "model",
+      "it": "modello"
+    },
+    {
+      "en": "wild",
+      "it": "selvaggio"
+    },
+    {
+      "en": "clergyman",
+      "it": "ecclesiastico"
+    },
+    {
+      "en": "fell",
+      "it": "cadde (fell in love: si innamorò)"
+    },
+    {
+      "en": "father's",
+      "it": "del padre"
+    },
+    {
+      "en": "following",
+      "it": "seguendo"
+    },
+    {
+      "en": "jobs",
+      "it": "lavori, mestieri"
+    },
+    {
+      "en": "oldest",
+      "it": "il più grande (di età)"
+    },
+    {
+      "en": "assistant",
+      "it": "assistente"
+    },
+    {
+      "en": "biography",
+      "it": "biografia"
+    },
+    {
+      "en": "boarding",
+      "it": "collegio (boarding school)"
+    },
+    {
+      "en": "cancer",
+      "it": "cancro"
+    },
+    {
+      "en": "circles",
+      "it": "ambienti, cerchie"
+    },
+    {
+      "en": "clergymen",
+      "it": "ecclesiastici"
+    },
+    {
+      "en": "daughters",
+      "it": "figlie"
+    },
+    {
+      "en": "girls",
+      "it": "ragazze"
+    },
+    {
+      "en": "governess",
+      "it": "istitutrice"
+    },
+    {
+      "en": "harsh",
+      "it": "duro"
+    },
+    {
+      "en": "humiliating",
+      "it": "umiliante"
+    },
+    {
+      "en": "lonely",
+      "it": "solitario"
+    },
+    {
+      "en": "male",
+      "it": "maschile"
+    },
+    {
+      "en": "moors",
+      "it": "brughiere"
+    },
+    {
+      "en": "novelist",
+      "it": "romanziere, romanziera"
+    },
+    {
+      "en": "pregnancy",
+      "it": "gravidanza"
+    },
+    {
+      "en": "publishing",
+      "it": "pubblicare"
+    },
+    {
+      "en": "sisters",
+      "it": "sorelle"
+    },
+    {
+      "en": "21",
+      "it": "21"
+    },
+    {
+      "en": "1816",
+      "it": "1816"
+    },
+    {
+      "en": "1820",
+      "it": "1820"
+    },
+    {
+      "en": "1824",
+      "it": "1824"
+    },
+    {
+      "en": "1842",
+      "it": "1842"
+    },
+    {
+      "en": "1847",
+      "it": "1847"
+    },
+    {
+      "en": "1848",
+      "it": "1848"
+    },
+    {
+      "en": "1849",
+      "it": "1849"
+    },
+    {
+      "en": "1853",
+      "it": "1853"
+    },
+    {
+      "en": "1854",
+      "it": "1854"
+    },
+    {
+      "en": "31",
+      "it": "31"
+    },
+    {
+      "en": "1855",
+      "it": "1855"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "within",
+      "it": "entro, nel giro di"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "bad",
+      "it": "cattivo, brutto"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "nine",
+      "it": "nove"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "friend",
+      "it": "amico, amica"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "children",
+      "it": "bambini, figli"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "went",
+      "it": "andò, sono andato"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "found",
+      "it": "trovò, trovato"
+    },
+    {
+      "en": "used",
+      "it": "usato (used to: abitudine passata)"
+    },
+    {
+      "en": "left",
+      "it": "lasciò, partì, sinistra"
+    },
+    {
+      "en": "worked",
+      "it": "lavorò"
+    },
+    {
+      "en": "open",
+      "it": "aprire, aperto"
+    },
+    {
+      "en": "write",
+      "it": "scrivere"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "study",
+      "it": "studiare"
+    },
+    {
+      "en": "forgot",
+      "it": "dimenticò"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

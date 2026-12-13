@@ -1,0 +1,819 @@
+{
+  "id": "en.reading.phil-hobbes-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "A World of Bodies in Motion",
+  "titleIt": "Un mondo di corpi in movimento",
+  "voice": "en-GB-Wavenet-O",
+  "sentences": [
+    {
+      "en": "Hobbes wanted to build a philosophy as certain as geometry.",
+      "it": "Hobbes voleva costruire una filosofia certa come la geometria."
+    },
+    {
+      "en": "He believed that everything that exists is a body, and that every event, from the fall of a stone to a human thought, is a form of motion.",
+      "it": "Pensava che tutto ciò che esiste sia un corpo, e che ogni evento, dalla caduta di un sasso a un pensiero umano, sia una forma di movimento."
+    },
+    {
+      "en": "This view is called materialism, and in the seventeenth century it was extremely bold, because it seemed to leave no room for the soul.",
+      "it": "Questa visione si chiama materialismo, e nel Seicento era estremamente audace, perché sembrava non lasciare spazio all'anima."
+    },
+    {
+      "en": "He applied the same approach to human beings.",
+      "it": "Applicò lo stesso approccio agli esseri umani.",
+      "p": true
+    },
+    {
+      "en": "Our senses, he explained, are movements caused by external objects pressing on our organs, and our thoughts are the traces of those movements.",
+      "it": "I nostri sensi, spiegava, sono movimenti causati da oggetti esterni che premono sui nostri organi, e i nostri pensieri sono le tracce di quei movimenti."
+    },
+    {
+      "en": "What we call desire is a motion toward something, and what we call aversion is a motion away from it.",
+      "it": "Quello che chiamiamo desiderio è un movimento verso qualcosa, e quello che chiamiamo avversione è un movimento che se ne allontana."
+    },
+    {
+      "en": "We call good whatever we desire, and evil whatever we hate, so for Hobbes there is no good or evil in nature itself, independently of human wishes.",
+      "it": "Chiamiamo bene ciò che desideriamo e male ciò che odiamo, quindi per Hobbes non esistono il bene e il male nella natura in sé, indipendentemente dai desideri umani."
+    },
+    {
+      "en": "From this picture he drew a pessimistic view of human nature.",
+      "it": "Da questo quadro ricavò una visione pessimistica della natura umana.",
+      "p": true
+    },
+    {
+      "en": "Since our desires never end, all people have a restless desire of power after power, which stops only in death.",
+      "it": "Poiché i nostri desideri non finiscono mai, tutti hanno un desiderio inquieto di potere dopo potere, che si ferma solo con la morte."
+    },
+    {
+      "en": "This is not because we are all evil, but because we can never be sure of keeping what we have without getting more.",
+      "it": "Non perché siamo tutti malvagi, ma perché non possiamo mai essere sicuri di conservare ciò che abbiamo senza ottenere di più."
+    },
+    {
+      "en": "Above all, we fear violent death, and Hobbes thought that this fear, more than any noble feeling, is what makes peace possible.",
+      "it": "Soprattutto temiamo la morte violenta, e Hobbes pensava che sia questa paura, più di qualsiasi sentimento nobile, a rendere possibile la pace."
+    },
+    {
+      "en": "He also believed that political science could be as exact as geometry, if we started from clear definitions and reasoned carefully.",
+      "it": "Credeva anche che la scienza politica potesse essere esatta come la geometria, se si partiva da definizioni chiare e si ragionava con attenzione.",
+      "p": true
+    },
+    {
+      "en": "For him, many wars had been caused by confused words and by the authority of old books, and the cure was precise language and logical argument.",
+      "it": "Per lui molte guerre erano state causate da parole confuse e dall'autorità di libri antichi, e la cura era un linguaggio preciso e un ragionamento logico."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "as certain as geometry",
+      "it": "certa come la geometria"
+    },
+    {
+      "en": "everything that exists",
+      "it": "tutto ciò che esiste"
+    },
+    {
+      "en": "every event",
+      "it": "ogni evento"
+    },
+    {
+      "en": "the fall of a stone",
+      "it": "la caduta di un sasso"
+    },
+    {
+      "en": "a human thought",
+      "it": "un pensiero umano"
+    },
+    {
+      "en": "a form of motion",
+      "it": "una forma di movimento"
+    },
+    {
+      "en": "this view",
+      "it": "questa visione"
+    },
+    {
+      "en": "in the seventeenth century",
+      "it": "nel Seicento"
+    },
+    {
+      "en": "extremely bold",
+      "it": "estremamente audace"
+    },
+    {
+      "en": "leave no room for the soul",
+      "it": "non lasciare spazio all'anima"
+    },
+    {
+      "en": "applied the same approach",
+      "it": "applicò lo stesso approccio"
+    },
+    {
+      "en": "human beings",
+      "it": "esseri umani"
+    },
+    {
+      "en": "external objects",
+      "it": "oggetti esterni"
+    },
+    {
+      "en": "pressing on our organs",
+      "it": "che premono sui nostri organi"
+    },
+    {
+      "en": "the traces of those movements",
+      "it": "le tracce di quei movimenti"
+    },
+    {
+      "en": "a motion toward something",
+      "it": "un movimento verso qualcosa"
+    },
+    {
+      "en": "a motion away from it",
+      "it": "un movimento che se ne allontana"
+    },
+    {
+      "en": "good or evil",
+      "it": "il bene e il male"
+    },
+    {
+      "en": "in nature itself",
+      "it": "nella natura in sé"
+    },
+    {
+      "en": "human wishes",
+      "it": "desideri umani"
+    },
+    {
+      "en": "from this picture",
+      "it": "da questo quadro"
+    },
+    {
+      "en": "drew a pessimistic view",
+      "it": "ricavò una visione pessimistica"
+    },
+    {
+      "en": "human nature",
+      "it": "natura umana"
+    },
+    {
+      "en": "never end",
+      "it": "non finiscono mai"
+    },
+    {
+      "en": "a restless desire of power after power",
+      "it": "un desiderio inquieto di potere dopo potere"
+    },
+    {
+      "en": "stops only in death",
+      "it": "si ferma solo con la morte"
+    },
+    {
+      "en": "we are all evil",
+      "it": "siamo tutti malvagi"
+    },
+    {
+      "en": "can never be sure",
+      "it": "non possiamo mai essere sicuri"
+    },
+    {
+      "en": "keeping what we have",
+      "it": "conservare ciò che abbiamo"
+    },
+    {
+      "en": "without getting more",
+      "it": "senza ottenere di più"
+    },
+    {
+      "en": "above all",
+      "it": "soprattutto"
+    },
+    {
+      "en": "violent death",
+      "it": "morte violenta"
+    },
+    {
+      "en": "noble feeling",
+      "it": "sentimento nobile"
+    },
+    {
+      "en": "makes peace possible",
+      "it": "rende possibile la pace"
+    },
+    {
+      "en": "political science",
+      "it": "scienza politica"
+    },
+    {
+      "en": "as exact as geometry",
+      "it": "esatta come la geometria"
+    },
+    {
+      "en": "clear definitions",
+      "it": "definizioni chiare"
+    },
+    {
+      "en": "reasoned carefully",
+      "it": "si ragionava con attenzione"
+    },
+    {
+      "en": "confused words",
+      "it": "parole confuse"
+    },
+    {
+      "en": "the authority of old books",
+      "it": "l'autorità di libri antichi"
+    },
+    {
+      "en": "the cure",
+      "it": "la cura"
+    },
+    {
+      "en": "logical argument",
+      "it": "ragionamento logico"
+    },
+    {
+      "en": "Hobbes",
+      "it": "Hobbes (cognome)"
+    },
+    {
+      "en": "believed",
+      "it": "credeva"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro"
+    },
+    {
+      "en": "explained",
+      "it": "spiegò"
+    },
+    {
+      "en": "fear",
+      "it": "paura"
+    },
+    {
+      "en": "form",
+      "it": "forma"
+    },
+    {
+      "en": "hate",
+      "it": "odiare"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "independently",
+      "it": "indipendentemente"
+    },
+    {
+      "en": "language",
+      "it": "linguaggio, lingua"
+    },
+    {
+      "en": "peace",
+      "it": "pace"
+    },
+    {
+      "en": "political",
+      "it": "politico"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "precise",
+      "it": "preciso"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "seemed",
+      "it": "sembrava"
+    },
+    {
+      "en": "stops",
+      "it": "ferma"
+    },
+    {
+      "en": "thoughts",
+      "it": "pensieri"
+    },
+    {
+      "en": "whatever",
+      "it": "qualunque cosa"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "beings",
+      "it": "esseri"
+    },
+    {
+      "en": "build",
+      "it": "costruire"
+    },
+    {
+      "en": "carefully",
+      "it": "con attenzione"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "desire",
+      "it": "desiderio"
+    },
+    {
+      "en": "drew",
+      "it": "tirava, disegnò"
+    },
+    {
+      "en": "extremely",
+      "it": "estremamente"
+    },
+    {
+      "en": "feeling",
+      "it": "sentimento"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "wars",
+      "it": "guerre"
+    },
+    {
+      "en": "caused",
+      "it": "provocò, causato"
+    },
+    {
+      "en": "exists",
+      "it": "esiste"
+    },
+    {
+      "en": "senses",
+      "it": "sensi"
+    },
+    {
+      "en": "soul",
+      "it": "anima"
+    },
+    {
+      "en": "view",
+      "it": "opinione (in his view: secondo lui)"
+    },
+    {
+      "en": "body",
+      "it": "corpo"
+    },
+    {
+      "en": "exact",
+      "it": "preciso"
+    },
+    {
+      "en": "motion",
+      "it": "movimento, moto"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "wishes",
+      "it": "desideri"
+    },
+    {
+      "en": "applied",
+      "it": "applicò"
+    },
+    {
+      "en": "approach",
+      "it": "approccio"
+    },
+    {
+      "en": "argument",
+      "it": "ragionamento, argomento"
+    },
+    {
+      "en": "authority",
+      "it": "autorità"
+    },
+    {
+      "en": "aversion",
+      "it": "avversione"
+    },
+    {
+      "en": "bold",
+      "it": "audace"
+    },
+    {
+      "en": "certain",
+      "it": "certo"
+    },
+    {
+      "en": "confused",
+      "it": "confuso"
+    },
+    {
+      "en": "cure",
+      "it": "cura"
+    },
+    {
+      "en": "definitions",
+      "it": "definizioni"
+    },
+    {
+      "en": "desires",
+      "it": "desideri"
+    },
+    {
+      "en": "event",
+      "it": "evento"
+    },
+    {
+      "en": "evil",
+      "it": "male, malvagio"
+    },
+    {
+      "en": "external",
+      "it": "esterno"
+    },
+    {
+      "en": "fall",
+      "it": "caduta, cadere"
+    },
+    {
+      "en": "geometry",
+      "it": "geometria"
+    },
+    {
+      "en": "keeping",
+      "it": "conservare"
+    },
+    {
+      "en": "logical",
+      "it": "logico"
+    },
+    {
+      "en": "materialism",
+      "it": "materialismo"
+    },
+    {
+      "en": "movements",
+      "it": "movimenti"
+    },
+    {
+      "en": "noble",
+      "it": "nobile"
+    },
+    {
+      "en": "objects",
+      "it": "oggetti"
+    },
+    {
+      "en": "organs",
+      "it": "organi"
+    },
+    {
+      "en": "pessimistic",
+      "it": "pessimistico"
+    },
+    {
+      "en": "pressing",
+      "it": "premere"
+    },
+    {
+      "en": "reasoned",
+      "it": "ragionava"
+    },
+    {
+      "en": "restless",
+      "it": "inquieto"
+    },
+    {
+      "en": "seventeenth",
+      "it": "diciassettesimo"
+    },
+    {
+      "en": "stone",
+      "it": "sasso, pietra"
+    },
+    {
+      "en": "toward",
+      "it": "verso"
+    },
+    {
+      "en": "traces",
+      "it": "tracce"
+    },
+    {
+      "en": "violent",
+      "it": "violento"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "sure",
+      "it": "certo"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "getting",
+      "it": "prendendo, diventando"
+    },
+    {
+      "en": "makes",
+      "it": "fa, prepara"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva, volle"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare, partire"
+    },
+    {
+      "en": "started",
+      "it": "cominciò"
+    },
+    {
+      "en": "picture",
+      "it": "foto, immagine"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    }
+  ]
+}

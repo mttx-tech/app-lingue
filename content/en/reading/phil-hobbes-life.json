@@ -1,0 +1,951 @@
+{
+  "id": "en.reading.phil-hobbes-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of Thomas Hobbes",
+  "titleIt": "La vita di Thomas Hobbes",
+  "voice": "en-GB-Wavenet-O",
+  "sentences": [
+    {
+      "en": "Thomas Hobbes was born on April 5, 1588, in Westport, near Malmesbury, in the south of England.",
+      "it": "Thomas Hobbes nacque il 5 aprile 1588 a Westport, vicino a Malmesbury, nel sud dell'Inghilterra."
+    },
+    {
+      "en": "According to his own account, his mother gave birth early because she was terrified by the news that the Spanish Armada was coming to invade England.",
+      "it": "Secondo il suo stesso racconto, la madre partorì in anticipo perché era terrorizzata dalla notizia che l'Invincibile Armata spagnola stava arrivando a invadere l'Inghilterra."
+    },
+    {
+      "en": "Later he joked that she had given birth to twins: himself and fear.",
+      "it": "Più tardi scherzò dicendo che aveva partorito due gemelli: lui e la paura."
+    },
+    {
+      "en": "His father, a poor clergyman, ran away after a fight, and Thomas was educated with the help of a rich uncle.",
+      "it": "Il padre, un povero ecclesiastico, fuggì dopo una rissa, e Thomas fu fatto studiare con l'aiuto di uno zio ricco."
+    },
+    {
+      "en": "After studying at Oxford, he became the tutor of the son of the Cavendish family, one of the most powerful noble families in England, and he worked for them for most of his long life.",
+      "it": "Dopo gli studi a Oxford diventò precettore del figlio della famiglia Cavendish, una delle famiglie nobili più potenti d'Inghilterra, e lavorò per loro per gran parte della sua lunga vita.",
+      "p": true
+    },
+    {
+      "en": "With his pupils he traveled several times across Europe, and in Italy he met Galileo, whose science of motion impressed him deeply.",
+      "it": "Con i suoi allievi viaggiò più volte in Europa, e in Italia conobbe Galileo, la cui scienza del movimento lo colpì profondamente."
+    },
+    {
+      "en": "At about forty he discovered geometry by chance, when he found a copy of Euclid open in a library, and he fell in love with its method of proving each step from the previous one.",
+      "it": "Verso i quarant'anni scoprì per caso la geometria, quando trovò una copia di Euclide aperta in una biblioteca, e si innamorò del suo metodo di dimostrare ogni passaggio partendo dal precedente."
+    },
+    {
+      "en": "In 1640, as the conflict between King Charles I and Parliament grew more dangerous, Hobbes fled to Paris, where he stayed for eleven years.",
+      "it": "Nel 1640, mentre il conflitto tra il re Carlo I e il Parlamento si faceva più pericoloso, Hobbes fuggì a Parigi, dove rimase undici anni.",
+      "p": true
+    },
+    {
+      "en": "There he taught mathematics to the young Prince of Wales, the future Charles II, and wrote his masterpiece, Leviathan, published in London in 1651.",
+      "it": "Lì insegnò matematica al giovane principe di Galles, il futuro Carlo II, e scrisse il suo capolavoro, il Leviatano, pubblicato a Londra nel 1651."
+    },
+    {
+      "en": "The book angered almost everyone: royalists disliked his defense of any government that could keep order, and the Church accused him of atheism.",
+      "it": "Il libro irritò quasi tutti: ai monarchici non piaceva che difendesse qualunque governo capace di mantenere l'ordine, e la Chiesa lo accusò di ateismo."
+    },
+    {
+      "en": "He returned to England, and when Charles II became king in 1660, he gave his old teacher a pension.",
+      "it": "Tornò in Inghilterra, e quando Carlo II diventò re nel 1660 diede una pensione al suo vecchio insegnante.",
+      "p": true
+    },
+    {
+      "en": "Hobbes remained active until the end, and in his late eighties he published a translation of Homer.",
+      "it": "Hobbes restò attivo fino alla fine, e a quasi novant'anni pubblicò una traduzione di Omero."
+    },
+    {
+      "en": "He died on December 4, 1679, at the age of ninety-one, a remarkable age for a man who had lived all his life with fear.",
+      "it": "Morì il 4 dicembre 1679, a novantuno anni, un'età notevole per un uomo che aveva vissuto tutta la vita con la paura."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "on April 5, 1588",
+      "it": "il 5 aprile 1588"
+    },
+    {
+      "en": "in the south of England",
+      "it": "nel sud dell'Inghilterra"
+    },
+    {
+      "en": "according to his own account",
+      "it": "secondo il suo stesso racconto"
+    },
+    {
+      "en": "gave birth early",
+      "it": "partorì in anticipo"
+    },
+    {
+      "en": "the Spanish Armada",
+      "it": "l'Invincibile Armata spagnola"
+    },
+    {
+      "en": "to invade England",
+      "it": "a invadere l'Inghilterra"
+    },
+    {
+      "en": "had given birth to twins",
+      "it": "aveva partorito due gemelli"
+    },
+    {
+      "en": "himself and fear",
+      "it": "lui e la paura"
+    },
+    {
+      "en": "a poor clergyman",
+      "it": "un povero ecclesiastico"
+    },
+    {
+      "en": "ran away after a fight",
+      "it": "fuggì dopo una rissa"
+    },
+    {
+      "en": "was educated",
+      "it": "fu fatto studiare"
+    },
+    {
+      "en": "a rich uncle",
+      "it": "uno zio ricco"
+    },
+    {
+      "en": "the Cavendish family",
+      "it": "la famiglia Cavendish"
+    },
+    {
+      "en": "noble families",
+      "it": "famiglie nobili"
+    },
+    {
+      "en": "for most of his long life",
+      "it": "per gran parte della sua lunga vita"
+    },
+    {
+      "en": "with his pupils",
+      "it": "con i suoi allievi"
+    },
+    {
+      "en": "several times",
+      "it": "più volte"
+    },
+    {
+      "en": "science of motion",
+      "it": "scienza del movimento"
+    },
+    {
+      "en": "impressed him deeply",
+      "it": "lo colpì profondamente"
+    },
+    {
+      "en": "at about forty",
+      "it": "verso i quarant'anni"
+    },
+    {
+      "en": "by chance",
+      "it": "per caso"
+    },
+    {
+      "en": "a copy of Euclid",
+      "it": "una copia di Euclide"
+    },
+    {
+      "en": "fell in love with",
+      "it": "si innamorò di"
+    },
+    {
+      "en": "proving each step",
+      "it": "dimostrare ogni passaggio"
+    },
+    {
+      "en": "from the previous one",
+      "it": "partendo dal precedente"
+    },
+    {
+      "en": "as the conflict",
+      "it": "mentre il conflitto"
+    },
+    {
+      "en": "King Charles I",
+      "it": "il re Carlo I"
+    },
+    {
+      "en": "grew more dangerous",
+      "it": "si faceva più pericoloso"
+    },
+    {
+      "en": "for eleven years",
+      "it": "undici anni"
+    },
+    {
+      "en": "the future Charles II",
+      "it": "il futuro Carlo II"
+    },
+    {
+      "en": "angered almost everyone",
+      "it": "irritò quasi tutti"
+    },
+    {
+      "en": "keep order",
+      "it": "mantenere l'ordine"
+    },
+    {
+      "en": "accused him of atheism",
+      "it": "lo accusò di ateismo"
+    },
+    {
+      "en": "became king",
+      "it": "diventò re"
+    },
+    {
+      "en": "his old teacher",
+      "it": "il suo vecchio insegnante"
+    },
+    {
+      "en": "until the end",
+      "it": "fino alla fine"
+    },
+    {
+      "en": "in his late eighties",
+      "it": "a quasi novant'anni"
+    },
+    {
+      "en": "a translation of Homer",
+      "it": "una traduzione di Omero"
+    },
+    {
+      "en": "on December 4, 1679",
+      "it": "il 4 dicembre 1679"
+    },
+    {
+      "en": "at the age of ninety-one",
+      "it": "a novantuno anni"
+    },
+    {
+      "en": "a remarkable age",
+      "it": "un'età notevole"
+    },
+    {
+      "en": "Thomas",
+      "it": "Thomas (nome)"
+    },
+    {
+      "en": "Hobbes",
+      "it": "Hobbes (cognome)"
+    },
+    {
+      "en": "Armada",
+      "it": "Armata (Invincibile Armata spagnola, 1588)"
+    },
+    {
+      "en": "Cavendish",
+      "it": "Cavendish (famiglia nobile inglese)"
+    },
+    {
+      "en": "Charles",
+      "it": "Carlo"
+    },
+    {
+      "en": "II",
+      "it": "II (secondo)"
+    },
+    {
+      "en": "Euclid",
+      "it": "Euclide"
+    },
+    {
+      "en": "Galileo",
+      "it": "Galileo"
+    },
+    {
+      "en": "Homer",
+      "it": "Omero"
+    },
+    {
+      "en": "Leviathan",
+      "it": "Leviatano"
+    },
+    {
+      "en": "Malmesbury",
+      "it": "Malmesbury (cittadina inglese)"
+    },
+    {
+      "en": "Oxford",
+      "it": "Oxford (università)"
+    },
+    {
+      "en": "Wales",
+      "it": "Galles"
+    },
+    {
+      "en": "Westport",
+      "it": "Westport (villaggio vicino a Malmesbury)"
+    },
+    {
+      "en": "ninety-one",
+      "it": "novantuno"
+    },
+    {
+      "en": "account",
+      "it": "racconto, resoconto"
+    },
+    {
+      "en": "accused",
+      "it": "accusato"
+    },
+    {
+      "en": "active",
+      "it": "attivo (forma attiva)"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "dangerous",
+      "it": "pericoloso"
+    },
+    {
+      "en": "December",
+      "it": "dicembre"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "Europe",
+      "it": "Europa"
+    },
+    {
+      "en": "families",
+      "it": "famiglie"
+    },
+    {
+      "en": "fear",
+      "it": "paura"
+    },
+    {
+      "en": "fight",
+      "it": "combattere"
+    },
+    {
+      "en": "future",
+      "it": "futuro"
+    },
+    {
+      "en": "government",
+      "it": "governo"
+    },
+    {
+      "en": "keep",
+      "it": "tenere, conservare"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "method",
+      "it": "metodo"
+    },
+    {
+      "en": "Paris",
+      "it": "Parigi"
+    },
+    {
+      "en": "poor",
+      "it": "povero, poveri"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "remained",
+      "it": "restò"
+    },
+    {
+      "en": "returned",
+      "it": "tornò"
+    },
+    {
+      "en": "rich",
+      "it": "ricco, ricchi"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "Spanish",
+      "it": "spagnolo"
+    },
+    {
+      "en": "taught",
+      "it": "insegnò"
+    },
+    {
+      "en": "terrified",
+      "it": "terrorizzato"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "masterpiece",
+      "it": "capolavoro"
+    },
+    {
+      "en": "order",
+      "it": "ordine (in order to: per)"
+    },
+    {
+      "en": "powerful",
+      "it": "potente"
+    },
+    {
+      "en": "step",
+      "it": "passaggio, passo"
+    },
+    {
+      "en": "traveled",
+      "it": "viaggiò"
+    },
+    {
+      "en": "tutor",
+      "it": "precettore"
+    },
+    {
+      "en": "April",
+      "it": "aprile"
+    },
+    {
+      "en": "atheism",
+      "it": "ateismo"
+    },
+    {
+      "en": "church",
+      "it": "chiesa"
+    },
+    {
+      "en": "early",
+      "it": "all'inizio, presto"
+    },
+    {
+      "en": "teacher",
+      "it": "insegnante"
+    },
+    {
+      "en": "times",
+      "it": "tempi, momenti"
+    },
+    {
+      "en": "according",
+      "it": "secondo (according to)"
+    },
+    {
+      "en": "discovered",
+      "it": "scoperto, scoprì"
+    },
+    {
+      "en": "educated",
+      "it": "istruito"
+    },
+    {
+      "en": "joked",
+      "it": "scherzava"
+    },
+    {
+      "en": "king",
+      "it": "re"
+    },
+    {
+      "en": "mathematics",
+      "it": "matematica"
+    },
+    {
+      "en": "motion",
+      "it": "movimento, moto"
+    },
+    {
+      "en": "Parliament",
+      "it": "Parlamento"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "studying",
+      "it": "studiare"
+    },
+    {
+      "en": "angered",
+      "it": "irritò"
+    },
+    {
+      "en": "birth",
+      "it": "nascita (give birth: partorire)"
+    },
+    {
+      "en": "chance",
+      "it": "caso (by chance: per caso)"
+    },
+    {
+      "en": "clergyman",
+      "it": "ecclesiastico"
+    },
+    {
+      "en": "conflict",
+      "it": "conflitto"
+    },
+    {
+      "en": "copy",
+      "it": "copia"
+    },
+    {
+      "en": "defense",
+      "it": "difesa"
+    },
+    {
+      "en": "disliked",
+      "it": "non piaceva"
+    },
+    {
+      "en": "eighties",
+      "it": "ottant'anni (late eighties: quasi novant'anni)"
+    },
+    {
+      "en": "fell",
+      "it": "cadde (fell in love: si innamorò)"
+    },
+    {
+      "en": "fled",
+      "it": "fuggì"
+    },
+    {
+      "en": "geometry",
+      "it": "geometria"
+    },
+    {
+      "en": "grew",
+      "it": "si fece, crebbe"
+    },
+    {
+      "en": "impressed",
+      "it": "colpì"
+    },
+    {
+      "en": "invade",
+      "it": "invadere"
+    },
+    {
+      "en": "Italy",
+      "it": "Italia"
+    },
+    {
+      "en": "late",
+      "it": "tardo, ultimo"
+    },
+    {
+      "en": "library",
+      "it": "biblioteca"
+    },
+    {
+      "en": "news",
+      "it": "notizia"
+    },
+    {
+      "en": "noble",
+      "it": "nobile"
+    },
+    {
+      "en": "pension",
+      "it": "pensione"
+    },
+    {
+      "en": "previous",
+      "it": "precedente"
+    },
+    {
+      "en": "prince",
+      "it": "principe"
+    },
+    {
+      "en": "proving",
+      "it": "dimostrare"
+    },
+    {
+      "en": "pupils",
+      "it": "allievi"
+    },
+    {
+      "en": "remarkable",
+      "it": "notevole"
+    },
+    {
+      "en": "royalists",
+      "it": "monarchici"
+    },
+    {
+      "en": "south",
+      "it": "sud"
+    },
+    {
+      "en": "translation",
+      "it": "traduzione"
+    },
+    {
+      "en": "twins",
+      "it": "gemelli"
+    },
+    {
+      "en": "uncle",
+      "it": "zio"
+    },
+    {
+      "en": "5",
+      "it": "5"
+    },
+    {
+      "en": "1588",
+      "it": "1588"
+    },
+    {
+      "en": "1640",
+      "it": "1640"
+    },
+    {
+      "en": "1651",
+      "it": "1651"
+    },
+    {
+      "en": "1660",
+      "it": "1660"
+    },
+    {
+      "en": "4",
+      "it": "4"
+    },
+    {
+      "en": "1679",
+      "it": "1679"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso (lui)"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "whose",
+      "it": "di chi, il cui"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "across",
+      "it": "attraverso, dall'altra parte"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "eleven",
+      "it": "undici"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "son",
+      "it": "figlio"
+    },
+    {
+      "en": "coming",
+      "it": "venendo"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "lived",
+      "it": "viveva, ha vissuto"
+    },
+    {
+      "en": "gave",
+      "it": "diede, ha dato"
+    },
+    {
+      "en": "given",
+      "it": "dato"
+    },
+    {
+      "en": "found",
+      "it": "trovò, trovato"
+    },
+    {
+      "en": "stayed",
+      "it": "restò"
+    },
+    {
+      "en": "help",
+      "it": "aiutare, aiuto"
+    },
+    {
+      "en": "ran",
+      "it": "corse"
+    },
+    {
+      "en": "worked",
+      "it": "lavorò"
+    },
+    {
+      "en": "open",
+      "it": "aprire, aperto"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "met",
+      "it": "incontrò, conobbe"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    }
+  ]
+}

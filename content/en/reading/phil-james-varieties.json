@@ -1,0 +1,936 @@
+{
+  "id": "en.reading.phil-james-varieties",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Varieties of Religious Experience",
+  "titleIt": "Le varie forme dell'esperienza religiosa",
+  "voice": "en-US-Wavenet-B",
+  "work": true,
+  "sentences": [
+    {
+      "en": "The Varieties of Religious Experience began as a series of lectures that James gave at the University of Edinburgh in 1901 and 1902, and it was published in 1902.",
+      "it": "Le varie forme dell'esperienza religiosa nacque come una serie di conferenze che James tenne all'Università di Edimburgo nel 1901 e nel 1902, e fu pubblicato nel 1902."
+    },
+    {
+      "en": "It is a study not of churches or theology, but of personal religious experience, which James considered the root of all religions.",
+      "it": "È uno studio non delle chiese o della teologia, ma dell'esperienza religiosa personale, che James considerava la radice di tutte le religioni."
+    },
+    {
+      "en": "He approached the subject as a psychologist, collecting hundreds of documents in which people described their own conversions, visions, and moments of mystical union.",
+      "it": "Affrontò il tema da psicologo, raccogliendo centinaia di documenti in cui le persone descrivevano le proprie conversioni, visioni e momenti di unione mistica."
+    },
+    {
+      "en": "James distinguishes between two types of religious personality.",
+      "it": "James distingue tra due tipi di personalità religiosa.",
+      "p": true
+    },
+    {
+      "en": "The healthy-minded are naturally optimistic: they see the world as good and feel at home in it, and their religion is a happy one.",
+      "it": "Gli animi sani sono ottimisti per natura: vedono il mondo come buono e ci si sentono a casa, e la loro religione è felice."
+    },
+    {
+      "en": "The sick souls, on the other hand, are deeply aware of evil, suffering, and death, and they cannot be happy until they find some kind of deliverance.",
+      "it": "Le anime malate, invece, sono profondamente consapevoli del male, della sofferenza e della morte, e non possono essere felici finché non trovano una qualche forma di liberazione."
+    },
+    {
+      "en": "For them, true peace comes only after a crisis and a conversion, which is why James calls them twice-born.",
+      "it": "Per loro la vera pace arriva solo dopo una crisi e una conversione, ed è per questo che James li chiama nati due volte."
+    },
+    {
+      "en": "In the chapter on the sick soul, James includes the anonymous account of a man who suddenly felt a horrible fear of his own existence; later scholars discovered that the man was James himself.",
+      "it": "Nel capitolo sull'anima malata James include il racconto anonimo di un uomo che provò all'improvviso una paura orribile della propria esistenza; in seguito gli studiosi scoprirono che quell'uomo era James stesso."
+    },
+    {
+      "en": "One of the most influential chapters concerns mysticism.",
+      "it": "Uno dei capitoli più influenti riguarda il misticismo.",
+      "p": true
+    },
+    {
+      "en": "James identifies four marks of mystical experience: it cannot be described in words, it seems to give real knowledge, it lasts only a short time, and the person feels passive, as if grasped by a higher power.",
+      "it": "James individua quattro caratteri dell'esperienza mistica: non si può descrivere a parole, sembra dare una conoscenza reale, dura solo poco tempo, e la persona si sente passiva, come afferrata da un potere superiore."
+    },
+    {
+      "en": "James did not try to prove that religious beliefs are true.",
+      "it": "James non cercò di dimostrare che le credenze religiose sono vere.",
+      "p": true
+    },
+    {
+      "en": "Instead, following his pragmatic method, he judged religion by its fruits, not by its roots: what matters is the effect it has on people's lives.",
+      "it": "Invece, seguendo il suo metodo pragmatico, giudicò la religione dai suoi frutti, non dalle sue radici: ciò che conta è l'effetto che ha sulla vita delle persone."
+    },
+    {
+      "en": "He concluded that religious experience can give people strength, courage, and a sense of meaning, and that science has no right to dismiss it as mere illusion.",
+      "it": "Concluse che l'esperienza religiosa può dare alle persone forza, coraggio e un senso, e che la scienza non ha il diritto di liquidarla come semplice illusione."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "The Varieties of Religious Experience",
+      "it": "Le varie forme dell'esperienza religiosa (1902)"
+    },
+    {
+      "en": "began as a series of lectures",
+      "it": "nacque come una serie di conferenze"
+    },
+    {
+      "en": "the University of Edinburgh",
+      "it": "l'Università di Edimburgo"
+    },
+    {
+      "en": "personal religious experience",
+      "it": "l'esperienza religiosa personale"
+    },
+    {
+      "en": "the root of all religions",
+      "it": "la radice di tutte le religioni"
+    },
+    {
+      "en": "approached the subject",
+      "it": "affrontò il tema"
+    },
+    {
+      "en": "as a psychologist",
+      "it": "da psicologo"
+    },
+    {
+      "en": "hundreds of documents",
+      "it": "centinaia di documenti"
+    },
+    {
+      "en": "their own conversions",
+      "it": "le proprie conversioni"
+    },
+    {
+      "en": "moments of mystical union",
+      "it": "momenti di unione mistica"
+    },
+    {
+      "en": "distinguishes between",
+      "it": "distingue tra"
+    },
+    {
+      "en": "two types of religious personality",
+      "it": "due tipi di personalità religiosa"
+    },
+    {
+      "en": "the healthy-minded",
+      "it": "gli animi sani"
+    },
+    {
+      "en": "naturally optimistic",
+      "it": "ottimisti per natura"
+    },
+    {
+      "en": "feel at home in it",
+      "it": "ci si sentono a casa"
+    },
+    {
+      "en": "a happy one",
+      "it": "una religione felice"
+    },
+    {
+      "en": "the sick souls",
+      "it": "le anime malate"
+    },
+    {
+      "en": "on the other hand",
+      "it": "invece"
+    },
+    {
+      "en": "deeply aware of evil",
+      "it": "profondamente consapevoli del male"
+    },
+    {
+      "en": "some kind of deliverance",
+      "it": "una qualche forma di liberazione"
+    },
+    {
+      "en": "true peace",
+      "it": "la vera pace"
+    },
+    {
+      "en": "which is why",
+      "it": "ed è per questo che"
+    },
+    {
+      "en": "twice-born",
+      "it": "nati due volte"
+    },
+    {
+      "en": "the sick soul",
+      "it": "l'anima malata"
+    },
+    {
+      "en": "the anonymous account",
+      "it": "il racconto anonimo"
+    },
+    {
+      "en": "a horrible fear",
+      "it": "una paura orribile"
+    },
+    {
+      "en": "his own existence",
+      "it": "la propria esistenza"
+    },
+    {
+      "en": "later scholars",
+      "it": "in seguito gli studiosi"
+    },
+    {
+      "en": "James himself",
+      "it": "James stesso"
+    },
+    {
+      "en": "the most influential chapters",
+      "it": "i capitoli più influenti"
+    },
+    {
+      "en": "concerns mysticism",
+      "it": "riguarda il misticismo"
+    },
+    {
+      "en": "four marks of mystical experience",
+      "it": "quattro caratteri dell'esperienza mistica"
+    },
+    {
+      "en": "cannot be described in words",
+      "it": "non si può descrivere a parole"
+    },
+    {
+      "en": "real knowledge",
+      "it": "una conoscenza reale"
+    },
+    {
+      "en": "lasts only a short time",
+      "it": "dura solo poco tempo"
+    },
+    {
+      "en": "feels passive",
+      "it": "si sente passiva"
+    },
+    {
+      "en": "as if grasped by a higher power",
+      "it": "come afferrata da un potere superiore"
+    },
+    {
+      "en": "did not try to prove",
+      "it": "non cercò di dimostrare"
+    },
+    {
+      "en": "religious beliefs",
+      "it": "credenze religiose"
+    },
+    {
+      "en": "following his pragmatic method",
+      "it": "seguendo il suo metodo pragmatico"
+    },
+    {
+      "en": "judged religion by its fruits",
+      "it": "giudicò la religione dai suoi frutti"
+    },
+    {
+      "en": "not by its roots",
+      "it": "non dalle sue radici"
+    },
+    {
+      "en": "what matters",
+      "it": "ciò che conta"
+    },
+    {
+      "en": "people's lives",
+      "it": "la vita delle persone"
+    },
+    {
+      "en": "a sense of meaning",
+      "it": "un senso"
+    },
+    {
+      "en": "has no right to dismiss it",
+      "it": "non ha il diritto di liquidarla"
+    },
+    {
+      "en": "as mere illusion",
+      "it": "come semplice illusione"
+    },
+    {
+      "en": "James",
+      "it": "James (cognome)"
+    },
+    {
+      "en": "Edinburgh",
+      "it": "Edimburgo"
+    },
+    {
+      "en": "account",
+      "it": "racconto, resoconto"
+    },
+    {
+      "en": "beliefs",
+      "it": "convinzioni"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "described",
+      "it": "descrisse"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "fear",
+      "it": "paura"
+    },
+    {
+      "en": "fruits",
+      "it": "frutti"
+    },
+    {
+      "en": "hundreds",
+      "it": "centinaia"
+    },
+    {
+      "en": "method",
+      "it": "metodo"
+    },
+    {
+      "en": "passive",
+      "it": "passivo (forma passiva)"
+    },
+    {
+      "en": "peace",
+      "it": "pace"
+    },
+    {
+      "en": "personal",
+      "it": "personale"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "prove",
+      "it": "dimostrare"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "real",
+      "it": "reale, vero"
+    },
+    {
+      "en": "sense",
+      "it": "senso"
+    },
+    {
+      "en": "strength",
+      "it": "forza"
+    },
+    {
+      "en": "subject",
+      "it": "tema, argomento"
+    },
+    {
+      "en": "suddenly",
+      "it": "all'improvviso"
+    },
+    {
+      "en": "suffering",
+      "it": "sofferenza"
+    },
+    {
+      "en": "union",
+      "it": "unione"
+    },
+    {
+      "en": "university",
+      "it": "università"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "courage",
+      "it": "coraggio"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "hand",
+      "it": "mano"
+    },
+    {
+      "en": "higher",
+      "it": "più alto"
+    },
+    {
+      "en": "illusion",
+      "it": "illusione"
+    },
+    {
+      "en": "judged",
+      "it": "giudicato"
+    },
+    {
+      "en": "lectures",
+      "it": "lezioni (all'università)"
+    },
+    {
+      "en": "matters",
+      "it": "conta"
+    },
+    {
+      "en": "moments",
+      "it": "momenti"
+    },
+    {
+      "en": "naturally",
+      "it": "per natura, naturalmente"
+    },
+    {
+      "en": "people's",
+      "it": "delle persone"
+    },
+    {
+      "en": "religion",
+      "it": "religione"
+    },
+    {
+      "en": "scholars",
+      "it": "studiosi"
+    },
+    {
+      "en": "seems",
+      "it": "sembra"
+    },
+    {
+      "en": "began",
+      "it": "cominciò"
+    },
+    {
+      "en": "churches",
+      "it": "chiese"
+    },
+    {
+      "en": "crisis",
+      "it": "crisi"
+    },
+    {
+      "en": "influential",
+      "it": "influente"
+    },
+    {
+      "en": "knowledge",
+      "it": "conoscenza"
+    },
+    {
+      "en": "mere",
+      "it": "semplice"
+    },
+    {
+      "en": "mystical",
+      "it": "mistico"
+    },
+    {
+      "en": "religious",
+      "it": "religioso"
+    },
+    {
+      "en": "soul",
+      "it": "anima"
+    },
+    {
+      "en": "theology",
+      "it": "teologia"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "concluded",
+      "it": "concluse"
+    },
+    {
+      "en": "discovered",
+      "it": "scoperto, scoprì"
+    },
+    {
+      "en": "includes",
+      "it": "comprende"
+    },
+    {
+      "en": "meaning",
+      "it": "cioè, significato"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "series",
+      "it": "serie"
+    },
+    {
+      "en": "sick",
+      "it": "malato"
+    },
+    {
+      "en": "evil",
+      "it": "male, malvagio"
+    },
+    {
+      "en": "identifies",
+      "it": "individua"
+    },
+    {
+      "en": "lasts",
+      "it": "dura"
+    },
+    {
+      "en": "following",
+      "it": "seguendo"
+    },
+    {
+      "en": "anonymous",
+      "it": "anonimo"
+    },
+    {
+      "en": "approached",
+      "it": "affrontò"
+    },
+    {
+      "en": "aware",
+      "it": "consapevole"
+    },
+    {
+      "en": "chapter",
+      "it": "capitolo"
+    },
+    {
+      "en": "chapters",
+      "it": "capitoli"
+    },
+    {
+      "en": "collecting",
+      "it": "raccogliere"
+    },
+    {
+      "en": "concerns",
+      "it": "riguarda"
+    },
+    {
+      "en": "conversion",
+      "it": "conversione"
+    },
+    {
+      "en": "conversions",
+      "it": "conversioni"
+    },
+    {
+      "en": "deliverance",
+      "it": "liberazione"
+    },
+    {
+      "en": "dismiss",
+      "it": "liquidare, respingere"
+    },
+    {
+      "en": "distinguishes",
+      "it": "distingue"
+    },
+    {
+      "en": "documents",
+      "it": "documenti"
+    },
+    {
+      "en": "effect",
+      "it": "effetto"
+    },
+    {
+      "en": "existence",
+      "it": "esistenza"
+    },
+    {
+      "en": "grasped",
+      "it": "afferrato"
+    },
+    {
+      "en": "healthy-minded",
+      "it": "d'animo sano"
+    },
+    {
+      "en": "horrible",
+      "it": "orribile"
+    },
+    {
+      "en": "marks",
+      "it": "caratteri, segni"
+    },
+    {
+      "en": "mysticism",
+      "it": "misticismo"
+    },
+    {
+      "en": "optimistic",
+      "it": "ottimista"
+    },
+    {
+      "en": "personality",
+      "it": "personalità"
+    },
+    {
+      "en": "pragmatic",
+      "it": "pragmatico"
+    },
+    {
+      "en": "psychologist",
+      "it": "psicologo"
+    },
+    {
+      "en": "religions",
+      "it": "religioni"
+    },
+    {
+      "en": "root",
+      "it": "radice"
+    },
+    {
+      "en": "roots",
+      "it": "radici"
+    },
+    {
+      "en": "souls",
+      "it": "anime"
+    },
+    {
+      "en": "types",
+      "it": "tipi"
+    },
+    {
+      "en": "varieties",
+      "it": "varietà, forme"
+    },
+    {
+      "en": "visions",
+      "it": "visioni"
+    },
+    {
+      "en": "1901",
+      "it": "1901"
+    },
+    {
+      "en": "1902",
+      "it": "1902"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso (lui)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "short",
+      "it": "corto, breve"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "lives",
+      "it": "vive, abita"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "gave",
+      "it": "diede, ha dato"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "feel",
+      "it": "sentire, sentirsi"
+    },
+    {
+      "en": "feels",
+      "it": "si sente"
+    },
+    {
+      "en": "felt",
+      "it": "si sentì, sentito"
+    },
+    {
+      "en": "calls",
+      "it": "chiama"
+    },
+    {
+      "en": "try",
+      "it": "provare, cercare di"
+    },
+    {
+      "en": "study",
+      "it": "studiare"
+    },
+    {
+      "en": "happy",
+      "it": "felice"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    }
+  ]
+}

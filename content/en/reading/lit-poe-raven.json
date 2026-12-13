@@ -1,0 +1,936 @@
+{
+  "id": "en.reading.lit-poe-raven",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Raven",
+  "titleIt": "Il corvo",
+  "voice": "en-US-Neural2-D",
+  "work": true,
+  "sentences": [
+    {
+      "en": "The Raven, published in January 1845, is one of the most famous poems in American literature.",
+      "it": "Il corvo, pubblicato nel gennaio 1845, è una delle poesie più famose della letteratura americana."
+    },
+    {
+      "en": "It became popular immediately and was reprinted, recited, and parodied all over the country, so that people even started calling Poe \"the Raven.\"",
+      "it": "Diventò subito popolare e fu ristampata, recitata e parodiata in tutto il paese, tanto che la gente cominciò a chiamare Poe «il Corvo»."
+    },
+    {
+      "en": "The poem is told by a young man who is sitting alone in his room at midnight, on a cold night in December.",
+      "it": "La poesia è raccontata da un giovane seduto da solo nella sua stanza a mezzanotte, in una fredda notte di dicembre.",
+      "p": true
+    },
+    {
+      "en": "He is reading old books, trying to forget his sorrow for the death of a beautiful young woman named Lenore, whom he loved.",
+      "it": "Legge vecchi libri, cercando di dimenticare il dolore per la morte di una bella ragazza di nome Lenore, che amava."
+    },
+    {
+      "en": "Suddenly he hears a tapping at his door, but when he opens it, he finds only darkness.",
+      "it": "All'improvviso sente bussare alla porta, ma quando apre trova solo l'oscurità."
+    },
+    {
+      "en": "Then the tapping comes from the window, and when he opens it, a large black raven flies in and sits on a statue of the goddess Athena above the door.",
+      "it": "Poi il bussare viene dalla finestra, e quando la apre un grosso corvo nero entra volando e si posa su una statua della dea Atena sopra la porta."
+    },
+    {
+      "en": "At first the young man is amused, and he asks the bird its name, but the raven answers with a single word: \"Nevermore.\"",
+      "it": "All'inizio il giovane si diverte e chiede all'uccello il suo nome, ma il corvo risponde con una sola parola: «Mai più»."
+    },
+    {
+      "en": "As the poem continues, the narrator asks the raven more and more desperate questions.",
+      "it": "Man mano che la poesia prosegue, il narratore fa al corvo domande sempre più disperate.",
+      "p": true
+    },
+    {
+      "en": "He asks whether there is any relief for his pain, and whether he will meet Lenore again in heaven.",
+      "it": "Chiede se esiste un sollievo al suo dolore, e se rivedrà Lenore in paradiso."
+    },
+    {
+      "en": "To every question, the bird gives the same answer, and the young man, although he knows that it is only repeating the one word it has learned, cannot stop asking, as if he wanted to torture himself.",
+      "it": "A ogni domanda l'uccello dà la stessa risposta, e il giovane, pur sapendo che ripete soltanto l'unica parola che ha imparato, non riesce a smettere di chiedere, come se volesse torturarsi."
+    },
+    {
+      "en": "In the end he screams at the raven to leave, but it does not move, and its shadow lies on the floor, from which his soul, he says, shall be lifted nevermore.",
+      "it": "Alla fine urla al corvo di andarsene, ma quello non si muove, e la sua ombra resta sul pavimento, da cui la sua anima, dice, non si solleverà mai più."
+    },
+    {
+      "en": "The poem is famous for its hypnotic music.",
+      "it": "La poesia è famosa per la sua musica ipnotica.",
+      "p": true
+    },
+    {
+      "en": "Poe used long lines with internal rhymes, many repeated sounds, and a refrain that returns at the end of every stanza, so that the poem almost sounds like a spell.",
+      "it": "Poe usò versi lunghi con rime interne, molti suoni ripetuti e un ritornello che torna alla fine di ogni strofa, così che la poesia sembra quasi un incantesimo."
+    },
+    {
+      "en": "The raven itself becomes a symbol of grief that never ends and of memory that cannot be escaped.",
+      "it": "Il corvo stesso diventa il simbolo di un dolore che non finisce mai e di un ricordo a cui non si può sfuggire."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "The Raven",
+      "it": "Il corvo (poesia, 1845)"
+    },
+    {
+      "en": "in January 1845",
+      "it": "nel gennaio 1845"
+    },
+    {
+      "en": "the most famous poems",
+      "it": "le poesie più famose"
+    },
+    {
+      "en": "American literature",
+      "it": "letteratura americana"
+    },
+    {
+      "en": "became popular immediately",
+      "it": "diventò subito popolare"
+    },
+    {
+      "en": "reprinted, recited, and parodied",
+      "it": "ristampata, recitata e parodiata"
+    },
+    {
+      "en": "all over the country",
+      "it": "in tutto il paese"
+    },
+    {
+      "en": "so that",
+      "it": "tanto che"
+    },
+    {
+      "en": "sitting alone in his room",
+      "it": "seduto da solo nella sua stanza"
+    },
+    {
+      "en": "at midnight",
+      "it": "a mezzanotte"
+    },
+    {
+      "en": "on a cold night in December",
+      "it": "in una fredda notte di dicembre"
+    },
+    {
+      "en": "his sorrow for the death",
+      "it": "il dolore per la morte"
+    },
+    {
+      "en": "a beautiful young woman named Lenore",
+      "it": "una bella ragazza di nome Lenore"
+    },
+    {
+      "en": "a tapping at his door",
+      "it": "bussare alla porta"
+    },
+    {
+      "en": "finds only darkness",
+      "it": "trova solo l'oscurità"
+    },
+    {
+      "en": "a large black raven",
+      "it": "un grosso corvo nero"
+    },
+    {
+      "en": "flies in",
+      "it": "entra volando"
+    },
+    {
+      "en": "a statue of the goddess Athena",
+      "it": "una statua della dea Atena"
+    },
+    {
+      "en": "above the door",
+      "it": "sopra la porta"
+    },
+    {
+      "en": "at first",
+      "it": "all'inizio"
+    },
+    {
+      "en": "is amused",
+      "it": "si diverte"
+    },
+    {
+      "en": "asks the bird its name",
+      "it": "chiede all'uccello il suo nome"
+    },
+    {
+      "en": "a single word",
+      "it": "una sola parola"
+    },
+    {
+      "en": "Nevermore",
+      "it": "mai più"
+    },
+    {
+      "en": "as the poem continues",
+      "it": "man mano che la poesia prosegue"
+    },
+    {
+      "en": "more and more desperate questions",
+      "it": "domande sempre più disperate"
+    },
+    {
+      "en": "any relief for his pain",
+      "it": "un sollievo al suo dolore"
+    },
+    {
+      "en": "meet Lenore again",
+      "it": "rivedrà Lenore"
+    },
+    {
+      "en": "in heaven",
+      "it": "in paradiso"
+    },
+    {
+      "en": "the same answer",
+      "it": "la stessa risposta"
+    },
+    {
+      "en": "the one word it has learned",
+      "it": "l'unica parola che ha imparato"
+    },
+    {
+      "en": "cannot stop asking",
+      "it": "non riesce a smettere di chiedere"
+    },
+    {
+      "en": "as if he wanted to torture himself",
+      "it": "come se volesse torturarsi"
+    },
+    {
+      "en": "in the end",
+      "it": "alla fine"
+    },
+    {
+      "en": "screams at the raven to leave",
+      "it": "urla al corvo di andarsene"
+    },
+    {
+      "en": "its shadow lies on the floor",
+      "it": "la sua ombra resta sul pavimento"
+    },
+    {
+      "en": "shall be lifted nevermore",
+      "it": "non si solleverà mai più"
+    },
+    {
+      "en": "hypnotic music",
+      "it": "musica ipnotica"
+    },
+    {
+      "en": "long lines",
+      "it": "versi lunghi"
+    },
+    {
+      "en": "internal rhymes",
+      "it": "rime interne"
+    },
+    {
+      "en": "repeated sounds",
+      "it": "suoni ripetuti"
+    },
+    {
+      "en": "a refrain",
+      "it": "un ritornello"
+    },
+    {
+      "en": "at the end of every stanza",
+      "it": "alla fine di ogni strofa"
+    },
+    {
+      "en": "sounds like a spell",
+      "it": "sembra un incantesimo"
+    },
+    {
+      "en": "a symbol of grief",
+      "it": "il simbolo di un dolore"
+    },
+    {
+      "en": "never ends",
+      "it": "non finisce mai"
+    },
+    {
+      "en": "cannot be escaped",
+      "it": "a cui non si può sfuggire"
+    },
+    {
+      "en": "Poe",
+      "it": "Poe (cognome)"
+    },
+    {
+      "en": "Athena",
+      "it": "Atena"
+    },
+    {
+      "en": "Lenore",
+      "it": "Lenore (nome)"
+    },
+    {
+      "en": "becomes",
+      "it": "diventa"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "cold",
+      "it": "freddo"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "December",
+      "it": "dicembre"
+    },
+    {
+      "en": "escaped",
+      "it": "fuggirono, fuggì"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "January",
+      "it": "gennaio"
+    },
+    {
+      "en": "lies",
+      "it": "menzogne"
+    },
+    {
+      "en": "lines",
+      "it": "righe"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "narrator",
+      "it": "narratore"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "repeating",
+      "it": "ripetendo"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "suddenly",
+      "it": "all'improvviso"
+    },
+    {
+      "en": "torture",
+      "it": "tortura, torturare"
+    },
+    {
+      "en": "window",
+      "it": "finestra"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "asking",
+      "it": "chiedere"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "grief",
+      "it": "dolore"
+    },
+    {
+      "en": "popular",
+      "it": "apprezzato, popolare"
+    },
+    {
+      "en": "questions",
+      "it": "questioni, domande"
+    },
+    {
+      "en": "whom",
+      "it": "cui, chi"
+    },
+    {
+      "en": "ends",
+      "it": "finisce, si chiude"
+    },
+    {
+      "en": "heaven",
+      "it": "cielo, paradiso"
+    },
+    {
+      "en": "memory",
+      "it": "memoria"
+    },
+    {
+      "en": "opens",
+      "it": "si apre"
+    },
+    {
+      "en": "reading",
+      "it": "leggere"
+    },
+    {
+      "en": "single",
+      "it": "singolo, unico"
+    },
+    {
+      "en": "soul",
+      "it": "anima"
+    },
+    {
+      "en": "symbol",
+      "it": "simbolo"
+    },
+    {
+      "en": "immediately",
+      "it": "subito"
+    },
+    {
+      "en": "relief",
+      "it": "sollievo"
+    },
+    {
+      "en": "answers",
+      "it": "risponde"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "pain",
+      "it": "dolore"
+    },
+    {
+      "en": "trying",
+      "it": "cercando"
+    },
+    {
+      "en": "repeated",
+      "it": "ripetuto"
+    },
+    {
+      "en": "sounds",
+      "it": "sembra"
+    },
+    {
+      "en": "darkness",
+      "it": "oscurità"
+    },
+    {
+      "en": "poems",
+      "it": "poesie"
+    },
+    {
+      "en": "screams",
+      "it": "urla"
+    },
+    {
+      "en": "amused",
+      "it": "divertito"
+    },
+    {
+      "en": "bird",
+      "it": "uccello"
+    },
+    {
+      "en": "black",
+      "it": "nero"
+    },
+    {
+      "en": "calling",
+      "it": "chiamare"
+    },
+    {
+      "en": "continues",
+      "it": "continua, prosegue"
+    },
+    {
+      "en": "desperate",
+      "it": "disperato"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "flies",
+      "it": "vola"
+    },
+    {
+      "en": "floor",
+      "it": "pavimento, piano"
+    },
+    {
+      "en": "goddess",
+      "it": "dea"
+    },
+    {
+      "en": "hears",
+      "it": "sente"
+    },
+    {
+      "en": "hypnotic",
+      "it": "ipnotico"
+    },
+    {
+      "en": "internal",
+      "it": "interno"
+    },
+    {
+      "en": "lifted",
+      "it": "sollevato"
+    },
+    {
+      "en": "literature",
+      "it": "letteratura"
+    },
+    {
+      "en": "midnight",
+      "it": "mezzanotte"
+    },
+    {
+      "en": "named",
+      "it": "di nome"
+    },
+    {
+      "en": "parodied",
+      "it": "parodiato"
+    },
+    {
+      "en": "poem",
+      "it": "poesia"
+    },
+    {
+      "en": "raven",
+      "it": "corvo"
+    },
+    {
+      "en": "recited",
+      "it": "recitato"
+    },
+    {
+      "en": "refrain",
+      "it": "ritornello"
+    },
+    {
+      "en": "reprinted",
+      "it": "ristampato"
+    },
+    {
+      "en": "returns",
+      "it": "torna"
+    },
+    {
+      "en": "rhymes",
+      "it": "rime"
+    },
+    {
+      "en": "shadow",
+      "it": "ombra"
+    },
+    {
+      "en": "sits",
+      "it": "si posa, siede"
+    },
+    {
+      "en": "sitting",
+      "it": "seduto (in a single sitting: in una sola volta)"
+    },
+    {
+      "en": "sorrow",
+      "it": "dolore"
+    },
+    {
+      "en": "spell",
+      "it": "incantesimo"
+    },
+    {
+      "en": "stanza",
+      "it": "strofa"
+    },
+    {
+      "en": "statue",
+      "it": "statua"
+    },
+    {
+      "en": "tapping",
+      "it": "bussare leggero"
+    },
+    {
+      "en": "1845",
+      "it": "1845"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso (lui)"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "shall",
+      "it": "futuro, proposta"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "although",
+      "it": "sebbene, anche se"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "night",
+      "it": "notte"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "question",
+      "it": "domanda"
+    },
+    {
+      "en": "answer",
+      "it": "risposta"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "told",
+      "it": "disse, raccontò"
+    },
+    {
+      "en": "knows",
+      "it": "sa, conosce"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva, volle"
+    },
+    {
+      "en": "loved",
+      "it": "amava, adorava"
+    },
+    {
+      "en": "gives",
+      "it": "dà"
+    },
+    {
+      "en": "finds",
+      "it": "trova"
+    },
+    {
+      "en": "asks",
+      "it": "chiede"
+    },
+    {
+      "en": "used",
+      "it": "usato (used to: abitudine passata)"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare, partire"
+    },
+    {
+      "en": "started",
+      "it": "cominciò"
+    },
+    {
+      "en": "stop",
+      "it": "smettere, fermarsi"
+    },
+    {
+      "en": "learned",
+      "it": "imparò, imparato"
+    },
+    {
+      "en": "meet",
+      "it": "incontrare, conoscere"
+    },
+    {
+      "en": "forget",
+      "it": "dimenticare"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "move",
+      "it": "trasferirsi, muovere"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "large",
+      "it": "grande"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

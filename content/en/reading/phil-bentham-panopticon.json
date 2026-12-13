@@ -1,0 +1,988 @@
+{
+  "id": "en.reading.phil-bentham-panopticon",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Panopticon",
+  "titleIt": "Il Panopticon",
+  "voice": "en-GB-Wavenet-D",
+  "work": true,
+  "sentences": [
+    {
+      "en": "The Panopticon is Bentham's most famous invention, a design for a prison that he described in a series of letters published in 1791.",
+      "it": "Il Panopticon è l'invenzione più famosa di Bentham, il progetto di una prigione che descrisse in una serie di lettere pubblicate nel 1791."
+    },
+    {
+      "en": "The idea came from his brother Samuel, an engineer who had used a similar plan to supervise workers in a factory in Russia.",
+      "it": "L'idea veniva dal fratello Samuel, un ingegnere che aveva usato un progetto simile per sorvegliare gli operai in una fabbrica in Russia."
+    },
+    {
+      "en": "The name comes from Greek and means \"seeing everything.\"",
+      "it": "Il nome viene dal greco e significa «che vede tutto»."
+    },
+    {
+      "en": "The building is circular.",
+      "it": "L'edificio è circolare.",
+      "p": true
+    },
+    {
+      "en": "The prisoners' cells are arranged in a ring around the outside, each one open toward the center and lit from behind by a window, so that the person inside is always visible.",
+      "it": "Le celle dei prigionieri sono disposte ad anello lungo il perimetro, ognuna aperta verso il centro e illuminata da dietro da una finestra, in modo che la persona all'interno sia sempre visibile."
+    },
+    {
+      "en": "In the middle stands a tower for the inspector, with blinds that prevent the prisoners from seeing inside it.",
+      "it": "In mezzo si trova una torre per l'ispettore, con delle persiane che impediscono ai prigionieri di vederne l'interno."
+    },
+    {
+      "en": "As a result, the prisoners can never know whether they are being watched at any particular moment, so they must behave as if they were watched all the time.",
+      "it": "Di conseguenza i prigionieri non possono mai sapere se in un certo momento qualcuno li sta osservando, quindi devono comportarsi come se fossero osservati sempre."
+    },
+    {
+      "en": "Bentham described it as a new way of obtaining power of mind over mind.",
+      "it": "Bentham lo descrisse come un modo nuovo di ottenere il potere di una mente su un'altra mente."
+    },
+    {
+      "en": "He was convinced that his design would make prisons more efficient and more humane.",
+      "it": "Era convinto che il suo progetto avrebbe reso le prigioni più efficienti e più umane.",
+      "p": true
+    },
+    {
+      "en": "A few guards could control many prisoners without chains or violence, and the prisoners would work, learn a trade, and be reformed by good habits.",
+      "it": "Poche guardie potrebbero controllare molti prigionieri senza catene né violenza, e i prigionieri lavorerebbero, imparerebbero un mestiere e sarebbero rieducati dalle buone abitudini."
+    },
+    {
+      "en": "The inspector himself would also be watched, because the building would be open to visitors, so that the public could check that nobody was mistreated.",
+      "it": "Anche l'ispettore sarebbe stato sorvegliato, perché l'edificio sarebbe stato aperto ai visitatori, così che il pubblico potesse controllare che nessuno venisse maltrattato."
+    },
+    {
+      "en": "He believed the same principle could be applied to schools, hospitals, factories, and workhouses for the poor.",
+      "it": "Pensava che lo stesso principio si potesse applicare a scuole, ospedali, fabbriche e case di lavoro per i poveri."
+    },
+    {
+      "en": "Bentham spent more than twenty years and much of his own money trying to persuade the government to build a panopticon in London, but the project was finally abandoned.",
+      "it": "Bentham passò più di vent'anni e spese gran parte del suo denaro cercando di convincere il governo a costruire un panopticon a Londra, ma il progetto alla fine fu abbandonato.",
+      "p": true
+    },
+    {
+      "en": "In 1975 the French philosopher Michel Foucault made the Panopticon famous again, as a symbol of modern societies in which people are constantly observed and learn to control themselves.",
+      "it": "Nel 1975 il filosofo francese Michel Foucault rese di nuovo famoso il Panopticon, come simbolo delle società moderne in cui le persone sono osservate di continuo e imparano a controllarsi da sole."
+    },
+    {
+      "en": "Today it is often mentioned in discussions about surveillance cameras and the collection of personal data online.",
+      "it": "Oggi viene citato spesso nelle discussioni sulle telecamere di sorveglianza e sulla raccolta dei dati personali online."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the Panopticon",
+      "it": "il Panopticon (progetto di carcere, 1791)"
+    },
+    {
+      "en": "Bentham's most famous invention",
+      "it": "l'invenzione più famosa di Bentham"
+    },
+    {
+      "en": "a design for a prison",
+      "it": "il progetto di una prigione"
+    },
+    {
+      "en": "a series of letters",
+      "it": "una serie di lettere"
+    },
+    {
+      "en": "came from his brother Samuel",
+      "it": "veniva dal fratello Samuel"
+    },
+    {
+      "en": "to supervise workers",
+      "it": "per sorvegliare gli operai"
+    },
+    {
+      "en": "comes from Greek",
+      "it": "viene dal greco"
+    },
+    {
+      "en": "seeing everything",
+      "it": "che vede tutto"
+    },
+    {
+      "en": "the prisoners' cells",
+      "it": "le celle dei prigionieri"
+    },
+    {
+      "en": "are arranged in a ring",
+      "it": "sono disposte ad anello"
+    },
+    {
+      "en": "around the outside",
+      "it": "lungo il perimetro"
+    },
+    {
+      "en": "open toward the center",
+      "it": "aperta verso il centro"
+    },
+    {
+      "en": "lit from behind",
+      "it": "illuminata da dietro"
+    },
+    {
+      "en": "is always visible",
+      "it": "è sempre visibile"
+    },
+    {
+      "en": "in the middle stands a tower",
+      "it": "in mezzo si trova una torre"
+    },
+    {
+      "en": "with blinds",
+      "it": "con delle persiane"
+    },
+    {
+      "en": "prevent the prisoners from seeing",
+      "it": "impediscono ai prigionieri di vedere"
+    },
+    {
+      "en": "as a result",
+      "it": "di conseguenza"
+    },
+    {
+      "en": "are being watched",
+      "it": "li stanno osservando"
+    },
+    {
+      "en": "at any particular moment",
+      "it": "in un certo momento"
+    },
+    {
+      "en": "as if they were watched all the time",
+      "it": "come se fossero osservati sempre"
+    },
+    {
+      "en": "power of mind over mind",
+      "it": "il potere di una mente su un'altra mente"
+    },
+    {
+      "en": "more efficient and more humane",
+      "it": "più efficienti e più umane"
+    },
+    {
+      "en": "a few guards",
+      "it": "poche guardie"
+    },
+    {
+      "en": "without chains or violence",
+      "it": "senza catene né violenza"
+    },
+    {
+      "en": "learn a trade",
+      "it": "imparare un mestiere"
+    },
+    {
+      "en": "be reformed by good habits",
+      "it": "essere rieducati dalle buone abitudini"
+    },
+    {
+      "en": "the inspector himself",
+      "it": "anche l'ispettore"
+    },
+    {
+      "en": "open to visitors",
+      "it": "aperto ai visitatori"
+    },
+    {
+      "en": "was mistreated",
+      "it": "venisse maltrattato"
+    },
+    {
+      "en": "workhouses for the poor",
+      "it": "case di lavoro per i poveri"
+    },
+    {
+      "en": "more than twenty years",
+      "it": "più di vent'anni"
+    },
+    {
+      "en": "much of his own money",
+      "it": "gran parte del suo denaro"
+    },
+    {
+      "en": "trying to persuade",
+      "it": "cercando di convincere"
+    },
+    {
+      "en": "was finally abandoned",
+      "it": "alla fine fu abbandonato"
+    },
+    {
+      "en": "Michel Foucault",
+      "it": "Michel Foucault (filosofo francese)"
+    },
+    {
+      "en": "made the Panopticon famous again",
+      "it": "rese di nuovo famoso il Panopticon"
+    },
+    {
+      "en": "modern societies",
+      "it": "società moderne"
+    },
+    {
+      "en": "constantly observed",
+      "it": "osservate di continuo"
+    },
+    {
+      "en": "control themselves",
+      "it": "controllarsi da sole"
+    },
+    {
+      "en": "is often mentioned",
+      "it": "viene citato spesso"
+    },
+    {
+      "en": "surveillance cameras",
+      "it": "telecamere di sorveglianza"
+    },
+    {
+      "en": "personal data online",
+      "it": "dati personali online"
+    },
+    {
+      "en": "Bentham",
+      "it": "Bentham (cognome)"
+    },
+    {
+      "en": "Bentham's",
+      "it": "di Bentham"
+    },
+    {
+      "en": "Foucault",
+      "it": "Foucault (filosofo francese)"
+    },
+    {
+      "en": "Michel",
+      "it": "Michel (nome)"
+    },
+    {
+      "en": "Panopticon",
+      "it": "Panopticon (che vede tutto)"
+    },
+    {
+      "en": "Samuel",
+      "it": "Samuel (nome)"
+    },
+    {
+      "en": "believed",
+      "it": "credeva"
+    },
+    {
+      "en": "building",
+      "it": "costruire, edificio"
+    },
+    {
+      "en": "center",
+      "it": "centro"
+    },
+    {
+      "en": "convinced",
+      "it": "convinto"
+    },
+    {
+      "en": "described",
+      "it": "descrisse"
+    },
+    {
+      "en": "factories",
+      "it": "fabbriche"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "finally",
+      "it": "infine, finalmente"
+    },
+    {
+      "en": "government",
+      "it": "governo"
+    },
+    {
+      "en": "inside",
+      "it": "interno, dentro"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "means",
+      "it": "significa"
+    },
+    {
+      "en": "middle",
+      "it": "mezzo, centro"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "outside",
+      "it": "fuori"
+    },
+    {
+      "en": "personal",
+      "it": "personale"
+    },
+    {
+      "en": "poor",
+      "it": "povero, poveri"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "prison",
+      "it": "prigione"
+    },
+    {
+      "en": "prisons",
+      "it": "prigioni"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "result",
+      "it": "risultato"
+    },
+    {
+      "en": "Russia",
+      "it": "Russia"
+    },
+    {
+      "en": "schools",
+      "it": "scuole"
+    },
+    {
+      "en": "similar",
+      "it": "simile"
+    },
+    {
+      "en": "stands",
+      "it": "sta (stands for: rappresenta)"
+    },
+    {
+      "en": "surveillance",
+      "it": "sorveglianza"
+    },
+    {
+      "en": "window",
+      "it": "finestra"
+    },
+    {
+      "en": "workers",
+      "it": "operai, lavoratori"
+    },
+    {
+      "en": "build",
+      "it": "costruire"
+    },
+    {
+      "en": "control",
+      "it": "controllare"
+    },
+    {
+      "en": "factory",
+      "it": "fabbrica"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "particular",
+      "it": "particolare"
+    },
+    {
+      "en": "philosopher",
+      "it": "filosofo"
+    },
+    {
+      "en": "plan",
+      "it": "piano"
+    },
+    {
+      "en": "principle",
+      "it": "principio"
+    },
+    {
+      "en": "trade",
+      "it": "commercio, mestiere"
+    },
+    {
+      "en": "collection",
+      "it": "raccolta"
+    },
+    {
+      "en": "moment",
+      "it": "momento"
+    },
+    {
+      "en": "symbol",
+      "it": "simbolo"
+    },
+    {
+      "en": "observed",
+      "it": "osservavano"
+    },
+    {
+      "en": "series",
+      "it": "serie"
+    },
+    {
+      "en": "tower",
+      "it": "torre"
+    },
+    {
+      "en": "visitors",
+      "it": "visitatori"
+    },
+    {
+      "en": "applied",
+      "it": "applicò"
+    },
+    {
+      "en": "obtaining",
+      "it": "ottenere"
+    },
+    {
+      "en": "toward",
+      "it": "verso"
+    },
+    {
+      "en": "abandoned",
+      "it": "abbandonato"
+    },
+    {
+      "en": "arranged",
+      "it": "disposto"
+    },
+    {
+      "en": "behave",
+      "it": "comportarsi"
+    },
+    {
+      "en": "cameras",
+      "it": "telecamere"
+    },
+    {
+      "en": "cells",
+      "it": "celle"
+    },
+    {
+      "en": "chains",
+      "it": "catene"
+    },
+    {
+      "en": "check",
+      "it": "controllare"
+    },
+    {
+      "en": "circular",
+      "it": "circolare"
+    },
+    {
+      "en": "constantly",
+      "it": "di continuo"
+    },
+    {
+      "en": "data",
+      "it": "dati"
+    },
+    {
+      "en": "design",
+      "it": "progetto"
+    },
+    {
+      "en": "discussions",
+      "it": "discussioni"
+    },
+    {
+      "en": "efficient",
+      "it": "efficiente"
+    },
+    {
+      "en": "engineer",
+      "it": "ingegnere"
+    },
+    {
+      "en": "Greek",
+      "it": "greco"
+    },
+    {
+      "en": "guards",
+      "it": "guardie"
+    },
+    {
+      "en": "habits",
+      "it": "abitudini"
+    },
+    {
+      "en": "hospitals",
+      "it": "ospedali"
+    },
+    {
+      "en": "humane",
+      "it": "umano (che rispetta le persone)"
+    },
+    {
+      "en": "inspector",
+      "it": "ispettore"
+    },
+    {
+      "en": "invention",
+      "it": "invenzione"
+    },
+    {
+      "en": "letters",
+      "it": "lettere"
+    },
+    {
+      "en": "lit",
+      "it": "illuminato"
+    },
+    {
+      "en": "mentioned",
+      "it": "citato"
+    },
+    {
+      "en": "mistreated",
+      "it": "maltrattato"
+    },
+    {
+      "en": "online",
+      "it": "online"
+    },
+    {
+      "en": "persuade",
+      "it": "convincere"
+    },
+    {
+      "en": "prevent",
+      "it": "impedire"
+    },
+    {
+      "en": "prisoners",
+      "it": "prigionieri"
+    },
+    {
+      "en": "project",
+      "it": "progetto"
+    },
+    {
+      "en": "reformed",
+      "it": "rieducato, riformato"
+    },
+    {
+      "en": "ring",
+      "it": "anello"
+    },
+    {
+      "en": "societies",
+      "it": "società"
+    },
+    {
+      "en": "supervise",
+      "it": "sorvegliare"
+    },
+    {
+      "en": "trying",
+      "it": "cercando"
+    },
+    {
+      "en": "violence",
+      "it": "violenza"
+    },
+    {
+      "en": "visible",
+      "it": "visibile"
+    },
+    {
+      "en": "watched",
+      "it": "osservato"
+    },
+    {
+      "en": "workhouses",
+      "it": "case di lavoro (per i poveri)"
+    },
+    {
+      "en": "blinds",
+      "it": "persiane, tende"
+    },
+    {
+      "en": "1791",
+      "it": "1791"
+    },
+    {
+      "en": "1975",
+      "it": "1975"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso (lui)"
+    },
+    {
+      "en": "themselves",
+      "it": "se stessi (loro)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "around",
+      "it": "intorno, circa"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "came",
+      "it": "venne, è venuto"
+    },
+    {
+      "en": "seeing",
+      "it": "vedendo"
+    },
+    {
+      "en": "used",
+      "it": "usato (used to: abitudine passata)"
+    },
+    {
+      "en": "spent",
+      "it": "spese, passò"
+    },
+    {
+      "en": "open",
+      "it": "aprire, aperto"
+    },
+    {
+      "en": "learn",
+      "it": "imparare"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    }
+  ]
+}

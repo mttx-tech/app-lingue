@@ -1,0 +1,964 @@
+{
+  "id": "en.reading.lit-orwell-nineteen-eighty-four-story",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Nineteen Eighty-Four: The Story",
+  "titleIt": "1984: la storia",
+  "voice": "en-GB-Neural2-B",
+  "work": true,
+  "sentences": [
+    {
+      "en": "Nineteen Eighty-Four, published in 1949, describes a future Britain that has become a province of Oceania, one of three superstates that are always at war.",
+      "it": "1984, pubblicato nel 1949, descrive una Gran Bretagna del futuro diventata una provincia dell'Oceania, uno dei tre superstati che sono sempre in guerra."
+    },
+    {
+      "en": "Oceania is ruled by the Party, whose leader, Big Brother, looks down from posters everywhere with the words \"Big Brother is watching you.\"",
+      "it": "L'Oceania è governata dal Partito, il cui capo, il Grande Fratello, guarda dall'alto da manifesti appesi ovunque, con la scritta «Il Grande Fratello ti guarda»."
+    },
+    {
+      "en": "In every home and office there is a telescreen, a television that cannot be switched off and that also watches and listens.",
+      "it": "In ogni casa e in ogni ufficio c'è un teleschermo, un televisore che non si può spegnere e che a sua volta osserva e ascolta."
+    },
+    {
+      "en": "The hero, Winston Smith, is thirty-nine years old and works at the Ministry of Truth, where his job is to rewrite old newspapers so that the past always agrees with what the Party says today.",
+      "it": "Il protagonista, Winston Smith, ha trentanove anni e lavora al Ministero della Verità, dove il suo compito è riscrivere i vecchi giornali in modo che il passato sia sempre d'accordo con ciò che il Partito dice oggi.",
+      "p": true
+    },
+    {
+      "en": "Secretly, Winston hates the Party, and he begins to commit a dangerous crime: he keeps a diary.",
+      "it": "In segreto Winston odia il Partito e comincia a commettere un crimine pericoloso: tiene un diario."
+    },
+    {
+      "en": "Then he falls in love with Julia, a young woman who works in the same ministry, and they meet in a small room above an antique shop, where they believe nobody can see them.",
+      "it": "Poi si innamora di Julia, una giovane che lavora nello stesso ministero, e i due si incontrano in una stanzetta sopra un negozio di antiquariato, dove credono che nessuno possa vederli."
+    },
+    {
+      "en": "Winston is convinced that O'Brien, an important member of the Party, is part of a secret resistance called the Brotherhood.",
+      "it": "Winston è convinto che O'Brien, un membro importante del Partito, faccia parte di una resistenza segreta chiamata la Confraternita.",
+      "p": true
+    },
+    {
+      "en": "O'Brien invites the couple to his apartment and gives them a forbidden book that explains how the Party keeps its power.",
+      "it": "O'Brien invita la coppia nel suo appartamento e le dà un libro proibito che spiega come il Partito conserva il potere."
+    },
+    {
+      "en": "But it is a trap: the shop owner works for the Thought Police, a picture on the wall of their room hides a telescreen, and Winston and Julia are arrested.",
+      "it": "Ma è una trappola: il proprietario del negozio lavora per la Psicopolizia, un quadro sul muro della loro stanza nasconde un teleschermo, e Winston e Julia vengono arrestati."
+    },
+    {
+      "en": "In the Ministry of Love, O'Brien himself tortures Winston for months, until he is ready to believe that two plus two makes five if the Party says so.",
+      "it": "Nel Ministero dell'Amore è O'Brien in persona a torturare Winston per mesi, finché lui è pronto a credere che due più due fa cinque, se il Partito lo dice.",
+      "p": true
+    },
+    {
+      "en": "Finally he is taken to Room 101, where every prisoner faces his worst fear, and terrified of rats, Winston begs them to do it to Julia instead.",
+      "it": "Infine viene portato nella stanza 101, dove ogni prigioniero affronta la sua paura più grande, e terrorizzato dai topi Winston li supplica di farlo a Julia al posto suo."
+    },
+    {
+      "en": "He is released, a broken man, and when he meets Julia again they have nothing left to say to each other.",
+      "it": "Viene rilasciato, ormai un uomo distrutto, e quando rivede Julia non hanno più niente da dirsi."
+    },
+    {
+      "en": "In the last lines of the novel, Winston looks at the face of Big Brother and realizes, with tears in his eyes, that he loves him.",
+      "it": "Nelle ultime righe del romanzo Winston guarda il volto del Grande Fratello e capisce, con le lacrime agli occhi, di amarlo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Nineteen Eighty-Four",
+      "it": "1984 (il romanzo)"
+    },
+    {
+      "en": "a future Britain",
+      "it": "una Gran Bretagna del futuro"
+    },
+    {
+      "en": "a province of Oceania",
+      "it": "una provincia dell'Oceania"
+    },
+    {
+      "en": "three superstates",
+      "it": "tre superstati"
+    },
+    {
+      "en": "always at war",
+      "it": "sempre in guerra"
+    },
+    {
+      "en": "is ruled by",
+      "it": "è governata da"
+    },
+    {
+      "en": "the Party",
+      "it": "il Partito"
+    },
+    {
+      "en": "Big Brother",
+      "it": "il Grande Fratello"
+    },
+    {
+      "en": "looks down",
+      "it": "guarda dall'alto"
+    },
+    {
+      "en": "Big Brother is watching you",
+      "it": "il Grande Fratello ti guarda"
+    },
+    {
+      "en": "cannot be switched off",
+      "it": "non si può spegnere"
+    },
+    {
+      "en": "the hero",
+      "it": "il protagonista"
+    },
+    {
+      "en": "Winston Smith",
+      "it": "Winston Smith (il protagonista)"
+    },
+    {
+      "en": "is thirty-nine years old",
+      "it": "ha trentanove anni"
+    },
+    {
+      "en": "the Ministry of Truth",
+      "it": "il Ministero della Verità"
+    },
+    {
+      "en": "so that",
+      "it": "in modo che"
+    },
+    {
+      "en": "agrees with",
+      "it": "sia d'accordo con"
+    },
+    {
+      "en": "commit a dangerous crime",
+      "it": "commettere un crimine pericoloso"
+    },
+    {
+      "en": "keeps a diary",
+      "it": "tiene un diario"
+    },
+    {
+      "en": "falls in love with",
+      "it": "si innamora di"
+    },
+    {
+      "en": "antique shop",
+      "it": "negozio di antiquariato"
+    },
+    {
+      "en": "is convinced that",
+      "it": "è convinto che"
+    },
+    {
+      "en": "is part of",
+      "it": "fa parte di"
+    },
+    {
+      "en": "secret resistance",
+      "it": "resistenza segreta"
+    },
+    {
+      "en": "the Brotherhood",
+      "it": "la Confraternita"
+    },
+    {
+      "en": "forbidden book",
+      "it": "libro proibito"
+    },
+    {
+      "en": "keeps its power",
+      "it": "conserva il potere"
+    },
+    {
+      "en": "it is a trap",
+      "it": "è una trappola"
+    },
+    {
+      "en": "shop owner",
+      "it": "proprietario del negozio"
+    },
+    {
+      "en": "the Thought Police",
+      "it": "la Psicopolizia"
+    },
+    {
+      "en": "the Ministry of Love",
+      "it": "il Ministero dell'Amore"
+    },
+    {
+      "en": "O'Brien himself",
+      "it": "O'Brien in persona"
+    },
+    {
+      "en": "for months",
+      "it": "per mesi"
+    },
+    {
+      "en": "two plus two makes five",
+      "it": "due più due fa cinque"
+    },
+    {
+      "en": "if the Party says so",
+      "it": "se il Partito lo dice"
+    },
+    {
+      "en": "Room 101",
+      "it": "la stanza 101"
+    },
+    {
+      "en": "worst fear",
+      "it": "paura più grande"
+    },
+    {
+      "en": "terrified of rats",
+      "it": "terrorizzato dai topi"
+    },
+    {
+      "en": "begs them",
+      "it": "li supplica"
+    },
+    {
+      "en": "instead",
+      "it": "al posto suo"
+    },
+    {
+      "en": "a broken man",
+      "it": "un uomo distrutto"
+    },
+    {
+      "en": "meets Julia again",
+      "it": "rivede Julia"
+    },
+    {
+      "en": "nothing left to say to each other",
+      "it": "più niente da dirsi"
+    },
+    {
+      "en": "in the last lines",
+      "it": "nelle ultime righe"
+    },
+    {
+      "en": "with tears in his eyes",
+      "it": "con le lacrime agli occhi"
+    },
+    {
+      "en": "thirty-nine",
+      "it": "trentanove"
+    },
+    {
+      "en": "nineteen",
+      "it": "diciannove (Nineteen Eighty-Four: 1984)"
+    },
+    {
+      "en": "eighty-four",
+      "it": "ottantaquattro"
+    },
+    {
+      "en": "Oceania",
+      "it": "Oceania (superstato del romanzo)"
+    },
+    {
+      "en": "superstates",
+      "it": "superstati"
+    },
+    {
+      "en": "Party",
+      "it": "Partito"
+    },
+    {
+      "en": "telescreen",
+      "it": "teleschermo"
+    },
+    {
+      "en": "Winston",
+      "it": "Winston (nome)"
+    },
+    {
+      "en": "Smith",
+      "it": "Smith (cognome)"
+    },
+    {
+      "en": "ministry",
+      "it": "ministero"
+    },
+    {
+      "en": "Julia",
+      "it": "Julia (nome)"
+    },
+    {
+      "en": "antique",
+      "it": "antiquariato"
+    },
+    {
+      "en": "O'Brien",
+      "it": "O'Brien (cognome)"
+    },
+    {
+      "en": "Brotherhood",
+      "it": "Confraternita"
+    },
+    {
+      "en": "agrees",
+      "it": "è d'accordo"
+    },
+    {
+      "en": "apartment",
+      "it": "appartamento"
+    },
+    {
+      "en": "arrested",
+      "it": "arrestato"
+    },
+    {
+      "en": "begins",
+      "it": "comincia"
+    },
+    {
+      "en": "begs",
+      "it": "supplica"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "Britain",
+      "it": "Gran Bretagna"
+    },
+    {
+      "en": "broken",
+      "it": "distrutto, rotto"
+    },
+    {
+      "en": "commit",
+      "it": "commettere"
+    },
+    {
+      "en": "convinced",
+      "it": "convinto"
+    },
+    {
+      "en": "couple",
+      "it": "coppia"
+    },
+    {
+      "en": "crime",
+      "it": "crimine"
+    },
+    {
+      "en": "dangerous",
+      "it": "pericoloso"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "diary",
+      "it": "diario"
+    },
+    {
+      "en": "everywhere",
+      "it": "ovunque"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "face",
+      "it": "volto, faccia"
+    },
+    {
+      "en": "faces",
+      "it": "affronta"
+    },
+    {
+      "en": "falls",
+      "it": "cade (falls in love: si innamora)"
+    },
+    {
+      "en": "fear",
+      "it": "paura"
+    },
+    {
+      "en": "finally",
+      "it": "infine, finalmente"
+    },
+    {
+      "en": "forbidden",
+      "it": "proibito"
+    },
+    {
+      "en": "future",
+      "it": "futuro"
+    },
+    {
+      "en": "hates",
+      "it": "odia"
+    },
+    {
+      "en": "hero",
+      "it": "eroe, protagonista"
+    },
+    {
+      "en": "hides",
+      "it": "nasconde"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "invites",
+      "it": "invita"
+    },
+    {
+      "en": "keeps",
+      "it": "tiene, conserva"
+    },
+    {
+      "en": "leader",
+      "it": "capo"
+    },
+    {
+      "en": "lines",
+      "it": "righe"
+    },
+    {
+      "en": "listens",
+      "it": "ascolta"
+    },
+    {
+      "en": "meets",
+      "it": "incontra"
+    },
+    {
+      "en": "member",
+      "it": "membro"
+    },
+    {
+      "en": "newspapers",
+      "it": "giornali"
+    },
+    {
+      "en": "novel",
+      "it": "romanzo"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "owner",
+      "it": "proprietario"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "plus",
+      "it": "più"
+    },
+    {
+      "en": "police",
+      "it": "polizia"
+    },
+    {
+      "en": "posters",
+      "it": "manifesti"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "prisoner",
+      "it": "prigioniero"
+    },
+    {
+      "en": "province",
+      "it": "provincia"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "rats",
+      "it": "topi, ratti"
+    },
+    {
+      "en": "realizes",
+      "it": "capisce"
+    },
+    {
+      "en": "released",
+      "it": "rilasciato"
+    },
+    {
+      "en": "resistance",
+      "it": "resistenza"
+    },
+    {
+      "en": "rewrite",
+      "it": "riscrivere"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "ruled",
+      "it": "governato"
+    },
+    {
+      "en": "secret",
+      "it": "segreto"
+    },
+    {
+      "en": "secretly",
+      "it": "segretamente, in segreto"
+    },
+    {
+      "en": "shop",
+      "it": "negozio"
+    },
+    {
+      "en": "switched",
+      "it": "spento (switched off)"
+    },
+    {
+      "en": "tears",
+      "it": "lacrime"
+    },
+    {
+      "en": "television",
+      "it": "televisione, televisore"
+    },
+    {
+      "en": "terrified",
+      "it": "terrorizzato"
+    },
+    {
+      "en": "tortures",
+      "it": "tortura"
+    },
+    {
+      "en": "trap",
+      "it": "trappola"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "wall",
+      "it": "muro"
+    },
+    {
+      "en": "war",
+      "it": "guerra"
+    },
+    {
+      "en": "watches",
+      "it": "osserva"
+    },
+    {
+      "en": "watching",
+      "it": "guarda, osserva"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "worst",
+      "it": "peggiore"
+    },
+    {
+      "en": "1949",
+      "it": "1949"
+    },
+    {
+      "en": "101",
+      "it": "101"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso (lui)"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "whose",
+      "it": "di chi, il cui"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "makes",
+      "it": "fa, prepara"
+    },
+    {
+      "en": "taken",
+      "it": "preso"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "loves",
+      "it": "ama, adora"
+    },
+    {
+      "en": "looks",
+      "it": "guarda, sembra"
+    },
+    {
+      "en": "gives",
+      "it": "dà"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "left",
+      "it": "lasciò, partì, sinistra"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "meet",
+      "it": "incontrare, conoscere"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "ready",
+      "it": "pronto"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "picture",
+      "it": "foto, immagine"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    }
+  ]
+}

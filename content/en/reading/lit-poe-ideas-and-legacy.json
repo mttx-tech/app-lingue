@@ -1,0 +1,895 @@
+{
+  "id": "en.reading.lit-poe-ideas-and-legacy",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Poe's Ideas About Writing and His Legacy",
+  "titleIt": "Le idee di Poe sulla scrittura e la sua eredità",
+  "voice": "en-US-Neural2-D",
+  "sentences": [
+    {
+      "en": "Poe was not only a writer of stories and poems, but also one of the first serious literary critics in America.",
+      "it": "Poe non fu solo autore di racconti e poesie, ma anche uno dei primi critici letterari seri d'America."
+    },
+    {
+      "en": "He believed that a story or a poem should be short enough to be read in a single sitting, because if the reader is interrupted, the effect is lost.",
+      "it": "Pensava che un racconto o una poesia dovessero essere abbastanza brevi da leggersi in una sola volta, perché se il lettore viene interrotto l'effetto si perde."
+    },
+    {
+      "en": "The most important thing, he said, is the unity of effect: before writing the first sentence, the author should decide what single impression he wants to create, and every word should help to create it.",
+      "it": "La cosa più importante, diceva, è l'unità d'effetto: prima di scrivere la prima frase, l'autore dovrebbe decidere quale impressione vuole creare, e ogni parola dovrebbe contribuire a crearla."
+    },
+    {
+      "en": "In 1846 he published an essay called The Philosophy of Composition, in which he claimed to explain step by step how he had written The Raven.",
+      "it": "Nel 1846 pubblicò un saggio intitolato La filosofia della composizione, in cui diceva di spiegare passo per passo come aveva scritto Il corvo.",
+      "p": true
+    },
+    {
+      "en": "He said that he had chosen the length, the tone of sadness, the refrain, and even the bird logically, like a mathematician solving a problem.",
+      "it": "Disse di aver scelto la lunghezza, il tono di tristezza, il ritornello e perfino l'uccello in modo logico, come un matematico che risolve un problema."
+    },
+    {
+      "en": "He also claimed that the death of a beautiful woman is, unquestionably, the most poetical topic in the world.",
+      "it": "Sostenne anche che la morte di una bella donna è, senza alcun dubbio, il tema più poetico del mondo."
+    },
+    {
+      "en": "Many critics suspect that the essay is partly a joke, but it shows how much Poe cared about technique and control.",
+      "it": "Molti critici sospettano che il saggio sia in parte uno scherzo, ma mostra quanto Poe tenesse alla tecnica e al controllo."
+    },
+    {
+      "en": "In America, Poe was long considered a talented but unhealthy writer.",
+      "it": "In America Poe fu considerato a lungo uno scrittore di talento ma morboso.",
+      "p": true
+    },
+    {
+      "en": "His reputation was saved in France, where the poet Charles Baudelaire translated his stories and presented him as a misunderstood genius, a victim of a materialistic society.",
+      "it": "La sua reputazione fu salvata in Francia, dove il poeta Charles Baudelaire tradusse i suoi racconti e lo presentò come un genio incompreso, vittima di una società materialista."
+    },
+    {
+      "en": "Through Baudelaire, Poe influenced the French Symbolist poets and, later, writers all over Europe.",
+      "it": "Attraverso Baudelaire, Poe influenzò i poeti simbolisti francesi e, più tardi, scrittori in tutta Europa."
+    },
+    {
+      "en": "His influence on popular culture is enormous.",
+      "it": "La sua influenza sulla cultura popolare è enorme.",
+      "p": true
+    },
+    {
+      "en": "Besides inventing the detective story, he helped to shape horror fiction and wrote some of the earliest science fiction, such as stories about a balloon trip to the moon and across the Atlantic.",
+      "it": "Oltre a inventare il racconto poliziesco, contribuì a dare forma alla narrativa dell'orrore e scrisse alcune delle prime storie di fantascienza, come racconti su un viaggio in mongolfiera fino alla luna e attraverso l'Atlantico."
+    },
+    {
+      "en": "Writers such as Jules Verne, H. P. Lovecraft, and Stephen King have all acknowledged him as a master.",
+      "it": "Scrittori come Jules Verne, H. P. Lovecraft e Stephen King lo hanno tutti riconosciuto come un maestro."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "serious literary critics",
+      "it": "critici letterari seri"
+    },
+    {
+      "en": "short enough to be read",
+      "it": "abbastanza brevi da leggersi"
+    },
+    {
+      "en": "in a single sitting",
+      "it": "in una sola volta"
+    },
+    {
+      "en": "is interrupted",
+      "it": "viene interrotto"
+    },
+    {
+      "en": "the effect is lost",
+      "it": "l'effetto si perde"
+    },
+    {
+      "en": "the most important thing",
+      "it": "la cosa più importante"
+    },
+    {
+      "en": "the unity of effect",
+      "it": "l'unità d'effetto"
+    },
+    {
+      "en": "the first sentence",
+      "it": "la prima frase"
+    },
+    {
+      "en": "what single impression",
+      "it": "quale impressione"
+    },
+    {
+      "en": "help to create it",
+      "it": "contribuire a crearla"
+    },
+    {
+      "en": "The Philosophy of Composition",
+      "it": "La filosofia della composizione (saggio, 1846)"
+    },
+    {
+      "en": "claimed to explain",
+      "it": "diceva di spiegare"
+    },
+    {
+      "en": "step by step",
+      "it": "passo per passo"
+    },
+    {
+      "en": "The Raven",
+      "it": "Il corvo (poesia, 1845)"
+    },
+    {
+      "en": "the tone of sadness",
+      "it": "il tono di tristezza"
+    },
+    {
+      "en": "the refrain",
+      "it": "il ritornello"
+    },
+    {
+      "en": "a mathematician solving a problem",
+      "it": "un matematico che risolve un problema"
+    },
+    {
+      "en": "the death of a beautiful woman",
+      "it": "la morte di una bella donna"
+    },
+    {
+      "en": "unquestionably",
+      "it": "senza alcun dubbio"
+    },
+    {
+      "en": "the most poetical topic",
+      "it": "il tema più poetico"
+    },
+    {
+      "en": "partly a joke",
+      "it": "in parte uno scherzo"
+    },
+    {
+      "en": "how much Poe cared about",
+      "it": "quanto Poe tenesse a"
+    },
+    {
+      "en": "technique and control",
+      "it": "la tecnica e il controllo"
+    },
+    {
+      "en": "was long considered",
+      "it": "fu considerato a lungo"
+    },
+    {
+      "en": "a talented but unhealthy writer",
+      "it": "uno scrittore di talento ma morboso"
+    },
+    {
+      "en": "his reputation was saved",
+      "it": "la sua reputazione fu salvata"
+    },
+    {
+      "en": "Charles Baudelaire",
+      "it": "Charles Baudelaire (poeta francese)"
+    },
+    {
+      "en": "a misunderstood genius",
+      "it": "un genio incompreso"
+    },
+    {
+      "en": "a victim of a materialistic society",
+      "it": "vittima di una società materialista"
+    },
+    {
+      "en": "the French Symbolist poets",
+      "it": "i poeti simbolisti francesi"
+    },
+    {
+      "en": "all over Europe",
+      "it": "in tutta Europa"
+    },
+    {
+      "en": "popular culture",
+      "it": "cultura popolare"
+    },
+    {
+      "en": "besides inventing",
+      "it": "oltre a inventare"
+    },
+    {
+      "en": "the detective story",
+      "it": "il racconto poliziesco"
+    },
+    {
+      "en": "shape horror fiction",
+      "it": "dare forma alla narrativa dell'orrore"
+    },
+    {
+      "en": "the earliest science fiction",
+      "it": "le prime storie di fantascienza"
+    },
+    {
+      "en": "a balloon trip to the moon",
+      "it": "un viaggio in mongolfiera fino alla luna"
+    },
+    {
+      "en": "across the Atlantic",
+      "it": "attraverso l'Atlantico"
+    },
+    {
+      "en": "Jules Verne",
+      "it": "Jules Verne (scrittore francese)"
+    },
+    {
+      "en": "H. P. Lovecraft",
+      "it": "H. P. Lovecraft (scrittore americano)"
+    },
+    {
+      "en": "Stephen King",
+      "it": "Stephen King (scrittore americano)"
+    },
+    {
+      "en": "Poe",
+      "it": "Poe (cognome)"
+    },
+    {
+      "en": "Atlantic",
+      "it": "Atlantico"
+    },
+    {
+      "en": "Baudelaire",
+      "it": "Baudelaire (poeta francese)"
+    },
+    {
+      "en": "Charles",
+      "it": "Charles (nome)"
+    },
+    {
+      "en": "H",
+      "it": "H (iniziale)"
+    },
+    {
+      "en": "Jules",
+      "it": "Jules (nome)"
+    },
+    {
+      "en": "Lovecraft",
+      "it": "Lovecraft (scrittore americano)"
+    },
+    {
+      "en": "P",
+      "it": "P (iniziale)"
+    },
+    {
+      "en": "Stephen",
+      "it": "Stephen (nome)"
+    },
+    {
+      "en": "Verne",
+      "it": "Verne (scrittore francese)"
+    },
+    {
+      "en": "author",
+      "it": "autore"
+    },
+    {
+      "en": "believed",
+      "it": "credeva"
+    },
+    {
+      "en": "claimed",
+      "it": "dicevano, sostenevano"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "create",
+      "it": "creare"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "essay",
+      "it": "saggio"
+    },
+    {
+      "en": "Europe",
+      "it": "Europa"
+    },
+    {
+      "en": "explain",
+      "it": "spiegare"
+    },
+    {
+      "en": "France",
+      "it": "Francia"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "literary",
+      "it": "letterario"
+    },
+    {
+      "en": "poet",
+      "it": "poeta"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "shows",
+      "it": "mostra"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "story",
+      "it": "storia, racconto"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "writer",
+      "it": "scrittore"
+    },
+    {
+      "en": "writers",
+      "it": "scrittori"
+    },
+    {
+      "en": "writing",
+      "it": "scrittura, scrivere"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "control",
+      "it": "controllare"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "enormous",
+      "it": "enorme"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "misunderstood",
+      "it": "frainteso"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "popular",
+      "it": "apprezzato, popolare"
+    },
+    {
+      "en": "reputation",
+      "it": "reputazione"
+    },
+    {
+      "en": "step",
+      "it": "passaggio, passo"
+    },
+    {
+      "en": "America",
+      "it": "America"
+    },
+    {
+      "en": "culture",
+      "it": "cultura"
+    },
+    {
+      "en": "genius",
+      "it": "genio"
+    },
+    {
+      "en": "influence",
+      "it": "influenza"
+    },
+    {
+      "en": "poets",
+      "it": "poeti"
+    },
+    {
+      "en": "reader",
+      "it": "lettore"
+    },
+    {
+      "en": "shape",
+      "it": "dare forma"
+    },
+    {
+      "en": "single",
+      "it": "singolo, unico"
+    },
+    {
+      "en": "tone",
+      "it": "tono"
+    },
+    {
+      "en": "decide",
+      "it": "decidere"
+    },
+    {
+      "en": "king",
+      "it": "re"
+    },
+    {
+      "en": "moon",
+      "it": "luna"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "translated",
+      "it": "tradusse"
+    },
+    {
+      "en": "sentence",
+      "it": "frase"
+    },
+    {
+      "en": "victim",
+      "it": "vittima"
+    },
+    {
+      "en": "effect",
+      "it": "effetto"
+    },
+    {
+      "en": "influenced",
+      "it": "influenzò"
+    },
+    {
+      "en": "mathematician",
+      "it": "matematico"
+    },
+    {
+      "en": "solving",
+      "it": "risolvere"
+    },
+    {
+      "en": "fiction",
+      "it": "narrativa (science fiction: fantascienza)"
+    },
+    {
+      "en": "lost",
+      "it": "perduto"
+    },
+    {
+      "en": "poems",
+      "it": "poesie"
+    },
+    {
+      "en": "stories",
+      "it": "storie"
+    },
+    {
+      "en": "acknowledged",
+      "it": "riconobbero"
+    },
+    {
+      "en": "balloon",
+      "it": "mongolfiera, pallone"
+    },
+    {
+      "en": "besides",
+      "it": "oltre a"
+    },
+    {
+      "en": "bird",
+      "it": "uccello"
+    },
+    {
+      "en": "cared",
+      "it": "teneva a"
+    },
+    {
+      "en": "chosen",
+      "it": "scelto"
+    },
+    {
+      "en": "composition",
+      "it": "composizione"
+    },
+    {
+      "en": "detective",
+      "it": "investigatore, poliziesco"
+    },
+    {
+      "en": "earliest",
+      "it": "primo, più antico"
+    },
+    {
+      "en": "horror",
+      "it": "orrore"
+    },
+    {
+      "en": "impression",
+      "it": "impressione"
+    },
+    {
+      "en": "interrupted",
+      "it": "interrotto"
+    },
+    {
+      "en": "inventing",
+      "it": "inventare"
+    },
+    {
+      "en": "joke",
+      "it": "scherzo"
+    },
+    {
+      "en": "length",
+      "it": "lunghezza"
+    },
+    {
+      "en": "logically",
+      "it": "in modo logico"
+    },
+    {
+      "en": "master",
+      "it": "maestro"
+    },
+    {
+      "en": "materialistic",
+      "it": "materialista"
+    },
+    {
+      "en": "partly",
+      "it": "in parte"
+    },
+    {
+      "en": "poem",
+      "it": "poesia"
+    },
+    {
+      "en": "poetical",
+      "it": "poetico"
+    },
+    {
+      "en": "presented",
+      "it": "presentò"
+    },
+    {
+      "en": "raven",
+      "it": "corvo"
+    },
+    {
+      "en": "refrain",
+      "it": "ritornello"
+    },
+    {
+      "en": "sadness",
+      "it": "tristezza"
+    },
+    {
+      "en": "saved",
+      "it": "salvato"
+    },
+    {
+      "en": "sitting",
+      "it": "seduto (in a single sitting: in una sola volta)"
+    },
+    {
+      "en": "suspect",
+      "it": "sospettano"
+    },
+    {
+      "en": "symbolist",
+      "it": "simbolista"
+    },
+    {
+      "en": "talented",
+      "it": "di talento"
+    },
+    {
+      "en": "technique",
+      "it": "tecnica"
+    },
+    {
+      "en": "topic",
+      "it": "tema"
+    },
+    {
+      "en": "unhealthy",
+      "it": "morboso, malsano"
+    },
+    {
+      "en": "unity",
+      "it": "unità"
+    },
+    {
+      "en": "1846",
+      "it": "1846"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "across",
+      "it": "attraverso, dall'altra parte"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "short",
+      "it": "corto, breve"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "said",
+      "it": "disse, ha detto"
+    },
+    {
+      "en": "wants",
+      "it": "vuole"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "help",
+      "it": "aiutare, aiuto"
+    },
+    {
+      "en": "helped",
+      "it": "aiutò"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello"
+    },
+    {
+      "en": "trip",
+      "it": "viaggio"
+    }
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "id": "en.reading.phil-bentham-calculus",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Measuring Happiness: The Felicific Calculus",
+  "titleIt": "Misurare la felicità: il calcolo felicifico",
+  "voice": "en-GB-Wavenet-D",
+  "work": true,
+  "sentences": [
+    {
+      "en": "If the right action is the one that produces the most happiness, we need a way to measure pleasure and pain.",
+      "it": "Se l'azione giusta è quella che produce più felicità, ci serve un modo per misurare il piacere e il dolore."
+    },
+    {
+      "en": "In the Introduction, Bentham proposed a method that his followers later called the felicific calculus, from the Latin word for happiness.",
+      "it": "Nell'Introduzione Bentham propose un metodo che i suoi seguaci chiamarono poi calcolo felicifico, dalla parola latina per felicità."
+    },
+    {
+      "en": "According to Bentham, every pleasure or pain can be evaluated according to seven dimensions.",
+      "it": "Secondo Bentham ogni piacere o dolore si può valutare secondo sette dimensioni.",
+      "p": true
+    },
+    {
+      "en": "We should consider its intensity, how strong it is, and its duration, how long it lasts.",
+      "it": "Dobbiamo considerare la sua intensità, cioè quanto è forte, e la sua durata, cioè quanto dura."
+    },
+    {
+      "en": "We should also ask how certain it is, and how near or far away it is in time.",
+      "it": "Dobbiamo anche chiederci quanto è sicuro e quanto è vicino o lontano nel tempo."
+    },
+    {
+      "en": "Its fecundity is the chance that it will be followed by more pleasures of the same kind, and its purity is the chance that it will not be followed by pains.",
+      "it": "La sua fecondità è la probabilità che sia seguito da altri piaceri dello stesso tipo, e la sua purezza è la probabilità che non sia seguito da dolori."
+    },
+    {
+      "en": "Finally, its extent is the number of people it affects.",
+      "it": "Infine la sua estensione è il numero di persone che tocca."
+    },
+    {
+      "en": "A legislator should add up all the pleasures and pains that a law will cause, for everyone involved, and choose the option with the best balance.",
+      "it": "Un legislatore dovrebbe sommare tutti i piaceri e i dolori che una legge causerà, per tutte le persone coinvolte, e scegliere l'opzione con il bilancio migliore."
+    },
+    {
+      "en": "Bentham knew that exact numbers were impossible, but he thought that this way of thinking would make decisions more rational and honest.",
+      "it": "Bentham sapeva che i numeri esatti erano impossibili, ma pensava che questo modo di ragionare avrebbe reso le decisioni più razionali e oneste.",
+      "p": true
+    },
+    {
+      "en": "He also believed that all pleasures are of the same kind, so that only their quantity matters.",
+      "it": "Credeva anche che tutti i piaceri siano dello stesso tipo, quindi conta solo la loro quantità."
+    },
+    {
+      "en": "In a famous provocation, he wrote that, if the quantity of pleasure is the same, a simple children's game called pushpin is as good as poetry.",
+      "it": "In una famosa provocazione scrisse che, a parità di piacere, un semplice gioco per bambini chiamato pushpin vale quanto la poesia."
+    },
+    {
+      "en": "John Stuart Mill later disagreed, arguing that some pleasures, such as those of the mind, are higher than others.",
+      "it": "John Stuart Mill più tardi non fu d'accordo, sostenendo che alcuni piaceri, come quelli della mente, sono superiori ad altri."
+    },
+    {
+      "en": "The calculus had a radical consequence.",
+      "it": "Il calcolo aveva una conseguenza radicale.",
+      "p": true
+    },
+    {
+      "en": "If what matters is pleasure and pain, then every being that can suffer must be counted, including animals.",
+      "it": "Se ciò che conta è il piacere e il dolore, allora va contato ogni essere che può soffrire, compresi gli animali."
+    },
+    {
+      "en": "In a note that is now very famous, Bentham wrote that the question is not whether animals can reason or talk, but whether they can suffer.",
+      "it": "In una nota oggi molto famosa Bentham scrisse che la domanda non è se gli animali possano ragionare o parlare, ma se possano soffrire."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the felicific calculus",
+      "it": "il calcolo felicifico"
+    },
+    {
+      "en": "the right action",
+      "it": "l'azione giusta"
+    },
+    {
+      "en": "the most happiness",
+      "it": "più felicità"
+    },
+    {
+      "en": "a way to measure",
+      "it": "un modo per misurare"
+    },
+    {
+      "en": "the Introduction",
+      "it": "l'Introduzione (ai principi della morale e della legislazione)"
+    },
+    {
+      "en": "from the Latin word for happiness",
+      "it": "dalla parola latina per felicità (felicitas)"
+    },
+    {
+      "en": "can be evaluated",
+      "it": "si può valutare"
+    },
+    {
+      "en": "seven dimensions",
+      "it": "sette dimensioni"
+    },
+    {
+      "en": "how strong it is",
+      "it": "quanto è forte"
+    },
+    {
+      "en": "how long it lasts",
+      "it": "quanto dura"
+    },
+    {
+      "en": "how certain it is",
+      "it": "quanto è sicuro"
+    },
+    {
+      "en": "near or far away",
+      "it": "vicino o lontano"
+    },
+    {
+      "en": "in time",
+      "it": "nel tempo"
+    },
+    {
+      "en": "will be followed by",
+      "it": "sia seguito da"
+    },
+    {
+      "en": "of the same kind",
+      "it": "dello stesso tipo"
+    },
+    {
+      "en": "the number of people it affects",
+      "it": "il numero di persone che tocca"
+    },
+    {
+      "en": "add up",
+      "it": "sommare"
+    },
+    {
+      "en": "everyone involved",
+      "it": "tutte le persone coinvolte"
+    },
+    {
+      "en": "the best balance",
+      "it": "il bilancio migliore"
+    },
+    {
+      "en": "exact numbers",
+      "it": "numeri esatti"
+    },
+    {
+      "en": "this way of thinking",
+      "it": "questo modo di ragionare"
+    },
+    {
+      "en": "more rational and honest",
+      "it": "più razionali e oneste"
+    },
+    {
+      "en": "only their quantity matters",
+      "it": "conta solo la loro quantità"
+    },
+    {
+      "en": "a famous provocation",
+      "it": "una famosa provocazione"
+    },
+    {
+      "en": "the quantity of pleasure",
+      "it": "la quantità di piacere"
+    },
+    {
+      "en": "a simple children's game",
+      "it": "un semplice gioco per bambini"
+    },
+    {
+      "en": "pushpin",
+      "it": "pushpin (gioco infantile con gli spilli)"
+    },
+    {
+      "en": "is as good as poetry",
+      "it": "vale quanto la poesia"
+    },
+    {
+      "en": "John Stuart Mill",
+      "it": "John Stuart Mill (filosofo inglese)"
+    },
+    {
+      "en": "those of the mind",
+      "it": "quelli della mente"
+    },
+    {
+      "en": "higher than others",
+      "it": "superiori ad altri"
+    },
+    {
+      "en": "a radical consequence",
+      "it": "una conseguenza radicale"
+    },
+    {
+      "en": "what matters",
+      "it": "ciò che conta"
+    },
+    {
+      "en": "every being that can suffer",
+      "it": "ogni essere che può soffrire"
+    },
+    {
+      "en": "must be counted",
+      "it": "va contato"
+    },
+    {
+      "en": "including animals",
+      "it": "compresi gli animali"
+    },
+    {
+      "en": "a note that is now very famous",
+      "it": "una nota oggi molto famosa"
+    },
+    {
+      "en": "can reason or talk",
+      "it": "possano ragionare o parlare"
+    },
+    {
+      "en": "whether they can suffer",
+      "it": "se possano soffrire"
+    },
+    {
+      "en": "Bentham",
+      "it": "Bentham (cognome)"
+    },
+    {
+      "en": "John",
+      "it": "John (nome)"
+    },
+    {
+      "en": "Mill",
+      "it": "Mill (cognome)"
+    },
+    {
+      "en": "Stuart",
+      "it": "Stuart (secondo nome)"
+    },
+    {
+      "en": "animals",
+      "it": "animali"
+    },
+    {
+      "en": "believed",
+      "it": "credeva"
+    },
+    {
+      "en": "consider",
+      "it": "considerare"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "finally",
+      "it": "infine, finalmente"
+    },
+    {
+      "en": "honest",
+      "it": "onesto"
+    },
+    {
+      "en": "impossible",
+      "it": "impossibile"
+    },
+    {
+      "en": "including",
+      "it": "tra cui, compreso"
+    },
+    {
+      "en": "law",
+      "it": "legge"
+    },
+    {
+      "en": "method",
+      "it": "metodo"
+    },
+    {
+      "en": "produces",
+      "it": "produce"
+    },
+    {
+      "en": "reason",
+      "it": "ragione, motivo"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "strong",
+      "it": "forte, robusto"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "cause",
+      "it": "causa"
+    },
+    {
+      "en": "extent",
+      "it": "estensione"
+    },
+    {
+      "en": "happiness",
+      "it": "felicità"
+    },
+    {
+      "en": "higher",
+      "it": "più alto"
+    },
+    {
+      "en": "matters",
+      "it": "conta"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "note",
+      "it": "notare"
+    },
+    {
+      "en": "proposed",
+      "it": "propose, proposto"
+    },
+    {
+      "en": "action",
+      "it": "azione"
+    },
+    {
+      "en": "thinking",
+      "it": "pensare"
+    },
+    {
+      "en": "according",
+      "it": "secondo (according to)"
+    },
+    {
+      "en": "exact",
+      "it": "preciso"
+    },
+    {
+      "en": "Latin",
+      "it": "latino"
+    },
+    {
+      "en": "poetry",
+      "it": "poesia"
+    },
+    {
+      "en": "certain",
+      "it": "certo"
+    },
+    {
+      "en": "chance",
+      "it": "caso (by chance: per caso)"
+    },
+    {
+      "en": "lasts",
+      "it": "dura"
+    },
+    {
+      "en": "add",
+      "it": "sommare, aggiungere"
+    },
+    {
+      "en": "affects",
+      "it": "tocca, riguarda"
+    },
+    {
+      "en": "arguing",
+      "it": "sostenendo"
+    },
+    {
+      "en": "balance",
+      "it": "bilancio, equilibrio"
+    },
+    {
+      "en": "calculus",
+      "it": "calcolo"
+    },
+    {
+      "en": "children's",
+      "it": "per bambini"
+    },
+    {
+      "en": "choose",
+      "it": "scegliere"
+    },
+    {
+      "en": "consequence",
+      "it": "conseguenza"
+    },
+    {
+      "en": "counted",
+      "it": "contato"
+    },
+    {
+      "en": "decisions",
+      "it": "decisioni"
+    },
+    {
+      "en": "dimensions",
+      "it": "dimensioni"
+    },
+    {
+      "en": "disagreed",
+      "it": "non fu d'accordo"
+    },
+    {
+      "en": "duration",
+      "it": "durata"
+    },
+    {
+      "en": "evaluated",
+      "it": "valutato"
+    },
+    {
+      "en": "fecundity",
+      "it": "fecondità"
+    },
+    {
+      "en": "felicific",
+      "it": "felicifico (che riguarda la felicità)"
+    },
+    {
+      "en": "followed",
+      "it": "seguito"
+    },
+    {
+      "en": "followers",
+      "it": "seguaci"
+    },
+    {
+      "en": "game",
+      "it": "gioco"
+    },
+    {
+      "en": "intensity",
+      "it": "intensità"
+    },
+    {
+      "en": "introduction",
+      "it": "introduzione"
+    },
+    {
+      "en": "involved",
+      "it": "coinvolto"
+    },
+    {
+      "en": "legislator",
+      "it": "legislatore"
+    },
+    {
+      "en": "measure",
+      "it": "misura, misurare"
+    },
+    {
+      "en": "numbers",
+      "it": "numeri"
+    },
+    {
+      "en": "option",
+      "it": "opzione"
+    },
+    {
+      "en": "pain",
+      "it": "dolore"
+    },
+    {
+      "en": "pains",
+      "it": "dolori"
+    },
+    {
+      "en": "pleasure",
+      "it": "piacere"
+    },
+    {
+      "en": "pleasures",
+      "it": "piaceri"
+    },
+    {
+      "en": "provocation",
+      "it": "provocazione"
+    },
+    {
+      "en": "purity",
+      "it": "purezza"
+    },
+    {
+      "en": "quantity",
+      "it": "quantità"
+    },
+    {
+      "en": "radical",
+      "it": "radicale"
+    },
+    {
+      "en": "rational",
+      "it": "razionale"
+    },
+    {
+      "en": "suffer",
+      "it": "soffrire"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "near",
+      "it": "vicino"
+    },
+    {
+      "en": "away",
+      "it": "via, lontano"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "best",
+      "it": "il migliore, meglio"
+    },
+    {
+      "en": "seven",
+      "it": "sette"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "knew",
+      "it": "sapeva, conosceva"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "question",
+      "it": "domanda"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "need",
+      "it": "avere bisogno di, servire"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "talk",
+      "it": "parlare"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    }
+  ]
+}

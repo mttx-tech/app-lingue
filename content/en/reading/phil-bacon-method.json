@@ -1,0 +1,968 @@
+{
+  "id": "en.reading.phil-bacon-method",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Novum Organum: A New Method",
+  "titleIt": "Novum Organum: un metodo nuovo",
+  "voice": "en-GB-Neural2-O",
+  "work": true,
+  "sentences": [
+    {
+      "en": "After warning against the idols, the Novum Organum presents Bacon's positive proposal: a new method for studying nature, based on careful induction.",
+      "it": "Dopo aver messo in guardia contro gli idoli, il Novum Organum presenta la proposta positiva di Bacon: un metodo nuovo per studiare la natura, basato su un'induzione accurata."
+    },
+    {
+      "en": "Induction means reasoning from particular facts to general laws, but Bacon thought that most philosophers had used it badly.",
+      "it": "Induzione significa ragionare dai fatti particolari alle leggi generali, ma Bacon pensava che la maggior parte dei filosofi l'avesse usata male."
+    },
+    {
+      "en": "They observed a few cases and then jumped immediately to the most general conclusions, which they never tested again.",
+      "it": "Osservavano pochi casi e poi saltavano subito alle conclusioni più generali, che non verificavano mai più."
+    },
+    {
+      "en": "Bacon proposed instead to climb slowly, step by step, from observations to small generalizations, and only at the end to the most general laws.",
+      "it": "Bacon propose invece di salire lentamente, un gradino alla volta, dalle osservazioni a piccole generalizzazioni, e solo alla fine alle leggi più generali.",
+      "p": true
+    },
+    {
+      "en": "To organize the facts, he suggested three tables.",
+      "it": "Per ordinare i fatti suggerì tre tavole."
+    },
+    {
+      "en": "His famous example is heat.",
+      "it": "Il suo esempio famoso è il calore."
+    },
+    {
+      "en": "In the first table, he lists cases where heat is present, such as the sun, fire, and the body of an animal.",
+      "it": "Nella prima tavola elenca i casi in cui il calore è presente, come il sole, il fuoco e il corpo di un animale."
+    },
+    {
+      "en": "In the second, he lists similar cases where heat is absent, such as the light of the moon.",
+      "it": "Nella seconda elenca casi simili in cui il calore è assente, come la luce della luna."
+    },
+    {
+      "en": "In the third, he lists cases where heat increases or decreases, for instance when we move or when we are tired.",
+      "it": "Nella terza elenca casi in cui il calore aumenta o diminuisce, per esempio quando ci muoviamo o quando siamo stanchi."
+    },
+    {
+      "en": "By comparing the tables and excluding false explanations, he concluded that heat is a kind of motion of the small parts of bodies, an idea surprisingly close to modern physics.",
+      "it": "Confrontando le tavole ed escludendo le spiegazioni false, concluse che il calore è una specie di movimento delle piccole parti dei corpi, un'idea sorprendentemente vicina alla fisica moderna."
+    },
+    {
+      "en": "Bacon also stressed the importance of the negative instance: a single case that contradicts a theory is more powerful than many cases that agree with it.",
+      "it": "Bacon sottolineò anche l'importanza del caso negativo: un solo caso che contraddice una teoria è più forte di molti casi che la confermano.",
+      "p": true
+    },
+    {
+      "en": "He also described the crucial experiment, a test that can decide between two competing explanations.",
+      "it": "Descrisse anche l'esperimento cruciale, una prova che permette di decidere tra due spiegazioni in competizione."
+    },
+    {
+      "en": "To explain the spirit of his method, he used an image of three animals.",
+      "it": "Per spiegare lo spirito del suo metodo usò l'immagine di tre animali.",
+      "p": true
+    },
+    {
+      "en": "Pure experimenters are like ants, which only collect and use, while pure theorists are like spiders, which make webs out of their own substance.",
+      "it": "I puri sperimentatori sono come le formiche, che si limitano a raccogliere e usare, mentre i puri teorici sono come i ragni, che tessono tele con la propria sostanza."
+    },
+    {
+      "en": "The true scientist should be like the bee, which gathers material from the flowers but then transforms it by its own power.",
+      "it": "Il vero scienziato dovrebbe essere come l'ape, che raccoglie il materiale dai fiori ma poi lo trasforma con la propria capacità."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Novum Organum",
+      "it": "Novum Organum (Nuovo strumento, 1620)"
+    },
+    {
+      "en": "a new method",
+      "it": "un metodo nuovo"
+    },
+    {
+      "en": "after warning against the idols",
+      "it": "dopo aver messo in guardia contro gli idoli"
+    },
+    {
+      "en": "positive proposal",
+      "it": "proposta positiva"
+    },
+    {
+      "en": "for studying nature",
+      "it": "per studiare la natura"
+    },
+    {
+      "en": "careful induction",
+      "it": "induzione accurata"
+    },
+    {
+      "en": "reasoning from particular facts to general laws",
+      "it": "ragionare dai fatti particolari alle leggi generali"
+    },
+    {
+      "en": "used it badly",
+      "it": "l'avesse usata male"
+    },
+    {
+      "en": "a few cases",
+      "it": "pochi casi"
+    },
+    {
+      "en": "jumped immediately",
+      "it": "saltavano subito"
+    },
+    {
+      "en": "general conclusions",
+      "it": "conclusioni generali"
+    },
+    {
+      "en": "never tested again",
+      "it": "non verificavano mai più"
+    },
+    {
+      "en": "proposed instead",
+      "it": "propose invece"
+    },
+    {
+      "en": "climb slowly",
+      "it": "salire lentamente"
+    },
+    {
+      "en": "step by step",
+      "it": "un gradino alla volta"
+    },
+    {
+      "en": "small generalizations",
+      "it": "piccole generalizzazioni"
+    },
+    {
+      "en": "at the end",
+      "it": "alla fine"
+    },
+    {
+      "en": "to organize the facts",
+      "it": "per ordinare i fatti"
+    },
+    {
+      "en": "three tables",
+      "it": "tre tavole"
+    },
+    {
+      "en": "his famous example",
+      "it": "il suo esempio famoso"
+    },
+    {
+      "en": "in the first table",
+      "it": "nella prima tavola"
+    },
+    {
+      "en": "heat is present",
+      "it": "il calore è presente"
+    },
+    {
+      "en": "the body of an animal",
+      "it": "il corpo di un animale"
+    },
+    {
+      "en": "heat is absent",
+      "it": "il calore è assente"
+    },
+    {
+      "en": "the light of the moon",
+      "it": "la luce della luna"
+    },
+    {
+      "en": "increases or decreases",
+      "it": "aumenta o diminuisce"
+    },
+    {
+      "en": "for instance",
+      "it": "per esempio"
+    },
+    {
+      "en": "by comparing the tables",
+      "it": "confrontando le tavole"
+    },
+    {
+      "en": "excluding false explanations",
+      "it": "escludendo le spiegazioni false"
+    },
+    {
+      "en": "a kind of motion",
+      "it": "una specie di movimento"
+    },
+    {
+      "en": "the small parts of bodies",
+      "it": "le piccole parti dei corpi"
+    },
+    {
+      "en": "surprisingly close to",
+      "it": "sorprendentemente vicina a"
+    },
+    {
+      "en": "modern physics",
+      "it": "fisica moderna"
+    },
+    {
+      "en": "stressed the importance",
+      "it": "sottolineò l'importanza"
+    },
+    {
+      "en": "the negative instance",
+      "it": "il caso negativo"
+    },
+    {
+      "en": "a single case",
+      "it": "un solo caso"
+    },
+    {
+      "en": "agree with it",
+      "it": "la confermano"
+    },
+    {
+      "en": "the crucial experiment",
+      "it": "l'esperimento cruciale"
+    },
+    {
+      "en": "decide between",
+      "it": "decidere tra"
+    },
+    {
+      "en": "competing explanations",
+      "it": "spiegazioni in competizione"
+    },
+    {
+      "en": "the spirit of his method",
+      "it": "lo spirito del suo metodo"
+    },
+    {
+      "en": "an image of three animals",
+      "it": "l'immagine di tre animali"
+    },
+    {
+      "en": "pure experimenters",
+      "it": "puri sperimentatori"
+    },
+    {
+      "en": "like ants",
+      "it": "come le formiche"
+    },
+    {
+      "en": "collect and use",
+      "it": "raccogliere e usare"
+    },
+    {
+      "en": "pure theorists",
+      "it": "puri teorici"
+    },
+    {
+      "en": "like spiders",
+      "it": "come i ragni"
+    },
+    {
+      "en": "make webs",
+      "it": "tessono tele"
+    },
+    {
+      "en": "out of their own substance",
+      "it": "con la propria sostanza"
+    },
+    {
+      "en": "the true scientist",
+      "it": "il vero scienziato"
+    },
+    {
+      "en": "like the bee",
+      "it": "come l'ape"
+    },
+    {
+      "en": "gathers material from the flowers",
+      "it": "raccoglie il materiale dai fiori"
+    },
+    {
+      "en": "by its own power",
+      "it": "con la propria capacità"
+    },
+    {
+      "en": "Bacon",
+      "it": "Bacon (cognome)"
+    },
+    {
+      "en": "Bacon's",
+      "it": "di Bacon"
+    },
+    {
+      "en": "Novum",
+      "it": "Novum (latino: nuovo)"
+    },
+    {
+      "en": "Organum",
+      "it": "Organum (latino: strumento)"
+    },
+    {
+      "en": "animal",
+      "it": "animale"
+    },
+    {
+      "en": "animals",
+      "it": "animali"
+    },
+    {
+      "en": "described",
+      "it": "descrisse"
+    },
+    {
+      "en": "explain",
+      "it": "spiegare"
+    },
+    {
+      "en": "facts",
+      "it": "fatti"
+    },
+    {
+      "en": "false",
+      "it": "falso"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "heat",
+      "it": "caldo, calore"
+    },
+    {
+      "en": "means",
+      "it": "significa"
+    },
+    {
+      "en": "method",
+      "it": "metodo"
+    },
+    {
+      "en": "parts",
+      "it": "parti"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "present",
+      "it": "presente"
+    },
+    {
+      "en": "similar",
+      "it": "simile"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "warning",
+      "it": "avvertimento"
+    },
+    {
+      "en": "based",
+      "it": "basato"
+    },
+    {
+      "en": "example",
+      "it": "esempio"
+    },
+    {
+      "en": "image",
+      "it": "immagine"
+    },
+    {
+      "en": "laws",
+      "it": "leggi"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "particular",
+      "it": "particolare"
+    },
+    {
+      "en": "philosophers",
+      "it": "filosofi"
+    },
+    {
+      "en": "powerful",
+      "it": "potente"
+    },
+    {
+      "en": "proposed",
+      "it": "propose, proposto"
+    },
+    {
+      "en": "reasoning",
+      "it": "ragionamento"
+    },
+    {
+      "en": "step",
+      "it": "passaggio, passo"
+    },
+    {
+      "en": "suggested",
+      "it": "suggerì"
+    },
+    {
+      "en": "theory",
+      "it": "teoria"
+    },
+    {
+      "en": "idols",
+      "it": "idoli"
+    },
+    {
+      "en": "single",
+      "it": "singolo, unico"
+    },
+    {
+      "en": "spirit",
+      "it": "spirito"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "absent",
+      "it": "assente"
+    },
+    {
+      "en": "agree",
+      "it": "essere d'accordo, confermare"
+    },
+    {
+      "en": "ants",
+      "it": "formiche"
+    },
+    {
+      "en": "badly",
+      "it": "male"
+    },
+    {
+      "en": "bee",
+      "it": "ape"
+    },
+    {
+      "en": "bodies",
+      "it": "corpi"
+    },
+    {
+      "en": "body",
+      "it": "corpo"
+    },
+    {
+      "en": "careful",
+      "it": "accurato, attento"
+    },
+    {
+      "en": "case",
+      "it": "caso"
+    },
+    {
+      "en": "cases",
+      "it": "casi, cause"
+    },
+    {
+      "en": "climb",
+      "it": "salire"
+    },
+    {
+      "en": "collect",
+      "it": "raccogliere"
+    },
+    {
+      "en": "comparing",
+      "it": "confrontare"
+    },
+    {
+      "en": "competing",
+      "it": "in competizione"
+    },
+    {
+      "en": "concluded",
+      "it": "concluse"
+    },
+    {
+      "en": "conclusions",
+      "it": "conclusioni"
+    },
+    {
+      "en": "contradicts",
+      "it": "contraddice"
+    },
+    {
+      "en": "crucial",
+      "it": "cruciale"
+    },
+    {
+      "en": "decide",
+      "it": "decidere"
+    },
+    {
+      "en": "decreases",
+      "it": "diminuisce"
+    },
+    {
+      "en": "excluding",
+      "it": "escludendo"
+    },
+    {
+      "en": "experiment",
+      "it": "esperimento"
+    },
+    {
+      "en": "experimenters",
+      "it": "sperimentatori"
+    },
+    {
+      "en": "explanations",
+      "it": "spiegazioni"
+    },
+    {
+      "en": "fire",
+      "it": "fuoco"
+    },
+    {
+      "en": "flowers",
+      "it": "fiori"
+    },
+    {
+      "en": "gathers",
+      "it": "raccoglie"
+    },
+    {
+      "en": "general",
+      "it": "generale"
+    },
+    {
+      "en": "generalizations",
+      "it": "generalizzazioni"
+    },
+    {
+      "en": "immediately",
+      "it": "subito"
+    },
+    {
+      "en": "importance",
+      "it": "importanza"
+    },
+    {
+      "en": "increases",
+      "it": "aumenta"
+    },
+    {
+      "en": "induction",
+      "it": "induzione"
+    },
+    {
+      "en": "instance",
+      "it": "caso, esempio"
+    },
+    {
+      "en": "jumped",
+      "it": "saltavano"
+    },
+    {
+      "en": "light",
+      "it": "luce"
+    },
+    {
+      "en": "lists",
+      "it": "elenca"
+    },
+    {
+      "en": "material",
+      "it": "materiale"
+    },
+    {
+      "en": "moon",
+      "it": "luna"
+    },
+    {
+      "en": "motion",
+      "it": "movimento, moto"
+    },
+    {
+      "en": "negative",
+      "it": "negativo"
+    },
+    {
+      "en": "observations",
+      "it": "osservazioni"
+    },
+    {
+      "en": "observed",
+      "it": "osservavano"
+    },
+    {
+      "en": "organize",
+      "it": "ordinare, organizzare"
+    },
+    {
+      "en": "physics",
+      "it": "fisica"
+    },
+    {
+      "en": "positive",
+      "it": "positivo"
+    },
+    {
+      "en": "presents",
+      "it": "presenta"
+    },
+    {
+      "en": "proposal",
+      "it": "proposta"
+    },
+    {
+      "en": "pure",
+      "it": "puro"
+    },
+    {
+      "en": "scientist",
+      "it": "scienziato"
+    },
+    {
+      "en": "spiders",
+      "it": "ragni"
+    },
+    {
+      "en": "stressed",
+      "it": "sottolineò"
+    },
+    {
+      "en": "studying",
+      "it": "studiare"
+    },
+    {
+      "en": "substance",
+      "it": "sostanza"
+    },
+    {
+      "en": "sun",
+      "it": "sole"
+    },
+    {
+      "en": "surprisingly",
+      "it": "sorprendentemente"
+    },
+    {
+      "en": "table",
+      "it": "tavola, tabella"
+    },
+    {
+      "en": "tables",
+      "it": "tavole, tabelle"
+    },
+    {
+      "en": "test",
+      "it": "prova, verificare"
+    },
+    {
+      "en": "tested",
+      "it": "verificato"
+    },
+    {
+      "en": "theorists",
+      "it": "teorici"
+    },
+    {
+      "en": "transforms",
+      "it": "trasforma"
+    },
+    {
+      "en": "webs",
+      "it": "ragnatele, tele"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "used",
+      "it": "usato (used to: abitudine passata)"
+    },
+    {
+      "en": "close",
+      "it": "chiudere, vicino"
+    },
+    {
+      "en": "move",
+      "it": "trasferirsi, muovere"
+    },
+    {
+      "en": "tired",
+      "it": "stanco"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    }
+  ]
+}

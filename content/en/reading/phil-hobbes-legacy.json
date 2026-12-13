@@ -1,0 +1,903 @@
+{
+  "id": "en.reading.phil-hobbes-legacy",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Hobbes's Legacy",
+  "titleIt": "L'eredità di Hobbes",
+  "voice": "en-GB-Wavenet-O",
+  "sentences": [
+    {
+      "en": "In his own time, Hobbes was one of the most attacked thinkers in Europe.",
+      "it": "Ai suoi tempi Hobbes fu uno dei pensatori più attaccati d'Europa."
+    },
+    {
+      "en": "Churchmen called him an atheist, royalists called him a traitor, and dozens of books were written to refute him.",
+      "it": "Gli uomini di Chiesa lo chiamavano ateo, i monarchici lo chiamavano traditore, e furono scritti decine di libri per confutarlo."
+    },
+    {
+      "en": "After the Great Fire of London in 1666, some members of Parliament even suggested that books like Leviathan had made God angry, and Hobbes burned some of his papers out of fear.",
+      "it": "Dopo il grande incendio di Londra del 1666, alcuni membri del Parlamento arrivarono a suggerire che libri come il Leviatano avessero fatto arrabbiare Dio, e Hobbes bruciò alcune delle sue carte per paura."
+    },
+    {
+      "en": "Yet his influence on later political thought was enormous.",
+      "it": "Eppure la sua influenza sul pensiero politico successivo fu enorme.",
+      "p": true
+    },
+    {
+      "en": "He was the first great philosopher to explain the state not as a gift from God or a natural fact, but as a human creation based on the agreement of free and equal individuals.",
+      "it": "Fu il primo grande filosofo a spiegare lo Stato non come un dono di Dio o un fatto naturale, ma come una creazione umana basata sull'accordo di individui liberi e uguali."
+    },
+    {
+      "en": "This idea of the social contract was taken up by John Locke and later by the French philosopher Jean-Jacques Rousseau, who reached very different conclusions.",
+      "it": "Questa idea del contratto sociale fu ripresa da John Locke e più tardi dal filosofo francese Jean-Jacques Rousseau, che arrivarono a conclusioni molto diverse."
+    },
+    {
+      "en": "Locke argued that a government that violates our natural rights can be resisted, while Rousseau thought that human beings were peaceful in the state of nature and were corrupted by society.",
+      "it": "Locke sostenne che a un governo che viola i nostri diritti naturali si può resistere, mentre Rousseau pensava che gli esseri umani fossero pacifici nello stato di natura e che la società li avesse corrotti."
+    },
+    {
+      "en": "Paradoxically, many elements of modern liberal democracy come from Hobbes, even though he defended absolute power.",
+      "it": "Paradossalmente, molti elementi della democrazia liberale moderna vengono da Hobbes, anche se lui difendeva il potere assoluto.",
+      "p": true
+    },
+    {
+      "en": "He insisted that all people are equal, that the state exists to protect individuals, and that where the law is silent, citizens are free to do as they like.",
+      "it": "Insisteva che tutte le persone sono uguali, che lo Stato esiste per proteggere gli individui, e che dove la legge tace i cittadini sono liberi di fare come vogliono."
+    },
+    {
+      "en": "Today the adjective Hobbesian is used to describe any situation of brutal competition without rules.",
+      "it": "Oggi l'aggettivo hobbesiano si usa per descrivere qualsiasi situazione di competizione brutale senza regole.",
+      "p": true
+    },
+    {
+      "en": "Scholars of international relations often apply his ideas to the world of nations, where there is no global sovereign above the states.",
+      "it": "Gli studiosi di relazioni internazionali applicano spesso le sue idee al mondo delle nazioni, dove non esiste un sovrano globale al di sopra degli Stati."
+    },
+    {
+      "en": "Whenever a country falls into civil war and its government collapses, Hobbes's picture of the state of nature suddenly seems much less abstract.",
+      "it": "Ogni volta che un paese cade nella guerra civile e il suo governo crolla, il quadro dello stato di natura di Hobbes sembra all'improvviso molto meno astratto."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "in his own time",
+      "it": "ai suoi tempi"
+    },
+    {
+      "en": "the most attacked thinkers",
+      "it": "i pensatori più attaccati"
+    },
+    {
+      "en": "an atheist",
+      "it": "un ateo"
+    },
+    {
+      "en": "a traitor",
+      "it": "un traditore"
+    },
+    {
+      "en": "dozens of books",
+      "it": "decine di libri"
+    },
+    {
+      "en": "to refute him",
+      "it": "per confutarlo"
+    },
+    {
+      "en": "the Great Fire of London",
+      "it": "il grande incendio di Londra"
+    },
+    {
+      "en": "members of Parliament",
+      "it": "membri del Parlamento"
+    },
+    {
+      "en": "made God angry",
+      "it": "fatto arrabbiare Dio"
+    },
+    {
+      "en": "out of fear",
+      "it": "per paura"
+    },
+    {
+      "en": "later political thought",
+      "it": "pensiero politico successivo"
+    },
+    {
+      "en": "a gift from God",
+      "it": "un dono di Dio"
+    },
+    {
+      "en": "a natural fact",
+      "it": "un fatto naturale"
+    },
+    {
+      "en": "a human creation",
+      "it": "una creazione umana"
+    },
+    {
+      "en": "based on the agreement",
+      "it": "basata sull'accordo"
+    },
+    {
+      "en": "free and equal individuals",
+      "it": "individui liberi e uguali"
+    },
+    {
+      "en": "the social contract",
+      "it": "il contratto sociale"
+    },
+    {
+      "en": "was taken up by",
+      "it": "fu ripreso da"
+    },
+    {
+      "en": "John Locke",
+      "it": "John Locke (filosofo inglese)"
+    },
+    {
+      "en": "Jean-Jacques Rousseau",
+      "it": "Jean-Jacques Rousseau (filosofo ginevrino)"
+    },
+    {
+      "en": "reached very different conclusions",
+      "it": "arrivarono a conclusioni molto diverse"
+    },
+    {
+      "en": "violates our natural rights",
+      "it": "viola i nostri diritti naturali"
+    },
+    {
+      "en": "can be resisted",
+      "it": "si può resistere"
+    },
+    {
+      "en": "the state of nature",
+      "it": "lo stato di natura"
+    },
+    {
+      "en": "were corrupted by society",
+      "it": "la società li aveva corrotti"
+    },
+    {
+      "en": "modern liberal democracy",
+      "it": "la democrazia liberale moderna"
+    },
+    {
+      "en": "even though",
+      "it": "anche se"
+    },
+    {
+      "en": "absolute power",
+      "it": "potere assoluto"
+    },
+    {
+      "en": "to protect individuals",
+      "it": "per proteggere gli individui"
+    },
+    {
+      "en": "the law is silent",
+      "it": "la legge tace"
+    },
+    {
+      "en": "free to do as they like",
+      "it": "liberi di fare come vogliono"
+    },
+    {
+      "en": "brutal competition without rules",
+      "it": "competizione brutale senza regole"
+    },
+    {
+      "en": "international relations",
+      "it": "relazioni internazionali"
+    },
+    {
+      "en": "apply his ideas",
+      "it": "applicano le sue idee"
+    },
+    {
+      "en": "the world of nations",
+      "it": "il mondo delle nazioni"
+    },
+    {
+      "en": "global sovereign",
+      "it": "sovrano globale"
+    },
+    {
+      "en": "above the states",
+      "it": "al di sopra degli Stati"
+    },
+    {
+      "en": "falls into civil war",
+      "it": "cade nella guerra civile"
+    },
+    {
+      "en": "collapses",
+      "it": "crolla"
+    },
+    {
+      "en": "much less abstract",
+      "it": "molto meno astratto"
+    },
+    {
+      "en": "Hobbes",
+      "it": "Hobbes (cognome)"
+    },
+    {
+      "en": "Hobbes's",
+      "it": "di Hobbes"
+    },
+    {
+      "en": "Hobbesian",
+      "it": "hobbesiano"
+    },
+    {
+      "en": "Jean-Jacques",
+      "it": "Jean-Jacques (nome)"
+    },
+    {
+      "en": "John",
+      "it": "John (nome)"
+    },
+    {
+      "en": "Leviathan",
+      "it": "Leviatano"
+    },
+    {
+      "en": "Locke",
+      "it": "Locke (filosofo inglese)"
+    },
+    {
+      "en": "Rousseau",
+      "it": "Rousseau (filosofo ginevrino)"
+    },
+    {
+      "en": "abstract",
+      "it": "astratto"
+    },
+    {
+      "en": "adjective",
+      "it": "aggettivo"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "citizens",
+      "it": "cittadini"
+    },
+    {
+      "en": "civil",
+      "it": "civile"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "defended",
+      "it": "difendevano"
+    },
+    {
+      "en": "describe",
+      "it": "descrivere"
+    },
+    {
+      "en": "equal",
+      "it": "uguale"
+    },
+    {
+      "en": "Europe",
+      "it": "Europa"
+    },
+    {
+      "en": "explain",
+      "it": "spiegare"
+    },
+    {
+      "en": "falls",
+      "it": "cade (falls in love: si innamora)"
+    },
+    {
+      "en": "fear",
+      "it": "paura"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "government",
+      "it": "governo"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "insisted",
+      "it": "insisteva"
+    },
+    {
+      "en": "law",
+      "it": "legge"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "political",
+      "it": "politico"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "rules",
+      "it": "regole"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "state",
+      "it": "Stato, affermare"
+    },
+    {
+      "en": "suddenly",
+      "it": "all'improvviso"
+    },
+    {
+      "en": "war",
+      "it": "guerra"
+    },
+    {
+      "en": "whenever",
+      "it": "ogni volta che"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "argued",
+      "it": "sostenne"
+    },
+    {
+      "en": "based",
+      "it": "basato"
+    },
+    {
+      "en": "beings",
+      "it": "esseri"
+    },
+    {
+      "en": "competition",
+      "it": "concorrenza"
+    },
+    {
+      "en": "enormous",
+      "it": "enorme"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "gift",
+      "it": "dono"
+    },
+    {
+      "en": "individuals",
+      "it": "individui"
+    },
+    {
+      "en": "members",
+      "it": "membri"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "nations",
+      "it": "nazioni"
+    },
+    {
+      "en": "natural",
+      "it": "naturale"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "papers",
+      "it": "carte, documenti"
+    },
+    {
+      "en": "philosopher",
+      "it": "filosofo"
+    },
+    {
+      "en": "scholars",
+      "it": "studiosi"
+    },
+    {
+      "en": "seems",
+      "it": "sembra"
+    },
+    {
+      "en": "situation",
+      "it": "situazione"
+    },
+    {
+      "en": "suggested",
+      "it": "suggerì"
+    },
+    {
+      "en": "thinkers",
+      "it": "pensatori"
+    },
+    {
+      "en": "exists",
+      "it": "esiste"
+    },
+    {
+      "en": "fact",
+      "it": "fatto"
+    },
+    {
+      "en": "God",
+      "it": "Dio"
+    },
+    {
+      "en": "influence",
+      "it": "influenza"
+    },
+    {
+      "en": "states",
+      "it": "stati"
+    },
+    {
+      "en": "conclusions",
+      "it": "conclusioni"
+    },
+    {
+      "en": "fire",
+      "it": "fuoco"
+    },
+    {
+      "en": "Parliament",
+      "it": "Parlamento"
+    },
+    {
+      "en": "peaceful",
+      "it": "pacifico"
+    },
+    {
+      "en": "reached",
+      "it": "raggiunse"
+    },
+    {
+      "en": "absolute",
+      "it": "assoluto"
+    },
+    {
+      "en": "agreement",
+      "it": "accordo"
+    },
+    {
+      "en": "angry",
+      "it": "arrabbiato"
+    },
+    {
+      "en": "apply",
+      "it": "applicare"
+    },
+    {
+      "en": "atheist",
+      "it": "ateo"
+    },
+    {
+      "en": "attacked",
+      "it": "attaccato"
+    },
+    {
+      "en": "brutal",
+      "it": "brutale"
+    },
+    {
+      "en": "burned",
+      "it": "bruciò"
+    },
+    {
+      "en": "churchmen",
+      "it": "uomini di Chiesa"
+    },
+    {
+      "en": "contract",
+      "it": "contratto"
+    },
+    {
+      "en": "corrupted",
+      "it": "corrotto"
+    },
+    {
+      "en": "creation",
+      "it": "creazione"
+    },
+    {
+      "en": "democracy",
+      "it": "democrazia"
+    },
+    {
+      "en": "dozens",
+      "it": "decine"
+    },
+    {
+      "en": "elements",
+      "it": "elementi"
+    },
+    {
+      "en": "global",
+      "it": "globale"
+    },
+    {
+      "en": "international",
+      "it": "internazionale"
+    },
+    {
+      "en": "liberal",
+      "it": "liberale"
+    },
+    {
+      "en": "paradoxically",
+      "it": "paradossalmente"
+    },
+    {
+      "en": "protect",
+      "it": "proteggere"
+    },
+    {
+      "en": "refute",
+      "it": "confutare"
+    },
+    {
+      "en": "relations",
+      "it": "relazioni"
+    },
+    {
+      "en": "resisted",
+      "it": "resistere (can be resisted: si può resistere)"
+    },
+    {
+      "en": "rights",
+      "it": "diritti"
+    },
+    {
+      "en": "royalists",
+      "it": "monarchici"
+    },
+    {
+      "en": "silent",
+      "it": "silenzioso (is silent: tace)"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "sovereign",
+      "it": "sovrano"
+    },
+    {
+      "en": "traitor",
+      "it": "traditore"
+    },
+    {
+      "en": "violates",
+      "it": "viola"
+    },
+    {
+      "en": "1666",
+      "it": "1666"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "though",
+      "it": "però, anche se"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "great",
+      "it": "ottimo, fantastico"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "taken",
+      "it": "preso"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "used",
+      "it": "usato (used to: abitudine passata)"
+    },
+    {
+      "en": "picture",
+      "it": "foto, immagine"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    }
+  ]
+}

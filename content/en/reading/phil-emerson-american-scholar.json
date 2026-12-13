@@ -1,0 +1,928 @@
+{
+  "id": "en.reading.phil-emerson-american-scholar",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The American Scholar",
+  "titleIt": "Lo studioso americano",
+  "voice": "en-US-Wavenet-D",
+  "work": true,
+  "sentences": [
+    {
+      "en": "On August 31, 1837, Emerson gave a speech at Harvard to the Phi Beta Kappa Society, an association of the best students, and called it The American Scholar.",
+      "it": "Il 31 agosto 1837 Emerson tenne un discorso a Harvard davanti alla Phi Beta Kappa Society, un'associazione dei migliori studenti, e lo intitolò Lo studioso americano."
+    },
+    {
+      "en": "Its message was that the United States had been politically independent for sixty years, but was still culturally dependent on Europe.",
+      "it": "Il suo messaggio era che gli Stati Uniti erano politicamente indipendenti da sessant'anni, ma ancora culturalmente dipendenti dall'Europa."
+    },
+    {
+      "en": "American writers imitated English models, and American students learned to admire the past instead of thinking for themselves.",
+      "it": "Gli scrittori americani imitavano i modelli inglesi, e gli studenti americani imparavano ad ammirare il passato invece di pensare con la propria testa."
+    },
+    {
+      "en": "Emerson begins with an old fable: in the beginning, the gods divided Man into many men, so that he could be more useful, just as the hand is divided into fingers.",
+      "it": "Emerson comincia con una vecchia favola: all'inizio gli dei divisero l'Uomo in tanti uomini, perché potesse essere più utile, così come la mano è divisa in dita.",
+      "p": true
+    },
+    {
+      "en": "The problem is that each person has become only a part, such as a farmer, a lawyer, or a sailor, and has forgotten the whole.",
+      "it": "Il problema è che ogni persona è diventata solo una parte, come un contadino, un avvocato o un marinaio, e ha dimenticato l'insieme."
+    },
+    {
+      "en": "The true scholar, therefore, should not be a mere thinker or a bookworm, but what Emerson calls Man Thinking.",
+      "it": "Il vero studioso, quindi, non dovrebbe essere un semplice pensatore o un topo di biblioteca, ma quello che Emerson chiama l'Uomo che pensa."
+    },
+    {
+      "en": "He then describes three influences that educate the scholar.",
+      "it": "Descrive poi tre influenze che educano lo studioso.",
+      "p": true
+    },
+    {
+      "en": "The first is nature, which the scholar must study until he discovers that its laws are also the laws of his own mind.",
+      "it": "La prima è la natura, che lo studioso deve studiare finché scopre che le sue leggi sono anche le leggi della propria mente."
+    },
+    {
+      "en": "The second is books, which are useful when they inspire us, but dangerous when we treat them as idols.",
+      "it": "La seconda sono i libri, utili quando ci ispirano, ma pericolosi quando li trattiamo come idoli."
+    },
+    {
+      "en": "Books are for the scholar's idle times, Emerson says; when he can read God directly, he should not waste time reading other men's transcripts of their readings.",
+      "it": "I libri sono per i momenti d'ozio dello studioso, dice Emerson; quando può leggere Dio direttamente, non dovrebbe perdere tempo a leggere le trascrizioni che altri uomini hanno fatto delle loro letture."
+    },
+    {
+      "en": "The third influence is action, because thought without experience is weak, and life itself is the scholar's dictionary.",
+      "it": "La terza influenza è l'azione, perché il pensiero senza esperienza è debole, e la vita stessa è il dizionario dello studioso."
+    },
+    {
+      "en": "The speech ends with a call to independence: we will walk on our own feet, work with our own hands, and speak our own minds.",
+      "it": "Il discorso si chiude con un appello all'indipendenza: cammineremo con i nostri piedi, lavoreremo con le nostre mani e diremo quello che pensiamo.",
+      "p": true
+    },
+    {
+      "en": "The writer Oliver Wendell Holmes, who was in the audience, later called it America's intellectual Declaration of Independence.",
+      "it": "Lo scrittore Oliver Wendell Holmes, che era tra il pubblico, la definì più tardi la Dichiarazione d'indipendenza intellettuale dell'America."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "The American Scholar",
+      "it": "Lo studioso americano (discorso del 1837)"
+    },
+    {
+      "en": "on August 31, 1837",
+      "it": "il 31 agosto 1837"
+    },
+    {
+      "en": "gave a speech",
+      "it": "tenne un discorso"
+    },
+    {
+      "en": "Phi Beta Kappa Society",
+      "it": "Phi Beta Kappa Society (associazione universitaria)"
+    },
+    {
+      "en": "an association of the best students",
+      "it": "un'associazione dei migliori studenti"
+    },
+    {
+      "en": "politically independent",
+      "it": "politicamente indipendenti"
+    },
+    {
+      "en": "for sixty years",
+      "it": "da sessant'anni"
+    },
+    {
+      "en": "culturally dependent on Europe",
+      "it": "culturalmente dipendenti dall'Europa"
+    },
+    {
+      "en": "English models",
+      "it": "modelli inglesi"
+    },
+    {
+      "en": "instead of thinking for themselves",
+      "it": "invece di pensare con la propria testa"
+    },
+    {
+      "en": "an old fable",
+      "it": "una vecchia favola"
+    },
+    {
+      "en": "in the beginning",
+      "it": "all'inizio"
+    },
+    {
+      "en": "divided Man into many men",
+      "it": "divisero l'Uomo in tanti uomini"
+    },
+    {
+      "en": "so that he could be more useful",
+      "it": "perché potesse essere più utile"
+    },
+    {
+      "en": "just as",
+      "it": "così come"
+    },
+    {
+      "en": "is divided into fingers",
+      "it": "è divisa in dita"
+    },
+    {
+      "en": "only a part",
+      "it": "solo una parte"
+    },
+    {
+      "en": "has forgotten the whole",
+      "it": "ha dimenticato l'insieme"
+    },
+    {
+      "en": "the true scholar",
+      "it": "il vero studioso"
+    },
+    {
+      "en": "a mere thinker",
+      "it": "un semplice pensatore"
+    },
+    {
+      "en": "a bookworm",
+      "it": "un topo di biblioteca"
+    },
+    {
+      "en": "Man Thinking",
+      "it": "l'Uomo che pensa"
+    },
+    {
+      "en": "three influences",
+      "it": "tre influenze"
+    },
+    {
+      "en": "his own mind",
+      "it": "la propria mente"
+    },
+    {
+      "en": "treat them as idols",
+      "it": "li trattiamo come idoli"
+    },
+    {
+      "en": "the scholar's idle times",
+      "it": "i momenti d'ozio dello studioso"
+    },
+    {
+      "en": "read God directly",
+      "it": "leggere Dio direttamente"
+    },
+    {
+      "en": "other men's transcripts of their readings",
+      "it": "le trascrizioni che altri uomini hanno fatto delle loro letture"
+    },
+    {
+      "en": "thought without experience",
+      "it": "il pensiero senza esperienza"
+    },
+    {
+      "en": "life itself",
+      "it": "la vita stessa"
+    },
+    {
+      "en": "the scholar's dictionary",
+      "it": "il dizionario dello studioso"
+    },
+    {
+      "en": "ends with a call to independence",
+      "it": "si chiude con un appello all'indipendenza"
+    },
+    {
+      "en": "walk on our own feet",
+      "it": "cammineremo con i nostri piedi"
+    },
+    {
+      "en": "work with our own hands",
+      "it": "lavoreremo con le nostre mani"
+    },
+    {
+      "en": "speak our own minds",
+      "it": "diremo quello che pensiamo"
+    },
+    {
+      "en": "Oliver Wendell Holmes",
+      "it": "Oliver Wendell Holmes (scrittore e medico americano)"
+    },
+    {
+      "en": "in the audience",
+      "it": "tra il pubblico"
+    },
+    {
+      "en": "America's intellectual Declaration of Independence",
+      "it": "la Dichiarazione d'indipendenza intellettuale dell'America"
+    },
+    {
+      "en": "Emerson",
+      "it": "Emerson (cognome)"
+    },
+    {
+      "en": "Harvard",
+      "it": "Harvard (università)"
+    },
+    {
+      "en": "Phi",
+      "it": "Phi (lettera greca)"
+    },
+    {
+      "en": "Beta",
+      "it": "Beta (lettera greca)"
+    },
+    {
+      "en": "Kappa",
+      "it": "Kappa (lettera greca)"
+    },
+    {
+      "en": "Oliver",
+      "it": "Oliver (nome)"
+    },
+    {
+      "en": "Wendell",
+      "it": "Wendell (secondo nome)"
+    },
+    {
+      "en": "Holmes",
+      "it": "Holmes (cognome)"
+    },
+    {
+      "en": "August",
+      "it": "agosto"
+    },
+    {
+      "en": "begins",
+      "it": "comincia"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "dangerous",
+      "it": "pericoloso"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "divided",
+      "it": "diviso"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "Europe",
+      "it": "Europa"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "fable",
+      "it": "favola"
+    },
+    {
+      "en": "farmer",
+      "it": "contadino"
+    },
+    {
+      "en": "inspire",
+      "it": "ispirano"
+    },
+    {
+      "en": "men",
+      "it": "uomini"
+    },
+    {
+      "en": "message",
+      "it": "messaggio"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "writer",
+      "it": "scrittore"
+    },
+    {
+      "en": "writers",
+      "it": "scrittori"
+    },
+    {
+      "en": "admire",
+      "it": "ammirare"
+    },
+    {
+      "en": "declaration",
+      "it": "dichiarazione"
+    },
+    {
+      "en": "hand",
+      "it": "mano"
+    },
+    {
+      "en": "independence",
+      "it": "indipendenza"
+    },
+    {
+      "en": "laws",
+      "it": "leggi"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "students",
+      "it": "studenti"
+    },
+    {
+      "en": "united",
+      "it": "univa"
+    },
+    {
+      "en": "waste",
+      "it": "sprecare, perdere"
+    },
+    {
+      "en": "action",
+      "it": "azione"
+    },
+    {
+      "en": "America's",
+      "it": "dell'America"
+    },
+    {
+      "en": "association",
+      "it": "associazione"
+    },
+    {
+      "en": "audience",
+      "it": "pubblico"
+    },
+    {
+      "en": "beginning",
+      "it": "inizio"
+    },
+    {
+      "en": "bookworm",
+      "it": "topo di biblioteca"
+    },
+    {
+      "en": "culturally",
+      "it": "culturalmente"
+    },
+    {
+      "en": "dependent",
+      "it": "dipendente"
+    },
+    {
+      "en": "dictionary",
+      "it": "dizionario"
+    },
+    {
+      "en": "directly",
+      "it": "direttamente"
+    },
+    {
+      "en": "discovers",
+      "it": "scopre"
+    },
+    {
+      "en": "educate",
+      "it": "educano"
+    },
+    {
+      "en": "ends",
+      "it": "finisce, si chiude"
+    },
+    {
+      "en": "feet",
+      "it": "piedi"
+    },
+    {
+      "en": "fingers",
+      "it": "dita"
+    },
+    {
+      "en": "forgotten",
+      "it": "dimenticato"
+    },
+    {
+      "en": "God",
+      "it": "Dio"
+    },
+    {
+      "en": "gods",
+      "it": "dei"
+    },
+    {
+      "en": "hands",
+      "it": "mani"
+    },
+    {
+      "en": "idle",
+      "it": "ozioso"
+    },
+    {
+      "en": "idols",
+      "it": "idoli"
+    },
+    {
+      "en": "imitated",
+      "it": "imitavano"
+    },
+    {
+      "en": "independent",
+      "it": "indipendente"
+    },
+    {
+      "en": "influence",
+      "it": "influenza"
+    },
+    {
+      "en": "influences",
+      "it": "influenze"
+    },
+    {
+      "en": "intellectual",
+      "it": "intellettuale"
+    },
+    {
+      "en": "lawyer",
+      "it": "avvocato"
+    },
+    {
+      "en": "men's",
+      "it": "degli uomini"
+    },
+    {
+      "en": "mere",
+      "it": "semplice"
+    },
+    {
+      "en": "minds",
+      "it": "menti"
+    },
+    {
+      "en": "models",
+      "it": "modelli"
+    },
+    {
+      "en": "politically",
+      "it": "politicamente"
+    },
+    {
+      "en": "reading",
+      "it": "leggere"
+    },
+    {
+      "en": "readings",
+      "it": "letture"
+    },
+    {
+      "en": "sailor",
+      "it": "marinaio"
+    },
+    {
+      "en": "scholar",
+      "it": "studioso"
+    },
+    {
+      "en": "scholar's",
+      "it": "dello studioso"
+    },
+    {
+      "en": "speech",
+      "it": "discorso"
+    },
+    {
+      "en": "states",
+      "it": "stati"
+    },
+    {
+      "en": "therefore",
+      "it": "dunque, quindi"
+    },
+    {
+      "en": "thinker",
+      "it": "pensatore"
+    },
+    {
+      "en": "thinking",
+      "it": "pensare"
+    },
+    {
+      "en": "times",
+      "it": "tempi, momenti"
+    },
+    {
+      "en": "transcripts",
+      "it": "trascrizioni"
+    },
+    {
+      "en": "treat",
+      "it": "trattare"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "weak",
+      "it": "debole"
+    },
+    {
+      "en": "31",
+      "it": "31"
+    },
+    {
+      "en": "1837",
+      "it": "1837"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "themselves",
+      "it": "se stessi (loro)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "best",
+      "it": "il migliore, meglio"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "gave",
+      "it": "diede, ha dato"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "calls",
+      "it": "chiama"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "speak",
+      "it": "parlare"
+    },
+    {
+      "en": "walk",
+      "it": "camminare"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "learned",
+      "it": "imparò, imparato"
+    },
+    {
+      "en": "study",
+      "it": "studiare"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "sixty",
+      "it": "sessanta"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    }
+  ]
+}

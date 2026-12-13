@@ -1,0 +1,916 @@
+{
+  "id": "en.reading.phil-smith-sympathy",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Theory of Moral Sentiments: Sympathy and the Impartial Spectator",
+  "titleIt": "Teoria dei sentimenti morali: la simpatia e lo spettatore imparziale",
+  "voice": "en-GB-Neural2-D",
+  "work": true,
+  "sentences": [
+    {
+      "en": "Smith's first book, The Theory of Moral Sentiments, published in 1759, asks a simple question: where do our moral judgments come from?",
+      "it": "Il primo libro di Smith, la Teoria dei sentimenti morali, pubblicato nel 1759, si pone una domanda semplice: da dove vengono i nostri giudizi morali?"
+    },
+    {
+      "en": "His answer begins with an observation about human nature.",
+      "it": "La sua risposta parte da un'osservazione sulla natura umana."
+    },
+    {
+      "en": "However selfish we may be, he writes, we are naturally interested in the fortunes of other people, and their happiness matters to us even when we gain nothing from it.",
+      "it": "Per quanto possiamo essere egoisti, scrive, ci interessiamo per natura alle sorti degli altri, e la loro felicità conta per noi anche quando non ne ricaviamo niente."
+    },
+    {
+      "en": "Smith calls this capacity sympathy, but he means something wider than pity.",
+      "it": "Smith chiama questa capacità simpatia, ma intende qualcosa di più ampio della pietà.",
+      "p": true
+    },
+    {
+      "en": "Sympathy is our ability to share any feeling of another person by imagining ourselves in their situation.",
+      "it": "La simpatia è la capacità di condividere qualsiasi sentimento di un'altra persona immaginandoci nella sua situazione."
+    },
+    {
+      "en": "When we see someone about to be hit on the leg, we pull back our own leg, and when we read about a hero's courage, we feel a little of his pride.",
+      "it": "Quando vediamo qualcuno che sta per essere colpito a una gamba, ritiriamo la nostra, e quando leggiamo del coraggio di un eroe ne proviamo un po' dell'orgoglio."
+    },
+    {
+      "en": "We approve of other people's feelings when we can share them, and we disapprove when their anger or grief seems out of proportion to its cause.",
+      "it": "Approviamo i sentimenti degli altri quando riusciamo a condividerli, e li disapproviamo quando la loro rabbia o il loro dolore ci sembrano sproporzionati rispetto alla causa."
+    },
+    {
+      "en": "Since we all want the approval of others, we slowly learn to look at our own behavior through their eyes.",
+      "it": "Poiché tutti desideriamo l'approvazione degli altri, impariamo a poco a poco a guardare il nostro comportamento con i loro occhi.",
+      "p": true
+    },
+    {
+      "en": "From this experience, Smith says, each of us develops an inner judge, which he calls the impartial spectator.",
+      "it": "Da questa esperienza, dice Smith, ognuno di noi sviluppa un giudice interiore, che lui chiama lo spettatore imparziale."
+    },
+    {
+      "en": "It is an imaginary person who knows all the facts but has no personal interest in the situation, and it tells us how a fair observer would judge what we do.",
+      "it": "È una persona immaginaria che conosce tutti i fatti ma non ha alcun interesse personale nella situazione, e ci dice come giudicherebbe ciò che facciamo un osservatore equo."
+    },
+    {
+      "en": "When we are tempted to sacrifice others for our own small advantage, this voice of conscience reminds us that we are only one person among many.",
+      "it": "Quando siamo tentati di sacrificare gli altri per un nostro piccolo vantaggio, questa voce della coscienza ci ricorda che siamo solo una persona tra tante."
+    },
+    {
+      "en": "In this way, Smith explains morality without relying on religion or abstract reasoning alone.",
+      "it": "In questo modo Smith spiega la morale senza basarsi solo sulla religione o sul ragionamento astratto.",
+      "p": true
+    },
+    {
+      "en": "Our sense of right and wrong grows out of everyday life in society, from the countless moments in which we judge others and are judged by them.",
+      "it": "Il nostro senso del bene e del male nasce dalla vita quotidiana in società, dagli innumerevoli momenti in cui giudichiamo gli altri e veniamo giudicati da loro."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "The Theory of Moral Sentiments",
+      "it": "Teoria dei sentimenti morali (1759)"
+    },
+    {
+      "en": "the impartial spectator",
+      "it": "lo spettatore imparziale"
+    },
+    {
+      "en": "impartial spectator",
+      "it": "spettatore imparziale"
+    },
+    {
+      "en": "Smith's first book",
+      "it": "il primo libro di Smith"
+    },
+    {
+      "en": "asks a simple question",
+      "it": "si pone una domanda semplice"
+    },
+    {
+      "en": "moral judgments",
+      "it": "giudizi morali"
+    },
+    {
+      "en": "come from",
+      "it": "vengono da"
+    },
+    {
+      "en": "human nature",
+      "it": "natura umana"
+    },
+    {
+      "en": "however selfish we may be",
+      "it": "per quanto possiamo essere egoisti"
+    },
+    {
+      "en": "the fortunes of other people",
+      "it": "le sorti degli altri"
+    },
+    {
+      "en": "matters to us",
+      "it": "conta per noi"
+    },
+    {
+      "en": "we gain nothing from it",
+      "it": "non ne ricaviamo niente"
+    },
+    {
+      "en": "wider than pity",
+      "it": "più ampio della pietà"
+    },
+    {
+      "en": "another person",
+      "it": "un'altra persona"
+    },
+    {
+      "en": "by imagining ourselves",
+      "it": "immaginandoci"
+    },
+    {
+      "en": "about to be hit",
+      "it": "che sta per essere colpito"
+    },
+    {
+      "en": "pull back",
+      "it": "ritiriamo"
+    },
+    {
+      "en": "a hero's courage",
+      "it": "il coraggio di un eroe"
+    },
+    {
+      "en": "approve of",
+      "it": "approviamo"
+    },
+    {
+      "en": "other people's feelings",
+      "it": "i sentimenti degli altri"
+    },
+    {
+      "en": "out of proportion to",
+      "it": "sproporzionati rispetto a"
+    },
+    {
+      "en": "since we all want",
+      "it": "poiché tutti desideriamo"
+    },
+    {
+      "en": "the approval of others",
+      "it": "l'approvazione degli altri"
+    },
+    {
+      "en": "look at our own behavior",
+      "it": "guardare il nostro comportamento"
+    },
+    {
+      "en": "through their eyes",
+      "it": "con i loro occhi"
+    },
+    {
+      "en": "each of us",
+      "it": "ognuno di noi"
+    },
+    {
+      "en": "inner judge",
+      "it": "giudice interiore"
+    },
+    {
+      "en": "has no personal interest",
+      "it": "non ha alcun interesse personale"
+    },
+    {
+      "en": "fair observer",
+      "it": "osservatore equo"
+    },
+    {
+      "en": "are tempted to",
+      "it": "siamo tentati di"
+    },
+    {
+      "en": "for our own small advantage",
+      "it": "per un nostro piccolo vantaggio"
+    },
+    {
+      "en": "this voice of conscience",
+      "it": "questa voce della coscienza"
+    },
+    {
+      "en": "one person among many",
+      "it": "una persona tra tante"
+    },
+    {
+      "en": "in this way",
+      "it": "in questo modo"
+    },
+    {
+      "en": "without relying on",
+      "it": "senza basarsi su"
+    },
+    {
+      "en": "abstract reasoning",
+      "it": "ragionamento astratto"
+    },
+    {
+      "en": "right and wrong",
+      "it": "il bene e il male"
+    },
+    {
+      "en": "grows out of",
+      "it": "nasce da"
+    },
+    {
+      "en": "everyday life",
+      "it": "vita quotidiana"
+    },
+    {
+      "en": "countless moments",
+      "it": "innumerevoli momenti"
+    },
+    {
+      "en": "are judged by them",
+      "it": "veniamo giudicati da loro"
+    },
+    {
+      "en": "Smith",
+      "it": "Smith (cognome)"
+    },
+    {
+      "en": "Smith's",
+      "it": "di Smith"
+    },
+    {
+      "en": "hero's",
+      "it": "di un eroe"
+    },
+    {
+      "en": "ability",
+      "it": "capacità"
+    },
+    {
+      "en": "abstract",
+      "it": "astratto"
+    },
+    {
+      "en": "begins",
+      "it": "comincia"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "everyday",
+      "it": "di tutti i giorni, quotidiano"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "facts",
+      "it": "fatti"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "imaginary",
+      "it": "immaginario"
+    },
+    {
+      "en": "means",
+      "it": "significa"
+    },
+    {
+      "en": "moral",
+      "it": "morale"
+    },
+    {
+      "en": "personal",
+      "it": "personale"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "sense",
+      "it": "senso"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "advantage",
+      "it": "vantaggio"
+    },
+    {
+      "en": "anger",
+      "it": "rabbia"
+    },
+    {
+      "en": "approval",
+      "it": "approvazione"
+    },
+    {
+      "en": "approve",
+      "it": "approvare"
+    },
+    {
+      "en": "behavior",
+      "it": "comportamento"
+    },
+    {
+      "en": "capacity",
+      "it": "capacità"
+    },
+    {
+      "en": "cause",
+      "it": "causa"
+    },
+    {
+      "en": "conscience",
+      "it": "coscienza"
+    },
+    {
+      "en": "countless",
+      "it": "innumerevoli"
+    },
+    {
+      "en": "courage",
+      "it": "coraggio"
+    },
+    {
+      "en": "develops",
+      "it": "sviluppa"
+    },
+    {
+      "en": "disapprove",
+      "it": "disapprovare"
+    },
+    {
+      "en": "fair",
+      "it": "giusto, equo"
+    },
+    {
+      "en": "feeling",
+      "it": "sentimento"
+    },
+    {
+      "en": "feelings",
+      "it": "sentimenti"
+    },
+    {
+      "en": "fortunes",
+      "it": "sorti"
+    },
+    {
+      "en": "gain",
+      "it": "ricavare, guadagnare"
+    },
+    {
+      "en": "grief",
+      "it": "dolore"
+    },
+    {
+      "en": "grows",
+      "it": "cresce, nasce"
+    },
+    {
+      "en": "happiness",
+      "it": "felicità"
+    },
+    {
+      "en": "hit",
+      "it": "colpito"
+    },
+    {
+      "en": "imagining",
+      "it": "immaginare"
+    },
+    {
+      "en": "impartial",
+      "it": "imparziale"
+    },
+    {
+      "en": "inner",
+      "it": "interiore"
+    },
+    {
+      "en": "interest",
+      "it": "interesse"
+    },
+    {
+      "en": "interested",
+      "it": "interessato"
+    },
+    {
+      "en": "judge",
+      "it": "giudice, giudicare"
+    },
+    {
+      "en": "judged",
+      "it": "giudicato"
+    },
+    {
+      "en": "judgments",
+      "it": "giudizi"
+    },
+    {
+      "en": "leg",
+      "it": "gamba"
+    },
+    {
+      "en": "matters",
+      "it": "conta"
+    },
+    {
+      "en": "moments",
+      "it": "momenti"
+    },
+    {
+      "en": "morality",
+      "it": "morale"
+    },
+    {
+      "en": "naturally",
+      "it": "per natura, naturalmente"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "observation",
+      "it": "osservazione"
+    },
+    {
+      "en": "observer",
+      "it": "osservatore"
+    },
+    {
+      "en": "people's",
+      "it": "delle persone"
+    },
+    {
+      "en": "pity",
+      "it": "pietà"
+    },
+    {
+      "en": "pride",
+      "it": "orgoglio"
+    },
+    {
+      "en": "proportion",
+      "it": "proporzione"
+    },
+    {
+      "en": "pull",
+      "it": "tirare"
+    },
+    {
+      "en": "reasoning",
+      "it": "ragionamento"
+    },
+    {
+      "en": "religion",
+      "it": "religione"
+    },
+    {
+      "en": "relying",
+      "it": "basarsi"
+    },
+    {
+      "en": "reminds",
+      "it": "ricorda"
+    },
+    {
+      "en": "sacrifice",
+      "it": "sacrificare"
+    },
+    {
+      "en": "seems",
+      "it": "sembra"
+    },
+    {
+      "en": "selfish",
+      "it": "egoista"
+    },
+    {
+      "en": "sentiments",
+      "it": "sentimenti"
+    },
+    {
+      "en": "share",
+      "it": "condividere"
+    },
+    {
+      "en": "situation",
+      "it": "situazione"
+    },
+    {
+      "en": "spectator",
+      "it": "spettatore"
+    },
+    {
+      "en": "sympathy",
+      "it": "simpatia, partecipazione emotiva"
+    },
+    {
+      "en": "tempted",
+      "it": "tentato"
+    },
+    {
+      "en": "theory",
+      "it": "teoria"
+    },
+    {
+      "en": "voice",
+      "it": "voce"
+    },
+    {
+      "en": "wider",
+      "it": "più ampio"
+    },
+    {
+      "en": "writes",
+      "it": "scrive"
+    },
+    {
+      "en": "1759",
+      "it": "1759"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "ourselves",
+      "it": "noi stessi"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "among",
+      "it": "tra (più di due)"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "wrong",
+      "it": "sbagliato"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "question",
+      "it": "domanda"
+    },
+    {
+      "en": "answer",
+      "it": "risposta"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "tells",
+      "it": "dice, racconta"
+    },
+    {
+      "en": "knows",
+      "it": "sa, conosce"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "look",
+      "it": "guardare, sembrare"
+    },
+    {
+      "en": "feel",
+      "it": "sentire, sentirsi"
+    },
+    {
+      "en": "calls",
+      "it": "chiama"
+    },
+    {
+      "en": "asks",
+      "it": "chiede"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "learn",
+      "it": "imparare"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

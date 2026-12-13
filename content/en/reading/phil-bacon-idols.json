@@ -1,0 +1,924 @@
+{
+  "id": "en.reading.phil-bacon-idols",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Novum Organum: The Idols of the Mind",
+  "titleIt": "Novum Organum: gli idoli della mente",
+  "voice": "en-GB-Neural2-O",
+  "work": true,
+  "sentences": [
+    {
+      "en": "Novum Organum, published in Latin in 1620, means \"new instrument,\" and the title is a direct challenge to Aristotle, whose books on logic were known as the Organon.",
+      "it": "Novum Organum, pubblicato in latino nel 1620, significa «nuovo strumento», e il titolo è una sfida diretta ad Aristotele, i cui libri di logica erano noti come Organon."
+    },
+    {
+      "en": "The book is written as a series of short numbered paragraphs called aphorisms, and its first part explains why human beings so often get things wrong.",
+      "it": "Il libro è scritto come una serie di brevi paragrafi numerati chiamati aforismi, e la prima parte spiega perché gli esseri umani sbagliano così spesso."
+    },
+    {
+      "en": "Before we can build a new science, Bacon says, we must clear the mind of the false images that fill it, which he calls idols.",
+      "it": "Prima di poter costruire una nuova scienza, dice Bacon, dobbiamo liberare la mente dalle false immagini che la riempiono, che lui chiama idoli."
+    },
+    {
+      "en": "He describes four kinds.",
+      "it": "Ne descrive quattro tipi."
+    },
+    {
+      "en": "The idols of the tribe are errors that all human beings share because of our nature.",
+      "it": "Gli idoli della tribù sono errori che tutti gli esseri umani condividono a causa della nostra natura.",
+      "p": true
+    },
+    {
+      "en": "For example, we see more order in the world than really exists, and we remember the cases that confirm our beliefs while we forget the cases that contradict them.",
+      "it": "Per esempio, vediamo nel mondo più ordine di quanto ne esista davvero, e ricordiamo i casi che confermano le nostre convinzioni mentre dimentichiamo quelli che le contraddicono."
+    },
+    {
+      "en": "Bacon tells of a man who was shown the pictures of sailors who had prayed and survived a shipwreck, and who asked where the pictures were of those who had prayed and drowned.",
+      "it": "Bacon racconta di un uomo a cui mostrarono i ritratti dei marinai che avevano pregato ed erano sopravvissuti a un naufragio, e che chiese dove fossero i ritratti di quelli che avevano pregato ed erano annegati."
+    },
+    {
+      "en": "Today psychologists call this tendency confirmation bias.",
+      "it": "Oggi gli psicologi chiamano questa tendenza bias di conferma."
+    },
+    {
+      "en": "The idols of the cave are the errors of each individual, who lives, as it were, in his own private cave.",
+      "it": "Gli idoli della caverna sono gli errori di ogni individuo, che vive, per così dire, nella propria caverna privata.",
+      "p": true
+    },
+    {
+      "en": "Our education, our character, and the books we happen to love all distort the way we see things.",
+      "it": "L'educazione, il carattere e i libri che ci capita di amare distorcono tutti il nostro modo di vedere le cose."
+    },
+    {
+      "en": "The idols of the marketplace come from language, because words are created for daily conversation and are often vague or refer to things that do not exist.",
+      "it": "Gli idoli del mercato vengono dal linguaggio, perché le parole nascono per la conversazione di tutti i giorni e sono spesso vaghe o si riferiscono a cose che non esistono."
+    },
+    {
+      "en": "Finally, the idols of the theater come from philosophical systems, which Bacon compares to stage plays that create fictional worlds.",
+      "it": "Infine gli idoli del teatro vengono dai sistemi filosofici, che Bacon paragona a spettacoli teatrali che creano mondi immaginari."
+    },
+    {
+      "en": "This analysis is one of the first serious studies of the ways in which the mind deceives itself.",
+      "it": "Questa analisi è uno dei primi studi seri sui modi in cui la mente inganna se stessa.",
+      "p": true
+    },
+    {
+      "en": "Its lesson is still valid: before trusting our conclusions, we should ask which idol might be guiding us.",
+      "it": "La sua lezione vale ancora: prima di fidarci delle nostre conclusioni, dovremmo chiederci quale idolo ci stia guidando."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Novum Organum",
+      "it": "Novum Organum (Nuovo strumento, 1620)"
+    },
+    {
+      "en": "published in Latin",
+      "it": "pubblicato in latino"
+    },
+    {
+      "en": "new instrument",
+      "it": "nuovo strumento"
+    },
+    {
+      "en": "a direct challenge to Aristotle",
+      "it": "una sfida diretta ad Aristotele"
+    },
+    {
+      "en": "whose books on logic",
+      "it": "i cui libri di logica"
+    },
+    {
+      "en": "were known as",
+      "it": "erano noti come"
+    },
+    {
+      "en": "the Organon",
+      "it": "l'Organon (le opere di logica di Aristotele)"
+    },
+    {
+      "en": "a series of short numbered paragraphs",
+      "it": "una serie di brevi paragrafi numerati"
+    },
+    {
+      "en": "human beings",
+      "it": "esseri umani"
+    },
+    {
+      "en": "get things wrong",
+      "it": "sbagliano"
+    },
+    {
+      "en": "clear the mind of",
+      "it": "liberare la mente da"
+    },
+    {
+      "en": "false images",
+      "it": "false immagini"
+    },
+    {
+      "en": "four kinds",
+      "it": "quattro tipi"
+    },
+    {
+      "en": "the idols of the tribe",
+      "it": "gli idoli della tribù"
+    },
+    {
+      "en": "because of our nature",
+      "it": "a causa della nostra natura"
+    },
+    {
+      "en": "for example",
+      "it": "per esempio"
+    },
+    {
+      "en": "more order",
+      "it": "più ordine"
+    },
+    {
+      "en": "than really exists",
+      "it": "di quanto ne esista davvero"
+    },
+    {
+      "en": "confirm our beliefs",
+      "it": "confermano le nostre convinzioni"
+    },
+    {
+      "en": "tells of a man",
+      "it": "racconta di un uomo"
+    },
+    {
+      "en": "was shown the pictures",
+      "it": "gli mostrarono i ritratti"
+    },
+    {
+      "en": "survived a shipwreck",
+      "it": "erano sopravvissuti a un naufragio"
+    },
+    {
+      "en": "prayed and drowned",
+      "it": "avevano pregato ed erano annegati"
+    },
+    {
+      "en": "confirmation bias",
+      "it": "bias di conferma (tendenza a cercare conferme)"
+    },
+    {
+      "en": "the idols of the cave",
+      "it": "gli idoli della caverna"
+    },
+    {
+      "en": "as it were",
+      "it": "per così dire"
+    },
+    {
+      "en": "his own private cave",
+      "it": "la propria caverna privata"
+    },
+    {
+      "en": "the books we happen to love",
+      "it": "i libri che ci capita di amare"
+    },
+    {
+      "en": "distort the way we see things",
+      "it": "distorcono il nostro modo di vedere le cose"
+    },
+    {
+      "en": "the idols of the marketplace",
+      "it": "gli idoli del mercato"
+    },
+    {
+      "en": "daily conversation",
+      "it": "conversazione di tutti i giorni"
+    },
+    {
+      "en": "refer to things that do not exist",
+      "it": "si riferiscono a cose che non esistono"
+    },
+    {
+      "en": "the idols of the theater",
+      "it": "gli idoli del teatro"
+    },
+    {
+      "en": "philosophical systems",
+      "it": "sistemi filosofici"
+    },
+    {
+      "en": "stage plays",
+      "it": "spettacoli teatrali"
+    },
+    {
+      "en": "fictional worlds",
+      "it": "mondi immaginari"
+    },
+    {
+      "en": "one of the first serious studies",
+      "it": "uno dei primi studi seri"
+    },
+    {
+      "en": "the mind deceives itself",
+      "it": "la mente inganna se stessa"
+    },
+    {
+      "en": "is still valid",
+      "it": "vale ancora"
+    },
+    {
+      "en": "before trusting our conclusions",
+      "it": "prima di fidarci delle nostre conclusioni"
+    },
+    {
+      "en": "might be guiding us",
+      "it": "ci stia guidando"
+    },
+    {
+      "en": "Bacon",
+      "it": "Bacon (cognome)"
+    },
+    {
+      "en": "Aristotle",
+      "it": "Aristotele"
+    },
+    {
+      "en": "Novum",
+      "it": "Novum (latino: nuovo)"
+    },
+    {
+      "en": "Organum",
+      "it": "Organum (latino: strumento)"
+    },
+    {
+      "en": "Organon",
+      "it": "Organon (opere di logica di Aristotele)"
+    },
+    {
+      "en": "beliefs",
+      "it": "convinzioni"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro"
+    },
+    {
+      "en": "create",
+      "it": "creare"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "exist",
+      "it": "esistere, esistono"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "false",
+      "it": "falso"
+    },
+    {
+      "en": "finally",
+      "it": "infine, finalmente"
+    },
+    {
+      "en": "happen",
+      "it": "succedere"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "language",
+      "it": "linguaggio, lingua"
+    },
+    {
+      "en": "lesson",
+      "it": "lezione"
+    },
+    {
+      "en": "logic",
+      "it": "logica"
+    },
+    {
+      "en": "means",
+      "it": "significa"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "survived",
+      "it": "sopravvisse"
+    },
+    {
+      "en": "systems",
+      "it": "sistemi"
+    },
+    {
+      "en": "vague",
+      "it": "vago"
+    },
+    {
+      "en": "ways",
+      "it": "modi"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "analysis",
+      "it": "analisi"
+    },
+    {
+      "en": "beings",
+      "it": "esseri"
+    },
+    {
+      "en": "build",
+      "it": "costruire"
+    },
+    {
+      "en": "conversation",
+      "it": "conversazione"
+    },
+    {
+      "en": "example",
+      "it": "esempio"
+    },
+    {
+      "en": "individual",
+      "it": "individuale"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "order",
+      "it": "ordine (in order to: per)"
+    },
+    {
+      "en": "share",
+      "it": "condividere"
+    },
+    {
+      "en": "studies",
+      "it": "studia"
+    },
+    {
+      "en": "tendency",
+      "it": "tendenza"
+    },
+    {
+      "en": "title",
+      "it": "titolo"
+    },
+    {
+      "en": "compares",
+      "it": "paragona"
+    },
+    {
+      "en": "contradict",
+      "it": "contraddire"
+    },
+    {
+      "en": "exists",
+      "it": "esiste"
+    },
+    {
+      "en": "fill",
+      "it": "riempire"
+    },
+    {
+      "en": "idols",
+      "it": "idoli"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "trusting",
+      "it": "fidarsi"
+    },
+    {
+      "en": "aphorisms",
+      "it": "aforismi"
+    },
+    {
+      "en": "bias",
+      "it": "pregiudizio, distorsione"
+    },
+    {
+      "en": "cases",
+      "it": "casi, cause"
+    },
+    {
+      "en": "cave",
+      "it": "caverna"
+    },
+    {
+      "en": "challenge",
+      "it": "sfida"
+    },
+    {
+      "en": "character",
+      "it": "carattere"
+    },
+    {
+      "en": "conclusions",
+      "it": "conclusioni"
+    },
+    {
+      "en": "confirm",
+      "it": "confermare"
+    },
+    {
+      "en": "confirmation",
+      "it": "conferma"
+    },
+    {
+      "en": "created",
+      "it": "creato"
+    },
+    {
+      "en": "daily",
+      "it": "quotidiano"
+    },
+    {
+      "en": "deceives",
+      "it": "inganna"
+    },
+    {
+      "en": "direct",
+      "it": "diretto"
+    },
+    {
+      "en": "distort",
+      "it": "distorcono"
+    },
+    {
+      "en": "drowned",
+      "it": "annegato"
+    },
+    {
+      "en": "education",
+      "it": "educazione, istruzione"
+    },
+    {
+      "en": "errors",
+      "it": "errori"
+    },
+    {
+      "en": "fictional",
+      "it": "immaginario"
+    },
+    {
+      "en": "guiding",
+      "it": "guidare"
+    },
+    {
+      "en": "idol",
+      "it": "idolo"
+    },
+    {
+      "en": "images",
+      "it": "immagini"
+    },
+    {
+      "en": "instrument",
+      "it": "strumento"
+    },
+    {
+      "en": "kinds",
+      "it": "tipi"
+    },
+    {
+      "en": "Latin",
+      "it": "latino"
+    },
+    {
+      "en": "marketplace",
+      "it": "mercato, piazza del mercato"
+    },
+    {
+      "en": "numbered",
+      "it": "numerato"
+    },
+    {
+      "en": "paragraphs",
+      "it": "paragrafi"
+    },
+    {
+      "en": "philosophical",
+      "it": "filosofico"
+    },
+    {
+      "en": "prayed",
+      "it": "pregato"
+    },
+    {
+      "en": "psychologists",
+      "it": "psicologi"
+    },
+    {
+      "en": "refer",
+      "it": "riferirsi"
+    },
+    {
+      "en": "sailors",
+      "it": "marinai"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "series",
+      "it": "serie"
+    },
+    {
+      "en": "shipwreck",
+      "it": "naufragio"
+    },
+    {
+      "en": "shown",
+      "it": "mostrato"
+    },
+    {
+      "en": "stage",
+      "it": "palcoscenico"
+    },
+    {
+      "en": "theater",
+      "it": "teatro"
+    },
+    {
+      "en": "tribe",
+      "it": "tribù"
+    },
+    {
+      "en": "valid",
+      "it": "valido"
+    },
+    {
+      "en": "worlds",
+      "it": "mondi"
+    },
+    {
+      "en": "1620",
+      "it": "1620"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "whose",
+      "it": "di chi, il cui"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe, forse"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "short",
+      "it": "corto, breve"
+    },
+    {
+      "en": "wrong",
+      "it": "sbagliato"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "get",
+      "it": "prendere, ottenere, arrivare, diventare"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "tells",
+      "it": "dice, racconta"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "lives",
+      "it": "vive, abita"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "calls",
+      "it": "chiama"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "ask",
+      "it": "chiedere"
+    },
+    {
+      "en": "asked",
+      "it": "chiese, chiesto"
+    },
+    {
+      "en": "plays",
+      "it": "gioca"
+    },
+    {
+      "en": "remember",
+      "it": "ricordare"
+    },
+    {
+      "en": "forget",
+      "it": "dimenticare"
+    },
+    {
+      "en": "pictures",
+      "it": "foto"
+    },
+    {
+      "en": "private",
+      "it": "privato"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    }
+  ]
+}

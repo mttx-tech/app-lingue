@@ -1,0 +1,947 @@
+{
+  "id": "en.reading.lit-dickinson-legacy",
+  "level": "B2",
+  "topic": "authors",
+  "title": "How Emily Dickinson Was Discovered",
+  "titleIt": "Come fu scoperta Emily Dickinson",
+  "voice": "en-US-Neural2-H",
+  "sentences": [
+    {
+      "en": "When Emily Dickinson died in 1886, almost nobody outside her family and a few friends knew that she was a poet.",
+      "it": "Quando Emily Dickinson morì, nel 1886, quasi nessuno al di fuori della famiglia e di pochi amici sapeva che era una poetessa."
+    },
+    {
+      "en": "She had asked her sister Lavinia to burn her letters, and Lavinia obeyed, but she found no instructions about the poems.",
+      "it": "Aveva chiesto alla sorella Lavinia di bruciare le sue lettere, e Lavinia obbedì, ma non trovò istruzioni sulle poesie."
+    },
+    {
+      "en": "In a chest in Emily's bedroom she discovered about forty small booklets, which Emily had made herself by copying her poems on sheets of paper and sewing them together with thread.",
+      "it": "In un baule nella camera di Emily scoprì una quarantina di libretti, che Emily aveva fatto da sé copiando le poesie su fogli di carta e cucendoli insieme con il filo.",
+      "p": true
+    },
+    {
+      "en": "There were also hundreds of other poems written on loose sheets, on the backs of envelopes, and on scraps of paper.",
+      "it": "C'erano anche centinaia di altre poesie scritte su fogli sciolti, sul retro di buste e su pezzetti di carta."
+    },
+    {
+      "en": "Lavinia decided that the world should read them.",
+      "it": "Lavinia decise che il mondo doveva leggerle."
+    },
+    {
+      "en": "The first selection was published in 1890, edited by Higginson and by Mabel Loomis Todd, a friend of the family.",
+      "it": "La prima scelta fu pubblicata nel 1890, curata da Higginson e da Mabel Loomis Todd, un'amica di famiglia.",
+      "p": true
+    },
+    {
+      "en": "To make the poems more acceptable to the public, they gave them titles, corrected the rhymes and punctuation, and sometimes changed words.",
+      "it": "Per rendere le poesie più accettabili per il pubblico, diedero loro dei titoli, corressero le rime e la punteggiatura e a volte cambiarono delle parole."
+    },
+    {
+      "en": "The book was an unexpected success and was reprinted many times in its first two years, and more volumes followed.",
+      "it": "Il libro ebbe un successo inatteso e fu ristampato molte volte nei primi due anni, e seguirono altri volumi."
+    },
+    {
+      "en": "However, a bitter quarrel between Mabel Loomis Todd and the Dickinson family, partly caused by a love affair between Mabel and Emily's brother Austin, divided the manuscripts for decades.",
+      "it": "Tuttavia un'aspra lite tra Mabel Loomis Todd e la famiglia Dickinson, causata in parte da una relazione amorosa tra Mabel e il fratello di Emily, Austin, divise i manoscritti per decenni."
+    },
+    {
+      "en": "Only in 1955 did the scholar Thomas H. Johnson publish a complete edition of all her poems, with her original dashes and capitals, numbered in the order in which he thought they had been written.",
+      "it": "Solo nel 1955 lo studioso Thomas H. Johnson pubblicò un'edizione completa di tutte le sue poesie, con le lineette e le maiuscole originali, numerate nell'ordine in cui pensava che fossero state scritte.",
+      "p": true
+    },
+    {
+      "en": "Since then, Emily Dickinson has been recognized, together with Walt Whitman, as one of the two founders of modern American poetry.",
+      "it": "Da allora Emily Dickinson è stata riconosciuta, insieme a Walt Whitman, come uno dei due fondatori della poesia americana moderna."
+    },
+    {
+      "en": "The two poets never met and were completely different: Whitman wrote long, open lines for the crowd, while Dickinson wrote short, secret poems for herself.",
+      "it": "I due poeti non si incontrarono mai ed erano del tutto diversi: Whitman scriveva versi lunghi e aperti per la folla, mentre Dickinson scriveva poesie brevi e segrete per se stessa."
+    },
+    {
+      "en": "Her house in Amherst is now a museum, and the woman who hid her poems in a chest is today one of the most read poets in the world.",
+      "it": "La sua casa di Amherst oggi è un museo, e la donna che nascondeva le sue poesie in un baule è oggi una delle poetesse più lette al mondo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "almost nobody",
+      "it": "quasi nessuno"
+    },
+    {
+      "en": "outside her family",
+      "it": "al di fuori della famiglia"
+    },
+    {
+      "en": "a few friends",
+      "it": "pochi amici"
+    },
+    {
+      "en": "to burn her letters",
+      "it": "di bruciare le sue lettere"
+    },
+    {
+      "en": "found no instructions",
+      "it": "non trovò istruzioni"
+    },
+    {
+      "en": "in a chest",
+      "it": "in un baule"
+    },
+    {
+      "en": "Emily's bedroom",
+      "it": "la camera di Emily"
+    },
+    {
+      "en": "about forty small booklets",
+      "it": "una quarantina di libretti"
+    },
+    {
+      "en": "had made herself",
+      "it": "aveva fatto da sé"
+    },
+    {
+      "en": "sheets of paper",
+      "it": "fogli di carta"
+    },
+    {
+      "en": "sewing them together with thread",
+      "it": "cucendoli insieme con il filo"
+    },
+    {
+      "en": "loose sheets",
+      "it": "fogli sciolti"
+    },
+    {
+      "en": "the backs of envelopes",
+      "it": "il retro di buste"
+    },
+    {
+      "en": "scraps of paper",
+      "it": "pezzetti di carta"
+    },
+    {
+      "en": "the world should read them",
+      "it": "il mondo doveva leggerle"
+    },
+    {
+      "en": "the first selection",
+      "it": "la prima scelta"
+    },
+    {
+      "en": "edited by",
+      "it": "curata da"
+    },
+    {
+      "en": "Higginson",
+      "it": "Higginson (scrittore, amico di Emily)"
+    },
+    {
+      "en": "Mabel Loomis Todd",
+      "it": "Mabel Loomis Todd (curatrice delle prime edizioni)"
+    },
+    {
+      "en": "a friend of the family",
+      "it": "un'amica di famiglia"
+    },
+    {
+      "en": "more acceptable to the public",
+      "it": "più accettabili per il pubblico"
+    },
+    {
+      "en": "gave them titles",
+      "it": "diedero loro dei titoli"
+    },
+    {
+      "en": "an unexpected success",
+      "it": "un successo inatteso"
+    },
+    {
+      "en": "was reprinted many times",
+      "it": "fu ristampato molte volte"
+    },
+    {
+      "en": "in its first two years",
+      "it": "nei primi due anni"
+    },
+    {
+      "en": "more volumes followed",
+      "it": "seguirono altri volumi"
+    },
+    {
+      "en": "a bitter quarrel",
+      "it": "un'aspra lite"
+    },
+    {
+      "en": "the Dickinson family",
+      "it": "la famiglia Dickinson"
+    },
+    {
+      "en": "a love affair",
+      "it": "una relazione amorosa"
+    },
+    {
+      "en": "Emily's brother Austin",
+      "it": "il fratello di Emily, Austin"
+    },
+    {
+      "en": "for decades",
+      "it": "per decenni"
+    },
+    {
+      "en": "the scholar Thomas H. Johnson",
+      "it": "lo studioso Thomas H. Johnson"
+    },
+    {
+      "en": "a complete edition",
+      "it": "un'edizione completa"
+    },
+    {
+      "en": "her original dashes and capitals",
+      "it": "le lineette e le maiuscole originali"
+    },
+    {
+      "en": "in the order in which",
+      "it": "nell'ordine in cui"
+    },
+    {
+      "en": "had been written",
+      "it": "fossero state scritte"
+    },
+    {
+      "en": "since then",
+      "it": "da allora"
+    },
+    {
+      "en": "has been recognized",
+      "it": "è stata riconosciuta"
+    },
+    {
+      "en": "together with",
+      "it": "insieme a"
+    },
+    {
+      "en": "Walt Whitman",
+      "it": "Walt Whitman (poeta americano)"
+    },
+    {
+      "en": "the two founders",
+      "it": "i due fondatori"
+    },
+    {
+      "en": "modern American poetry",
+      "it": "la poesia americana moderna"
+    },
+    {
+      "en": "never met",
+      "it": "non si incontrarono mai"
+    },
+    {
+      "en": "long, open lines",
+      "it": "versi lunghi e aperti"
+    },
+    {
+      "en": "for the crowd",
+      "it": "per la folla"
+    },
+    {
+      "en": "short, secret poems",
+      "it": "poesie brevi e segrete"
+    },
+    {
+      "en": "for herself",
+      "it": "per se stessa"
+    },
+    {
+      "en": "the most read poets in the world",
+      "it": "le poetesse più lette al mondo"
+    },
+    {
+      "en": "Emily",
+      "it": "Emily (nome)"
+    },
+    {
+      "en": "Dickinson",
+      "it": "Dickinson (cognome)"
+    },
+    {
+      "en": "Amherst",
+      "it": "Amherst (cittadina del Massachusetts)"
+    },
+    {
+      "en": "Austin",
+      "it": "Austin (nome)"
+    },
+    {
+      "en": "Emily's",
+      "it": "di Emily"
+    },
+    {
+      "en": "H",
+      "it": "H (iniziale)"
+    },
+    {
+      "en": "Johnson",
+      "it": "Johnson (cognome)"
+    },
+    {
+      "en": "Lavinia",
+      "it": "Lavinia (nome)"
+    },
+    {
+      "en": "Loomis",
+      "it": "Loomis (secondo nome)"
+    },
+    {
+      "en": "Mabel",
+      "it": "Mabel (nome)"
+    },
+    {
+      "en": "Thomas",
+      "it": "Thomas (nome)"
+    },
+    {
+      "en": "Todd",
+      "it": "Todd (cognome)"
+    },
+    {
+      "en": "Walt",
+      "it": "Walt (nome)"
+    },
+    {
+      "en": "Whitman",
+      "it": "Whitman (poeta americano)"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "completely",
+      "it": "completamente"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "divided",
+      "it": "diviso"
+    },
+    {
+      "en": "hundreds",
+      "it": "centinaia"
+    },
+    {
+      "en": "lines",
+      "it": "righe"
+    },
+    {
+      "en": "original",
+      "it": "originale"
+    },
+    {
+      "en": "outside",
+      "it": "fuori"
+    },
+    {
+      "en": "poet",
+      "it": "poeta"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "secret",
+      "it": "segreto"
+    },
+    {
+      "en": "success",
+      "it": "successo"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "burn",
+      "it": "bruciare"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "order",
+      "it": "ordine (in order to: per)"
+    },
+    {
+      "en": "caused",
+      "it": "provocò, causato"
+    },
+    {
+      "en": "poets",
+      "it": "poeti"
+    },
+    {
+      "en": "scholar",
+      "it": "studioso"
+    },
+    {
+      "en": "times",
+      "it": "tempi, momenti"
+    },
+    {
+      "en": "decided",
+      "it": "decise"
+    },
+    {
+      "en": "discovered",
+      "it": "scoperto, scoprì"
+    },
+    {
+      "en": "edition",
+      "it": "edizione"
+    },
+    {
+      "en": "founders",
+      "it": "fondatori"
+    },
+    {
+      "en": "numbered",
+      "it": "numerato"
+    },
+    {
+      "en": "obeyed",
+      "it": "obbedito"
+    },
+    {
+      "en": "poetry",
+      "it": "poesia"
+    },
+    {
+      "en": "edited",
+      "it": "pubblicato, curato"
+    },
+    {
+      "en": "followed",
+      "it": "seguito"
+    },
+    {
+      "en": "instructions",
+      "it": "istruzioni"
+    },
+    {
+      "en": "letters",
+      "it": "lettere"
+    },
+    {
+      "en": "manuscripts",
+      "it": "manoscritti"
+    },
+    {
+      "en": "publish",
+      "it": "pubblicare"
+    },
+    {
+      "en": "volumes",
+      "it": "volumi"
+    },
+    {
+      "en": "complete",
+      "it": "completo"
+    },
+    {
+      "en": "poems",
+      "it": "poesie"
+    },
+    {
+      "en": "recognized",
+      "it": "riconobbero"
+    },
+    {
+      "en": "bitter",
+      "it": "amaro"
+    },
+    {
+      "en": "partly",
+      "it": "in parte"
+    },
+    {
+      "en": "quarrel",
+      "it": "litigio"
+    },
+    {
+      "en": "reprinted",
+      "it": "ristampato"
+    },
+    {
+      "en": "rhymes",
+      "it": "rime"
+    },
+    {
+      "en": "bedroom",
+      "it": "camera da letto"
+    },
+    {
+      "en": "hid",
+      "it": "nascondevano"
+    },
+    {
+      "en": "museum",
+      "it": "museo"
+    },
+    {
+      "en": "acceptable",
+      "it": "accettabile"
+    },
+    {
+      "en": "affair",
+      "it": "relazione"
+    },
+    {
+      "en": "backs",
+      "it": "retro"
+    },
+    {
+      "en": "booklets",
+      "it": "libretti"
+    },
+    {
+      "en": "capitals",
+      "it": "maiuscole"
+    },
+    {
+      "en": "chest",
+      "it": "baule"
+    },
+    {
+      "en": "copying",
+      "it": "copiando"
+    },
+    {
+      "en": "corrected",
+      "it": "corressero"
+    },
+    {
+      "en": "crowd",
+      "it": "folla"
+    },
+    {
+      "en": "dashes",
+      "it": "lineette"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "envelopes",
+      "it": "buste"
+    },
+    {
+      "en": "loose",
+      "it": "sciolto"
+    },
+    {
+      "en": "paper",
+      "it": "carta"
+    },
+    {
+      "en": "punctuation",
+      "it": "punteggiatura"
+    },
+    {
+      "en": "scraps",
+      "it": "pezzetti"
+    },
+    {
+      "en": "selection",
+      "it": "scelta, selezione"
+    },
+    {
+      "en": "sewing",
+      "it": "cucendo"
+    },
+    {
+      "en": "sheets",
+      "it": "fogli"
+    },
+    {
+      "en": "thread",
+      "it": "filo"
+    },
+    {
+      "en": "titles",
+      "it": "titoli"
+    },
+    {
+      "en": "unexpected",
+      "it": "inatteso"
+    },
+    {
+      "en": "1886",
+      "it": "1886"
+    },
+    {
+      "en": "1890",
+      "it": "1890"
+    },
+    {
+      "en": "1955",
+      "it": "1955"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "herself",
+      "it": "se stessa (lei)"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "short",
+      "it": "corto, breve"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "woman",
+      "it": "donna"
+    },
+    {
+      "en": "friend",
+      "it": "amico, amica"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "knew",
+      "it": "sapeva, conosceva"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "gave",
+      "it": "diede, ha dato"
+    },
+    {
+      "en": "found",
+      "it": "trovò, trovato"
+    },
+    {
+      "en": "asked",
+      "it": "chiese, chiesto"
+    },
+    {
+      "en": "open",
+      "it": "aprire, aperto"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "met",
+      "it": "incontrò, conobbe"
+    },
+    {
+      "en": "changed",
+      "it": "cambiò"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    }
+  ]
+}

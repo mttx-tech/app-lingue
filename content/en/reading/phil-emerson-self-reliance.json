@@ -1,0 +1,880 @@
+{
+  "id": "en.reading.phil-emerson-self-reliance",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Self-Reliance",
+  "titleIt": "Fiducia in se stessi",
+  "voice": "en-US-Wavenet-D",
+  "work": true,
+  "sentences": [
+    {
+      "en": "Self-Reliance, published in 1841 in Emerson's first collection of essays, is his most famous work and one of the most influential texts in American culture.",
+      "it": "Fiducia in se stessi, pubblicato nel 1841 nella prima raccolta di saggi di Emerson, è la sua opera più famosa e uno dei testi più influenti della cultura americana."
+    },
+    {
+      "en": "Its central idea can be summed up in two words that appear early in the essay: trust thyself.",
+      "it": "La sua idea centrale si può riassumere in due parole che compaiono all'inizio del saggio: fidati di te stesso."
+    },
+    {
+      "en": "Emerson starts from a simple observation.",
+      "it": "Emerson parte da un'osservazione semplice.",
+      "p": true
+    },
+    {
+      "en": "When we read the work of a genius, we often recognize in it thoughts that we had ourselves but rejected because they were ours.",
+      "it": "Quando leggiamo l'opera di un genio, spesso vi riconosciamo pensieri che avevamo avuto anche noi ma che abbiamo scartato perché erano nostri."
+    },
+    {
+      "en": "To believe your own thought, and to believe that what is true for you in your private heart is true for all people, that, he says, is genius.",
+      "it": "Credere nel proprio pensiero, e credere che ciò che è vero per te nel profondo del cuore sia vero per tutti, questo, dice, è il genio."
+    },
+    {
+      "en": "Children and young people still have this confidence, but adults lose it because they worry too much about what others think.",
+      "it": "I bambini e i ragazzi hanno ancora questa fiducia, ma gli adulti la perdono perché si preoccupano troppo di ciò che pensano gli altri."
+    },
+    {
+      "en": "For this reason, society is described as a conspiracy against the independence of each of its members, and its favorite virtue is conformity.",
+      "it": "Per questo la società è descritta come una cospirazione contro l'indipendenza di ciascuno dei suoi membri, e la sua virtù preferita è il conformismo.",
+      "p": true
+    },
+    {
+      "en": "Emerson also attacks the fear of contradicting what we said yesterday.",
+      "it": "Emerson attacca anche la paura di contraddire quello che abbiamo detto ieri."
+    },
+    {
+      "en": "In one of his most quoted lines, he writes that a foolish consistency is the hobgoblin of little minds.",
+      "it": "In una delle sue frasi più citate scrive che una coerenza sciocca è lo spauracchio delle menti piccole."
+    },
+    {
+      "en": "To be great, he adds, is to be misunderstood, and he reminds us that Socrates, Jesus, Galileo, and Newton were all misunderstood in their time.",
+      "it": "Essere grandi, aggiunge, significa essere fraintesi, e ricorda che Socrate, Gesù, Galileo e Newton furono tutti fraintesi ai loro tempi."
+    },
+    {
+      "en": "The essay ends by criticizing other forms of dependence: on traditional prayers, on travel to famous places, and on property and political parties.",
+      "it": "Il saggio si chiude criticando altre forme di dipendenza: dalle preghiere tradizionali, dai viaggi verso luoghi famosi, dalla proprietà e dai partiti politici.",
+      "p": true
+    },
+    {
+      "en": "Nothing, Emerson concludes, can bring you peace but yourself.",
+      "it": "Niente, conclude Emerson, può darti la pace se non te stesso."
+    },
+    {
+      "en": "It is important to understand that self-reliance, for him, did not mean selfishness.",
+      "it": "È importante capire che la fiducia in se stessi, per lui, non significava egoismo."
+    },
+    {
+      "en": "Since the same divine spirit lives in everyone, trusting your deepest self is a way of trusting something larger than yourself.",
+      "it": "Poiché lo stesso spirito divino vive in tutti, fidarsi del proprio io più profondo è un modo di fidarsi di qualcosa di più grande di sé."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Self-Reliance",
+      "it": "Fiducia in se stessi (saggio, 1841)"
+    },
+    {
+      "en": "Emerson's first collection of essays",
+      "it": "la prima raccolta di saggi di Emerson"
+    },
+    {
+      "en": "most influential texts",
+      "it": "testi più influenti"
+    },
+    {
+      "en": "American culture",
+      "it": "cultura americana"
+    },
+    {
+      "en": "central idea",
+      "it": "idea centrale"
+    },
+    {
+      "en": "can be summed up",
+      "it": "si può riassumere"
+    },
+    {
+      "en": "early in the essay",
+      "it": "all'inizio del saggio"
+    },
+    {
+      "en": "trust thyself",
+      "it": "fidati di te stesso (forma antica)"
+    },
+    {
+      "en": "starts from",
+      "it": "parte da"
+    },
+    {
+      "en": "the work of a genius",
+      "it": "l'opera di un genio"
+    },
+    {
+      "en": "we had ourselves",
+      "it": "avevamo avuto anche noi"
+    },
+    {
+      "en": "because they were ours",
+      "it": "perché erano nostri"
+    },
+    {
+      "en": "your own thought",
+      "it": "il proprio pensiero"
+    },
+    {
+      "en": "in your private heart",
+      "it": "nel profondo del cuore"
+    },
+    {
+      "en": "true for all people",
+      "it": "vero per tutti"
+    },
+    {
+      "en": "that, he says, is genius",
+      "it": "questo, dice, è il genio"
+    },
+    {
+      "en": "this confidence",
+      "it": "questa fiducia"
+    },
+    {
+      "en": "worry too much about",
+      "it": "si preoccupano troppo di"
+    },
+    {
+      "en": "what others think",
+      "it": "ciò che pensano gli altri"
+    },
+    {
+      "en": "for this reason",
+      "it": "per questo"
+    },
+    {
+      "en": "a conspiracy against",
+      "it": "una cospirazione contro"
+    },
+    {
+      "en": "each of its members",
+      "it": "ciascuno dei suoi membri"
+    },
+    {
+      "en": "favorite virtue",
+      "it": "virtù preferita"
+    },
+    {
+      "en": "the fear of contradicting",
+      "it": "la paura di contraddire"
+    },
+    {
+      "en": "one of his most quoted lines",
+      "it": "una delle sue frasi più citate"
+    },
+    {
+      "en": "a foolish consistency",
+      "it": "una coerenza sciocca"
+    },
+    {
+      "en": "the hobgoblin of little minds",
+      "it": "lo spauracchio delle menti piccole"
+    },
+    {
+      "en": "to be great",
+      "it": "essere grandi"
+    },
+    {
+      "en": "to be misunderstood",
+      "it": "essere fraintesi"
+    },
+    {
+      "en": "Socrates",
+      "it": "Socrate"
+    },
+    {
+      "en": "Galileo",
+      "it": "Galileo"
+    },
+    {
+      "en": "Newton",
+      "it": "Newton"
+    },
+    {
+      "en": "in their time",
+      "it": "ai loro tempi"
+    },
+    {
+      "en": "ends by criticizing",
+      "it": "si chiude criticando"
+    },
+    {
+      "en": "other forms of dependence",
+      "it": "altre forme di dipendenza"
+    },
+    {
+      "en": "traditional prayers",
+      "it": "preghiere tradizionali"
+    },
+    {
+      "en": "famous places",
+      "it": "luoghi famosi"
+    },
+    {
+      "en": "political parties",
+      "it": "partiti politici"
+    },
+    {
+      "en": "can bring you peace but yourself",
+      "it": "può darti la pace se non te stesso"
+    },
+    {
+      "en": "the same divine spirit",
+      "it": "lo stesso spirito divino"
+    },
+    {
+      "en": "your deepest self",
+      "it": "il proprio io più profondo"
+    },
+    {
+      "en": "a way of trusting",
+      "it": "un modo di fidarsi"
+    },
+    {
+      "en": "larger than yourself",
+      "it": "più grande di sé"
+    },
+    {
+      "en": "Emerson",
+      "it": "Emerson (cognome)"
+    },
+    {
+      "en": "Emerson's",
+      "it": "di Emerson"
+    },
+    {
+      "en": "Jesus",
+      "it": "Gesù"
+    },
+    {
+      "en": "appear",
+      "it": "uscire, apparire"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "criticizing",
+      "it": "criticare"
+    },
+    {
+      "en": "described",
+      "it": "descrisse"
+    },
+    {
+      "en": "essay",
+      "it": "saggio"
+    },
+    {
+      "en": "essays",
+      "it": "saggi"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "fear",
+      "it": "paura"
+    },
+    {
+      "en": "foolish",
+      "it": "sciocco"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "lines",
+      "it": "righe"
+    },
+    {
+      "en": "lose",
+      "it": "perdere"
+    },
+    {
+      "en": "mean",
+      "it": "significare"
+    },
+    {
+      "en": "parties",
+      "it": "partiti"
+    },
+    {
+      "en": "peace",
+      "it": "pace"
+    },
+    {
+      "en": "political",
+      "it": "politico"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "reason",
+      "it": "ragione, motivo"
+    },
+    {
+      "en": "rejected",
+      "it": "rifiutarono, respinse"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "thoughts",
+      "it": "pensieri"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "adds",
+      "it": "aggiunge"
+    },
+    {
+      "en": "central",
+      "it": "centrale"
+    },
+    {
+      "en": "independence",
+      "it": "indipendenza"
+    },
+    {
+      "en": "larger",
+      "it": "più grande"
+    },
+    {
+      "en": "members",
+      "it": "membri"
+    },
+    {
+      "en": "misunderstood",
+      "it": "frainteso"
+    },
+    {
+      "en": "observation",
+      "it": "osservazione"
+    },
+    {
+      "en": "quoted",
+      "it": "citato"
+    },
+    {
+      "en": "reminds",
+      "it": "ricorda"
+    },
+    {
+      "en": "selfishness",
+      "it": "egoismo"
+    },
+    {
+      "en": "virtue",
+      "it": "virtù"
+    },
+    {
+      "en": "writes",
+      "it": "scrive"
+    },
+    {
+      "en": "adults",
+      "it": "adulti"
+    },
+    {
+      "en": "attacks",
+      "it": "attacchi"
+    },
+    {
+      "en": "bring",
+      "it": "portare, dare"
+    },
+    {
+      "en": "collection",
+      "it": "raccolta"
+    },
+    {
+      "en": "concludes",
+      "it": "conclude"
+    },
+    {
+      "en": "confidence",
+      "it": "fiducia"
+    },
+    {
+      "en": "conformity",
+      "it": "conformismo"
+    },
+    {
+      "en": "consistency",
+      "it": "coerenza"
+    },
+    {
+      "en": "conspiracy",
+      "it": "cospirazione"
+    },
+    {
+      "en": "contradicting",
+      "it": "contraddire"
+    },
+    {
+      "en": "culture",
+      "it": "cultura"
+    },
+    {
+      "en": "deepest",
+      "it": "più profondo"
+    },
+    {
+      "en": "dependence",
+      "it": "dipendenza"
+    },
+    {
+      "en": "divine",
+      "it": "divino"
+    },
+    {
+      "en": "early",
+      "it": "all'inizio, presto"
+    },
+    {
+      "en": "ends",
+      "it": "finisce, si chiude"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "forms",
+      "it": "forme"
+    },
+    {
+      "en": "genius",
+      "it": "genio"
+    },
+    {
+      "en": "heart",
+      "it": "cuore"
+    },
+    {
+      "en": "hobgoblin",
+      "it": "spauracchio, folletto"
+    },
+    {
+      "en": "influential",
+      "it": "influente"
+    },
+    {
+      "en": "minds",
+      "it": "menti"
+    },
+    {
+      "en": "ours",
+      "it": "nostro"
+    },
+    {
+      "en": "places",
+      "it": "luoghi"
+    },
+    {
+      "en": "prayers",
+      "it": "preghiere"
+    },
+    {
+      "en": "property",
+      "it": "proprietà"
+    },
+    {
+      "en": "recognize",
+      "it": "riconosciamo"
+    },
+    {
+      "en": "self",
+      "it": "io, sé"
+    },
+    {
+      "en": "spirit",
+      "it": "spirito"
+    },
+    {
+      "en": "starts",
+      "it": "parte, comincia"
+    },
+    {
+      "en": "summed",
+      "it": "riassunto (summed up)"
+    },
+    {
+      "en": "texts",
+      "it": "testi"
+    },
+    {
+      "en": "thyself",
+      "it": "te stesso (forma antica)"
+    },
+    {
+      "en": "traditional",
+      "it": "tradizionale"
+    },
+    {
+      "en": "travel",
+      "it": "viaggi, viaggiare"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "trust",
+      "it": "fidarsi"
+    },
+    {
+      "en": "trusting",
+      "it": "fidarsi"
+    },
+    {
+      "en": "worry",
+      "it": "preoccuparsi"
+    },
+    {
+      "en": "1841",
+      "it": "1841"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "yourself",
+      "it": "te stesso"
+    },
+    {
+      "en": "ourselves",
+      "it": "noi stessi"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "yesterday",
+      "it": "ieri"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "great",
+      "it": "ottimo, fantastico"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "children",
+      "it": "bambini, figli"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "said",
+      "it": "disse, ha detto"
+    },
+    {
+      "en": "think",
+      "it": "pensare, credere"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "lives",
+      "it": "vive, abita"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "understand",
+      "it": "capire"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "private",
+      "it": "privato"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    }
+  ]
+}

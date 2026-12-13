@@ -1,0 +1,892 @@
+{
+  "id": "en.reading.phil-emerson-experience",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Experience",
+  "titleIt": "L'esperienza",
+  "voice": "en-US-Wavenet-D",
+  "work": true,
+  "sentences": [
+    {
+      "en": "Experience, published in 1844 in Emerson's second collection of essays, is very different from the confident tone of Self-Reliance.",
+      "it": "L'esperienza, pubblicato nel 1844 nella seconda raccolta di saggi di Emerson, è molto diverso dal tono sicuro di Fiducia in se stessi."
+    },
+    {
+      "en": "He wrote it after the death of his son Waldo, and many critics consider it his deepest and most honest essay.",
+      "it": "Lo scrisse dopo la morte del figlio Waldo, e molti critici lo considerano il suo saggio più profondo e più sincero."
+    },
+    {
+      "en": "It opens with a question: where do we find ourselves?",
+      "it": "Si apre con una domanda: dove ci troviamo?",
+      "p": true
+    },
+    {
+      "en": "Emerson compares life to a staircase: we wake up and find ourselves on a stair, with stairs below us that we seem to have climbed and stairs above us that go up out of sight.",
+      "it": "Emerson paragona la vita a una scala: ci svegliamo e ci troviamo su un gradino, con gradini sotto di noi che sembriamo aver salito e gradini sopra di noi che salgono fuori dalla nostra vista."
+    },
+    {
+      "en": "We live in a kind of fog, half asleep, and we never seem to touch reality directly.",
+      "it": "Viviamo in una specie di nebbia, mezzo addormentati, e non sembriamo mai toccare direttamente la realtà."
+    },
+    {
+      "en": "The most surprising pages concern grief.",
+      "it": "Le pagine più sorprendenti riguardano il dolore.",
+      "p": true
+    },
+    {
+      "en": "Emerson admits, with painful honesty, that the death of his son did not touch him as deeply as he expected.",
+      "it": "Emerson ammette, con un'onestà dolorosa, che la morte del figlio non lo ha toccato così profondamente come si aspettava."
+    },
+    {
+      "en": "The only thing grief has taught him, he says, is how shallow it is: even our worst suffering seems to slide over us without changing who we are.",
+      "it": "L'unica cosa che il dolore gli ha insegnato, dice, è quanto sia superficiale: anche la nostra sofferenza peggiore sembra scivolarci addosso senza cambiare chi siamo."
+    },
+    {
+      "en": "This is not coldness, but a terrible discovery about the distance between the self and the world.",
+      "it": "Non è freddezza, ma una scoperta terribile sulla distanza tra l'io e il mondo."
+    },
+    {
+      "en": "Emerson then describes the forces that shape our experience, which he calls the lords of life, such as illusion, temperament, surprise, and reality.",
+      "it": "Emerson descrive poi le forze che danno forma alla nostra esperienza, che chiama i signori della vita, come l'illusione, il temperamento, la sorpresa e la realtà.",
+      "p": true
+    },
+    {
+      "en": "Our moods color everything we see, and we pass from one mood to another without control.",
+      "it": "I nostri stati d'animo colorano tutto ciò che vediamo, e passiamo da uno all'altro senza controllo."
+    },
+    {
+      "en": "His practical advice is modest: we should accept the present moment, do the work in front of us, and stop expecting life to be perfect.",
+      "it": "Il suo consiglio pratico è modesto: dovremmo accettare il momento presente, fare il lavoro che abbiamo davanti e smettere di aspettarci che la vita sia perfetta."
+    },
+    {
+      "en": "To fill the hour, he writes, that is happiness.",
+      "it": "Riempire l'ora, scrive, questa è la felicità."
+    },
+    {
+      "en": "Yet the essay ends with hope, saying that justice will still win in the end, and that the true romance of the world is the transformation of genius into practical power.",
+      "it": "Eppure il saggio si chiude con speranza, dicendo che la giustizia alla fine vincerà ancora, e che il vero romanzo del mondo è la trasformazione del genio in potere pratico."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Emerson's second collection of essays",
+      "it": "la seconda raccolta di saggi di Emerson"
+    },
+    {
+      "en": "the confident tone",
+      "it": "il tono sicuro"
+    },
+    {
+      "en": "Self-Reliance",
+      "it": "Fiducia in se stessi (saggio, 1841)"
+    },
+    {
+      "en": "the death of his son",
+      "it": "la morte del figlio"
+    },
+    {
+      "en": "deepest and most honest essay",
+      "it": "saggio più profondo e più sincero"
+    },
+    {
+      "en": "opens with a question",
+      "it": "si apre con una domanda"
+    },
+    {
+      "en": "where do we find ourselves",
+      "it": "dove ci troviamo"
+    },
+    {
+      "en": "compares life to a staircase",
+      "it": "paragona la vita a una scala"
+    },
+    {
+      "en": "on a stair",
+      "it": "su un gradino"
+    },
+    {
+      "en": "below us",
+      "it": "sotto di noi"
+    },
+    {
+      "en": "we seem to have climbed",
+      "it": "sembriamo aver salito"
+    },
+    {
+      "en": "above us",
+      "it": "sopra di noi"
+    },
+    {
+      "en": "go up out of sight",
+      "it": "salgono fuori dalla nostra vista"
+    },
+    {
+      "en": "a kind of fog",
+      "it": "una specie di nebbia"
+    },
+    {
+      "en": "half asleep",
+      "it": "mezzo addormentati"
+    },
+    {
+      "en": "touch reality directly",
+      "it": "toccare direttamente la realtà"
+    },
+    {
+      "en": "the most surprising pages",
+      "it": "le pagine più sorprendenti"
+    },
+    {
+      "en": "concern grief",
+      "it": "riguardano il dolore"
+    },
+    {
+      "en": "with painful honesty",
+      "it": "con un'onestà dolorosa"
+    },
+    {
+      "en": "as deeply as he expected",
+      "it": "così profondamente come si aspettava"
+    },
+    {
+      "en": "the only thing grief has taught him",
+      "it": "l'unica cosa che il dolore gli ha insegnato"
+    },
+    {
+      "en": "how shallow it is",
+      "it": "quanto sia superficiale"
+    },
+    {
+      "en": "worst suffering",
+      "it": "sofferenza peggiore"
+    },
+    {
+      "en": "slide over us",
+      "it": "scivolarci addosso"
+    },
+    {
+      "en": "who we are",
+      "it": "chi siamo"
+    },
+    {
+      "en": "a terrible discovery",
+      "it": "una scoperta terribile"
+    },
+    {
+      "en": "the distance between the self and the world",
+      "it": "la distanza tra l'io e il mondo"
+    },
+    {
+      "en": "shape our experience",
+      "it": "danno forma alla nostra esperienza"
+    },
+    {
+      "en": "the lords of life",
+      "it": "i signori della vita"
+    },
+    {
+      "en": "our moods",
+      "it": "i nostri stati d'animo"
+    },
+    {
+      "en": "color everything we see",
+      "it": "colorano tutto ciò che vediamo"
+    },
+    {
+      "en": "from one mood to another",
+      "it": "da uno stato d'animo all'altro"
+    },
+    {
+      "en": "without control",
+      "it": "senza controllo"
+    },
+    {
+      "en": "practical advice",
+      "it": "consiglio pratico"
+    },
+    {
+      "en": "the present moment",
+      "it": "il momento presente"
+    },
+    {
+      "en": "in front of us",
+      "it": "davanti a noi"
+    },
+    {
+      "en": "stop expecting",
+      "it": "smettere di aspettarsi"
+    },
+    {
+      "en": "to fill the hour",
+      "it": "riempire l'ora"
+    },
+    {
+      "en": "that is happiness",
+      "it": "questa è la felicità"
+    },
+    {
+      "en": "will still win in the end",
+      "it": "alla fine vincerà ancora"
+    },
+    {
+      "en": "the true romance of the world",
+      "it": "il vero romanzo del mondo"
+    },
+    {
+      "en": "practical power",
+      "it": "potere pratico"
+    },
+    {
+      "en": "Waldo",
+      "it": "Waldo (nome)"
+    },
+    {
+      "en": "Emerson",
+      "it": "Emerson (cognome)"
+    },
+    {
+      "en": "Emerson's",
+      "it": "di Emerson"
+    },
+    {
+      "en": "accept",
+      "it": "accettare"
+    },
+    {
+      "en": "consider",
+      "it": "considerare"
+    },
+    {
+      "en": "critics",
+      "it": "critici"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "essay",
+      "it": "saggio"
+    },
+    {
+      "en": "essays",
+      "it": "saggi"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "fog",
+      "it": "nebbia"
+    },
+    {
+      "en": "forces",
+      "it": "forze, costringe"
+    },
+    {
+      "en": "front",
+      "it": "fronte"
+    },
+    {
+      "en": "honest",
+      "it": "onesto"
+    },
+    {
+      "en": "honesty",
+      "it": "onestà"
+    },
+    {
+      "en": "hope",
+      "it": "speranza"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "practical",
+      "it": "pratico"
+    },
+    {
+      "en": "present",
+      "it": "presente"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "reality",
+      "it": "realtà"
+    },
+    {
+      "en": "suffering",
+      "it": "sofferenza"
+    },
+    {
+      "en": "taught",
+      "it": "insegnò"
+    },
+    {
+      "en": "win",
+      "it": "conquistare, vincere"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "worst",
+      "it": "peggiore"
+    },
+    {
+      "en": "control",
+      "it": "controllare"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "grief",
+      "it": "dolore"
+    },
+    {
+      "en": "happiness",
+      "it": "felicità"
+    },
+    {
+      "en": "illusion",
+      "it": "illusione"
+    },
+    {
+      "en": "justice",
+      "it": "giustizia"
+    },
+    {
+      "en": "saying",
+      "it": "dicendo"
+    },
+    {
+      "en": "seems",
+      "it": "sembra"
+    },
+    {
+      "en": "writes",
+      "it": "scrive"
+    },
+    {
+      "en": "admits",
+      "it": "ammette"
+    },
+    {
+      "en": "advice",
+      "it": "consiglio"
+    },
+    {
+      "en": "asleep",
+      "it": "addormentato"
+    },
+    {
+      "en": "below",
+      "it": "sotto"
+    },
+    {
+      "en": "changing",
+      "it": "cambiare"
+    },
+    {
+      "en": "climbed",
+      "it": "salito"
+    },
+    {
+      "en": "coldness",
+      "it": "freddezza"
+    },
+    {
+      "en": "collection",
+      "it": "raccolta"
+    },
+    {
+      "en": "color",
+      "it": "colorare, colore"
+    },
+    {
+      "en": "compares",
+      "it": "paragona"
+    },
+    {
+      "en": "concern",
+      "it": "riguardano"
+    },
+    {
+      "en": "confident",
+      "it": "sicuro, fiducioso"
+    },
+    {
+      "en": "deepest",
+      "it": "più profondo"
+    },
+    {
+      "en": "directly",
+      "it": "direttamente"
+    },
+    {
+      "en": "discovery",
+      "it": "scoperta"
+    },
+    {
+      "en": "distance",
+      "it": "distanza"
+    },
+    {
+      "en": "ends",
+      "it": "finisce, si chiude"
+    },
+    {
+      "en": "expected",
+      "it": "si aspettava"
+    },
+    {
+      "en": "expecting",
+      "it": "aspettarsi"
+    },
+    {
+      "en": "fill",
+      "it": "riempire"
+    },
+    {
+      "en": "genius",
+      "it": "genio"
+    },
+    {
+      "en": "lords",
+      "it": "signori"
+    },
+    {
+      "en": "modest",
+      "it": "modesto"
+    },
+    {
+      "en": "moment",
+      "it": "momento"
+    },
+    {
+      "en": "mood",
+      "it": "stato d'animo"
+    },
+    {
+      "en": "moods",
+      "it": "stati d'animo"
+    },
+    {
+      "en": "opens",
+      "it": "si apre"
+    },
+    {
+      "en": "pages",
+      "it": "pagine"
+    },
+    {
+      "en": "painful",
+      "it": "doloroso"
+    },
+    {
+      "en": "pass",
+      "it": "passare"
+    },
+    {
+      "en": "romance",
+      "it": "romanzo, avventura"
+    },
+    {
+      "en": "seem",
+      "it": "sembrare"
+    },
+    {
+      "en": "self",
+      "it": "io, sé"
+    },
+    {
+      "en": "shallow",
+      "it": "superficiale"
+    },
+    {
+      "en": "shape",
+      "it": "dare forma"
+    },
+    {
+      "en": "sight",
+      "it": "vista"
+    },
+    {
+      "en": "slide",
+      "it": "scivolare"
+    },
+    {
+      "en": "stair",
+      "it": "gradino"
+    },
+    {
+      "en": "staircase",
+      "it": "scala"
+    },
+    {
+      "en": "stairs",
+      "it": "gradini, scale"
+    },
+    {
+      "en": "surprise",
+      "it": "sorpresa"
+    },
+    {
+      "en": "surprising",
+      "it": "sorprendente"
+    },
+    {
+      "en": "temperament",
+      "it": "temperamento"
+    },
+    {
+      "en": "terrible",
+      "it": "terribile"
+    },
+    {
+      "en": "tone",
+      "it": "tono"
+    },
+    {
+      "en": "touch",
+      "it": "toccare"
+    },
+    {
+      "en": "transformation",
+      "it": "trasformazione"
+    },
+    {
+      "en": "true",
+      "it": "vero"
+    },
+    {
+      "en": "wake",
+      "it": "svegliare"
+    },
+    {
+      "en": "1844",
+      "it": "1844"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "ourselves",
+      "it": "noi stessi"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "half",
+      "it": "mezzo, metà"
+    },
+    {
+      "en": "hour",
+      "it": "ora"
+    },
+    {
+      "en": "son",
+      "it": "figlio"
+    },
+    {
+      "en": "go",
+      "it": "andare"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "question",
+      "it": "domanda"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "calls",
+      "it": "chiama"
+    },
+    {
+      "en": "stop",
+      "it": "smettere, fermarsi"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    }
+  ]
+}

@@ -1,0 +1,984 @@
+{
+  "id": "en.reading.phil-hobbes-social-contract",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Leviathan: The Social Contract and the Sovereign",
+  "titleIt": "Il Leviatano: il contratto sociale e il sovrano",
+  "voice": "en-GB-Wavenet-O",
+  "work": true,
+  "sentences": [
+    {
+      "en": "How can people escape from the state of nature?",
+      "it": "Come possono le persone uscire dallo stato di natura?"
+    },
+    {
+      "en": "Hobbes answers that reason itself shows the way, through what he calls the laws of nature.",
+      "it": "Hobbes risponde che è la ragione stessa a indicare la strada, attraverso quelle che chiama leggi di natura."
+    },
+    {
+      "en": "The first law tells every person to seek peace whenever there is hope of obtaining it, and to use the means of war only when peace is impossible.",
+      "it": "La prima legge dice a ogni persona di cercare la pace ogni volta che c'è speranza di ottenerla, e di usare i mezzi della guerra solo quando la pace è impossibile."
+    },
+    {
+      "en": "The second tells us to give up our right to all things, as long as others are willing to do the same.",
+      "it": "La seconda ci dice di rinunciare al nostro diritto su tutte le cose, purché gli altri siano disposti a fare lo stesso."
+    },
+    {
+      "en": "The problem is that promises alone are not enough.",
+      "it": "Il problema è che le promesse da sole non bastano.",
+      "p": true
+    },
+    {
+      "en": "If I keep my word and you do not, I become your victim, so nobody will trust an agreement unless someone can force everyone to respect it.",
+      "it": "Se io mantengo la parola e tu no, divento la tua vittima, quindi nessuno si fiderà di un accordo a meno che qualcuno possa costringere tutti a rispettarlo."
+    },
+    {
+      "en": "As Hobbes puts it, covenants without the sword are but words.",
+      "it": "Come dice Hobbes, i patti senza la spada sono solo parole."
+    },
+    {
+      "en": "The solution is a social contract in which all individuals agree, with each other, to hand over their power to a single person or assembly, called the sovereign.",
+      "it": "La soluzione è un contratto sociale in cui tutti gli individui si accordano, gli uni con gli altri, per cedere il loro potere a una sola persona o assemblea, chiamata il sovrano."
+    },
+    {
+      "en": "In this way a great artificial person is created, the state, which Hobbes calls Leviathan, or a mortal god.",
+      "it": "In questo modo nasce una grande persona artificiale, lo Stato, che Hobbes chiama Leviatano, o dio mortale."
+    },
+    {
+      "en": "The famous picture on the title page shows a giant king whose body is made of thousands of tiny people, holding a sword in one hand and a bishop's staff in the other.",
+      "it": "La famosa immagine del frontespizio mostra un re gigante il cui corpo è fatto di migliaia di minuscole persone, con una spada in una mano e un bastone vescovile nell'altra."
+    },
+    {
+      "en": "The sovereign's power must be absolute and undivided, because a divided power would lead back to civil war.",
+      "it": "Il potere del sovrano deve essere assoluto e indiviso, perché un potere diviso riporterebbe alla guerra civile.",
+      "p": true
+    },
+    {
+      "en": "He decides what is just and unjust, controls the army, and even decides which religious doctrines may be taught.",
+      "it": "Decide che cosa è giusto e ingiusto, comanda l'esercito e decide perfino quali dottrine religiose si possono insegnare."
+    },
+    {
+      "en": "Hobbes preferred monarchy, but his argument works for any government that is strong enough to keep the peace.",
+      "it": "Hobbes preferiva la monarchia, ma il suo ragionamento vale per qualsiasi governo abbastanza forte da mantenere la pace."
+    },
+    {
+      "en": "There is, however, one important limit.",
+      "it": "C'è però un limite importante.",
+      "p": true
+    },
+    {
+      "en": "Since people create the state to protect their lives, nobody can be obliged to kill himself or to let himself be killed, and the duty to obey lasts only as long as the sovereign is able to protect us.",
+      "it": "Poiché le persone creano lo Stato per proteggere la propria vita, nessuno può essere obbligato a uccidersi o a lasciarsi uccidere, e il dovere di obbedire dura solo finché il sovrano è in grado di proteggerci."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Leviathan",
+      "it": "il Leviatano (1651)"
+    },
+    {
+      "en": "escape from",
+      "it": "uscire da"
+    },
+    {
+      "en": "the state of nature",
+      "it": "lo stato di natura"
+    },
+    {
+      "en": "reason itself",
+      "it": "la ragione stessa"
+    },
+    {
+      "en": "shows the way",
+      "it": "indica la strada"
+    },
+    {
+      "en": "the laws of nature",
+      "it": "le leggi di natura"
+    },
+    {
+      "en": "seek peace",
+      "it": "cercare la pace"
+    },
+    {
+      "en": "hope of obtaining it",
+      "it": "speranza di ottenerla"
+    },
+    {
+      "en": "the means of war",
+      "it": "i mezzi della guerra"
+    },
+    {
+      "en": "give up our right to all things",
+      "it": "rinunciare al nostro diritto su tutte le cose"
+    },
+    {
+      "en": "as long as",
+      "it": "purché, finché"
+    },
+    {
+      "en": "are willing to do the same",
+      "it": "sono disposti a fare lo stesso"
+    },
+    {
+      "en": "promises alone",
+      "it": "le promesse da sole"
+    },
+    {
+      "en": "are not enough",
+      "it": "non bastano"
+    },
+    {
+      "en": "keep my word",
+      "it": "mantengo la parola"
+    },
+    {
+      "en": "your victim",
+      "it": "la tua vittima"
+    },
+    {
+      "en": "trust an agreement",
+      "it": "fidarsi di un accordo"
+    },
+    {
+      "en": "unless",
+      "it": "a meno che"
+    },
+    {
+      "en": "force everyone to respect it",
+      "it": "costringere tutti a rispettarlo"
+    },
+    {
+      "en": "as Hobbes puts it",
+      "it": "come dice Hobbes"
+    },
+    {
+      "en": "covenants without the sword are but words",
+      "it": "i patti senza la spada sono solo parole"
+    },
+    {
+      "en": "a social contract",
+      "it": "un contratto sociale"
+    },
+    {
+      "en": "with each other",
+      "it": "gli uni con gli altri"
+    },
+    {
+      "en": "hand over their power",
+      "it": "cedere il loro potere"
+    },
+    {
+      "en": "a single person or assembly",
+      "it": "una sola persona o assemblea"
+    },
+    {
+      "en": "in this way",
+      "it": "in questo modo"
+    },
+    {
+      "en": "a great artificial person",
+      "it": "una grande persona artificiale"
+    },
+    {
+      "en": "a mortal god",
+      "it": "un dio mortale"
+    },
+    {
+      "en": "the title page",
+      "it": "il frontespizio"
+    },
+    {
+      "en": "a giant king",
+      "it": "un re gigante"
+    },
+    {
+      "en": "is made of",
+      "it": "è fatto di"
+    },
+    {
+      "en": "thousands of tiny people",
+      "it": "migliaia di minuscole persone"
+    },
+    {
+      "en": "in one hand",
+      "it": "in una mano"
+    },
+    {
+      "en": "a bishop's staff",
+      "it": "un bastone vescovile (il pastorale)"
+    },
+    {
+      "en": "in the other",
+      "it": "nell'altra"
+    },
+    {
+      "en": "the sovereign's power",
+      "it": "il potere del sovrano"
+    },
+    {
+      "en": "absolute and undivided",
+      "it": "assoluto e indiviso"
+    },
+    {
+      "en": "a divided power",
+      "it": "un potere diviso"
+    },
+    {
+      "en": "would lead back to civil war",
+      "it": "riporterebbe alla guerra civile"
+    },
+    {
+      "en": "just and unjust",
+      "it": "giusto e ingiusto"
+    },
+    {
+      "en": "controls the army",
+      "it": "comanda l'esercito"
+    },
+    {
+      "en": "religious doctrines",
+      "it": "dottrine religiose"
+    },
+    {
+      "en": "may be taught",
+      "it": "si possono insegnare"
+    },
+    {
+      "en": "strong enough to keep the peace",
+      "it": "abbastanza forte da mantenere la pace"
+    },
+    {
+      "en": "one important limit",
+      "it": "un limite importante"
+    },
+    {
+      "en": "to protect their lives",
+      "it": "per proteggere la propria vita"
+    },
+    {
+      "en": "can be obliged",
+      "it": "può essere obbligato"
+    },
+    {
+      "en": "kill himself",
+      "it": "uccidersi"
+    },
+    {
+      "en": "let himself be killed",
+      "it": "lasciarsi uccidere"
+    },
+    {
+      "en": "the duty to obey",
+      "it": "il dovere di obbedire"
+    },
+    {
+      "en": "lasts only as long as",
+      "it": "dura solo finché"
+    },
+    {
+      "en": "is able to protect us",
+      "it": "è in grado di proteggerci"
+    },
+    {
+      "en": "Hobbes",
+      "it": "Hobbes (cognome)"
+    },
+    {
+      "en": "bishop's",
+      "it": "di un vescovo"
+    },
+    {
+      "en": "civil",
+      "it": "civile"
+    },
+    {
+      "en": "controls",
+      "it": "controlla"
+    },
+    {
+      "en": "create",
+      "it": "creare"
+    },
+    {
+      "en": "divided",
+      "it": "diviso"
+    },
+    {
+      "en": "duty",
+      "it": "dovere"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "government",
+      "it": "governo"
+    },
+    {
+      "en": "holding",
+      "it": "tenere"
+    },
+    {
+      "en": "hope",
+      "it": "speranza"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "impossible",
+      "it": "impossibile"
+    },
+    {
+      "en": "keep",
+      "it": "tenere, conservare"
+    },
+    {
+      "en": "killed",
+      "it": "uccisi"
+    },
+    {
+      "en": "law",
+      "it": "legge"
+    },
+    {
+      "en": "means",
+      "it": "significa"
+    },
+    {
+      "en": "peace",
+      "it": "pace"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "reason",
+      "it": "ragione, motivo"
+    },
+    {
+      "en": "shows",
+      "it": "mostra"
+    },
+    {
+      "en": "state",
+      "it": "Stato, affermare"
+    },
+    {
+      "en": "strong",
+      "it": "forte, robusto"
+    },
+    {
+      "en": "taught",
+      "it": "insegnò"
+    },
+    {
+      "en": "war",
+      "it": "guerra"
+    },
+    {
+      "en": "whenever",
+      "it": "ogni volta che"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "hand",
+      "it": "mano"
+    },
+    {
+      "en": "individuals",
+      "it": "individui"
+    },
+    {
+      "en": "laws",
+      "it": "leggi"
+    },
+    {
+      "en": "limit",
+      "it": "limitare"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "promises",
+      "it": "promesse"
+    },
+    {
+      "en": "respect",
+      "it": "rispettare"
+    },
+    {
+      "en": "solution",
+      "it": "soluzione"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "title",
+      "it": "titolo"
+    },
+    {
+      "en": "willing",
+      "it": "disposto"
+    },
+    {
+      "en": "God",
+      "it": "Dio"
+    },
+    {
+      "en": "religious",
+      "it": "religioso"
+    },
+    {
+      "en": "single",
+      "it": "singolo, unico"
+    },
+    {
+      "en": "trust",
+      "it": "fidarsi"
+    },
+    {
+      "en": "agree",
+      "it": "essere d'accordo, confermare"
+    },
+    {
+      "en": "body",
+      "it": "corpo"
+    },
+    {
+      "en": "created",
+      "it": "creato"
+    },
+    {
+      "en": "force",
+      "it": "costringere"
+    },
+    {
+      "en": "king",
+      "it": "re"
+    },
+    {
+      "en": "page",
+      "it": "pagina"
+    },
+    {
+      "en": "able",
+      "it": "in grado"
+    },
+    {
+      "en": "absolute",
+      "it": "assoluto"
+    },
+    {
+      "en": "agreement",
+      "it": "accordo"
+    },
+    {
+      "en": "answers",
+      "it": "risponde"
+    },
+    {
+      "en": "argument",
+      "it": "ragionamento, argomento"
+    },
+    {
+      "en": "army",
+      "it": "esercito"
+    },
+    {
+      "en": "artificial",
+      "it": "artificiale"
+    },
+    {
+      "en": "assembly",
+      "it": "assemblea"
+    },
+    {
+      "en": "contract",
+      "it": "contratto"
+    },
+    {
+      "en": "covenants",
+      "it": "patti"
+    },
+    {
+      "en": "decides",
+      "it": "decide"
+    },
+    {
+      "en": "doctrines",
+      "it": "dottrine"
+    },
+    {
+      "en": "escape",
+      "it": "uscire, fuggire"
+    },
+    {
+      "en": "giant",
+      "it": "gigante"
+    },
+    {
+      "en": "kill",
+      "it": "uccidere"
+    },
+    {
+      "en": "lasts",
+      "it": "dura"
+    },
+    {
+      "en": "lead",
+      "it": "portare"
+    },
+    {
+      "en": "monarchy",
+      "it": "monarchia"
+    },
+    {
+      "en": "mortal",
+      "it": "mortale"
+    },
+    {
+      "en": "obey",
+      "it": "obbedire"
+    },
+    {
+      "en": "obliged",
+      "it": "obbligato"
+    },
+    {
+      "en": "obtaining",
+      "it": "ottenere"
+    },
+    {
+      "en": "preferred",
+      "it": "preferiva"
+    },
+    {
+      "en": "protect",
+      "it": "proteggere"
+    },
+    {
+      "en": "seek",
+      "it": "cercare"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "sovereign",
+      "it": "sovrano"
+    },
+    {
+      "en": "sovereign's",
+      "it": "del sovrano"
+    },
+    {
+      "en": "staff",
+      "it": "bastone"
+    },
+    {
+      "en": "sword",
+      "it": "spada"
+    },
+    {
+      "en": "tiny",
+      "it": "minuscolo"
+    },
+    {
+      "en": "undivided",
+      "it": "indiviso"
+    },
+    {
+      "en": "unjust",
+      "it": "ingiusto"
+    },
+    {
+      "en": "victim",
+      "it": "vittima"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "my",
+      "it": "mio, mia"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso (lui)"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "someone",
+      "it": "qualcuno"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "whose",
+      "it": "di chi, il cui"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "great",
+      "it": "ottimo, fantastico"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "let",
+      "it": "lasciare, permettere"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "tells",
+      "it": "dice, racconta"
+    },
+    {
+      "en": "lives",
+      "it": "vive, abita"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "puts",
+      "it": "mette"
+    },
+    {
+      "en": "calls",
+      "it": "chiama"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "picture",
+      "it": "foto, immagine"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

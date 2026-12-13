@@ -1,0 +1,892 @@
+{
+  "id": "en.reading.phil-emerson-nature",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Nature",
+  "titleIt": "Natura",
+  "voice": "en-US-Wavenet-D",
+  "work": true,
+  "sentences": [
+    {
+      "en": "Nature, a short book published anonymously in 1836, is often considered the founding text of Transcendentalism.",
+      "it": "Natura, un libro breve pubblicato in forma anonima nel 1836, è spesso considerato il testo fondatore del trascendentalismo."
+    },
+    {
+      "en": "It begins with a complaint: our age, Emerson says, looks backward and sees God and nature only through the eyes of earlier generations.",
+      "it": "Comincia con una protesta: la nostra epoca, dice Emerson, guarda all'indietro e vede Dio e la natura solo con gli occhi delle generazioni passate."
+    },
+    {
+      "en": "Why should we not also enjoy an original relation to the universe?",
+      "it": "Perché non dovremmo avere anche noi un rapporto originale con l'universo?"
+    },
+    {
+      "en": "The most famous passage describes a walk across a bare common at twilight, on a cloudy winter evening.",
+      "it": "Il passo più famoso descrive una passeggiata attraverso un prato spoglio al crepuscolo, in una nuvolosa sera d'inverno.",
+      "p": true
+    },
+    {
+      "en": "Without any special reason, Emerson feels a perfect joy, and in the woods he loses his sense of being a separate self.",
+      "it": "Senza alcun motivo particolare, Emerson prova una gioia perfetta, e nei boschi perde la sensazione di essere un io separato."
+    },
+    {
+      "en": "He describes himself as a transparent eyeball: he is nothing, he sees all, and the currents of the universal being circulate through him.",
+      "it": "Si descrive come un bulbo oculare trasparente: non è niente, vede tutto, e le correnti dell'essere universale scorrono attraverso di lui."
+    },
+    {
+      "en": "The image is strange, almost comic, but it expresses a mystical experience in which the boundary between the person and the world disappears.",
+      "it": "L'immagine è strana, quasi comica, ma esprime un'esperienza mistica in cui il confine tra la persona e il mondo scompare."
+    },
+    {
+      "en": "The rest of the book explains the different ways in which nature serves us.",
+      "it": "Il resto del libro spiega i diversi modi in cui la natura ci è utile.",
+      "p": true
+    },
+    {
+      "en": "First, it gives us practical benefits, which Emerson calls commodity: food, heat, and the materials we use to build.",
+      "it": "Prima di tutto ci dà vantaggi pratici, che Emerson chiama utilità: cibo, calore e i materiali che usiamo per costruire."
+    },
+    {
+      "en": "Then it gives us beauty, which delights the eye and inspires art.",
+      "it": "Poi ci dà la bellezza, che rallegra l'occhio e ispira l'arte."
+    },
+    {
+      "en": "It also gives us language, because our words for mental states come from natural things: we say that a person is upright, or that an idea is bright.",
+      "it": "Ci dà anche il linguaggio, perché le nostre parole per gli stati mentali vengono dalle cose naturali: diciamo che una persona è retta, o che un'idea è brillante."
+    },
+    {
+      "en": "Finally, nature is a discipline that teaches us moral lessons, since every natural fact is a symbol of some spiritual fact.",
+      "it": "Infine la natura è una disciplina che ci insegna lezioni morali, poiché ogni fatto naturale è il simbolo di un fatto spirituale."
+    },
+    {
+      "en": "At the end, Emerson goes further and suggests that the world exists, in a sense, inside the mind, as an expression of spirit.",
+      "it": "Alla fine Emerson va oltre e suggerisce che il mondo esista, in un certo senso, dentro la mente, come espressione dello spirito.",
+      "p": true
+    },
+    {
+      "en": "His conclusion is an invitation to every reader: build, therefore, your own world.",
+      "it": "La sua conclusione è un invito rivolto a ogni lettore: costruisci, dunque, il tuo mondo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "published anonymously",
+      "it": "pubblicato in forma anonima"
+    },
+    {
+      "en": "the founding text",
+      "it": "il testo fondatore"
+    },
+    {
+      "en": "begins with a complaint",
+      "it": "comincia con una protesta"
+    },
+    {
+      "en": "our age",
+      "it": "la nostra epoca"
+    },
+    {
+      "en": "looks backward",
+      "it": "guarda all'indietro"
+    },
+    {
+      "en": "through the eyes of earlier generations",
+      "it": "con gli occhi delle generazioni passate"
+    },
+    {
+      "en": "why should we not",
+      "it": "perché non dovremmo"
+    },
+    {
+      "en": "an original relation to the universe",
+      "it": "un rapporto originale con l'universo"
+    },
+    {
+      "en": "the most famous passage",
+      "it": "il passo più famoso"
+    },
+    {
+      "en": "a bare common",
+      "it": "un prato spoglio (common: terreno comunale)"
+    },
+    {
+      "en": "at twilight",
+      "it": "al crepuscolo"
+    },
+    {
+      "en": "a cloudy winter evening",
+      "it": "una nuvolosa sera d'inverno"
+    },
+    {
+      "en": "without any special reason",
+      "it": "senza alcun motivo particolare"
+    },
+    {
+      "en": "a perfect joy",
+      "it": "una gioia perfetta"
+    },
+    {
+      "en": "in the woods",
+      "it": "nei boschi"
+    },
+    {
+      "en": "a separate self",
+      "it": "un io separato"
+    },
+    {
+      "en": "describes himself as",
+      "it": "si descrive come"
+    },
+    {
+      "en": "a transparent eyeball",
+      "it": "un bulbo oculare trasparente"
+    },
+    {
+      "en": "he sees all",
+      "it": "vede tutto"
+    },
+    {
+      "en": "the currents of the universal being",
+      "it": "le correnti dell'essere universale"
+    },
+    {
+      "en": "circulate through him",
+      "it": "scorrono attraverso di lui"
+    },
+    {
+      "en": "almost comic",
+      "it": "quasi comica"
+    },
+    {
+      "en": "a mystical experience",
+      "it": "un'esperienza mistica"
+    },
+    {
+      "en": "the boundary between",
+      "it": "il confine tra"
+    },
+    {
+      "en": "the rest of the book",
+      "it": "il resto del libro"
+    },
+    {
+      "en": "serves us",
+      "it": "ci è utile"
+    },
+    {
+      "en": "practical benefits",
+      "it": "vantaggi pratici"
+    },
+    {
+      "en": "commodity",
+      "it": "utilità (vantaggio materiale)"
+    },
+    {
+      "en": "delights the eye",
+      "it": "rallegra l'occhio"
+    },
+    {
+      "en": "inspires art",
+      "it": "ispira l'arte"
+    },
+    {
+      "en": "mental states",
+      "it": "stati mentali"
+    },
+    {
+      "en": "natural things",
+      "it": "cose naturali"
+    },
+    {
+      "en": "is upright",
+      "it": "è retta (dritta, onesta)"
+    },
+    {
+      "en": "moral lessons",
+      "it": "lezioni morali"
+    },
+    {
+      "en": "every natural fact",
+      "it": "ogni fatto naturale"
+    },
+    {
+      "en": "a symbol of",
+      "it": "un simbolo di"
+    },
+    {
+      "en": "spiritual fact",
+      "it": "fatto spirituale"
+    },
+    {
+      "en": "goes further",
+      "it": "va oltre"
+    },
+    {
+      "en": "in a sense",
+      "it": "in un certo senso"
+    },
+    {
+      "en": "inside the mind",
+      "it": "dentro la mente"
+    },
+    {
+      "en": "an expression of spirit",
+      "it": "un'espressione dello spirito"
+    },
+    {
+      "en": "an invitation to every reader",
+      "it": "un invito rivolto a ogni lettore"
+    },
+    {
+      "en": "build, therefore, your own world",
+      "it": "costruisci, dunque, il tuo mondo"
+    },
+    {
+      "en": "Emerson",
+      "it": "Emerson (cognome)"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "begins",
+      "it": "comincia"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "common",
+      "it": "comune"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "finally",
+      "it": "infine, finalmente"
+    },
+    {
+      "en": "heat",
+      "it": "caldo, calore"
+    },
+    {
+      "en": "inside",
+      "it": "interno, dentro"
+    },
+    {
+      "en": "language",
+      "it": "linguaggio, lingua"
+    },
+    {
+      "en": "moral",
+      "it": "morale"
+    },
+    {
+      "en": "original",
+      "it": "originale"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "practical",
+      "it": "pratico"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "reason",
+      "it": "ragione, motivo"
+    },
+    {
+      "en": "rest",
+      "it": "resto"
+    },
+    {
+      "en": "sense",
+      "it": "senso"
+    },
+    {
+      "en": "ways",
+      "it": "modi"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "build",
+      "it": "costruire"
+    },
+    {
+      "en": "image",
+      "it": "immagine"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "natural",
+      "it": "naturale"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "passage",
+      "it": "passo, brano"
+    },
+    {
+      "en": "separate",
+      "it": "distinto, separato"
+    },
+    {
+      "en": "suggests",
+      "it": "suggerisce"
+    },
+    {
+      "en": "anonymously",
+      "it": "in forma anonima"
+    },
+    {
+      "en": "art",
+      "it": "arte"
+    },
+    {
+      "en": "backward",
+      "it": "all'indietro"
+    },
+    {
+      "en": "bare",
+      "it": "spoglio, nudo"
+    },
+    {
+      "en": "beauty",
+      "it": "bellezza"
+    },
+    {
+      "en": "benefits",
+      "it": "vantaggi"
+    },
+    {
+      "en": "bright",
+      "it": "brillante, luminoso"
+    },
+    {
+      "en": "circulate",
+      "it": "circolano, scorrono"
+    },
+    {
+      "en": "cloudy",
+      "it": "nuvoloso"
+    },
+    {
+      "en": "comic",
+      "it": "comico"
+    },
+    {
+      "en": "complaint",
+      "it": "protesta, lamentela"
+    },
+    {
+      "en": "conclusion",
+      "it": "conclusione"
+    },
+    {
+      "en": "currents",
+      "it": "correnti"
+    },
+    {
+      "en": "delights",
+      "it": "rallegra"
+    },
+    {
+      "en": "disappears",
+      "it": "scompare"
+    },
+    {
+      "en": "discipline",
+      "it": "disciplina"
+    },
+    {
+      "en": "earlier",
+      "it": "precedente"
+    },
+    {
+      "en": "enjoy",
+      "it": "godere, avere"
+    },
+    {
+      "en": "exists",
+      "it": "esiste"
+    },
+    {
+      "en": "expresses",
+      "it": "esprime"
+    },
+    {
+      "en": "expression",
+      "it": "espressione"
+    },
+    {
+      "en": "eye",
+      "it": "occhio"
+    },
+    {
+      "en": "eyeball",
+      "it": "bulbo oculare"
+    },
+    {
+      "en": "fact",
+      "it": "fatto"
+    },
+    {
+      "en": "food",
+      "it": "cibo"
+    },
+    {
+      "en": "founding",
+      "it": "fondatore"
+    },
+    {
+      "en": "further",
+      "it": "oltre"
+    },
+    {
+      "en": "generations",
+      "it": "generazioni"
+    },
+    {
+      "en": "God",
+      "it": "Dio"
+    },
+    {
+      "en": "inspires",
+      "it": "ispira"
+    },
+    {
+      "en": "invitation",
+      "it": "invito"
+    },
+    {
+      "en": "lessons",
+      "it": "lezioni"
+    },
+    {
+      "en": "loses",
+      "it": "perde"
+    },
+    {
+      "en": "materials",
+      "it": "materiali"
+    },
+    {
+      "en": "mental",
+      "it": "mentale"
+    },
+    {
+      "en": "mystical",
+      "it": "mistico"
+    },
+    {
+      "en": "reader",
+      "it": "lettore"
+    },
+    {
+      "en": "relation",
+      "it": "rapporto"
+    },
+    {
+      "en": "self",
+      "it": "io, sé"
+    },
+    {
+      "en": "serves",
+      "it": "serve, è utile"
+    },
+    {
+      "en": "special",
+      "it": "particolare, speciale"
+    },
+    {
+      "en": "spirit",
+      "it": "spirito"
+    },
+    {
+      "en": "spiritual",
+      "it": "spirituale"
+    },
+    {
+      "en": "states",
+      "it": "stati"
+    },
+    {
+      "en": "strange",
+      "it": "strano"
+    },
+    {
+      "en": "symbol",
+      "it": "simbolo"
+    },
+    {
+      "en": "teaches",
+      "it": "insegna"
+    },
+    {
+      "en": "text",
+      "it": "testo"
+    },
+    {
+      "en": "therefore",
+      "it": "dunque, quindi"
+    },
+    {
+      "en": "transcendentalism",
+      "it": "trascendentalismo"
+    },
+    {
+      "en": "transparent",
+      "it": "trasparente"
+    },
+    {
+      "en": "twilight",
+      "it": "crepuscolo"
+    },
+    {
+      "en": "universal",
+      "it": "universale"
+    },
+    {
+      "en": "universe",
+      "it": "universo"
+    },
+    {
+      "en": "upright",
+      "it": "retto, dritto"
+    },
+    {
+      "en": "winter",
+      "it": "inverno"
+    },
+    {
+      "en": "woods",
+      "it": "boschi"
+    },
+    {
+      "en": "boundary",
+      "it": "confine"
+    },
+    {
+      "en": "joy",
+      "it": "gioia"
+    },
+    {
+      "en": "1836",
+      "it": "1836"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "your",
+      "it": "tuo, tua, vostro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso (lui)"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "across",
+      "it": "attraverso, dall'altra parte"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "short",
+      "it": "corto, breve"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "evening",
+      "it": "sera"
+    },
+    {
+      "en": "person",
+      "it": "persona"
+    },
+    {
+      "en": "goes",
+      "it": "va"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "sees",
+      "it": "vede"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "looks",
+      "it": "guarda, sembra"
+    },
+    {
+      "en": "gives",
+      "it": "dà"
+    },
+    {
+      "en": "feels",
+      "it": "si sente"
+    },
+    {
+      "en": "calls",
+      "it": "chiama"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "walk",
+      "it": "camminare"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    }
+  ]
+}

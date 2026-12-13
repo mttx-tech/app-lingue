@@ -1,0 +1,968 @@
+{
+  "id": "en.reading.lit-dickinson-style",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Dickinson's Style",
+  "titleIt": "Lo stile di Emily Dickinson",
+  "voice": "en-US-Neural2-H",
+  "work": true,
+  "sentences": [
+    {
+      "en": "Emily Dickinson's poems look different from any other poetry of the nineteenth century, and readers can recognize them at a glance.",
+      "it": "Le poesie di Emily Dickinson hanno un aspetto diverso da qualsiasi altra poesia dell'Ottocento, e i lettori le riconoscono a colpo d'occhio."
+    },
+    {
+      "en": "They are very short, usually between four and twenty lines, and they have no titles, so they are known by their first line or by a number.",
+      "it": "Sono molto brevi, di solito tra quattro e venti versi, e non hanno titolo, quindi sono conosciute con il primo verso o con un numero."
+    },
+    {
+      "en": "The most striking feature is the dash.",
+      "it": "La caratteristica più evidente è la lineetta.",
+      "p": true
+    },
+    {
+      "en": "Instead of commas and full stops, Dickinson used short horizontal lines that interrupt the sentence, create pauses, and leave the meaning open.",
+      "it": "Invece di virgole e punti, Dickinson usava brevi trattini orizzontali che interrompono la frase, creano pause e lasciano aperto il significato."
+    },
+    {
+      "en": "She also wrote many nouns with a capital letter, such as Death, Hope, or Soul, which gives them almost the importance of characters.",
+      "it": "Scriveva anche molti sostantivi con la maiuscola, come Morte, Speranza o Anima, il che dà loro quasi l'importanza di personaggi."
+    },
+    {
+      "en": "When her poems were first published after her death, the editors replaced the dashes with normal punctuation and corrected the capitals, and only in 1955 did a complete edition reproduce her poems as she had written them.",
+      "it": "Quando le sue poesie furono pubblicate per la prima volta dopo la morte, i curatori sostituirono le lineette con la punteggiatura normale e corressero le maiuscole, e solo nel 1955 un'edizione completa riprodusse le poesie come lei le aveva scritte."
+    },
+    {
+      "en": "Her rhythm comes from the Protestant hymns she sang in church as a child.",
+      "it": "Il suo ritmo viene dagli inni protestanti che cantava in chiesa da bambina.",
+      "p": true
+    },
+    {
+      "en": "Most of her poems use short stanzas of four lines, with lines of eight and six syllables, like a simple song.",
+      "it": "La maggior parte delle sue poesie usa brevi strofe di quattro versi, con versi di otto e sei sillabe, come una canzone semplice."
+    },
+    {
+      "en": "But inside this familiar form she put surprising ideas, often about doubt rather than faith.",
+      "it": "Ma dentro questa forma familiare metteva idee sorprendenti, spesso sul dubbio più che sulla fede."
+    },
+    {
+      "en": "She also loved slant rhyme, or half rhyme, in which words almost rhyme but not quite, such as \"room\" and \"storm,\" giving her poems a strange, unsettled sound.",
+      "it": "Amava anche la rima imperfetta, in cui le parole quasi fanno rima ma non del tutto, come «room» e «storm», il che dà alle sue poesie un suono strano e inquieto."
+    },
+    {
+      "en": "Her language is extremely compressed.",
+      "it": "Il suo linguaggio è estremamente concentrato.",
+      "p": true
+    },
+    {
+      "en": "She often leaves out small words, uses unusual images, and jumps from one idea to another, forcing the reader to fill the gaps.",
+      "it": "Spesso omette le parole piccole, usa immagini insolite e salta da un'idea all'altra, costringendo il lettore a riempire i vuoti."
+    },
+    {
+      "en": "In one poem she gives her own advice to poets: tell all the truth but tell it slant, because the truth, like lightning, must be revealed gradually, or it would blind us.",
+      "it": "In una poesia dà lei stessa un consiglio ai poeti: dire tutta la verità ma dirla di sbieco, perché la verità, come un lampo, deve rivelarsi a poco a poco, altrimenti ci accecherebbe."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Emily Dickinson's poems",
+      "it": "le poesie di Emily Dickinson"
+    },
+    {
+      "en": "look different from",
+      "it": "hanno un aspetto diverso da"
+    },
+    {
+      "en": "any other poetry",
+      "it": "qualsiasi altra poesia"
+    },
+    {
+      "en": "the nineteenth century",
+      "it": "l'Ottocento"
+    },
+    {
+      "en": "at a glance",
+      "it": "a colpo d'occhio"
+    },
+    {
+      "en": "very short",
+      "it": "molto brevi"
+    },
+    {
+      "en": "between four and twenty lines",
+      "it": "tra quattro e venti versi"
+    },
+    {
+      "en": "have no titles",
+      "it": "non hanno titolo"
+    },
+    {
+      "en": "their first line",
+      "it": "il primo verso"
+    },
+    {
+      "en": "by a number",
+      "it": "con un numero"
+    },
+    {
+      "en": "the most striking feature",
+      "it": "la caratteristica più evidente"
+    },
+    {
+      "en": "the dash",
+      "it": "la lineetta"
+    },
+    {
+      "en": "commas and full stops",
+      "it": "virgole e punti"
+    },
+    {
+      "en": "short horizontal lines",
+      "it": "brevi trattini orizzontali"
+    },
+    {
+      "en": "interrupt the sentence",
+      "it": "interrompono la frase"
+    },
+    {
+      "en": "create pauses",
+      "it": "creano pause"
+    },
+    {
+      "en": "leave the meaning open",
+      "it": "lasciano aperto il significato"
+    },
+    {
+      "en": "with a capital letter",
+      "it": "con la maiuscola"
+    },
+    {
+      "en": "the importance of characters",
+      "it": "l'importanza di personaggi"
+    },
+    {
+      "en": "were first published",
+      "it": "furono pubblicate per la prima volta"
+    },
+    {
+      "en": "replaced the dashes",
+      "it": "sostituirono le lineette"
+    },
+    {
+      "en": "normal punctuation",
+      "it": "la punteggiatura normale"
+    },
+    {
+      "en": "corrected the capitals",
+      "it": "corressero le maiuscole"
+    },
+    {
+      "en": "a complete edition",
+      "it": "un'edizione completa"
+    },
+    {
+      "en": "as she had written them",
+      "it": "come lei le aveva scritte"
+    },
+    {
+      "en": "her rhythm",
+      "it": "il suo ritmo"
+    },
+    {
+      "en": "Protestant hymns",
+      "it": "inni protestanti"
+    },
+    {
+      "en": "as a child",
+      "it": "da bambina"
+    },
+    {
+      "en": "short stanzas of four lines",
+      "it": "brevi strofe di quattro versi"
+    },
+    {
+      "en": "eight and six syllables",
+      "it": "otto e sei sillabe"
+    },
+    {
+      "en": "a simple song",
+      "it": "una canzone semplice"
+    },
+    {
+      "en": "this familiar form",
+      "it": "questa forma familiare"
+    },
+    {
+      "en": "surprising ideas",
+      "it": "idee sorprendenti"
+    },
+    {
+      "en": "doubt rather than faith",
+      "it": "il dubbio più che la fede"
+    },
+    {
+      "en": "slant rhyme",
+      "it": "rima imperfetta (letteralmente: rima obliqua)"
+    },
+    {
+      "en": "half rhyme",
+      "it": "rima imperfetta"
+    },
+    {
+      "en": "almost rhyme",
+      "it": "quasi fanno rima"
+    },
+    {
+      "en": "not quite",
+      "it": "non del tutto"
+    },
+    {
+      "en": "room",
+      "it": "stanza"
+    },
+    {
+      "en": "storm",
+      "it": "tempesta"
+    },
+    {
+      "en": "extremely compressed",
+      "it": "estremamente concentrato"
+    },
+    {
+      "en": "leaves out small words",
+      "it": "omette le parole piccole"
+    },
+    {
+      "en": "unusual images",
+      "it": "immagini insolite"
+    },
+    {
+      "en": "jumps from one idea to another",
+      "it": "salta da un'idea all'altra"
+    },
+    {
+      "en": "fill the gaps",
+      "it": "riempire i vuoti"
+    },
+    {
+      "en": "her own advice",
+      "it": "lei stessa un consiglio"
+    },
+    {
+      "en": "tell all the truth but tell it slant",
+      "it": "dire tutta la verità ma dirla di sbieco"
+    },
+    {
+      "en": "like lightning",
+      "it": "come un lampo"
+    },
+    {
+      "en": "must be revealed gradually",
+      "it": "deve rivelarsi a poco a poco"
+    },
+    {
+      "en": "it would blind us",
+      "it": "ci accecherebbe"
+    },
+    {
+      "en": "Emily",
+      "it": "Emily (nome)"
+    },
+    {
+      "en": "Dickinson",
+      "it": "Dickinson (cognome)"
+    },
+    {
+      "en": "Dickinson's",
+      "it": "di Dickinson"
+    },
+    {
+      "en": "create",
+      "it": "creare"
+    },
+    {
+      "en": "form",
+      "it": "forma"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "hope",
+      "it": "speranza"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "inside",
+      "it": "interno, dentro"
+    },
+    {
+      "en": "language",
+      "it": "linguaggio, lingua"
+    },
+    {
+      "en": "line",
+      "it": "riga, verso"
+    },
+    {
+      "en": "lines",
+      "it": "righe"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "stops",
+      "it": "ferma"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "unusual",
+      "it": "insolito"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "extremely",
+      "it": "estremamente"
+    },
+    {
+      "en": "nineteenth",
+      "it": "diciannovesimo"
+    },
+    {
+      "en": "advice",
+      "it": "consiglio"
+    },
+    {
+      "en": "church",
+      "it": "chiesa"
+    },
+    {
+      "en": "fill",
+      "it": "riempire"
+    },
+    {
+      "en": "giving",
+      "it": "dando, tenendo"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "letter",
+      "it": "lettera"
+    },
+    {
+      "en": "poets",
+      "it": "poeti"
+    },
+    {
+      "en": "reader",
+      "it": "lettore"
+    },
+    {
+      "en": "recognize",
+      "it": "riconosciamo"
+    },
+    {
+      "en": "soul",
+      "it": "anima"
+    },
+    {
+      "en": "strange",
+      "it": "strano"
+    },
+    {
+      "en": "surprising",
+      "it": "sorprendente"
+    },
+    {
+      "en": "edition",
+      "it": "edizione"
+    },
+    {
+      "en": "gradually",
+      "it": "a poco a poco"
+    },
+    {
+      "en": "images",
+      "it": "immagini"
+    },
+    {
+      "en": "importance",
+      "it": "importanza"
+    },
+    {
+      "en": "meaning",
+      "it": "cioè, significato"
+    },
+    {
+      "en": "poetry",
+      "it": "poesia"
+    },
+    {
+      "en": "sentence",
+      "it": "frase"
+    },
+    {
+      "en": "child",
+      "it": "bambino"
+    },
+    {
+      "en": "normal",
+      "it": "normale"
+    },
+    {
+      "en": "faith",
+      "it": "fede"
+    },
+    {
+      "en": "reproduce",
+      "it": "riprodurre"
+    },
+    {
+      "en": "complete",
+      "it": "completo"
+    },
+    {
+      "en": "characters",
+      "it": "personaggi"
+    },
+    {
+      "en": "poems",
+      "it": "poesie"
+    },
+    {
+      "en": "poem",
+      "it": "poesia"
+    },
+    {
+      "en": "revealed",
+      "it": "rivelato"
+    },
+    {
+      "en": "capital",
+      "it": "capitale"
+    },
+    {
+      "en": "Protestant",
+      "it": "protestante"
+    },
+    {
+      "en": "blind",
+      "it": "accecare, cieco"
+    },
+    {
+      "en": "capitals",
+      "it": "maiuscole"
+    },
+    {
+      "en": "commas",
+      "it": "virgole"
+    },
+    {
+      "en": "compressed",
+      "it": "concentrato, compresso"
+    },
+    {
+      "en": "corrected",
+      "it": "corressero"
+    },
+    {
+      "en": "dash",
+      "it": "lineetta"
+    },
+    {
+      "en": "dashes",
+      "it": "lineette"
+    },
+    {
+      "en": "doubt",
+      "it": "dubbio"
+    },
+    {
+      "en": "editors",
+      "it": "redattori, curatori"
+    },
+    {
+      "en": "familiar",
+      "it": "familiare"
+    },
+    {
+      "en": "feature",
+      "it": "caratteristica"
+    },
+    {
+      "en": "forcing",
+      "it": "costringendo"
+    },
+    {
+      "en": "gaps",
+      "it": "vuoti"
+    },
+    {
+      "en": "glance",
+      "it": "occhiata"
+    },
+    {
+      "en": "horizontal",
+      "it": "orizzontale"
+    },
+    {
+      "en": "hymns",
+      "it": "inni"
+    },
+    {
+      "en": "interrupt",
+      "it": "interrompono"
+    },
+    {
+      "en": "jumps",
+      "it": "salta"
+    },
+    {
+      "en": "lightning",
+      "it": "lampo, fulmine"
+    },
+    {
+      "en": "nouns",
+      "it": "sostantivi"
+    },
+    {
+      "en": "pauses",
+      "it": "pause"
+    },
+    {
+      "en": "punctuation",
+      "it": "punteggiatura"
+    },
+    {
+      "en": "replaced",
+      "it": "sostituirono"
+    },
+    {
+      "en": "rhyme",
+      "it": "rima, fare rima"
+    },
+    {
+      "en": "rhythm",
+      "it": "ritmo"
+    },
+    {
+      "en": "sang",
+      "it": "cantava"
+    },
+    {
+      "en": "slant",
+      "it": "obliquo (tell it slant: dirla di sbieco)"
+    },
+    {
+      "en": "song",
+      "it": "canzone"
+    },
+    {
+      "en": "stanzas",
+      "it": "strofe"
+    },
+    {
+      "en": "striking",
+      "it": "evidente, che colpisce"
+    },
+    {
+      "en": "syllables",
+      "it": "sillabe"
+    },
+    {
+      "en": "titles",
+      "it": "titoli"
+    },
+    {
+      "en": "unsettled",
+      "it": "inquieto"
+    },
+    {
+      "en": "1955",
+      "it": "1955"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "quite",
+      "it": "piuttosto, abbastanza"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "usually",
+      "it": "di solito"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "short",
+      "it": "corto, breve"
+    },
+    {
+      "en": "different",
+      "it": "diverso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "eight",
+      "it": "otto"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "half",
+      "it": "mezzo, metà"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "tell",
+      "it": "dire, raccontare"
+    },
+    {
+      "en": "loved",
+      "it": "amava, adorava"
+    },
+    {
+      "en": "look",
+      "it": "guardare, sembrare"
+    },
+    {
+      "en": "gives",
+      "it": "dà"
+    },
+    {
+      "en": "put",
+      "it": "mettere, messo"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "uses",
+      "it": "usa"
+    },
+    {
+      "en": "used",
+      "it": "usato (used to: abitudine passata)"
+    },
+    {
+      "en": "leave",
+      "it": "lasciare, partire"
+    },
+    {
+      "en": "leaves",
+      "it": "lascia, parte"
+    },
+    {
+      "en": "open",
+      "it": "aprire, aperto"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "sound",
+      "it": "sembrare, suono"
+    }
+  ]
+}

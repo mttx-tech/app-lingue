@@ -1,0 +1,943 @@
+{
+  "id": "en.reading.phil-bentham-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of Jeremy Bentham",
+  "titleIt": "La vita di Jeremy Bentham",
+  "voice": "en-GB-Wavenet-D",
+  "sentences": [
+    {
+      "en": "Jeremy Bentham was born in London on February 15, 1748, the son of a wealthy lawyer who expected him to become Lord Chancellor.",
+      "it": "Jeremy Bentham nacque a Londra il 15 febbraio 1748, figlio di un avvocato benestante che si aspettava che diventasse Lord Cancelliere."
+    },
+    {
+      "en": "He was a child prodigy: he was reading serious history books as a small child, started Latin at the age of three, and was sent to Oxford when he was only twelve.",
+      "it": "Era un bambino prodigio: leggeva libri seri di storia quando era piccolissimo, cominciò il latino a tre anni e fu mandato a Oxford quando ne aveva solo dodici."
+    },
+    {
+      "en": "There he heard the lectures of William Blackstone, the most famous English lawyer of the time, and he was shocked by how confused and complacent they were.",
+      "it": "Lì ascoltò le lezioni di William Blackstone, il più famoso giurista inglese dell'epoca, e rimase colpito da quanto fossero confuse e compiaciute."
+    },
+    {
+      "en": "Although he qualified as a lawyer, Bentham never really practiced.",
+      "it": "Anche se diventò avvocato, Bentham non esercitò mai davvero.",
+      "p": true
+    },
+    {
+      "en": "Instead, he decided to spend his life reforming the law itself, which he considered irrational, slow, and designed to benefit lawyers rather than citizens.",
+      "it": "Decise invece di passare la vita a riformare il diritto stesso, che considerava irrazionale, lento e pensato per favorire gli avvocati più che i cittadini."
+    },
+    {
+      "en": "In 1776 he published A Fragment on Government, an attack on Blackstone, and in 1789 his most important book, An Introduction to the Principles of Morals and Legislation.",
+      "it": "Nel 1776 pubblicò Un frammento sul governo, un attacco a Blackstone, e nel 1789 il suo libro più importante, Introduzione ai principi della morale e della legislazione."
+    },
+    {
+      "en": "His father's money allowed him to live as an independent scholar in a house in Westminster, where he wrote almost every day for over fifty years.",
+      "it": "Il denaro del padre gli permise di vivere come studioso indipendente in una casa a Westminster, dove scrisse quasi ogni giorno per più di cinquant'anni.",
+      "p": true
+    },
+    {
+      "en": "He left tens of thousands of pages of manuscripts, many of which are still being edited today.",
+      "it": "Lasciò decine di migliaia di pagine manoscritte, molte delle quali vengono pubblicate ancora oggi."
+    },
+    {
+      "en": "He gathered around him a group of followers known as the Philosophical Radicals, including the economist James Mill and his son, John Stuart Mill.",
+      "it": "Raccolse intorno a sé un gruppo di seguaci noti come radicali filosofici, tra cui l'economista James Mill e suo figlio, John Stuart Mill."
+    },
+    {
+      "en": "His ideas were famous abroad, and in 1792 revolutionary France made him an honorary citizen.",
+      "it": "Le sue idee erano famose all'estero, e nel 1792 la Francia rivoluzionaria lo nominò cittadino onorario."
+    },
+    {
+      "en": "Bentham never married, and his friends described him as cheerful, eccentric, and very fond of animals, music, and long walks, which he called his \"post-prandial circumgyrations.\"",
+      "it": "Bentham non si sposò mai, e gli amici lo descrivevano come allegro, eccentrico e molto affezionato agli animali, alla musica e alle lunghe passeggiate, che chiamava le sue «circumgirazioni dopo pranzo».",
+      "p": true
+    },
+    {
+      "en": "He died in London on June 6, 1832, at the age of eighty-four, just one day before the Great Reform Act became law, a reform that began the democratic reforms he had long demanded.",
+      "it": "Morì a Londra il 6 giugno 1832, a ottantaquattro anni, il giorno prima che entrasse in vigore la grande legge di riforma, una riforma che avviò le riforme democratiche che lui chiedeva da tempo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "was born in London",
+      "it": "nacque a Londra"
+    },
+    {
+      "en": "on February 15, 1748",
+      "it": "il 15 febbraio 1748"
+    },
+    {
+      "en": "a wealthy lawyer",
+      "it": "un avvocato benestante"
+    },
+    {
+      "en": "to become Lord Chancellor",
+      "it": "che diventasse Lord Cancelliere (capo della giustizia)"
+    },
+    {
+      "en": "a child prodigy",
+      "it": "un bambino prodigio"
+    },
+    {
+      "en": "serious history books",
+      "it": "libri seri di storia"
+    },
+    {
+      "en": "as a small child",
+      "it": "quando era piccolissimo"
+    },
+    {
+      "en": "at the age of three",
+      "it": "a tre anni"
+    },
+    {
+      "en": "was sent to Oxford",
+      "it": "fu mandato a Oxford"
+    },
+    {
+      "en": "only twelve",
+      "it": "solo dodici anni"
+    },
+    {
+      "en": "William Blackstone",
+      "it": "William Blackstone (giurista inglese)"
+    },
+    {
+      "en": "of the time",
+      "it": "dell'epoca"
+    },
+    {
+      "en": "confused and complacent",
+      "it": "confuse e compiaciute"
+    },
+    {
+      "en": "qualified as a lawyer",
+      "it": "diventò avvocato"
+    },
+    {
+      "en": "never really practiced",
+      "it": "non esercitò mai davvero"
+    },
+    {
+      "en": "the law itself",
+      "it": "il diritto stesso"
+    },
+    {
+      "en": "designed to benefit lawyers",
+      "it": "pensato per favorire gli avvocati"
+    },
+    {
+      "en": "rather than",
+      "it": "più che"
+    },
+    {
+      "en": "A Fragment on Government",
+      "it": "Un frammento sul governo (1776)"
+    },
+    {
+      "en": "An Introduction to the Principles of Morals and Legislation",
+      "it": "Introduzione ai principi della morale e della legislazione (1789)"
+    },
+    {
+      "en": "his father's money",
+      "it": "il denaro del padre"
+    },
+    {
+      "en": "independent scholar",
+      "it": "studioso indipendente"
+    },
+    {
+      "en": "for over fifty years",
+      "it": "per più di cinquant'anni"
+    },
+    {
+      "en": "tens of thousands of pages",
+      "it": "decine di migliaia di pagine"
+    },
+    {
+      "en": "are still being edited today",
+      "it": "vengono pubblicate ancora oggi"
+    },
+    {
+      "en": "gathered around him",
+      "it": "raccolse intorno a sé"
+    },
+    {
+      "en": "a group of followers",
+      "it": "un gruppo di seguaci"
+    },
+    {
+      "en": "the Philosophical Radicals",
+      "it": "i radicali filosofici"
+    },
+    {
+      "en": "James Mill",
+      "it": "James Mill (economista scozzese)"
+    },
+    {
+      "en": "John Stuart Mill",
+      "it": "John Stuart Mill (filosofo inglese)"
+    },
+    {
+      "en": "were famous abroad",
+      "it": "erano famose all'estero"
+    },
+    {
+      "en": "revolutionary France",
+      "it": "la Francia rivoluzionaria"
+    },
+    {
+      "en": "an honorary citizen",
+      "it": "un cittadino onorario"
+    },
+    {
+      "en": "never married",
+      "it": "non si sposò mai"
+    },
+    {
+      "en": "very fond of",
+      "it": "molto affezionato a"
+    },
+    {
+      "en": "long walks",
+      "it": "lunghe passeggiate"
+    },
+    {
+      "en": "post-prandial circumgyrations",
+      "it": "circumgirazioni dopo pranzo (scherzo: passeggiate digestive)"
+    },
+    {
+      "en": "on June 6, 1832",
+      "it": "il 6 giugno 1832"
+    },
+    {
+      "en": "at the age of eighty-four",
+      "it": "a ottantaquattro anni"
+    },
+    {
+      "en": "just one day before",
+      "it": "il giorno prima che"
+    },
+    {
+      "en": "the Great Reform Act",
+      "it": "la grande legge di riforma (1832)"
+    },
+    {
+      "en": "became law",
+      "it": "entrò in vigore"
+    },
+    {
+      "en": "democratic reforms",
+      "it": "riforme democratiche"
+    },
+    {
+      "en": "he had long demanded",
+      "it": "che chiedeva da tempo"
+    },
+    {
+      "en": "Jeremy",
+      "it": "Jeremy (nome)"
+    },
+    {
+      "en": "Bentham",
+      "it": "Bentham (cognome)"
+    },
+    {
+      "en": "Blackstone",
+      "it": "Blackstone (giurista inglese)"
+    },
+    {
+      "en": "circumgyrations",
+      "it": "circumgirazioni (giri, scherzoso)"
+    },
+    {
+      "en": "eighty-four",
+      "it": "ottantaquattro"
+    },
+    {
+      "en": "James",
+      "it": "James (nome)"
+    },
+    {
+      "en": "John",
+      "it": "John (nome)"
+    },
+    {
+      "en": "Mill",
+      "it": "Mill (cognome)"
+    },
+    {
+      "en": "Oxford",
+      "it": "Oxford (università)"
+    },
+    {
+      "en": "post-prandial",
+      "it": "dopo pranzo"
+    },
+    {
+      "en": "Stuart",
+      "it": "Stuart (secondo nome)"
+    },
+    {
+      "en": "Westminster",
+      "it": "Westminster (quartiere di Londra)"
+    },
+    {
+      "en": "William",
+      "it": "William (nome)"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "animals",
+      "it": "animali"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "citizens",
+      "it": "cittadini"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "democratic",
+      "it": "democratico"
+    },
+    {
+      "en": "described",
+      "it": "descrisse"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "France",
+      "it": "Francia"
+    },
+    {
+      "en": "government",
+      "it": "governo"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "including",
+      "it": "tra cui, compreso"
+    },
+    {
+      "en": "June",
+      "it": "giugno"
+    },
+    {
+      "en": "law",
+      "it": "legge"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "married",
+      "it": "sposò, sposato"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "revolutionary",
+      "it": "rivoluzionario"
+    },
+    {
+      "en": "sent",
+      "it": "mandato"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "attack",
+      "it": "attacco"
+    },
+    {
+      "en": "demanded",
+      "it": "preteso"
+    },
+    {
+      "en": "lectures",
+      "it": "lezioni (all'università)"
+    },
+    {
+      "en": "principles",
+      "it": "principi"
+    },
+    {
+      "en": "thousands",
+      "it": "migliaia"
+    },
+    {
+      "en": "began",
+      "it": "cominciò"
+    },
+    {
+      "en": "eccentric",
+      "it": "eccentrico"
+    },
+    {
+      "en": "expected",
+      "it": "si aspettava"
+    },
+    {
+      "en": "group",
+      "it": "gruppo"
+    },
+    {
+      "en": "independent",
+      "it": "indipendente"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "lawyer",
+      "it": "avvocato"
+    },
+    {
+      "en": "pages",
+      "it": "pagine"
+    },
+    {
+      "en": "reading",
+      "it": "leggere"
+    },
+    {
+      "en": "scholar",
+      "it": "studioso"
+    },
+    {
+      "en": "decided",
+      "it": "decise"
+    },
+    {
+      "en": "Latin",
+      "it": "latino"
+    },
+    {
+      "en": "lord",
+      "it": "signore, lord"
+    },
+    {
+      "en": "philosophical",
+      "it": "filosofico"
+    },
+    {
+      "en": "reform",
+      "it": "riformare"
+    },
+    {
+      "en": "confused",
+      "it": "confuso"
+    },
+    {
+      "en": "abroad",
+      "it": "all'estero"
+    },
+    {
+      "en": "act",
+      "it": "legge, atto"
+    },
+    {
+      "en": "allowed",
+      "it": "permise"
+    },
+    {
+      "en": "benefit",
+      "it": "favorire"
+    },
+    {
+      "en": "Chancellor",
+      "it": "Cancelliere"
+    },
+    {
+      "en": "cheerful",
+      "it": "allegro"
+    },
+    {
+      "en": "child",
+      "it": "bambino"
+    },
+    {
+      "en": "citizen",
+      "it": "cittadino"
+    },
+    {
+      "en": "complacent",
+      "it": "compiaciuto"
+    },
+    {
+      "en": "designed",
+      "it": "pensato, progettato"
+    },
+    {
+      "en": "economist",
+      "it": "economista"
+    },
+    {
+      "en": "edited",
+      "it": "pubblicato, curato"
+    },
+    {
+      "en": "father's",
+      "it": "del padre"
+    },
+    {
+      "en": "February",
+      "it": "febbraio"
+    },
+    {
+      "en": "followers",
+      "it": "seguaci"
+    },
+    {
+      "en": "fond",
+      "it": "affezionato"
+    },
+    {
+      "en": "fragment",
+      "it": "frammento"
+    },
+    {
+      "en": "gathered",
+      "it": "raccolse"
+    },
+    {
+      "en": "honorary",
+      "it": "onorario"
+    },
+    {
+      "en": "introduction",
+      "it": "introduzione"
+    },
+    {
+      "en": "irrational",
+      "it": "irrazionale"
+    },
+    {
+      "en": "lawyers",
+      "it": "avvocati"
+    },
+    {
+      "en": "legislation",
+      "it": "legislazione"
+    },
+    {
+      "en": "manuscripts",
+      "it": "manoscritti"
+    },
+    {
+      "en": "morals",
+      "it": "morale"
+    },
+    {
+      "en": "music",
+      "it": "musica"
+    },
+    {
+      "en": "practiced",
+      "it": "esercitò"
+    },
+    {
+      "en": "prodigy",
+      "it": "prodigio"
+    },
+    {
+      "en": "qualified",
+      "it": "diventò (avvocato), si abilitò"
+    },
+    {
+      "en": "radicals",
+      "it": "radicali"
+    },
+    {
+      "en": "reforming",
+      "it": "riformare"
+    },
+    {
+      "en": "reforms",
+      "it": "riforme"
+    },
+    {
+      "en": "shocked",
+      "it": "colpito, scandalizzato"
+    },
+    {
+      "en": "slow",
+      "it": "lento"
+    },
+    {
+      "en": "tens",
+      "it": "decine"
+    },
+    {
+      "en": "walks",
+      "it": "passeggiate"
+    },
+    {
+      "en": "wealthy",
+      "it": "benestante, ricco"
+    },
+    {
+      "en": "15",
+      "it": "15"
+    },
+    {
+      "en": "1748",
+      "it": "1748"
+    },
+    {
+      "en": "1776",
+      "it": "1776"
+    },
+    {
+      "en": "1789",
+      "it": "1789"
+    },
+    {
+      "en": "1792",
+      "it": "1792"
+    },
+    {
+      "en": "6",
+      "it": "6"
+    },
+    {
+      "en": "1832",
+      "it": "1832"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "although",
+      "it": "sebbene, anche se"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "around",
+      "it": "intorno, circa"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "great",
+      "it": "ottimo, fantastico"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "fifty",
+      "it": "cinquanta"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "son",
+      "it": "figlio"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "live",
+      "it": "vivere, abitare"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "left",
+      "it": "lasciò, partì, sinistra"
+    },
+    {
+      "en": "started",
+      "it": "cominciò"
+    },
+    {
+      "en": "heard",
+      "it": "sentì, sentito"
+    },
+    {
+      "en": "spend",
+      "it": "spendere, passare (tempo)"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    }
+  ]
+}

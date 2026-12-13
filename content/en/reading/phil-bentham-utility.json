@@ -1,0 +1,876 @@
+{
+  "id": "en.reading.phil-bentham-utility",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Principle of Utility",
+  "titleIt": "Il principio d'utilità",
+  "voice": "en-GB-Wavenet-D",
+  "work": true,
+  "sentences": [
+    {
+      "en": "An Introduction to the Principles of Morals and Legislation, printed in 1780 and published in 1789, is the founding text of utilitarianism.",
+      "it": "Introduzione ai principi della morale e della legislazione, stampato nel 1780 e pubblicato nel 1789, è il testo fondatore dell'utilitarismo."
+    },
+    {
+      "en": "It opens with a famous statement: nature has placed mankind under the governance of two sovereign masters, pain and pleasure.",
+      "it": "Si apre con un'affermazione famosa: la natura ha posto il genere umano sotto il governo di due padroni sovrani, il dolore e il piacere."
+    },
+    {
+      "en": "They alone, Bentham says, tell us what we ought to do and determine what we shall do.",
+      "it": "Solo loro, dice Bentham, ci indicano che cosa dovremmo fare e determinano che cosa faremo."
+    },
+    {
+      "en": "In other words, pleasure and pain explain both how people actually behave and how they should behave.",
+      "it": "In altre parole, il piacere e il dolore spiegano sia come le persone si comportano davvero sia come dovrebbero comportarsi."
+    },
+    {
+      "en": "From this starting point comes the principle of utility.",
+      "it": "Da questo punto di partenza nasce il principio d'utilità.",
+      "p": true
+    },
+    {
+      "en": "An action is right if it tends to increase the happiness of the people affected by it, and wrong if it tends to diminish it.",
+      "it": "Un'azione è giusta se tende ad aumentare la felicità delle persone che ne sono toccate, e sbagliata se tende a diminuirla."
+    },
+    {
+      "en": "By happiness, Bentham simply means pleasure and the absence of pain.",
+      "it": "Per felicità Bentham intende semplicemente il piacere e l'assenza di dolore."
+    },
+    {
+      "en": "In an earlier book he had summed up the same idea in a formula that became famous: the greatest happiness of the greatest number is the measure of right and wrong.",
+      "it": "In un libro precedente aveva riassunto la stessa idea in una formula diventata famosa: la massima felicità per il maggior numero di persone è la misura del giusto e dello sbagliato."
+    },
+    {
+      "en": "The principle applies to individuals, but Bentham was mainly interested in governments.",
+      "it": "Il principio vale per gli individui, ma a Bentham interessavano soprattutto i governi.",
+      "p": true
+    },
+    {
+      "en": "A law is good only if it increases the total happiness of the community, which is nothing more than the sum of the happiness of its members.",
+      "it": "Una legge è buona solo se aumenta la felicità totale della comunità, che non è altro che la somma della felicità dei suoi membri."
+    },
+    {
+      "en": "This was a revolutionary test, because many laws of his time were justified by tradition, religion, or the interests of the powerful.",
+      "it": "Era un criterio rivoluzionario, perché molte leggi del suo tempo erano giustificate dalla tradizione, dalla religione o dagli interessi dei potenti."
+    },
+    {
+      "en": "Bentham rejected all these justifications: if a law causes more suffering than it prevents, it should be changed, however old or respected it may be.",
+      "it": "Bentham respingeva tutte queste giustificazioni: se una legge causa più sofferenza di quanta ne eviti, va cambiata, per quanto antica o rispettata sia."
+    },
+    {
+      "en": "He also rejected moral theories based on feelings, such as the idea that we should follow our conscience or a mysterious moral sense.",
+      "it": "Respingeva anche le teorie morali basate sui sentimenti, come l'idea che si debba seguire la coscienza o un misterioso senso morale.",
+      "p": true
+    },
+    {
+      "en": "For him, these were only ways of presenting personal preferences as if they were universal truths.",
+      "it": "Per lui erano solo modi di presentare preferenze personali come se fossero verità universali."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the principle of utility",
+      "it": "il principio d'utilità"
+    },
+    {
+      "en": "An Introduction to the Principles of Morals and Legislation",
+      "it": "Introduzione ai principi della morale e della legislazione (1789)"
+    },
+    {
+      "en": "printed in 1780",
+      "it": "stampato nel 1780"
+    },
+    {
+      "en": "the founding text",
+      "it": "il testo fondatore"
+    },
+    {
+      "en": "opens with a famous statement",
+      "it": "si apre con un'affermazione famosa"
+    },
+    {
+      "en": "has placed mankind",
+      "it": "ha posto il genere umano"
+    },
+    {
+      "en": "under the governance of",
+      "it": "sotto il governo di"
+    },
+    {
+      "en": "two sovereign masters",
+      "it": "due padroni sovrani"
+    },
+    {
+      "en": "pain and pleasure",
+      "it": "il dolore e il piacere"
+    },
+    {
+      "en": "they alone",
+      "it": "solo loro"
+    },
+    {
+      "en": "what we ought to do",
+      "it": "che cosa dovremmo fare"
+    },
+    {
+      "en": "what we shall do",
+      "it": "che cosa faremo"
+    },
+    {
+      "en": "in other words",
+      "it": "in altre parole"
+    },
+    {
+      "en": "how people actually behave",
+      "it": "come le persone si comportano davvero"
+    },
+    {
+      "en": "how they should behave",
+      "it": "come dovrebbero comportarsi"
+    },
+    {
+      "en": "from this starting point",
+      "it": "da questo punto di partenza"
+    },
+    {
+      "en": "tends to increase",
+      "it": "tende ad aumentare"
+    },
+    {
+      "en": "the people affected by it",
+      "it": "le persone che ne sono toccate"
+    },
+    {
+      "en": "tends to diminish it",
+      "it": "tende a diminuirla"
+    },
+    {
+      "en": "simply means",
+      "it": "intende semplicemente"
+    },
+    {
+      "en": "the absence of pain",
+      "it": "l'assenza di dolore"
+    },
+    {
+      "en": "in an earlier book",
+      "it": "in un libro precedente"
+    },
+    {
+      "en": "had summed up",
+      "it": "aveva riassunto"
+    },
+    {
+      "en": "the greatest happiness of the greatest number",
+      "it": "la massima felicità per il maggior numero"
+    },
+    {
+      "en": "the measure of right and wrong",
+      "it": "la misura del giusto e dello sbagliato"
+    },
+    {
+      "en": "applies to individuals",
+      "it": "vale per gli individui"
+    },
+    {
+      "en": "the total happiness",
+      "it": "la felicità totale"
+    },
+    {
+      "en": "nothing more than",
+      "it": "non altro che"
+    },
+    {
+      "en": "the sum of",
+      "it": "la somma di"
+    },
+    {
+      "en": "a revolutionary test",
+      "it": "un criterio rivoluzionario"
+    },
+    {
+      "en": "were justified by tradition",
+      "it": "erano giustificate dalla tradizione"
+    },
+    {
+      "en": "the interests of the powerful",
+      "it": "gli interessi dei potenti"
+    },
+    {
+      "en": "rejected all these justifications",
+      "it": "respingeva tutte queste giustificazioni"
+    },
+    {
+      "en": "more suffering than it prevents",
+      "it": "più sofferenza di quanta ne eviti"
+    },
+    {
+      "en": "however old or respected it may be",
+      "it": "per quanto antica o rispettata sia"
+    },
+    {
+      "en": "moral theories",
+      "it": "teorie morali"
+    },
+    {
+      "en": "based on feelings",
+      "it": "basate sui sentimenti"
+    },
+    {
+      "en": "follow our conscience",
+      "it": "seguire la coscienza"
+    },
+    {
+      "en": "a mysterious moral sense",
+      "it": "un misterioso senso morale"
+    },
+    {
+      "en": "ways of presenting",
+      "it": "modi di presentare"
+    },
+    {
+      "en": "personal preferences",
+      "it": "preferenze personali"
+    },
+    {
+      "en": "as if they were",
+      "it": "come se fossero"
+    },
+    {
+      "en": "universal truths",
+      "it": "verità universali"
+    },
+    {
+      "en": "Bentham",
+      "it": "Bentham (cognome)"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "explain",
+      "it": "spiegare"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "governments",
+      "it": "governi"
+    },
+    {
+      "en": "law",
+      "it": "legge"
+    },
+    {
+      "en": "means",
+      "it": "significa"
+    },
+    {
+      "en": "moral",
+      "it": "morale"
+    },
+    {
+      "en": "personal",
+      "it": "personale"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "rejected",
+      "it": "rifiutarono, respinse"
+    },
+    {
+      "en": "revolutionary",
+      "it": "rivoluzionario"
+    },
+    {
+      "en": "sense",
+      "it": "senso"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "starting",
+      "it": "di partenza"
+    },
+    {
+      "en": "suffering",
+      "it": "sofferenza"
+    },
+    {
+      "en": "theories",
+      "it": "teorie"
+    },
+    {
+      "en": "ways",
+      "it": "modi"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "based",
+      "it": "basato"
+    },
+    {
+      "en": "causes",
+      "it": "cause"
+    },
+    {
+      "en": "conscience",
+      "it": "coscienza"
+    },
+    {
+      "en": "feelings",
+      "it": "sentimenti"
+    },
+    {
+      "en": "happiness",
+      "it": "felicità"
+    },
+    {
+      "en": "increase",
+      "it": "aumentare"
+    },
+    {
+      "en": "individuals",
+      "it": "individui"
+    },
+    {
+      "en": "interested",
+      "it": "interessato"
+    },
+    {
+      "en": "laws",
+      "it": "leggi"
+    },
+    {
+      "en": "members",
+      "it": "membri"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "powerful",
+      "it": "potente"
+    },
+    {
+      "en": "principle",
+      "it": "principio"
+    },
+    {
+      "en": "principles",
+      "it": "principi"
+    },
+    {
+      "en": "religion",
+      "it": "religione"
+    },
+    {
+      "en": "respected",
+      "it": "rispettato"
+    },
+    {
+      "en": "action",
+      "it": "azione"
+    },
+    {
+      "en": "earlier",
+      "it": "precedente"
+    },
+    {
+      "en": "founding",
+      "it": "fondatore"
+    },
+    {
+      "en": "opens",
+      "it": "si apre"
+    },
+    {
+      "en": "summed",
+      "it": "riassunto (summed up)"
+    },
+    {
+      "en": "text",
+      "it": "testo"
+    },
+    {
+      "en": "tradition",
+      "it": "tradizione"
+    },
+    {
+      "en": "truths",
+      "it": "verità"
+    },
+    {
+      "en": "universal",
+      "it": "universale"
+    },
+    {
+      "en": "follow",
+      "it": "seguire"
+    },
+    {
+      "en": "increases",
+      "it": "aumenta"
+    },
+    {
+      "en": "masters",
+      "it": "maestri"
+    },
+    {
+      "en": "test",
+      "it": "prova, verificare"
+    },
+    {
+      "en": "sovereign",
+      "it": "sovrano"
+    },
+    {
+      "en": "absence",
+      "it": "assenza"
+    },
+    {
+      "en": "affected",
+      "it": "toccato, colpito"
+    },
+    {
+      "en": "applies",
+      "it": "vale, si applica"
+    },
+    {
+      "en": "behave",
+      "it": "comportarsi"
+    },
+    {
+      "en": "community",
+      "it": "comunità"
+    },
+    {
+      "en": "determine",
+      "it": "determinano"
+    },
+    {
+      "en": "diminish",
+      "it": "diminuire"
+    },
+    {
+      "en": "formula",
+      "it": "formula"
+    },
+    {
+      "en": "governance",
+      "it": "governo"
+    },
+    {
+      "en": "greatest",
+      "it": "il più grande, massimo"
+    },
+    {
+      "en": "interests",
+      "it": "interessi"
+    },
+    {
+      "en": "introduction",
+      "it": "introduzione"
+    },
+    {
+      "en": "justifications",
+      "it": "giustificazioni"
+    },
+    {
+      "en": "justified",
+      "it": "giustificato"
+    },
+    {
+      "en": "legislation",
+      "it": "legislazione"
+    },
+    {
+      "en": "mainly",
+      "it": "soprattutto"
+    },
+    {
+      "en": "mankind",
+      "it": "genere umano"
+    },
+    {
+      "en": "measure",
+      "it": "misura, misurare"
+    },
+    {
+      "en": "morals",
+      "it": "morale"
+    },
+    {
+      "en": "mysterious",
+      "it": "misterioso"
+    },
+    {
+      "en": "ought",
+      "it": "dovere (ought to: dovrebbe)"
+    },
+    {
+      "en": "pain",
+      "it": "dolore"
+    },
+    {
+      "en": "placed",
+      "it": "posto"
+    },
+    {
+      "en": "pleasure",
+      "it": "piacere"
+    },
+    {
+      "en": "preferences",
+      "it": "preferenze"
+    },
+    {
+      "en": "presenting",
+      "it": "presentare"
+    },
+    {
+      "en": "prevents",
+      "it": "evita, impedisce"
+    },
+    {
+      "en": "printed",
+      "it": "stampato"
+    },
+    {
+      "en": "statement",
+      "it": "affermazione"
+    },
+    {
+      "en": "sum",
+      "it": "somma"
+    },
+    {
+      "en": "tends",
+      "it": "tende"
+    },
+    {
+      "en": "total",
+      "it": "totale"
+    },
+    {
+      "en": "utilitarianism",
+      "it": "utilitarismo"
+    },
+    {
+      "en": "utility",
+      "it": "utilità"
+    },
+    {
+      "en": "1780",
+      "it": "1780"
+    },
+    {
+      "en": "1789",
+      "it": "1789"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "shall",
+      "it": "futuro, proposta"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "wrong",
+      "it": "sbagliato"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "actually",
+      "it": "in realtà"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "comes",
+      "it": "viene"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "tell",
+      "it": "dire, raccontare"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "changed",
+      "it": "cambiò"
+    },
+    {
+      "en": "number",
+      "it": "numero"
+    },
+    {
+      "en": "point",
+      "it": "punto"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

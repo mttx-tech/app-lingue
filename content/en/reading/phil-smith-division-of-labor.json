@@ -1,0 +1,967 @@
+{
+  "id": "en.reading.phil-smith-division-of-labor",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Wealth of Nations: The Division of Labor",
+  "titleIt": "La ricchezza delle nazioni: la divisione del lavoro",
+  "voice": "en-GB-Neural2-D",
+  "work": true,
+  "sentences": [
+    {
+      "en": "The full title of Smith's second book is An Inquiry into the Nature and Causes of the Wealth of Nations, and it was published in 1776, the same year as the American Declaration of Independence.",
+      "it": "Il titolo completo del secondo libro di Smith è Indagine sulla natura e le cause della ricchezza delle nazioni, e fu pubblicato nel 1776, lo stesso anno della Dichiarazione d'indipendenza americana."
+    },
+    {
+      "en": "It is a long work in five books, full of history, statistics, and examples from everyday life.",
+      "it": "È un'opera lunga, in cinque libri, piena di storia, statistiche ed esempi presi dalla vita quotidiana."
+    },
+    {
+      "en": "Its first question is what makes a nation rich.",
+      "it": "La prima domanda è che cosa renda ricca una nazione."
+    },
+    {
+      "en": "Many people at the time believed that a country's wealth was the gold and silver it possessed, but Smith argued that real wealth is the amount of useful things that its people produce and consume every year.",
+      "it": "All'epoca molti pensavano che la ricchezza di un paese fosse l'oro e l'argento che possedeva, ma Smith sostenne che la vera ricchezza è la quantità di cose utili che la sua gente produce e consuma ogni anno."
+    },
+    {
+      "en": "The main source of this wealth is labor, and the main reason why some nations are richer than others is the division of labor.",
+      "it": "La fonte principale di questa ricchezza è il lavoro, e il motivo principale per cui alcune nazioni sono più ricche di altre è la divisione del lavoro.",
+      "p": true
+    },
+    {
+      "en": "Smith illustrates this with a famous example: a pin factory.",
+      "it": "Smith lo illustra con un esempio famoso: una fabbrica di spilli."
+    },
+    {
+      "en": "A worker who tried to make pins alone, doing every step himself, could perhaps make one pin a day, and certainly not twenty.",
+      "it": "Un operaio che provasse a fare spilli da solo, eseguendo ogni passaggio di persona, forse ne farebbe uno al giorno, e di certo non venti."
+    },
+    {
+      "en": "But in a small factory he had seen, ten workers divided the job into about eighteen separate operations: one drew out the wire, another straightened it, a third cut it, and so on.",
+      "it": "Ma in una piccola fabbrica che aveva visto, dieci operai dividevano il lavoro in circa diciotto operazioni distinte: uno tirava il filo, un altro lo raddrizzava, un terzo lo tagliava, e così via."
+    },
+    {
+      "en": "Together, they could produce more than forty-eight thousand pins a day.",
+      "it": "Insieme riuscivano a produrre più di quarantottomila spilli al giorno."
+    },
+    {
+      "en": "Smith gives three reasons for this enormous difference.",
+      "it": "Smith dà tre ragioni per questa differenza enorme.",
+      "p": true
+    },
+    {
+      "en": "Workers who repeat one simple task become extremely skillful, they do not waste time moving from one job to another, and they often invent machines that make their work easier.",
+      "it": "Gli operai che ripetono un solo compito semplice diventano abilissimi, non perdono tempo a passare da un lavoro all'altro e spesso inventano macchine che rendono più facile il loro lavoro."
+    },
+    {
+      "en": "The same principle works across the whole economy, where farmers, bakers, and weavers each specialize and then exchange what they produce.",
+      "it": "Lo stesso principio vale per tutta l'economia, dove contadini, fornai e tessitori si specializzano ciascuno e poi si scambiano ciò che producono."
+    },
+    {
+      "en": "However, Smith adds, the division of labor is limited by the extent of the market: a village carpenter cannot specialize in making only chairs, because there are not enough customers.",
+      "it": "Tuttavia, aggiunge Smith, la divisione del lavoro è limitata dall'estensione del mercato: il falegname di un villaggio non può specializzarsi solo nelle sedie, perché non ci sono abbastanza clienti."
+    },
+    {
+      "en": "This is why good roads, canals, and free trade make nations richer: they make markets larger.",
+      "it": "Per questo le buone strade, i canali e il libero commercio rendono più ricche le nazioni: allargano i mercati."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "The Wealth of Nations",
+      "it": "La ricchezza delle nazioni (1776)"
+    },
+    {
+      "en": "the division of labor",
+      "it": "la divisione del lavoro"
+    },
+    {
+      "en": "division of labor",
+      "it": "divisione del lavoro"
+    },
+    {
+      "en": "the full title",
+      "it": "il titolo completo"
+    },
+    {
+      "en": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "it": "Indagine sulla natura e le cause della ricchezza delle nazioni"
+    },
+    {
+      "en": "the same year as",
+      "it": "lo stesso anno di"
+    },
+    {
+      "en": "Declaration of Independence",
+      "it": "Dichiarazione d'indipendenza"
+    },
+    {
+      "en": "in five books",
+      "it": "in cinque libri"
+    },
+    {
+      "en": "examples from everyday life",
+      "it": "esempi presi dalla vita quotidiana"
+    },
+    {
+      "en": "what makes a nation rich",
+      "it": "che cosa renda ricca una nazione"
+    },
+    {
+      "en": "at the time",
+      "it": "all'epoca"
+    },
+    {
+      "en": "a country's wealth",
+      "it": "la ricchezza di un paese"
+    },
+    {
+      "en": "gold and silver",
+      "it": "l'oro e l'argento"
+    },
+    {
+      "en": "real wealth",
+      "it": "la vera ricchezza"
+    },
+    {
+      "en": "the amount of useful things",
+      "it": "la quantità di cose utili"
+    },
+    {
+      "en": "the main source",
+      "it": "la fonte principale"
+    },
+    {
+      "en": "the main reason why",
+      "it": "il motivo principale per cui"
+    },
+    {
+      "en": "richer than others",
+      "it": "più ricche di altre"
+    },
+    {
+      "en": "pin factory",
+      "it": "fabbrica di spilli"
+    },
+    {
+      "en": "doing every step himself",
+      "it": "eseguendo ogni passaggio di persona"
+    },
+    {
+      "en": "one pin a day",
+      "it": "uno spillo al giorno"
+    },
+    {
+      "en": "certainly not twenty",
+      "it": "di certo non venti"
+    },
+    {
+      "en": "divided the job",
+      "it": "dividevano il lavoro"
+    },
+    {
+      "en": "about eighteen separate operations",
+      "it": "circa diciotto operazioni distinte"
+    },
+    {
+      "en": "drew out the wire",
+      "it": "tirava il filo"
+    },
+    {
+      "en": "a third",
+      "it": "un terzo"
+    },
+    {
+      "en": "and so on",
+      "it": "e così via"
+    },
+    {
+      "en": "more than forty-eight thousand pins a day",
+      "it": "più di quarantottomila spilli al giorno"
+    },
+    {
+      "en": "enormous difference",
+      "it": "differenza enorme"
+    },
+    {
+      "en": "one simple task",
+      "it": "un solo compito semplice"
+    },
+    {
+      "en": "extremely skillful",
+      "it": "abilissimi"
+    },
+    {
+      "en": "do not waste time",
+      "it": "non perdono tempo"
+    },
+    {
+      "en": "from one job to another",
+      "it": "da un lavoro all'altro"
+    },
+    {
+      "en": "make their work easier",
+      "it": "rendono più facile il loro lavoro"
+    },
+    {
+      "en": "across the whole economy",
+      "it": "per tutta l'economia"
+    },
+    {
+      "en": "is limited by",
+      "it": "è limitata da"
+    },
+    {
+      "en": "the extent of the market",
+      "it": "l'estensione del mercato"
+    },
+    {
+      "en": "village carpenter",
+      "it": "falegname di un villaggio"
+    },
+    {
+      "en": "making only chairs",
+      "it": "fare solo sedie"
+    },
+    {
+      "en": "not enough customers",
+      "it": "non abbastanza clienti"
+    },
+    {
+      "en": "free trade",
+      "it": "libero commercio"
+    },
+    {
+      "en": "make markets larger",
+      "it": "allargano i mercati"
+    },
+    {
+      "en": "Smith",
+      "it": "Smith (cognome)"
+    },
+    {
+      "en": "Smith's",
+      "it": "di Smith"
+    },
+    {
+      "en": "pin",
+      "it": "spillo"
+    },
+    {
+      "en": "pins",
+      "it": "spilli"
+    },
+    {
+      "en": "believed",
+      "it": "credeva"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "cut",
+      "it": "tagliare, eliminare"
+    },
+    {
+      "en": "divided",
+      "it": "diviso"
+    },
+    {
+      "en": "easier",
+      "it": "più facile"
+    },
+    {
+      "en": "everyday",
+      "it": "di tutti i giorni, quotidiano"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "farmers",
+      "it": "contadini"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "main",
+      "it": "principale"
+    },
+    {
+      "en": "produce",
+      "it": "produrre"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "real",
+      "it": "reale, vero"
+    },
+    {
+      "en": "reason",
+      "it": "ragione, motivo"
+    },
+    {
+      "en": "rich",
+      "it": "ricco, ricchi"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "workers",
+      "it": "operai, lavoratori"
+    },
+    {
+      "en": "adds",
+      "it": "aggiunge"
+    },
+    {
+      "en": "amount",
+      "it": "quantità"
+    },
+    {
+      "en": "argued",
+      "it": "sostenne"
+    },
+    {
+      "en": "bakers",
+      "it": "fornai"
+    },
+    {
+      "en": "canals",
+      "it": "canali"
+    },
+    {
+      "en": "carpenter",
+      "it": "falegname"
+    },
+    {
+      "en": "causes",
+      "it": "cause"
+    },
+    {
+      "en": "certainly",
+      "it": "di certo"
+    },
+    {
+      "en": "chairs",
+      "it": "sedie"
+    },
+    {
+      "en": "consume",
+      "it": "consumare"
+    },
+    {
+      "en": "country's",
+      "it": "di un paese"
+    },
+    {
+      "en": "customers",
+      "it": "clienti"
+    },
+    {
+      "en": "declaration",
+      "it": "dichiarazione"
+    },
+    {
+      "en": "difference",
+      "it": "differenza"
+    },
+    {
+      "en": "division",
+      "it": "divisione"
+    },
+    {
+      "en": "drew",
+      "it": "tirava, disegnò"
+    },
+    {
+      "en": "economy",
+      "it": "economia"
+    },
+    {
+      "en": "eighteen",
+      "it": "diciotto"
+    },
+    {
+      "en": "enormous",
+      "it": "enorme"
+    },
+    {
+      "en": "example",
+      "it": "esempio"
+    },
+    {
+      "en": "examples",
+      "it": "esempi"
+    },
+    {
+      "en": "exchange",
+      "it": "scambio, scambiare"
+    },
+    {
+      "en": "extent",
+      "it": "estensione"
+    },
+    {
+      "en": "extremely",
+      "it": "estremamente"
+    },
+    {
+      "en": "factory",
+      "it": "fabbrica"
+    },
+    {
+      "en": "forty-eight",
+      "it": "quarantotto"
+    },
+    {
+      "en": "gold",
+      "it": "oro"
+    },
+    {
+      "en": "illustrates",
+      "it": "illustra"
+    },
+    {
+      "en": "independence",
+      "it": "indipendenza"
+    },
+    {
+      "en": "inquiry",
+      "it": "indagine"
+    },
+    {
+      "en": "invent",
+      "it": "inventare"
+    },
+    {
+      "en": "labor",
+      "it": "lavoro"
+    },
+    {
+      "en": "larger",
+      "it": "più grande"
+    },
+    {
+      "en": "limited",
+      "it": "limitato"
+    },
+    {
+      "en": "machines",
+      "it": "macchine"
+    },
+    {
+      "en": "market",
+      "it": "mercato"
+    },
+    {
+      "en": "markets",
+      "it": "mercati"
+    },
+    {
+      "en": "moving",
+      "it": "passare, muoversi"
+    },
+    {
+      "en": "nation",
+      "it": "nazione"
+    },
+    {
+      "en": "nations",
+      "it": "nazioni"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "operations",
+      "it": "operazioni"
+    },
+    {
+      "en": "possessed",
+      "it": "possedeva"
+    },
+    {
+      "en": "principle",
+      "it": "principio"
+    },
+    {
+      "en": "reasons",
+      "it": "ragioni, motivi"
+    },
+    {
+      "en": "repeat",
+      "it": "ripetere"
+    },
+    {
+      "en": "richer",
+      "it": "più ricco"
+    },
+    {
+      "en": "roads",
+      "it": "strade"
+    },
+    {
+      "en": "separate",
+      "it": "distinto, separato"
+    },
+    {
+      "en": "silver",
+      "it": "argento"
+    },
+    {
+      "en": "skillful",
+      "it": "abile"
+    },
+    {
+      "en": "source",
+      "it": "fonte"
+    },
+    {
+      "en": "specialize",
+      "it": "specializzarsi"
+    },
+    {
+      "en": "statistics",
+      "it": "statistiche"
+    },
+    {
+      "en": "step",
+      "it": "passaggio, passo"
+    },
+    {
+      "en": "straightened",
+      "it": "raddrizzava"
+    },
+    {
+      "en": "task",
+      "it": "compito"
+    },
+    {
+      "en": "title",
+      "it": "titolo"
+    },
+    {
+      "en": "trade",
+      "it": "commercio, mestiere"
+    },
+    {
+      "en": "village",
+      "it": "villaggio"
+    },
+    {
+      "en": "waste",
+      "it": "sprecare, perdere"
+    },
+    {
+      "en": "wealth",
+      "it": "ricchezza"
+    },
+    {
+      "en": "weavers",
+      "it": "tessitori"
+    },
+    {
+      "en": "wire",
+      "it": "filo metallico"
+    },
+    {
+      "en": "worker",
+      "it": "operaio"
+    },
+    {
+      "en": "1776",
+      "it": "1776"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso (lui)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "doing",
+      "it": "facendo"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "across",
+      "it": "attraverso, dall'altra parte"
+    },
+    {
+      "en": "perhaps",
+      "it": "forse"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "enough",
+      "it": "abbastanza"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "twenty",
+      "it": "venti"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "third",
+      "it": "terzo"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "question",
+      "it": "domanda"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "makes",
+      "it": "fa, prepara"
+    },
+    {
+      "en": "making",
+      "it": "facendo"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "gives",
+      "it": "dà"
+    },
+    {
+      "en": "tried",
+      "it": "provò, provato"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

@@ -1,0 +1,903 @@
+{
+  "id": "en.reading.phil-smith-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of Adam Smith",
+  "titleIt": "La vita di Adam Smith",
+  "voice": "en-GB-Neural2-D",
+  "sentences": [
+    {
+      "en": "Adam Smith was born in 1723 in Kirkcaldy, a small port on the east coast of Scotland, and was baptized on June 16.",
+      "it": "Adam Smith nacque nel 1723 a Kirkcaldy, un piccolo porto sulla costa orientale della Scozia, e fu battezzato il 16 giugno."
+    },
+    {
+      "en": "His father, a customs official, had died a few months before he was born, so he was raised by his mother, to whom he remained deeply attached all his life.",
+      "it": "Il padre, un funzionario della dogana, era morto pochi mesi prima della sua nascita, quindi fu cresciuto dalla madre, a cui restò profondamente legato per tutta la vita."
+    },
+    {
+      "en": "At fourteen he entered the University of Glasgow, where the philosopher Francis Hutcheson taught him to see moral questions in a new and practical way.",
+      "it": "A quattordici anni entrò all'Università di Glasgow, dove il filosofo Francis Hutcheson gli insegnò a vedere le questioni morali in modo nuovo e pratico."
+    },
+    {
+      "en": "He then spent six years at Oxford, which disappointed him, because most professors there had given up teaching altogether.",
+      "it": "Passò poi sei anni a Oxford, che lo delusero, perché la maggior parte dei professori aveva smesso del tutto di insegnare."
+    },
+    {
+      "en": "Back in Scotland, he became a professor at Glasgow, first of logic and then of moral philosophy, and a close friend of the philosopher David Hume.",
+      "it": "Tornato in Scozia, diventò professore a Glasgow, prima di logica e poi di filosofia morale, e amico intimo del filosofo David Hume.",
+      "p": true
+    },
+    {
+      "en": "His lectures were so popular that students came from as far as Russia to hear them.",
+      "it": "Le sue lezioni erano così apprezzate che arrivavano studenti perfino dalla Russia per ascoltarle."
+    },
+    {
+      "en": "In 1759 he published The Theory of Moral Sentiments, which made him famous across Europe.",
+      "it": "Nel 1759 pubblicò la Teoria dei sentimenti morali, che lo rese famoso in tutta Europa."
+    },
+    {
+      "en": "In 1764 he left his university post to become the private tutor of a young Scottish duke, and he traveled with him in France and Switzerland for almost three years.",
+      "it": "Nel 1764 lasciò l'università per diventare precettore privato di un giovane duca scozzese, e viaggiò con lui in Francia e in Svizzera per quasi tre anni.",
+      "p": true
+    },
+    {
+      "en": "In Paris he met the leading French economists of the time, and in Geneva he visited Voltaire.",
+      "it": "A Parigi conobbe i principali economisti francesi dell'epoca, e a Ginevra fece visita a Voltaire."
+    },
+    {
+      "en": "He then returned to his mother's house in Kirkcaldy and spent about ten years writing his masterpiece, The Wealth of Nations, which appeared in March 1776.",
+      "it": "Tornò poi a casa della madre a Kirkcaldy e passò circa dieci anni a scrivere il suo capolavoro, La ricchezza delle nazioni, che uscì nel marzo 1776."
+    },
+    {
+      "en": "Two years later, rather ironically for a critic of trade barriers, he was appointed a commissioner of customs in Edinburgh, a job he did conscientiously until his death.",
+      "it": "Due anni dopo, in modo piuttosto ironico per un critico delle barriere commerciali, fu nominato commissario delle dogane a Edimburgo, un lavoro che svolse con scrupolo fino alla morte.",
+      "p": true
+    },
+    {
+      "en": "He never married, and his friends described him as kind, generous, and famously absent-minded.",
+      "it": "Non si sposò mai, e gli amici lo descrivevano come gentile, generoso e famoso per la sua distrazione."
+    },
+    {
+      "en": "He died in Edinburgh on July 17, 1790, after asking his friends to burn almost all of his unpublished papers.",
+      "it": "Morì a Edimburgo il 17 luglio 1790, dopo aver chiesto agli amici di bruciare quasi tutte le sue carte inedite."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "was born in 1723",
+      "it": "nacque nel 1723"
+    },
+    {
+      "en": "on the east coast of Scotland",
+      "it": "sulla costa orientale della Scozia"
+    },
+    {
+      "en": "was baptized",
+      "it": "fu battezzato"
+    },
+    {
+      "en": "customs official",
+      "it": "funzionario della dogana"
+    },
+    {
+      "en": "a few months before he was born",
+      "it": "pochi mesi prima della sua nascita"
+    },
+    {
+      "en": "was raised by his mother",
+      "it": "fu cresciuto dalla madre"
+    },
+    {
+      "en": "deeply attached",
+      "it": "profondamente legato"
+    },
+    {
+      "en": "all his life",
+      "it": "per tutta la vita"
+    },
+    {
+      "en": "entered the University of Glasgow",
+      "it": "entrò all'Università di Glasgow"
+    },
+    {
+      "en": "moral questions",
+      "it": "questioni morali"
+    },
+    {
+      "en": "in a new and practical way",
+      "it": "in modo nuovo e pratico"
+    },
+    {
+      "en": "had given up teaching altogether",
+      "it": "aveva smesso del tutto di insegnare"
+    },
+    {
+      "en": "back in Scotland",
+      "it": "tornato in Scozia"
+    },
+    {
+      "en": "moral philosophy",
+      "it": "filosofia morale"
+    },
+    {
+      "en": "a close friend",
+      "it": "amico intimo"
+    },
+    {
+      "en": "David Hume",
+      "it": "David Hume (filosofo scozzese)"
+    },
+    {
+      "en": "from as far as Russia",
+      "it": "perfino dalla Russia"
+    },
+    {
+      "en": "The Theory of Moral Sentiments",
+      "it": "Teoria dei sentimenti morali (1759)"
+    },
+    {
+      "en": "across Europe",
+      "it": "in tutta Europa"
+    },
+    {
+      "en": "left his university post",
+      "it": "lasciò l'università"
+    },
+    {
+      "en": "private tutor",
+      "it": "precettore privato"
+    },
+    {
+      "en": "a young Scottish duke",
+      "it": "un giovane duca scozzese"
+    },
+    {
+      "en": "almost three years",
+      "it": "quasi tre anni"
+    },
+    {
+      "en": "the leading French economists",
+      "it": "i principali economisti francesi"
+    },
+    {
+      "en": "of the time",
+      "it": "dell'epoca"
+    },
+    {
+      "en": "his mother's house",
+      "it": "casa della madre"
+    },
+    {
+      "en": "The Wealth of Nations",
+      "it": "La ricchezza delle nazioni (1776)"
+    },
+    {
+      "en": "in March 1776",
+      "it": "nel marzo 1776"
+    },
+    {
+      "en": "two years later",
+      "it": "due anni dopo"
+    },
+    {
+      "en": "rather ironically",
+      "it": "in modo piuttosto ironico"
+    },
+    {
+      "en": "trade barriers",
+      "it": "barriere commerciali"
+    },
+    {
+      "en": "was appointed",
+      "it": "fu nominato"
+    },
+    {
+      "en": "commissioner of customs",
+      "it": "commissario delle dogane"
+    },
+    {
+      "en": "until his death",
+      "it": "fino alla morte"
+    },
+    {
+      "en": "famously absent-minded",
+      "it": "famoso per la sua distrazione"
+    },
+    {
+      "en": "on July 17, 1790",
+      "it": "il 17 luglio 1790"
+    },
+    {
+      "en": "after asking",
+      "it": "dopo aver chiesto"
+    },
+    {
+      "en": "unpublished papers",
+      "it": "carte inedite"
+    },
+    {
+      "en": "Adam",
+      "it": "Adam (nome)"
+    },
+    {
+      "en": "Smith",
+      "it": "Smith (cognome)"
+    },
+    {
+      "en": "Kirkcaldy",
+      "it": "Kirkcaldy (cittadina scozzese)"
+    },
+    {
+      "en": "Glasgow",
+      "it": "Glasgow"
+    },
+    {
+      "en": "Oxford",
+      "it": "Oxford"
+    },
+    {
+      "en": "Edinburgh",
+      "it": "Edimburgo"
+    },
+    {
+      "en": "Francis",
+      "it": "Francis (nome)"
+    },
+    {
+      "en": "Hutcheson",
+      "it": "Hutcheson (filosofo irlandese-scozzese)"
+    },
+    {
+      "en": "David",
+      "it": "David (nome)"
+    },
+    {
+      "en": "Hume",
+      "it": "Hume (cognome)"
+    },
+    {
+      "en": "Switzerland",
+      "it": "Svizzera"
+    },
+    {
+      "en": "Geneva",
+      "it": "Ginevra"
+    },
+    {
+      "en": "Voltaire",
+      "it": "Voltaire (scrittore francese)"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "described",
+      "it": "descrisse"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "entered",
+      "it": "entrate"
+    },
+    {
+      "en": "Europe",
+      "it": "Europa"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "France",
+      "it": "Francia"
+    },
+    {
+      "en": "June",
+      "it": "giugno"
+    },
+    {
+      "en": "logic",
+      "it": "logica"
+    },
+    {
+      "en": "married",
+      "it": "sposò, sposato"
+    },
+    {
+      "en": "moral",
+      "it": "morale"
+    },
+    {
+      "en": "official",
+      "it": "ufficiale"
+    },
+    {
+      "en": "Paris",
+      "it": "Parigi"
+    },
+    {
+      "en": "practical",
+      "it": "pratico"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "raised",
+      "it": "allevato, cresciuto"
+    },
+    {
+      "en": "remained",
+      "it": "restò"
+    },
+    {
+      "en": "returned",
+      "it": "tornò"
+    },
+    {
+      "en": "Russia",
+      "it": "Russia"
+    },
+    {
+      "en": "Scottish",
+      "it": "scozzese"
+    },
+    {
+      "en": "taught",
+      "it": "insegnò"
+    },
+    {
+      "en": "university",
+      "it": "università"
+    },
+    {
+      "en": "writing",
+      "it": "scrittura, scrivere"
+    },
+    {
+      "en": "absent-minded",
+      "it": "distratto"
+    },
+    {
+      "en": "altogether",
+      "it": "del tutto"
+    },
+    {
+      "en": "appeared",
+      "it": "comparve, uscì"
+    },
+    {
+      "en": "appointed",
+      "it": "nominato"
+    },
+    {
+      "en": "asking",
+      "it": "chiedere"
+    },
+    {
+      "en": "attached",
+      "it": "legato"
+    },
+    {
+      "en": "baptized",
+      "it": "battezzato"
+    },
+    {
+      "en": "barriers",
+      "it": "barriere"
+    },
+    {
+      "en": "burn",
+      "it": "bruciare"
+    },
+    {
+      "en": "coast",
+      "it": "costa"
+    },
+    {
+      "en": "commissioner",
+      "it": "commissario"
+    },
+    {
+      "en": "conscientiously",
+      "it": "con scrupolo"
+    },
+    {
+      "en": "critic",
+      "it": "critico"
+    },
+    {
+      "en": "customs",
+      "it": "dogana"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "disappointed",
+      "it": "delusero, deluso"
+    },
+    {
+      "en": "duke",
+      "it": "duca"
+    },
+    {
+      "en": "east",
+      "it": "est, orientale"
+    },
+    {
+      "en": "economists",
+      "it": "economisti"
+    },
+    {
+      "en": "famously",
+      "it": "notoriamente"
+    },
+    {
+      "en": "fourteen",
+      "it": "quattordici"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "generous",
+      "it": "generoso"
+    },
+    {
+      "en": "ironically",
+      "it": "ironicamente"
+    },
+    {
+      "en": "July",
+      "it": "luglio"
+    },
+    {
+      "en": "leading",
+      "it": "principale"
+    },
+    {
+      "en": "lectures",
+      "it": "lezioni (all'università)"
+    },
+    {
+      "en": "March",
+      "it": "marzo"
+    },
+    {
+      "en": "masterpiece",
+      "it": "capolavoro"
+    },
+    {
+      "en": "mother's",
+      "it": "della madre"
+    },
+    {
+      "en": "nations",
+      "it": "nazioni"
+    },
+    {
+      "en": "papers",
+      "it": "carte, documenti"
+    },
+    {
+      "en": "philosopher",
+      "it": "filosofo"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "popular",
+      "it": "apprezzato, popolare"
+    },
+    {
+      "en": "port",
+      "it": "porto"
+    },
+    {
+      "en": "post",
+      "it": "posto, incarico"
+    },
+    {
+      "en": "professor",
+      "it": "professore"
+    },
+    {
+      "en": "professors",
+      "it": "professori"
+    },
+    {
+      "en": "questions",
+      "it": "questioni, domande"
+    },
+    {
+      "en": "Scotland",
+      "it": "Scozia"
+    },
+    {
+      "en": "sentiments",
+      "it": "sentimenti"
+    },
+    {
+      "en": "students",
+      "it": "studenti"
+    },
+    {
+      "en": "teaching",
+      "it": "insegnare"
+    },
+    {
+      "en": "theory",
+      "it": "teoria"
+    },
+    {
+      "en": "trade",
+      "it": "commercio, mestiere"
+    },
+    {
+      "en": "traveled",
+      "it": "viaggiò"
+    },
+    {
+      "en": "tutor",
+      "it": "precettore"
+    },
+    {
+      "en": "unpublished",
+      "it": "inedito"
+    },
+    {
+      "en": "wealth",
+      "it": "ricchezza"
+    },
+    {
+      "en": "whom",
+      "it": "cui, chi"
+    },
+    {
+      "en": "1723",
+      "it": "1723"
+    },
+    {
+      "en": "16",
+      "it": "16"
+    },
+    {
+      "en": "1759",
+      "it": "1759"
+    },
+    {
+      "en": "1764",
+      "it": "1764"
+    },
+    {
+      "en": "1776",
+      "it": "1776"
+    },
+    {
+      "en": "17",
+      "it": "17"
+    },
+    {
+      "en": "1790",
+      "it": "1790"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "until",
+      "it": "fino a, finché"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "across",
+      "it": "attraverso, dall'altra parte"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "friend",
+      "it": "amico, amica"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "job",
+      "it": "lavoro"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "came",
+      "it": "venne, è venuto"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "given",
+      "it": "dato"
+    },
+    {
+      "en": "left",
+      "it": "lasciò, partì, sinistra"
+    },
+    {
+      "en": "hear",
+      "it": "sentire"
+    },
+    {
+      "en": "spent",
+      "it": "spese, passò"
+    },
+    {
+      "en": "close",
+      "it": "chiudere, vicino"
+    },
+    {
+      "en": "met",
+      "it": "incontrò, conobbe"
+    },
+    {
+      "en": "visited",
+      "it": "andò a trovare"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "private",
+      "it": "privato"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    }
+  ]
+}

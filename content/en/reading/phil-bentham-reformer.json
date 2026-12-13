@@ -1,0 +1,983 @@
+{
+  "id": "en.reading.phil-bentham-reformer",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Bentham the Reformer",
+  "titleIt": "Bentham riformatore",
+  "voice": "en-GB-Wavenet-D",
+  "sentences": [
+    {
+      "en": "For Bentham, philosophy was not an academic game but a tool for changing society.",
+      "it": "Per Bentham la filosofia non era un gioco accademico ma uno strumento per cambiare la società."
+    },
+    {
+      "en": "He applied the principle of utility to almost every area of public life, and many of his proposals, which seemed extreme at the time, are now normal in democratic countries.",
+      "it": "Applicò il principio d'utilità a quasi ogni ambito della vita pubblica, e molte sue proposte, che all'epoca sembravano estreme, oggi sono normali nei paesi democratici."
+    },
+    {
+      "en": "He wanted the law to be written in clear codes that ordinary citizens could read, and he invented the word \"codification\" to describe this project.",
+      "it": "Voleva che il diritto fosse scritto in codici chiari che i cittadini comuni potessero leggere, e inventò la parola «codificazione» per descrivere questo progetto.",
+      "p": true
+    },
+    {
+      "en": "He also coined other words that we still use, such as \"international\" and \"maximize.\"",
+      "it": "Coniò anche altre parole che usiamo ancora, come «internazionale» e «massimizzare»."
+    },
+    {
+      "en": "In politics he supported the vote for a much larger part of the population, a secret ballot, and annual elections, so that rulers would always have to answer to the people.",
+      "it": "In politica sostenne il voto per una parte molto più ampia della popolazione, il voto segreto ed elezioni annuali, perché chi governa dovesse sempre rendere conto al popolo."
+    },
+    {
+      "en": "He defended freedom of the press, equal rights for women, the separation of church and state, and the abolition of slavery.",
+      "it": "Difese la libertà di stampa, la parità dei diritti per le donne, la separazione tra Chiesa e Stato e l'abolizione della schiavitù."
+    },
+    {
+      "en": "In an essay that he did not dare to publish, he even argued that sexual relations between consenting adults of the same sex should not be punished, an extraordinary position in the eighteenth century.",
+      "it": "In un saggio che non osò pubblicare sostenne perfino che le relazioni sessuali tra adulti consenzienti dello stesso sesso non dovessero essere punite, una posizione straordinaria nel Settecento."
+    },
+    {
+      "en": "At the same time, Bentham was a fierce critic of the idea of natural rights.",
+      "it": "Allo stesso tempo Bentham era un critico feroce dell'idea di diritti naturali.",
+      "p": true
+    },
+    {
+      "en": "When the French revolutionaries published their Declaration of the Rights of Man, he called natural rights simple nonsense, and natural and imprescriptible rights \"nonsense upon stilts.\"",
+      "it": "Quando i rivoluzionari francesi pubblicarono la Dichiarazione dei diritti dell'uomo, definì i diritti naturali una semplice assurdità, e i diritti naturali e imprescrittibili «un'assurdità sui trampoli»."
+    },
+    {
+      "en": "For him, rights do not exist before the law; they are created by laws, and they are justified only if they increase happiness.",
+      "it": "Per lui i diritti non esistono prima della legge; sono creati dalle leggi, e sono giustificati solo se aumentano la felicità."
+    },
+    {
+      "en": "His influence was enormous, through John Stuart Mill, through the reform of British law in the nineteenth century, and through modern economics, which still measures welfare in terms of utility.",
+      "it": "La sua influenza fu enorme, attraverso John Stuart Mill, attraverso la riforma del diritto britannico nell'Ottocento e attraverso l'economia moderna, che misura ancora il benessere in termini di utilità.",
+      "p": true
+    },
+    {
+      "en": "Even his death was useful: following his instructions, his body was dissected for medical students, and his skeleton, dressed in his own clothes and topped with a wax head, is still on display at University College London.",
+      "it": "Perfino la sua morte fu utile: seguendo le sue istruzioni, il suo corpo fu sezionato per gli studenti di medicina, e il suo scheletro, vestito con i suoi abiti e con una testa di cera, è ancora esposto all'University College di Londra."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "an academic game",
+      "it": "un gioco accademico"
+    },
+    {
+      "en": "a tool for changing society",
+      "it": "uno strumento per cambiare la società"
+    },
+    {
+      "en": "the principle of utility",
+      "it": "il principio d'utilità"
+    },
+    {
+      "en": "almost every area of public life",
+      "it": "quasi ogni ambito della vita pubblica"
+    },
+    {
+      "en": "seemed extreme at the time",
+      "it": "all'epoca sembravano estreme"
+    },
+    {
+      "en": "democratic countries",
+      "it": "paesi democratici"
+    },
+    {
+      "en": "clear codes",
+      "it": "codici chiari"
+    },
+    {
+      "en": "ordinary citizens",
+      "it": "cittadini comuni"
+    },
+    {
+      "en": "invented the word",
+      "it": "inventò la parola"
+    },
+    {
+      "en": "codification",
+      "it": "codificazione"
+    },
+    {
+      "en": "coined other words",
+      "it": "coniò altre parole"
+    },
+    {
+      "en": "maximize",
+      "it": "massimizzare"
+    },
+    {
+      "en": "a much larger part of the population",
+      "it": "una parte molto più ampia della popolazione"
+    },
+    {
+      "en": "equal rights for women",
+      "it": "la parità dei diritti per le donne"
+    },
+    {
+      "en": "a secret ballot",
+      "it": "il voto segreto"
+    },
+    {
+      "en": "annual elections",
+      "it": "elezioni annuali"
+    },
+    {
+      "en": "answer to the people",
+      "it": "rendere conto al popolo"
+    },
+    {
+      "en": "freedom of the press",
+      "it": "libertà di stampa"
+    },
+    {
+      "en": "the separation of church and state",
+      "it": "la separazione tra Chiesa e Stato"
+    },
+    {
+      "en": "the abolition of slavery",
+      "it": "l'abolizione della schiavitù"
+    },
+    {
+      "en": "did not dare to publish",
+      "it": "non osò pubblicare"
+    },
+    {
+      "en": "sexual relations",
+      "it": "relazioni sessuali"
+    },
+    {
+      "en": "consenting adults",
+      "it": "adulti consenzienti"
+    },
+    {
+      "en": "of the same sex",
+      "it": "dello stesso sesso"
+    },
+    {
+      "en": "should not be punished",
+      "it": "non dovessero essere punite"
+    },
+    {
+      "en": "an extraordinary position",
+      "it": "una posizione straordinaria"
+    },
+    {
+      "en": "in the eighteenth century",
+      "it": "nel Settecento"
+    },
+    {
+      "en": "at the same time",
+      "it": "allo stesso tempo"
+    },
+    {
+      "en": "a fierce critic",
+      "it": "un critico feroce"
+    },
+    {
+      "en": "natural rights",
+      "it": "diritti naturali"
+    },
+    {
+      "en": "the French revolutionaries",
+      "it": "i rivoluzionari francesi"
+    },
+    {
+      "en": "Declaration of the Rights of Man",
+      "it": "Dichiarazione dei diritti dell'uomo (1789)"
+    },
+    {
+      "en": "simple nonsense",
+      "it": "una semplice assurdità"
+    },
+    {
+      "en": "imprescriptible rights",
+      "it": "diritti imprescrittibili"
+    },
+    {
+      "en": "nonsense upon stilts",
+      "it": "un'assurdità sui trampoli"
+    },
+    {
+      "en": "do not exist before the law",
+      "it": "non esistono prima della legge"
+    },
+    {
+      "en": "are created by laws",
+      "it": "sono creati dalle leggi"
+    },
+    {
+      "en": "through the reform of British law",
+      "it": "attraverso la riforma del diritto britannico"
+    },
+    {
+      "en": "in the nineteenth century",
+      "it": "nell'Ottocento"
+    },
+    {
+      "en": "modern economics",
+      "it": "l'economia moderna"
+    },
+    {
+      "en": "measures welfare",
+      "it": "misura il benessere"
+    },
+    {
+      "en": "in terms of utility",
+      "it": "in termini di utilità"
+    },
+    {
+      "en": "following his instructions",
+      "it": "seguendo le sue istruzioni"
+    },
+    {
+      "en": "was dissected",
+      "it": "fu sezionato"
+    },
+    {
+      "en": "medical students",
+      "it": "studenti di medicina"
+    },
+    {
+      "en": "his skeleton",
+      "it": "il suo scheletro"
+    },
+    {
+      "en": "dressed in his own clothes",
+      "it": "vestito con i suoi abiti"
+    },
+    {
+      "en": "topped with a wax head",
+      "it": "con una testa di cera"
+    },
+    {
+      "en": "is still on display",
+      "it": "è ancora esposto"
+    },
+    {
+      "en": "University College London",
+      "it": "University College di Londra"
+    },
+    {
+      "en": "Bentham",
+      "it": "Bentham (cognome)"
+    },
+    {
+      "en": "John",
+      "it": "John (nome)"
+    },
+    {
+      "en": "Mill",
+      "it": "Mill (cognome)"
+    },
+    {
+      "en": "Stuart",
+      "it": "Stuart (secondo nome)"
+    },
+    {
+      "en": "British",
+      "it": "britannico"
+    },
+    {
+      "en": "citizens",
+      "it": "cittadini"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro"
+    },
+    {
+      "en": "defended",
+      "it": "difendevano"
+    },
+    {
+      "en": "democratic",
+      "it": "democratico"
+    },
+    {
+      "en": "describe",
+      "it": "descrivere"
+    },
+    {
+      "en": "equal",
+      "it": "uguale"
+    },
+    {
+      "en": "essay",
+      "it": "saggio"
+    },
+    {
+      "en": "exist",
+      "it": "esistere, esistono"
+    },
+    {
+      "en": "fierce",
+      "it": "feroce"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "head",
+      "it": "testa"
+    },
+    {
+      "en": "law",
+      "it": "legge"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "ordinary",
+      "it": "comune, ordinario"
+    },
+    {
+      "en": "politics",
+      "it": "politica"
+    },
+    {
+      "en": "press",
+      "it": "stampa"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "rulers",
+      "it": "chi comanda, governanti"
+    },
+    {
+      "en": "secret",
+      "it": "segreto"
+    },
+    {
+      "en": "seemed",
+      "it": "sembrava"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "slavery",
+      "it": "schiavitù"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "state",
+      "it": "Stato, affermare"
+    },
+    {
+      "en": "supported",
+      "it": "appoggiato"
+    },
+    {
+      "en": "university",
+      "it": "università"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "area",
+      "it": "ambito, area"
+    },
+    {
+      "en": "argued",
+      "it": "sostenne"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "critic",
+      "it": "critico"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "declaration",
+      "it": "dichiarazione"
+    },
+    {
+      "en": "economics",
+      "it": "economia (la scienza)"
+    },
+    {
+      "en": "enormous",
+      "it": "enorme"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "happiness",
+      "it": "felicità"
+    },
+    {
+      "en": "increase",
+      "it": "aumentare"
+    },
+    {
+      "en": "larger",
+      "it": "più grande"
+    },
+    {
+      "en": "laws",
+      "it": "leggi"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "natural",
+      "it": "naturale"
+    },
+    {
+      "en": "nineteenth",
+      "it": "diciannovesimo"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "principle",
+      "it": "principio"
+    },
+    {
+      "en": "students",
+      "it": "studenti"
+    },
+    {
+      "en": "adults",
+      "it": "adulti"
+    },
+    {
+      "en": "changing",
+      "it": "cambiare"
+    },
+    {
+      "en": "church",
+      "it": "chiesa"
+    },
+    {
+      "en": "influence",
+      "it": "influenza"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "body",
+      "it": "corpo"
+    },
+    {
+      "en": "countries",
+      "it": "paesi"
+    },
+    {
+      "en": "created",
+      "it": "creato"
+    },
+    {
+      "en": "reform",
+      "it": "riformare"
+    },
+    {
+      "en": "applied",
+      "it": "applicò"
+    },
+    {
+      "en": "international",
+      "it": "internazionale"
+    },
+    {
+      "en": "relations",
+      "it": "relazioni"
+    },
+    {
+      "en": "rights",
+      "it": "diritti"
+    },
+    {
+      "en": "abolition",
+      "it": "abolizione"
+    },
+    {
+      "en": "academic",
+      "it": "accademico"
+    },
+    {
+      "en": "annual",
+      "it": "annuale"
+    },
+    {
+      "en": "ballot",
+      "it": "voto, scheda elettorale"
+    },
+    {
+      "en": "clothes",
+      "it": "abiti, vestiti"
+    },
+    {
+      "en": "codes",
+      "it": "codici"
+    },
+    {
+      "en": "coined",
+      "it": "coniò"
+    },
+    {
+      "en": "college",
+      "it": "collegio, università"
+    },
+    {
+      "en": "consenting",
+      "it": "consenziente"
+    },
+    {
+      "en": "dare",
+      "it": "osare"
+    },
+    {
+      "en": "display",
+      "it": "esposizione (on display: esposto)"
+    },
+    {
+      "en": "dissected",
+      "it": "sezionato"
+    },
+    {
+      "en": "dressed",
+      "it": "vestito"
+    },
+    {
+      "en": "eighteenth",
+      "it": "diciottesimo"
+    },
+    {
+      "en": "elections",
+      "it": "elezioni"
+    },
+    {
+      "en": "extraordinary",
+      "it": "straordinario"
+    },
+    {
+      "en": "extreme",
+      "it": "estremo"
+    },
+    {
+      "en": "following",
+      "it": "seguendo"
+    },
+    {
+      "en": "game",
+      "it": "gioco"
+    },
+    {
+      "en": "imprescriptible",
+      "it": "imprescrittibile"
+    },
+    {
+      "en": "instructions",
+      "it": "istruzioni"
+    },
+    {
+      "en": "invented",
+      "it": "inventò"
+    },
+    {
+      "en": "justified",
+      "it": "giustificato"
+    },
+    {
+      "en": "measures",
+      "it": "misura"
+    },
+    {
+      "en": "medical",
+      "it": "medico"
+    },
+    {
+      "en": "nonsense",
+      "it": "assurdità"
+    },
+    {
+      "en": "normal",
+      "it": "normale"
+    },
+    {
+      "en": "population",
+      "it": "popolazione"
+    },
+    {
+      "en": "position",
+      "it": "posizione"
+    },
+    {
+      "en": "project",
+      "it": "progetto"
+    },
+    {
+      "en": "proposals",
+      "it": "proposte"
+    },
+    {
+      "en": "publish",
+      "it": "pubblicare"
+    },
+    {
+      "en": "punished",
+      "it": "punito"
+    },
+    {
+      "en": "revolutionaries",
+      "it": "rivoluzionari"
+    },
+    {
+      "en": "separation",
+      "it": "separazione"
+    },
+    {
+      "en": "sex",
+      "it": "sesso"
+    },
+    {
+      "en": "sexual",
+      "it": "sessuale"
+    },
+    {
+      "en": "skeleton",
+      "it": "scheletro"
+    },
+    {
+      "en": "stilts",
+      "it": "trampoli"
+    },
+    {
+      "en": "terms",
+      "it": "termini"
+    },
+    {
+      "en": "tool",
+      "it": "strumento"
+    },
+    {
+      "en": "topped",
+      "it": "sormontato"
+    },
+    {
+      "en": "utility",
+      "it": "utilità"
+    },
+    {
+      "en": "vote",
+      "it": "voto"
+    },
+    {
+      "en": "wax",
+      "it": "cera"
+    },
+    {
+      "en": "welfare",
+      "it": "benessere"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "now",
+      "it": "ora"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "through",
+      "it": "attraverso"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "answer",
+      "it": "risposta"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva, volle"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "upon",
+      "it": "su, sopra (più formale di on)"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "part",
+      "it": "parte"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    }
+  ]
+}

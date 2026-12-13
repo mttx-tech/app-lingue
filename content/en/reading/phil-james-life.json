@@ -1,0 +1,987 @@
+{
+  "id": "en.reading.phil-james-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of William James",
+  "titleIt": "La vita di William James",
+  "voice": "en-US-Wavenet-B",
+  "sentences": [
+    {
+      "en": "William James was born in New York on January 11, 1842, the oldest of five children in a rich and unusual family.",
+      "it": "William James nacque a New York l'11 gennaio 1842, primo di cinque figli di una famiglia ricca e fuori dal comune."
+    },
+    {
+      "en": "His father, Henry James Senior, was an independent religious thinker who wanted his children to see the world, so they grew up moving between America, England, France, Switzerland, and Germany.",
+      "it": "Il padre, Henry James senior, era un pensatore religioso indipendente che voleva che i figli conoscessero il mondo, così crebbero spostandosi tra America, Inghilterra, Francia, Svizzera e Germania."
+    },
+    {
+      "en": "His younger brother Henry became one of the greatest novelists in the English language, and his sister Alice became known for her remarkable diary.",
+      "it": "Il fratello minore Henry diventò uno dei più grandi romanzieri di lingua inglese, e la sorella Alice diventò nota per il suo straordinario diario."
+    },
+    {
+      "en": "At eighteen William wanted to be a painter, but after a year he changed his mind and studied chemistry and then medicine at Harvard.",
+      "it": "A diciotto anni William voleva fare il pittore, ma dopo un anno cambiò idea e studiò chimica e poi medicina a Harvard.",
+      "p": true
+    },
+    {
+      "en": "In 1865 he joined a scientific expedition to Brazil, led by the famous naturalist Louis Agassiz, but he was often sick and discovered that he did not enjoy collecting specimens.",
+      "it": "Nel 1865 partecipò a una spedizione scientifica in Brasile, guidata dal famoso naturalista Louis Agassiz, ma fu spesso malato e scoprì che raccogliere campioni non gli piaceva."
+    },
+    {
+      "en": "After finishing his medical degree, he fell into a deep depression and even thought about suicide.",
+      "it": "Dopo la laurea in medicina cadde in una profonda depressione e pensò perfino al suicidio."
+    },
+    {
+      "en": "He found a way out by reading a French philosopher who defended free will, and on April 30, 1870, he wrote in his diary that his first act of free will would be to believe in free will.",
+      "it": "Trovò una via d'uscita leggendo un filosofo francese che difendeva il libero arbitrio, e il 30 aprile 1870 scrisse nel diario che il suo primo atto di libero arbitrio sarebbe stato credere nel libero arbitrio."
+    },
+    {
+      "en": "In 1872 he began teaching at Harvard, where he stayed for thirty-five years, moving from physiology to psychology and finally to philosophy.",
+      "it": "Nel 1872 cominciò a insegnare a Harvard, dove rimase trentacinque anni, passando dalla fisiologia alla psicologia e infine alla filosofia.",
+      "p": true
+    },
+    {
+      "en": "He created one of the first laboratories of experimental psychology in America, and in 1878 he married Alice Howe Gibbens, a teacher who supported his work for the rest of his life.",
+      "it": "Creò uno dei primi laboratori di psicologia sperimentale in America, e nel 1878 sposò Alice Howe Gibbens, un'insegnante che sostenne il suo lavoro per il resto della vita."
+    },
+    {
+      "en": "His students included the future president Theodore Roosevelt, the writer Gertrude Stein, and the civil rights leader W. E. B. Du Bois.",
+      "it": "Tra i suoi studenti ci furono il futuro presidente Theodore Roosevelt, la scrittrice Gertrude Stein e il leader dei diritti civili W. E. B. Du Bois."
+    },
+    {
+      "en": "He was a brilliant and lively teacher, and his books, written in a clear and personal style, were read far beyond the universities.",
+      "it": "Era un insegnante brillante e vivace, e i suoi libri, scritti in uno stile chiaro e personale, furono letti ben oltre le università.",
+      "p": true
+    },
+    {
+      "en": "He suffered from heart disease in his last years, and he died at his country house in New Hampshire on August 26, 1910.",
+      "it": "Negli ultimi anni soffrì di una malattia di cuore, e morì nella sua casa di campagna nel New Hampshire il 26 agosto 1910."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "was born in New York",
+      "it": "nacque a New York"
+    },
+    {
+      "en": "on January 11, 1842",
+      "it": "l'11 gennaio 1842"
+    },
+    {
+      "en": "the oldest of five children",
+      "it": "primo di cinque figli"
+    },
+    {
+      "en": "a rich and unusual family",
+      "it": "una famiglia ricca e fuori dal comune"
+    },
+    {
+      "en": "Henry James Senior",
+      "it": "Henry James senior (padre)"
+    },
+    {
+      "en": "religious thinker",
+      "it": "pensatore religioso"
+    },
+    {
+      "en": "see the world",
+      "it": "conoscessero il mondo"
+    },
+    {
+      "en": "grew up moving between",
+      "it": "crebbero spostandosi tra"
+    },
+    {
+      "en": "his younger brother Henry",
+      "it": "il fratello minore Henry"
+    },
+    {
+      "en": "the greatest novelists",
+      "it": "i più grandi romanzieri"
+    },
+    {
+      "en": "in the English language",
+      "it": "di lingua inglese"
+    },
+    {
+      "en": "became known for",
+      "it": "diventò nota per"
+    },
+    {
+      "en": "remarkable diary",
+      "it": "straordinario diario"
+    },
+    {
+      "en": "at eighteen",
+      "it": "a diciotto anni"
+    },
+    {
+      "en": "changed his mind",
+      "it": "cambiò idea"
+    },
+    {
+      "en": "a scientific expedition",
+      "it": "una spedizione scientifica"
+    },
+    {
+      "en": "led by",
+      "it": "guidata da"
+    },
+    {
+      "en": "the famous naturalist Louis Agassiz",
+      "it": "il famoso naturalista Louis Agassiz"
+    },
+    {
+      "en": "collecting specimens",
+      "it": "raccogliere campioni"
+    },
+    {
+      "en": "his medical degree",
+      "it": "la laurea in medicina"
+    },
+    {
+      "en": "fell into a deep depression",
+      "it": "cadde in una profonda depressione"
+    },
+    {
+      "en": "thought about suicide",
+      "it": "pensò al suicidio"
+    },
+    {
+      "en": "a way out",
+      "it": "una via d'uscita"
+    },
+    {
+      "en": "free will",
+      "it": "libero arbitrio"
+    },
+    {
+      "en": "on April 30, 1870",
+      "it": "il 30 aprile 1870"
+    },
+    {
+      "en": "his first act of free will",
+      "it": "il suo primo atto di libero arbitrio"
+    },
+    {
+      "en": "began teaching",
+      "it": "cominciò a insegnare"
+    },
+    {
+      "en": "for thirty-five years",
+      "it": "trentacinque anni"
+    },
+    {
+      "en": "experimental psychology",
+      "it": "psicologia sperimentale"
+    },
+    {
+      "en": "Alice Howe Gibbens",
+      "it": "Alice Howe Gibbens (moglie di James)"
+    },
+    {
+      "en": "for the rest of his life",
+      "it": "per il resto della vita"
+    },
+    {
+      "en": "the future president",
+      "it": "il futuro presidente"
+    },
+    {
+      "en": "Theodore Roosevelt",
+      "it": "Theodore Roosevelt (presidente degli Stati Uniti)"
+    },
+    {
+      "en": "Gertrude Stein",
+      "it": "Gertrude Stein (scrittrice americana)"
+    },
+    {
+      "en": "the civil rights leader",
+      "it": "il leader dei diritti civili"
+    },
+    {
+      "en": "W. E. B. Du Bois",
+      "it": "W. E. B. Du Bois (sociologo e attivista afroamericano)"
+    },
+    {
+      "en": "a brilliant and lively teacher",
+      "it": "un insegnante brillante e vivace"
+    },
+    {
+      "en": "a clear and personal style",
+      "it": "uno stile chiaro e personale"
+    },
+    {
+      "en": "far beyond the universities",
+      "it": "ben oltre le università"
+    },
+    {
+      "en": "heart disease",
+      "it": "malattia di cuore"
+    },
+    {
+      "en": "in his last years",
+      "it": "negli ultimi anni"
+    },
+    {
+      "en": "his country house",
+      "it": "la sua casa di campagna"
+    },
+    {
+      "en": "New Hampshire",
+      "it": "New Hampshire (Stato del nord-est)"
+    },
+    {
+      "en": "on August 26, 1910",
+      "it": "il 26 agosto 1910"
+    },
+    {
+      "en": "William",
+      "it": "William (nome)"
+    },
+    {
+      "en": "James",
+      "it": "James (cognome)"
+    },
+    {
+      "en": "Agassiz",
+      "it": "Agassiz (naturalista svizzero-americano)"
+    },
+    {
+      "en": "Alice",
+      "it": "Alice (nome)"
+    },
+    {
+      "en": "B",
+      "it": "B (iniziale)"
+    },
+    {
+      "en": "Bois",
+      "it": "Bois (Du Bois: cognome)"
+    },
+    {
+      "en": "Brazil",
+      "it": "Brasile"
+    },
+    {
+      "en": "Du",
+      "it": "Du (Du Bois: cognome)"
+    },
+    {
+      "en": "E",
+      "it": "E (iniziale)"
+    },
+    {
+      "en": "Gertrude",
+      "it": "Gertrude (nome)"
+    },
+    {
+      "en": "Gibbens",
+      "it": "Gibbens (cognome)"
+    },
+    {
+      "en": "Hampshire",
+      "it": "Hampshire (New Hampshire: Stato americano)"
+    },
+    {
+      "en": "Harvard",
+      "it": "Harvard (università)"
+    },
+    {
+      "en": "Henry",
+      "it": "Henry (nome)"
+    },
+    {
+      "en": "Howe",
+      "it": "Howe (secondo nome)"
+    },
+    {
+      "en": "Louis",
+      "it": "Louis (nome)"
+    },
+    {
+      "en": "Roosevelt",
+      "it": "Roosevelt (presidente americano)"
+    },
+    {
+      "en": "Stein",
+      "it": "Stein (scrittrice americana)"
+    },
+    {
+      "en": "Switzerland",
+      "it": "Svizzera"
+    },
+    {
+      "en": "Theodore",
+      "it": "Theodore (nome)"
+    },
+    {
+      "en": "thirty-five",
+      "it": "trentacinque"
+    },
+    {
+      "en": "W",
+      "it": "W (iniziale)"
+    },
+    {
+      "en": "York",
+      "it": "York (New York)"
+    },
+    {
+      "en": "August",
+      "it": "agosto"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "brilliant",
+      "it": "brillante"
+    },
+    {
+      "en": "civil",
+      "it": "civile"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "defended",
+      "it": "difendevano"
+    },
+    {
+      "en": "diary",
+      "it": "diario"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "finally",
+      "it": "infine, finalmente"
+    },
+    {
+      "en": "France",
+      "it": "Francia"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "future",
+      "it": "futuro"
+    },
+    {
+      "en": "Germany",
+      "it": "Germania"
+    },
+    {
+      "en": "January",
+      "it": "gennaio"
+    },
+    {
+      "en": "joined",
+      "it": "entrò in, si unì a"
+    },
+    {
+      "en": "language",
+      "it": "linguaggio, lingua"
+    },
+    {
+      "en": "leader",
+      "it": "capo"
+    },
+    {
+      "en": "married",
+      "it": "sposò, sposato"
+    },
+    {
+      "en": "personal",
+      "it": "personale"
+    },
+    {
+      "en": "rest",
+      "it": "resto"
+    },
+    {
+      "en": "rich",
+      "it": "ricco, ricchi"
+    },
+    {
+      "en": "style",
+      "it": "stile"
+    },
+    {
+      "en": "supported",
+      "it": "appoggiato"
+    },
+    {
+      "en": "unusual",
+      "it": "insolito"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "writer",
+      "it": "scrittore"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "eighteen",
+      "it": "diciotto"
+    },
+    {
+      "en": "French",
+      "it": "francese"
+    },
+    {
+      "en": "led",
+      "it": "guidato"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "moving",
+      "it": "passare, muoversi"
+    },
+    {
+      "en": "philosopher",
+      "it": "filosofo"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "students",
+      "it": "studenti"
+    },
+    {
+      "en": "teaching",
+      "it": "insegnare"
+    },
+    {
+      "en": "America",
+      "it": "America"
+    },
+    {
+      "en": "April",
+      "it": "aprile"
+    },
+    {
+      "en": "began",
+      "it": "cominciò"
+    },
+    {
+      "en": "enjoy",
+      "it": "godere, avere"
+    },
+    {
+      "en": "heart",
+      "it": "cuore"
+    },
+    {
+      "en": "independent",
+      "it": "indipendente"
+    },
+    {
+      "en": "known",
+      "it": "noto"
+    },
+    {
+      "en": "reading",
+      "it": "leggere"
+    },
+    {
+      "en": "religious",
+      "it": "religioso"
+    },
+    {
+      "en": "teacher",
+      "it": "insegnante"
+    },
+    {
+      "en": "thinker",
+      "it": "pensatore"
+    },
+    {
+      "en": "created",
+      "it": "creato"
+    },
+    {
+      "en": "deep",
+      "it": "profondo"
+    },
+    {
+      "en": "discovered",
+      "it": "scoperto, scoprì"
+    },
+    {
+      "en": "laboratories",
+      "it": "laboratori"
+    },
+    {
+      "en": "sick",
+      "it": "malato"
+    },
+    {
+      "en": "universities",
+      "it": "università"
+    },
+    {
+      "en": "fell",
+      "it": "cadde (fell in love: si innamorò)"
+    },
+    {
+      "en": "grew",
+      "it": "si fece, crebbe"
+    },
+    {
+      "en": "remarkable",
+      "it": "notevole"
+    },
+    {
+      "en": "rights",
+      "it": "diritti"
+    },
+    {
+      "en": "act",
+      "it": "legge, atto"
+    },
+    {
+      "en": "greatest",
+      "it": "il più grande, massimo"
+    },
+    {
+      "en": "medical",
+      "it": "medico"
+    },
+    {
+      "en": "chemistry",
+      "it": "chimica"
+    },
+    {
+      "en": "collecting",
+      "it": "raccogliere"
+    },
+    {
+      "en": "degree",
+      "it": "laurea, grado"
+    },
+    {
+      "en": "depression",
+      "it": "depressione"
+    },
+    {
+      "en": "disease",
+      "it": "malattia"
+    },
+    {
+      "en": "expedition",
+      "it": "spedizione"
+    },
+    {
+      "en": "experimental",
+      "it": "sperimentale"
+    },
+    {
+      "en": "finishing",
+      "it": "finire"
+    },
+    {
+      "en": "included",
+      "it": "comprendeva, incluse"
+    },
+    {
+      "en": "lively",
+      "it": "vivace"
+    },
+    {
+      "en": "medicine",
+      "it": "medicina"
+    },
+    {
+      "en": "naturalist",
+      "it": "naturalista"
+    },
+    {
+      "en": "novelists",
+      "it": "romanzieri"
+    },
+    {
+      "en": "oldest",
+      "it": "il più grande (di età)"
+    },
+    {
+      "en": "painter",
+      "it": "pittore"
+    },
+    {
+      "en": "physiology",
+      "it": "fisiologia"
+    },
+    {
+      "en": "president",
+      "it": "presidente"
+    },
+    {
+      "en": "psychology",
+      "it": "psicologia"
+    },
+    {
+      "en": "scientific",
+      "it": "scientifico"
+    },
+    {
+      "en": "senior",
+      "it": "senior (il padre)"
+    },
+    {
+      "en": "specimens",
+      "it": "campioni, esemplari"
+    },
+    {
+      "en": "suffered",
+      "it": "soffrì"
+    },
+    {
+      "en": "suicide",
+      "it": "suicidio"
+    },
+    {
+      "en": "younger",
+      "it": "più giovane"
+    },
+    {
+      "en": "11",
+      "it": "11"
+    },
+    {
+      "en": "1842",
+      "it": "1842"
+    },
+    {
+      "en": "1865",
+      "it": "1865"
+    },
+    {
+      "en": "30",
+      "it": "30"
+    },
+    {
+      "en": "1870",
+      "it": "1870"
+    },
+    {
+      "en": "1872",
+      "it": "1872"
+    },
+    {
+      "en": "1878",
+      "it": "1878"
+    },
+    {
+      "en": "26",
+      "it": "26"
+    },
+    {
+      "en": "1910",
+      "it": "1910"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "children",
+      "it": "bambini, figli"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva, volle"
+    },
+    {
+      "en": "found",
+      "it": "trovò, trovato"
+    },
+    {
+      "en": "stayed",
+      "it": "restò"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "studied",
+      "it": "studiò"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "changed",
+      "it": "cambiò"
+    },
+    {
+      "en": "beyond",
+      "it": "oltre"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "far",
+      "it": "lontano, molto (con i comparativi)"
+    }
+  ]
+}

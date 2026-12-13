@@ -1,0 +1,967 @@
+{
+  "id": "en.reading.phil-dewey-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Ideas as Tools",
+  "titleIt": "Le idee come strumenti",
+  "voice": "en-US-Wavenet-I",
+  "sentences": [
+    {
+      "en": "Dewey belonged to the tradition of American pragmatism, together with Charles Peirce and William James, but he preferred to call his own version instrumentalism.",
+      "it": "Dewey apparteneva alla tradizione del pragmatismo americano, insieme a Charles Peirce e William James, ma preferiva chiamare la sua versione strumentalismo."
+    },
+    {
+      "en": "The name expresses his central idea: thoughts, concepts, and theories are instruments that human beings use to solve problems, just as a hammer is a tool for building a house.",
+      "it": "Il nome esprime la sua idea centrale: pensieri, concetti e teorie sono strumenti che gli esseri umani usano per risolvere problemi, così come il martello è uno strumento per costruire una casa."
+    },
+    {
+      "en": "We do not think in order to copy reality, but in order to act more intelligently within it.",
+      "it": "Non pensiamo per copiare la realtà, ma per agire in modo più intelligente al suo interno."
+    },
+    {
+      "en": "As a young man, Dewey had been influenced by the German philosopher Hegel, and later by the biology of Charles Darwin.",
+      "it": "Da giovane Dewey era stato influenzato dal filosofo tedesco Hegel, e più tardi dalla biologia di Charles Darwin.",
+      "p": true
+    },
+    {
+      "en": "From Darwin he took the idea that human beings are living organisms that must constantly adapt to a changing environment.",
+      "it": "Da Darwin prese l'idea che gli esseri umani siano organismi viventi che devono adattarsi di continuo a un ambiente che cambia."
+    },
+    {
+      "en": "Thinking begins, he said, when our usual habits stop working and we find ourselves in a problematic situation, uncertain about what to do.",
+      "it": "Il pensiero comincia, diceva, quando le nostre abitudini smettono di funzionare e ci troviamo in una situazione problematica, incerti su che cosa fare."
+    },
+    {
+      "en": "He called the process of solving such problems inquiry, and he described its steps in his book How We Think, published in 1910.",
+      "it": "Chiamava indagine il processo con cui si risolvono questi problemi, e ne descrisse le fasi nel libro Come pensiamo, pubblicato nel 1910.",
+      "p": true
+    },
+    {
+      "en": "First we feel a difficulty, then we define the problem clearly, suggest possible solutions, reason about their consequences, and finally test them in practice.",
+      "it": "Prima sentiamo una difficoltà, poi definiamo chiaramente il problema, proponiamo possibili soluzioni, ragioniamo sulle loro conseguenze e infine le mettiamo alla prova nella pratica."
+    },
+    {
+      "en": "This is the method of science, but Dewey believed it should also be used in ethics, education, and politics.",
+      "it": "È il metodo della scienza, ma Dewey pensava che si dovesse usare anche nell'etica, nell'educazione e nella politica."
+    },
+    {
+      "en": "Dewey also fought against the old divisions of Western philosophy, such as those between mind and body, theory and practice, or thought and action.",
+      "it": "Dewey combatté anche le vecchie divisioni della filosofia occidentale, come quelle tra mente e corpo, teoria e pratica, pensiero e azione.",
+      "p": true
+    },
+    {
+      "en": "For him, these are not separate things but aspects of a single, continuous experience.",
+      "it": "Per lui non sono cose separate ma aspetti di un'unica esperienza continua."
+    },
+    {
+      "en": "Even art, he argued in Art as Experience, published in 1934, is not something reserved for museums, but a more intense form of ordinary experience.",
+      "it": "Perfino l'arte, sostenne in L'arte come esperienza, pubblicato nel 1934, non è qualcosa riservato ai musei, ma una forma più intensa dell'esperienza quotidiana."
+    },
+    {
+      "en": "In this sense, philosophy itself had to come down from the clouds and help people face the real problems of their lives.",
+      "it": "In questo senso la filosofia stessa doveva scendere dalle nuvole e aiutare le persone ad affrontare i problemi reali della loro vita."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "belonged to the tradition",
+      "it": "apparteneva alla tradizione"
+    },
+    {
+      "en": "American pragmatism",
+      "it": "pragmatismo americano"
+    },
+    {
+      "en": "Charles Peirce",
+      "it": "Charles Peirce (filosofo americano)"
+    },
+    {
+      "en": "William James",
+      "it": "William James (filosofo americano)"
+    },
+    {
+      "en": "his own version",
+      "it": "la sua versione"
+    },
+    {
+      "en": "human beings",
+      "it": "esseri umani"
+    },
+    {
+      "en": "to solve problems",
+      "it": "per risolvere problemi"
+    },
+    {
+      "en": "just as",
+      "it": "così come"
+    },
+    {
+      "en": "a hammer",
+      "it": "un martello"
+    },
+    {
+      "en": "in order to copy reality",
+      "it": "per copiare la realtà"
+    },
+    {
+      "en": "more intelligently",
+      "it": "in modo più intelligente"
+    },
+    {
+      "en": "within it",
+      "it": "al suo interno"
+    },
+    {
+      "en": "as a young man",
+      "it": "da giovane"
+    },
+    {
+      "en": "had been influenced by",
+      "it": "era stato influenzato da"
+    },
+    {
+      "en": "the German philosopher Hegel",
+      "it": "il filosofo tedesco Hegel"
+    },
+    {
+      "en": "the biology of Charles Darwin",
+      "it": "la biologia di Charles Darwin"
+    },
+    {
+      "en": "living organisms",
+      "it": "organismi viventi"
+    },
+    {
+      "en": "adapt to a changing environment",
+      "it": "adattarsi a un ambiente che cambia"
+    },
+    {
+      "en": "our usual habits",
+      "it": "le nostre abitudini"
+    },
+    {
+      "en": "stop working",
+      "it": "smettono di funzionare"
+    },
+    {
+      "en": "a problematic situation",
+      "it": "una situazione problematica"
+    },
+    {
+      "en": "what to do",
+      "it": "che cosa fare"
+    },
+    {
+      "en": "the process of solving",
+      "it": "il processo con cui si risolvono"
+    },
+    {
+      "en": "such problems",
+      "it": "questi problemi"
+    },
+    {
+      "en": "How We Think",
+      "it": "Come pensiamo (1910)"
+    },
+    {
+      "en": "feel a difficulty",
+      "it": "sentiamo una difficoltà"
+    },
+    {
+      "en": "define the problem clearly",
+      "it": "definiamo chiaramente il problema"
+    },
+    {
+      "en": "possible solutions",
+      "it": "possibili soluzioni"
+    },
+    {
+      "en": "reason about",
+      "it": "ragioniamo su"
+    },
+    {
+      "en": "test them in practice",
+      "it": "le mettiamo alla prova nella pratica"
+    },
+    {
+      "en": "the method of science",
+      "it": "il metodo della scienza"
+    },
+    {
+      "en": "fought against",
+      "it": "combatté"
+    },
+    {
+      "en": "the old divisions",
+      "it": "le vecchie divisioni"
+    },
+    {
+      "en": "Western philosophy",
+      "it": "filosofia occidentale"
+    },
+    {
+      "en": "mind and body",
+      "it": "mente e corpo"
+    },
+    {
+      "en": "theory and practice",
+      "it": "teoria e pratica"
+    },
+    {
+      "en": "thought and action",
+      "it": "pensiero e azione"
+    },
+    {
+      "en": "a single, continuous experience",
+      "it": "un'unica esperienza continua"
+    },
+    {
+      "en": "Art as Experience",
+      "it": "L'arte come esperienza (1934)"
+    },
+    {
+      "en": "reserved for museums",
+      "it": "riservato ai musei"
+    },
+    {
+      "en": "a more intense form",
+      "it": "una forma più intensa"
+    },
+    {
+      "en": "ordinary experience",
+      "it": "esperienza quotidiana"
+    },
+    {
+      "en": "in this sense",
+      "it": "in questo senso"
+    },
+    {
+      "en": "philosophy itself",
+      "it": "la filosofia stessa"
+    },
+    {
+      "en": "come down from the clouds",
+      "it": "scendere dalle nuvole"
+    },
+    {
+      "en": "face the real problems",
+      "it": "affrontare i problemi reali"
+    },
+    {
+      "en": "Dewey",
+      "it": "Dewey (cognome)"
+    },
+    {
+      "en": "Charles",
+      "it": "Charles (nome)"
+    },
+    {
+      "en": "Darwin",
+      "it": "Darwin"
+    },
+    {
+      "en": "Hegel",
+      "it": "Hegel (filosofo tedesco)"
+    },
+    {
+      "en": "James",
+      "it": "James (cognome)"
+    },
+    {
+      "en": "Peirce",
+      "it": "Peirce (filosofo americano)"
+    },
+    {
+      "en": "William",
+      "it": "William (nome)"
+    },
+    {
+      "en": "begins",
+      "it": "comincia"
+    },
+    {
+      "en": "believed",
+      "it": "credeva"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "building",
+      "it": "costruire, edificio"
+    },
+    {
+      "en": "clearly",
+      "it": "chiaramente"
+    },
+    {
+      "en": "described",
+      "it": "descrisse"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "face",
+      "it": "volto, faccia"
+    },
+    {
+      "en": "finally",
+      "it": "infine, finalmente"
+    },
+    {
+      "en": "form",
+      "it": "forma"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "method",
+      "it": "metodo"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "ordinary",
+      "it": "comune, ordinario"
+    },
+    {
+      "en": "politics",
+      "it": "politica"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "real",
+      "it": "reale, vero"
+    },
+    {
+      "en": "reality",
+      "it": "realtà"
+    },
+    {
+      "en": "reason",
+      "it": "ragione, motivo"
+    },
+    {
+      "en": "sense",
+      "it": "senso"
+    },
+    {
+      "en": "theories",
+      "it": "teorie"
+    },
+    {
+      "en": "thoughts",
+      "it": "pensieri"
+    },
+    {
+      "en": "working",
+      "it": "operaio, lavoratore"
+    },
+    {
+      "en": "argued",
+      "it": "sostenne"
+    },
+    {
+      "en": "beings",
+      "it": "esseri"
+    },
+    {
+      "en": "central",
+      "it": "centrale"
+    },
+    {
+      "en": "fought",
+      "it": "combattuto"
+    },
+    {
+      "en": "German",
+      "it": "tedesco"
+    },
+    {
+      "en": "inquiry",
+      "it": "indagine"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "order",
+      "it": "ordine (in order to: per)"
+    },
+    {
+      "en": "philosopher",
+      "it": "filosofo"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "separate",
+      "it": "distinto, separato"
+    },
+    {
+      "en": "situation",
+      "it": "situazione"
+    },
+    {
+      "en": "theory",
+      "it": "teoria"
+    },
+    {
+      "en": "action",
+      "it": "azione"
+    },
+    {
+      "en": "art",
+      "it": "arte"
+    },
+    {
+      "en": "changing",
+      "it": "cambiare"
+    },
+    {
+      "en": "expresses",
+      "it": "esprime"
+    },
+    {
+      "en": "single",
+      "it": "singolo, unico"
+    },
+    {
+      "en": "thinking",
+      "it": "pensare"
+    },
+    {
+      "en": "tradition",
+      "it": "tradizione"
+    },
+    {
+      "en": "body",
+      "it": "corpo"
+    },
+    {
+      "en": "education",
+      "it": "educazione, istruzione"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "test",
+      "it": "prova, verificare"
+    },
+    {
+      "en": "clouds",
+      "it": "nuvole"
+    },
+    {
+      "en": "copy",
+      "it": "copia"
+    },
+    {
+      "en": "preferred",
+      "it": "preferiva"
+    },
+    {
+      "en": "uncertain",
+      "it": "incerto"
+    },
+    {
+      "en": "act",
+      "it": "legge, atto"
+    },
+    {
+      "en": "constantly",
+      "it": "di continuo"
+    },
+    {
+      "en": "habits",
+      "it": "abitudini"
+    },
+    {
+      "en": "tool",
+      "it": "strumento"
+    },
+    {
+      "en": "consequences",
+      "it": "conseguenze"
+    },
+    {
+      "en": "influenced",
+      "it": "influenzò"
+    },
+    {
+      "en": "problems",
+      "it": "problemi"
+    },
+    {
+      "en": "adapt",
+      "it": "adattarsi"
+    },
+    {
+      "en": "aspects",
+      "it": "aspetti"
+    },
+    {
+      "en": "belonged",
+      "it": "apparteneva"
+    },
+    {
+      "en": "biology",
+      "it": "biologia"
+    },
+    {
+      "en": "concepts",
+      "it": "concetti"
+    },
+    {
+      "en": "continuous",
+      "it": "continuo"
+    },
+    {
+      "en": "define",
+      "it": "definire"
+    },
+    {
+      "en": "difficulty",
+      "it": "difficoltà"
+    },
+    {
+      "en": "divisions",
+      "it": "divisioni"
+    },
+    {
+      "en": "environment",
+      "it": "ambiente"
+    },
+    {
+      "en": "ethics",
+      "it": "etica"
+    },
+    {
+      "en": "hammer",
+      "it": "martello"
+    },
+    {
+      "en": "instrumentalism",
+      "it": "strumentalismo"
+    },
+    {
+      "en": "instruments",
+      "it": "strumenti"
+    },
+    {
+      "en": "intelligently",
+      "it": "in modo intelligente"
+    },
+    {
+      "en": "intense",
+      "it": "intenso"
+    },
+    {
+      "en": "museums",
+      "it": "musei"
+    },
+    {
+      "en": "organisms",
+      "it": "organismi"
+    },
+    {
+      "en": "practice",
+      "it": "pratica"
+    },
+    {
+      "en": "pragmatism",
+      "it": "pragmatismo"
+    },
+    {
+      "en": "problematic",
+      "it": "problematico"
+    },
+    {
+      "en": "process",
+      "it": "processo"
+    },
+    {
+      "en": "reserved",
+      "it": "riservato"
+    },
+    {
+      "en": "solutions",
+      "it": "soluzioni"
+    },
+    {
+      "en": "solve",
+      "it": "risolvere"
+    },
+    {
+      "en": "solving",
+      "it": "risolvere"
+    },
+    {
+      "en": "steps",
+      "it": "fasi, passi"
+    },
+    {
+      "en": "suggest",
+      "it": "proporre, suggerire"
+    },
+    {
+      "en": "usual",
+      "it": "solito"
+    },
+    {
+      "en": "version",
+      "it": "versione"
+    },
+    {
+      "en": "Western",
+      "it": "occidentale"
+    },
+    {
+      "en": "1910",
+      "it": "1910"
+    },
+    {
+      "en": "1934",
+      "it": "1934"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "ourselves",
+      "it": "noi stessi"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "within",
+      "it": "entro, nel giro di"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "down",
+      "it": "giù"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "took",
+      "it": "prese, portò"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "said",
+      "it": "disse, ha detto"
+    },
+    {
+      "en": "think",
+      "it": "pensare, credere"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "lives",
+      "it": "vive, abita"
+    },
+    {
+      "en": "living",
+      "it": "vivendo"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "feel",
+      "it": "sentire, sentirsi"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "used",
+      "it": "usato (used to: abitudine passata)"
+    },
+    {
+      "en": "stop",
+      "it": "smettere, fermarsi"
+    },
+    {
+      "en": "help",
+      "it": "aiutare, aiuto"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "American",
+      "it": "americano"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    }
+  ]
+}

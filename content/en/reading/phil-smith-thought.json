@@ -1,0 +1,834 @@
+{
+  "id": "en.reading.phil-smith-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Real Adam Smith",
+  "titleIt": "Il vero Adam Smith",
+  "voice": "en-GB-Neural2-D",
+  "sentences": [
+    {
+      "en": "Adam Smith is often called the father of modern economics, and his portrait has appeared on British banknotes.",
+      "it": "Adam Smith è spesso chiamato il padre dell'economia moderna, e il suo ritratto è comparso sulle banconote britanniche."
+    },
+    {
+      "en": "Yet he is also one of the most misunderstood thinkers in history.",
+      "it": "Eppure è anche uno dei pensatori più fraintesi della storia."
+    },
+    {
+      "en": "Politicians and business leaders have often used him to defend the idea that greed is good and that governments should never interfere with markets.",
+      "it": "Politici e dirigenti d'azienda lo hanno spesso usato per difendere l'idea che l'avidità sia una cosa buona e che i governi non debbano mai intervenire nei mercati."
+    },
+    {
+      "en": "Smith himself would probably have been surprised by this picture.",
+      "it": "Smith stesso sarebbe probabilmente rimasto sorpreso da questo ritratto."
+    },
+    {
+      "en": "In the nineteenth century, some German scholars spoke of the \"Adam Smith problem.\"",
+      "it": "Nell'Ottocento alcuni studiosi tedeschi parlarono del «problema di Adam Smith».",
+      "p": true
+    },
+    {
+      "en": "How could the same man write one book based on sympathy and another based on self-interest?",
+      "it": "Come poteva lo stesso uomo scrivere un libro basato sulla simpatia e un altro basato sull'interesse personale?"
+    },
+    {
+      "en": "Today most experts believe that there is no real contradiction.",
+      "it": "Oggi la maggior parte degli esperti pensa che non ci sia una vera contraddizione."
+    },
+    {
+      "en": "The Theory of Moral Sentiments describes the whole of human nature, while The Wealth of Nations studies one particular area of life, the economy, where self-interest plays a larger role.",
+      "it": "La Teoria dei sentimenti morali descrive la natura umana nel suo insieme, mentre La ricchezza delle nazioni studia un ambito particolare della vita, l'economia, dove l'interesse personale ha un ruolo maggiore."
+    },
+    {
+      "en": "For Smith, markets work well only among people who already respect justice, keep their promises, and care about the opinion of others.",
+      "it": "Per Smith i mercati funzionano bene solo tra persone che già rispettano la giustizia, mantengono le promesse e tengono all'opinione degli altri."
+    },
+    {
+      "en": "What united both books was a belief in what he called natural liberty.",
+      "it": "Ciò che univa i due libri era la fiducia in quella che lui chiamava libertà naturale.",
+      "p": true
+    },
+    {
+      "en": "He thought that ordinary people, if they are free and protected by fair laws, generally know their own situation better than any minister.",
+      "it": "Pensava che la gente comune, se è libera e protetta da leggi giuste, in genere conosce la propria situazione meglio di qualsiasi ministro."
+    },
+    {
+      "en": "He was against privileges for the powerful, against slavery, and against wars fought for trade.",
+      "it": "Era contrario ai privilegi dei potenti, alla schiavitù e alle guerre combattute per il commercio."
+    },
+    {
+      "en": "Read carefully, Smith is less a prophet of capitalism than a moral philosopher who wanted a society that was both prosperous and decent.",
+      "it": "Letto con attenzione, Smith è meno un profeta del capitalismo che un filosofo morale che voleva una società insieme prospera e onesta."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "the father of modern economics",
+      "it": "il padre dell'economia moderna"
+    },
+    {
+      "en": "his portrait has appeared",
+      "it": "il suo ritratto è comparso"
+    },
+    {
+      "en": "British banknotes",
+      "it": "banconote britanniche"
+    },
+    {
+      "en": "one of the most misunderstood thinkers",
+      "it": "uno dei pensatori più fraintesi"
+    },
+    {
+      "en": "business leaders",
+      "it": "dirigenti d'azienda"
+    },
+    {
+      "en": "greed is good",
+      "it": "l'avidità è una cosa buona"
+    },
+    {
+      "en": "interfere with markets",
+      "it": "intervenire nei mercati"
+    },
+    {
+      "en": "Smith himself",
+      "it": "Smith stesso"
+    },
+    {
+      "en": "would probably have been surprised",
+      "it": "sarebbe probabilmente rimasto sorpreso"
+    },
+    {
+      "en": "this picture",
+      "it": "questo ritratto"
+    },
+    {
+      "en": "in the nineteenth century",
+      "it": "nell'Ottocento"
+    },
+    {
+      "en": "German scholars",
+      "it": "studiosi tedeschi"
+    },
+    {
+      "en": "spoke of",
+      "it": "parlarono di"
+    },
+    {
+      "en": "the Adam Smith problem",
+      "it": "il problema di Adam Smith"
+    },
+    {
+      "en": "based on sympathy",
+      "it": "basato sulla simpatia"
+    },
+    {
+      "en": "based on self-interest",
+      "it": "basato sull'interesse personale"
+    },
+    {
+      "en": "no real contradiction",
+      "it": "nessuna vera contraddizione"
+    },
+    {
+      "en": "The Theory of Moral Sentiments",
+      "it": "Teoria dei sentimenti morali (1759)"
+    },
+    {
+      "en": "the whole of human nature",
+      "it": "la natura umana nel suo insieme"
+    },
+    {
+      "en": "The Wealth of Nations",
+      "it": "La ricchezza delle nazioni (1776)"
+    },
+    {
+      "en": "one particular area of life",
+      "it": "un ambito particolare della vita"
+    },
+    {
+      "en": "plays a larger role",
+      "it": "ha un ruolo maggiore"
+    },
+    {
+      "en": "keep their promises",
+      "it": "mantengono le promesse"
+    },
+    {
+      "en": "care about the opinion of others",
+      "it": "tengono all'opinione degli altri"
+    },
+    {
+      "en": "what united both books",
+      "it": "ciò che univa i due libri"
+    },
+    {
+      "en": "a belief in",
+      "it": "la fiducia in"
+    },
+    {
+      "en": "natural liberty",
+      "it": "libertà naturale"
+    },
+    {
+      "en": "ordinary people",
+      "it": "la gente comune"
+    },
+    {
+      "en": "protected by fair laws",
+      "it": "protetta da leggi giuste"
+    },
+    {
+      "en": "their own situation",
+      "it": "la propria situazione"
+    },
+    {
+      "en": "better than any minister",
+      "it": "meglio di qualsiasi ministro"
+    },
+    {
+      "en": "privileges for the powerful",
+      "it": "privilegi dei potenti"
+    },
+    {
+      "en": "wars fought for trade",
+      "it": "guerre combattute per il commercio"
+    },
+    {
+      "en": "read carefully",
+      "it": "letto con attenzione"
+    },
+    {
+      "en": "less a prophet of capitalism than a moral philosopher",
+      "it": "meno un profeta del capitalismo che un filosofo morale"
+    },
+    {
+      "en": "both prosperous and decent",
+      "it": "insieme prospera e onesta"
+    },
+    {
+      "en": "Adam",
+      "it": "Adam (nome)"
+    },
+    {
+      "en": "Smith",
+      "it": "Smith (cognome)"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "books",
+      "it": "libri"
+    },
+    {
+      "en": "British",
+      "it": "britannico"
+    },
+    {
+      "en": "defend",
+      "it": "difendere"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "governments",
+      "it": "governi"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "keep",
+      "it": "tenere, conservare"
+    },
+    {
+      "en": "leaders",
+      "it": "capi"
+    },
+    {
+      "en": "liberty",
+      "it": "libertà"
+    },
+    {
+      "en": "moral",
+      "it": "morale"
+    },
+    {
+      "en": "opinion",
+      "it": "opinione"
+    },
+    {
+      "en": "ordinary",
+      "it": "comune, ordinario"
+    },
+    {
+      "en": "politicians",
+      "it": "politici"
+    },
+    {
+      "en": "real",
+      "it": "reale, vero"
+    },
+    {
+      "en": "role",
+      "it": "ruolo"
+    },
+    {
+      "en": "slavery",
+      "it": "schiavitù"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "surprised",
+      "it": "sorprese"
+    },
+    {
+      "en": "appeared",
+      "it": "comparve, uscì"
+    },
+    {
+      "en": "area",
+      "it": "ambito, area"
+    },
+    {
+      "en": "banknotes",
+      "it": "banconote"
+    },
+    {
+      "en": "based",
+      "it": "basato"
+    },
+    {
+      "en": "belief",
+      "it": "fiducia, convinzione"
+    },
+    {
+      "en": "business",
+      "it": "affari, azienda"
+    },
+    {
+      "en": "capitalism",
+      "it": "capitalismo"
+    },
+    {
+      "en": "care",
+      "it": "cura, attenzione"
+    },
+    {
+      "en": "carefully",
+      "it": "con attenzione"
+    },
+    {
+      "en": "century",
+      "it": "secolo"
+    },
+    {
+      "en": "contradiction",
+      "it": "contraddizione"
+    },
+    {
+      "en": "decent",
+      "it": "onesto, perbene"
+    },
+    {
+      "en": "economics",
+      "it": "economia (la scienza)"
+    },
+    {
+      "en": "economy",
+      "it": "economia"
+    },
+    {
+      "en": "experts",
+      "it": "esperti"
+    },
+    {
+      "en": "fair",
+      "it": "giusto, equo"
+    },
+    {
+      "en": "fought",
+      "it": "combattuto"
+    },
+    {
+      "en": "generally",
+      "it": "in genere"
+    },
+    {
+      "en": "German",
+      "it": "tedesco"
+    },
+    {
+      "en": "greed",
+      "it": "avidità"
+    },
+    {
+      "en": "interfere",
+      "it": "intervenire, interferire"
+    },
+    {
+      "en": "justice",
+      "it": "giustizia"
+    },
+    {
+      "en": "larger",
+      "it": "più grande"
+    },
+    {
+      "en": "laws",
+      "it": "leggi"
+    },
+    {
+      "en": "markets",
+      "it": "mercati"
+    },
+    {
+      "en": "minister",
+      "it": "ministro"
+    },
+    {
+      "en": "misunderstood",
+      "it": "frainteso"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "nations",
+      "it": "nazioni"
+    },
+    {
+      "en": "natural",
+      "it": "naturale"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "nineteenth",
+      "it": "diciannovesimo"
+    },
+    {
+      "en": "particular",
+      "it": "particolare"
+    },
+    {
+      "en": "philosopher",
+      "it": "filosofo"
+    },
+    {
+      "en": "portrait",
+      "it": "ritratto"
+    },
+    {
+      "en": "powerful",
+      "it": "potente"
+    },
+    {
+      "en": "privileges",
+      "it": "privilegi"
+    },
+    {
+      "en": "promises",
+      "it": "promesse"
+    },
+    {
+      "en": "prophet",
+      "it": "profeta"
+    },
+    {
+      "en": "prosperous",
+      "it": "prospero"
+    },
+    {
+      "en": "protected",
+      "it": "protetto"
+    },
+    {
+      "en": "respect",
+      "it": "rispettare"
+    },
+    {
+      "en": "scholars",
+      "it": "studiosi"
+    },
+    {
+      "en": "self-interest",
+      "it": "interesse personale"
+    },
+    {
+      "en": "sentiments",
+      "it": "sentimenti"
+    },
+    {
+      "en": "situation",
+      "it": "situazione"
+    },
+    {
+      "en": "studies",
+      "it": "studia"
+    },
+    {
+      "en": "sympathy",
+      "it": "simpatia, partecipazione emotiva"
+    },
+    {
+      "en": "theory",
+      "it": "teoria"
+    },
+    {
+      "en": "thinkers",
+      "it": "pensatori"
+    },
+    {
+      "en": "trade",
+      "it": "commercio, mestiere"
+    },
+    {
+      "en": "united",
+      "it": "univa"
+    },
+    {
+      "en": "wars",
+      "it": "guerre"
+    },
+    {
+      "en": "wealth",
+      "it": "ricchezza"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "himself",
+      "it": "se stesso (lui)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "less",
+      "it": "meno"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "among",
+      "it": "tra (più di due)"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "good",
+      "it": "buono, bravo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "better",
+      "it": "migliore, meglio"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "problem",
+      "it": "problema"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva, volle"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "used",
+      "it": "usato (used to: abitudine passata)"
+    },
+    {
+      "en": "spoke",
+      "it": "parlò"
+    },
+    {
+      "en": "plays",
+      "it": "gioca"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "write",
+      "it": "scrivere"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente"
+    },
+    {
+      "en": "picture",
+      "it": "foto, immagine"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "others",
+      "it": "altri"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    }
+  ]
+}

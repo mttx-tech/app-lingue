@@ -1,0 +1,1035 @@
+{
+  "id": "en.reading.phil-bacon-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of Francis Bacon",
+  "titleIt": "La vita di Francis Bacon",
+  "voice": "en-GB-Neural2-O",
+  "sentences": [
+    {
+      "en": "Francis Bacon was born in London on January 22, 1561, the youngest son of Sir Nicholas Bacon, one of the most powerful officials of Queen Elizabeth I.",
+      "it": "Francis Bacon nacque a Londra il 22 gennaio 1561, ultimo figlio di Sir Nicholas Bacon, uno dei funzionari più potenti della regina Elisabetta I."
+    },
+    {
+      "en": "His mother, Anne, was one of the most learned women in England and translated religious works from Latin.",
+      "it": "La madre, Anne, era una delle donne più colte d'Inghilterra e traduceva opere religiose dal latino."
+    },
+    {
+      "en": "At the age of twelve he went to Trinity College, Cambridge, where he quickly decided that the philosophy he was taught, based on Aristotle, was full of words but produced nothing useful.",
+      "it": "A dodici anni andò al Trinity College di Cambridge, dove decise in fretta che la filosofia che gli insegnavano, basata su Aristotele, era piena di parole ma non produceva niente di utile."
+    },
+    {
+      "en": "When his father died suddenly in 1579, Francis was left with very little money, and he had to make his own way as a lawyer and politician.",
+      "it": "Quando il padre morì all'improvviso nel 1579, Francis rimase con pochissimo denaro, e dovette farsi strada da solo come avvocato e politico.",
+      "p": true
+    },
+    {
+      "en": "He entered Parliament young, but under Elizabeth his career advanced slowly.",
+      "it": "Entrò giovane in Parlamento, ma sotto Elisabetta la sua carriera avanzò lentamente."
+    },
+    {
+      "en": "His main patron was the Earl of Essex, the queen's favorite, but when Essex led a failed rebellion in 1601, Bacon helped to prosecute him, and Essex was executed.",
+      "it": "Il suo protettore principale era il conte di Essex, il favorito della regina, ma quando Essex guidò una ribellione fallita nel 1601, Bacon contribuì all'accusa contro di lui, ed Essex fu giustiziato."
+    },
+    {
+      "en": "Many people never forgave him for this.",
+      "it": "Molti non glielo perdonarono mai."
+    },
+    {
+      "en": "Under King James I, who came to the throne in 1603, Bacon rose rapidly.",
+      "it": "Sotto il re Giacomo I, salito al trono nel 1603, Bacon fece una carriera rapidissima.",
+      "p": true
+    },
+    {
+      "en": "He was knighted, became Attorney General in 1613, and in 1618 reached the highest legal office in the country, Lord Chancellor.",
+      "it": "Fu nominato cavaliere, diventò procuratore generale nel 1613, e nel 1618 raggiunse la carica giuridica più alta del paese, quella di Lord Cancelliere."
+    },
+    {
+      "en": "At the same time, he was working on a huge plan to reform all human knowledge, and in 1620 he published his most important work, the Novum Organum.",
+      "it": "Nello stesso periodo lavorava a un enorme progetto per riformare tutto il sapere umano, e nel 1620 pubblicò la sua opera più importante, il Novum Organum."
+    },
+    {
+      "en": "In 1621, however, Parliament accused him of accepting gifts from people whose cases he was judging.",
+      "it": "Nel 1621, però, il Parlamento lo accusò di aver accettato doni da persone di cui stava giudicando le cause.",
+      "p": true
+    },
+    {
+      "en": "Bacon confessed, was fined forty thousand pounds, spent a few days in the Tower of London, and was banned from public office for life.",
+      "it": "Bacon confessò, fu condannato a una multa di quarantamila sterline, passò qualche giorno nella Torre di Londra e fu escluso a vita dalle cariche pubbliche."
+    },
+    {
+      "en": "He spent his last five years writing, and he died on April 9, 1626.",
+      "it": "Passò gli ultimi cinque anni a scrivere, e morì il 9 aprile 1626."
+    },
+    {
+      "en": "According to a famous story, he caught a fatal chill after stopping his carriage in the snow to stuff a chicken with ice, to see whether cold could preserve meat.",
+      "it": "Secondo una storia famosa, prese un raffreddore mortale dopo aver fermato la carrozza nella neve per riempire di ghiaccio un pollo, per vedere se il freddo potesse conservare la carne."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "was born in London",
+      "it": "nacque a Londra"
+    },
+    {
+      "en": "on January 22, 1561",
+      "it": "il 22 gennaio 1561"
+    },
+    {
+      "en": "the youngest son",
+      "it": "l'ultimo figlio"
+    },
+    {
+      "en": "Sir Nicholas Bacon",
+      "it": "Sir Nicholas Bacon (padre di Francis)"
+    },
+    {
+      "en": "powerful officials",
+      "it": "funzionari potenti"
+    },
+    {
+      "en": "Queen Elizabeth I",
+      "it": "la regina Elisabetta I"
+    },
+    {
+      "en": "the most learned women",
+      "it": "le donne più colte"
+    },
+    {
+      "en": "religious works",
+      "it": "opere religiose"
+    },
+    {
+      "en": "from Latin",
+      "it": "dal latino"
+    },
+    {
+      "en": "at the age of twelve",
+      "it": "a dodici anni"
+    },
+    {
+      "en": "Trinity College",
+      "it": "Trinity College (collegio di Cambridge)"
+    },
+    {
+      "en": "quickly decided",
+      "it": "decise in fretta"
+    },
+    {
+      "en": "he was taught",
+      "it": "gli insegnavano"
+    },
+    {
+      "en": "based on Aristotle",
+      "it": "basata su Aristotele"
+    },
+    {
+      "en": "full of words",
+      "it": "piena di parole"
+    },
+    {
+      "en": "nothing useful",
+      "it": "niente di utile"
+    },
+    {
+      "en": "died suddenly",
+      "it": "morì all'improvviso"
+    },
+    {
+      "en": "was left with very little money",
+      "it": "rimase con pochissimo denaro"
+    },
+    {
+      "en": "make his own way",
+      "it": "farsi strada da solo"
+    },
+    {
+      "en": "entered Parliament young",
+      "it": "entrò giovane in Parlamento"
+    },
+    {
+      "en": "under Elizabeth",
+      "it": "sotto Elisabetta"
+    },
+    {
+      "en": "advanced slowly",
+      "it": "avanzò lentamente"
+    },
+    {
+      "en": "main patron",
+      "it": "protettore principale"
+    },
+    {
+      "en": "the Earl of Essex",
+      "it": "il conte di Essex"
+    },
+    {
+      "en": "the queen's favorite",
+      "it": "il favorito della regina"
+    },
+    {
+      "en": "a failed rebellion",
+      "it": "una ribellione fallita"
+    },
+    {
+      "en": "helped to prosecute him",
+      "it": "contribuì all'accusa contro di lui"
+    },
+    {
+      "en": "was executed",
+      "it": "fu giustiziato"
+    },
+    {
+      "en": "never forgave him for this",
+      "it": "non glielo perdonarono mai"
+    },
+    {
+      "en": "under King James I",
+      "it": "sotto il re Giacomo I"
+    },
+    {
+      "en": "came to the throne",
+      "it": "salì al trono"
+    },
+    {
+      "en": "rose rapidly",
+      "it": "fece una carriera rapidissima"
+    },
+    {
+      "en": "was knighted",
+      "it": "fu nominato cavaliere"
+    },
+    {
+      "en": "Attorney General",
+      "it": "procuratore generale"
+    },
+    {
+      "en": "the highest legal office",
+      "it": "la carica giuridica più alta"
+    },
+    {
+      "en": "Lord Chancellor",
+      "it": "Lord Cancelliere (capo della giustizia)"
+    },
+    {
+      "en": "at the same time",
+      "it": "nello stesso periodo"
+    },
+    {
+      "en": "a huge plan",
+      "it": "un enorme progetto"
+    },
+    {
+      "en": "to reform all human knowledge",
+      "it": "riformare tutto il sapere umano"
+    },
+    {
+      "en": "most important work",
+      "it": "opera più importante"
+    },
+    {
+      "en": "Novum Organum",
+      "it": "Novum Organum (Nuovo strumento, 1620)"
+    },
+    {
+      "en": "accused him of accepting gifts",
+      "it": "lo accusò di aver accettato doni"
+    },
+    {
+      "en": "whose cases he was judging",
+      "it": "di cui stava giudicando le cause"
+    },
+    {
+      "en": "was fined forty thousand pounds",
+      "it": "fu condannato a una multa di quarantamila sterline"
+    },
+    {
+      "en": "spent a few days",
+      "it": "passò qualche giorno"
+    },
+    {
+      "en": "the Tower of London",
+      "it": "la Torre di Londra"
+    },
+    {
+      "en": "was banned from public office for life",
+      "it": "fu escluso a vita dalle cariche pubbliche"
+    },
+    {
+      "en": "his last five years",
+      "it": "gli ultimi cinque anni"
+    },
+    {
+      "en": "on April 9, 1626",
+      "it": "il 9 aprile 1626"
+    },
+    {
+      "en": "according to a famous story",
+      "it": "secondo una storia famosa"
+    },
+    {
+      "en": "caught a fatal chill",
+      "it": "prese un raffreddore mortale"
+    },
+    {
+      "en": "stopping his carriage",
+      "it": "aver fermato la carrozza"
+    },
+    {
+      "en": "in the snow",
+      "it": "nella neve"
+    },
+    {
+      "en": "stuff a chicken with ice",
+      "it": "riempire di ghiaccio un pollo"
+    },
+    {
+      "en": "to see whether",
+      "it": "per vedere se"
+    },
+    {
+      "en": "preserve meat",
+      "it": "conservare la carne"
+    },
+    {
+      "en": "Francis",
+      "it": "Francis (nome)"
+    },
+    {
+      "en": "Bacon",
+      "it": "Bacon (cognome)"
+    },
+    {
+      "en": "Anne",
+      "it": "Anne (nome)"
+    },
+    {
+      "en": "Aristotle",
+      "it": "Aristotele"
+    },
+    {
+      "en": "Attorney",
+      "it": "procuratore (Attorney General)"
+    },
+    {
+      "en": "Cambridge",
+      "it": "Cambridge (università)"
+    },
+    {
+      "en": "Chancellor",
+      "it": "Cancelliere"
+    },
+    {
+      "en": "College",
+      "it": "collegio"
+    },
+    {
+      "en": "Earl",
+      "it": "conte"
+    },
+    {
+      "en": "Elizabeth",
+      "it": "Elisabetta"
+    },
+    {
+      "en": "Essex",
+      "it": "Essex (contea"
+    },
+    {
+      "en": "James",
+      "it": "Giacomo (re)"
+    },
+    {
+      "en": "Nicholas",
+      "it": "Nicholas (nome)"
+    },
+    {
+      "en": "Novum",
+      "it": "Novum (latino: nuovo)"
+    },
+    {
+      "en": "Organum",
+      "it": "Organum (latino: strumento)"
+    },
+    {
+      "en": "Trinity",
+      "it": "Trinità (Trinity College)"
+    },
+    {
+      "en": "accused",
+      "it": "accusato"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "cold",
+      "it": "freddo"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "entered",
+      "it": "entrate"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "January",
+      "it": "gennaio"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "main",
+      "it": "principale"
+    },
+    {
+      "en": "office",
+      "it": "ufficio"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "rebellion",
+      "it": "ribellione"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente"
+    },
+    {
+      "en": "story",
+      "it": "storia, racconto"
+    },
+    {
+      "en": "suddenly",
+      "it": "all'improvviso"
+    },
+    {
+      "en": "taught",
+      "it": "insegnò"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "working",
+      "it": "operaio, lavoratore"
+    },
+    {
+      "en": "writing",
+      "it": "scrittura, scrivere"
+    },
+    {
+      "en": "based",
+      "it": "basato"
+    },
+    {
+      "en": "led",
+      "it": "guidato"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "plan",
+      "it": "piano"
+    },
+    {
+      "en": "powerful",
+      "it": "potente"
+    },
+    {
+      "en": "produced",
+      "it": "prodotto"
+    },
+    {
+      "en": "April",
+      "it": "aprile"
+    },
+    {
+      "en": "career",
+      "it": "carriera"
+    },
+    {
+      "en": "failed",
+      "it": "venne meno"
+    },
+    {
+      "en": "favorite",
+      "it": "preferito"
+    },
+    {
+      "en": "knowledge",
+      "it": "conoscenza"
+    },
+    {
+      "en": "lawyer",
+      "it": "avvocato"
+    },
+    {
+      "en": "religious",
+      "it": "religioso"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "accepting",
+      "it": "accettare"
+    },
+    {
+      "en": "according",
+      "it": "secondo (according to)"
+    },
+    {
+      "en": "advanced",
+      "it": "avanzò, progredito"
+    },
+    {
+      "en": "banned",
+      "it": "escluso, vietato"
+    },
+    {
+      "en": "carriage",
+      "it": "carrozza"
+    },
+    {
+      "en": "cases",
+      "it": "casi, cause"
+    },
+    {
+      "en": "caught",
+      "it": "prese"
+    },
+    {
+      "en": "chicken",
+      "it": "pollo"
+    },
+    {
+      "en": "chill",
+      "it": "raffreddore, freddo"
+    },
+    {
+      "en": "confessed",
+      "it": "confessò"
+    },
+    {
+      "en": "decided",
+      "it": "decise"
+    },
+    {
+      "en": "executed",
+      "it": "giustiziato"
+    },
+    {
+      "en": "fatal",
+      "it": "mortale"
+    },
+    {
+      "en": "fined",
+      "it": "multato"
+    },
+    {
+      "en": "forgave",
+      "it": "perdonarono"
+    },
+    {
+      "en": "general",
+      "it": "generale"
+    },
+    {
+      "en": "gifts",
+      "it": "doni, regali"
+    },
+    {
+      "en": "highest",
+      "it": "più alto"
+    },
+    {
+      "en": "huge",
+      "it": "enorme"
+    },
+    {
+      "en": "ice",
+      "it": "ghiaccio"
+    },
+    {
+      "en": "judging",
+      "it": "giudicare"
+    },
+    {
+      "en": "king",
+      "it": "re"
+    },
+    {
+      "en": "knighted",
+      "it": "nominato cavaliere"
+    },
+    {
+      "en": "Latin",
+      "it": "latino"
+    },
+    {
+      "en": "legal",
+      "it": "giuridico, legale"
+    },
+    {
+      "en": "lord",
+      "it": "signore, lord"
+    },
+    {
+      "en": "meat",
+      "it": "carne"
+    },
+    {
+      "en": "officials",
+      "it": "funzionari"
+    },
+    {
+      "en": "Parliament",
+      "it": "Parlamento"
+    },
+    {
+      "en": "patron",
+      "it": "protettore, mecenate"
+    },
+    {
+      "en": "politician",
+      "it": "politico"
+    },
+    {
+      "en": "pounds",
+      "it": "sterline"
+    },
+    {
+      "en": "preserve",
+      "it": "conservare"
+    },
+    {
+      "en": "prosecute",
+      "it": "accusare, perseguire"
+    },
+    {
+      "en": "queen",
+      "it": "regina"
+    },
+    {
+      "en": "queen's",
+      "it": "della regina"
+    },
+    {
+      "en": "quickly",
+      "it": "in fretta"
+    },
+    {
+      "en": "rapidly",
+      "it": "rapidamente"
+    },
+    {
+      "en": "reached",
+      "it": "raggiunse"
+    },
+    {
+      "en": "reform",
+      "it": "riformare"
+    },
+    {
+      "en": "rose",
+      "it": "salì, fece carriera"
+    },
+    {
+      "en": "Sir",
+      "it": "Sir (titolo di cavaliere)"
+    },
+    {
+      "en": "snow",
+      "it": "neve"
+    },
+    {
+      "en": "stopping",
+      "it": "fermare"
+    },
+    {
+      "en": "stuff",
+      "it": "riempire"
+    },
+    {
+      "en": "throne",
+      "it": "trono"
+    },
+    {
+      "en": "tower",
+      "it": "torre"
+    },
+    {
+      "en": "translated",
+      "it": "tradusse"
+    },
+    {
+      "en": "youngest",
+      "it": "più giovane, ultimo"
+    },
+    {
+      "en": "22",
+      "it": "22"
+    },
+    {
+      "en": "1561",
+      "it": "1561"
+    },
+    {
+      "en": "1579",
+      "it": "1579"
+    },
+    {
+      "en": "1601",
+      "it": "1601"
+    },
+    {
+      "en": "1603",
+      "it": "1603"
+    },
+    {
+      "en": "1613",
+      "it": "1613"
+    },
+    {
+      "en": "1618",
+      "it": "1618"
+    },
+    {
+      "en": "1620",
+      "it": "1620"
+    },
+    {
+      "en": "1621",
+      "it": "1621"
+    },
+    {
+      "en": "9",
+      "it": "9"
+    },
+    {
+      "en": "1626",
+      "it": "1626"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "whose",
+      "it": "di chi, il cui"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "thousand",
+      "it": "mille"
+    },
+    {
+      "en": "days",
+      "it": "giorni"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "son",
+      "it": "figlio"
+    },
+    {
+      "en": "went",
+      "it": "andò, sono andato"
+    },
+    {
+      "en": "way",
+      "it": "modo, strada"
+    },
+    {
+      "en": "work",
+      "it": "lavoro, lavorare"
+    },
+    {
+      "en": "money",
+      "it": "soldi"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "came",
+      "it": "venne, è venuto"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "left",
+      "it": "lasciò, partì, sinistra"
+    },
+    {
+      "en": "helped",
+      "it": "aiutò"
+    },
+    {
+      "en": "spent",
+      "it": "spese, passò"
+    },
+    {
+      "en": "works",
+      "it": "lavora"
+    },
+    {
+      "en": "learned",
+      "it": "imparò, imparato"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "public",
+      "it": "pubblico"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    }
+  ]
+}

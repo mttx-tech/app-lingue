@@ -1,0 +1,892 @@
+{
+  "id": "en.reading.lit-orwell-nineteen-eighty-four-meaning",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Nineteen Eighty-Four: What It Means",
+  "titleIt": "1984: che cosa significa",
+  "voice": "en-GB-Neural2-B",
+  "work": true,
+  "sentences": [
+    {
+      "en": "Nineteen Eighty-Four is not a prediction of the future so much as a warning about the present.",
+      "it": "1984 non è tanto una previsione del futuro quanto un avvertimento sul presente."
+    },
+    {
+      "en": "Orwell wanted to show where the logic of totalitarianism leads if nobody stops it, and he insisted that it could happen anywhere, including in Britain.",
+      "it": "Orwell voleva mostrare dove porta la logica del totalitarismo se nessuno la ferma, e insisteva che poteva succedere ovunque, anche in Gran Bretagna."
+    },
+    {
+      "en": "The novel's most original idea is that a perfect dictatorship controls reality itself.",
+      "it": "L'idea più originale del romanzo è che una dittatura perfetta controlla la realtà stessa.",
+      "p": true
+    },
+    {
+      "en": "The Party's slogans, \"War is peace, freedom is slavery, ignorance is strength,\" are absurd on purpose, because the citizens must learn to accept contradictions without noticing them.",
+      "it": "Gli slogan del Partito, «La guerra è pace, la libertà è schiavitù, l'ignoranza è forza», sono assurdi di proposito, perché i cittadini devono imparare ad accettare le contraddizioni senza accorgersene."
+    },
+    {
+      "en": "Orwell calls this ability doublethink: holding two opposite beliefs at the same time and believing both.",
+      "it": "Orwell chiama questa capacità bipensiero: tenere in mente due convinzioni opposte allo stesso tempo e crederle entrambe."
+    },
+    {
+      "en": "Even the names of the ministries are lies: the Ministry of Peace organizes war, and the Ministry of Love is a prison where people are tortured.",
+      "it": "Perfino i nomi dei ministeri sono menzogne: il Ministero della Pace organizza la guerra, e il Ministero dell'Amore è una prigione in cui si tortura."
+    },
+    {
+      "en": "Language is another weapon.",
+      "it": "Il linguaggio è un'altra arma.",
+      "p": true
+    },
+    {
+      "en": "The Party is creating Newspeak, a new form of English with fewer words every year, so that rebellious thoughts will become literally impossible to express.",
+      "it": "Il Partito sta creando la neolingua, una nuova forma di inglese con meno parole ogni anno, in modo che i pensieri ribelli diventino letteralmente impossibili da esprimere."
+    },
+    {
+      "en": "In this world, the only free space is the inside of a person's head, and the purpose of the torture is to conquer that space too.",
+      "it": "In questo mondo l'unico spazio libero è l'interno della testa di una persona, e lo scopo della tortura è conquistare anche quello."
+    },
+    {
+      "en": "O'Brien explains that the Party does not want power to make people happy, but simply for its own sake.",
+      "it": "O'Brien spiega che il Partito non vuole il potere per rendere felici le persone, ma semplicemente per il potere stesso."
+    },
+    {
+      "en": "The book is dark, but some readers find a small sign of hope in its appendix, which describes Newspeak in the past tense, as if the regime had ended.",
+      "it": "Il libro è cupo, ma alcuni lettori trovano un piccolo segno di speranza nell'appendice, che descrive la neolingua al passato, come se il regime fosse finito.",
+      "p": true
+    },
+    {
+      "en": "Words from the novel, such as Big Brother, thought police, and doublethink, have entered everyday language.",
+      "it": "Parole del romanzo come Grande Fratello, psicopolizia e bipensiero sono entrate nel linguaggio di tutti i giorni."
+    },
+    {
+      "en": "Whenever governments spy on citizens or rewrite history, people still reach for this book to explain what is happening.",
+      "it": "Ogni volta che i governi spiano i cittadini o riscrivono la storia, si torna ancora a questo libro per spiegare quello che sta succedendo."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Nineteen Eighty-Four",
+      "it": "1984 (il romanzo)"
+    },
+    {
+      "en": "not a prediction of the future so much as a warning about the present",
+      "it": "non tanto una previsione del futuro quanto un avvertimento sul presente"
+    },
+    {
+      "en": "the logic of totalitarianism",
+      "it": "la logica del totalitarismo"
+    },
+    {
+      "en": "including in Britain",
+      "it": "anche in Gran Bretagna"
+    },
+    {
+      "en": "the novel's most original idea",
+      "it": "l'idea più originale del romanzo"
+    },
+    {
+      "en": "reality itself",
+      "it": "la realtà stessa"
+    },
+    {
+      "en": "the Party's slogans",
+      "it": "gli slogan del Partito"
+    },
+    {
+      "en": "war is peace",
+      "it": "la guerra è pace"
+    },
+    {
+      "en": "freedom is slavery",
+      "it": "la libertà è schiavitù"
+    },
+    {
+      "en": "ignorance is strength",
+      "it": "l'ignoranza è forza"
+    },
+    {
+      "en": "on purpose",
+      "it": "di proposito"
+    },
+    {
+      "en": "without noticing them",
+      "it": "senza accorgersene"
+    },
+    {
+      "en": "at the same time",
+      "it": "allo stesso tempo"
+    },
+    {
+      "en": "even the names of the ministries",
+      "it": "perfino i nomi dei ministeri"
+    },
+    {
+      "en": "the Ministry of Peace",
+      "it": "il Ministero della Pace"
+    },
+    {
+      "en": "the Ministry of Love",
+      "it": "il Ministero dell'Amore"
+    },
+    {
+      "en": "doublethink",
+      "it": "bipensiero"
+    },
+    {
+      "en": "another weapon",
+      "it": "un'altra arma"
+    },
+    {
+      "en": "Newspeak",
+      "it": "neolingua"
+    },
+    {
+      "en": "a new form of English",
+      "it": "una nuova forma di inglese"
+    },
+    {
+      "en": "fewer words every year",
+      "it": "meno parole ogni anno"
+    },
+    {
+      "en": "rebellious thoughts",
+      "it": "pensieri ribelli"
+    },
+    {
+      "en": "impossible to express",
+      "it": "impossibili da esprimere"
+    },
+    {
+      "en": "the only free space",
+      "it": "l'unico spazio libero"
+    },
+    {
+      "en": "a person's head",
+      "it": "la testa di una persona"
+    },
+    {
+      "en": "the purpose of the torture",
+      "it": "lo scopo della tortura"
+    },
+    {
+      "en": "for its own sake",
+      "it": "per il potere stesso (fine a se stesso)"
+    },
+    {
+      "en": "a small sign of hope",
+      "it": "un piccolo segno di speranza"
+    },
+    {
+      "en": "in the past tense",
+      "it": "al passato"
+    },
+    {
+      "en": "as if the regime had ended",
+      "it": "come se il regime fosse finito"
+    },
+    {
+      "en": "Big Brother",
+      "it": "il Grande Fratello"
+    },
+    {
+      "en": "thought police",
+      "it": "psicopolizia"
+    },
+    {
+      "en": "have entered everyday language",
+      "it": "sono entrate nel linguaggio di tutti i giorni"
+    },
+    {
+      "en": "spy on citizens",
+      "it": "spiano i cittadini"
+    },
+    {
+      "en": "rewrite history",
+      "it": "riscrivono la storia"
+    },
+    {
+      "en": "reach for this book",
+      "it": "si torna a questo libro"
+    },
+    {
+      "en": "what is happening",
+      "it": "quello che sta succedendo"
+    },
+    {
+      "en": "Orwell",
+      "it": "Orwell (pseudonimo)"
+    },
+    {
+      "en": "nineteen",
+      "it": "diciannove (Nineteen Eighty-Four: 1984)"
+    },
+    {
+      "en": "eighty-four",
+      "it": "ottantaquattro"
+    },
+    {
+      "en": "Party",
+      "it": "Partito"
+    },
+    {
+      "en": "Party's",
+      "it": "del Partito"
+    },
+    {
+      "en": "ministry",
+      "it": "ministero"
+    },
+    {
+      "en": "ministries",
+      "it": "ministeri"
+    },
+    {
+      "en": "O'Brien",
+      "it": "O'Brien (cognome)"
+    },
+    {
+      "en": "novel's",
+      "it": "del romanzo"
+    },
+    {
+      "en": "ability",
+      "it": "capacità"
+    },
+    {
+      "en": "absurd",
+      "it": "assurdo"
+    },
+    {
+      "en": "accept",
+      "it": "accettare"
+    },
+    {
+      "en": "anywhere",
+      "it": "ovunque"
+    },
+    {
+      "en": "appendix",
+      "it": "appendice"
+    },
+    {
+      "en": "beliefs",
+      "it": "convinzioni"
+    },
+    {
+      "en": "believing",
+      "it": "credere"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "Britain",
+      "it": "Gran Bretagna"
+    },
+    {
+      "en": "citizens",
+      "it": "cittadini"
+    },
+    {
+      "en": "conquer",
+      "it": "conquistare"
+    },
+    {
+      "en": "contradictions",
+      "it": "contraddizioni"
+    },
+    {
+      "en": "controls",
+      "it": "controlla"
+    },
+    {
+      "en": "creating",
+      "it": "creando"
+    },
+    {
+      "en": "dark",
+      "it": "buio, cupo"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "dictatorship",
+      "it": "dittatura"
+    },
+    {
+      "en": "ended",
+      "it": "finito"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "entered",
+      "it": "entrate"
+    },
+    {
+      "en": "everyday",
+      "it": "di tutti i giorni, quotidiano"
+    },
+    {
+      "en": "explain",
+      "it": "spiegare"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "express",
+      "it": "esprimere"
+    },
+    {
+      "en": "fewer",
+      "it": "meno"
+    },
+    {
+      "en": "form",
+      "it": "forma"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "future",
+      "it": "futuro"
+    },
+    {
+      "en": "governments",
+      "it": "governi"
+    },
+    {
+      "en": "happen",
+      "it": "succedere"
+    },
+    {
+      "en": "happening",
+      "it": "succedendo"
+    },
+    {
+      "en": "head",
+      "it": "testa"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "holding",
+      "it": "tenere"
+    },
+    {
+      "en": "hope",
+      "it": "speranza"
+    },
+    {
+      "en": "ignorance",
+      "it": "ignoranza"
+    },
+    {
+      "en": "impossible",
+      "it": "impossibile"
+    },
+    {
+      "en": "including",
+      "it": "tra cui, compreso"
+    },
+    {
+      "en": "inside",
+      "it": "interno, dentro"
+    },
+    {
+      "en": "insisted",
+      "it": "insisteva"
+    },
+    {
+      "en": "language",
+      "it": "linguaggio, lingua"
+    },
+    {
+      "en": "leads",
+      "it": "porta"
+    },
+    {
+      "en": "lies",
+      "it": "menzogne"
+    },
+    {
+      "en": "literally",
+      "it": "letteralmente"
+    },
+    {
+      "en": "logic",
+      "it": "logica"
+    },
+    {
+      "en": "names",
+      "it": "nomi"
+    },
+    {
+      "en": "noticing",
+      "it": "accorgersi"
+    },
+    {
+      "en": "novel",
+      "it": "romanzo"
+    },
+    {
+      "en": "opposite",
+      "it": "opposto"
+    },
+    {
+      "en": "organizes",
+      "it": "organizza"
+    },
+    {
+      "en": "original",
+      "it": "originale"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "peace",
+      "it": "pace"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto"
+    },
+    {
+      "en": "person's",
+      "it": "di una persona"
+    },
+    {
+      "en": "police",
+      "it": "polizia"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "prediction",
+      "it": "previsione"
+    },
+    {
+      "en": "present",
+      "it": "presente"
+    },
+    {
+      "en": "prison",
+      "it": "prigione"
+    },
+    {
+      "en": "purpose",
+      "it": "scopo"
+    },
+    {
+      "en": "reach",
+      "it": "prendere, raggiungere"
+    },
+    {
+      "en": "readers",
+      "it": "lettori"
+    },
+    {
+      "en": "reality",
+      "it": "realtà"
+    },
+    {
+      "en": "rebellious",
+      "it": "ribelle"
+    },
+    {
+      "en": "regime",
+      "it": "regime"
+    },
+    {
+      "en": "rewrite",
+      "it": "riscrivere"
+    },
+    {
+      "en": "sake",
+      "it": "amore (for its own sake: fine a se stesso)"
+    },
+    {
+      "en": "show",
+      "it": "mostrare"
+    },
+    {
+      "en": "sign",
+      "it": "segno"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "slavery",
+      "it": "schiavitù"
+    },
+    {
+      "en": "slogans",
+      "it": "slogan"
+    },
+    {
+      "en": "space",
+      "it": "spazio"
+    },
+    {
+      "en": "spy",
+      "it": "spiare"
+    },
+    {
+      "en": "stops",
+      "it": "ferma"
+    },
+    {
+      "en": "strength",
+      "it": "forza"
+    },
+    {
+      "en": "tense",
+      "it": "tempo verbale"
+    },
+    {
+      "en": "thoughts",
+      "it": "pensieri"
+    },
+    {
+      "en": "torture",
+      "it": "tortura, torturare"
+    },
+    {
+      "en": "tortured",
+      "it": "torturato"
+    },
+    {
+      "en": "totalitarianism",
+      "it": "totalitarismo"
+    },
+    {
+      "en": "war",
+      "it": "guerra"
+    },
+    {
+      "en": "warning",
+      "it": "avvertimento"
+    },
+    {
+      "en": "weapon",
+      "it": "arma"
+    },
+    {
+      "en": "whenever",
+      "it": "ogni volta che"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "itself",
+      "it": "se stesso (cosa)"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "have",
+      "it": "avere"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "does",
+      "it": "fa (anche ausiliare)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "must",
+      "it": "dovere"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "too",
+      "it": "anche, troppo"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "big",
+      "it": "grande"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "new",
+      "it": "nuovo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "wanted",
+      "it": "voleva, volle"
+    },
+    {
+      "en": "love",
+      "it": "amare, adorare"
+    },
+    {
+      "en": "find",
+      "it": "trovare"
+    },
+    {
+      "en": "calls",
+      "it": "chiama"
+    },
+    {
+      "en": "learn",
+      "it": "imparare"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "happy",
+      "it": "felice"
+    }
+  ]
+}

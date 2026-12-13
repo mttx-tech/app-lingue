@@ -1,0 +1,940 @@
+{
+  "id": "en.reading.lit-dickinson-hope-and-soul",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Poems About Hope, Nature, and the Self",
+  "titleIt": "Le poesie sulla speranza, la natura e l'io",
+  "voice": "en-US-Neural2-H",
+  "work": true,
+  "sentences": [
+    {
+      "en": "Not all of Emily Dickinson's poems are dark.",
+      "it": "Non tutte le poesie di Emily Dickinson sono cupe."
+    },
+    {
+      "en": "Many of them describe small things with joy and wit, and some explore the mysteries of the human mind with surprising modern insight.",
+      "it": "Molte descrivono piccole cose con gioia e arguzia, e alcune esplorano i misteri della mente umana con un'intuizione sorprendentemente moderna."
+    },
+    {
+      "en": "One of her best-loved poems begins with the line \"'Hope' is the thing with feathers.\"",
+      "it": "Una delle sue poesie più amate comincia con il verso «La \"Speranza\" è una cosa con le piume».",
+      "p": true
+    },
+    {
+      "en": "In it, hope is imagined as a little bird that lives in the soul and sings a tune without words, never stopping.",
+      "it": "In essa la speranza è immaginata come un uccellino che vive nell'anima e canta una melodia senza parole, senza fermarsi mai."
+    },
+    {
+      "en": "It sings most sweetly in the worst storms, and it has kept many people warm in the coldest land and on the strangest sea.",
+      "it": "Canta più dolcemente durante le tempeste peggiori, e ha tenuto al caldo molte persone nella terra più fredda e sul mare più strano."
+    },
+    {
+      "en": "Yet, the poet says, even in the most extreme situations, it has never asked her for a single crumb.",
+      "it": "Eppure, dice la poetessa, anche nelle situazioni più estreme non le ha mai chiesto nemmeno una briciola."
+    },
+    {
+      "en": "Hope gives everything and asks for nothing in return.",
+      "it": "La speranza dà tutto e non chiede niente in cambio."
+    },
+    {
+      "en": "Dickinson also wrote about the self and about fame.",
+      "it": "Dickinson scrisse anche dell'io e della fama.",
+      "p": true
+    },
+    {
+      "en": "In \"I'm Nobody! Who are you?\" the speaker happily meets another nobody and suggests that they keep their secret, because being somebody would be dreary.",
+      "it": "In «Io sono Nessuno! Tu chi sei?» chi parla incontra felice un altro nessuno e propone di mantenere il segreto, perché essere qualcuno sarebbe noioso."
+    },
+    {
+      "en": "Famous people, she says, are like frogs that repeat their names all summer long to an admiring swamp.",
+      "it": "Le persone famose, dice, sono come rane che ripetono il proprio nome per tutta l'estate a una palude che le ammira."
+    },
+    {
+      "en": "Coming from a poet who refused to publish, these lines sound almost like a personal manifesto.",
+      "it": "Dette da una poetessa che rifiutava di pubblicare, queste righe suonano quasi come un manifesto personale."
+    },
+    {
+      "en": "Nature appears everywhere in her poetry, but it is never simply pretty.",
+      "it": "La natura compare ovunque nella sua poesia, ma non è mai semplicemente graziosa.",
+      "p": true
+    },
+    {
+      "en": "She observed bees, birds, snakes, and the changing light of the seasons with the precision of a scientist.",
+      "it": "Osservava le api, gli uccelli, i serpenti e la luce che cambia con le stagioni con la precisione di una scienziata."
+    },
+    {
+      "en": "In \"There's a certain Slant of light,\" a winter afternoon light becomes a kind of heavenly pain that leaves no visible wound but changes the soul from within.",
+      "it": "In «C'è una certa luce obliqua», la luce di un pomeriggio d'inverno diventa una specie di dolore celeste che non lascia ferite visibili ma cambia l'anima dall'interno."
+    },
+    {
+      "en": "For Dickinson, the outer world and the inner world are always connected, and a change in the weather can reveal a truth about the heart.",
+      "it": "Per Dickinson il mondo esterno e quello interiore sono sempre collegati, e un cambiamento del tempo può rivelare una verità sul cuore."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "not all of",
+      "it": "non tutte"
+    },
+    {
+      "en": "small things",
+      "it": "piccole cose"
+    },
+    {
+      "en": "with joy and wit",
+      "it": "con gioia e arguzia"
+    },
+    {
+      "en": "explore the mysteries",
+      "it": "esplorano i misteri"
+    },
+    {
+      "en": "the human mind",
+      "it": "la mente umana"
+    },
+    {
+      "en": "surprising modern insight",
+      "it": "un'intuizione sorprendentemente moderna"
+    },
+    {
+      "en": "best-loved poems",
+      "it": "poesie più amate"
+    },
+    {
+      "en": "with the line",
+      "it": "con il verso"
+    },
+    {
+      "en": "Hope is the thing with feathers",
+      "it": "la Speranza è una cosa con le piume"
+    },
+    {
+      "en": "a little bird",
+      "it": "un uccellino"
+    },
+    {
+      "en": "sings a tune without words",
+      "it": "canta una melodia senza parole"
+    },
+    {
+      "en": "never stopping",
+      "it": "senza fermarsi mai"
+    },
+    {
+      "en": "most sweetly",
+      "it": "più dolcemente"
+    },
+    {
+      "en": "the worst storms",
+      "it": "le tempeste peggiori"
+    },
+    {
+      "en": "has kept many people warm",
+      "it": "ha tenuto al caldo molte persone"
+    },
+    {
+      "en": "the coldest land",
+      "it": "la terra più fredda"
+    },
+    {
+      "en": "the strangest sea",
+      "it": "il mare più strano"
+    },
+    {
+      "en": "the most extreme situations",
+      "it": "le situazioni più estreme"
+    },
+    {
+      "en": "a single crumb",
+      "it": "nemmeno una briciola"
+    },
+    {
+      "en": "asks for nothing in return",
+      "it": "non chiede niente in cambio"
+    },
+    {
+      "en": "the self",
+      "it": "l'io"
+    },
+    {
+      "en": "about fame",
+      "it": "della fama"
+    },
+    {
+      "en": "I'm Nobody! Who are you?",
+      "it": "Io sono Nessuno! Tu chi sei?"
+    },
+    {
+      "en": "another nobody",
+      "it": "un altro nessuno"
+    },
+    {
+      "en": "keep their secret",
+      "it": "mantenere il segreto"
+    },
+    {
+      "en": "being somebody",
+      "it": "essere qualcuno"
+    },
+    {
+      "en": "would be dreary",
+      "it": "sarebbe noioso"
+    },
+    {
+      "en": "famous people",
+      "it": "le persone famose"
+    },
+    {
+      "en": "like frogs",
+      "it": "come rane"
+    },
+    {
+      "en": "all summer long",
+      "it": "per tutta l'estate"
+    },
+    {
+      "en": "an admiring swamp",
+      "it": "una palude che le ammira"
+    },
+    {
+      "en": "coming from a poet",
+      "it": "dette da una poetessa"
+    },
+    {
+      "en": "refused to publish",
+      "it": "rifiutava di pubblicare"
+    },
+    {
+      "en": "a personal manifesto",
+      "it": "un manifesto personale"
+    },
+    {
+      "en": "appears everywhere",
+      "it": "compare ovunque"
+    },
+    {
+      "en": "simply pretty",
+      "it": "semplicemente graziosa"
+    },
+    {
+      "en": "bees, birds, snakes",
+      "it": "le api, gli uccelli, i serpenti"
+    },
+    {
+      "en": "the changing light of the seasons",
+      "it": "la luce che cambia con le stagioni"
+    },
+    {
+      "en": "the precision of a scientist",
+      "it": "la precisione di una scienziata"
+    },
+    {
+      "en": "There's a certain Slant of light",
+      "it": "C'è una certa luce obliqua"
+    },
+    {
+      "en": "a winter afternoon light",
+      "it": "la luce di un pomeriggio d'inverno"
+    },
+    {
+      "en": "heavenly pain",
+      "it": "dolore celeste"
+    },
+    {
+      "en": "leaves no visible wound",
+      "it": "non lascia ferite visibili"
+    },
+    {
+      "en": "from within",
+      "it": "dall'interno"
+    },
+    {
+      "en": "the outer world",
+      "it": "il mondo esterno"
+    },
+    {
+      "en": "the inner world",
+      "it": "il mondo interiore"
+    },
+    {
+      "en": "a change in the weather",
+      "it": "un cambiamento del tempo"
+    },
+    {
+      "en": "reveal a truth about the heart",
+      "it": "rivelare una verità sul cuore"
+    },
+    {
+      "en": "Emily",
+      "it": "Emily (nome)"
+    },
+    {
+      "en": "Dickinson",
+      "it": "Dickinson (cognome)"
+    },
+    {
+      "en": "Dickinson's",
+      "it": "di Dickinson"
+    },
+    {
+      "en": "becomes",
+      "it": "diventa"
+    },
+    {
+      "en": "begins",
+      "it": "comincia"
+    },
+    {
+      "en": "dark",
+      "it": "buio, cupo"
+    },
+    {
+      "en": "describe",
+      "it": "descrivere"
+    },
+    {
+      "en": "everywhere",
+      "it": "ovunque"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "hope",
+      "it": "speranza"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "keep",
+      "it": "tenere, conservare"
+    },
+    {
+      "en": "line",
+      "it": "riga, verso"
+    },
+    {
+      "en": "lines",
+      "it": "righe"
+    },
+    {
+      "en": "meets",
+      "it": "incontra"
+    },
+    {
+      "en": "names",
+      "it": "nomi"
+    },
+    {
+      "en": "personal",
+      "it": "personale"
+    },
+    {
+      "en": "poet",
+      "it": "poeta"
+    },
+    {
+      "en": "refused",
+      "it": "rifiutavano"
+    },
+    {
+      "en": "secret",
+      "it": "segreto"
+    },
+    {
+      "en": "simply",
+      "it": "semplicemente"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "worst",
+      "it": "peggiore"
+    },
+    {
+      "en": "appears",
+      "it": "compare"
+    },
+    {
+      "en": "inner",
+      "it": "interiore"
+    },
+    {
+      "en": "land",
+      "it": "terra"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "nature",
+      "it": "natura"
+    },
+    {
+      "en": "repeat",
+      "it": "ripetere"
+    },
+    {
+      "en": "return",
+      "it": "cambio, ritorno"
+    },
+    {
+      "en": "suggests",
+      "it": "suggerisce"
+    },
+    {
+      "en": "changing",
+      "it": "cambiare"
+    },
+    {
+      "en": "heart",
+      "it": "cuore"
+    },
+    {
+      "en": "self",
+      "it": "io, sé"
+    },
+    {
+      "en": "single",
+      "it": "singolo, unico"
+    },
+    {
+      "en": "soul",
+      "it": "anima"
+    },
+    {
+      "en": "summer",
+      "it": "estate"
+    },
+    {
+      "en": "surprising",
+      "it": "sorprendente"
+    },
+    {
+      "en": "winter",
+      "it": "inverno"
+    },
+    {
+      "en": "joy",
+      "it": "gioia"
+    },
+    {
+      "en": "birds",
+      "it": "uccelli"
+    },
+    {
+      "en": "kept",
+      "it": "continuò, tenne"
+    },
+    {
+      "en": "light",
+      "it": "luce"
+    },
+    {
+      "en": "observed",
+      "it": "osservavano"
+    },
+    {
+      "en": "poetry",
+      "it": "poesia"
+    },
+    {
+      "en": "scientist",
+      "it": "scienziato"
+    },
+    {
+      "en": "stopping",
+      "it": "fermare"
+    },
+    {
+      "en": "weather",
+      "it": "tempo (meteorologico)"
+    },
+    {
+      "en": "certain",
+      "it": "certo"
+    },
+    {
+      "en": "sea",
+      "it": "mare"
+    },
+    {
+      "en": "extreme",
+      "it": "estremo"
+    },
+    {
+      "en": "pain",
+      "it": "dolore"
+    },
+    {
+      "en": "publish",
+      "it": "pubblicare"
+    },
+    {
+      "en": "visible",
+      "it": "visibile"
+    },
+    {
+      "en": "connected",
+      "it": "legato, collegato"
+    },
+    {
+      "en": "imagined",
+      "it": "immaginavano"
+    },
+    {
+      "en": "situations",
+      "it": "situazioni"
+    },
+    {
+      "en": "poems",
+      "it": "poesie"
+    },
+    {
+      "en": "storms",
+      "it": "temporali"
+    },
+    {
+      "en": "bird",
+      "it": "uccello"
+    },
+    {
+      "en": "admiring",
+      "it": "che ammira"
+    },
+    {
+      "en": "bees",
+      "it": "api"
+    },
+    {
+      "en": "best-loved",
+      "it": "più amato"
+    },
+    {
+      "en": "changes",
+      "it": "cambia"
+    },
+    {
+      "en": "coldest",
+      "it": "più freddo"
+    },
+    {
+      "en": "crumb",
+      "it": "briciola"
+    },
+    {
+      "en": "dreary",
+      "it": "noioso, tetro"
+    },
+    {
+      "en": "explore",
+      "it": "esplorano"
+    },
+    {
+      "en": "fame",
+      "it": "fama"
+    },
+    {
+      "en": "feathers",
+      "it": "piume"
+    },
+    {
+      "en": "frogs",
+      "it": "rane"
+    },
+    {
+      "en": "happily",
+      "it": "felice, felicemente"
+    },
+    {
+      "en": "heavenly",
+      "it": "celeste"
+    },
+    {
+      "en": "insight",
+      "it": "intuizione"
+    },
+    {
+      "en": "manifesto",
+      "it": "manifesto"
+    },
+    {
+      "en": "mysteries",
+      "it": "misteri"
+    },
+    {
+      "en": "outer",
+      "it": "esterno"
+    },
+    {
+      "en": "precision",
+      "it": "precisione"
+    },
+    {
+      "en": "reveal",
+      "it": "rivelare"
+    },
+    {
+      "en": "seasons",
+      "it": "stagioni"
+    },
+    {
+      "en": "sings",
+      "it": "canta"
+    },
+    {
+      "en": "slant",
+      "it": "obliquo (tell it slant: dirla di sbieco)"
+    },
+    {
+      "en": "snakes",
+      "it": "serpenti"
+    },
+    {
+      "en": "speaker",
+      "it": "chi parla (nella poesia)"
+    },
+    {
+      "en": "strangest",
+      "it": "il più strano"
+    },
+    {
+      "en": "swamp",
+      "it": "palude"
+    },
+    {
+      "en": "sweetly",
+      "it": "dolcemente"
+    },
+    {
+      "en": "tune",
+      "it": "melodia"
+    },
+    {
+      "en": "warm",
+      "it": "caldo, al caldo"
+    },
+    {
+      "en": "wit",
+      "it": "arguzia"
+    },
+    {
+      "en": "wound",
+      "it": "ferita"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "no",
+      "it": "no, nessuno"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "nothing",
+      "it": "niente"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "somebody",
+      "it": "qualcuno"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "being",
+      "it": "essendo"
+    },
+    {
+      "en": "I'm",
+      "it": "io sono"
+    },
+    {
+      "en": "there's",
+      "it": "c'è"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "within",
+      "it": "entro, nel giro di"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "pretty",
+      "it": "piuttosto, carino"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "afternoon",
+      "it": "pomeriggio"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "thing",
+      "it": "cosa"
+    },
+    {
+      "en": "things",
+      "it": "cose"
+    },
+    {
+      "en": "coming",
+      "it": "venendo"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "lives",
+      "it": "vive, abita"
+    },
+    {
+      "en": "gives",
+      "it": "dà"
+    },
+    {
+      "en": "asks",
+      "it": "chiede"
+    },
+    {
+      "en": "asked",
+      "it": "chiese, chiesto"
+    },
+    {
+      "en": "leaves",
+      "it": "lascia, parte"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "change",
+      "it": "cambiare, cambiamento"
+    },
+    {
+      "en": "sound",
+      "it": "sembrare, suono"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    }
+  ]
+}

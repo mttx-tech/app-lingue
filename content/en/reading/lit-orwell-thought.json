@@ -1,0 +1,842 @@
+{
+  "id": "en.reading.lit-orwell-thought",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Why Orwell Wrote",
+  "titleIt": "Perché Orwell scriveva",
+  "voice": "en-GB-Neural2-B",
+  "sentences": [
+    {
+      "en": "In a famous essay called Why I Write, published in 1946, Orwell explained that every serious line he had written since 1936 had been written against totalitarianism and in favor of democratic socialism.",
+      "it": "In un saggio famoso intitolato Perché scrivo, pubblicato nel 1946, Orwell spiegò che ogni riga seria che aveva scritto dal 1936 era stata scritta contro il totalitarismo e a favore del socialismo democratico."
+    },
+    {
+      "en": "Totalitarianism, for him, meant a state that controls not only what people do, but also what they say, read, remember, and even think.",
+      "it": "Il totalitarismo, per lui, era uno Stato che controlla non solo quello che le persone fanno, ma anche quello che dicono, leggono, ricordano e perfino pensano."
+    },
+    {
+      "en": "He had seen it in Hitler's Germany and in Stalin's Soviet Union, and he believed that the two systems, although they claimed to be enemies, worked in very similar ways.",
+      "it": "Lo aveva visto nella Germania di Hitler e nell'Unione Sovietica di Stalin, e pensava che i due sistemi, anche se dicevano di essere nemici, funzionassero in modi molto simili."
+    },
+    {
+      "en": "At the same time, Orwell remained a socialist all his life.",
+      "it": "Allo stesso tempo, Orwell restò socialista per tutta la vita.",
+      "p": true
+    },
+    {
+      "en": "He had seen the misery of the poor in Paris, London, and the mining towns of northern England, and he thought that a fairer society was both possible and necessary.",
+      "it": "Aveva visto la miseria dei poveri a Parigi, a Londra e nelle città minerarie del nord dell'Inghilterra, e pensava che una società più giusta fosse possibile e necessaria."
+    },
+    {
+      "en": "What made him unusual was that he criticized the left as much as the right, especially intellectuals who defended Stalin's crimes because they admired the Soviet Union.",
+      "it": "Quello che lo rendeva insolito era che criticava la sinistra quanto la destra, soprattutto gli intellettuali che difendevano i crimini di Stalin perché ammiravano l'Unione Sovietica."
+    },
+    {
+      "en": "For this reason, many people on both sides found him uncomfortable.",
+      "it": "Per questo molti, da entrambe le parti, lo trovavano scomodo."
+    },
+    {
+      "en": "At the center of his thought is the idea of truth.",
+      "it": "Al centro del suo pensiero c'è l'idea di verità.",
+      "p": true
+    },
+    {
+      "en": "Orwell believed that facts exist independently of what governments or parties say about them, and that a free society depends on the right to state them.",
+      "it": "Orwell credeva che i fatti esistano indipendentemente da ciò che governi o partiti ne dicono, e che una società libera dipenda dal diritto di affermarli."
+    },
+    {
+      "en": "He feared a world in which the past could be rewritten every day, so that nobody could prove that the rulers had ever been wrong.",
+      "it": "Temeva un mondo in cui il passato potesse essere riscritto ogni giorno, in modo che nessuno potesse dimostrare che chi comandava avesse mai sbagliato."
+    },
+    {
+      "en": "He also valued what he called common decency: honesty, kindness, and a sense of fairness that he found more often among ordinary people than among politicians.",
+      "it": "Dava valore anche a quella che chiamava decenza comune: onestà, gentilezza e un senso di giustizia che trovava più spesso tra la gente comune che tra i politici."
+    },
+    {
+      "en": "Today the adjective Orwellian is used all over the world to describe surveillance, propaganda, and the manipulation of language.",
+      "it": "Oggi l'aggettivo orwelliano si usa in tutto il mondo per descrivere la sorveglianza, la propaganda e la manipolazione del linguaggio."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Why I Write",
+      "it": "Perché scrivo (saggio, 1946)"
+    },
+    {
+      "en": "every serious line",
+      "it": "ogni riga seria"
+    },
+    {
+      "en": "in favor of",
+      "it": "a favore di"
+    },
+    {
+      "en": "democratic socialism",
+      "it": "socialismo democratico"
+    },
+    {
+      "en": "not only",
+      "it": "non solo"
+    },
+    {
+      "en": "even think",
+      "it": "perfino pensano"
+    },
+    {
+      "en": "Hitler's Germany",
+      "it": "la Germania di Hitler"
+    },
+    {
+      "en": "Stalin's Soviet Union",
+      "it": "l'Unione Sovietica di Stalin"
+    },
+    {
+      "en": "Soviet Union",
+      "it": "Unione Sovietica"
+    },
+    {
+      "en": "claimed to be enemies",
+      "it": "dicevano di essere nemici"
+    },
+    {
+      "en": "in very similar ways",
+      "it": "in modi molto simili"
+    },
+    {
+      "en": "at the same time",
+      "it": "allo stesso tempo"
+    },
+    {
+      "en": "all his life",
+      "it": "per tutta la vita"
+    },
+    {
+      "en": "mining towns",
+      "it": "città minerarie"
+    },
+    {
+      "en": "northern England",
+      "it": "il nord dell'Inghilterra"
+    },
+    {
+      "en": "a fairer society",
+      "it": "una società più giusta"
+    },
+    {
+      "en": "what made him unusual",
+      "it": "quello che lo rendeva insolito"
+    },
+    {
+      "en": "as much as",
+      "it": "quanto"
+    },
+    {
+      "en": "Stalin's crimes",
+      "it": "i crimini di Stalin"
+    },
+    {
+      "en": "for this reason",
+      "it": "per questo"
+    },
+    {
+      "en": "on both sides",
+      "it": "da entrambe le parti"
+    },
+    {
+      "en": "found him uncomfortable",
+      "it": "lo trovavano scomodo"
+    },
+    {
+      "en": "at the center of",
+      "it": "al centro di"
+    },
+    {
+      "en": "independently of",
+      "it": "indipendentemente da"
+    },
+    {
+      "en": "free society",
+      "it": "società libera"
+    },
+    {
+      "en": "depends on",
+      "it": "dipende da"
+    },
+    {
+      "en": "the right to state them",
+      "it": "il diritto di affermarli"
+    },
+    {
+      "en": "could be rewritten",
+      "it": "potesse essere riscritto"
+    },
+    {
+      "en": "so that",
+      "it": "in modo che"
+    },
+    {
+      "en": "had ever been wrong",
+      "it": "avessero mai sbagliato"
+    },
+    {
+      "en": "common decency",
+      "it": "decenza comune"
+    },
+    {
+      "en": "a sense of fairness",
+      "it": "un senso di giustizia"
+    },
+    {
+      "en": "ordinary people",
+      "it": "gente comune"
+    },
+    {
+      "en": "all over the world",
+      "it": "in tutto il mondo"
+    },
+    {
+      "en": "Orwell",
+      "it": "Orwell (pseudonimo)"
+    },
+    {
+      "en": "Orwellian",
+      "it": "orwelliano"
+    },
+    {
+      "en": "Hitler's",
+      "it": "di Hitler"
+    },
+    {
+      "en": "Stalin's",
+      "it": "di Stalin"
+    },
+    {
+      "en": "mining",
+      "it": "minerario"
+    },
+    {
+      "en": "adjective",
+      "it": "aggettivo"
+    },
+    {
+      "en": "admired",
+      "it": "ammiravano, ammirato"
+    },
+    {
+      "en": "believed",
+      "it": "credeva"
+    },
+    {
+      "en": "center",
+      "it": "centro"
+    },
+    {
+      "en": "claimed",
+      "it": "dicevano, sostenevano"
+    },
+    {
+      "en": "common",
+      "it": "comune"
+    },
+    {
+      "en": "controls",
+      "it": "controlla"
+    },
+    {
+      "en": "crimes",
+      "it": "crimini"
+    },
+    {
+      "en": "criticized",
+      "it": "criticò, criticava"
+    },
+    {
+      "en": "decency",
+      "it": "decenza, onestà"
+    },
+    {
+      "en": "defended",
+      "it": "difendevano"
+    },
+    {
+      "en": "democratic",
+      "it": "democratico"
+    },
+    {
+      "en": "depends",
+      "it": "dipende"
+    },
+    {
+      "en": "describe",
+      "it": "descrivere"
+    },
+    {
+      "en": "enemies",
+      "it": "nemici"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "especially",
+      "it": "soprattutto"
+    },
+    {
+      "en": "essay",
+      "it": "saggio"
+    },
+    {
+      "en": "exist",
+      "it": "esistere, esistono"
+    },
+    {
+      "en": "explained",
+      "it": "spiegò"
+    },
+    {
+      "en": "facts",
+      "it": "fatti"
+    },
+    {
+      "en": "fairer",
+      "it": "più giusto"
+    },
+    {
+      "en": "fairness",
+      "it": "giustizia, equità"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "favor",
+      "it": "favore"
+    },
+    {
+      "en": "feared",
+      "it": "temeva"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "Germany",
+      "it": "Germania"
+    },
+    {
+      "en": "governments",
+      "it": "governi"
+    },
+    {
+      "en": "honesty",
+      "it": "onestà"
+    },
+    {
+      "en": "independently",
+      "it": "indipendentemente"
+    },
+    {
+      "en": "intellectuals",
+      "it": "intellettuali"
+    },
+    {
+      "en": "kindness",
+      "it": "gentilezza"
+    },
+    {
+      "en": "language",
+      "it": "linguaggio, lingua"
+    },
+    {
+      "en": "line",
+      "it": "riga, verso"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "manipulation",
+      "it": "manipolazione"
+    },
+    {
+      "en": "meant",
+      "it": "significava"
+    },
+    {
+      "en": "misery",
+      "it": "miseria"
+    },
+    {
+      "en": "necessary",
+      "it": "necessario"
+    },
+    {
+      "en": "northern",
+      "it": "settentrionale"
+    },
+    {
+      "en": "ordinary",
+      "it": "comune, ordinario"
+    },
+    {
+      "en": "Paris",
+      "it": "Parigi"
+    },
+    {
+      "en": "parties",
+      "it": "partiti"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "politicians",
+      "it": "politici"
+    },
+    {
+      "en": "poor",
+      "it": "povero, poveri"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "propaganda",
+      "it": "propaganda"
+    },
+    {
+      "en": "prove",
+      "it": "dimostrare"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "reason",
+      "it": "ragione, motivo"
+    },
+    {
+      "en": "remained",
+      "it": "restò"
+    },
+    {
+      "en": "rewritten",
+      "it": "riscritto"
+    },
+    {
+      "en": "rulers",
+      "it": "chi comanda, governanti"
+    },
+    {
+      "en": "sense",
+      "it": "senso"
+    },
+    {
+      "en": "serious",
+      "it": "serio"
+    },
+    {
+      "en": "sides",
+      "it": "parti"
+    },
+    {
+      "en": "similar",
+      "it": "simile"
+    },
+    {
+      "en": "socialism",
+      "it": "socialismo"
+    },
+    {
+      "en": "socialist",
+      "it": "socialista"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "Soviet",
+      "it": "sovietico"
+    },
+    {
+      "en": "state",
+      "it": "Stato, affermare"
+    },
+    {
+      "en": "surveillance",
+      "it": "sorveglianza"
+    },
+    {
+      "en": "systems",
+      "it": "sistemi"
+    },
+    {
+      "en": "totalitarianism",
+      "it": "totalitarismo"
+    },
+    {
+      "en": "towns",
+      "it": "città, cittadine"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "uncomfortable",
+      "it": "scomodo"
+    },
+    {
+      "en": "union",
+      "it": "unione"
+    },
+    {
+      "en": "unusual",
+      "it": "insolito"
+    },
+    {
+      "en": "valued",
+      "it": "dava valore a"
+    },
+    {
+      "en": "ways",
+      "it": "modi"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "written",
+      "it": "scritto"
+    },
+    {
+      "en": "1946",
+      "it": "1946"
+    },
+    {
+      "en": "1936",
+      "it": "1936"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "both",
+      "it": "entrambi"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "nobody",
+      "it": "nessuno"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "been",
+      "it": "stato"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "although",
+      "it": "sebbene, anche se"
+    },
+    {
+      "en": "since",
+      "it": "da, dato che"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "much",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "ever",
+      "it": "mai (nelle domande)"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "among",
+      "it": "tra (più di due)"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "wrong",
+      "it": "sbagliato"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "day",
+      "it": "giorno"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "seen",
+      "it": "visto"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "think",
+      "it": "pensare, credere"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "found",
+      "it": "trovò, trovato"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "used",
+      "it": "usato (used to: abitudine passata)"
+    },
+    {
+      "en": "left",
+      "it": "lasciò, partì, sinistra"
+    },
+    {
+      "en": "worked",
+      "it": "lavorò"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "write",
+      "it": "scrivere"
+    },
+    {
+      "en": "remember",
+      "it": "ricordare"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    }
+  ]
+}

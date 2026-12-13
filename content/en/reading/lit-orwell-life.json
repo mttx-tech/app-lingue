@@ -1,0 +1,978 @@
+{
+  "id": "en.reading.lit-orwell-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of George Orwell",
+  "titleIt": "La vita di George Orwell",
+  "voice": "en-GB-Neural2-B",
+  "sentences": [
+    {
+      "en": "George Orwell was the pen name of Eric Arthur Blair, who was born on June 25, 1903, in Motihari, in British India, where his father worked for the colonial government.",
+      "it": "George Orwell era lo pseudonimo di Eric Arthur Blair, nato il 25 giugno 1903 a Motihari, nell'India britannica, dove il padre lavorava per il governo coloniale."
+    },
+    {
+      "en": "When he was still a baby, his mother took him back to England, and at the age of thirteen he won a scholarship to Eton, the most famous private school in the country.",
+      "it": "Quando era ancora un bambino piccolo, la madre lo riportò in Inghilterra, e a tredici anni vinse una borsa di studio per Eton, la scuola privata più famosa del paese."
+    },
+    {
+      "en": "Instead of going to university, he joined the Imperial Police in Burma, where he served for five years.",
+      "it": "Invece di andare all'università, entrò nella polizia imperiale in Birmania, dove prestò servizio per cinque anni."
+    },
+    {
+      "en": "He came to hate the British Empire, and in 1927 he resigned, determined to become a writer.",
+      "it": "Arrivò a odiare l'Impero britannico e nel 1927 diede le dimissioni, deciso a diventare scrittore."
+    },
+    {
+      "en": "For several years he lived in poverty, working as a dishwasher in Paris and sleeping in cheap hostels with homeless people in London.",
+      "it": "Per diversi anni visse in povertà, lavorando come lavapiatti a Parigi e dormendo in dormitori economici insieme ai senzatetto a Londra.",
+      "p": true
+    },
+    {
+      "en": "His first book, published in 1933, described these experiences, and it was the first to appear under the name George Orwell, taken from a river in Suffolk.",
+      "it": "Il suo primo libro, pubblicato nel 1933, raccontava queste esperienze, e fu il primo a uscire con il nome George Orwell, preso da un fiume del Suffolk."
+    },
+    {
+      "en": "In 1936 he married Eileen O'Shaughnessy, and a few months later he went to Spain to fight against Franco in the Civil War.",
+      "it": "Nel 1936 sposò Eileen O'Shaughnessy, e pochi mesi dopo andò in Spagna a combattere contro Franco nella guerra civile."
+    },
+    {
+      "en": "He was shot in the throat by a sniper and survived almost by miracle, but he also saw the Spanish communists, controlled by Moscow, persecute their own allies on the left.",
+      "it": "Fu colpito alla gola da un cecchino e sopravvisse quasi per miracolo, ma vide anche i comunisti spagnoli, controllati da Mosca, perseguitare i loro stessi alleati di sinistra."
+    },
+    {
+      "en": "That experience shaped the rest of his life.",
+      "it": "Quell'esperienza segnò tutto il resto della sua vita."
+    },
+    {
+      "en": "During the Second World War he worked for the BBC and then as the literary editor of a socialist weekly, writing hundreds of essays and reviews.",
+      "it": "Durante la Seconda guerra mondiale lavorò per la BBC e poi come responsabile delle pagine letterarie di un settimanale socialista, scrivendo centinaia di saggi e recensioni.",
+      "p": true
+    },
+    {
+      "en": "In 1945 Animal Farm finally made him famous, but in the same year Eileen died suddenly during an operation, leaving him alone with their adopted son, Richard.",
+      "it": "Nel 1945 La fattoria degli animali lo rese finalmente famoso, ma nello stesso anno Eileen morì all'improvviso durante un'operazione, lasciandolo solo con il loro figlio adottivo, Richard."
+    },
+    {
+      "en": "He moved to Jura, a remote Scottish island, and wrote Nineteen Eighty-Four there while he was already seriously ill with tuberculosis.",
+      "it": "Si trasferì a Jura, un'isola scozzese isolata, e lì scrisse 1984 mentre era già gravemente malato di tubercolosi."
+    },
+    {
+      "en": "The novel was published in June 1949, and he died in a London hospital on January 21, 1950, at the age of forty-six.",
+      "it": "Il romanzo fu pubblicato nel giugno 1949, e lui morì in un ospedale di Londra il 21 gennaio 1950, a quarantasei anni."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "pen name",
+      "it": "pseudonimo"
+    },
+    {
+      "en": "was born on",
+      "it": "nacque il"
+    },
+    {
+      "en": "June 25, 1903",
+      "it": "25 giugno 1903"
+    },
+    {
+      "en": "British India",
+      "it": "India britannica"
+    },
+    {
+      "en": "colonial government",
+      "it": "governo coloniale"
+    },
+    {
+      "en": "still a baby",
+      "it": "ancora un bambino piccolo"
+    },
+    {
+      "en": "took him back",
+      "it": "lo riportò"
+    },
+    {
+      "en": "at the age of thirteen",
+      "it": "a tredici anni"
+    },
+    {
+      "en": "won a scholarship",
+      "it": "vinse una borsa di studio"
+    },
+    {
+      "en": "private school",
+      "it": "scuola privata"
+    },
+    {
+      "en": "instead of going to university",
+      "it": "invece di andare all'università"
+    },
+    {
+      "en": "joined the Imperial Police",
+      "it": "entrò nella polizia imperiale"
+    },
+    {
+      "en": "served for five years",
+      "it": "prestò servizio per cinque anni"
+    },
+    {
+      "en": "came to hate",
+      "it": "arrivò a odiare"
+    },
+    {
+      "en": "British Empire",
+      "it": "Impero britannico"
+    },
+    {
+      "en": "determined to become a writer",
+      "it": "deciso a diventare scrittore"
+    },
+    {
+      "en": "lived in poverty",
+      "it": "visse in povertà"
+    },
+    {
+      "en": "cheap hostels",
+      "it": "dormitori economici"
+    },
+    {
+      "en": "homeless people",
+      "it": "senzatetto"
+    },
+    {
+      "en": "first book",
+      "it": "primo libro"
+    },
+    {
+      "en": "under the name",
+      "it": "con il nome"
+    },
+    {
+      "en": "taken from a river",
+      "it": "preso da un fiume"
+    },
+    {
+      "en": "a few months later",
+      "it": "pochi mesi dopo"
+    },
+    {
+      "en": "to fight against Franco",
+      "it": "a combattere contro Franco"
+    },
+    {
+      "en": "Civil War",
+      "it": "guerra civile"
+    },
+    {
+      "en": "was shot in the throat",
+      "it": "fu colpito alla gola"
+    },
+    {
+      "en": "survived almost by miracle",
+      "it": "sopravvisse quasi per miracolo"
+    },
+    {
+      "en": "their own allies",
+      "it": "i loro stessi alleati"
+    },
+    {
+      "en": "on the left",
+      "it": "di sinistra"
+    },
+    {
+      "en": "shaped the rest of his life",
+      "it": "segnò tutto il resto della sua vita"
+    },
+    {
+      "en": "during the Second World War",
+      "it": "durante la Seconda guerra mondiale"
+    },
+    {
+      "en": "literary editor",
+      "it": "responsabile delle pagine letterarie"
+    },
+    {
+      "en": "socialist weekly",
+      "it": "settimanale socialista"
+    },
+    {
+      "en": "hundreds of",
+      "it": "centinaia di"
+    },
+    {
+      "en": "Animal Farm",
+      "it": "La fattoria degli animali"
+    },
+    {
+      "en": "made him famous",
+      "it": "lo rese famoso"
+    },
+    {
+      "en": "in the same year",
+      "it": "nello stesso anno"
+    },
+    {
+      "en": "died suddenly",
+      "it": "morì all'improvviso"
+    },
+    {
+      "en": "adopted son",
+      "it": "figlio adottivo"
+    },
+    {
+      "en": "remote Scottish island",
+      "it": "isola scozzese isolata"
+    },
+    {
+      "en": "Nineteen Eighty-Four",
+      "it": "1984 (il romanzo)"
+    },
+    {
+      "en": "seriously ill with tuberculosis",
+      "it": "gravemente malato di tubercolosi"
+    },
+    {
+      "en": "on January 21, 1950",
+      "it": "il 21 gennaio 1950"
+    },
+    {
+      "en": "at the age of forty-six",
+      "it": "a quarantasei anni"
+    },
+    {
+      "en": "George",
+      "it": "George (nome)"
+    },
+    {
+      "en": "Orwell",
+      "it": "Orwell (pseudonimo)"
+    },
+    {
+      "en": "Eric",
+      "it": "Eric (nome)"
+    },
+    {
+      "en": "Arthur",
+      "it": "Arthur (secondo nome)"
+    },
+    {
+      "en": "Blair",
+      "it": "Blair (cognome)"
+    },
+    {
+      "en": "Motihari",
+      "it": "Motihari (città dell'India)"
+    },
+    {
+      "en": "India",
+      "it": "India"
+    },
+    {
+      "en": "Eton",
+      "it": "Eton (scuola privata inglese)"
+    },
+    {
+      "en": "Burma",
+      "it": "Birmania"
+    },
+    {
+      "en": "Suffolk",
+      "it": "Suffolk (contea inglese)"
+    },
+    {
+      "en": "Eileen",
+      "it": "Eileen (nome)"
+    },
+    {
+      "en": "O'Shaughnessy",
+      "it": "O'Shaughnessy (cognome)"
+    },
+    {
+      "en": "Franco",
+      "it": "Franco (dittatore spagnolo)"
+    },
+    {
+      "en": "Moscow",
+      "it": "Mosca"
+    },
+    {
+      "en": "BBC",
+      "it": "BBC (radiotelevisione britannica)"
+    },
+    {
+      "en": "Richard",
+      "it": "Richard (nome)"
+    },
+    {
+      "en": "Jura",
+      "it": "Jura (isola scozzese)"
+    },
+    {
+      "en": "forty-six",
+      "it": "quarantasei"
+    },
+    {
+      "en": "dishwasher",
+      "it": "lavapiatti"
+    },
+    {
+      "en": "communists",
+      "it": "comunisti"
+    },
+    {
+      "en": "sniper",
+      "it": "cecchino"
+    },
+    {
+      "en": "nineteen",
+      "it": "diciannove (Nineteen Eighty-Four: 1984)"
+    },
+    {
+      "en": "eighty-four",
+      "it": "ottantaquattro"
+    },
+    {
+      "en": "adopted",
+      "it": "adottivo, adottò"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "allies",
+      "it": "alleati"
+    },
+    {
+      "en": "animal",
+      "it": "animale"
+    },
+    {
+      "en": "appear",
+      "it": "uscire, apparire"
+    },
+    {
+      "en": "baby",
+      "it": "bambino piccolo, neonato"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "British",
+      "it": "britannico"
+    },
+    {
+      "en": "cheap",
+      "it": "economico"
+    },
+    {
+      "en": "civil",
+      "it": "civile"
+    },
+    {
+      "en": "colonial",
+      "it": "coloniale"
+    },
+    {
+      "en": "controlled",
+      "it": "controllavano, controllato"
+    },
+    {
+      "en": "country",
+      "it": "paese"
+    },
+    {
+      "en": "described",
+      "it": "descrisse"
+    },
+    {
+      "en": "determined",
+      "it": "deciso"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "editor",
+      "it": "redattore, curatore"
+    },
+    {
+      "en": "empire",
+      "it": "impero"
+    },
+    {
+      "en": "England",
+      "it": "Inghilterra"
+    },
+    {
+      "en": "essays",
+      "it": "saggi"
+    },
+    {
+      "en": "experience",
+      "it": "esperienza"
+    },
+    {
+      "en": "experiences",
+      "it": "esperienze"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "farm",
+      "it": "fattoria"
+    },
+    {
+      "en": "fight",
+      "it": "combattere"
+    },
+    {
+      "en": "finally",
+      "it": "infine, finalmente"
+    },
+    {
+      "en": "government",
+      "it": "governo"
+    },
+    {
+      "en": "hate",
+      "it": "odiare"
+    },
+    {
+      "en": "homeless",
+      "it": "senzatetto"
+    },
+    {
+      "en": "hospital",
+      "it": "ospedale"
+    },
+    {
+      "en": "hostels",
+      "it": "dormitori, ostelli"
+    },
+    {
+      "en": "hundreds",
+      "it": "centinaia"
+    },
+    {
+      "en": "ill",
+      "it": "malato"
+    },
+    {
+      "en": "imperial",
+      "it": "imperiale"
+    },
+    {
+      "en": "island",
+      "it": "isola"
+    },
+    {
+      "en": "January",
+      "it": "gennaio"
+    },
+    {
+      "en": "joined",
+      "it": "entrò in, si unì a"
+    },
+    {
+      "en": "June",
+      "it": "giugno"
+    },
+    {
+      "en": "leaving",
+      "it": "lasciando"
+    },
+    {
+      "en": "literary",
+      "it": "letterario"
+    },
+    {
+      "en": "London",
+      "it": "Londra"
+    },
+    {
+      "en": "married",
+      "it": "sposò, sposato"
+    },
+    {
+      "en": "miracle",
+      "it": "miracolo"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "novel",
+      "it": "romanzo"
+    },
+    {
+      "en": "operation",
+      "it": "operazione"
+    },
+    {
+      "en": "Paris",
+      "it": "Parigi"
+    },
+    {
+      "en": "pen",
+      "it": "penna (pen name: pseudonimo)"
+    },
+    {
+      "en": "persecute",
+      "it": "perseguitare"
+    },
+    {
+      "en": "police",
+      "it": "polizia"
+    },
+    {
+      "en": "poverty",
+      "it": "povertà"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "remote",
+      "it": "isolato, remoto"
+    },
+    {
+      "en": "resigned",
+      "it": "diede le dimissioni"
+    },
+    {
+      "en": "rest",
+      "it": "resto"
+    },
+    {
+      "en": "reviews",
+      "it": "recensioni"
+    },
+    {
+      "en": "river",
+      "it": "fiume"
+    },
+    {
+      "en": "scholarship",
+      "it": "borsa di studio"
+    },
+    {
+      "en": "school",
+      "it": "scuola"
+    },
+    {
+      "en": "Scottish",
+      "it": "scozzese"
+    },
+    {
+      "en": "seriously",
+      "it": "gravemente, seriamente"
+    },
+    {
+      "en": "served",
+      "it": "prestò servizio"
+    },
+    {
+      "en": "several",
+      "it": "diversi"
+    },
+    {
+      "en": "shaped",
+      "it": "segnò, plasmò"
+    },
+    {
+      "en": "shot",
+      "it": "colpito (da uno sparo)"
+    },
+    {
+      "en": "sleeping",
+      "it": "dormire"
+    },
+    {
+      "en": "socialist",
+      "it": "socialista"
+    },
+    {
+      "en": "Spain",
+      "it": "Spagna"
+    },
+    {
+      "en": "Spanish",
+      "it": "spagnolo"
+    },
+    {
+      "en": "suddenly",
+      "it": "all'improvviso"
+    },
+    {
+      "en": "survived",
+      "it": "sopravvisse"
+    },
+    {
+      "en": "thirteen",
+      "it": "tredici"
+    },
+    {
+      "en": "throat",
+      "it": "gola"
+    },
+    {
+      "en": "tuberculosis",
+      "it": "tubercolosi"
+    },
+    {
+      "en": "university",
+      "it": "università"
+    },
+    {
+      "en": "war",
+      "it": "guerra"
+    },
+    {
+      "en": "weekly",
+      "it": "settimanale"
+    },
+    {
+      "en": "won",
+      "it": "vinse"
+    },
+    {
+      "en": "working",
+      "it": "operaio, lavoratore"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "writer",
+      "it": "scrittore"
+    },
+    {
+      "en": "writing",
+      "it": "scrittura, scrivere"
+    },
+    {
+      "en": "25",
+      "it": "25"
+    },
+    {
+      "en": "1903",
+      "it": "1903"
+    },
+    {
+      "en": "1927",
+      "it": "1927"
+    },
+    {
+      "en": "1933",
+      "it": "1933"
+    },
+    {
+      "en": "1936",
+      "it": "1936"
+    },
+    {
+      "en": "1945",
+      "it": "1945"
+    },
+    {
+      "en": "1949",
+      "it": "1949"
+    },
+    {
+      "en": "21",
+      "it": "21"
+    },
+    {
+      "en": "1950",
+      "it": "1950"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "instead",
+      "it": "invece"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "already",
+      "it": "già"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "back",
+      "it": "indietro, di ritorno"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "five",
+      "it": "cinque"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "months",
+      "it": "mesi"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "mother",
+      "it": "madre"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "son",
+      "it": "figlio"
+    },
+    {
+      "en": "going",
+      "it": "andando (going to: futuro)"
+    },
+    {
+      "en": "went",
+      "it": "andò, sono andato"
+    },
+    {
+      "en": "made",
+      "it": "fatto, fece"
+    },
+    {
+      "en": "took",
+      "it": "prese, portò"
+    },
+    {
+      "en": "taken",
+      "it": "preso"
+    },
+    {
+      "en": "came",
+      "it": "venne, è venuto"
+    },
+    {
+      "en": "saw",
+      "it": "vide, ha visto"
+    },
+    {
+      "en": "lived",
+      "it": "viveva, ha vissuto"
+    },
+    {
+      "en": "left",
+      "it": "lasciò, partì, sinistra"
+    },
+    {
+      "en": "worked",
+      "it": "lavorò"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "moved",
+      "it": "si trasferì"
+    },
+    {
+      "en": "private",
+      "it": "privato"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

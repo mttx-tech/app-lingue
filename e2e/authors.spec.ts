@@ -6,7 +6,7 @@ test('autori: due gruppi, scheda con ritratto e testi, ritorno alla scheda', asy
   await page.getByRole('link', { name: 'Autori: letteratura e filosofia' }).click();
   await expect(page.locator('details.level summary h2')).toHaveText(['Letteratura', 'Filosofia']);
   await expect(page.locator('details.level[open]')).toHaveCount(0);
-  await expect(page.locator('a.author')).toHaveCount(14);
+  await expect(page.locator('a.author')).toHaveCount(29);
   await noHorizontalScroll(page);
 
   await page.getByRole('heading', { name: 'Letteratura' }).click();
@@ -26,7 +26,7 @@ test('autori: due gruppi, scheda con ritratto e testi, ritorno alla scheda', asy
   await expect(page.locator('main h1')).toHaveText('William Shakespeare');
 });
 
-test('autori: tutti i ritratti si caricano; Russell non ha brani originali', async ({ page }) => {
+test('autori: i ritratti si caricano; Russell non ha brani originali', async ({ page }) => {
   await open(page, '#/authors');
   const portraits = page.locator('a.author img.portrait');
   await expect(portraits).toHaveCount(14);
@@ -35,4 +35,19 @@ test('autori: tutti i ritratti si caricano; Russell non ha brani originali', asy
   await open(page, '#/authors/en.author.russell');
   await expect(page.getByRole('heading', { name: 'Brani originali' })).toHaveCount(0);
   await noHorizontalScroll(page);
+});
+
+test('autori nuovi: senza ritratto (iniziali), opere spiegate e nessun brano originale', async ({ page }) => {
+  await open(page, '#/authors/en.author.orwell');
+  await expect(page.locator('main h1')).toHaveText('George Orwell');
+  await expect(page.locator('main .portrait.initials')).toHaveText('GO');
+  await expect(page.getByRole('heading', { name: 'Vita e pensiero' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Le opere: riassunto e spiegazione' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Brani originali' })).toHaveCount(0);
+  await noHorizontalScroll(page);
+
+  await page.getByRole('link', { name: /Animal Farm/ }).first().click();
+  await expect(page.locator('main')).toContainText('Animal Farm');
+  await page.getByRole('link', { name: '← Indietro' }).click();
+  await expect(page.locator('main h1')).toHaveText('George Orwell');
 });

@@ -1,0 +1,927 @@
+{
+  "id": "en.reading.lit-orwell-animal-farm-meaning",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Animal Farm: What It Means",
+  "titleIt": "La fattoria degli animali: che cosa significa",
+  "voice": "en-GB-Neural2-B",
+  "work": true,
+  "sentences": [
+    {
+      "en": "Animal Farm can be read as a simple fable, but it is also a precise allegory of the Russian Revolution and of the Soviet Union under Stalin.",
+      "it": "La fattoria degli animali si può leggere come una semplice favola, ma è anche un'allegoria precisa della Rivoluzione russa e dell'Unione Sovietica sotto Stalin."
+    },
+    {
+      "en": "Old Major represents Marx and Lenin, whose ideas started the revolution, while Mr. Jones is the last Russian tsar.",
+      "it": "Il vecchio Major rappresenta Marx e Lenin, le cui idee diedero inizio alla rivoluzione, mentre il signor Jones è l'ultimo zar di Russia."
+    },
+    {
+      "en": "Napoleon is Stalin, and Snowball is Trotsky, the brilliant revolutionary who was exiled and later blamed for everything that went wrong.",
+      "it": "Napoleon è Stalin, e Palla di Neve è Trotsky, il brillante rivoluzionario che fu esiliato e poi accusato di tutto ciò che andava storto."
+    },
+    {
+      "en": "The dogs are the secret police, the false confessions recall Stalin's show trials of the 1930s, and Squealer is the official propaganda.",
+      "it": "I cani sono la polizia segreta, le false confessioni ricordano i processi farsa di Stalin degli anni Trenta, e Clarinetto è la propaganda ufficiale."
+    },
+    {
+      "en": "Boxer, finally, stands for the working class: loyal, hard-working, and betrayed by the leaders he trusts.",
+      "it": "Boxer, infine, rappresenta la classe operaia: fedele, instancabile e tradita dai capi di cui si fida."
+    },
+    {
+      "en": "When Orwell finished the book in 1944, Britain and the Soviet Union were allies against Hitler, and criticizing Stalin was considered almost unpatriotic.",
+      "it": "Quando Orwell finì il libro, nel 1944, la Gran Bretagna e l'Unione Sovietica erano alleate contro Hitler, e criticare Stalin era considerato quasi antipatriottico.",
+      "p": true
+    },
+    {
+      "en": "At least four publishers rejected it, including Faber, where the poet T. S. Eliot was a director.",
+      "it": "Almeno quattro editori lo rifiutarono, tra cui Faber, di cui il poeta T. S. Eliot era uno dei dirigenti."
+    },
+    {
+      "en": "It was published only after the war in Europe was over, and it was an immediate success.",
+      "it": "Fu pubblicato solo quando la guerra in Europa era finita, ed ebbe un successo immediato."
+    },
+    {
+      "en": "However, the book is not only about Russia.",
+      "it": "Tuttavia il libro non parla solo della Russia.",
+      "p": true
+    },
+    {
+      "en": "Its deeper subject is how revolutions are betrayed, and how power corrupts those who win it.",
+      "it": "Il suo tema più profondo è come le rivoluzioni vengano tradite, e come il potere corrompa chi lo conquista."
+    },
+    {
+      "en": "Orwell also shows the role of language: the animals lose their freedom not only because of the dogs, but because they cannot read well, forget the past, and accept whatever Squealer tells them.",
+      "it": "Orwell mostra anche il ruolo del linguaggio: gli animali perdono la libertà non solo a causa dei cani, ma perché non sanno leggere bene, dimenticano il passato e accettano qualunque cosa Clarinetto dica loro."
+    },
+    {
+      "en": "In a preface that was not published during his lifetime, he wrote that liberty means the right to tell people what they do not want to hear.",
+      "it": "In una prefazione che non fu pubblicata finché era in vita, scrisse che la libertà è il diritto di dire alla gente ciò che non vuole sentirsi dire."
+    },
+    {
+      "en": "This is why the story still feels relevant wherever a government asks its citizens to believe slogans rather than their own eyes.",
+      "it": "Per questo la storia sembra ancora attuale ovunque un governo chieda ai cittadini di credere agli slogan anziché ai propri occhi."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Animal Farm",
+      "it": "La fattoria degli animali (1945)"
+    },
+    {
+      "en": "can be read as",
+      "it": "si può leggere come"
+    },
+    {
+      "en": "simple fable",
+      "it": "semplice favola"
+    },
+    {
+      "en": "precise allegory",
+      "it": "allegoria precisa"
+    },
+    {
+      "en": "Russian Revolution",
+      "it": "Rivoluzione russa"
+    },
+    {
+      "en": "under Stalin",
+      "it": "sotto Stalin"
+    },
+    {
+      "en": "old Major",
+      "it": "il vecchio Major"
+    },
+    {
+      "en": "whose ideas",
+      "it": "le cui idee"
+    },
+    {
+      "en": "Mr. Jones",
+      "it": "il signor Jones"
+    },
+    {
+      "en": "the last Russian tsar",
+      "it": "l'ultimo zar di Russia"
+    },
+    {
+      "en": "Snowball",
+      "it": "Palla di Neve (nome del maiale)"
+    },
+    {
+      "en": "Napoleon",
+      "it": "Napoleon (nome del maiale)"
+    },
+    {
+      "en": "was exiled",
+      "it": "fu esiliato"
+    },
+    {
+      "en": "went wrong",
+      "it": "andava storto"
+    },
+    {
+      "en": "secret police",
+      "it": "polizia segreta"
+    },
+    {
+      "en": "false confessions",
+      "it": "false confessioni"
+    },
+    {
+      "en": "show trials",
+      "it": "processi farsa"
+    },
+    {
+      "en": "of the 1930s",
+      "it": "degli anni Trenta"
+    },
+    {
+      "en": "Squealer",
+      "it": "Clarinetto (nome del maiale)"
+    },
+    {
+      "en": "official propaganda",
+      "it": "propaganda ufficiale"
+    },
+    {
+      "en": "stands for",
+      "it": "rappresenta"
+    },
+    {
+      "en": "working class",
+      "it": "classe operaia"
+    },
+    {
+      "en": "the leaders he trusts",
+      "it": "i capi di cui si fida"
+    },
+    {
+      "en": "were allies against Hitler",
+      "it": "erano alleate contro Hitler"
+    },
+    {
+      "en": "at least four publishers",
+      "it": "almeno quattro editori"
+    },
+    {
+      "en": "T. S. Eliot",
+      "it": "T. S. Eliot (poeta anglo-americano)"
+    },
+    {
+      "en": "was over",
+      "it": "era finita"
+    },
+    {
+      "en": "an immediate success",
+      "it": "un successo immediato"
+    },
+    {
+      "en": "is not only about Russia",
+      "it": "non parla solo della Russia"
+    },
+    {
+      "en": "deeper subject",
+      "it": "tema più profondo"
+    },
+    {
+      "en": "power corrupts",
+      "it": "il potere corrompe"
+    },
+    {
+      "en": "those who win it",
+      "it": "chi lo conquista"
+    },
+    {
+      "en": "the role of language",
+      "it": "il ruolo del linguaggio"
+    },
+    {
+      "en": "lose their freedom",
+      "it": "perdono la libertà"
+    },
+    {
+      "en": "because of",
+      "it": "a causa di"
+    },
+    {
+      "en": "cannot read well",
+      "it": "non sanno leggere bene"
+    },
+    {
+      "en": "during his lifetime",
+      "it": "finché era in vita"
+    },
+    {
+      "en": "the right to tell people",
+      "it": "il diritto di dire alla gente"
+    },
+    {
+      "en": "what they do not want to hear",
+      "it": "ciò che non vuole sentirsi dire"
+    },
+    {
+      "en": "still feels relevant",
+      "it": "sembra ancora attuale"
+    },
+    {
+      "en": "rather than",
+      "it": "anziché"
+    },
+    {
+      "en": "their own eyes",
+      "it": "i propri occhi"
+    },
+    {
+      "en": "Orwell",
+      "it": "Orwell (pseudonimo)"
+    },
+    {
+      "en": "Hitler",
+      "it": "Hitler"
+    },
+    {
+      "en": "Stalin",
+      "it": "Stalin"
+    },
+    {
+      "en": "Stalin's",
+      "it": "di Stalin"
+    },
+    {
+      "en": "Marx",
+      "it": "Marx"
+    },
+    {
+      "en": "Lenin",
+      "it": "Lenin"
+    },
+    {
+      "en": "Trotsky",
+      "it": "Trotsky"
+    },
+    {
+      "en": "Mr",
+      "it": "signor"
+    },
+    {
+      "en": "Jones",
+      "it": "Jones (cognome)"
+    },
+    {
+      "en": "Major",
+      "it": "Major (nome del maiale"
+    },
+    {
+      "en": "Boxer",
+      "it": "Boxer (nome del cavallo"
+    },
+    {
+      "en": "tsar",
+      "it": "zar"
+    },
+    {
+      "en": "unpatriotic",
+      "it": "antipatriottico"
+    },
+    {
+      "en": "Faber",
+      "it": "Faber (casa editrice di Londra)"
+    },
+    {
+      "en": "T",
+      "it": "T (iniziale di Thomas)"
+    },
+    {
+      "en": "S",
+      "it": "S (iniziale di Stearns)"
+    },
+    {
+      "en": "Eliot",
+      "it": "Eliot (cognome)"
+    },
+    {
+      "en": "1930s",
+      "it": "anni Trenta"
+    },
+    {
+      "en": "accept",
+      "it": "accettare"
+    },
+    {
+      "en": "allegory",
+      "it": "allegoria"
+    },
+    {
+      "en": "allies",
+      "it": "alleati"
+    },
+    {
+      "en": "animal",
+      "it": "animale"
+    },
+    {
+      "en": "animals",
+      "it": "animali"
+    },
+    {
+      "en": "believe",
+      "it": "credere"
+    },
+    {
+      "en": "betrayed",
+      "it": "tradito"
+    },
+    {
+      "en": "blamed",
+      "it": "accusato, incolpato"
+    },
+    {
+      "en": "book",
+      "it": "libro"
+    },
+    {
+      "en": "brilliant",
+      "it": "brillante"
+    },
+    {
+      "en": "Britain",
+      "it": "Gran Bretagna"
+    },
+    {
+      "en": "citizens",
+      "it": "cittadini"
+    },
+    {
+      "en": "class",
+      "it": "classe"
+    },
+    {
+      "en": "confessions",
+      "it": "confessioni"
+    },
+    {
+      "en": "considered",
+      "it": "considerato"
+    },
+    {
+      "en": "corrupts",
+      "it": "corrompe"
+    },
+    {
+      "en": "criticizing",
+      "it": "criticare"
+    },
+    {
+      "en": "deeper",
+      "it": "più profondo"
+    },
+    {
+      "en": "director",
+      "it": "dirigente, direttore"
+    },
+    {
+      "en": "dogs",
+      "it": "cani"
+    },
+    {
+      "en": "Europe",
+      "it": "Europa"
+    },
+    {
+      "en": "exiled",
+      "it": "esiliato"
+    },
+    {
+      "en": "eyes",
+      "it": "occhi"
+    },
+    {
+      "en": "fable",
+      "it": "favola"
+    },
+    {
+      "en": "false",
+      "it": "falso"
+    },
+    {
+      "en": "farm",
+      "it": "fattoria"
+    },
+    {
+      "en": "finally",
+      "it": "infine, finalmente"
+    },
+    {
+      "en": "finished",
+      "it": "finì"
+    },
+    {
+      "en": "freedom",
+      "it": "libertà"
+    },
+    {
+      "en": "government",
+      "it": "governo"
+    },
+    {
+      "en": "hard-working",
+      "it": "instancabile, lavoratore"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "immediate",
+      "it": "immediato"
+    },
+    {
+      "en": "including",
+      "it": "tra cui, compreso"
+    },
+    {
+      "en": "language",
+      "it": "linguaggio, lingua"
+    },
+    {
+      "en": "leaders",
+      "it": "capi"
+    },
+    {
+      "en": "liberty",
+      "it": "libertà"
+    },
+    {
+      "en": "lifetime",
+      "it": "vita (during his lifetime: finché era in vita)"
+    },
+    {
+      "en": "lose",
+      "it": "perdere"
+    },
+    {
+      "en": "loyal",
+      "it": "fedele"
+    },
+    {
+      "en": "means",
+      "it": "significa"
+    },
+    {
+      "en": "official",
+      "it": "ufficiale"
+    },
+    {
+      "en": "past",
+      "it": "passato"
+    },
+    {
+      "en": "poet",
+      "it": "poeta"
+    },
+    {
+      "en": "police",
+      "it": "polizia"
+    },
+    {
+      "en": "power",
+      "it": "potere"
+    },
+    {
+      "en": "precise",
+      "it": "preciso"
+    },
+    {
+      "en": "preface",
+      "it": "prefazione"
+    },
+    {
+      "en": "propaganda",
+      "it": "propaganda"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "publishers",
+      "it": "editori"
+    },
+    {
+      "en": "recall",
+      "it": "ricordano"
+    },
+    {
+      "en": "rejected",
+      "it": "rifiutarono, respinse"
+    },
+    {
+      "en": "relevant",
+      "it": "attuale, pertinente"
+    },
+    {
+      "en": "represents",
+      "it": "rappresenta"
+    },
+    {
+      "en": "revolution",
+      "it": "rivoluzione"
+    },
+    {
+      "en": "revolutionary",
+      "it": "rivoluzionario"
+    },
+    {
+      "en": "revolutions",
+      "it": "rivoluzioni"
+    },
+    {
+      "en": "role",
+      "it": "ruolo"
+    },
+    {
+      "en": "Russia",
+      "it": "Russia"
+    },
+    {
+      "en": "Russian",
+      "it": "russo"
+    },
+    {
+      "en": "secret",
+      "it": "segreto"
+    },
+    {
+      "en": "show",
+      "it": "mostrare"
+    },
+    {
+      "en": "shows",
+      "it": "mostra"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "slogans",
+      "it": "slogan"
+    },
+    {
+      "en": "Soviet",
+      "it": "sovietico"
+    },
+    {
+      "en": "stands",
+      "it": "sta (stands for: rappresenta)"
+    },
+    {
+      "en": "story",
+      "it": "storia, racconto"
+    },
+    {
+      "en": "subject",
+      "it": "tema, argomento"
+    },
+    {
+      "en": "success",
+      "it": "successo"
+    },
+    {
+      "en": "trials",
+      "it": "processi"
+    },
+    {
+      "en": "trusts",
+      "it": "si fida"
+    },
+    {
+      "en": "union",
+      "it": "unione"
+    },
+    {
+      "en": "war",
+      "it": "guerra"
+    },
+    {
+      "en": "whatever",
+      "it": "qualunque cosa"
+    },
+    {
+      "en": "wherever",
+      "it": "ovunque"
+    },
+    {
+      "en": "win",
+      "it": "conquistare, vincere"
+    },
+    {
+      "en": "working",
+      "it": "operaio, lavoratore"
+    },
+    {
+      "en": "1944",
+      "it": "1944"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "those",
+      "it": "quelli, quelle"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "them",
+      "it": "loro, li, le"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "everything",
+      "it": "tutto"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "why",
+      "it": "perché (domanda)"
+    },
+    {
+      "en": "how",
+      "it": "come, quanto"
+    },
+    {
+      "en": "whose",
+      "it": "di chi, il cui"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "cannot",
+      "it": "non può, non posso"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "however",
+      "it": "però, tuttavia"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "only",
+      "it": "solo"
+    },
+    {
+      "en": "least",
+      "it": "il meno"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "under",
+      "it": "sotto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "during",
+      "it": "durante"
+    },
+    {
+      "en": "against",
+      "it": "contro"
+    },
+    {
+      "en": "well",
+      "it": "bene, beh"
+    },
+    {
+      "en": "old",
+      "it": "vecchio"
+    },
+    {
+      "en": "right",
+      "it": "giusto, destra"
+    },
+    {
+      "en": "wrong",
+      "it": "sbagliato"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "own",
+      "it": "proprio"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "went",
+      "it": "andò, sono andato"
+    },
+    {
+      "en": "tell",
+      "it": "dire, raccontare"
+    },
+    {
+      "en": "tells",
+      "it": "dice, racconta"
+    },
+    {
+      "en": "want",
+      "it": "volere"
+    },
+    {
+      "en": "feels",
+      "it": "si sente"
+    },
+    {
+      "en": "asks",
+      "it": "chiede"
+    },
+    {
+      "en": "started",
+      "it": "cominciò"
+    },
+    {
+      "en": "hear",
+      "it": "sentire"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "forget",
+      "it": "dimenticare"
+    }
+  ]
+}

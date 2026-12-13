@@ -45,6 +45,40 @@
       ]
     },
     {
+      "id": "en.author.shelley",
+      "name": "Mary Shelley",
+      "born": 1797,
+      "died": 1851,
+      "country": "Inghilterra",
+      "summary": "Scrittrice romantica: a diciotto anni immaginò Frankenstein, il primo grande romanzo di fantascienza, sulla responsabilità di chi crea.",
+      "voice": "en-GB-Wavenet-A",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-shelley-life",
+        "en.reading.lit-shelley-diodati",
+        "en.reading.lit-shelley-frankenstein-story",
+        "en.reading.lit-shelley-frankenstein-meaning",
+        "en.reading.lit-shelley-last-man"
+      ]
+    },
+    {
+      "id": "en.author.poe",
+      "name": "Edgar Allan Poe",
+      "born": 1809,
+      "died": 1849,
+      "country": "Stati Uniti",
+      "summary": "Maestro del racconto del terrore e inventore del giallo moderno: la sua vita breve e infelice somiglia ai suoi racconti.",
+      "voice": "en-US-Neural2-D",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-poe-life",
+        "en.reading.lit-poe-tales-of-terror",
+        "en.reading.lit-poe-detective",
+        "en.reading.lit-poe-raven",
+        "en.reading.lit-poe-ideas-and-legacy"
+      ]
+    },
+    {
       "id": "en.author.dickens",
       "name": "Charles Dickens",
       "born": 1812,
@@ -64,6 +98,40 @@
         "en.reading.lit-dickens-works",
         "en.reading.lit-dickens-best-of-times",
         "en.reading.lit-dickens-scrooge"
+      ]
+    },
+    {
+      "id": "en.author.bronte",
+      "name": "Charlotte Brontë",
+      "born": 1816,
+      "died": 1855,
+      "country": "Inghilterra",
+      "summary": "Romanziera vittoriana: con Jane Eyre diede voce a una donna povera e indipendente che rivendica di valere quanto un uomo.",
+      "voice": "en-GB-Wavenet-C",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-bronte-life",
+        "en.reading.lit-bronte-family",
+        "en.reading.lit-bronte-jane-eyre-story",
+        "en.reading.lit-bronte-jane-eyre-meaning",
+        "en.reading.lit-bronte-villette"
+      ]
+    },
+    {
+      "id": "en.author.dickinson",
+      "name": "Emily Dickinson",
+      "born": 1830,
+      "died": 1886,
+      "country": "Stati Uniti",
+      "summary": "Poetessa che visse quasi sempre chiusa nella casa di famiglia: scrisse quasi 1'800 poesie brevi e originalissime sulla morte, la natura e l'anima.",
+      "voice": "en-US-Neural2-H",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-dickinson-life",
+        "en.reading.lit-dickinson-style",
+        "en.reading.lit-dickinson-death",
+        "en.reading.lit-dickinson-hope-and-soul",
+        "en.reading.lit-dickinson-legacy"
       ]
     },
     {
@@ -133,6 +201,40 @@
       ]
     },
     {
+      "id": "en.author.wells",
+      "name": "H. G. Wells",
+      "born": 1866,
+      "died": 1946,
+      "country": "Inghilterra",
+      "summary": "Padre della fantascienza moderna: con La macchina del tempo e La guerra dei mondi usò il futuro per parlare dei problemi del presente.",
+      "voice": "en-GB-Wavenet-B",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-wells-life",
+        "en.reading.lit-wells-time-machine",
+        "en.reading.lit-wells-war-of-the-worlds",
+        "en.reading.lit-wells-invisible-man",
+        "en.reading.lit-wells-prophet"
+      ]
+    },
+    {
+      "id": "en.author.jacklondon",
+      "name": "Jack London",
+      "born": 1876,
+      "died": 1916,
+      "country": "Stati Uniti",
+      "summary": "Avventuriero e scrittore: dai ghiacci del Klondike trasse racconti sulla lotta per la sopravvivenza, come Il richiamo della foresta e Zanna Bianca.",
+      "voice": "en-US-Neural2-J",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-jacklondon-life",
+        "en.reading.lit-jacklondon-call-of-the-wild",
+        "en.reading.lit-jacklondon-white-fang",
+        "en.reading.lit-jacklondon-to-build-a-fire",
+        "en.reading.lit-jacklondon-martin-eden"
+      ]
+    },
+    {
       "id": "en.author.woolf",
       "name": "Virginia Woolf",
       "born": 1882,
@@ -155,6 +257,23 @@
       ]
     },
     {
+      "id": "en.author.joyce",
+      "name": "James Joyce",
+      "born": 1882,
+      "died": 1941,
+      "country": "Irlanda",
+      "summary": "Scrittore irlandese che rivoluzionò il romanzo: in Gente di Dublino, nel Ritratto e nell'Ulisse raccontò la sua città da dentro la mente dei personaggi.",
+      "voice": "en-GB-Wavenet-D",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-joyce-life",
+        "en.reading.lit-joyce-dubliners",
+        "en.reading.lit-joyce-portrait",
+        "en.reading.lit-joyce-ulysses-story",
+        "en.reading.lit-joyce-ulysses-style"
+      ]
+    },
+    {
       "id": "en.author.fitzgerald",
       "name": "F. Scott Fitzgerald",
       "born": 1896,
@@ -174,6 +293,63 @@
         "en.reading.lit-fitzgerald-works",
         "en.reading.lit-fitzgerald-reserving-judgements",
         "en.reading.lit-fitzgerald-boats-against-the-current"
+      ]
+    },
+    {
+      "id": "en.author.orwell",
+      "name": "George Orwell",
+      "born": 1903,
+      "died": 1950,
+      "country": "Inghilterra",
+      "summary": "Giornalista e romanziere, nemico di ogni dittatura: con La fattoria degli animali e 1984 ha mostrato come il potere usa la paura e le menzogne.",
+      "voice": "en-GB-Neural2-B",
+      "group": "literature",
+      "texts": [
+        "en.reading.lit-orwell-life",
+        "en.reading.lit-orwell-thought",
+        "en.reading.lit-orwell-down-and-out",
+        "en.reading.lit-orwell-catalonia",
+        "en.reading.lit-orwell-animal-farm-story",
+        "en.reading.lit-orwell-animal-farm-meaning",
+        "en.reading.lit-orwell-nineteen-eighty-four-story",
+        "en.reading.lit-orwell-nineteen-eighty-four-meaning",
+        "en.reading.lit-orwell-politics-language"
+      ]
+    },
+    {
+      "id": "en.author.bacon",
+      "name": "Francis Bacon",
+      "born": 1561,
+      "died": 1626,
+      "country": "Inghilterra",
+      "summary": "Filosofo e uomo di Stato: propose un metodo nuovo, fondato sull'osservazione e sull'esperimento, per far progredire la scienza e migliorare la vita umana.",
+      "voice": "en-GB-Neural2-O",
+      "group": "philosophy",
+      "texts": [
+        "en.reading.phil-bacon-life",
+        "en.reading.phil-bacon-thought",
+        "en.reading.phil-bacon-advancement",
+        "en.reading.phil-bacon-idols",
+        "en.reading.phil-bacon-method",
+        "en.reading.phil-bacon-essays",
+        "en.reading.phil-bacon-new-atlantis"
+      ]
+    },
+    {
+      "id": "en.author.hobbes",
+      "name": "Thomas Hobbes",
+      "born": 1588,
+      "died": 1679,
+      "country": "Inghilterra",
+      "summary": "Filosofo della politica: nel Leviatano spiegò che senza uno Stato forte la vita umana sarebbe una guerra di tutti contro tutti.",
+      "voice": "en-GB-Wavenet-O",
+      "group": "philosophy",
+      "texts": [
+        "en.reading.phil-hobbes-life",
+        "en.reading.phil-hobbes-thought",
+        "en.reading.phil-hobbes-state-of-nature",
+        "en.reading.phil-hobbes-social-contract",
+        "en.reading.phil-hobbes-legacy"
       ]
     },
     {
@@ -221,6 +397,42 @@
       ]
     },
     {
+      "id": "en.author.smith",
+      "name": "Adam Smith",
+      "born": 1723,
+      "died": 1790,
+      "country": "Scozia",
+      "summary": "Filosofo morale ed economista scozzese: spiegò come nascono i sentimenti morali e come il lavoro e il mercato producono la ricchezza delle nazioni.",
+      "voice": "en-GB-Neural2-D",
+      "group": "philosophy",
+      "texts": [
+        "en.reading.phil-smith-life",
+        "en.reading.phil-smith-sympathy",
+        "en.reading.phil-smith-virtue",
+        "en.reading.phil-smith-division-of-labor",
+        "en.reading.phil-smith-invisible-hand",
+        "en.reading.phil-smith-state-and-workers",
+        "en.reading.phil-smith-thought"
+      ]
+    },
+    {
+      "id": "en.author.bentham",
+      "name": "Jeremy Bentham",
+      "born": 1748,
+      "died": 1832,
+      "country": "Inghilterra",
+      "summary": "Fondatore dell'utilitarismo: giudicava leggi e azioni da quanta felicità producono, e propose riforme radicali del diritto e delle prigioni.",
+      "voice": "en-GB-Wavenet-D",
+      "group": "philosophy",
+      "texts": [
+        "en.reading.phil-bentham-life",
+        "en.reading.phil-bentham-utility",
+        "en.reading.phil-bentham-calculus",
+        "en.reading.phil-bentham-panopticon",
+        "en.reading.phil-bentham-reformer"
+      ]
+    },
+    {
       "id": "en.author.wollstonecraft",
       "name": "Mary Wollstonecraft",
       "born": 1759,
@@ -240,6 +452,25 @@
         "en.reading.phil-wollstonecraft-works",
         "en.reading.phil-wollstonecraft-rational-creatures",
         "en.reading.phil-wollstonecraft-power-over-themselves"
+      ]
+    },
+    {
+      "id": "en.author.emerson",
+      "name": "Ralph Waldo Emerson",
+      "born": 1803,
+      "died": 1882,
+      "country": "Stati Uniti",
+      "summary": "Saggista e poeta, guida del trascendentalismo: invitava ogni persona a fidarsi di sé, a leggere la natura e a pensare con la propria testa.",
+      "voice": "en-US-Wavenet-D",
+      "group": "philosophy",
+      "texts": [
+        "en.reading.phil-emerson-life",
+        "en.reading.phil-emerson-transcendentalism",
+        "en.reading.phil-emerson-nature",
+        "en.reading.phil-emerson-american-scholar",
+        "en.reading.phil-emerson-divinity-school",
+        "en.reading.phil-emerson-self-reliance",
+        "en.reading.phil-emerson-experience"
       ]
     },
     {
@@ -284,6 +515,40 @@
         "en.reading.phil-thoreau-works",
         "en.reading.phil-thoreau-i-went-to-the-woods",
         "en.reading.phil-thoreau-that-government-is-best"
+      ]
+    },
+    {
+      "id": "en.author.james",
+      "name": "William James",
+      "born": 1842,
+      "died": 1910,
+      "country": "Stati Uniti",
+      "summary": "Psicologo e filosofo, padre del pragmatismo: studiò la coscienza come un flusso e giudicò le idee dalle loro conseguenze nella vita.",
+      "voice": "en-US-Wavenet-B",
+      "group": "philosophy",
+      "texts": [
+        "en.reading.phil-james-life",
+        "en.reading.phil-james-psychology",
+        "en.reading.phil-james-will-to-believe",
+        "en.reading.phil-james-varieties",
+        "en.reading.phil-james-pragmatism"
+      ]
+    },
+    {
+      "id": "en.author.dewey",
+      "name": "John Dewey",
+      "born": 1859,
+      "died": 1952,
+      "country": "Stati Uniti",
+      "summary": "Filosofo pragmatista ed educatore: vedeva le idee come strumenti per risolvere problemi e la scuola come una piccola comunità democratica.",
+      "voice": "en-US-Wavenet-I",
+      "group": "philosophy",
+      "texts": [
+        "en.reading.phil-dewey-life",
+        "en.reading.phil-dewey-thought",
+        "en.reading.phil-dewey-school-and-society",
+        "en.reading.phil-dewey-democracy-and-education",
+        "en.reading.phil-dewey-public"
       ]
     },
     {

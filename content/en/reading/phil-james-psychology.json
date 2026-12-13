@@ -1,0 +1,1024 @@
+{
+  "id": "en.reading.phil-james-psychology",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Principles of Psychology",
+  "titleIt": "I principi di psicologia",
+  "voice": "en-US-Wavenet-B",
+  "work": true,
+  "sentences": [
+    {
+      "en": "The Principles of Psychology, published in 1890, took James twelve years to write and fills two thick volumes.",
+      "it": "I principi di psicologia, pubblicato nel 1890, costò a James dodici anni di lavoro e riempie due grossi volumi."
+    },
+    {
+      "en": "It helped to turn psychology from a branch of philosophy into an independent science, and it is still read today because of its vivid style and its many observations from everyday life.",
+      "it": "Contribuì a trasformare la psicologia da ramo della filosofia in scienza indipendente, e si legge ancora oggi per il suo stile vivace e per le molte osservazioni prese dalla vita quotidiana."
+    },
+    {
+      "en": "James defined psychology as the science of mental life, and he insisted that it should study the mind together with the brain and the body.",
+      "it": "James definì la psicologia la scienza della vita mentale, e insistette che dovesse studiare la mente insieme al cervello e al corpo."
+    },
+    {
+      "en": "The book's most famous chapter describes what James called the stream of thought, or stream of consciousness.",
+      "it": "Il capitolo più famoso del libro descrive quello che James chiamò il flusso del pensiero, o flusso di coscienza.",
+      "p": true
+    },
+    {
+      "en": "Many psychologists of his time imagined the mind as a collection of separate sensations and ideas, like bricks in a wall.",
+      "it": "Molti psicologi del suo tempo immaginavano la mente come un insieme di sensazioni e idee separate, come i mattoni di un muro."
+    },
+    {
+      "en": "James replied that consciousness is not chopped up in bits, but flows continuously, like a river.",
+      "it": "James rispose che la coscienza non è tagliata a pezzi, ma scorre di continuo, come un fiume."
+    },
+    {
+      "en": "Every thought is personal, always changing, and connected to the thoughts that come before and after it, and it is surrounded by a fringe of vague feelings and meanings.",
+      "it": "Ogni pensiero è personale, sempre in cambiamento e legato ai pensieri che vengono prima e dopo, ed è circondato da un alone di sensazioni e significati vaghi."
+    },
+    {
+      "en": "This idea later influenced novelists such as James Joyce and Virginia Woolf, who tried to reproduce the flow of the mind in their writing.",
+      "it": "Questa idea influenzò più tardi romanzieri come James Joyce e Virginia Woolf, che cercarono di riprodurre il flusso della mente nella loro scrittura."
+    },
+    {
+      "en": "Another famous chapter is about habit.",
+      "it": "Un altro capitolo famoso riguarda l'abitudine.",
+      "p": true
+    },
+    {
+      "en": "James explains that repeated actions create paths in the nervous system, so that they become easier and almost automatic.",
+      "it": "James spiega che le azioni ripetute creano dei percorsi nel sistema nervoso, così che diventano più facili e quasi automatiche."
+    },
+    {
+      "en": "He calls habit the enormous flywheel of society, because it keeps people in their jobs and social positions, and he advises the young to make useful actions automatic as early as possible.",
+      "it": "Chiama l'abitudine l'enorme volano della società, perché tiene le persone nei loro mestieri e nelle loro posizioni sociali, e consiglia ai giovani di rendere automatiche le azioni utili il prima possibile."
+    },
+    {
+      "en": "James also proposed a surprising theory of emotion, developed at the same time by the Danish doctor Carl Lange.",
+      "it": "James propose anche una teoria sorprendente delle emozioni, sviluppata nello stesso periodo dal medico danese Carl Lange.",
+      "p": true
+    },
+    {
+      "en": "Common sense says that we see a bear, feel afraid, and then run.",
+      "it": "Il senso comune dice che vediamo un orso, abbiamo paura e poi scappiamo."
+    },
+    {
+      "en": "James argued that the order is the opposite: we feel afraid because our body trembles and runs, and we feel sorry because we cry.",
+      "it": "James sostenne che l'ordine è il contrario: abbiamo paura perché il nostro corpo trema e scappa, e siamo tristi perché piangiamo."
+    },
+    {
+      "en": "Modern research has shown that the truth is more complex, but the idea that the body plays a central role in our emotions remains very influential.",
+      "it": "La ricerca moderna ha mostrato che la verità è più complessa, ma l'idea che il corpo abbia un ruolo centrale nelle emozioni resta molto influente."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "The Principles of Psychology",
+      "it": "I principi di psicologia (1890)"
+    },
+    {
+      "en": "took James twelve years to write",
+      "it": "costò a James dodici anni di lavoro"
+    },
+    {
+      "en": "two thick volumes",
+      "it": "due grossi volumi"
+    },
+    {
+      "en": "helped to turn psychology",
+      "it": "contribuì a trasformare la psicologia"
+    },
+    {
+      "en": "a branch of philosophy",
+      "it": "un ramo della filosofia"
+    },
+    {
+      "en": "an independent science",
+      "it": "una scienza indipendente"
+    },
+    {
+      "en": "vivid style",
+      "it": "stile vivace"
+    },
+    {
+      "en": "observations from everyday life",
+      "it": "osservazioni prese dalla vita quotidiana"
+    },
+    {
+      "en": "the science of mental life",
+      "it": "la scienza della vita mentale"
+    },
+    {
+      "en": "together with the brain and the body",
+      "it": "insieme al cervello e al corpo"
+    },
+    {
+      "en": "the book's most famous chapter",
+      "it": "il capitolo più famoso del libro"
+    },
+    {
+      "en": "the stream of thought",
+      "it": "il flusso del pensiero"
+    },
+    {
+      "en": "stream of consciousness",
+      "it": "flusso di coscienza"
+    },
+    {
+      "en": "psychologists of his time",
+      "it": "psicologi del suo tempo"
+    },
+    {
+      "en": "separate sensations and ideas",
+      "it": "sensazioni e idee separate"
+    },
+    {
+      "en": "like bricks in a wall",
+      "it": "come i mattoni di un muro"
+    },
+    {
+      "en": "chopped up in bits",
+      "it": "tagliata a pezzi"
+    },
+    {
+      "en": "flows continuously",
+      "it": "scorre di continuo"
+    },
+    {
+      "en": "always changing",
+      "it": "sempre in cambiamento"
+    },
+    {
+      "en": "connected to",
+      "it": "legato a"
+    },
+    {
+      "en": "come before and after it",
+      "it": "vengono prima e dopo"
+    },
+    {
+      "en": "a fringe of vague feelings and meanings",
+      "it": "un alone di sensazioni e significati vaghi"
+    },
+    {
+      "en": "James Joyce",
+      "it": "James Joyce (scrittore irlandese)"
+    },
+    {
+      "en": "Virginia Woolf",
+      "it": "Virginia Woolf (scrittrice inglese)"
+    },
+    {
+      "en": "the flow of the mind",
+      "it": "il flusso della mente"
+    },
+    {
+      "en": "is about habit",
+      "it": "riguarda l'abitudine"
+    },
+    {
+      "en": "repeated actions",
+      "it": "azioni ripetute"
+    },
+    {
+      "en": "create paths",
+      "it": "creano dei percorsi"
+    },
+    {
+      "en": "the nervous system",
+      "it": "il sistema nervoso"
+    },
+    {
+      "en": "almost automatic",
+      "it": "quasi automatiche"
+    },
+    {
+      "en": "the enormous flywheel of society",
+      "it": "l'enorme volano della società"
+    },
+    {
+      "en": "social positions",
+      "it": "posizioni sociali"
+    },
+    {
+      "en": "advises the young",
+      "it": "consiglia ai giovani"
+    },
+    {
+      "en": "as early as possible",
+      "it": "il prima possibile"
+    },
+    {
+      "en": "a surprising theory of emotion",
+      "it": "una teoria sorprendente delle emozioni"
+    },
+    {
+      "en": "at the same time",
+      "it": "nello stesso periodo"
+    },
+    {
+      "en": "the Danish doctor Carl Lange",
+      "it": "il medico danese Carl Lange"
+    },
+    {
+      "en": "common sense",
+      "it": "il senso comune"
+    },
+    {
+      "en": "we see a bear",
+      "it": "vediamo un orso"
+    },
+    {
+      "en": "feel afraid",
+      "it": "abbiamo paura"
+    },
+    {
+      "en": "the order is the opposite",
+      "it": "l'ordine è il contrario"
+    },
+    {
+      "en": "our body trembles and runs",
+      "it": "il nostro corpo trema e scappa"
+    },
+    {
+      "en": "we feel sorry because we cry",
+      "it": "siamo tristi perché piangiamo"
+    },
+    {
+      "en": "modern research",
+      "it": "la ricerca moderna"
+    },
+    {
+      "en": "more complex",
+      "it": "più complessa"
+    },
+    {
+      "en": "plays a central role",
+      "it": "ha un ruolo centrale"
+    },
+    {
+      "en": "remains very influential",
+      "it": "resta molto influente"
+    },
+    {
+      "en": "James",
+      "it": "James (cognome)"
+    },
+    {
+      "en": "Carl",
+      "it": "Carl (nome)"
+    },
+    {
+      "en": "Joyce",
+      "it": "Joyce (scrittore irlandese)"
+    },
+    {
+      "en": "Lange",
+      "it": "Lange (medico danese)"
+    },
+    {
+      "en": "Virginia",
+      "it": "Virginia (nome)"
+    },
+    {
+      "en": "Woolf",
+      "it": "Woolf (scrittrice inglese)"
+    },
+    {
+      "en": "common",
+      "it": "comune"
+    },
+    {
+      "en": "create",
+      "it": "creare"
+    },
+    {
+      "en": "describes",
+      "it": "descrive"
+    },
+    {
+      "en": "easier",
+      "it": "più facile"
+    },
+    {
+      "en": "everyday",
+      "it": "di tutti i giorni, quotidiano"
+    },
+    {
+      "en": "explains",
+      "it": "spiega"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "insisted",
+      "it": "insisteva"
+    },
+    {
+      "en": "keeps",
+      "it": "tiene, conserva"
+    },
+    {
+      "en": "opposite",
+      "it": "opposto"
+    },
+    {
+      "en": "personal",
+      "it": "personale"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "remains",
+      "it": "resta"
+    },
+    {
+      "en": "river",
+      "it": "fiume"
+    },
+    {
+      "en": "role",
+      "it": "ruolo"
+    },
+    {
+      "en": "runs",
+      "it": "finisce, corre"
+    },
+    {
+      "en": "sense",
+      "it": "senso"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "style",
+      "it": "stile"
+    },
+    {
+      "en": "system",
+      "it": "sistema"
+    },
+    {
+      "en": "thoughts",
+      "it": "pensieri"
+    },
+    {
+      "en": "truth",
+      "it": "verità"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "vague",
+      "it": "vago"
+    },
+    {
+      "en": "wall",
+      "it": "muro"
+    },
+    {
+      "en": "writing",
+      "it": "scrittura, scrivere"
+    },
+    {
+      "en": "actions",
+      "it": "azioni"
+    },
+    {
+      "en": "argued",
+      "it": "sostenne"
+    },
+    {
+      "en": "central",
+      "it": "centrale"
+    },
+    {
+      "en": "enormous",
+      "it": "enorme"
+    },
+    {
+      "en": "feelings",
+      "it": "sentimenti"
+    },
+    {
+      "en": "mind",
+      "it": "mente"
+    },
+    {
+      "en": "modern",
+      "it": "moderno"
+    },
+    {
+      "en": "order",
+      "it": "ordine (in order to: per)"
+    },
+    {
+      "en": "philosophy",
+      "it": "filosofia"
+    },
+    {
+      "en": "principles",
+      "it": "principi"
+    },
+    {
+      "en": "proposed",
+      "it": "propose, proposto"
+    },
+    {
+      "en": "separate",
+      "it": "distinto, separato"
+    },
+    {
+      "en": "theory",
+      "it": "teoria"
+    },
+    {
+      "en": "afraid",
+      "it": "paura (be afraid: avere paura)"
+    },
+    {
+      "en": "changing",
+      "it": "cambiare"
+    },
+    {
+      "en": "collection",
+      "it": "raccolta"
+    },
+    {
+      "en": "developed",
+      "it": "si sviluppò"
+    },
+    {
+      "en": "early",
+      "it": "all'inizio, presto"
+    },
+    {
+      "en": "flows",
+      "it": "scorre"
+    },
+    {
+      "en": "independent",
+      "it": "indipendente"
+    },
+    {
+      "en": "influential",
+      "it": "influente"
+    },
+    {
+      "en": "mental",
+      "it": "mentale"
+    },
+    {
+      "en": "surprising",
+      "it": "sorprendente"
+    },
+    {
+      "en": "body",
+      "it": "corpo"
+    },
+    {
+      "en": "doctor",
+      "it": "medico"
+    },
+    {
+      "en": "observations",
+      "it": "osservazioni"
+    },
+    {
+      "en": "psychologists",
+      "it": "psicologi"
+    },
+    {
+      "en": "replied",
+      "it": "rispose"
+    },
+    {
+      "en": "research",
+      "it": "ricerca"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "shown",
+      "it": "mostrato"
+    },
+    {
+      "en": "social",
+      "it": "sociale"
+    },
+    {
+      "en": "advises",
+      "it": "consiglia"
+    },
+    {
+      "en": "automatic",
+      "it": "automatico"
+    },
+    {
+      "en": "bear",
+      "it": "orso"
+    },
+    {
+      "en": "bits",
+      "it": "pezzi"
+    },
+    {
+      "en": "book's",
+      "it": "del libro"
+    },
+    {
+      "en": "brain",
+      "it": "cervello"
+    },
+    {
+      "en": "branch",
+      "it": "ramo"
+    },
+    {
+      "en": "bricks",
+      "it": "mattoni"
+    },
+    {
+      "en": "chapter",
+      "it": "capitolo"
+    },
+    {
+      "en": "chopped",
+      "it": "tagliato"
+    },
+    {
+      "en": "complex",
+      "it": "complesso"
+    },
+    {
+      "en": "connected",
+      "it": "legato, collegato"
+    },
+    {
+      "en": "consciousness",
+      "it": "coscienza"
+    },
+    {
+      "en": "continuously",
+      "it": "di continuo"
+    },
+    {
+      "en": "cry",
+      "it": "piangere"
+    },
+    {
+      "en": "Danish",
+      "it": "danese"
+    },
+    {
+      "en": "defined",
+      "it": "definì"
+    },
+    {
+      "en": "emotion",
+      "it": "emozione"
+    },
+    {
+      "en": "emotions",
+      "it": "emozioni"
+    },
+    {
+      "en": "fills",
+      "it": "riempie"
+    },
+    {
+      "en": "flow",
+      "it": "flusso"
+    },
+    {
+      "en": "flywheel",
+      "it": "volano"
+    },
+    {
+      "en": "fringe",
+      "it": "alone, margine"
+    },
+    {
+      "en": "habit",
+      "it": "abitudine"
+    },
+    {
+      "en": "imagined",
+      "it": "immaginavano"
+    },
+    {
+      "en": "influenced",
+      "it": "influenzò"
+    },
+    {
+      "en": "jobs",
+      "it": "lavori, mestieri"
+    },
+    {
+      "en": "meanings",
+      "it": "significati"
+    },
+    {
+      "en": "nervous",
+      "it": "nervoso"
+    },
+    {
+      "en": "novelists",
+      "it": "romanzieri"
+    },
+    {
+      "en": "paths",
+      "it": "percorsi"
+    },
+    {
+      "en": "positions",
+      "it": "posizioni"
+    },
+    {
+      "en": "psychology",
+      "it": "psicologia"
+    },
+    {
+      "en": "repeated",
+      "it": "ripetuto"
+    },
+    {
+      "en": "reproduce",
+      "it": "riprodurre"
+    },
+    {
+      "en": "sensations",
+      "it": "sensazioni"
+    },
+    {
+      "en": "stream",
+      "it": "flusso, ruscello"
+    },
+    {
+      "en": "surrounded",
+      "it": "circondato"
+    },
+    {
+      "en": "thick",
+      "it": "spesso, grosso"
+    },
+    {
+      "en": "trembles",
+      "it": "trema"
+    },
+    {
+      "en": "turn",
+      "it": "trasformare, girare"
+    },
+    {
+      "en": "vivid",
+      "it": "vivace, vivido"
+    },
+    {
+      "en": "volumes",
+      "it": "volumi"
+    },
+    {
+      "en": "1890",
+      "it": "1890"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "every",
+      "it": "ogni"
+    },
+    {
+      "en": "another",
+      "it": "un altro, un'altra"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "our",
+      "it": "nostro, nostra"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "has",
+      "it": "ha"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "such",
+      "it": "tale, così"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "today",
+      "it": "oggi"
+    },
+    {
+      "en": "later",
+      "it": "più tardi, dopo"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "sorry",
+      "it": "scusa, mi dispiace"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "two",
+      "it": "due"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "make",
+      "it": "fare, preparare"
+    },
+    {
+      "en": "took",
+      "it": "prese, portò"
+    },
+    {
+      "en": "come",
+      "it": "venire"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "thought",
+      "it": "pensò, pensiero"
+    },
+    {
+      "en": "feel",
+      "it": "sentire, sentirsi"
+    },
+    {
+      "en": "calls",
+      "it": "chiama"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "tried",
+      "it": "provò, provato"
+    },
+    {
+      "en": "helped",
+      "it": "aiutò"
+    },
+    {
+      "en": "run",
+      "it": "correre"
+    },
+    {
+      "en": "plays",
+      "it": "gioca"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "write",
+      "it": "scrivere"
+    },
+    {
+      "en": "study",
+      "it": "studiare"
+    },
+    {
+      "en": "become",
+      "it": "diventare"
+    },
+    {
+      "en": "young",
+      "it": "giovane"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "together",
+      "it": "insieme"
+    }
+  ]
+}

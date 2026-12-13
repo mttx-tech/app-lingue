@@ -1,0 +1,848 @@
+{
+  "id": "en.reading.lit-orwell-politics-language",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Politics and the English Language",
+  "titleIt": "La politica e la lingua inglese",
+  "voice": "en-GB-Neural2-B",
+  "work": true,
+  "sentences": [
+    {
+      "en": "Politics and the English Language, published in 1946, is Orwell's most famous essay and is still read in schools and newsrooms all over the world.",
+      "it": "La politica e la lingua inglese, pubblicato nel 1946, è il saggio più famoso di Orwell e si legge ancora nelle scuole e nelle redazioni di tutto il mondo."
+    },
+    {
+      "en": "Its starting point is simple: most political writing in English, he says, is bad, full of tired phrases, vague words, and long sentences that sound important but mean very little.",
+      "it": "Il punto di partenza è semplice: secondo lui la maggior parte della scrittura politica in inglese è brutta, piena di frasi fatte, parole vaghe e frasi lunghe che sembrano importanti ma significano pochissimo."
+    },
+    {
+      "en": "Orwell argues that this is not just a question of style.",
+      "it": "Orwell sostiene che non è solo una questione di stile.",
+      "p": true
+    },
+    {
+      "en": "Bad language and bad politics feed each other: careless writing makes foolish thoughts easier, and foolish thoughts produce even worse writing.",
+      "it": "Il linguaggio scadente e la politica scadente si alimentano a vicenda: una scrittura trascurata rende più facili i pensieri sciocchi, e i pensieri sciocchi producono una scrittura ancora peggiore."
+    },
+    {
+      "en": "Above all, vague language is useful to anyone who needs to defend the indefensible.",
+      "it": "Soprattutto, il linguaggio vago è utile a chiunque debba difendere l'indifendibile."
+    },
+    {
+      "en": "If villages are bombed and their inhabitants driven out, it is easier to call it \"pacification\" than to describe what really happens.",
+      "it": "Se dei villaggi vengono bombardati e gli abitanti cacciati, è più facile chiamarlo «pacificazione» che descrivere ciò che succede davvero."
+    },
+    {
+      "en": "Abstract words create a kind of fog that hides the suffering of real people.",
+      "it": "Le parole astratte creano una specie di nebbia che nasconde la sofferenza delle persone reali."
+    },
+    {
+      "en": "At the end of the essay, Orwell offers six practical rules for writers.",
+      "it": "Alla fine del saggio Orwell propone sei regole pratiche per chi scrive.",
+      "p": true
+    },
+    {
+      "en": "Never use a metaphor that you are used to seeing in print, and never use a long word where a short one will do.",
+      "it": "Non usare mai una metafora che sei abituato a vedere stampata, e non usare mai una parola lunga quando ne basta una corta."
+    },
+    {
+      "en": "If it is possible to cut a word out, always cut it out, and never use the passive when you can use the active.",
+      "it": "Se è possibile eliminare una parola, eliminala sempre, e non usare mai il passivo quando puoi usare l'attivo."
+    },
+    {
+      "en": "Avoid foreign phrases and technical jargon if there is an everyday English equivalent.",
+      "it": "Evita le espressioni straniere e il gergo tecnico se esiste un equivalente nell'inglese di tutti i giorni."
+    },
+    {
+      "en": "The last rule is the wisest: break any of these rules sooner than say anything outright barbarous.",
+      "it": "L'ultima regola è la più saggia: infrangi una qualsiasi di queste regole piuttosto che dire qualcosa di decisamente barbaro."
+    },
+    {
+      "en": "For Orwell, clear writing was a moral duty, because it forces us to know what we really think and makes lies harder to hide.",
+      "it": "Per Orwell scrivere in modo chiaro era un dovere morale, perché ci costringe a sapere che cosa pensiamo davvero e rende più difficile nascondere le menzogne.",
+      "p": true
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Politics and the English Language",
+      "it": "La politica e la lingua inglese (saggio, 1946)"
+    },
+    {
+      "en": "English Language",
+      "it": "lingua inglese"
+    },
+    {
+      "en": "Orwell's most famous essay",
+      "it": "il saggio più famoso di Orwell"
+    },
+    {
+      "en": "all over the world",
+      "it": "in tutto il mondo"
+    },
+    {
+      "en": "starting point",
+      "it": "punto di partenza"
+    },
+    {
+      "en": "political writing",
+      "it": "scrittura politica"
+    },
+    {
+      "en": "tired phrases",
+      "it": "frasi fatte"
+    },
+    {
+      "en": "vague words",
+      "it": "parole vaghe"
+    },
+    {
+      "en": "sound important",
+      "it": "sembrano importanti"
+    },
+    {
+      "en": "mean very little",
+      "it": "significano pochissimo"
+    },
+    {
+      "en": "not just a question of style",
+      "it": "non solo una questione di stile"
+    },
+    {
+      "en": "feed each other",
+      "it": "si alimentano a vicenda"
+    },
+    {
+      "en": "careless writing",
+      "it": "scrittura trascurata"
+    },
+    {
+      "en": "foolish thoughts",
+      "it": "pensieri sciocchi"
+    },
+    {
+      "en": "even worse",
+      "it": "ancora peggiore"
+    },
+    {
+      "en": "above all",
+      "it": "soprattutto"
+    },
+    {
+      "en": "defend the indefensible",
+      "it": "difendere l'indifendibile"
+    },
+    {
+      "en": "driven out",
+      "it": "cacciati"
+    },
+    {
+      "en": "what really happens",
+      "it": "ciò che succede davvero"
+    },
+    {
+      "en": "abstract words",
+      "it": "parole astratte"
+    },
+    {
+      "en": "a kind of fog",
+      "it": "una specie di nebbia"
+    },
+    {
+      "en": "real people",
+      "it": "persone reali"
+    },
+    {
+      "en": "at the end of the essay",
+      "it": "alla fine del saggio"
+    },
+    {
+      "en": "six practical rules",
+      "it": "sei regole pratiche"
+    },
+    {
+      "en": "you are used to seeing",
+      "it": "sei abituato a vedere"
+    },
+    {
+      "en": "in print",
+      "it": "stampata"
+    },
+    {
+      "en": "a short one will do",
+      "it": "ne basta una corta"
+    },
+    {
+      "en": "cut a word out",
+      "it": "eliminare una parola"
+    },
+    {
+      "en": "cut it out",
+      "it": "eliminala"
+    },
+    {
+      "en": "foreign phrases",
+      "it": "espressioni straniere"
+    },
+    {
+      "en": "technical jargon",
+      "it": "gergo tecnico"
+    },
+    {
+      "en": "everyday English equivalent",
+      "it": "equivalente nell'inglese di tutti i giorni"
+    },
+    {
+      "en": "break any of these rules",
+      "it": "infrangi una qualsiasi di queste regole"
+    },
+    {
+      "en": "sooner than",
+      "it": "piuttosto che"
+    },
+    {
+      "en": "outright barbarous",
+      "it": "decisamente barbaro"
+    },
+    {
+      "en": "clear writing",
+      "it": "scrivere in modo chiaro"
+    },
+    {
+      "en": "moral duty",
+      "it": "dovere morale"
+    },
+    {
+      "en": "forces us",
+      "it": "ci costringe"
+    },
+    {
+      "en": "what we really think",
+      "it": "che cosa pensiamo davvero"
+    },
+    {
+      "en": "harder to hide",
+      "it": "più difficile nascondere"
+    },
+    {
+      "en": "Orwell",
+      "it": "Orwell (pseudonimo)"
+    },
+    {
+      "en": "Orwell's",
+      "it": "di Orwell"
+    },
+    {
+      "en": "pacification",
+      "it": "pacificazione"
+    },
+    {
+      "en": "indefensible",
+      "it": "indifendibile"
+    },
+    {
+      "en": "barbarous",
+      "it": "barbaro"
+    },
+    {
+      "en": "newsrooms",
+      "it": "redazioni"
+    },
+    {
+      "en": "abstract",
+      "it": "astratto"
+    },
+    {
+      "en": "active",
+      "it": "attivo (forma attiva)"
+    },
+    {
+      "en": "argues",
+      "it": "sostiene"
+    },
+    {
+      "en": "avoid",
+      "it": "evitare"
+    },
+    {
+      "en": "bombed",
+      "it": "bombardato"
+    },
+    {
+      "en": "break",
+      "it": "infrangere, rompere"
+    },
+    {
+      "en": "careless",
+      "it": "trascurato"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro"
+    },
+    {
+      "en": "create",
+      "it": "creare"
+    },
+    {
+      "en": "cut",
+      "it": "tagliare, eliminare"
+    },
+    {
+      "en": "defend",
+      "it": "difendere"
+    },
+    {
+      "en": "describe",
+      "it": "descrivere"
+    },
+    {
+      "en": "driven",
+      "it": "cacciati, spinti"
+    },
+    {
+      "en": "duty",
+      "it": "dovere"
+    },
+    {
+      "en": "easier",
+      "it": "più facile"
+    },
+    {
+      "en": "English",
+      "it": "inglese"
+    },
+    {
+      "en": "equivalent",
+      "it": "equivalente"
+    },
+    {
+      "en": "essay",
+      "it": "saggio"
+    },
+    {
+      "en": "everyday",
+      "it": "di tutti i giorni, quotidiano"
+    },
+    {
+      "en": "famous",
+      "it": "famoso"
+    },
+    {
+      "en": "feed",
+      "it": "alimentano, nutrono"
+    },
+    {
+      "en": "fog",
+      "it": "nebbia"
+    },
+    {
+      "en": "foolish",
+      "it": "sciocco"
+    },
+    {
+      "en": "forces",
+      "it": "forze, costringe"
+    },
+    {
+      "en": "foreign",
+      "it": "straniero"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "happens",
+      "it": "succede"
+    },
+    {
+      "en": "harder",
+      "it": "di più, più duramente"
+    },
+    {
+      "en": "hide",
+      "it": "nascondere, nascondersi"
+    },
+    {
+      "en": "hides",
+      "it": "nasconde"
+    },
+    {
+      "en": "important",
+      "it": "importante"
+    },
+    {
+      "en": "inhabitants",
+      "it": "abitanti"
+    },
+    {
+      "en": "jargon",
+      "it": "gergo"
+    },
+    {
+      "en": "language",
+      "it": "linguaggio, lingua"
+    },
+    {
+      "en": "lies",
+      "it": "menzogne"
+    },
+    {
+      "en": "mean",
+      "it": "significare"
+    },
+    {
+      "en": "metaphor",
+      "it": "metafora"
+    },
+    {
+      "en": "moral",
+      "it": "morale"
+    },
+    {
+      "en": "offers",
+      "it": "propone, offre"
+    },
+    {
+      "en": "outright",
+      "it": "decisamente, apertamente"
+    },
+    {
+      "en": "passive",
+      "it": "passivo (forma passiva)"
+    },
+    {
+      "en": "phrases",
+      "it": "espressioni, frasi"
+    },
+    {
+      "en": "political",
+      "it": "politico"
+    },
+    {
+      "en": "politics",
+      "it": "politica"
+    },
+    {
+      "en": "possible",
+      "it": "possibile"
+    },
+    {
+      "en": "practical",
+      "it": "pratico"
+    },
+    {
+      "en": "print",
+      "it": "stampa"
+    },
+    {
+      "en": "produce",
+      "it": "produrre"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "real",
+      "it": "reale, vero"
+    },
+    {
+      "en": "rule",
+      "it": "regola, governare"
+    },
+    {
+      "en": "rules",
+      "it": "regole"
+    },
+    {
+      "en": "schools",
+      "it": "scuole"
+    },
+    {
+      "en": "sentences",
+      "it": "frasi"
+    },
+    {
+      "en": "simple",
+      "it": "semplice"
+    },
+    {
+      "en": "sooner",
+      "it": "piuttosto (sooner than: piuttosto che)"
+    },
+    {
+      "en": "starting",
+      "it": "di partenza"
+    },
+    {
+      "en": "style",
+      "it": "stile"
+    },
+    {
+      "en": "suffering",
+      "it": "sofferenza"
+    },
+    {
+      "en": "technical",
+      "it": "tecnico"
+    },
+    {
+      "en": "thoughts",
+      "it": "pensieri"
+    },
+    {
+      "en": "useful",
+      "it": "utile"
+    },
+    {
+      "en": "vague",
+      "it": "vago"
+    },
+    {
+      "en": "villages",
+      "it": "villaggi"
+    },
+    {
+      "en": "wisest",
+      "it": "il più saggio"
+    },
+    {
+      "en": "word",
+      "it": "parola"
+    },
+    {
+      "en": "words",
+      "it": "parole"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "writers",
+      "it": "scrittori"
+    },
+    {
+      "en": "writing",
+      "it": "scrittura, scrivere"
+    },
+    {
+      "en": "1946",
+      "it": "1946"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "this",
+      "it": "questo, questa"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "these",
+      "it": "questi, queste"
+    },
+    {
+      "en": "any",
+      "it": "qualche, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "each",
+      "it": "ciascuno, ogni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "other",
+      "it": "altro"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "it",
+      "it": "esso, lo, la (cose e animali)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "we",
+      "it": "noi"
+    },
+    {
+      "en": "us",
+      "it": "noi, ci"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "anything",
+      "it": "qualcosa, niente (nelle negazioni)"
+    },
+    {
+      "en": "anyone",
+      "it": "chiunque, nessuno (nelle negazioni)"
+    },
+    {
+      "en": "one",
+      "it": "uno, una"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "what",
+      "it": "che cosa, quale"
+    },
+    {
+      "en": "where",
+      "it": "dove"
+    },
+    {
+      "en": "when",
+      "it": "quando"
+    },
+    {
+      "en": "is",
+      "it": "è"
+    },
+    {
+      "en": "are",
+      "it": "sono, sei, siete"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "there",
+      "it": "lì, là (there is: c'è)"
+    },
+    {
+      "en": "do",
+      "it": "fare (anche ausiliare delle domande)"
+    },
+    {
+      "en": "will",
+      "it": "futuro del verbo che segue"
+    },
+    {
+      "en": "can",
+      "it": "potere, sapere (essere capace)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "because",
+      "it": "perché"
+    },
+    {
+      "en": "if",
+      "it": "se"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "still",
+      "it": "ancora, comunque"
+    },
+    {
+      "en": "just",
+      "it": "appena, solo"
+    },
+    {
+      "en": "very",
+      "it": "molto"
+    },
+    {
+      "en": "really",
+      "it": "davvero, molto"
+    },
+    {
+      "en": "most",
+      "it": "il più, la maggior parte"
+    },
+    {
+      "en": "little",
+      "it": "piccolo, poco"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "never",
+      "it": "mai"
+    },
+    {
+      "en": "always",
+      "it": "sempre"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "out",
+      "it": "fuori"
+    },
+    {
+      "en": "over",
+      "it": "sopra, finito"
+    },
+    {
+      "en": "bad",
+      "it": "cattivo, brutto"
+    },
+    {
+      "en": "long",
+      "it": "lungo"
+    },
+    {
+      "en": "short",
+      "it": "corto, breve"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "worse",
+      "it": "peggiore, peggio"
+    },
+    {
+      "en": "even",
+      "it": "perfino, anche"
+    },
+    {
+      "en": "six",
+      "it": "sei"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "know",
+      "it": "sapere, conoscere"
+    },
+    {
+      "en": "question",
+      "it": "domanda"
+    },
+    {
+      "en": "makes",
+      "it": "fa, prepara"
+    },
+    {
+      "en": "seeing",
+      "it": "vedendo"
+    },
+    {
+      "en": "say",
+      "it": "dire"
+    },
+    {
+      "en": "says",
+      "it": "dice"
+    },
+    {
+      "en": "think",
+      "it": "pensare, credere"
+    },
+    {
+      "en": "needs",
+      "it": "ha bisogno di"
+    },
+    {
+      "en": "call",
+      "it": "chiamare"
+    },
+    {
+      "en": "use",
+      "it": "usare"
+    },
+    {
+      "en": "used",
+      "it": "usato (used to: abitudine passata)"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "tired",
+      "it": "stanco"
+    },
+    {
+      "en": "sound",
+      "it": "sembrare, suono"
+    },
+    {
+      "en": "above",
+      "it": "sopra"
+    },
+    {
+      "en": "point",
+      "it": "punto"
+    },
+    {
+      "en": "end",
+      "it": "fine"
+    },
+    {
+      "en": "kind",
+      "it": "gentile, tipo"
+    }
+  ]
+}

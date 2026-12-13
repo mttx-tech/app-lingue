@@ -1,0 +1,963 @@
+{
+  "id": "en.reading.lit-wells-prophet",
+  "level": "B2",
+  "topic": "authors",
+  "title": "Wells the Prophet",
+  "titleIt": "Wells profeta",
+  "voice": "en-GB-Wavenet-B",
+  "sentences": [
+    {
+      "en": "After 1900 Wells wrote fewer scientific romances and devoted more and more of his energy to ideas about the future of humanity.",
+      "it": "Dopo il 1900 Wells scrisse meno romanzi scientifici e dedicò sempre più energie alle idee sul futuro dell'umanità."
+    },
+    {
+      "en": "He was a socialist, but not a Marxist: he believed that the world should be organized rationally by scientists, engineers, and educated experts rather than by kings, generals, or business interests.",
+      "it": "Era socialista, ma non marxista: pensava che il mondo dovesse essere organizzato in modo razionale da scienziati, ingegneri ed esperti istruiti più che da re, generali o interessi economici."
+    },
+    {
+      "en": "For a few years he was a member of the Fabian Society, a group of British socialists, but he quarreled with its leaders, including the playwright George Bernard Shaw.",
+      "it": "Per qualche anno fu membro della Fabian Society, un gruppo di socialisti britannici, ma litigò con i suoi capi, tra cui il drammaturgo George Bernard Shaw."
+    },
+    {
+      "en": "Some of his predictions were remarkably accurate.",
+      "it": "Alcune sue previsioni furono sorprendentemente precise.",
+      "p": true
+    },
+    {
+      "en": "He imagined tanks in a story of 1903, more than ten years before they appeared in the First World War, and he described aerial bombing of cities.",
+      "it": "Immaginò i carri armati in un racconto del 1903, più di dieci anni prima che comparissero nella Prima guerra mondiale, e descrisse i bombardamenti aerei sulle città."
+    },
+    {
+      "en": "In The World Set Free, published in 1914, he invented the term \"atomic bombs\" and imagined weapons that could destroy whole cities, three decades before Hiroshima.",
+      "it": "In La liberazione del mondo, pubblicato nel 1914, inventò l'espressione «bombe atomiche» e immaginò armi capaci di distruggere intere città, tre decenni prima di Hiroshima."
+    },
+    {
+      "en": "He also described something like a global library in which all human knowledge would be available to everyone, an idea that some people see as an early vision of the internet.",
+      "it": "Descrisse anche qualcosa di simile a una biblioteca mondiale in cui tutto il sapere umano sarebbe stato disponibile per tutti, un'idea che alcuni considerano una prima visione di internet."
+    },
+    {
+      "en": "After the horrors of the First World War, Wells became convinced that humanity faced a race between education and catastrophe.",
+      "it": "Dopo gli orrori della Prima guerra mondiale Wells si convinse che l'umanità affrontava una gara tra l'educazione e la catastrofe.",
+      "p": true
+    },
+    {
+      "en": "To help education win, he wrote The Outline of History, a history of the whole world from the beginning of life on Earth, which sold millions of copies.",
+      "it": "Per aiutare l'educazione a vincere scrisse The Outline of History (Profilo della storia), una storia del mondo intero dalla nascita della vita sulla Terra, che vendette milioni di copie."
+    },
+    {
+      "en": "He argued that nations should give up their sovereignty and form a single world government, which alone could prevent future wars.",
+      "it": "Sosteneva che le nazioni dovessero rinunciare alla loro sovranità e formare un unico governo mondiale, l'unico in grado di impedire guerre future."
+    },
+    {
+      "en": "In 1940 he wrote a declaration of the rights of man, which influenced the Universal Declaration of Human Rights adopted by the United Nations in 1948.",
+      "it": "Nel 1940 scrisse una dichiarazione dei diritti dell'uomo, che influenzò la Dichiarazione universale dei diritti umani adottata dalle Nazioni Unite nel 1948."
+    },
+    {
+      "en": "In his last years, after a second world war, Wells became deeply pessimistic about the human race.",
+      "it": "Negli ultimi anni, dopo una seconda guerra mondiale, Wells diventò profondamente pessimista sul genere umano.",
+      "p": true
+    },
+    {
+      "en": "He once suggested, half joking, that his epitaph should be: \"I told you so. You damned fools.\"",
+      "it": "Una volta suggerì, mezzo scherzando, che il suo epitaffio dovesse essere: «Ve l'avevo detto. Maledetti sciocchi»."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "scientific romances",
+      "it": "romanzi scientifici"
+    },
+    {
+      "en": "devoted more and more of his energy",
+      "it": "dedicò sempre più energie"
+    },
+    {
+      "en": "the future of humanity",
+      "it": "il futuro dell'umanità"
+    },
+    {
+      "en": "not a Marxist",
+      "it": "non marxista"
+    },
+    {
+      "en": "organized rationally",
+      "it": "organizzato in modo razionale"
+    },
+    {
+      "en": "educated experts",
+      "it": "esperti istruiti"
+    },
+    {
+      "en": "kings, generals, or business interests",
+      "it": "re, generali o interessi economici"
+    },
+    {
+      "en": "for a few years",
+      "it": "per qualche anno"
+    },
+    {
+      "en": "the Fabian Society",
+      "it": "la Fabian Society (associazione socialista britannica)"
+    },
+    {
+      "en": "quarreled with its leaders",
+      "it": "litigò con i suoi capi"
+    },
+    {
+      "en": "the playwright George Bernard Shaw",
+      "it": "il drammaturgo George Bernard Shaw"
+    },
+    {
+      "en": "some of his predictions",
+      "it": "alcune sue previsioni"
+    },
+    {
+      "en": "remarkably accurate",
+      "it": "sorprendentemente precise"
+    },
+    {
+      "en": "imagined tanks",
+      "it": "immaginò i carri armati"
+    },
+    {
+      "en": "more than ten years before",
+      "it": "più di dieci anni prima"
+    },
+    {
+      "en": "the First World War",
+      "it": "la Prima guerra mondiale"
+    },
+    {
+      "en": "aerial bombing",
+      "it": "bombardamenti aerei"
+    },
+    {
+      "en": "The World Set Free",
+      "it": "La liberazione del mondo (1914)"
+    },
+    {
+      "en": "invented the term",
+      "it": "inventò l'espressione"
+    },
+    {
+      "en": "atomic bombs",
+      "it": "bombe atomiche"
+    },
+    {
+      "en": "destroy whole cities",
+      "it": "distruggere intere città"
+    },
+    {
+      "en": "three decades before Hiroshima",
+      "it": "tre decenni prima di Hiroshima"
+    },
+    {
+      "en": "something like",
+      "it": "qualcosa di simile a"
+    },
+    {
+      "en": "a global library",
+      "it": "una biblioteca mondiale"
+    },
+    {
+      "en": "all human knowledge",
+      "it": "tutto il sapere umano"
+    },
+    {
+      "en": "available to everyone",
+      "it": "disponibile per tutti"
+    },
+    {
+      "en": "an early vision of the internet",
+      "it": "una prima visione di internet"
+    },
+    {
+      "en": "the horrors of",
+      "it": "gli orrori di"
+    },
+    {
+      "en": "became convinced",
+      "it": "si convinse"
+    },
+    {
+      "en": "faced a race",
+      "it": "affrontava una gara"
+    },
+    {
+      "en": "between education and catastrophe",
+      "it": "tra l'educazione e la catastrofe"
+    },
+    {
+      "en": "to help education win",
+      "it": "per aiutare l'educazione a vincere"
+    },
+    {
+      "en": "The Outline of History",
+      "it": "Profilo della storia (1920)"
+    },
+    {
+      "en": "the whole world",
+      "it": "il mondo intero"
+    },
+    {
+      "en": "the beginning of life on Earth",
+      "it": "la nascita della vita sulla Terra"
+    },
+    {
+      "en": "millions of copies",
+      "it": "milioni di copie"
+    },
+    {
+      "en": "give up their sovereignty",
+      "it": "rinunciare alla loro sovranità"
+    },
+    {
+      "en": "a single world government",
+      "it": "un unico governo mondiale"
+    },
+    {
+      "en": "prevent future wars",
+      "it": "impedire guerre future"
+    },
+    {
+      "en": "a declaration of the rights of man",
+      "it": "una dichiarazione dei diritti dell'uomo"
+    },
+    {
+      "en": "the Universal Declaration of Human Rights",
+      "it": "la Dichiarazione universale dei diritti umani"
+    },
+    {
+      "en": "the United Nations",
+      "it": "le Nazioni Unite"
+    },
+    {
+      "en": "in his last years",
+      "it": "negli ultimi anni"
+    },
+    {
+      "en": "a second world war",
+      "it": "una seconda guerra mondiale"
+    },
+    {
+      "en": "deeply pessimistic",
+      "it": "profondamente pessimista"
+    },
+    {
+      "en": "the human race",
+      "it": "il genere umano"
+    },
+    {
+      "en": "half joking",
+      "it": "mezzo scherzando"
+    },
+    {
+      "en": "his epitaph",
+      "it": "il suo epitaffio"
+    },
+    {
+      "en": "I told you so",
+      "it": "ve l'avevo detto"
+    },
+    {
+      "en": "you damned fools",
+      "it": "maledetti sciocchi"
+    },
+    {
+      "en": "Wells",
+      "it": "Wells (cognome)"
+    },
+    {
+      "en": "George",
+      "it": "George (secondo nome)"
+    },
+    {
+      "en": "Bernard",
+      "it": "Bernard (secondo nome)"
+    },
+    {
+      "en": "Fabian",
+      "it": "fabiana (Fabian Society)"
+    },
+    {
+      "en": "Hiroshima",
+      "it": "Hiroshima"
+    },
+    {
+      "en": "Outline",
+      "it": "profilo, sintesi"
+    },
+    {
+      "en": "Shaw",
+      "it": "Shaw (drammaturgo irlandese)"
+    },
+    {
+      "en": "adopted",
+      "it": "adottivo, adottò"
+    },
+    {
+      "en": "believed",
+      "it": "credeva"
+    },
+    {
+      "en": "British",
+      "it": "britannico"
+    },
+    {
+      "en": "convinced",
+      "it": "convinto"
+    },
+    {
+      "en": "copies",
+      "it": "copie"
+    },
+    {
+      "en": "described",
+      "it": "descrisse"
+    },
+    {
+      "en": "fewer",
+      "it": "meno"
+    },
+    {
+      "en": "form",
+      "it": "forma"
+    },
+    {
+      "en": "free",
+      "it": "libero"
+    },
+    {
+      "en": "future",
+      "it": "futuro"
+    },
+    {
+      "en": "government",
+      "it": "governo"
+    },
+    {
+      "en": "history",
+      "it": "storia"
+    },
+    {
+      "en": "human",
+      "it": "umano"
+    },
+    {
+      "en": "ideas",
+      "it": "idee"
+    },
+    {
+      "en": "including",
+      "it": "tra cui, compreso"
+    },
+    {
+      "en": "leaders",
+      "it": "capi"
+    },
+    {
+      "en": "member",
+      "it": "membro"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "socialist",
+      "it": "socialista"
+    },
+    {
+      "en": "socialists",
+      "it": "socialisti"
+    },
+    {
+      "en": "society",
+      "it": "società"
+    },
+    {
+      "en": "story",
+      "it": "storia, racconto"
+    },
+    {
+      "en": "war",
+      "it": "guerra"
+    },
+    {
+      "en": "win",
+      "it": "conquistare, vincere"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "appeared",
+      "it": "comparve, uscì"
+    },
+    {
+      "en": "argued",
+      "it": "sostenne"
+    },
+    {
+      "en": "business",
+      "it": "affari, azienda"
+    },
+    {
+      "en": "declaration",
+      "it": "dichiarazione"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "experts",
+      "it": "esperti"
+    },
+    {
+      "en": "nations",
+      "it": "nazioni"
+    },
+    {
+      "en": "suggested",
+      "it": "suggerì"
+    },
+    {
+      "en": "united",
+      "it": "univa"
+    },
+    {
+      "en": "wars",
+      "it": "guerre"
+    },
+    {
+      "en": "beginning",
+      "it": "inizio"
+    },
+    {
+      "en": "early",
+      "it": "all'inizio, presto"
+    },
+    {
+      "en": "group",
+      "it": "gruppo"
+    },
+    {
+      "en": "knowledge",
+      "it": "conoscenza"
+    },
+    {
+      "en": "single",
+      "it": "singolo, unico"
+    },
+    {
+      "en": "universal",
+      "it": "universale"
+    },
+    {
+      "en": "educated",
+      "it": "istruito"
+    },
+    {
+      "en": "education",
+      "it": "educazione, istruzione"
+    },
+    {
+      "en": "energy",
+      "it": "energia"
+    },
+    {
+      "en": "organized",
+      "it": "organizzato"
+    },
+    {
+      "en": "scientists",
+      "it": "scienziati"
+    },
+    {
+      "en": "vision",
+      "it": "visione"
+    },
+    {
+      "en": "global",
+      "it": "globale"
+    },
+    {
+      "en": "library",
+      "it": "biblioteca"
+    },
+    {
+      "en": "pessimistic",
+      "it": "pessimistico"
+    },
+    {
+      "en": "rights",
+      "it": "diritti"
+    },
+    {
+      "en": "interests",
+      "it": "interessi"
+    },
+    {
+      "en": "invented",
+      "it": "inventò"
+    },
+    {
+      "en": "prevent",
+      "it": "impedire"
+    },
+    {
+      "en": "imagined",
+      "it": "immaginavano"
+    },
+    {
+      "en": "influenced",
+      "it": "influenzò"
+    },
+    {
+      "en": "scientific",
+      "it": "scientifico"
+    },
+    {
+      "en": "cities",
+      "it": "città"
+    },
+    {
+      "en": "destroy",
+      "it": "distruggere"
+    },
+    {
+      "en": "humanity",
+      "it": "umanità"
+    },
+    {
+      "en": "race",
+      "it": "razza, genere (umano)"
+    },
+    {
+      "en": "set",
+      "it": "dare (set on fire: dare fuoco)"
+    },
+    {
+      "en": "decades",
+      "it": "decenni"
+    },
+    {
+      "en": "accurate",
+      "it": "preciso"
+    },
+    {
+      "en": "aerial",
+      "it": "aereo"
+    },
+    {
+      "en": "atomic",
+      "it": "atomico"
+    },
+    {
+      "en": "available",
+      "it": "disponibile"
+    },
+    {
+      "en": "bombing",
+      "it": "bombardamento"
+    },
+    {
+      "en": "bombs",
+      "it": "bombe"
+    },
+    {
+      "en": "catastrophe",
+      "it": "catastrofe"
+    },
+    {
+      "en": "damned",
+      "it": "maledetto"
+    },
+    {
+      "en": "devoted",
+      "it": "dedicò"
+    },
+    {
+      "en": "Earth",
+      "it": "Terra"
+    },
+    {
+      "en": "engineers",
+      "it": "ingegneri"
+    },
+    {
+      "en": "epitaph",
+      "it": "epitaffio"
+    },
+    {
+      "en": "faced",
+      "it": "affrontava"
+    },
+    {
+      "en": "fools",
+      "it": "sciocchi"
+    },
+    {
+      "en": "generals",
+      "it": "generali"
+    },
+    {
+      "en": "horrors",
+      "it": "orrori"
+    },
+    {
+      "en": "internet",
+      "it": "internet"
+    },
+    {
+      "en": "joking",
+      "it": "scherzando"
+    },
+    {
+      "en": "kings",
+      "it": "re"
+    },
+    {
+      "en": "Marxist",
+      "it": "marxista"
+    },
+    {
+      "en": "playwright",
+      "it": "drammaturgo"
+    },
+    {
+      "en": "predictions",
+      "it": "previsioni"
+    },
+    {
+      "en": "quarreled",
+      "it": "litigò"
+    },
+    {
+      "en": "rationally",
+      "it": "in modo razionale"
+    },
+    {
+      "en": "remarkably",
+      "it": "sorprendentemente"
+    },
+    {
+      "en": "romances",
+      "it": "romanzi d'avventura"
+    },
+    {
+      "en": "sovereignty",
+      "it": "sovranità"
+    },
+    {
+      "en": "tanks",
+      "it": "carri armati"
+    },
+    {
+      "en": "term",
+      "it": "termine, espressione"
+    },
+    {
+      "en": "weapons",
+      "it": "armi"
+    },
+    {
+      "en": "1900",
+      "it": "1900"
+    },
+    {
+      "en": "1903",
+      "it": "1903"
+    },
+    {
+      "en": "1914",
+      "it": "1914"
+    },
+    {
+      "en": "1940",
+      "it": "1940"
+    },
+    {
+      "en": "1948",
+      "it": "1948"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "some",
+      "it": "un po' di, alcuni"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "I",
+      "it": "io"
+    },
+    {
+      "en": "you",
+      "it": "tu, voi, te, ti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "his",
+      "it": "suo, sua (di lui)"
+    },
+    {
+      "en": "its",
+      "it": "suo, sua (di una cosa)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "their",
+      "it": "loro (possessivo)"
+    },
+    {
+      "en": "something",
+      "it": "qualcosa"
+    },
+    {
+      "en": "everyone",
+      "it": "tutti"
+    },
+    {
+      "en": "which",
+      "it": "quale, che"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "be",
+      "it": "essere"
+    },
+    {
+      "en": "would",
+      "it": "condizionale del verbo che segue"
+    },
+    {
+      "en": "could",
+      "it": "potrebbe, poteva"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe, dovresti"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "or",
+      "it": "o, oppure"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "so",
+      "it": "quindi, così"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "rather",
+      "it": "piuttosto"
+    },
+    {
+      "en": "also",
+      "it": "anche"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "few",
+      "it": "pochi"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "with",
+      "it": "con"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "up",
+      "it": "su, in alto"
+    },
+    {
+      "en": "between",
+      "it": "tra"
+    },
+    {
+      "en": "after",
+      "it": "dopo"
+    },
+    {
+      "en": "before",
+      "it": "prima"
+    },
+    {
+      "en": "like",
+      "it": "come, piacere"
+    },
+    {
+      "en": "first",
+      "it": "primo, prima"
+    },
+    {
+      "en": "last",
+      "it": "ultimo, scorso"
+    },
+    {
+      "en": "three",
+      "it": "tre"
+    },
+    {
+      "en": "ten",
+      "it": "dieci"
+    },
+    {
+      "en": "second",
+      "it": "secondo"
+    },
+    {
+      "en": "half",
+      "it": "mezzo, metà"
+    },
+    {
+      "en": "once",
+      "it": "una volta"
+    },
+    {
+      "en": "years",
+      "it": "anni"
+    },
+    {
+      "en": "man",
+      "it": "uomo"
+    },
+    {
+      "en": "people",
+      "it": "persone, gente"
+    },
+    {
+      "en": "idea",
+      "it": "idea"
+    },
+    {
+      "en": "see",
+      "it": "vedere"
+    },
+    {
+      "en": "told",
+      "it": "disse, raccontò"
+    },
+    {
+      "en": "give",
+      "it": "dare"
+    },
+    {
+      "en": "help",
+      "it": "aiutare, aiuto"
+    },
+    {
+      "en": "sold",
+      "it": "vendette, venduto"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "became",
+      "it": "diventò"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    },
+    {
+      "en": "millions",
+      "it": "milioni"
+    },
+    {
+      "en": "whole",
+      "it": "intero"
+    },
+    {
+      "en": "alone",
+      "it": "da solo"
+    }
+  ]
+}

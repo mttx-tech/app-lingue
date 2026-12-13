@@ -1,0 +1,987 @@
+{
+  "id": "en.reading.lit-dickinson-life",
+  "level": "B2",
+  "topic": "authors",
+  "title": "The Life of Emily Dickinson",
+  "titleIt": "La vita di Emily Dickinson",
+  "voice": "en-US-Neural2-H",
+  "sentences": [
+    {
+      "en": "Emily Dickinson was born on December 10, 1830, in Amherst, a small town in Massachusetts, into a respected and religious family.",
+      "it": "Emily Dickinson nacque il 10 dicembre 1830 ad Amherst, una piccola città del Massachusetts, in una famiglia rispettata e religiosa."
+    },
+    {
+      "en": "Her grandfather had helped to found Amherst College, and her father, Edward, was a lawyer who served for a time in the United States Congress.",
+      "it": "Il nonno aveva contribuito a fondare l'Amherst College, e il padre, Edward, era un avvocato che per un periodo fu membro del Congresso degli Stati Uniti."
+    },
+    {
+      "en": "She had an older brother, Austin, and a younger sister, Lavinia, and she lived almost all her life in the same house, called the Homestead.",
+      "it": "Aveva un fratello maggiore, Austin, e una sorella minore, Lavinia, e visse quasi tutta la vita nella stessa casa, chiamata la Homestead."
+    },
+    {
+      "en": "She received an excellent education for a girl of her time, studying science, Latin, and literature.",
+      "it": "Ricevette un'ottima istruzione per una ragazza del suo tempo, studiando scienze, latino e letteratura.",
+      "p": true
+    },
+    {
+      "en": "In 1847 she spent a year at a college for women, Mount Holyoke, but she refused to declare publicly that she had accepted Christ, as many of her classmates did.",
+      "it": "Nel 1847 passò un anno in un collegio femminile, il Mount Holyoke, ma si rifiutò di dichiarare pubblicamente di aver accolto Cristo, come facevano molte compagne."
+    },
+    {
+      "en": "Throughout her life she remained independent in matters of faith, full of questions about God, death, and eternity.",
+      "it": "Per tutta la vita restò indipendente in materia di fede, piena di domande su Dio, sulla morte e sull'eternità."
+    },
+    {
+      "en": "As she grew older, she spent more and more time at home, and by the 1860s she rarely left the house and the garden.",
+      "it": "Crescendo passò sempre più tempo in casa, e negli anni Sessanta dell'Ottocento usciva raramente dalla casa e dal giardino.",
+      "p": true
+    },
+    {
+      "en": "She dressed in white, and she often spoke to visitors from behind a half-closed door.",
+      "it": "Si vestiva di bianco, e spesso parlava con i visitatori da dietro una porta socchiusa."
+    },
+    {
+      "en": "Yet she was not cut off from the world: she wrote hundreds of letters to friends, read widely, and was deeply loved by her family and by children, to whom she lowered baskets of gingerbread from her window.",
+      "it": "Eppure non era isolata dal mondo: scrisse centinaia di lettere agli amici, leggeva moltissimo ed era profondamente amata dalla famiglia e dai bambini, ai quali calava dalla finestra cestini di pan di zenzero."
+    },
+    {
+      "en": "Her closest friend was Susan Gilbert, who married Austin and lived next door.",
+      "it": "La sua amica più cara era Susan Gilbert, che sposò Austin e abitava nella casa accanto."
+    },
+    {
+      "en": "In 1862 she sent four poems to the writer Thomas Wentworth Higginson, asking him whether her verse was alive.",
+      "it": "Nel 1862 mandò quattro poesie allo scrittore Thomas Wentworth Higginson, chiedendogli se i suoi versi fossero vivi.",
+      "p": true
+    },
+    {
+      "en": "He was impressed but puzzled by her strange style, and he advised her not to publish yet.",
+      "it": "Lui ne fu colpito ma anche sconcertato dal suo stile strano, e le consigliò di non pubblicare ancora."
+    },
+    {
+      "en": "They remained friends for life, but fewer than a dozen of her poems were published while she was alive, all without her name and often changed by editors.",
+      "it": "Restarono amici per tutta la vita, ma meno di una dozzina delle sue poesie furono pubblicate mentre era in vita, tutte senza il suo nome e spesso modificate dai redattori."
+    },
+    {
+      "en": "She died of a kidney disease on May 15, 1886, at the age of fifty-five, and her sister Lavinia then discovered almost eighteen hundred poems in a locked chest in her bedroom.",
+      "it": "Morì di una malattia dei reni il 15 maggio 1886, a cinquantacinque anni, e la sorella Lavinia scoprì allora quasi milleottocento poesie in un baule chiuso a chiave nella sua camera."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "on December 10, 1830",
+      "it": "il 10 dicembre 1830"
+    },
+    {
+      "en": "a small town in Massachusetts",
+      "it": "una piccola città del Massachusetts"
+    },
+    {
+      "en": "respected and religious",
+      "it": "rispettata e religiosa"
+    },
+    {
+      "en": "her grandfather",
+      "it": "il nonno"
+    },
+    {
+      "en": "had helped to found",
+      "it": "aveva contribuito a fondare"
+    },
+    {
+      "en": "Amherst College",
+      "it": "Amherst College (università di Amherst)"
+    },
+    {
+      "en": "served for a time",
+      "it": "fu per un periodo"
+    },
+    {
+      "en": "the United States Congress",
+      "it": "il Congresso degli Stati Uniti"
+    },
+    {
+      "en": "an older brother",
+      "it": "un fratello maggiore"
+    },
+    {
+      "en": "a younger sister",
+      "it": "una sorella minore"
+    },
+    {
+      "en": "almost all her life",
+      "it": "quasi tutta la vita"
+    },
+    {
+      "en": "the same house",
+      "it": "la stessa casa"
+    },
+    {
+      "en": "the Homestead",
+      "it": "la Homestead (la casa di famiglia)"
+    },
+    {
+      "en": "an excellent education",
+      "it": "un'ottima istruzione"
+    },
+    {
+      "en": "for a girl of her time",
+      "it": "per una ragazza del suo tempo"
+    },
+    {
+      "en": "a college for women",
+      "it": "un collegio femminile"
+    },
+    {
+      "en": "Mount Holyoke",
+      "it": "Mount Holyoke (collegio femminile del Massachusetts)"
+    },
+    {
+      "en": "declare publicly",
+      "it": "dichiarare pubblicamente"
+    },
+    {
+      "en": "had accepted Christ",
+      "it": "aveva accolto Cristo"
+    },
+    {
+      "en": "her classmates",
+      "it": "le sue compagne"
+    },
+    {
+      "en": "throughout her life",
+      "it": "per tutta la vita"
+    },
+    {
+      "en": "in matters of faith",
+      "it": "in materia di fede"
+    },
+    {
+      "en": "full of questions",
+      "it": "piena di domande"
+    },
+    {
+      "en": "as she grew older",
+      "it": "crescendo"
+    },
+    {
+      "en": "more and more time",
+      "it": "sempre più tempo"
+    },
+    {
+      "en": "by the 1860s",
+      "it": "negli anni Sessanta dell'Ottocento"
+    },
+    {
+      "en": "rarely left the house",
+      "it": "usciva raramente dalla casa"
+    },
+    {
+      "en": "dressed in white",
+      "it": "si vestiva di bianco"
+    },
+    {
+      "en": "from behind a half-closed door",
+      "it": "da dietro una porta socchiusa"
+    },
+    {
+      "en": "cut off from the world",
+      "it": "isolata dal mondo"
+    },
+    {
+      "en": "read widely",
+      "it": "leggeva moltissimo"
+    },
+    {
+      "en": "deeply loved",
+      "it": "profondamente amata"
+    },
+    {
+      "en": "lowered baskets of gingerbread",
+      "it": "calava cestini di pan di zenzero"
+    },
+    {
+      "en": "her closest friend",
+      "it": "la sua amica più cara"
+    },
+    {
+      "en": "Susan Gilbert",
+      "it": "Susan Gilbert (cognata di Emily)"
+    },
+    {
+      "en": "lived next door",
+      "it": "abitava nella casa accanto"
+    },
+    {
+      "en": "Thomas Wentworth Higginson",
+      "it": "Thomas Wentworth Higginson (scrittore americano)"
+    },
+    {
+      "en": "whether her verse was alive",
+      "it": "se i suoi versi fossero vivi"
+    },
+    {
+      "en": "impressed but puzzled",
+      "it": "colpito ma sconcertato"
+    },
+    {
+      "en": "advised her not to publish yet",
+      "it": "le consigliò di non pubblicare ancora"
+    },
+    {
+      "en": "friends for life",
+      "it": "amici per tutta la vita"
+    },
+    {
+      "en": "fewer than a dozen",
+      "it": "meno di una dozzina"
+    },
+    {
+      "en": "while she was alive",
+      "it": "mentre era in vita"
+    },
+    {
+      "en": "without her name",
+      "it": "senza il suo nome"
+    },
+    {
+      "en": "changed by editors",
+      "it": "modificate dai redattori"
+    },
+    {
+      "en": "a kidney disease",
+      "it": "una malattia dei reni"
+    },
+    {
+      "en": "on May 15, 1886",
+      "it": "il 15 maggio 1886"
+    },
+    {
+      "en": "at the age of fifty-five",
+      "it": "a cinquantacinque anni"
+    },
+    {
+      "en": "almost eighteen hundred poems",
+      "it": "quasi milleottocento poesie"
+    },
+    {
+      "en": "a locked chest",
+      "it": "un baule chiuso a chiave"
+    },
+    {
+      "en": "Emily",
+      "it": "Emily (nome)"
+    },
+    {
+      "en": "Dickinson",
+      "it": "Dickinson (cognome)"
+    },
+    {
+      "en": "Amherst",
+      "it": "Amherst (cittadina del Massachusetts)"
+    },
+    {
+      "en": "Austin",
+      "it": "Austin (nome)"
+    },
+    {
+      "en": "Christ",
+      "it": "Cristo"
+    },
+    {
+      "en": "Congress",
+      "it": "Congresso"
+    },
+    {
+      "en": "Edward",
+      "it": "Edward (nome)"
+    },
+    {
+      "en": "fifty-five",
+      "it": "cinquantacinque"
+    },
+    {
+      "en": "Gilbert",
+      "it": "Gilbert (cognome)"
+    },
+    {
+      "en": "Higginson",
+      "it": "Higginson (cognome)"
+    },
+    {
+      "en": "Holyoke",
+      "it": "Holyoke (Mount Holyoke: collegio femminile)"
+    },
+    {
+      "en": "Homestead",
+      "it": "Homestead (la casa di famiglia)"
+    },
+    {
+      "en": "Lavinia",
+      "it": "Lavinia (nome)"
+    },
+    {
+      "en": "Massachusetts",
+      "it": "Massachusetts"
+    },
+    {
+      "en": "Mount",
+      "it": "monte (Mount Holyoke)"
+    },
+    {
+      "en": "Susan",
+      "it": "Susan (nome)"
+    },
+    {
+      "en": "Thomas",
+      "it": "Thomas (nome)"
+    },
+    {
+      "en": "Wentworth",
+      "it": "Wentworth (secondo nome)"
+    },
+    {
+      "en": "age",
+      "it": "età"
+    },
+    {
+      "en": "born",
+      "it": "nato"
+    },
+    {
+      "en": "cut",
+      "it": "tagliare, eliminare"
+    },
+    {
+      "en": "December",
+      "it": "dicembre"
+    },
+    {
+      "en": "died",
+      "it": "morì"
+    },
+    {
+      "en": "fewer",
+      "it": "meno"
+    },
+    {
+      "en": "full",
+      "it": "pieno"
+    },
+    {
+      "en": "hundreds",
+      "it": "centinaia"
+    },
+    {
+      "en": "married",
+      "it": "sposò, sposato"
+    },
+    {
+      "en": "name",
+      "it": "nome"
+    },
+    {
+      "en": "published",
+      "it": "pubblicato"
+    },
+    {
+      "en": "refused",
+      "it": "rifiutavano"
+    },
+    {
+      "en": "remained",
+      "it": "restò"
+    },
+    {
+      "en": "sent",
+      "it": "mandato"
+    },
+    {
+      "en": "served",
+      "it": "prestò servizio"
+    },
+    {
+      "en": "style",
+      "it": "stile"
+    },
+    {
+      "en": "window",
+      "it": "finestra"
+    },
+    {
+      "en": "world",
+      "it": "mondo"
+    },
+    {
+      "en": "writer",
+      "it": "scrittore"
+    },
+    {
+      "en": "asking",
+      "it": "chiedere"
+    },
+    {
+      "en": "death",
+      "it": "morte"
+    },
+    {
+      "en": "deeply",
+      "it": "profondamente"
+    },
+    {
+      "en": "eighteen",
+      "it": "diciotto"
+    },
+    {
+      "en": "matters",
+      "it": "conta"
+    },
+    {
+      "en": "questions",
+      "it": "questioni, domande"
+    },
+    {
+      "en": "rarely",
+      "it": "raramente"
+    },
+    {
+      "en": "respected",
+      "it": "rispettato"
+    },
+    {
+      "en": "united",
+      "it": "univa"
+    },
+    {
+      "en": "whom",
+      "it": "cui, chi"
+    },
+    {
+      "en": "God",
+      "it": "Dio"
+    },
+    {
+      "en": "independent",
+      "it": "indipendente"
+    },
+    {
+      "en": "lawyer",
+      "it": "avvocato"
+    },
+    {
+      "en": "publicly",
+      "it": "pubblicamente"
+    },
+    {
+      "en": "received",
+      "it": "ricevuto"
+    },
+    {
+      "en": "religious",
+      "it": "religioso"
+    },
+    {
+      "en": "states",
+      "it": "stati"
+    },
+    {
+      "en": "strange",
+      "it": "strano"
+    },
+    {
+      "en": "town",
+      "it": "città, cittadina"
+    },
+    {
+      "en": "women",
+      "it": "donne"
+    },
+    {
+      "en": "discovered",
+      "it": "scoperto, scoprì"
+    },
+    {
+      "en": "education",
+      "it": "educazione, istruzione"
+    },
+    {
+      "en": "Latin",
+      "it": "latino"
+    },
+    {
+      "en": "science",
+      "it": "scienza"
+    },
+    {
+      "en": "studying",
+      "it": "studiare"
+    },
+    {
+      "en": "visitors",
+      "it": "visitatori"
+    },
+    {
+      "en": "widely",
+      "it": "ampiamente"
+    },
+    {
+      "en": "grew",
+      "it": "si fece, crebbe"
+    },
+    {
+      "en": "impressed",
+      "it": "colpì"
+    },
+    {
+      "en": "college",
+      "it": "collegio, università"
+    },
+    {
+      "en": "dressed",
+      "it": "vestito"
+    },
+    {
+      "en": "letters",
+      "it": "lettere"
+    },
+    {
+      "en": "publish",
+      "it": "pubblicare"
+    },
+    {
+      "en": "disease",
+      "it": "malattia"
+    },
+    {
+      "en": "faith",
+      "it": "fede"
+    },
+    {
+      "en": "younger",
+      "it": "più giovane"
+    },
+    {
+      "en": "alive",
+      "it": "vivo"
+    },
+    {
+      "en": "throughout",
+      "it": "per tutto"
+    },
+    {
+      "en": "accepted",
+      "it": "accettato"
+    },
+    {
+      "en": "girl",
+      "it": "ragazza, bambina"
+    },
+    {
+      "en": "poems",
+      "it": "poesie"
+    },
+    {
+      "en": "door",
+      "it": "porta"
+    },
+    {
+      "en": "excellent",
+      "it": "ottimo"
+    },
+    {
+      "en": "literature",
+      "it": "letteratura"
+    },
+    {
+      "en": "locked",
+      "it": "chiuso a chiave"
+    },
+    {
+      "en": "bedroom",
+      "it": "camera da letto"
+    },
+    {
+      "en": "garden",
+      "it": "giardino"
+    },
+    {
+      "en": "older",
+      "it": "più vecchio"
+    },
+    {
+      "en": "1860s",
+      "it": "anni Sessanta dell'Ottocento"
+    },
+    {
+      "en": "advised",
+      "it": "consigliò"
+    },
+    {
+      "en": "baskets",
+      "it": "cestini"
+    },
+    {
+      "en": "chest",
+      "it": "baule"
+    },
+    {
+      "en": "classmates",
+      "it": "compagni di classe"
+    },
+    {
+      "en": "closest",
+      "it": "più caro, più vicino"
+    },
+    {
+      "en": "declare",
+      "it": "dichiarare"
+    },
+    {
+      "en": "dozen",
+      "it": "dozzina"
+    },
+    {
+      "en": "editors",
+      "it": "redattori, curatori"
+    },
+    {
+      "en": "eternity",
+      "it": "eternità"
+    },
+    {
+      "en": "gingerbread",
+      "it": "pan di zenzero"
+    },
+    {
+      "en": "grandfather",
+      "it": "nonno"
+    },
+    {
+      "en": "half-closed",
+      "it": "socchiuso"
+    },
+    {
+      "en": "kidney",
+      "it": "rene"
+    },
+    {
+      "en": "lowered",
+      "it": "calava"
+    },
+    {
+      "en": "puzzled",
+      "it": "sconcertato"
+    },
+    {
+      "en": "verse",
+      "it": "versi, poesia"
+    },
+    {
+      "en": "white",
+      "it": "bianco"
+    },
+    {
+      "en": "10",
+      "it": "10"
+    },
+    {
+      "en": "1830",
+      "it": "1830"
+    },
+    {
+      "en": "1847",
+      "it": "1847"
+    },
+    {
+      "en": "1862",
+      "it": "1862"
+    },
+    {
+      "en": "15",
+      "it": "15"
+    },
+    {
+      "en": "1886",
+      "it": "1886"
+    },
+    {
+      "en": "a",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "an",
+      "it": "un, uno, una"
+    },
+    {
+      "en": "the",
+      "it": "il, lo, la, i, gli, le"
+    },
+    {
+      "en": "that",
+      "it": "quello, che"
+    },
+    {
+      "en": "all",
+      "it": "tutto, tutti"
+    },
+    {
+      "en": "he",
+      "it": "lui"
+    },
+    {
+      "en": "him",
+      "it": "lui, lo, gli"
+    },
+    {
+      "en": "she",
+      "it": "lei"
+    },
+    {
+      "en": "her",
+      "it": "lei, la, le, suo (di lei)"
+    },
+    {
+      "en": "they",
+      "it": "loro, essi"
+    },
+    {
+      "en": "who",
+      "it": "chi, che (persone)"
+    },
+    {
+      "en": "was",
+      "it": "era, fu, ero"
+    },
+    {
+      "en": "were",
+      "it": "erano, eravate, eri"
+    },
+    {
+      "en": "had",
+      "it": "aveva, ebbe, avevano"
+    },
+    {
+      "en": "did",
+      "it": "fece, fatto (anche ausiliare del passato)"
+    },
+    {
+      "en": "may",
+      "it": "può darsi, potere (permesso)"
+    },
+    {
+      "en": "and",
+      "it": "e"
+    },
+    {
+      "en": "but",
+      "it": "ma"
+    },
+    {
+      "en": "than",
+      "it": "di, che (nei paragoni)"
+    },
+    {
+      "en": "as",
+      "it": "come, mentre"
+    },
+    {
+      "en": "while",
+      "it": "mentre"
+    },
+    {
+      "en": "then",
+      "it": "poi, allora"
+    },
+    {
+      "en": "whether",
+      "it": "se (tra due possibilità)"
+    },
+    {
+      "en": "yet",
+      "it": "ancora, eppure"
+    },
+    {
+      "en": "many",
+      "it": "molti"
+    },
+    {
+      "en": "more",
+      "it": "più, di più"
+    },
+    {
+      "en": "not",
+      "it": "non"
+    },
+    {
+      "en": "often",
+      "it": "spesso"
+    },
+    {
+      "en": "in",
+      "it": "in, a, dentro"
+    },
+    {
+      "en": "on",
+      "it": "su, sopra, di (giorni)"
+    },
+    {
+      "en": "at",
+      "it": "a, da, presso"
+    },
+    {
+      "en": "to",
+      "it": "a, verso, per (davanti ai verbi: forma base)"
+    },
+    {
+      "en": "from",
+      "it": "da"
+    },
+    {
+      "en": "of",
+      "it": "di"
+    },
+    {
+      "en": "for",
+      "it": "per"
+    },
+    {
+      "en": "without",
+      "it": "senza"
+    },
+    {
+      "en": "about",
+      "it": "di, su, circa"
+    },
+    {
+      "en": "by",
+      "it": "da, vicino a, entro"
+    },
+    {
+      "en": "into",
+      "it": "dentro, in"
+    },
+    {
+      "en": "off",
+      "it": "via, spento"
+    },
+    {
+      "en": "behind",
+      "it": "dietro"
+    },
+    {
+      "en": "next",
+      "it": "prossimo, accanto"
+    },
+    {
+      "en": "small",
+      "it": "piccolo"
+    },
+    {
+      "en": "same",
+      "it": "stesso"
+    },
+    {
+      "en": "almost",
+      "it": "quasi"
+    },
+    {
+      "en": "four",
+      "it": "quattro"
+    },
+    {
+      "en": "hundred",
+      "it": "cento"
+    },
+    {
+      "en": "year",
+      "it": "anno"
+    },
+    {
+      "en": "time",
+      "it": "tempo, volta"
+    },
+    {
+      "en": "friend",
+      "it": "amico, amica"
+    },
+    {
+      "en": "friends",
+      "it": "amici"
+    },
+    {
+      "en": "family",
+      "it": "famiglia"
+    },
+    {
+      "en": "father",
+      "it": "padre"
+    },
+    {
+      "en": "children",
+      "it": "bambini, figli"
+    },
+    {
+      "en": "brother",
+      "it": "fratello"
+    },
+    {
+      "en": "sister",
+      "it": "sorella"
+    },
+    {
+      "en": "home",
+      "it": "casa"
+    },
+    {
+      "en": "house",
+      "it": "casa"
+    },
+    {
+      "en": "loved",
+      "it": "amava, adorava"
+    },
+    {
+      "en": "lived",
+      "it": "viveva, ha vissuto"
+    },
+    {
+      "en": "found",
+      "it": "trovò, trovato"
+    },
+    {
+      "en": "called",
+      "it": "chiamò, chiamato"
+    },
+    {
+      "en": "left",
+      "it": "lasciò, partì, sinistra"
+    },
+    {
+      "en": "helped",
+      "it": "aiutò"
+    },
+    {
+      "en": "spoke",
+      "it": "parlò"
+    },
+    {
+      "en": "spent",
+      "it": "spese, passò"
+    },
+    {
+      "en": "read",
+      "it": "leggere, lesse"
+    },
+    {
+      "en": "wrote",
+      "it": "scrisse"
+    },
+    {
+      "en": "changed",
+      "it": "cambiò"
+    },
+    {
+      "en": "life",
+      "it": "vita"
+    }
+  ]
+}
